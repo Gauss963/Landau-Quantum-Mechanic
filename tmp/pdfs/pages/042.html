@@ -1,0 +1,42 @@
+<div data-bbox="428 142 567 157" data-label="Section-Header">
+<h2 style="text-align: center;">CHAPTER II</h2>
+</div>
+<div data-bbox="287 175 710 193" data-label="Section-Header">
+<h3 style="text-align: center;">ENERGY AND MOMENTUM</h3>
+</div>
+<div data-bbox="136 225 464 243" data-label="Section-Header">
+<h4>§8. The Hamiltonian operator</h4>
+</div>
+<div data-bbox="133 246 863 423" data-label="Text">
+<p>THE wave function <math>\Psi</math> completely determines the state of a physical system in quantum mechanics. This means that, if this function is given at some instant, not only are all the properties of the system at that instant described, but its behaviour at all subsequent instants is determined (only, of course, to the degree of completeness which is generally admissible in quantum mechanics). The mathematical expression of this fact is that the value of the derivative <math>\partial\Psi/\partial t</math> of the wave function with respect to time at any given instant must be determined by the value of the function itself at that instant, and, by the principle of superposition, the relation between them must be linear. In the most general form we can write</p>
+</div>
+<div data-bbox="427 432 862 451" data-label="Equation-Block">
+<math display="block">i\hbar \partial\Psi/\partial t = \hat{H}\Psi, \quad (8.1)</math>
+</div>
+<div data-bbox="135 465 861 502" data-label="Text">
+<p>where <math>\hat{H}</math> is some linear operator; the factor <math>i\hbar</math> is introduced here for a reason that will become apparent.</p>
+</div>
+<div data-bbox="157 501 839 521" data-label="Text">
+<p>Since the integral <math>\int\Psi^*\Psi dq</math> is a constant independent of time, we have</p>
+</div>
+<div data-bbox="293 531 729 570" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \int |\Psi|^2 dq = \int \frac{\partial\Psi^*}{\partial t} \Psi dq + \int \Psi^* \frac{\partial\Psi}{\partial t} dq = 0.</math>
+</div>
+<div data-bbox="136 581 862 617" data-label="Text">
+<p>Substituting here (8.1) and using in the first integral the definition of the transpose of an operator, we can write (omitting the common factor <math>i/\hbar</math>)</p>
+</div>
+<div data-bbox="204 623 795 687" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int \Psi \hat{H}\Psi^* dq - \int \Psi^* \hat{H}\Psi dq &amp;= \int \Psi^* \tilde{\hat{H}}\Psi dq - \int \Psi^* \hat{H}\Psi dq \\ &amp;= \int \Psi^* (\tilde{\hat{H}} - \hat{H})\Psi dq = 0. \end{aligned}</math>
+</div>
+<div data-bbox="136 705 862 777" data-label="Text">
+<p>Since this equation must hold for an arbitrary function <math>\Psi</math>, it follows that we must have identically <math>\hat{H} = \hat{H}</math>; the operator <math>\hat{H}</math> is therefore Hermitian. Let us find the physical quantity to which it corresponds. To do this, we use the limiting expression (6.1) for the wave function and write</p>
+</div>
+<div data-bbox="427 783 570 821" data-label="Equation-Block">
+<math display="block">\frac{\partial\Psi}{\partial t} = \frac{i}{\hbar} \frac{\partial S}{\partial t}\Psi;</math>
+</div>
+<div data-bbox="135 829 862 886" data-label="Text">
+<p>the slowly varying amplitude <math>a</math> need not be differentiated. Comparing this equation with the definition (8.1), we see that, in the limiting case, the operator <math>\hat{H}</math> reduces to simply multiplying by <math>-\partial S/\partial t</math>. This means that</p>
+</div>
+<div data-bbox="486 895 514 911" data-label="Page-Footer">
+<p style="text-align: center;">25</p>
+</div>

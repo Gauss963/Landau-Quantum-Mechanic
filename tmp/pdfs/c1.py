@@ -21,4 +21,8 @@ edit(34,(r'a_f \dd',r"a_{f'} \dd"),(r"(\int \Psi_f^*",r"\left(\int \Psi_f^*"),(r
 edit(35,(r'\Psi_{\phi(f)} \Psi',r"\Psi_{\phi(f')} \Psi"),('in the f representation','in the $f$ representation'))
 
 edit(32,(r'\hat \hat f',r'\hat f'))
+edit(36,(r'a_r \Psi_r',r'a_f \Psi_f'))
+edit(37,(r'ae^{\ii',r'a\e^{\ii'),(r'ae^{iS',r'a\e^{\ii S'),('action S}', 'action $S$}'))
+edit(40,(r"\Psi'(q)",r'\Psi(q)'),(r"\Psi_n'(q)",r'\Psi_n(q)'))
+
 save()

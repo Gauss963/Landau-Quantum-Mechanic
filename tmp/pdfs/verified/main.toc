@@ -3,3 +3,11 @@
 \contentsline {chapter}{Preface to the Third Russian Edition}{ix}{chapter*.4}%
 \contentsline {chapter}{Editor's Preface to the Fourth Russian Edition}{x}{chapter*.5}%
 \contentsline {chapter}{Notation}{xi}{chapter*.6}%
+\contentsline {chapter}{\numberline {I}The Basic Concepts of Quantum Mechanics}{1}{chapter.1}%
+\contentsline {section}{\numberline {1}The uncertainty principle}{1}{section.1.1}%
+\contentsline {section}{\numberline {2}The principle of superposition}{4}{section.1.2}%
+\contentsline {section}{\numberline {3}Operators}{6}{section.1.3}%
+\contentsline {section}{\numberline {4}Addition and multiplication of operators}{10}{section.1.4}%
+\contentsline {section}{\numberline {5}The continuous spectrum}{12}{section.1.5}%
+\contentsline {section}{\numberline {6}The passage to the limiting case of classical mechanics}{15}{section.1.6}%
+\contentsline {section}{\numberline {7}The wave function and measurements}{16}{section.1.7}%

@@ -1,0 +1,48 @@
+<div data-bbox="134 62 162 79" data-label="Page-Header">26</div>
+<div data-bbox="378 61 596 80" data-label="Page-Header">Energy and Momentum</div>
+<div data-bbox="828 61 855 79" data-label="Page-Header">§9</div>
+<div data-bbox="131 84 854 120" data-label="Text">
+<p><math>-\partial S/\partial t</math> is the physical quantity into which the Hermitian operator <math>\hat{H}</math> passes.</p>
+</div>
+<div data-bbox="131 120 856 245" data-label="Text">
+<p>The derivative <math>-\partial S/\partial t</math> is just Hamilton's function <math>H</math> for a mechanical system. Thus the operator <math>\hat{H}</math> is what corresponds in quantum mechanics to Hamilton's function; this operator is called the <i>Hamiltonian operator</i> or, more briefly, the <i>Hamiltonian</i> of the system. If the form of the Hamiltonian is known, equation (8.1) determines the wave functions of the physical system concerned. This fundamental equation of quantum mechanics is called the <i>wave equation</i>.</p>
+</div>
+<div data-bbox="135 271 753 291" data-label="Section-Header">
+<h3>§9. The differentiation of operators with respect to time</h3>
+</div>
+<div data-bbox="133 294 860 418" data-label="Text">
+<p>The concept of the derivative of a physical quantity with respect to time cannot be defined in quantum mechanics in the same way as in classical mechanics. For the definition of the derivative in classical mechanics involves the consideration of the values of the quantity at two neighbouring but distinct instants of time. In quantum mechanics, however, a quantity which at some instant has a definite value does not in general have definite values at subsequent instants; this was discussed in detail in §1.</p>
+</div>
+<div data-bbox="134 417 860 489" data-label="Text">
+<p>Hence the idea of the derivative with respect to time must be differently defined in quantum mechanics. It is natural to define the <i>derivative <math>f</math></i> of a quantity <math>f</math> as the quantity whose mean value is equal to the derivative, with respect to time, of the mean value <math>f</math>. Thus we have the definition</p>
+</div>
+<div data-bbox="464 496 860 518" data-label="Equation-Block">
+<math display="block">f = f. \quad (9.1)</math>
+</div>
+<div data-bbox="135 521 860 564" data-label="Text">
+<p>Starting from this definition, it is easy to obtain an expression for the quantum-mechanical operator <math>f</math> corresponding to the quantity <math>f</math>:</p>
+</div>
+<div data-bbox="172 574 825 614" data-label="Equation-Block">
+<math display="block">f = f = \frac{d}{dt} \int \Psi^* f \Psi \, dq = \int \Psi^* \frac{\partial f}{\partial t} \Psi \, dq + \int \frac{\partial \Psi^*}{\partial t} f \Psi \, dq + \int \Psi^* f \frac{\partial \Psi}{\partial t} \, dq.</math>
+</div>
+<div data-bbox="136 621 861 677" data-label="Text">
+<p>Here <math>\partial f / \partial t</math> is the operator obtained by differentiating the operator <math>f</math> with respect to time; <math>f</math> may depend on the time as a parameter. Substituting for <math>\partial \Psi / \partial t</math>, <math>\partial \Psi^* / \partial t</math> their expressions according to (8.1), we obtain</p>
+</div>
+<div data-bbox="242 684 760 723" data-label="Equation-Block">
+<math display="block">f = \int \Psi^* \frac{\partial f}{\partial t} \Psi \, dq + \frac{i}{\hbar} \int (\hat{H}^* \Psi^*) f \Psi \, dq - \frac{i}{\hbar} \int \Psi^* f (\hat{H} \Psi) \, dq.</math>
+</div>
+<div data-bbox="139 729 560 749" data-label="Text">
+<p>Since the operator <math>\hat{H}</math> is Hermitian, we have</p>
+</div>
+<div data-bbox="340 755 654 782" data-label="Equation-Block">
+<math display="block">\int (\hat{H}^* \Psi^*) (f \Psi) \, dq = \int \Psi^* \hat{H} f \Psi \, dq:</math>
+</div>
+<div data-bbox="136 791 183 808" data-label="Text">
+<p>thus</p>
+</div>
+<div data-bbox="342 814 657 853" data-label="Equation-Block">
+<math display="block">f = \int \Psi^* \left( \frac{\partial f}{\partial t} + \frac{i}{\hbar} \hat{H} f - \frac{i}{\hbar} f \hat{H} \right) \Psi \, dq.</math>
+</div>
+<div data-bbox="131 862 858 900" data-label="Text">
+<p>Since, on the other hand, we must have, by the definition of mean values, <math>f = \int \Psi^* f \Psi \, dq</math>, it is seen that the expression in parentheses in the inte-</p>
+</div>

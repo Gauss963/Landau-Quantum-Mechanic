@@ -57,7 +57,7 @@ def page(i):
   if not s or label in ['Page-Header','Page-Footer','Image','Picture','Figure','Diagram']:continue
   if label=='Text' and re.match(r'^[‡†¶]',s) and int(b.get('data-bbox','0 0').split()[1])>720:tailnote=True
   if tailnote:label='Footnote'
-  s=re.sub(r'(?<!\\S\{\})\\S\{\}(?!\\S|\s*\d)', '†',s)
+  s=re.sub(r'(?<!\\S\{\})\\S\{\}(?!\\S|\s*(?:\d|[a-f]\b))', '†',s)
   if label=='Caption' or re.fullmatch(r'Fig\.\s*\d+\.?',s,re.I):
    if not figs or s.startswith('('):continue
    s=figure(figs.pop(0))
@@ -68,7 +68,7 @@ def page(i):
     if notes and part[0] not in '†‡¶':notes[-1]+='\n'+part
     else:notes.append(part.lstrip('†‡¶ '))
    continue
-  elif label=='Section-Header' or re.match(r'^\\S\{\}\s*\d+\.',s) or s.upper() in ['PROBLEM','PROBLEMS']:
+  elif label=='Section-Header' or re.match(r'^\\S\{\}\s*(?:\d+|[a-f])\.',s) or s.upper() in ['PROBLEM','PROBLEMS']:
    if s.upper().strip('†‡. ')=='PROBLEMS':s=r'\problems'+('†' if '†' in s else '')
    elif s.upper().strip('†‡. ')=='PROBLEM':s=r'\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip'
    elif s.startswith(r'\S{}') or (i in sp and sections[min(sp.index(i)+sec,len(sp)-1)].lower() in s.lower() and not s.isupper()):
