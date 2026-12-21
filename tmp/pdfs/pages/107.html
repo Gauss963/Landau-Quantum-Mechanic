@@ -1,0 +1,45 @@
+<div data-bbox="135 63 163 80" data-label="Page-Header">90</div>
+<div data-bbox="403 63 596 81" data-label="Page-Header">Angular Momentum</div>
+<div data-bbox="819 63 860 80" data-label="Page-Header">§28</div>
+<div data-bbox="132 87 860 140" data-label="Text">
+<p>We shall see that the problem of determining the common eigenfunctions of the operators <math>\hat{l}^2</math> and <math>\hat{l}_*</math> admits of separation of the variables <math>\theta</math> and <math>\phi</math>, and these functions can be sought in the form</p>
+</div>
+<div data-bbox="413 147 862 164" data-label="Equation-Block">
+<math display="block">Y_{lm} = \Phi_m(\phi)\Theta_{lm}(\theta), \quad (28.1)</math>
+</div>
+<div data-bbox="134 175 862 230" data-label="Text">
+<p>where <math>\Phi_m(\phi)</math> are the eigenfunctions of the operator <math>\hat{l}_*</math>, which are given by formula (27.3). Since the functions <math>\Phi_m</math> are already normalized by the condition (27.4), the <math>\Theta_{lm}</math> must be normalized by the condition</p>
+</div>
+<div data-bbox="396 235 864 279" data-label="Equation-Block">
+<math display="block">\int_0^\infty |\Theta_{lm}|^2 \sin \theta \, d\theta = 1. \quad (28.2)</math>
+</div>
+<div data-bbox="159 288 827 307" data-label="Text">
+<p>The functions <math>Y_{lm}</math> with different <math>l</math> or <math>m</math> are automatically orthogonal:</p>
+</div>
+<div data-bbox="325 313 867 359" data-label="Equation-Block">
+<math display="block">\int_0^{2\pi} \int_0^\infty Y_{l'm'} * Y_{lm} \sin \theta \, d\theta d\phi = \delta_{ll'} \delta_{mm'}, \quad (28.3)</math>
+</div>
+<div data-bbox="137 368 867 474" data-label="Text">
+<p>as being the eigenfunctions of angular momentum operators corresponding to different eigenvalues. The functions <math>\Phi_m(\phi)</math> separately are themselves orthogonal (see (27.4)), as being the eigenfunctions of the operator <math>\hat{l}_*</math> corresponding to different eigenvalues <math>m</math> of this operator. The functions <math>\Theta_{lm}(\theta)</math> are not themselves eigenfunctions of any of the angular momentum operators; they are mutually orthogonal for different <math>l</math>, but not for different <math>m</math>.</p>
+</div>
+<div data-bbox="139 474 867 527" data-label="Text">
+<p>The most direct method of calculating the required functions is by directly solving the problem of finding the eigenfunctions of the operator <math>\hat{l}^2</math> written in spherical polar coordinates (formula (26.16)). The equation <math>\hat{l}^2 \psi = \hat{l}^2 \psi</math> is</p>
+</div>
+<div data-bbox="298 534 714 573" data-label="Equation-Block">
+<math display="block">\frac{1}{\sin \theta} \frac{\partial}{\partial \theta} \left( \sin \theta \frac{\partial \psi}{\partial \theta} \right) + \frac{1}{\sin^2 \theta} \frac{\partial^2 \psi}{\partial \phi^2} + l(l+1)\psi = 0.</math>
+</div>
+<div data-bbox="141 586 867 622" data-label="Text">
+<p>Substituting in this equation the form (28.1) for <math>\psi</math>, we obtain for the function <math>\Theta_{lm}</math> the equation</p>
+</div>
+<div data-bbox="279 628 867 668" data-label="Equation-Block">
+<math display="block">\frac{1}{\sin \theta} \frac{d}{d\theta} \left( \sin \theta \frac{d\Theta_{lm}}{d\theta} \right) - \frac{m^2}{\sin^2 \theta} \Theta_{lm} + l(l+1)\Theta_{lm} = 0. \quad (28.4)</math>
+</div>
+<div data-bbox="141 680 868 802" data-label="Text">
+<p>This equation is well known in the theory of spherical harmonics. It has solutions satisfying the conditions of finiteness and single-valuedness for positive integral values of <math>l \geq |m|</math>, in agreement with the eigenvalues of the angular momentum obtained above by the matrix method. The corresponding solutions are what are called <i>associated Legendre polynomials</i> <math>P_l^m(\cos \theta)</math> (see §c of the Mathematical Appendices). Using the normalization condition (28.2), we find†</p>
+</div>
+<div data-bbox="271 810 867 829" data-label="Equation-Block">
+<math display="block">\Theta_{lm}(\theta) = (-1)^m i^l \sqrt{[\frac{1}{2}(2l+1)(l-m)!/(l+m)!]} P_l^m(\cos \theta). \quad (28.5)</math>
+</div>
+<div data-bbox="139 846 866 901" data-label="Footnote">
+<p>† The choice of the phase factor is not, of course, determined by the normalization condition. The definition (28.5) used in this book is the most natural from the viewpoint of the theory of addition of angular momenta. It differs by a factor <math>i^l</math> from the one usually adopted. The advantages of this choice will be clear from the footnotes in §60, 106 and 107.</p>
+</div>

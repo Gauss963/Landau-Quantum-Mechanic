@@ -1,0 +1,63 @@
+<div data-bbox="136 64 174 81" data-label="Page-Header">206</div>
+<div data-bbox="473 64 522 81" data-label="Page-Header">Spin</div>
+<div data-bbox="821 64 863 81" data-label="Page-Header">§56</div>
+<div data-bbox="139 87 866 116" data-label="Text">
+<p><math>a + b \cdot \hat{s}</math> are <math>a \pm b</math>, and the corresponding eigenvalues of the operator <math>f(a + b \cdot \hat{s})</math> are <math>f(a \pm b)</math>. Hence we find <math>A = \frac{1}{2}[f(a + b) + f(a - b)]</math>, <math>B = (b/2b)[f(a + b) - f(a - b)]</math>.</p>
+</div>
+<div data-bbox="141 119 872 147" data-label="Text">
+<p>PROBLEM 2. Determine the values of the scalar product <math>s_1 \cdot s_2</math> of spins (<math>\frac{1}{2}</math>) of two particles in states in which the total spin of the system, <math>S = s_1 + s_2</math>, has definite values (0 or 1).</p>
+</div>
+<div data-bbox="141 149 868 179" data-label="Text">
+<p>SOLUTION. From the general formula (31.3), which is valid for the addition of any two angular momenta, we find <math>s_1 \cdot s_2 = \frac{1}{2}</math> for <math>S = 1</math>, <math>s_1 \cdot s_2 = -\frac{1}{2}</math> for <math>S = 0</math>:</p>
+</div>
+<div data-bbox="159 182 852 196" data-label="Text">
+<p>PROBLEM 3. Which powers of the operator <math>\hat{s}</math> of an arbitrary spin <math>s</math> are independent?</p>
+</div>
+<div data-bbox="159 199 367 213" data-label="Text">
+<p>SOLUTION. The operator</p>
+</div>
+<div data-bbox="382 222 619 239" data-label="Equation-Block">
+<math display="block">(\hat{s}_z - s)(\hat{s}_z - s + 1) \dots (\hat{s}_z + s),</math>
+</div>
+<div data-bbox="139 246 870 302" data-label="Text">
+<p>formed from the differences between <math>\hat{s}_z</math> and all possible eigenvalues <math>s_z</math>, gives zero when it is applied to any wave function, and is therefore itself zero. Hence it follows that <math>(\hat{s}_z)^{2s+1}</math> is expressed in terms of lower powers of the operator <math>\hat{s}_z</math>, so that only its powers from 1 to <math>2s</math> are independent.</p>
+</div>
+<div data-bbox="141 353 275 371" data-label="Section-Header">
+<h3>§56. Spinors</h3>
+</div>
+<div data-bbox="141 379 868 467" data-label="Text">
+<p>When the spin is zero, the wave function has only one component, <math>\psi(0)</math>. The effect of the spin operator is to reduce it to zero: <math>\hat{s}\psi = 0</math>. The relation between <math>\hat{s}</math> and the operator of an infinitesimal rotation implies that the wave function of a particle with zero spin is invariant under rotation of the coordinate system, i.e. it is a scalar.</p>
+</div>
+<div data-bbox="141 468 868 538" data-label="Text">
+<p>The wave function of a particle with spin <math>\frac{1}{2}</math> has two components, <math>\psi(\frac{1}{2})</math> and <math>\psi(-\frac{1}{2})</math>. For convenience in later generalizations, we shall distinguish these components by the superscripts 1 and 2 respectively. The two-component quantity</p>
+</div>
+<div data-bbox="383 538 869 577" data-label="Equation-Block">
+<math display="block">\psi = \begin{pmatrix} \psi^1 \\ \psi^2 \end{pmatrix} \equiv \begin{pmatrix} \psi(\frac{1}{2}) \\ \psi(-\frac{1}{2}) \end{pmatrix} \quad (56.1)</math>
+</div>
+<div data-bbox="139 577 303 594" data-label="Text">
+<p>is called a <i>spinor</i>.</p>
+</div>
+<div data-bbox="139 595 868 629" data-label="Text">
+<p>In any rotation of the coordinate system, the components of the spinor undergo a linear transformation:</p>
+</div>
+<div data-bbox="325 645 866 665" data-label="Equation-Block">
+<math display="block">\psi^{1'} = a\psi^1 + b\psi^2, \quad \psi^{2'} = c\psi^1 + d\psi^2. \quad (56.2)</math>
+</div>
+<div data-bbox="141 673 339 690" data-label="Text">
+<p>This may be written</p>
+</div>
+<div data-bbox="347 691 866 728" data-label="Equation-Block">
+<math display="block">\psi^{\lambda'} = (\hat{\mathcal{O}}\psi)^\lambda, \quad \hat{\mathcal{O}} = \begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}, \quad (56.3)</math>
+</div>
+<div data-bbox="138 744 867 816" data-label="Text">
+<p>where <math>\hat{\mathcal{O}}</math> is the transformation matrix.† Its elements are in general complex functions of the angles of rotation of the coordinate axes. They are connected by relations which follow directly from the physical conditions imposed on the spinor as the wave function of a particle.</p>
+</div>
+<div data-bbox="159 815 479 831" data-label="Text">
+<p>Let us consider the bilinear form</p>
+</div>
+<div data-bbox="439 849 865 868" data-label="Equation-Block">
+<math display="block">\psi^1\phi^2 - \psi^2\phi^1, \quad (56.4)</math>
+</div>
+<div data-bbox="156 884 866 901" data-label="Footnote">
+<p>† The notation <math>\hat{\mathcal{O}}\psi</math> implies that the rows of the matrix <math>\hat{\mathcal{O}}</math> are multiplied by the column <math>\psi</math>.</p>
+</div>

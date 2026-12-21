@@ -1,0 +1,48 @@
+<div data-bbox="132 65 171 83" data-label="Page-Header">§34</div>
+<div data-bbox="370 64 619 83" data-label="Page-Header">Resolution of a plane wave</div>
+<div data-bbox="820 63 861 80" data-label="Page-Header">113</div>
+<div data-bbox="132 86 866 159" data-label="Text">
+<p><math>P_l(\cos \theta)</math> contains only lower powers of <math>\cos \theta</math>. The term in <math>\cos^l \theta</math> in <math>P_l(\cos \theta)</math> has the coefficient <math>(2l)!/2^l(l!)^2</math> (see formula (c.1)). Using also formula (33.13), we find the desired term of the expansion of the right-hand side of the equation to be</p>
+</div>
+<div data-bbox="373 163 576 203" data-label="Equation-Block">
+<math display="block">(-1)^l C_l \frac{(2l)!(kr \cos \theta)^l}{2^l(l!)^2(2l+1)!!}.</math>
+</div>
+<div data-bbox="132 217 860 253" data-label="Text">
+<p>On the left-hand side of the equation the corresponding term (in the expansion of <math>e^{ikr \cos \theta}</math>) is</p>
+</div>
+<div data-bbox="439 255 557 272" data-label="Equation-Block">
+<math display="block">(ikr \cos \theta)^l / l!.</math>
+</div>
+<div data-bbox="132 282 860 318" data-label="Text">
+<p>Equating these two quantities, we find <math>C_l = (-i)^l (2l+1)</math>. Thus we finally obtain the required expansion:</p>
+</div>
+<div data-bbox="282 326 861 370" data-label="Equation-Block">
+<math display="block">e^{ikz} = \sum_{l=0}^{\infty} (-i)^l (2l+1) P_l(\cos \theta) \left( \frac{r}{k} \right)^l \left( \frac{1}{r} \frac{d}{dr} \right)^l \frac{\sin kr}{kr}. \quad (34.1)</math>
+</div>
+<div data-bbox="155 381 694 399" data-label="Text">
+<p>At large distances this relation takes the asymptotic form</p>
+</div>
+<div data-bbox="282 408 863 450" data-label="Equation-Block">
+<math display="block">e^{ikz} \approx \frac{1}{kr} \sum_{l=0}^{\infty} i^l (2l+1) P_l(\cos \theta) \sin(kr - \frac{1}{2}l\pi). \quad (34.2)</math>
+</div>
+<div data-bbox="132 462 866 568" data-label="Text">
+<p>In (34.1) the <math>z</math>-axis is in the direction of the wave vector <math>\mathbf{k}</math> of the plane wave. This expansion can also be written in a more general form which does not presuppose a particular choice of the coordinate axes. For this purpose we must use the addition theorem for spherical harmonics (see (c.11)) to express the polynomials <math>P_l(\cos \theta)</math> in terms of spherical harmonic functions of the directions of <math>\mathbf{k}</math> and <math>\mathbf{r}</math> (the angle between which is <math>\theta</math>). The result is</p>
+</div>
+<div data-bbox="280 579 863 617" data-label="Equation-Block">
+<math display="block">e^{ikr} = 4\pi \sum_{l=0}^{\infty} \sum_{m=-l}^l i^l j_l(kr) Y_{lm}^*(\mathbf{k}/k) Y_{lm}(\mathbf{r}/r). \quad (34.3)</math>
+</div>
+<div data-bbox="132 633 864 705" data-label="Text">
+<p>The functions <math>j_l(kr)</math> (defined by (33.11)) depend only on the product <math>kr</math>, and this makes evident the symmetry of the formula with respect to the vectors <math>\mathbf{k}</math> and <math>\mathbf{r}</math>; it does not matter which of the two spherical harmonics is labelled as the complex conjugate.</p>
+</div>
+<div data-bbox="132 704 863 758" data-label="Text">
+<p>We normalize the wave function <math>e^{ikz}</math> to give a probability current density of unity, i.e. so that it corresponds to a flux of particles (parallel to the <math>z</math>-axis) with one particle passing through unit area in unit time. This function is</p>
+</div>
+<div data-bbox="375 768 863 786" data-label="Equation-Block">
+<math display="block">\psi = v^{-1/2} e^{ikz} = \sqrt{(m/k\hbar)} e^{ikz}, \quad (34.4)</math>
+</div>
+<div data-bbox="132 798 868 853" data-label="Text">
+<p>where <math>v</math> is the velocity of the particles; see (19.7). Multiplying both sides of equation (34.1) by <math>\sqrt{(m/k\hbar)}</math> and introducing on the right-hand side the normalized functions <math>\psi_{klm}^\pm = R_{kl}^\pm(r) Y_{lm}(\theta, \phi)</math>, we obtain</p>
+</div>
+<div data-bbox="329 860 665 902" data-label="Equation-Block">
+<math display="block">\psi = \sum_{l=0}^{\infty} \sqrt{[\pi(2l+1)]} \frac{1}{ik} (\psi_{kl0}^+ - \psi_{kl0}^-).</math>
+</div>

@@ -1,0 +1,60 @@
+<div data-bbox="137 63 175 82" data-label="Page-Header">§24</div>
+<div data-bbox="362 63 642 82" data-label="Page-Header">Motion in a homogeneous field</div>
+<div data-bbox="833 63 863 80" data-label="Page-Header">75</div>
+<div data-bbox="138 87 867 140" data-label="Text">
+<p>This equation does not contain the energy parameter. Hence, if we obtain a solution of it which satisfies the necessary conditions of finiteness, we at once have the eigenfunction for arbitrary values of the energy.</p>
+</div>
+<div data-bbox="140 140 867 176" data-label="Text">
+<p>The solution of equation (24.3) which is finite for all <math>x</math> has the form (see §b of the Mathematical Appendices)</p>
+</div>
+<div data-bbox="422 187 867 205" data-label="Equation-Block">
+<math display="block">\psi(\xi) = A\Phi(-\xi), \quad (24.4)</math>
+</div>
+<div data-bbox="138 207 199 222" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="357 230 634 278" data-label="Equation-Block">
+<math display="block">\Phi(\xi) = \frac{1}{\sqrt{\pi}} \int_0^{\infty} \cos(\frac{1}{2}u^3 + u\xi) du</math>
+</div>
+<div data-bbox="137 289 863 324" data-label="Text">
+<p>is called the <i>Airy function</i>, while <math>A</math> is a normalization factor which we shall determine below.</p>
+</div>
+<div data-bbox="136 324 866 379" data-label="Text">
+<p>As <math>\xi \rightarrow -\infty</math>, the function <math>\psi(\xi)</math> tends exponentially to zero. The asymptotic expression which determines <math>\psi(\xi)</math> for large negative values of <math>\xi</math> is (see (b.4))</p>
+</div>
+<div data-bbox="365 380 866 419" data-label="Equation-Block">
+<math display="block">\psi(\xi) \approx \frac{A}{2|\xi|^{1/4}} \exp[-\frac{1}{2}|\xi|^{3/2}]. \quad (24.5)</math>
+</div>
+<div data-bbox="134 436 864 472" data-label="Text">
+<p>For large positive values of <math>\xi</math>, the asymptotic expression for <math>\psi(\xi)</math> is (see (b.5))†</p>
+</div>
+<div data-bbox="370 473 864 491" data-label="Equation-Block">
+<math display="block">\psi(\xi) = A\xi^{-1/4} \sin(\frac{3}{2}\xi^{3/2} + \frac{1}{2}\pi). \quad (24.6)</math>
+</div>
+<div data-bbox="134 505 861 560" data-label="Text">
+<p>Using the general rule (5.4) for the normalization of eigenfunctions of a continuous spectrum, let us reduce the function (24.4) to the form normalized by the delta function of energy, for which</p>
+</div>
+<div data-bbox="356 570 864 607" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \psi(\xi) \psi(\xi') dx = \delta(E' - E). \quad (24.7)</math>
+</div>
+<div data-bbox="134 622 864 692" data-label="Text">
+<p>In §21 we gave a simple method of determining the normalization coefficient by means of the asymptotic expression for the wave functions. Following this method, we represent the function (24.6) as the sum of two travelling waves:</p>
+</div>
+<div data-bbox="219 700 776 720" data-label="Equation-Block">
+<math display="block">\psi(\xi) \approx \frac{1}{2}A\xi^{-1/4} \exp(i[\frac{3}{2}\xi^{3/2} - \frac{1}{2}\pi]) + \frac{1}{2}A\xi^{-1/4} \exp(-i[\frac{3}{2}\xi^{3/2} - \frac{1}{2}\pi]).</math>
+</div>
+<div data-bbox="134 732 747 750" data-label="Text">
+<p>The current density, calculated from each of these two terms, is</p>
+</div>
+<div data-bbox="197 759 793 778" data-label="Equation-Block">
+<math display="block">v(A/2\xi^{1/4})^2 = \sqrt{[2(E + Fx)/m](A/2\xi^{1/4})^2} = A^2(2\hbar F)^{1/3}/4m^{2/3},</math>
+</div>
+<div data-bbox="136 789 467 808" data-label="Text">
+<p>and equating this to <math>1/2\pi\hbar</math> we find</p>
+</div>
+<div data-bbox="418 808 864 846" data-label="Equation-Block">
+<math display="block">A = \frac{(2m)^{1/3}}{\pi^{1/2}F^{1/6}\hbar^{2/3}}. \quad (24.8)</math>
+</div>
+<div data-bbox="134 859 865 901" data-label="Footnote">
+<p>† It may be noted, by way of anticipation, that the asymptotic expressions (24.5) and (24.6) correspond to the quasi-classical expressions for the wave function in the classically inaccessible and accessible regions (§47).</p>
+</div>

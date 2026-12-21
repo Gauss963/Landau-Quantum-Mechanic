@@ -1,0 +1,63 @@
+<div data-bbox="132 61 170 80" data-label="Page-Header">
+<p>§40</p>
+</div>
+<div data-bbox="348 61 646 80" data-label="Page-Header">
+<p><i>Perturbations depending on time</i></p>
+</div>
+<div data-bbox="821 61 860 78" data-label="Page-Header">
+<p>143</p>
+</div>
+<div data-bbox="137 86 200 102" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="253 112 681 185" data-label="Equation-Block">
+<math display="block">\begin{aligned} V_{mk}(t) &amp;= \int \Psi_m^{(0)} * \mathcal{V} \Psi_k^{(0)} dq \\ &amp;= V_{mk} e^{i\omega_{mk}t}, \quad \omega_{mk} = \frac{E_m^{(0)} - E_k^{(0)}}{\hbar}, \end{aligned}</math>
+</div>
+<div data-bbox="134 200 863 254" data-label="Text">
+<p>are the matrix elements of the perturbation, including the time factor (and it must be borne in mind that, when <math>V</math> depends explicitly on time, the quantities <math>V_{mk}</math> also are functions of time).</p>
+</div>
+<div data-bbox="134 253 864 360" data-label="Text">
+<p>As the unperturbed wave function we take the wave function of the <math>n</math>th stationary state, for which the corresponding values of the coefficients in (40.2) are <math>a_n^{(0)} = 1</math>, <math>a_k^{(0)} = 0</math> for <math>k \neq n</math>. To find the first approximation, we seek <math>a_k</math> in the form <math>a_k = a_k^{(0)} + a_k^{(1)}</math>, substituting <math>a_k = a_k^{(0)}</math> on the right-hand side of equation (40.3), which already contains the small quantities <math>V_{mk}</math>. This gives</p>
+</div>
+<div data-bbox="402 375 862 394" data-label="Equation-Block">
+<math display="block">i\hbar da_k^{(1)}/dt = V_{kn}(t). \quad (40.4)</math>
+</div>
+<div data-bbox="134 414 863 451" data-label="Text">
+<p>In order to show the unperturbed function to which the correction is being calculated, we introduce a second suffix in the coefficients <math>a_k</math>, writing</p>
+</div>
+<div data-bbox="405 465 585 488" data-label="Equation-Block">
+<math display="block">\Psi_n = \sum_k a_{kn}(t) \Psi_k^{(0)}.</math>
+</div>
+<div data-bbox="132 502 861 522" data-label="Text">
+<p>Accordingly, we write the result of integrating equation (40.4) in the form</p>
+</div>
+<div data-bbox="264 544 862 572" data-label="Equation-Block">
+<math display="block">a_{kn}^{(1)} = -(i/\hbar) \int V_{kn}(t) dt = -(i/\hbar) \int V_{kn} e^{i\omega_{kn}t} dt. \quad (40.5)</math>
+</div>
+<div data-bbox="134 596 738 615" data-label="Text">
+<p>This determines the wave functions in the first approximation.</p>
+</div>
+<div data-bbox="132 614 860 651" data-label="Text">
+<p>Let us now consider in more detail the important case of a perturbation which is periodic with respect to time, of the form</p>
+</div>
+<div data-bbox="407 668 862 688" data-label="Equation-Block">
+<math display="block">\mathcal{V} = Fe^{-i\omega t} + Ge^{i\omega t}, \quad (40.6)</math>
+</div>
+<div data-bbox="132 710 863 746" data-label="Text">
+<p>where <math>F</math> and <math>G</math> are operators independent of time. Since <math>\mathcal{V}</math> is Hermitian, we must have</p>
+</div>
+<div data-bbox="321 761 670 781" data-label="Equation-Block">
+<math display="block">Fe^{-i\omega t} + Ge^{i\omega t} = F + e^{i\omega t} + G + e^{-i\omega t},</math>
+</div>
+<div data-bbox="132 797 338 817" data-label="Text">
+<p>whence <math>G = F^+</math>, i.e.</p>
+</div>
+<div data-bbox="429 824 863 843" data-label="Equation-Block">
+<math display="block">G_{nm} = F_{nn}^*. \quad (40.7)</math>
+</div>
+<div data-bbox="134 860 371 877" data-label="Text">
+<p>This relation shows that</p>
+</div>
+<div data-bbox="238 886 863 905" data-label="Equation-Block">
+<math display="block">V_{kn}(t) = V_{kn} e^{i\omega_{kn}t} = F_{kn} e^{i(\omega_{kn} - \omega)t} + F_{nk}^* e^{i(\omega_{kn} + \omega)t}. \quad (40.8)</math>
+</div>

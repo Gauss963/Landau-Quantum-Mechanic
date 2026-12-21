@@ -1,0 +1,69 @@
+<div data-bbox="134 62 172 79" data-label="Page-Header">
+<p>130</p>
+</div>
+<div data-bbox="312 62 679 81" data-label="Page-Header">
+<p>Motion in a Centrally Symmetric Field</p>
+</div>
+<div data-bbox="818 62 858 81" data-label="Page-Header">
+<p>§37</p>
+</div>
+<div data-bbox="223 89 860 130" data-label="Equation-Block">
+<math display="block">\frac{4}{\xi+\eta} \left[ \frac{\partial}{\partial \xi} \left( \xi \frac{\partial \psi}{\partial \xi} \right) + \frac{\partial}{\partial \eta} \left( \eta \frac{\partial \psi}{\partial \eta} \right) \right] + \frac{1}{\xi \eta} \frac{\partial^2 \psi}{\partial \phi^2} + 2 \left( E + \frac{2}{\xi+\eta} \right) \psi = 0. \quad (37.6)</math>
+</div>
+<div data-bbox="134 147 561 166" data-label="Text">
+<p>Let us seek the eigenfunctions <math>\psi</math> in the form</p>
+</div>
+<div data-bbox="412 177 861 196" data-label="Equation-Block">
+<math display="block">\psi = f_1(\xi) f_2(\eta) e^{im\phi}, \quad (37.7)</math>
+</div>
+<div data-bbox="132 210 860 265" data-label="Text">
+<p>where <math>m</math> is the magnetic quantum number. Substituting this expression in equation (37.6) multiplied by <math>\frac{1}{2}(\xi+\eta)</math>, and separating the variables <math>\xi</math> and <math>\eta</math>, we obtain for <math>f_1</math> and <math>f_2</math> the equations</p>
+</div>
+<div data-bbox="353 278 861 369" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \frac{d}{d\xi} \left( \xi \frac{df_1}{d\xi} \right) + \left[ \frac{1}{2} E \xi - \frac{1}{2} m^2 / \xi + \beta_1 \right] f_1 &amp;= 0, \\ \frac{d}{d\eta} \left( \eta \frac{df_2}{d\eta} \right) + \left[ \frac{1}{2} E \eta - \frac{1}{2} m^2 / \eta + \beta_2 \right] f_2 &amp;= 0, \end{aligned} \right\} \quad (37.8)</math>
+</div>
+<div data-bbox="134 385 645 404" data-label="Text">
+<p>where the <i>separation parameters</i> <math>\beta_1, \beta_2</math> are related by</p>
+</div>
+<div data-bbox="440 414 861 433" data-label="Equation-Block">
+<math display="block">\beta_1 + \beta_2 = 1. \quad (37.9)</math>
+</div>
+<div data-bbox="134 445 860 482" data-label="Text">
+<p>Let us consider the discrete energy spectrum (<math>E &lt; 0</math>). We introduce in place of <math>E, \xi, \eta</math> the quantities</p>
+</div>
+<div data-bbox="262 492 861 512" data-label="Equation-Block">
+<math display="block">n = 1/\sqrt{-2E}, \quad \rho_1 = \xi \sqrt{-2E} = \xi/n, \quad \rho_2 = \eta/n, \quad (37.10)</math>
+</div>
+<div data-bbox="134 522 525 541" data-label="Text">
+<p>whereupon we obtain the equation for <math>f_1</math></p>
+</div>
+<div data-bbox="233 552 861 594" data-label="Equation-Block">
+<math display="block">\frac{d^2 f_1}{d\rho_1^2} + \frac{1}{\rho_1} \frac{df_1}{d\rho_1} + \left[ -\frac{1}{2} + \frac{1}{\rho_1} \left( \frac{|m|+1}{2} + n_1 \right) - \frac{m^2}{4\rho_1^2} \right] f_1 = 0, \quad (37.11)</math>
+</div>
+<div data-bbox="134 605 591 625" data-label="Text">
+<p>and a similar equation for <math>f_2</math>, with the notation</p>
+</div>
+<div data-bbox="281 634 861 652" data-label="Equation-Block">
+<math display="block">n_1 = -\frac{1}{2}(|m|+1) + n\beta_1, \quad n_2 = -\frac{1}{2}(|m|+1) + n\beta_2. \quad (37.12)</math>
+</div>
+<div data-bbox="134 662 861 716" data-label="Text">
+<p>Similarly to the calculation for equation (36.4), we find that <math>f_1</math> behaves as <math>e^{-i\rho_1}</math> for large <math>\rho_1</math> and as <math>\rho_1^{\frac{1}{2}|m|}</math> for small <math>\rho_1</math>. Accordingly, we seek a solution of equation (37.11) in the form</p>
+</div>
+<div data-bbox="385 724 616 743" data-label="Equation-Block">
+<math display="block">f_1(\rho_1) = e^{-\rho_1/2} \rho_1^{|m|/2} w_1(\rho_1),</math>
+</div>
+<div data-bbox="134 753 608 772" data-label="Text">
+<p>and similarly for <math>f_2</math>, obtaining for <math>w_1</math> the equation</p>
+</div>
+<div data-bbox="339 780 653 799" data-label="Equation-Block">
+<math display="block">\rho_1 w_1'' + (|m|+1-\rho_1) w_1' + n_1 w_1 = 0.</math>
+</div>
+<div data-bbox="134 807 861 843" data-label="Text">
+<p>This is again the equation for a confluent hypergeometric function. The solution satisfying the conditions of finiteness is</p>
+</div>
+<div data-bbox="385 852 610 870" data-label="Equation-Block">
+<math display="block">w_1 = F(-n_1, |m|+1, \rho_1),</math>
+</div>
+<div data-bbox="134 880 538 899" data-label="Text">
+<p>where <math>n_1</math> must be a non-negative integer.</p>
+</div>

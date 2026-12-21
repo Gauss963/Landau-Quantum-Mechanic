@@ -1,0 +1,69 @@
+<div data-bbox="134 62 172 79" data-label="Page-Header">260</div>
+<div data-bbox="449 62 547 80" data-label="Page-Header">The Atom</div>
+<div data-bbox="818 62 858 80" data-label="Page-Header">§69</div>
+<div data-bbox="132 84 860 125" data-label="Text">
+<p><b>SOLUTION.</b> In the ground state of the ion, both electrons are in <math>s</math> states. The unperturbed value of the energy is twice the ground level of a hydrogen-like ion (because of the two electrons):</p>
+</div>
+<div data-bbox="412 132 573 147" data-label="Equation-Block">
+<math display="block">E^{(0)} = 2(-\frac{1}{2}Z^2) = -Z^2.</math>
+</div>
+<div data-bbox="132 156 862 185" data-label="Text">
+<p>The correction in the first approximation is given by the mean value of the electron interaction energy in a state with wave function</p>
+</div>
+<div data-bbox="386 193 856 224" data-label="Equation-Block">
+<math display="block">\psi = \psi_1(r_1)\psi_2(r_2) = \frac{Z^3}{\pi}e^{-Z(r_1+r_2)} \quad (1)</math>
+</div>
+<div data-bbox="130 232 660 249" data-label="Text">
+<p>(the product of two hydrogen functions with <math>l = 0</math>). The integral</p>
+</div>
+<div data-bbox="427 261 600 291" data-label="Equation-Block">
+<math display="block">E^{(1)} = \iint \psi^2 \frac{1}{r_{12}} dV_1 dV_2</math>
+</div>
+<div data-bbox="130 304 356 319" data-label="Text">
+<p>is most simply calculated as</p>
+</div>
+<div data-bbox="365 327 683 386" data-label="Equation-Block">
+<math display="block">E^{(1)} = 2 \int_0^\infty dV_2 \cdot \rho_2 \frac{1}{r_2} \int_0^{r_1} \rho_1 dV_1, \quad dV_1 = 4\pi r_1^2 dr_1, \\ dV_2 = 4\pi r_2^2 dr_2,</math>
+</div>
+<div data-bbox="132 401 864 459" data-label="Text">
+<p>the energy of the charge distribution <math>\rho_2 = |\psi_2|^2</math> in the field of the spherically symmetric distribution <math>\rho_1 = |\psi_1|^2</math>; the integrand with <math>dV_2</math> is the energy of the charge <math>\rho_2(r_2)</math> in the field of the sphere <math>r_1 &lt; r_2</math>, and the factor 2 takes account of the contribution from configurations in which <math>r_1 &gt; r_2</math>. Thus we find <math>E^{(1)} = 5Z/8</math>, and finally</p>
+</div>
+<div data-bbox="423 472 609 486" data-label="Equation-Block">
+<math display="block">E = E^{(0)} + E^{(1)} = -Z^2 + \frac{1}{2}Z.</math>
+</div>
+<div data-bbox="132 500 859 530" data-label="Text">
+<p>For the helium atom (<math>Z = 2</math>) this gives <math>-E = 11/4 = 2.75</math>; the actual value of the ground-state energy of this atom is <math>-E = 2.90</math> atomic units = <math>78.9 \text{ eV}</math>.</p>
+</div>
+<div data-bbox="132 530 860 561" data-label="Text">
+<p><b>PROBLEM 2.</b> The same as Problem 1, but using the variational principle, approximating the wave function by a product of two hydrogen functions with some effective nuclear charge.</p>
+</div>
+<div data-bbox="152 562 458 578" data-label="Text">
+<p><b>SOLUTION.</b> We calculate the integral</p>
+</div>
+<div data-bbox="327 588 687 620" data-label="Equation-Block">
+<math display="block">\iint \psi H \psi dV_1 dV_2, \quad H = -\frac{1}{2}(\Delta_1 + \Delta_2) - \frac{Z}{r_1} - \frac{Z}{r_2} + \frac{1}{r_{12}}</math>
+</div>
+<div data-bbox="125 632 853 675" data-label="Text">
+<p>with the function <math>\psi</math> given by (1), Problem 1, but with <math>Z_{\text{eff}}</math> instead of <math>Z</math>. The integral of <math>\psi^2/r_{12}</math> is calculated as in Problem 1; the integral of <math>\psi \Delta_1 \psi</math> can be reduced to that of <math>\psi^2/r_1</math>, since, by Schrödinger's equation,</p>
+</div>
+<div data-bbox="375 687 589 717" data-label="Equation-Block">
+<math display="block">(-\frac{1}{2}\Delta_1 - \frac{Z_{\text{eff}}}{r_1})\psi_1 = -\frac{1}{2}Z_{\text{eff}}^2\psi_1.</math>
+</div>
+<div data-bbox="132 718 241 732" data-label="Text">
+<p>The result is</p>
+</div>
+<div data-bbox="360 733 627 755" data-label="Equation-Block">
+<math display="block">\iint \psi H \psi dV_1 dV_2 = Z_{\text{eff}}^2 - 2ZZ_{\text{eff}} + \frac{1}{2}Z_{\text{eff}}^2.</math>
+</div>
+<div data-bbox="128 777 860 806" data-label="Text">
+<p>This expression as a function of <math>Z_{\text{eff}}</math> has a minimum at <math>Z_{\text{eff}} = Z - \frac{1}{2}</math>. The corresponding value of the energy is</p>
+</div>
+<div data-bbox="435 811 552 827" data-label="Equation-Block">
+<math display="block">E = -(Z - \frac{1}{2})^2.</math>
+</div>
+<div data-bbox="130 841 488 857" data-label="Text">
+<p>For the helium atom this gives <math>-E = 2.85</math>.</p>
+</div>
+<div data-bbox="130 854 861 895" data-label="Text">
+<p>It may be noted that the wave function (1) with the above value of <math>Z_{\text{eff}}</math> is in fact the best not only of all functions of the form (1) but of all functions which depend only on the sum <math>r_1 + r_2</math>.</p>
+</div>

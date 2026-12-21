@@ -1,0 +1,57 @@
+<div data-bbox="137 63 175 82" data-label="Page-Header">§19</div>
+<div data-bbox="413 63 595 82" data-label="Page-Header">The current density</div>
+<div data-bbox="833 63 864 80" data-label="Page-Header">57</div>
+<div data-bbox="137 85 234 101" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="355 89 644 127" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \int |\Psi|^2 dV = - \int \operatorname{div} \mathbf{j} dV,</math>
+</div>
+<div data-bbox="137 138 400 156" data-label="Text">
+<p>where <math>\mathbf{j}</math> denotes the vector†</p>
+</div>
+<div data-bbox="349 168 863 231" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{j} &amp;= (i\hbar/2m)(\Psi \nabla \Psi^* - \Psi^* \nabla \Psi). \\ &amp;= \frac{1}{2m} (\Psi \hat{\mathbf{p}}^* \Psi^* + \Psi^* \hat{\mathbf{p}} \Psi). \end{aligned} \quad (19.4)</math>
+</div>
+<div data-bbox="134 239 860 275" data-label="Text">
+<p>The integral of <math>\operatorname{div} \mathbf{j}</math> can be transformed by Gauss's theorem into an integral over the closed surface which bounds the volume <math>V</math>:</p>
+</div>
+<div data-bbox="354 288 863 328" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \int |\Psi|^2 dV = - \oint \mathbf{j} \cdot d\mathbf{f}. \quad (19.5)</math>
+</div>
+<div data-bbox="132 334 860 407" data-label="Text">
+<p>It is seen from this that the vector <math>\mathbf{j}</math> may be called the <i>probability current density</i> vector, or simply the <i>current density</i>. The integral of this vector over a surface is the probability that the particle will cross the surface during unit time. The vector <math>\mathbf{j}</math> and the probability density <math>|\Psi|^2</math> satisfy the equation</p>
+</div>
+<div data-bbox="397 422 860 442" data-label="Equation-Block">
+<math display="block">\partial |\Psi|^2 / \partial t + \operatorname{div} \mathbf{j} = 0, \quad (19.6)</math>
+</div>
+<div data-bbox="134 455 690 474" data-label="Text">
+<p>which is analogous to the classical equation of continuity.</p>
+</div>
+<div data-bbox="134 473 862 543" data-label="Text">
+<p>The wave function of free motion (the plane wave (17.9)) can be normalized so as to describe a flow of particles with unit current density (in which, on average, one particle crosses a unit cross-section of the flow per unit time). This function is then</p>
+</div>
+<div data-bbox="378 554 863 590" data-label="Equation-Block">
+<math display="block">\Psi = \frac{1}{\sqrt{v}} e^{-(i/\hbar)(Et - \mathbf{p} \cdot \mathbf{r})}, \quad (19.7)</math>
+</div>
+<div data-bbox="131 600 862 638" data-label="Text">
+<p>where <math>v</math> is the velocity of the particle, since substitution of this in (19.4) gives <math>\mathbf{j} = \mathbf{p}/mv</math>, i.e. a unit vector in the direction of the motion.</p>
+</div>
+<div data-bbox="134 637 864 692" data-label="Text">
+<p>It is useful to show how the orthogonality of the wave functions of states with different energies follows immediately from Schrödinger's equation. Let <math>\psi_m</math> and <math>\psi_n</math> be two such functions; they satisfy the equations</p>
+</div>
+<div data-bbox="357 698 655 746" data-label="Equation-Block">
+<math display="block">\begin{aligned} -(\hbar^2/2m) \Delta \psi_m + U \psi_m &amp;= E_m \psi_m, \\ -(\hbar^2/2m) \Delta \psi_n^* + U \psi_n^* &amp;= E_n \psi_n^*. \end{aligned}</math>
+</div>
+<div data-bbox="133 755 862 792" data-label="Text">
+<p>We multiply the first of these by <math>\psi_n^*</math> and the second by <math>\psi_m</math> and subtract corresponding terms; this gives</p>
+</div>
+<div data-bbox="232 803 703 851" data-label="Equation-Block">
+<math display="block">\begin{aligned} (E_m - E_n) \psi_m \psi_n^* &amp;= (\hbar^2/2m) (\psi_m \Delta \psi_n^* - \psi_n^* \Delta \psi_m) \\ &amp;= (\hbar^2/2m) \operatorname{div} (\psi_m \nabla \psi_n^* - \psi_n^* \nabla \psi_m). \end{aligned}</math>
+</div>
+<div data-bbox="148 868 387 885" data-label="Footnote">
+<p>† If <math>\psi</math> is written as <math>|\psi|e^{i\alpha}</math>, then</p>
+</div>
+<div data-bbox="426 887 860 903" data-label="Equation-Block">
+<math display="block">\mathbf{j} = (\hbar/m) |\psi|^2 \nabla \alpha. \quad (19.4a)</math>
+</div>

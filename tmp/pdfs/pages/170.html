@@ -1,0 +1,57 @@
+<div data-bbox="134 63 174 82" data-label="Page-Header">§42</div>
+<div data-bbox="243 63 741 82" data-label="Page-Header">Transitions under the action of a periodic perturbation</div>
+<div data-bbox="824 63 864 80" data-label="Page-Header">153</div>
+<div data-bbox="135 87 260 105" data-label="Text">
+<p>unit time is†</p>
+</div>
+<div data-bbox="300 112 862 132" data-label="Equation-Block">
+<math display="block">dw_{fi} = (2\pi/\hbar)|F_{fi}|^2\delta(E_f - E_i^{(0)} - \hbar\omega) d\nu_f. \quad (42.5)</math>
+</div>
+<div data-bbox="134 143 863 231" data-label="Text">
+<p>As we should expect, it is zero except for transitions to states with energy <math>E_f = E_i^{(0)} + \hbar\omega</math>. If the energy levels of the continuous spectrum are not degenerate, so that <math>\nu_f</math> can be taken as the value of the energy alone, then the whole "interval" of states <math>d\nu_f</math> reduces to a single state with energy <math>E = E_i^{(0)} + \hbar\omega</math>, and the probability of a transition to this state is</p>
+</div>
+<div data-bbox="404 236 866 255" data-label="Equation-Block">
+<math display="block">w_{Ei} = (2\pi/\hbar)|F_{Ei}|^2. \quad (42.6)</math>
+</div>
+<div data-bbox="134 272 865 380" data-label="Text">
+<p>There is another method of deriving formula (42.5) that is methodologically instructive, in which the periodic perturbation is assumed not to be applied at a time <math>t = 0</math> but to increase slowly from <math>t = -\infty</math> by an exponential law <math>e^{\lambda t}</math> with a positive constant <math>\lambda</math> which is then made to tend to zero (adiabatic switch-on). The initial condition <math>a_{fi} = 0</math> is accordingly applied at <math>t = -\infty</math>. The matrix element of the perturbation now has the form</p>
+</div>
+<div data-bbox="372 392 620 411" data-label="Equation-Block">
+<math display="block">V_{fi}(f) = F_{fi}e^{i(\omega_{fi} - \omega)t + \lambda t},</math>
+</div>
+<div data-bbox="134 411 324 430" data-label="Text">
+<p>and (42.2) becomes</p>
+</div>
+<div data-bbox="359 432 864 541" data-label="Equation-Block">
+<math display="block">\begin{aligned} a_{fi} &amp;= -\frac{i}{\hbar} \int_{-\infty}^t V_{fi}(t) dt \\ &amp;= -F_{fi} \frac{e^{i(\omega_{fi} - \omega)t + \lambda t}}{\hbar(\omega_{fi} - \omega - i\lambda)}. \end{aligned} \quad (42.7)</math>
+</div>
+<div data-bbox="134 542 202 559" data-label="Text">
+<p>Hence</p>
+</div>
+<div data-bbox="347 559 658 598" data-label="Equation-Block">
+<math display="block">|a_{fi}|^2 = \frac{1}{\hbar^2} |F_{fi}|^2 \frac{e^{2\lambda t}}{(\omega_{fi} - \omega)^2 + \lambda^2}.</math>
+</div>
+<div data-bbox="134 614 773 634" data-label="Text">
+<p>The transition probability per unit time is given by the derivative</p>
+</div>
+<div data-bbox="397 648 600 667" data-label="Equation-Block">
+<math display="block">d|a_{fi}|^2/dt = 2\lambda|a_{fi}|^2.</math>
+</div>
+<div data-bbox="136 667 318 684" data-label="Text">
+<p>There is a formula</p>
+</div>
+<div data-bbox="392 685 866 724" data-label="Equation-Block">
+<math display="block">\lim_{\lambda \rightarrow 0} \frac{\lambda}{\pi(\alpha^2 + \lambda^2)} = \delta(\alpha), \quad (42.8)</math>
+</div>
+<div data-bbox="135 743 841 762" data-label="Text">
+<p>valid in the same sense as (42.4); with this we find, taking the limit <math>\lambda \rightarrow 0</math>,</p>
+</div>
+<div data-bbox="353 776 643 812" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} |a_{fi}|^2 \rightarrow \frac{2\pi}{\hbar^2} |F_{fi}|^2 \delta(\omega_{fi} - \omega),</math>
+</div>
+<div data-bbox="136 832 383 850" data-label="Text">
+<p>and thus return to (42.5).</p>
+</div>
+<div data-bbox="136 861 867 904" data-label="Footnote">
+<p>† It is easy to verify that, on taking account of the second term in (40.8), which we have omitted, additional expressions are obtained which, on being divided by <math>t</math>, tend to zero as <math>t \rightarrow +\infty</math>.</p>
+</div>

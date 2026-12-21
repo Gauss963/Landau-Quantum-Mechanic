@@ -1,0 +1,63 @@
+<div data-bbox="137 64 175 83" data-label="Page-Header">§38</div>
+<div data-bbox="343 63 656 82" data-label="Page-Header">Perturbations independent of time</div>
+<div data-bbox="823 63 864 80" data-label="Page-Header">137</div>
+<div data-bbox="137 88 866 144" data-label="Text">
+<p><b>PROBLEM 4.</b> A spherical potential well with infinitely high walls is subjected to a small deformation (without change of volume) which gives it the form of a slightly prolate or oblate spheroid with semi-axes <math>a = b</math> and <math>c</math>. Find the splitting of the energy levels of a particle in the deformed well (A. B. Migdal 1959).</p>
+</div>
+<div data-bbox="152 152 545 167" data-label="Text">
+<p><b>SOLUTION.</b> The equation of the well boundary is</p>
+</div>
+<div data-bbox="427 179 567 208" data-label="Equation-Block">
+<math display="block">\frac{x^2 + y^2}{a^2} + \frac{z^2}{c^2} = 1,</math>
+</div>
+<div data-bbox="137 217 869 273" data-label="Text">
+<p>and by the change of variables <math>x \rightarrow ax/R</math>, <math>y \rightarrow ay/R</math>, <math>z \rightarrow cx/R</math> it is converted into <math>x^2 + y^2 + z^2 = R^2</math>, the equation of a sphere with radius <math>R</math>. The same change of variables converts the Hamiltonian of the particle, <math>\hat{H} = \hat{p}^2/2M = -\hbar^2/\Delta/2M</math> (where <math>M</math> is the mass of the particle and the energy is measured from the bottom of the well) into <math>\hat{H} = \hat{H}_0 + \mathcal{V}</math>, where</p>
+</div>
+<div data-bbox="283 280 416 296" data-label="Equation-Block">
+<math display="block">\hat{H}_0 = -\hbar^2/\Delta/2M,</math>
+</div>
+<div data-bbox="283 308 716 339" data-label="Equation-Block">
+<math display="block">\mathcal{V} = -\frac{\hbar^2}{2M} \left[ \left( \frac{R^2}{a^2} - 1 \right) \left( \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} \right) + \left( \frac{R^2}{c^2} - 1 \right) \frac{\partial^2}{\partial x^2} \right].</math>
+</div>
+<div data-bbox="137 351 867 394" data-label="Text">
+<p>Thus the problem of motion in an ellipsoidal well reduces to that of motion in a spherical well. If the ellipsoid is almost a sphere of radius <math>R = (a^2 c)^{1/2}</math>, <math>\mathcal{V}</math> may be regarded as a small perturbation. If the ellipsoidality <math>\beta</math> (<math>|\beta| \ll 1</math>) is defined by</p>
+</div>
+<div data-bbox="375 401 619 417" data-label="Equation-Block">
+<math display="block">a \approx R(1 - \frac{1}{2}\beta), \quad c \approx R(1 + \frac{1}{2}\beta),</math>
+</div>
+<div data-bbox="135 431 464 446" data-label="Text">
+<p>the perturbation operator may be written</p>
+</div>
+<div data-bbox="413 459 590 476" data-label="Equation-Block">
+<math display="block">\mathcal{V} = (\beta/3M)(\hat{p}^2 - 3\hat{p}_z^2).</math>
+</div>
+<div data-bbox="135 495 866 524" data-label="Text">
+<p>In the first order of perturbation theory, the change in the energy levels of the particle from their values in the spherical well is</p>
+</div>
+<div data-bbox="411 536 590 570" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Delta E_{nlm} &amp;= E_{nlm} - E_{nl}^{(0)} \\ &amp;= \langle nlm | V | nlm \rangle, \end{aligned}</math>
+</div>
+<div data-bbox="137 586 869 642" data-label="Text">
+<p>where <math>l</math> and <math>m</math> are the angular momentum of the particle and its component along the axis of the spheroid; <math>n</math> numbers the levels in the spherical well for a given <math>l</math>, which are independent of <math>m</math>. Since <math>\hat{p}^2 - 3\hat{p}_z^2</math> is the <math>xz</math>-component of an irreducible tensor, <math>\delta_{lk} \hat{p}^2 - 3\hat{p}_l \hat{p}_k</math>, with zero trace, we find from (107.2) and (107.6) that the matrix element <math>\langle nlm | V | nlm \rangle</math> is proportional to</p>
+</div>
+<div data-bbox="420 656 577 686" data-label="Equation-Block">
+<math display="block">(-1)^m \begin{pmatrix} l &amp; 2 &amp; l \\ -m &amp; 0 &amp; m \end{pmatrix},</math>
+</div>
+<div data-bbox="139 694 250 709" data-label="Text">
+<p>and therefore</p>
+</div>
+<div data-bbox="345 714 665 744" data-label="Equation-Block">
+<math display="block">\langle nlm | V | nlm \rangle = \left( 1 - \frac{3m^2}{l(l+1)} \right) \langle nl0 | V | nl0 \rangle.</math>
+</div>
+<div data-bbox="137 763 443 779" data-label="Text">
+<p>A table of 3j-symbols is given in §106.</p>
+</div>
+<div data-bbox="155 777 204 791" data-label="Text">
+<p>Next,</p>
+</div>
+<div data-bbox="318 800 687 873" data-label="Equation-Block">
+<math display="block">\begin{aligned} \langle nl0 | V | nl0 \rangle &amp;= \frac{1}{2} \beta E_{nl}^{(0)} + \beta \frac{\hbar^2}{M} \left| \frac{\partial^2}{\partial x^2} \right| nl0 \\ &amp;= \frac{1}{2} \beta E_{nl}^{(0)} - \beta \frac{\hbar^2}{M} \int \left| \frac{\partial \psi_{nl0}}{\partial x} \right|^2 r^2 dr do; \end{aligned}</math>
+</div>
+<div data-bbox="139 888 871 907" data-label="Text">
+<p>in the first term we have used Schrödinger's equation <math>\hat{H}_0 \psi_{nlm} = E_{nl}^{(0)} \psi_{nlm}</math> for a spherical well,</p>
+</div>

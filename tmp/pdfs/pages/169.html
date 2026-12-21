@@ -1,0 +1,54 @@
+<div data-bbox="134 63 172 80" data-label="Page-Header">152</div>
+<div data-bbox="395 63 589 81" data-label="Page-Header">Perturbation Theory</div>
+<div data-bbox="816 63 857 81" data-label="Page-Header">§42</div>
+<div data-bbox="132 87 860 141" data-label="Text">
+<p>us suppose that, at some initial instant <math>t = 0</math>, the system is in the <math>i</math>th stationary state of the discrete spectrum. We shall assume that the frequency <math>\omega</math> of the periodic perturbation is such that</p>
+</div>
+<div data-bbox="402 144 862 162" data-label="Equation-Block">
+<math display="block">\hbar\omega &gt; E_{\min} - E_i^{(0)}, \quad (42.1)</math>
+</div>
+<div data-bbox="132 172 860 192" data-label="Text">
+<p>where <math>E_{\min}</math> is the value of the energy where the continuous spectrum begins.</p>
+</div>
+<div data-bbox="132 190 860 297" data-label="Text">
+<p>It is evident from the results of §40 that the chief part will be played by states of the continuous spectrum with energies <math>E_f</math> very close to the <i>resonance</i> energy <math>E_i^{(0)} + \hbar\omega</math>, i.e. those for which the difference <math>\omega_{fi} - \omega</math> is small. For this reason it is sufficient to consider, in the matrix elements (40.8) of the perturbation, only the first term (with the frequency <math>\omega_{fi} - \omega</math> close to zero). Substituting this term in (40.5) and integrating, we obtain</p>
+</div>
+<div data-bbox="288 300 862 354" data-label="Equation-Block">
+<math display="block">a_{fi} = -\frac{i}{\hbar} \int_0^t V_{fi}(t) dt = -F_{fi} \frac{e^{i(\omega_{fi} - \omega)t} - 1}{\hbar(\omega_{fi} - \omega)}. \quad (42.2)</math>
+</div>
+<div data-bbox="132 369 860 405" data-label="Text">
+<p>The lower limit of integration is chosen so that <math>a_{fi} = 0</math> for <math>t = 0</math>, in accordance with the initial condition imposed.</p>
+</div>
+<div data-bbox="155 405 598 423" data-label="Text">
+<p>Hence we find for the squared modulus of <math>a_{fi}</math></p>
+</div>
+<div data-bbox="241 429 862 449" data-label="Equation-Block">
+<math display="block">|a_{fi}|^2 = |F_{fi}|^2 \cdot 4 \sin^2[\frac{1}{2}(\omega_{fi} - \omega)t]/\hbar^2(\omega_{fi} - \omega)^2. \quad (42.3)</math>
+</div>
+<div data-bbox="132 462 860 497" data-label="Text">
+<p>It is easy to see that, for large <math>t</math>, this function can be regarded as proportional to <math>t</math>. To show this, we notice that</p>
+</div>
+<div data-bbox="406 504 862 542" data-label="Equation-Block">
+<math display="block">\lim_{t \rightarrow \infty} \frac{\sin^2 \alpha t}{\pi t \alpha^2} = \delta(\alpha). \quad (42.4)</math>
+</div>
+<div data-bbox="134 556 862 610" data-label="Text">
+<p>For when <math>\alpha \neq 0</math> this limit is zero, while for <math>\alpha = 0</math> we have <math>(\sin^2 \alpha t)/t \alpha^2 = t</math>, so that the limit is infinite; finally, integrating over <math>\alpha</math> from <math>-\infty</math> to <math>+\infty</math>, we have (with the substitution <math>\alpha t = \xi</math>)</p>
+</div>
+<div data-bbox="345 620 656 667" data-label="Equation-Block">
+<math display="block">\frac{1}{\pi} \int_{-\infty}^{\infty} \frac{\sin^2 \alpha t}{t \alpha^2} d\alpha = \frac{1}{\pi} \int_{-\infty}^{\infty} \frac{\sin^2 \xi}{\xi^2} d\xi = 1.</math>
+</div>
+<div data-bbox="134 684 862 737" data-label="Text">
+<p>Thus the function on the left-hand side of equation (42.4) in fact satisfies all the conditions which define the delta function. Accordingly, we can write for large <math>t</math></p>
+</div>
+<div data-bbox="327 744 657 764" data-label="Equation-Block">
+<math display="block">|a_{fi}|^2 = (1/\hbar^2) |F_{fi}|^2 \pi t \delta(\frac{1}{2}\omega_{fi} - \frac{1}{2}\omega),</math>
+</div>
+<div data-bbox="136 782 860 802" data-label="Text">
+<p>or, substituting <math>\hbar\omega_{fi} = E_f - E_i^{(0)}</math> and using the fact that <math>\delta(\alpha x) = (1/\alpha)\delta(x)</math>,</p>
+</div>
+<div data-bbox="313 814 683 834" data-label="Equation-Block">
+<math display="block">|a_{fi}|^2 = (2\pi/\hbar) |F_{fi}|^2 \delta(E_f - E_i^{(0)} - \hbar\omega) t.</math>
+</div>
+<div data-bbox="136 848 862 903" data-label="Text">
+<p>The expression <math>|a_{fi}|^2 dv_f</math> is the probability of a transition from the original state to one in the interval <math>dv_f</math>. We see that, for large <math>t</math>, it is proportional to the time interval elapsed since <math>t = 0</math>. The probability <math>dw_{fi}</math> of the transition per</p>
+</div>

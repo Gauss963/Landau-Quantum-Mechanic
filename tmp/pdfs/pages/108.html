@@ -1,0 +1,57 @@
+<div data-bbox="129 61 167 80" data-label="Page-Header">§28</div>
+<div data-bbox="311 61 688 81" data-label="Page-Header">Eigenfunctions of the angular momentum</div>
+<div data-bbox="835 61 863 78" data-label="Page-Header">91</div>
+<div data-bbox="128 86 803 106" data-label="Text">
+<p>Here it is supposed that <math>m \geq 0</math>. For negative <math>m</math>, we use the definition</p>
+</div>
+<div data-bbox="391 113 859 133" data-label="Equation-Block">
+<math display="block">\Theta_{l,-|m|} = (-1)^m \Theta_{l|m|}. \quad (28.6)</math>
+</div>
+<div data-bbox="127 144 858 180" data-label="Text">
+<p>In other words, <math>\Theta_{lm}</math> for <math>m &lt; 0</math> is given by (28.5) with <math>|m|</math> instead of <math>m</math> and the factor <math>(-1)^m</math> omitted.</p>
+</div>
+<div data-bbox="127 179 858 233" data-label="Text">
+<p>Thus the angular momentum eigenfunctions are mathematically just spherical harmonic functions normalized in a particular way. For reference, the complete expression embodying the above definitions is</p>
+</div>
+<div data-bbox="138 243 857 280" data-label="Equation-Block">
+<math display="block">Y_{lm}(\theta, \phi) = (-1)^{(m+|m|)/2} i^l \left[ \frac{2l+1}{4\pi} \frac{(l-|m|)!}{(l+|m|)!} \right]^{1/2} P_l^{l+m}(\cos \theta) e^{im\phi}. \quad (28.7)</math>
+</div>
+<div data-bbox="126 286 257 305" data-label="Text">
+<p>In particular,</p>
+</div>
+<div data-bbox="353 310 857 349" data-label="Equation-Block">
+<math display="block">Y_{l0} = i^l \sqrt{\frac{2l+1}{4\pi}} P_l(\cos \theta). \quad (28.8)</math>
+</div>
+<div data-bbox="126 366 788 387" data-label="Text">
+<p>It is evident that the functions differing in the sign of <math>m</math> are related by</p>
+</div>
+<div data-bbox="375 384 858 403" data-label="Equation-Block">
+<math display="block">(-1)^{l-m} Y_{l,-m} = Y_{lm}^*. \quad (28.9)</math>
+</div>
+<div data-bbox="124 419 856 492" data-label="Text">
+<p>For <math>l = 0</math> (so that <math>m = 0</math> also) the spherical harmonic function reduces to a constant. In other words, the wave functions of the states of a particle with zero angular momentum depend only on <math>r</math>, i.e. they have complete spherical symmetry, in agreement with the general statement in §27.</p>
+</div>
+<div data-bbox="123 490 856 632" data-label="Text">
+<p>For a given <math>m</math>, the values of <math>l</math> starting from <math>|m|</math> denumerate the successive eigenvalues of the quantity <math>l^2</math> in order of increasing magnitude. Hence, from the general theory of the zeros of eigenfunctions (§21), we can deduce that the function <math>\Theta_{lm}</math> becomes zero for <math>l-|m|</math> different values of the angle <math>\theta</math>; in other words, it has as nodal lines <math>l-|m|</math> "lines of latitude" on the sphere. If the complete angular functions are taken with the real factors <math>\cos m\phi</math> or <math>\sin m\phi</math> instead of <math>e^{\pm i|m|\phi}</math>, they have as further nodal lines <math>|m|</math> "lines of longitude"; the total number of nodal lines is thus <math>l</math>.</p>
+</div>
+<div data-bbox="123 630 854 686" data-label="Text">
+<p>Finally, we shall show how the functions <math>\Theta_{lm}</math> may be calculated by the matrix method. This is done similarly to the calculation of the wave functions of an oscillator in §23. We start from the equation (27.8):</p>
+</div>
+<div data-bbox="440 692 534 711" data-label="Equation-Block">
+<math display="block">l_+ Y_{ll} = 0.</math>
+</div>
+<div data-bbox="124 722 853 759" data-label="Text">
+<p>Using the expression (26.15) for the operator <math>l_+</math> and substituting <math>Y_{ll} = (2\pi)^{-l} e^{il\phi} \Theta_{ll}(\theta)</math>, we obtain for <math>\Theta_{ll}</math> the equation</p>
+</div>
+<div data-bbox="379 769 593 787" data-label="Equation-Block">
+<math display="block">d\Theta_{ll}/d\theta - l \cot \theta \Theta_{ll} = 0,</math>
+</div>
+<div data-bbox="123 797 856 833" data-label="Text">
+<p>whence <math>\Theta_{ll} = \text{constant} \times \sin^l \theta</math>. Determining the constant from the normalization condition, we find</p>
+</div>
+<div data-bbox="315 838 853 858" data-label="Equation-Block">
+<math display="block">\Theta_{ll} = (-i)^l \sqrt{[\frac{1}{2}(2l+1)!]2^{-l}(1/l!)} \sin^l \theta. \quad (28.10)</math>
+</div>
+<div data-bbox="121 875 854 904" data-label="Footnote">
+<p>† Each such function corresponds to a state in which <math>l_z</math> does not have a definite value, but can have the values <math>\pm m</math> with equal probability.</p>
+</div>

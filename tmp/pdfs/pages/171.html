@@ -1,0 +1,39 @@
+<div data-bbox="134 64 172 81" data-label="Page-Header">154</div>
+<div data-bbox="397 64 591 82" data-label="Page-Header">Perturbation Theory</div>
+<div data-bbox="817 64 857 82" data-label="Page-Header">§43</div>
+<div data-bbox="134 88 603 106" data-label="Section-Header">
+<h3>§43. Transitions in the continuous spectrum</h3>
+</div>
+<div data-bbox="132 109 860 303" data-label="Text">
+<p>One of the most important applications of perturbation theory is to calculate the probability of a transition in the continuous spectrum under the action of a constant (time-independent) perturbation. We have already mentioned that the states of the continuous spectrum are almost always degenerate. Having chosen in some manner the set of unperturbed wave functions corresponding to some given energy level, we can put the problem as follows. It is known that, at the initial instant, the system is in one of these states; it is required to determine the probability of the transition to another state with the same energy. For transitions from the initial state <math>i</math> to states between <math>\nu_f</math> and <math>\nu_f + d\nu_f</math> we have at once from (42.5) (putting <math>\omega = 0</math> and changing the notation)</p>
+</div>
+<div data-bbox="298 302 860 321" data-label="Equation-Block">
+<math display="block">dw_{fi} = (2\pi/\hbar) |V_{fi}|^2 \delta(E_f - E_i) d\nu_f. \quad (43.1)</math>
+</div>
+<div data-bbox="134 337 863 478" data-label="Text">
+<p>This expression is, as we should expect, zero except for <math>E_f = E_i</math>: under the action of a constant perturbation, transitions occur only between states with the same energy. It must be noticed that, for transitions from states of the continuous spectrum, the quantity <math>dw_{fi}</math> cannot be regarded directly as the transition probability; it is not even of the right dimensions (1/time). Formula (43.1) represents the number of transitions per unit time, and its dimensions depend on the chosen method of normalization of the wave functions of the continuous spectrum.†</p>
+</div>
+<div data-bbox="134 478 863 567" data-label="Text">
+<p>Let us calculate the perturbed wave function, which before the action of the perturbation is the same as the original unperturbed function <math>\psi_i^{(0)}</math>. Using the method given at the end of §42, we can regard the perturbation as being adiabatically applied according to <math>e^{it}</math> with <math>\lambda \rightarrow 0</math>. From (42.7), putting <math>\omega = 0</math> and changing the notation, we have</p>
+</div>
+<div data-bbox="305 586 864 624" data-label="Equation-Block">
+<math display="block">a_{fi}^{(1)} = V_{fi} \frac{\exp \{(i/\hbar)(E_f - E_i)t + \lambda t\}}{E_i - E_f + i\lambda}. \quad (43.2)</math>
+</div>
+<div data-bbox="159 640 466 658" data-label="Text">
+<p>The perturbed wave function is</p>
+</div>
+<div data-bbox="347 671 642 697" data-label="Equation-Block">
+<math display="block">\Psi_i = \Psi_i^{(0)} + \int a_{fi}^{(1)} \Psi_f^{(0)} d\nu_f,</math>
+</div>
+<div data-bbox="139 712 861 748" data-label="Text">
+<p>where the integration is extended over the whole of the continuous spectrum.† Substitution of (43.2) gives</p>
+</div>
+<div data-bbox="244 762 862 801" data-label="Equation-Block">
+<math display="block">\Psi_i = \left[ \psi_i^{(0)} + \int V_{fi} \psi_f^{(0)} \frac{d\nu_f}{E_i - E_f + i0} \right] \exp \left( -\frac{i}{\hbar} E_i t \right). \quad (43.3)</math>
+</div>
+<div data-bbox="138 819 863 874" data-label="Footnote">
+<p>† The phenomena comprised within the theory here discussed include, for example, various types of collision; the system in its initial and final states is a set of free particles and the perturbation is the interaction between them. With appropriate normalization of the wave functions, (43.1) may then be the collision cross-section (see §126).</p>
+</div>
+<div data-bbox="138 872 861 900" data-label="Footnote">
+<p>† If there is also a discrete spectrum, then we must add to the integral in this formula (and subsequent ones) the appropriate sum over the states of the discrete spectrum.</p>
+</div>

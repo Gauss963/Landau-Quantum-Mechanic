@@ -1,0 +1,67 @@
+<div data-bbox="135 63 163 79" data-label="Page-Header">74</div>
+<div data-bbox="386 63 603 81" data-label="Page-Header">Schrödinger's Equation</div>
+<div data-bbox="818 63 860 81" data-label="Page-Header">§24</div>
+<div data-bbox="137 87 467 102" data-label="Text">
+<p>We put <math>\xi = \tanh \alpha x</math> and use the notation</p>
+</div>
+<div data-bbox="344 112 648 162" data-label="Equation-Block">
+<math display="block">\epsilon = \sqrt{(-2mE)/\hbar x}, \quad 2mU_0/\alpha^2 \hbar^2 = s(s+1),</math>
+<math display="block">s = \frac{1}{2} \left( -1 + \sqrt{\left[ 1 + \frac{8mU_0}{\alpha^2 \hbar^2} \right]} \right),</math>
+</div>
+<div data-bbox="137 174 215 188" data-label="Text">
+<p>obtaining</p>
+</div>
+<div data-bbox="357 202 651 232" data-label="Equation-Block">
+<math display="block">\frac{d}{d\xi} \left[ (1 - \xi^2) \frac{d\psi}{d\xi} \right] + \left[ s(s+1) - \frac{\epsilon^2}{1 - \xi^2} \right] \psi = 0.</math>
+</div>
+<div data-bbox="137 245 863 287" data-label="Text">
+<p>This is the equation of the associated Legendre polynomials; it can be brought to hypergeometric form by making the substitution <math>\psi = (1 - \xi^2)^{\epsilon/2} w(\xi)</math> and temporarily changing the variable to <math>u = \frac{1}{2}(1 - \xi)</math>:</p>
+</div>
+<div data-bbox="311 296 674 310" data-label="Equation-Block">
+<math display="block">u(1 - u)w'' + (\epsilon + 1)(1 - 2u)w' - (\epsilon - s)(\epsilon + s + 1)w = 0.</math>
+</div>
+<div data-bbox="137 321 518 336" data-label="Text">
+<p>The solution finite for <math>\xi = 1</math> (i.e. for <math>x = \infty</math>) is</p>
+</div>
+<div data-bbox="343 346 648 361" data-label="Equation-Block">
+<math display="block">\psi = (1 - \xi^2)^{\epsilon/2} F[\epsilon - s, \epsilon + s + 1, \epsilon + 1, \frac{1}{2}(1 - \xi)].</math>
+</div>
+<div data-bbox="137 371 864 400" data-label="Text">
+<p>If <math>\psi</math> remains finite for <math>\xi = -1</math> (i.e. for <math>x = -\infty</math>), we must have <math>\epsilon - s = -n</math>, where <math>n = 0, 1, 2, \dots</math>; then <math>F</math> is a polynomial of degree <math>n</math>, which is finite for <math>\xi = -1</math>.</p>
+</div>
+<div data-bbox="154 399 590 414" data-label="Text">
+<p>Thus the energy levels are determined by <math>s - \epsilon = n</math>, or</p>
+</div>
+<div data-bbox="339 424 647 455" data-label="Equation-Block">
+<math display="block">E = -\frac{\hbar^2 x^2}{8m} \left[ -(1 + 2n) + \sqrt{\left( 1 + \frac{8mU_0}{\alpha^2 \hbar^2} \right)} \right]^2.</math>
+</div>
+<div data-bbox="137 470 773 485" data-label="Text">
+<p>There is a finite number of levels, determined by the condition <math>\epsilon &gt; 0</math>, i.e. <math>n &lt; s</math>.</p>
+</div>
+<div data-bbox="137 538 534 556" data-label="Section-Header">
+<h4>§24. Motion in a homogeneous field</h4>
+</div>
+<div data-bbox="137 560 864 630" data-label="Text">
+<p>Let us consider the motion of a particle in a homogeneous external field. We take the direction of the field as the axis of <math>x</math>; let <math>F</math> be the force acting on the particle in this field. In an electric field of intensity <math>E</math>, this force is <math>F = eE</math>, where <math>e</math> is the charge on the particle.</p>
+</div>
+<div data-bbox="137 630 864 684" data-label="Text">
+<p>The potential energy of the particle in the homogeneous field is of the form <math>U = -Fx + \text{constant}</math>; choosing the constant so that <math>U = 0</math> for <math>x = 0</math>, we have <math>U = -Fx</math>. Schrödinger's equation for this problem is</p>
+</div>
+<div data-bbox="359 692 866 710" data-label="Equation-Block">
+<math display="block">d^2\psi/dx^2 + (2m/\hbar^2)(E + Fx)\psi = 0. \quad (24.1)</math>
+</div>
+<div data-bbox="137 718 866 805" data-label="Text">
+<p>Since <math>U</math> tends to <math>+\infty</math> as <math>x \rightarrow -\infty</math>, and vice versa, it is clear that the energy levels form a continuous spectrum occupying the whole range of energy values <math>E</math> from <math>-\infty</math> to <math>+\infty</math>. None of these eigenvalues is degenerate, and they correspond to motion which is finite towards <math>x = -\infty</math> and infinite towards <math>x = +\infty</math>.</p>
+</div>
+<div data-bbox="162 806 817 823" data-label="Text">
+<p>Instead of the coordinate <math>x</math>, we introduce the dimensionless variable</p>
+</div>
+<div data-bbox="395 831 866 850" data-label="Equation-Block">
+<math display="block">\xi = (x + E/F)(2mF/\hbar^2)^{1/2}. \quad (24.2)</math>
+</div>
+<div data-bbox="139 857 484 876" data-label="Text">
+<p>Equation (24.1) then takes the form</p>
+</div>
+<div data-bbox="458 885 868 903" data-label="Equation-Block">
+<math display="block">\psi'' + \xi\psi = 0. \quad (24.3)</math>
+</div>

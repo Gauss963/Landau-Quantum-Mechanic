@@ -1,0 +1,42 @@
+<div data-bbox="134 63 172 80" data-label="Page-Header">144</div>
+<div data-bbox="398 63 593 81" data-label="Page-Header">Perturbation Theory</div>
+<div data-bbox="818 63 860 81" data-label="Page-Header">§40</div>
+<div data-bbox="134 86 860 122" data-label="Text">
+<p>Substituting in (40.5) and integrating, we obtain the following expression for the expansion coefficients of the wave functions:</p>
+</div>
+<div data-bbox="312 132 860 175" data-label="Equation-Block">
+<math display="block">a_{kn}^{(1)} = -\frac{F_{kn}e^{i(\omega_{kn}-\omega)t}}{\hbar(\omega_{kn}-\omega)} - \frac{F_{nk}*e^{i(\omega_{kn}+\omega)t}}{\hbar(\omega_{kn}+\omega)}. \quad (40.9)</math>
+</div>
+<div data-bbox="134 187 860 223" data-label="Text">
+<p>These expressions are applicable if none of the denominators vanishes, † i.e. if for all <math>k</math> (and the given <math>n</math>)</p>
+</div>
+<div data-bbox="403 230 860 250" data-label="Equation-Block">
+<math display="block">E_k^{(0)} - E_n^{(0)} \neq \pm \hbar\omega. \quad (40.10)</math>
+</div>
+<div data-bbox="134 260 860 313" data-label="Text">
+<p>In a number of applications it is useful to have expressions for the matrix elements of an arbitrary quantity <math>f</math>, defined with respect to the perturbed wave functions. In the first approximation we have</p>
+</div>
+<div data-bbox="370 324 615 344" data-label="Equation-Block">
+<math display="block">f_{nm}(t) = f_{nm}^{(0)}(t) + f_{nm}^{(1)}(t),</math>
+</div>
+<div data-bbox="134 352 196 368" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="298 385 696 448" data-label="Equation-Block">
+<math display="block">\begin{aligned} f_{nm}^{(0)}(t) &amp;= \int \Psi_n^{(0)*} f \Psi_m^{(0)} dq = f_{nm}^{(0)} e^{i\omega_{nm}t}, \\ f_{nm}^{(1)}(t) &amp;= \int [\Psi_n^{(0)*} f \Psi_m^{(1)} + \Psi_n^{(1)*} f \Psi_m^{(0)}] dq. \end{aligned}</math>
+</div>
+<div data-bbox="132 462 860 500" data-label="Text">
+<p>Substituting here <math>\Psi_n^{(1)} = \sum a_{kn}^{(1)} \Psi_k^{(0)}</math>, with <math>a_{kn}^{(1)}</math> determined by formula (40.9), it is easy to obtain the required expression</p>
+</div>
+<div data-bbox="218 512 860 611" data-label="Equation-Block">
+<math display="block">\begin{aligned} f_{nm}^{(1)}(t) &amp;= -e^{i\omega_{nm}t} \sum_k \left[ \left[ \frac{f_{nk}^{(0)} F_{km}}{\hbar(\omega_{km}-\omega)} + \frac{f_{km}^{(0)} F_{nk}}{\hbar(\omega_{kn}+\omega)} \right] e^{-i\omega_k t} + \right. \\ &amp;\quad \left. + \left[ \frac{f_{nk}^{(0)} F_{mk}*}{\hbar(\omega_{km}+\omega)} + \frac{f_{km}^{(0)} F_{nk}*}{\hbar(\omega_{kn}-\omega)} \right] e^{i\omega_k t} \right]. \end{aligned} \quad (40.11)</math>
+</div>
+<div data-bbox="134 641 862 694" data-label="Text">
+<p>This formula is applicable if none of its terms becomes large, i.e. if none of the frequencies <math>\omega_{kn}</math>, <math>\omega_{km}</math> is too close to <math>\omega</math>. For <math>\omega = 0</math> we return to formula (38.12).</p>
+</div>
+<div data-bbox="134 693 862 852" data-label="Text">
+<p>In all the formulae given here, it is understood that there is only a discrete spectrum of unperturbed energy levels. However, these formulae can be immediately generalized to the case where there is also a continuous spectrum (as before, we are concerned with the perturbation of states of the discrete spectrum); this is done by simply adding to the sums over the levels of the discrete spectrum the corresponding integrals over the continuous spectrum. Here it is necessary for the denominators <math>\omega_{kn} \pm \omega</math> in formulae (40.9), (40.11) to be non-zero when the energy <math>E_k^{(0)}</math> takes all values, not only of the discrete but also of the continuous spectrum. If, as usually happens, the continuous</p>
+</div>
+<div data-bbox="134 872 864 900" data-label="Footnote">
+<p>† More precisely, if none is so small that the quantities <math>a_{kn}^{(1)}</math> are no longer small compared with unity.</p>
+</div>

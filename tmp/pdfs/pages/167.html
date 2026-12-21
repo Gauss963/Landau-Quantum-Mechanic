@@ -1,0 +1,69 @@
+<div data-bbox="133 63 170 79" data-label="Page-Header">150</div>
+<div data-bbox="396 62 590 80" data-label="Page-Header">Perturbation Theory</div>
+<div data-bbox="816 62 856 79" data-label="Page-Header">§41</div>
+<div data-bbox="136 85 862 113" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the total probability of excitation and ionization of an atom of hydrogen which receives a sudden "jolt" (see Problem 2).</p>
+</div>
+<div data-bbox="153 119 729 133" data-label="Text">
+<p><b>SOLUTION.</b> The required probability can be calculated as the difference</p>
+</div>
+<div data-bbox="389 143 607 164" data-label="Equation-Block">
+<math display="block">1 - w_{00} = 1 - \left| \int \psi_0 e^{-i k \cdot r} dV \right|^2,</math>
+</div>
+<div data-bbox="134 177 859 219" data-label="Text">
+<p>where <math>w_{00}</math> is the probability that the atom will remain in the ground state (<math>\psi_0 = (\pi a^2)^{-1/2} e^{-r/a}</math> being the wave function of the ground state of the hydrogen atom, with <math>a</math> the Bohr radius). Calculation of the integral gives</p>
+</div>
+<div data-bbox="403 231 590 245" data-label="Equation-Block">
+<math display="block">1 - w_{00} = 1 - 1/(1 + \frac{1}{2} q^2 a^2)^4.</math>
+</div>
+<div data-bbox="134 258 863 286" data-label="Text">
+<p>In the limiting case <math>qa \ll 1</math> this probability tends to zero as <math>q^2 a^2</math>, while for <math>qa \gg 1</math> it tends to unity as <math>1 - (2/qa)^4</math>.</p>
+</div>
+<div data-bbox="134 289 863 343" data-label="Text">
+<p><b>PROBLEM 4.</b> Determine the probability that an electron will leave the K-shell of an atom with large atomic number <math>Z</math> when the nucleus undergoes <math>\beta</math>-decay. The velocity of the <math>\beta</math>-particle is assumed large in comparison with that of the K-electron (A. B. Migdal and E. L. Feinberg 1941).</p>
+</div>
+<div data-bbox="134 346 863 454" data-label="Text">
+<p><b>SOLUTION.</b> In the conditions stated the time taken by the <math>\beta</math>-particle to pass through the K-shell is small compared with the period of revolution of the electron, so that the change in the nuclear charge can be regarded as instantaneous. The perturbation is here represented by the change <math>V = 1/r</math> in the field of the nucleus when the change in its charge is small (1 compared with <math>Z</math>). According to (41.5) the transition probability for one of the two K-shell electrons with energy <math>E_0 = -\frac{1}{2}Z^2</math> (here and below we use the fact that the state of the K-electrons is hydrogen-like; see §74) to a state of the continuous spectrum with energy <math>E = \frac{1}{2}k^2</math> in the range <math>dE = k dk</math> is</p>
+</div>
+<div data-bbox="425 463 570 494" data-label="Equation-Block">
+<math display="block">dw = 2 \frac{4|V_{0k}|^2}{(k^2 + Z^2)^2} dk.</math>
+</div>
+<div data-bbox="134 504 863 585" data-label="Text">
+<p>In the range which determines the matrix element <math>V_{0k}</math>, the important part is that of short distances (<math>\sim 1/Z</math>) from the nucleus, in which the hydrogen-like expression can again be used for the wave function of a state of the continuous spectrum. The final state of the electron must have angular momentum <math>l = 0</math> (the same as that of the initial state). By means of the functions <math>R_{l0}</math> and <math>R_{k0}</math> (normalized on the <math>k/2\pi</math> scale), derived in §36 and formula (f.3) in the Mathematical Appendices we find <math>\dagger</math></p>
+</div>
+<div data-bbox="317 598 672 632" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} 1 \\ r \end{pmatrix}_{0k} = \frac{4\sqrt{(2\pi k)}}{\sqrt{(1 - e^{-2\pi Z/k})}} \frac{(1 + ik/Z)^{1/2} (1 - ik/Z)^{-1/2} k}{1 + k^2/Z^2}</math>
+</div>
+<div data-bbox="136 650 221 664" data-label="Text">
+<p>and, since</p>
+</div>
+<div data-bbox="385 649 623 665" data-label="Equation-Block">
+<math display="block">|(1 + i\alpha)^{1/\alpha}|^2 = \exp[-(2/\alpha) \tan^{-1} \alpha],</math>
+</div>
+<div data-bbox="136 686 274 701" data-label="Text">
+<p>we obtain finally</p>
+</div>
+<div data-bbox="395 677 610 708" data-label="Equation-Block">
+<math display="block">dw = \frac{2^7}{Z^4 (1 + k^2/Z^2)^4} f(k/Z) k dk,</math>
+</div>
+<div data-bbox="136 741 178 755" data-label="Text">
+<p>with</p>
+</div>
+<div data-bbox="369 728 626 756" data-label="Equation-Block">
+<math display="block">f(\alpha) = \frac{1}{1 - e^{-2\pi/\alpha}} \exp[-(4/\alpha) \tan^{-1} \alpha].</math>
+</div>
+<div data-bbox="134 775 764 791" data-label="Text">
+<p>The limiting values of the function <math>f(\alpha)</math> are <math>e^{-4}</math> for <math>\alpha \ll 1</math> and <math>\alpha/2\pi</math> for <math>\alpha \gg 1</math>.</p>
+</div>
+<div data-bbox="134 788 866 815" data-label="Text">
+<p>The total probability of ionization of the K-shell is obtained by integration of <math>dw</math> over all energies of the emergent electron. A numerical evaluation gives <math>w = 0.65Z^{-2}</math>.</p>
+</div>
+<div data-bbox="136 818 866 847" data-label="Text">
+<p><b>PROBLEM 5.</b> Determine the probability of emergence of an electron from the K-shell of an atom with large <math>Z</math> in <math>\alpha</math>-decay of the nucleus. The velocity of the <math>\alpha</math>-particle is small</p>
+</div>
+<div data-bbox="155 863 520 877" data-label="Footnote">
+<p><math>\dagger</math> In Problems 4 and 5, atomic units are used.</p>
+</div>
+<div data-bbox="136 876 863 903" data-label="Footnote">
+<p><math>\dagger</math> In the calculation it is convenient to use Coulomb units and then return to atomic units in the final result.</p>
+</div>

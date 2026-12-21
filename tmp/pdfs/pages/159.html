@@ -1,0 +1,51 @@
+<div data-bbox="134 63 171 79" data-label="Page-Header">142</div>
+<div data-bbox="397 63 591 81" data-label="Page-Header">Perturbation Theory</div>
+<div data-bbox="818 63 859 81" data-label="Page-Header">§40</div>
+<div data-bbox="134 87 866 143" data-label="Text">
+<p>(at time <math>t = 0</math>, <math>\Psi_1 = \psi_1</math>). Finally, again expressing <math>\psi</math>, <math>\psi'</math> in terms of <math>\psi_1</math>, <math>\psi_2</math>, we obtain <math>\Psi_1</math> as a linear combination of <math>\psi_1</math> and <math>\psi_2</math>, with coefficients depending on time. The squared modulus of the coefficient of <math>\psi_2</math> determines the required transition probability <math>w_{11}</math>. Calculation with (1) and (2) from Problem 1 gives</p>
+</div>
+<div data-bbox="384 151 601 180" data-label="Equation-Block">
+<math display="block">w_{21} = \frac{2|V_{12}|^2}{(\hbar\omega^{(1)})^2} \{1 - \cos \omega^{(1)}t\}</math>
+</div>
+<div data-bbox="136 191 736 207" data-label="Text">
+<p>We see that the probability varies periodically with time, with frequency <math>\omega^{(1)}</math>.</p>
+</div>
+<div data-bbox="136 205 866 248" data-label="Text">
+<p>For times <math>t</math> which are small compared with the period in question, the expression in the braces, and therefore <math>w_{11}</math>, is proportional to <math>t^2</math>: <math>w_{11} = |V_{11}|^2 t^2 / \hbar^2</math>. This formula can be very simply obtained by the method given in the next section (using equation (40.4)).</p>
+</div>
+<div data-bbox="139 292 551 311" data-label="Section-Header">
+<h3>§40. Perturbations depending on time</h3>
+</div>
+<div data-bbox="136 314 866 421" data-label="Text">
+<p>Let us now go on to study perturbations depending explicitly on time. We cannot speak in this case of corrections to the eigenvalues, since, when the Hamiltonian is time-dependent (as will be the perturbed operator <math>\hat{H} = \hat{H}_0 + \hat{V}(t)</math>), the energy is not conserved, so that there are no stationary states. The problem here consists in approximately calculating the wave functions from those of the stationary states of the unperturbed system.</p>
+</div>
+<div data-bbox="136 420 867 528" data-label="Text">
+<p>To do this, we shall apply a method analogous to the well-known method of varying the constants to solve linear differential equations (P. A. M. Dirac 1926). Let <math>\Psi_k^{(0)}</math> be the wave functions (including the time factor) of the stationary states of the unperturbed system. Then an arbitrary solution of the unperturbed wave equation can be written in the form of a sum <math>\Psi = \sum a_k \Psi_k^{(0)}</math>. We shall now seek the solution of the perturbed equation</p>
+</div>
+<div data-bbox="398 547 866 566" data-label="Equation-Block">
+<math display="block">i\hbar \partial \Psi / \partial t = (\hat{H}_0 + \hat{V})\Psi \quad (40.1)</math>
+</div>
+<div data-bbox="136 575 341 592" data-label="Text">
+<p>in the form of a sum</p>
+</div>
+<div data-bbox="418 601 866 624" data-label="Equation-Block">
+<math display="block">\Psi = \sum_k a_k(t) \Psi_k^{(0)}, \quad (40.2)</math>
+</div>
+<div data-bbox="136 641 867 679" data-label="Text">
+<p>where the expansion coefficients are functions of time. Substituting (40.2) in (40.1), and recalling that the functions <math>\Psi_k^{(0)}</math> satisfy the equation</p>
+</div>
+<div data-bbox="396 700 597 720" data-label="Equation-Block">
+<math display="block">i\hbar \partial \Psi_k^{(0)} / \partial t = \hat{H}_0 \Psi_k^{(0)},</math>
+</div>
+<div data-bbox="136 728 234 744" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="356 749 640 790" data-label="Equation-Block">
+<math display="block">i\hbar \sum_k \Psi_k^{(0)} \frac{da_k}{dt} = \sum_k a_k \hat{V} \Psi_k^{(0)}.</math>
+</div>
+<div data-bbox="136 809 864 844" data-label="Text">
+<p>Multiplying both sides of this equation on the left by <math>\Psi_m^{(0)*}</math> and integrating, we have</p>
+</div>
+<div data-bbox="396 858 866 899" data-label="Equation-Block">
+<math display="block">i\hbar \frac{da_m}{dt} = \sum_k V_{mk}(t) a_k, \quad (40.3)</math>
+</div>

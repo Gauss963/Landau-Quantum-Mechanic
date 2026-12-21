@@ -1,0 +1,66 @@
+<div data-bbox="135 63 173 82" data-label="Page-Header">§33</div>
+<div data-bbox="421 63 574 83" data-label="Page-Header">Spherical waves</div>
+<div data-bbox="822 63 862 80" data-label="Page-Header">107</div>
+<div data-bbox="135 86 717 106" data-label="Text">
+<p>If we differentiate this equation with respect to <math>r</math>, we obtain</p>
+</div>
+<div data-bbox="302 113 696 152" data-label="Equation-Block">
+<math display="block">\chi_{kl}''' + \frac{2(l+1)}{r} \chi_{kl}'' + \left[ k^2 - \frac{2(l+1)}{r^2} \right] \chi_{kl}' = 0.</math>
+</div>
+<div data-bbox="135 170 570 191" data-label="Text">
+<p>By the substitution <math>\chi_{kl}' = r \chi_{k,l+1}</math> it becomes</p>
+</div>
+<div data-bbox="332 200 658 238" data-label="Equation-Block">
+<math display="block">\chi_{k,l+1}'' + \frac{2(l+2)}{r} \chi_{k,l+1}' + k^2 \chi_{k,l+1} = 0,</math>
+</div>
+<div data-bbox="132 258 862 295" data-label="Text">
+<p>which is in fact the equation satisfied by <math>\chi_{k,l+1}</math>. Thus the successive functions <math>\chi_{kl}</math> are related by</p>
+</div>
+<div data-bbox="431 299 864 317" data-label="Equation-Block">
+<math display="block">\chi_{k,l+1} = \chi_{kl}'/r, \quad (33.8)</math>
+</div>
+<div data-bbox="134 321 234 338" data-label="Text">
+<p>and hence</p>
+</div>
+<div data-bbox="404 343 571 383" data-label="Equation-Block">
+<math display="block">\chi_{kl} = \left( \frac{1}{r} \frac{d}{dr} \right)^l \chi_{k0},</math>
+</div>
+<div data-bbox="133 400 864 437" data-label="Text">
+<p>where <math>\chi_{k0} = R_{k0}</math> is determined by formula (33.6) (this expression can, of course, be multiplied by an arbitrary constant).</p>
+</div>
+<div data-bbox="134 436 863 472" data-label="Text">
+<p>Thus we finally have the following expression for the radial functions in the free motion of a particle:</p>
+</div>
+<div data-bbox="349 481 866 520" data-label="Equation-Block">
+<math display="block">R_{kl} = (-1)^l \frac{2r^l}{k^l} \left( \frac{1}{r} \frac{d}{dr} \right)^l \frac{\sin kr}{r} \quad (33.9)</math>
+</div>
+<div data-bbox="131 540 863 596" data-label="Text">
+<p>(the factor <math>k^{-l}</math> is introduced for normalization purposes—see below— and the factor <math>(-1)^l</math> for convenience). The functions (33.9) can be expressed in terms of Bessel functions of half-integral order, in the form</p>
+</div>
+<div data-bbox="311 611 863 632" data-label="Equation-Block">
+<math display="block">R_{kl} = \sqrt{(2\pi k/r) J_{l+1/2}(kr)} = 2kj_l(kr); \quad (33.10)</math>
+</div>
+<div data-bbox="132 630 262 647" data-label="Text">
+<p>the functions</p>
+</div>
+<div data-bbox="373 648 863 667" data-label="Equation-Block">
+<math display="block">j_l(x) = \sqrt{(\pi/2x) J_{l+1/2}(x)} \quad (33.11)</math>
+</div>
+<div data-bbox="134 684 481 702" data-label="Text">
+<p>are called <i>spherical Bessel functions</i>.†</p>
+</div>
+<div data-bbox="133 701 866 790" data-label="Text">
+<p>To obtain an asymptotic expression for the radial function (33.9) at large distances, we notice that the term which decreases least rapidly as <math>r \rightarrow \infty</math> is obtained by differentiating the sine <math>l</math> times. Since each differentiation <math>-d/dr</math> of the sine adds <math>-\frac{1}{2}\pi</math> to its argument, we have the following asymptotic expression:</p>
+</div>
+<div data-bbox="389 798 864 833" data-label="Equation-Block">
+<math display="block">R_{kl} \approx \frac{2 \sin(kr - \frac{1}{2}l\pi)}{r}. \quad (33.12)</math>
+</div>
+<div data-bbox="150 842 370 857" data-label="Text">
+<p>† The first few of these are</p>
+</div>
+<div data-bbox="250 856 750 886" data-label="Equation-Block">
+<math display="block">j_0 = \frac{\sin x}{x}, \quad j_1 = \frac{\sin x}{x^2} - \frac{\cos x}{x}, \quad j_2 = \left( \frac{3}{x^3} - \frac{1}{x} \right) \sin x - \frac{3 \cos x}{x^2}.</math>
+</div>
+<div data-bbox="138 890 609 905" data-label="Text">
+<p>Functions defined as <math>x</math> times these are also sometimes used.</p>
+</div>

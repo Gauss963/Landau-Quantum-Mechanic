@@ -1,0 +1,11 @@
+\titlespacing*{\chapter}{0pt}{8pt}{16pt}
+\frontchapter{Index}
+\begingroup
+\setlength{\parindent}{0pt}
+\setlength{\columnsep}{8mm}
+\newcommand{\entry}[2]{\par\hangindent=\dimexpr#1em+1em\relax\noindent\hspace*{#1em}#2\par}
+\newcommand{\iref}[1]{\hyperlink{original.#1}{#1}}
+\centerline{\small\itshape Page numbers refer to the original edition. Select a number to open the corresponding text.}
+\smallskip
+\fontsize{10}{13.6}\selectfont\raggedright
+\begin{multicols}{2}

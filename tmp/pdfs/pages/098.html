@@ -1,0 +1,66 @@
+<div data-bbox="137 63 174 82" data-label="Page-Header">§25</div>
+<div data-bbox="372 63 624 82" data-label="Page-Header">The transmission coefficient</div>
+<div data-bbox="834 65 864 81" data-label="Page-Header">81</div>
+<div data-bbox="137 93 872 133" data-label="Text">
+<p>SOLUTION. The Schrödinger's equation is the same as that obtained in the solution of Problem 5, §23; it is necessary merely to alter the sign of <math>U_0</math> and to regard the energy <math>E</math> now as positive. A similar calculation gives the solution</p>
+</div>
+<div data-bbox="280 137 710 153" data-label="Equation-Block">
+<math display="block">\psi = (1 - \xi^2)^{-ik/2a} F[-ik/a - s, -ik/a + s + 1, -ik/a + 1, \frac{1}{2}(1 - \xi)],</math>
+</div>
+<div data-bbox="137 156 188 169" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="384 171 610 188" data-label="Equation-Block">
+<math display="block">\xi = \tanh \alpha x, \quad k = \sqrt{(2mE)/\hbar},</math>
+</div>
+<div data-bbox="394 190 610 219" data-label="Equation-Block">
+<math display="block">s = \frac{1}{2} \left( -1 + \sqrt{\left[ 1 - \frac{8mU_0}{x^2 \hbar^2} \right]} \right).</math>
+</div>
+<div data-bbox="135 232 867 286" data-label="Text">
+<p>This solution satisfies the condition that, as <math>x \rightarrow \infty</math> (i.e. as <math>\xi \rightarrow 1</math>, <math>(1 - \xi) \approx 2e^{-2ax}</math>), the wave function should include only the transmitted wave (<math>\sim e^{ikx}</math>). The asymptotic form of the wave function as <math>x \rightarrow -\infty</math> (<math>\xi \rightarrow -1</math>) is found by transforming the hypergeometric function with the rid of formula (e.7):</p>
+</div>
+<div data-bbox="260 296 863 327" data-label="Equation-Block">
+<math display="block">\psi \sim e^{-ikx} \frac{\Gamma(ik/a) \Gamma(1 - ik/a)}{\Gamma(-s) \Gamma(1 + s)} + e^{ikx} \frac{\Gamma(-ik/a) \Gamma(1 - ik/a)}{\Gamma(-ik/a - s) \Gamma(-ik/a + s + 1)}, \quad (2)</math>
+</div>
+<div data-bbox="135 340 866 369" data-label="Text">
+<p>Taking the squared modulus of the ratio of coefficients in this function, we obtain the following expression for the transmission coefficient <math>D = 1 - R</math>:</p>
+</div>
+<div data-bbox="340 377 643 409" data-label="Equation-Block">
+<math display="block">D = \frac{\sinh^2(\pi k/a)}{\sinh^2(\pi k/a) + \cos^2\left[\frac{1}{2}\pi \sqrt{(1 - 8mU_0/\hbar^2 x^2)}\right]}</math>
+</div>
+<div data-bbox="135 414 311 430" data-label="Text">
+<p>(if <math>8mU_0/\hbar^2 \alpha^2 &lt; 1</math>), or</p>
+</div>
+<div data-bbox="340 434 653 466" data-label="Equation-Block">
+<math display="block">D = \frac{\sinh^2(\pi k/a)}{\sinh^2(\pi k/a) + \cosh^2\left[\frac{1}{2}\pi \sqrt{(8mU_0/\hbar^2 \alpha^2 - 1)}\right]}</math>
+</div>
+<div data-bbox="135 477 867 546" data-label="Text">
+<p>(if <math>8mU_0/\hbar^2 \alpha^2 &gt; 1</math>). The first of these formulae holds also for the case <math>U_0 &lt; 0</math>, i.e. when the particle is passing over a potential well instead of a potential barrier. It is interesting to note that in that case <math>D = 1</math> if <math>1 + 8m|U_0|/\hbar^2 \alpha^2 = (2n + 1)^2</math>; thus, for certain values of the depth <math>|U_0|</math> of the well, particles passing over it are not reflected. This is evident from equation (2), where the term in <math>e^{-ikx}</math> vanishes for positive integral <math>s</math>.</p>
+</div>
+<div data-bbox="132 554 860 595" data-label="Text">
+<p><b>PROBLEM 5.</b> Determine how the transmission coefficient tends to zero as <math>E \rightarrow 0</math>, assuming that the potential energy <math>U(x)</math> decreases rapidly at distances <math>|x| \gg a</math>, where <math>a</math> is the dimension of the interaction region.</p>
+</div>
+<div data-bbox="132 593 860 635" data-label="Text">
+<p><b>SOLUTION.</b> For distances <math>k|x| \ll 1</math>, <math>E</math> can be neglected in Schrödinger's equation. If also <math>|x| \gg a</math>, the potential energy can also be neglected, and the equation becomes <math>-(\hbar^2/2m) d^2\psi/dx^2 = 0</math>; the solution of this may be written as</p>
+</div>
+<div data-bbox="295 645 859 661" data-label="Equation-Block">
+<math display="block">\psi = a_1 + b_1 x \quad \text{for } x &lt; 0, \quad \psi = a_2 + b_2 x \quad \text{for } x &gt; 0. \quad (1)</math>
+</div>
+<div data-bbox="132 672 859 699" data-label="Text">
+<p>The relation between <math>a_1</math>, <math>b_1</math> and <math>a_2</math>, <math>b_2</math> can be found by solving the equation at distances <math>|x| \sim a</math>. It is linear:</p>
+</div>
+<div data-bbox="370 713 859 728" data-label="Equation-Block">
+<math display="block">a_1 = \rho a_2 + \mu b_2, \quad b_1 = v a_2 + \tau b_2. \quad (2)</math>
+</div>
+<div data-bbox="132 738 860 779" data-label="Text">
+<p>The coefficients <math>\rho</math>, <math>\mu</math>, <math>v</math> and <math>\tau</math> are real and independent of the energy, which does not appear in the equation.† The solution (1) must be the same as the first two terms in the expansion of (25.1) and (25.2) in powers of <math>x</math>, so that</p>
+</div>
+<div data-bbox="290 790 697 806" data-label="Equation-Block">
+<math display="block">a_1 = 1 + B, \quad b_1 = ik(1 - B), \quad a_2 = A, \quad b_2 = ikA.</math>
+</div>
+<div data-bbox="132 815 860 857" data-label="Text">
+<p>Substituting these in (2) and solving for <math>A</math>, we get, for small <math>k</math>, <math>A \approx 2ik/v</math>, whence <math>D \approx 4k^2/v^2 \sim E</math>. The transmission coefficient thus tends to zero in proportion to the particle energy. This is of course true for the examples in Problems 2 and 4.</p>
+</div>
+<div data-bbox="148 886 457 901" data-label="Footnote">
+<p>† Since the flux is constant, <math>\rho\tau - \mu\nu = 1</math>.</p>
+</div>

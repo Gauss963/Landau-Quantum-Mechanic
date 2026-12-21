@@ -1,0 +1,52 @@
+<div data-bbox="133 63 171 79" data-label="Page-Header">302</div>
+<div data-bbox="387 62 605 79" data-label="Page-Header">The Diatomic Molecule</div>
+<div data-bbox="820 61 860 79" data-label="Page-Header">§79</div>
+<div data-bbox="439 84 549 98" data-label="Section-Header">PROBLEM</div>
+<div data-bbox="133 101 862 130" data-label="Text">
+<p>Effect the separation of variables in Schrödinger's equation for the electron terms of the ion <math>H_1^-</math>, using elliptic coordinates.</p>
+</div>
+<div data-bbox="133 131 863 160" data-label="Text">
+<p>SOLUTION. Schrödinger's equation for an electron in the field of two protons at rest is (using atomic units)</p>
+</div>
+<div data-bbox="397 165 593 195" data-label="Equation-Block">
+<math display="block">\Delta\psi + 2\left(E + \frac{1}{r_1} + \frac{1}{r_2}\right)\psi = 0</math>
+</div>
+<div data-bbox="133 205 473 221" data-label="Text">
+<p>The elliptic coordinates <math>\xi, \eta</math> are defined by</p>
+</div>
+<div data-bbox="267 227 726 244" data-label="Equation-Block">
+<math display="block">\xi = (r_1 + r_2)/R, \quad \eta = (r_2 - r_1)/R; \quad 1 \leq \xi \leq \infty, \quad -1 \leq \eta \leq 1,</math>
+</div>
+<div data-bbox="133 256 863 297" data-label="Text">
+<p>and the third coordinate <math>\phi</math> is the angle of rotation about an axis passing through the two nuclei at a distance <math>R</math> apart. (See <i>Mechanics</i>, §48.) The Laplacian operator in these coordinates is</p>
+</div>
+<div data-bbox="256 303 736 335" data-label="Equation-Block">
+<math display="block">\Delta = \frac{4}{R^2(\xi^2 - \eta^2)} \left[ \frac{\partial}{\partial \xi}(\xi^2 - 1) \frac{\partial}{\partial \xi} + \frac{\partial}{\partial \eta}(1 - \eta^2) \frac{\partial}{\partial \eta} \right] + \frac{1}{R^2(\xi^2 - 1)(1 - \eta^2)} \frac{\partial^2}{\partial \phi^2}</math>
+</div>
+<div data-bbox="133 343 200 358" data-label="Text">
+<p>Putting</p>
+</div>
+<div data-bbox="428 363 560 378" data-label="Equation-Block">
+<math display="block">\psi = X(\xi)Y(\eta)e^{i\Lambda\phi},</math>
+</div>
+<div data-bbox="133 390 433 404" data-label="Text">
+<p>we obtain for <math>X</math> and <math>Y</math> the equations</p>
+</div>
+<div data-bbox="306 415 682 482" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{d}{d\xi} \left[ (\xi^2 - 1) \frac{dX}{d\xi} \right] + \left( \frac{1}{2} ER^2 \xi^2 + 2R\xi + A - \frac{\Lambda^2}{\xi^2 - 1} \right) X &amp;= 0, \\ \frac{d}{d\eta} \left[ (1 - \eta^2) \frac{dY}{d\eta} \right] + \left( -\frac{1}{2} ER^2 \eta^2 - A - \frac{\Lambda^2}{1 - \eta^2} \right) Y &amp;= 0, \end{aligned}</math>
+</div>
+<div data-bbox="133 493 426 508" data-label="Text">
+<p>where <math>A</math> is the separation parameter.</p>
+</div>
+<div data-bbox="133 506 862 548" data-label="Text">
+<p>Each electron term <math>E(R)</math> is described by three quantum numbers: <math>\Lambda</math>, and two "elliptical quantum numbers" <math>n_\xi, n_\eta</math> which determine the number of zeros of the functions <math>X(\xi)</math> and <math>Y(\eta)</math>.</p>
+</div>
+<div data-bbox="137 594 567 612" data-label="Section-Header">
+<h3>§79. The intersection of electron terms</h3>
+</div>
+<div data-bbox="136 615 865 687" data-label="Text">
+<p>The electron terms in a diatomic molecule, as functions of the distance <math>r</math> between the nuclei, can be represented graphically by plotting the energy as a function of <math>r</math>. It is of considerable interest to examine the intersection of the curves representing the different terms.</p>
+</div>
+<div data-bbox="136 686 866 897" data-label="Text">
+<p>Let <math>U_1(r), U_2(r)</math> be two different electron terms. If they intersect at some point, then the functions <math>U_1</math> and <math>U_2</math> will have neighbouring values near this point. To decide whether such an intersection can occur, it is convenient to put the problem as follows. Let us consider a point <math>r_0</math> where the functions <math>U_1(r), U_2(r)</math> have very close but not equal values (which we denote by <math>E_1, E_2</math>), and examine whether or not we can make <math>U_1</math> and <math>U_2</math> equal by displacing the point a short distance <math>\delta r</math>. The energies <math>E_1</math> and <math>E_2</math> are eigenvalues of the Hamiltonian <math>\hat{H}_0</math> of the system of electrons in the field of the nuclei, which are at a distance <math>r_0</math> from each other. If we add to the distance <math>r_0</math> an increment <math>\delta r</math>, the Hamiltonian becomes <math>\hat{H}_0 + \hat{V}</math>, where <math>\hat{V} = \delta r</math>. <math>\partial \hat{H}_0 / \partial r</math> is a small correction; the values of the functions <math>U_1, U_2</math> at the point <math>r_0 + \delta r</math> can be regarded as eigenvalues of the new Hamiltonian. This point of view enables us to</p>
+</div>

@@ -1,0 +1,69 @@
+<div data-bbox="134 63 171 82" data-label="Page-Header">
+<p>§41</p>
+</div>
+<div data-bbox="242 63 753 82" data-label="Page-Header">
+<p><i>Transitions under a perturbation acting for a finite time</i></p>
+</div>
+<div data-bbox="822 63 862 80" data-label="Page-Header">
+<p>149</p>
+</div>
+<div data-bbox="437 88 559 102" data-label="Section-Header">
+<p><b>PROBLEMS</b></p>
+</div>
+<div data-bbox="134 105 866 147" data-label="Text">
+<p><b>PROBLEM 1.</b> A uniform electric field is suddenly applied to a charged oscillator in the ground state. Determine the probabilities of transitions of the oscillator to excited states under the action of this perturbation.</p>
+</div>
+<div data-bbox="134 149 866 178" data-label="Text">
+<p><b>SOLUTION.</b> The potential energy of the oscillator in the uniform field (which exerts a force <math>F</math> on it) is</p>
+</div>
+<div data-bbox="387 184 604 220" data-label="Equation-Block">
+<math display="block">\begin{aligned} U(x) &amp;= \frac{1}{2}m\omega^2x^2 - Fx \\ &amp;= \frac{1}{2}m\omega^2(x - x_0)^2 + \text{constant} \end{aligned}</math>
+</div>
+<div data-bbox="132 230 867 298" data-label="Text">
+<p>(where <math>x_0 = F/m\omega^2</math>), i.e. has still the pure oscillator form but with the equilibrium position shifted. Hence the wave functions of the stationary states of the perturbed oscillator are <math>\psi_k(x - x_0)</math>, where <math>\psi_k(x)</math> are the oscillator functions (23.12); the initial wave function is <math>\psi_0(x)</math> (23.13). Using these functions and the expression (23.11) for the Hermite polynomials, we find</p>
+</div>
+<div data-bbox="311 307 682 347" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \psi_0^{(0)} \psi_k dx = \frac{(-1)^k}{\sqrt{(2^k \pi k!)}} e^{-\xi_0^2} \int_{-\infty}^{\infty} e^{-\xi_0^2} \frac{d^k}{d\xi^k} e^{-\xi_0^2 - 2\xi_0^2} d\xi,</math>
+</div>
+<div data-bbox="132 357 866 387" data-label="Text">
+<p>with the notation <math>\xi_0 = x_0 \sqrt{(m\omega/\hbar)}</math>. On integrating <math>k</math> times by parts, the integral on the right becomes</p>
+</div>
+<div data-bbox="387 392 604 432" data-label="Equation-Block">
+<math display="block">\xi_0^k \int_{-\infty}^{\infty} e^{-\xi_0^2 - \xi_0^2} d\xi = \xi_0^k \sqrt{\pi k^2}.</math>
+</div>
+<div data-bbox="136 440 458 456" data-label="Text">
+<p>Thus the transition probability (41.6) is</p>
+</div>
+<div data-bbox="358 463 635 492" data-label="Equation-Block">
+<math display="block">w_{0k} = \frac{\bar{k}^k}{k!} e^{-\bar{k}}, \bar{k} = \frac{1}{2} \xi_0^2 = F^2/2m\hbar\omega^2.</math>
+</div>
+<div data-bbox="132 508 867 536" data-label="Text">
+<p>As a function of the number <math>k</math> it represents a Poisson distribution for which the mean value of <math>\bar{k}</math> is <math>\bar{k}</math>.</p>
+</div>
+<div data-bbox="134 535 867 570" data-label="Text">
+<p>Perturbation theory is applicable when <math>F</math> is small, so that <math>\bar{k} \ll 1</math>. Then the excitation probabilities are small, and decrease rapidly with increasing <math>k</math>. The largest is <math>w_{10} \approx \bar{k}</math>.</p>
+</div>
+<div data-bbox="132 570 867 604" data-label="Text">
+<p>In the opposite case of large <math>F</math> (<math>\bar{k} \gg 1</math>), excitation of the oscillator occurs with very high probability: the probability that the oscillator will remain in the normal state is <math>w_{00} = e^{-\bar{k}}</math>.</p>
+</div>
+<div data-bbox="132 605 867 662" data-label="Text">
+<p><b>PROBLEM 2.</b> The nucleus of an atom in the normal state receives an impulse which gives it a velocity <math>v</math>; the duration <math>\tau</math> of the impulse is assumed short in comparison both with the electron periods and with <math>a/v</math>, where <math>a</math> is the dimension of the atom. Determine the probability of excitation of the atom under the influence of such a "jolt" (A. B. Migdal 1939).</p>
+</div>
+<div data-bbox="132 663 867 719" data-label="Text">
+<p><b>SOLUTION.</b> We use a frame of reference <math>K'</math> moving with the nucleus after the impact. By virtue of the condition <math>\tau \ll a/v</math>, the nucleus may be regarded as practically stationary during the impact, so that the coordinates of the electrons in <math>K'</math> and in the original frame <math>K</math> immediately after the perturbation are the same. The initial wave function in <math>K'</math> is</p>
+</div>
+<div data-bbox="355 735 637 753" data-label="Equation-Block">
+<math display="block">\psi_0' = \psi_0 \exp(-iq \cdot \sum_a r_a), \quad q = mv/\hbar,</math>
+</div>
+<div data-bbox="132 769 866 812" data-label="Text">
+<p>where <math>\psi_0</math> is the wave function of the normal state with the nucleus at rest, and the summation in the exponent is over all <math>Z</math> electrons in the atom. The required probability of transition to the <math>k</math>th excited state is now given, according to (41.6), by</p>
+</div>
+<div data-bbox="379 818 624 837" data-label="Equation-Block">
+<math display="block">w_{k0} = |\langle k | \exp(-iq \cdot \sum_a r_a) | 0 \rangle|^2.</math>
+</div>
+<div data-bbox="132 846 866 876" data-label="Text">
+<p>In particular, if <math>qa \ll 1</math>, then by expanding the exponential factor in the integrand and noting that the integral of <math>\psi_k * \psi_0</math> is zero because the functions <math>\psi_0</math> and <math>\psi_k</math> are orthogonal, we obtain</p>
+</div>
+<div data-bbox="405 884 600 903" data-label="Equation-Block">
+<math display="block">w_{k0} = |\langle k | (q \cdot \sum_a r_a) | 0 \rangle|^2.</math>
+</div>

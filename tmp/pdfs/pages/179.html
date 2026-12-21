@@ -1,0 +1,54 @@
+<div data-bbox="134 63 171 79" data-label="Page-Header">162</div>
+<div data-bbox="399 63 593 81" data-label="Page-Header">Perturbation Theory</div>
+<div data-bbox="821 63 860 81" data-label="Page-Header">§45</div>
+<div data-bbox="134 87 862 122" data-label="Text">
+<p>Thus, for large energies of the particle, a Coulomb field can be regarded as a perturbation.<sup>†</sup></p>
+</div>
+<div data-bbox="134 122 864 282" data-label="Text">
+<p>Finally, we shall derive a formula which approximately determines the wave function of a particle whose energy <math>E</math> everywhere considerably exceeds the potential energy <math>U</math> (no other conditions being imposed). In the first approximation, the wave function depends on the coordinates in the same way as for free motion (whose direction is taken as the <math>x</math>-axis). Accordingly, let us look for <math>\psi</math> in the form <math>\psi = e^{ikz}F</math>, where <math>F</math> is a function of the coordinates which varies slowly in comparison with the factor <math>e^{ikz}</math> (but we cannot in general say that it is close to unity). Substituting in Schrödinger's equation, we obtain for <math>F</math> the equation</p>
+</div>
+<div data-bbox="390 290 866 309" data-label="Equation-Block">
+<math display="block">2ik \partial F / \partial x = (2m/\hbar^2) UF, \quad (45.8)</math>
+</div>
+<div data-bbox="136 310 210 326" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="323 327 866 347" data-label="Equation-Block">
+<math display="block">\psi = e^{ikz}F = \text{constant} \times e^{ikz}e^{-(i/\hbar\omega) U dz}. \quad (45.9)</math>
+</div>
+<div data-bbox="136 354 866 462" data-label="Text">
+<p>This is the required expression. It should, however, be borne in mind that this formula is not valid at large distances. In equation (45.8) a term <math>\Delta F</math> has been omitted which contains second derivatives of <math>F</math>. The derivative <math>\partial^2 F / \partial x^2</math>, together with the first derivative <math>\partial F / \partial x</math>, tends to zero at large distances, but the derivatives with respect to the transverse coordinates <math>y</math> and <math>z</math> do not tend to zero, and can be neglected only if <math>x \ll \hbar a^2</math>.</p>
+</div>
+<div data-bbox="439 488 561 502" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="136 507 866 536" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the energy level in a one-dimensional potential well whose depth is small. It is assumed that the condition (45.4) is satisfied.</p>
+</div>
+<div data-bbox="136 537 866 568" data-label="Text">
+<p><b>SOLUTION.</b> We make the hypothesis, which will be confirmed by the result, that the energy level <math>|E| \ll |U|</math>. Then, on the right-hand side of Schrödinger's equation</p>
+</div>
+<div data-bbox="395 578 603 594" data-label="Equation-Block">
+<math display="block">d^2\psi/dx^2 = (2m/\hbar^2)[U(x) - E]\psi,</math>
+</div>
+<div data-bbox="136 607 864 637" data-label="Text">
+<p>we can neglect <math>E</math> in the region of the well, and regard <math>\psi</math> as a constant, which without loss of generality can be taken as unity:</p>
+</div>
+<div data-bbox="431 645 566 660" data-label="Equation-Block">
+<math display="block">d^2\psi/dx^2 = 2mU/\hbar^2.</math>
+</div>
+<div data-bbox="136 676 864 718" data-label="Text">
+<p>We integrate this equation with respect to <math>x</math> between two points <math>\pm x_1</math> such that <math>a \ll x_1 \ll 1/\kappa</math>, where <math>a</math> is the width of the well and <math>\kappa = \sqrt{(2m|E|/\hbar^2)}</math>. Since the integral of <math>U(x)</math> converges, the integration on the right can be extended to the whole range from <math>-\infty</math> to <math>+\infty</math>:</p>
+</div>
+<div data-bbox="415 731 863 765" data-label="Equation-Block">
+<math display="block">\left[ \frac{d\psi}{dx} \right]_{-x_1}^{x_1} = \frac{2m}{\hbar^2} \int_{-x_1}^{x_1} U dx. \quad (1)</math>
+</div>
+<div data-bbox="136 778 866 808" data-label="Text">
+<p>At large distances from the well, the wave function is of the form <math>\psi = e^{\pm \kappa x}</math>. Substituting this in (1), we find</p>
+</div>
+<div data-bbox="420 811 584 838" data-label="Equation-Block">
+<math display="block">-2\kappa = (2m/\hbar^2) \int_{-x_1}^{x_1} U dx</math>
+</div>
+<div data-bbox="140 858 867 900" data-label="Footnote">
+<p><sup>†</sup> It must be borne in mind that the integral (45.5) with a field <math>U = \alpha/r</math> diverges (logarithmically) when <math>x/\sqrt{(y^2 + z^2)}</math> is large. Hence the wave function in a Coulomb field, obtained by means of perturbation theory, is inapplicable within a narrow cone about the <math>x</math>-axis.</p>
+</div>

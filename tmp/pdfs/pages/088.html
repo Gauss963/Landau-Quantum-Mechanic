@@ -1,0 +1,78 @@
+<div data-bbox="135 64 170 82" data-label="Page-Header">§23</div>
+<div data-bbox="411 64 598 81" data-label="Page-Header">The linear oscillator</div>
+<div data-bbox="835 64 863 79" data-label="Page-Header">71</div>
+<div data-bbox="135 86 866 102" data-label="Text">
+<p>at once by analogy with (23.12). Thus we find the required probability distribution to be</p>
+</div>
+<div data-bbox="286 106 704 136" data-label="Equation-Block">
+<math display="block">|a_n(p)|^2 \frac{dp}{2\pi\hbar} = \frac{1}{2^n n! \sqrt{(\pi m \omega \hbar)}} e^{-p^2/m\omega^2} H_n^2(p/\sqrt{m\omega\hbar}) dp.</math>
+</div>
+<div data-bbox="135 147 863 176" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the lower limit of the possible values of the energy of an oscillator, using the uncertainty relation (16.7).</p>
+</div>
+<div data-bbox="135 175 866 204" data-label="Text">
+<p><b>SOLUTION.</b> Since <math>\bar{x}^2 = \bar{x}^2 + (\delta x)^2</math>, <math>\bar{p}^2 = \bar{p}^2 + (\delta p)^2</math>, (16.7) gives for the mean value of the energy of the oscillator</p>
+</div>
+<div data-bbox="332 205 668 236" data-label="Equation-Block">
+<math display="block">\bar{E} = \frac{1}{2} m \omega^2 \bar{x}^2 + \frac{1}{2} \bar{p}^2 / m \geq \frac{1}{2} m \omega^2 (\delta x)^2 + \frac{1}{2} (\delta p)^2 / m \geq m \omega^2 \hbar^2 / 8 (\delta p)^2 + (\delta p)^2 / 2m.</math>
+</div>
+<div data-bbox="135 244 866 272" data-label="Text">
+<p>On determining the minimum value of this expression (regarded as a function of <math>\delta p</math>), we find the lower limit of the mean values of the energy, and therefore that of all possible values:</p>
+</div>
+<div data-bbox="450 277 540 294" data-label="Equation-Block">
+<math display="block">E &gt; \frac{1}{2} \hbar \omega.</math>
+</div>
+<div data-bbox="135 306 866 348" data-label="Text">
+<p><b>PROBLEM 3.</b> Find the wave functions of the states of a linear oscillator that minimize the uncertainty relation, i.e. in which the standard deviations of the coordinate and momentum in the wave packet are related by <math>\delta p \delta x = \frac{1}{2} \hbar</math> (E. Schrödinger 1926).†</p>
+</div>
+<div data-bbox="148 352 641 366" data-label="Text">
+<p><b>SOLUTION.</b> The required wave functions must have the form</p>
+</div>
+<div data-bbox="310 372 868 403" data-label="Equation-Block">
+<math display="block">\Psi(x, t) = \frac{1}{(2\pi)^{1/4} (\delta x)^{1/2}} \exp \left\{ \frac{i\bar{p}x}{\hbar} - \frac{(x - \bar{x})^2}{4(\delta x)^2} - i\phi(t) \right\}. \quad (1)</math>
+</div>
+<div data-bbox="135 408 868 465" data-label="Text">
+<p>Their dependence on the coordinate at any instant is in accordance with (16.8), <math>\bar{x} = \bar{x}(t)</math> and <math>\bar{p} = \bar{p}(t) = m\bar{x}(t)</math> being the mean values of the coordinate and the momentum; according to (19.3), we have, for a linear oscillator (<math>U = \frac{1}{2} m \omega^2 x^2</math>), <math>\bar{p} = -m\omega^2 x</math>, and therefore for the mean values <math>\bar{p} = -m\omega^2 \bar{x}</math> or</p>
+</div>
+<div data-bbox="449 467 868 484" data-label="Equation-Block">
+<math display="block">\bar{x} + \omega^2 \bar{x} = 0, \quad (2)</math>
+</div>
+<div data-bbox="138 491 869 520" data-label="Text">
+<p>i.e. the function <math>\bar{x}(t)</math> satisfies the classical equation of motion. The constant factor in (1) is determined by the normalization condition</p>
+</div>
+<div data-bbox="448 525 564 559" data-label="Equation-Block">
+<math display="block">\int_0^\infty |\Psi|^2 dx = 1;</math>
+</div>
+<div data-bbox="138 561 869 604" data-label="Text">
+<p>in addition to this factor, <math>\Psi</math> may contain a phase factor with a time-dependent phase <math>\phi(t)</math>. The unknown constant <math>\delta x</math> and the unknown function <math>\phi(t)</math> are found by substituting (1) in the wave equation</p>
+</div>
+<div data-bbox="388 609 623 638" data-label="Equation-Block">
+<math display="block">-\frac{\hbar^2}{2m} \frac{\partial^2 \Psi}{\partial x^2} + \frac{1}{2} m \omega^2 x^2 \Psi = i\hbar \frac{\partial^2 \Psi}{\partial t}.</math>
+</div>
+<div data-bbox="143 646 394 660" data-label="Text">
+<p>With (2), the substitution gives</p>
+</div>
+<div data-bbox="241 666 773 695" data-label="Equation-Block">
+<math display="block">\left( \frac{1}{2} x^2 - x\bar{x} \right) \left( \frac{m^2 \omega^2}{\hbar^2} - \frac{1}{4(\delta x)^4} \right) + \left[ \frac{m^2 \bar{x}^2}{2\hbar^2} - \frac{\bar{x}^2}{8(\delta x)^4} + \frac{1}{4(\delta x)^2} - \frac{m}{\hbar} \phi(t) \right] = 0.</math>
+</div>
+<div data-bbox="142 706 353 721" data-label="Text">
+<p>Hence <math>(\delta x)^2 = \hbar/2m\omega</math> and</p>
+</div>
+<div data-bbox="411 719 587 743" data-label="Equation-Block">
+<math display="block">\phi = \frac{m}{2\hbar} (\bar{x}^2 - \omega^2 \bar{x}^2) + \frac{1}{2} \omega,</math>
+</div>
+<div data-bbox="411 751 535 777" data-label="Equation-Block">
+<math display="block">\phi = \frac{1}{2\hbar} \bar{p} \bar{x} + \frac{1}{2} \omega t.</math>
+</div>
+<div data-bbox="143 791 311 805" data-label="Text">
+<p>Thus we have finally</p>
+</div>
+<div data-bbox="243 809 872 839" data-label="Equation-Block">
+<math display="block">\Psi(x, t) = \left( \frac{m\omega}{\pi\hbar} \right)^{1/4} \exp \left\{ \frac{i\bar{p}x}{\hbar} - \frac{m\omega(x - \bar{x})^2}{2\hbar} \right\} \exp \left\{ -\frac{1}{2} i\omega t - \frac{i\bar{p}\bar{x}}{2\hbar} \right\}. \quad (3)</math>
+</div>
+<div data-bbox="142 847 872 876" data-label="Text">
+<p>When <math>\bar{x} = 0</math> and <math>\bar{p} = 0</math>, this becomes <math>\psi_0(x) e^{-i\omega t/2}</math>, the wave function of the oscillator ground state.</p>
+</div>
+<div data-bbox="165 889 433 904" data-label="Footnote">
+<p>† These are called <i>coherent states</i>.</p>
+</div>

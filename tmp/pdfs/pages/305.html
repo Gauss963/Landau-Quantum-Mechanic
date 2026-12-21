@@ -1,0 +1,78 @@
+<div data-bbox="134 63 171 79" data-label="Page-Header">288</div>
+<div data-bbox="451 64 548 80" data-label="Page-Header">The Atom</div>
+<div data-bbox="821 64 862 82" data-label="Page-Header">§76</div>
+<div data-bbox="134 86 863 128" data-label="Text">
+<p>SOLUTION. In a field symmetrical about the <math>z</math>-axis we have <math>\partial^2\phi/\partial x^2 = \partial^2\phi/\partial y^2 \equiv a</math>, <math>\partial^2\phi/\partial z^2 = -2a</math>, the remaining second derivatives being zero. The quadrupole energy operator (76.8) is</p>
+</div>
+<div data-bbox="337 125 656 158" data-label="Equation-Block">
+<math display="block">\frac{a}{6}(\dot{Q}_{zz} + \dot{Q}_{yy} - 2\dot{Q}_{zz}) = \frac{Qa}{2J(2J-1)}(J^2 - 3J_z^2).</math>
+</div>
+<div data-bbox="134 166 863 181" data-label="Text">
+<p>Replacing the operators by their eigenvalues, we obtain for the displacement of the levels</p>
+</div>
+<div data-bbox="373 186 626 217" data-label="Equation-Block">
+<math display="block">\Delta E = a \frac{Q}{2J(2J-1)} [J(J+1) - 3M_J^2].</math>
+</div>
+<div data-bbox="151 225 811 240" data-label="Text">
+<p>PROBLEM 4. Calculate the polarizability of the hydrogen atom in the ground state.</p>
+</div>
+<div data-bbox="134 241 860 270" data-label="Text">
+<p>SOLUTION. Owing to the spherical symmetry of the <math>s</math> state, the polarizability tensor is a scalar (<math>\alpha_{ik} = \alpha\delta_{ik}</math>), for which we have, according to (76.5),</p>
+</div>
+<div data-bbox="410 274 587 304" data-label="Equation-Block">
+<math display="block">\alpha = -2e^2 \sum_k \frac{|z_{0k}|^2}{E_0 - E_k};</math>
+</div>
+<div data-bbox="134 310 865 339" data-label="Text">
+<p>the dipole moment of the electron is <math>d_z = ez</math>, and <math>E_0</math> is the energy of the ground state. We define an auxiliary operator <math>\hat{b}</math> by</p>
+</div>
+<div data-bbox="457 342 540 370" data-label="Equation-Block">
+<math display="block">z = \frac{m}{\hbar} \frac{d\hat{b}}{dt},</math>
+</div>
+<div data-bbox="134 376 663 392" data-label="Text">
+<p>where <math>m</math> is the electron mass. Then <math>z_{0k} = (im/\hbar^2)(E_0 - E_k)b_{0k}</math>, and</p>
+</div>
+<div data-bbox="360 399 865 429" data-label="Equation-Block">
+<math display="block">\alpha = \frac{2ime^2}{\hbar^2} \sum_k z_{0k}b_{k0} = \frac{2ime^2}{\hbar^2} (z\hat{b})_{00}. \quad (1)</math>
+</div>
+<div data-bbox="136 437 865 467" data-label="Text">
+<p>To calculate this quantity, we need only know the result of applying <math>\hat{b}</math> to the wave function <math>\psi_0(r)</math>.</p>
+</div>
+<div data-bbox="154 466 307 480" data-label="Text">
+<p>According to (9.2),</p>
+</div>
+<div data-bbox="370 483 618 511" data-label="Equation-Block">
+<math display="block">z\psi_0 = \frac{m}{\hbar} \frac{d\hat{b}}{dt} \psi_0 = \frac{im}{\hbar} (\hat{H}\hat{b} - \hat{b}\hat{H})\psi_0.</math>
+</div>
+<div data-bbox="136 519 863 549" data-label="Text">
+<p>Denoting the function <math>\hat{b}\psi_0</math> by <math>b(r)\psi_0</math> and noticing that <math>\psi_0</math> satisfies the equation <math>\hat{H}\psi_0 = E_0\psi_0</math>, where <math>\hat{H} = -\hbar^2\Delta/2m + U(r)</math>, we obtain for <math>b(r)</math> the differential equation</p>
+</div>
+<div data-bbox="403 561 591 576" data-label="Equation-Block">
+<math display="block">\frac{1}{2}\psi_0\Delta b + \nabla b \cdot \nabla \psi_0 = iz\psi_0.</math>
+</div>
+<div data-bbox="136 585 865 613" data-label="Text">
+<p>By substituting <math>b = f(r) \cos \theta</math> (where <math>\theta</math> is the polar angle in spherical polar coordinates and <math>z = r \cos \theta</math>), this becomes</p>
+</div>
+<div data-bbox="386 619 863 647" data-label="Equation-Block">
+<math display="block">\frac{1}{2}f'' + \frac{f'}{r} - \frac{f}{r^2} + \frac{\psi_0'}{\psi_0}f' = ir. \quad (2)</math>
+</div>
+<div data-bbox="136 656 754 672" data-label="Text">
+<p>Its solution must satisfy the condition that <math>f\psi_0</math> is finite as <math>r \rightarrow 0</math> and as <math>r \rightarrow \infty</math>.</p>
+</div>
+<div data-bbox="134 670 865 711" data-label="Text">
+<p>For the ground state of the hydrogen atom, <math>\psi_0 = (1/\sqrt{\pi a_B^3}) \exp(-r/a_B)</math>, where <math>a_B = \hbar^2/me^2</math> is the Bohr radius. The solution of equation (2) which satisfies the condition stated is <math>f = -ira_B(a_B + \frac{1}{2}r)</math>. From formula (1) we now have†</p>
+</div>
+<div data-bbox="353 720 647 749" data-label="Equation-Block">
+<math display="block">\alpha = \frac{2i}{a_B}(rf \cos^2 \theta)_{00} = \frac{2i}{3a_B}(rf)_{00} = \frac{9}{2}a_B^3.</math>
+</div>
+<div data-bbox="134 765 863 805" data-label="Text">
+<p>PROBLEM 5. Calculate the polarizability of an electron in a bound <math>s</math> state in a potential well with force range <math>a</math> such that <math>a\kappa \ll 1</math>, with <math>\kappa = \sqrt{2m|E_0|}/\hbar</math> and <math>E_0</math> the electron binding energy.</p>
+</div>
+<div data-bbox="134 808 863 836" data-label="Text">
+<p>SOLUTION. From the condition <math>a\kappa \ll 1</math>, in calculating the matrix element <math>(z\hat{b})_{00}</math> we can neglect the region within the well, and use in all space the wave function</p>
+</div>
+<div data-bbox="439 843 562 872" data-label="Equation-Block">
+<math display="block">\psi_0 = \sqrt{\frac{\kappa}{2\pi}} \frac{e^{-\kappa r}}{r},</math>
+</div>
+<div data-bbox="156 885 618 900" data-label="Footnote">
+<p>† This result will be derived by a different method in §77.</p>
+</div>

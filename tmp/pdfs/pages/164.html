@@ -1,0 +1,39 @@
+<div data-bbox="132 61 170 80" data-label="Page-Header">
+<p>§41</p>
+</div>
+<div data-bbox="241 61 754 80" data-label="Page-Header">
+<p><i>Transitions under a perturbation acting for a finite time</i></p>
+</div>
+<div data-bbox="822 61 861 78" data-label="Page-Header">
+<p>147</p>
+</div>
+<div data-bbox="132 86 630 105" data-label="Text">
+<p>the initial (<i>i</i>th) to the final (<i>f</i> th) stationary state is†</p>
+</div>
+<div data-bbox="375 119 863 176" data-label="Equation-Block">
+<math display="block">w_{fi} = \frac{1}{\hbar^2} \left| \int_{-\infty}^{\infty} V_{fi} e^{i\omega_{fi}t} dt \right|^2. \quad (41.2)</math>
+</div>
+<div data-bbox="132 187 863 293" data-label="Text">
+<p>Let us now consider a perturbation which, once having begun, continues to act for an indefinite time (always, of course, remaining small). In other words, <math>V(t)</math> tends to zero as <math>t \rightarrow -\infty</math> and to a finite non-zero limit as <math>t \rightarrow +\infty</math>. Formula (41.2) cannot be applied directly here, since the integral in it diverges. This divergence, however, is physically unimportant and can easily be removed. To do this, we integrate by parts:</p>
+</div>
+<div data-bbox="193 303 803 357" data-label="Equation-Block">
+<math display="block">a_{fi} = -\frac{i}{\hbar} \int_{-\infty}^t V_{fi} e^{i\omega_{fi}t} dt = - \left[ \frac{V_{fi} e^{i\omega_{fi}t}}{\hbar \omega_{fi}} \right]_{-\infty}^t + \int_{-\infty}^t \frac{\partial V_{fi}}{\partial t} \frac{e^{i\omega_{fi}t}}{\hbar \omega_{fi}} dt.</math>
+</div>
+<div data-bbox="132 370 863 546" data-label="Text">
+<p>The value of the first term vanishes at the lower limit, while at the upper limit it is formally identical with the expansion coefficients in formula (38.8); the presence of an additional periodic factor <math>e^{i\omega_{fi}t}</math> is merely due to the fact that the <math>a_{fi}</math> are the expansion coefficients of the complete wave function <math>\Psi</math>, while the <math>c_{fi}</math> in §38 are the expansion coefficients of the time-independent function <math>\psi</math>. Hence it is clear that its limit as <math>t \rightarrow \infty</math> gives simply the change in the original wave function <math>\Psi_i^{(0)}</math> under the action of the "constant" part <math>V(+\infty)</math> of the perturbation, and consequently has no relation to transitions into other states. The probability of a transition is given by the squared modulus of the second term and is</p>
+</div>
+<div data-bbox="353 559 863 613" data-label="Equation-Block">
+<math display="block">w_{fi} = \frac{1}{\hbar^2 \omega_{fi}^2} \left| \int_{-\infty}^{\infty} \frac{\partial V_{fi}}{\partial t} e^{i\omega_{fi}t} dt \right|^2. \quad (41.3)</math>
+</div>
+<div data-bbox="132 630 863 720" data-label="Text">
+<p>The derivation is also valid when the transition is from a state of the discrete spectrum to a state of the continuous spectrum. The only difference is that here we have the probability of the transition from a given (<i>i</i>th) state to states in a range of values of <math>\nu_f</math> (see the end of §38) from <math>\nu_f</math> to <math>\nu_f + d\nu_f</math>, so that, for example, formula (41.2) must be written</p>
+</div>
+<div data-bbox="376 735 863 790" data-label="Equation-Block">
+<math display="block">dw_{fi} = \frac{1}{\hbar^2} \left| \int_{-\infty}^{\infty} V_{fi} e^{i\omega_{fi}t} dt \right|^2 d\nu_f. \quad (41.4)</math>
+</div>
+<div data-bbox="132 806 861 842" data-label="Text">
+<p>If the perturbation <math>V(t)</math> varies little during time intervals of the order of the period <math>1/\omega_{fi}</math> the value of the integral in (41.2) or (41.3) will be very</p>
+</div>
+<div data-bbox="132 859 863 901" data-label="Footnote">
+<p>† For uniformity, the initial and final states will henceforward be denoted by <i>i</i> and <i>f</i> when transition probabilities are discussed. The suffixes of these probabilities will be written in the order <i>fi</i>, the same as for matrix elements.</p>
+</div>

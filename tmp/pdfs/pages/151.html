@@ -1,0 +1,60 @@
+<div data-bbox="134 63 172 80" data-label="Page-Header">134</div>
+<div data-bbox="399 63 593 81" data-label="Page-Header">Perturbation Theory</div>
+<div data-bbox="820 63 861 81" data-label="Page-Header">§38</div>
+<div data-bbox="134 84 861 121" data-label="Text">
+<p>To do this, we expand the required function <math>\psi</math> in terms of the functions <math>\psi_n^{(0)}</math>:</p>
+</div>
+<div data-bbox="428 128 863 150" data-label="Equation-Block">
+<math display="block">\psi = \sum_m c_m \psi_m^{(0)}. \quad (38.3)</math>
+</div>
+<div data-bbox="137 164 589 183" data-label="Text">
+<p>Substituting this expansion in (38.2) we obtain</p>
+</div>
+<div data-bbox="338 189 653 212" data-label="Equation-Block">
+<math display="block">\sum_m c_m (E_m^{(0)} + \mathcal{V}) \psi_m^{(0)} = \sum_m c_m E \psi_m^{(0)};</math>
+</div>
+<div data-bbox="136 224 861 245" data-label="Text">
+<p>multiplying both sides of this equation by <math>\psi_k^{(0)*}</math> and integrating, we find</p>
+</div>
+<div data-bbox="388 251 863 273" data-label="Equation-Block">
+<math display="block">(E - E_k^{(0)}) c_k = \sum_m V_{km} c_m. \quad (38.4)</math>
+</div>
+<div data-bbox="136 281 861 319" data-label="Text">
+<p>Here we have introduced the matrix <math>V_{km}</math> of the perturbation operator <math>\mathcal{V}</math>, defined with respect to the unperturbed functions <math>\psi_m^{(0)}</math>:</p>
+</div>
+<div data-bbox="380 334 863 361" data-label="Equation-Block">
+<math display="block">V_{km} = \int \psi_k^{(0)*} \mathcal{V} \psi_m^{(0)} dq. \quad (38.5)</math>
+</div>
+<div data-bbox="137 376 861 411" data-label="Text">
+<p>We shall seek the values of the coefficients <math>c_m</math> and the energy <math>E</math> in the form of series</p>
+</div>
+<div data-bbox="272 420 767 439" data-label="Equation-Block">
+<math display="block">E = E^{(0)} + E^{(1)} + E^{(2)} + \dots, \quad c_m = c_m^{(0)} + c_m^{(1)} + c_m^{(2)} + \dots,</math>
+</div>
+<div data-bbox="136 450 861 503" data-label="Text">
+<p>where the quantities <math>E^{(1)}</math> and <math>c_m^{(1)}</math> are of the same order of smallness as the perturbation <math>\mathcal{V}</math>, the quantities <math>E^{(2)}</math> and <math>c_m^{(2)}</math> are of the second order of smallness, and so on.</p>
+</div>
+<div data-bbox="136 504 861 576" data-label="Text">
+<p>Let us determine the corrections to the <math>n</math>th eigenvalue and eigenfunction, putting accordingly <math>c_n^{(0)} = 1</math>, <math>c_m^{(0)} = 0</math> for <math>m \neq n</math>. To find the first approximation, we substitute in equation (38.4) <math>E = E_n^{(0)} + E_n^{(1)}</math>, <math>c_k = c_k^{(0)} + c_k^{(1)}</math>, and retain only terms of the first order. The equation with <math>k = n</math> gives</p>
+</div>
+<div data-bbox="359 591 861 618" data-label="Equation-Block">
+<math display="block">E_n^{(1)} = V_{nn} = \int \psi_n^{(0)*} \mathcal{V} \psi_n^{(0)} dq. \quad (38.6)</math>
+</div>
+<div data-bbox="138 637 861 675" data-label="Text">
+<p>Thus the first-order correction to the eigenvalue <math>E_n^{(0)}</math> is equal to the mean value of the perturbation in the state <math>\psi_n^{(0)}</math>.</p>
+</div>
+<div data-bbox="161 673 519 691" data-label="Text">
+<p>The equation (38.4) with <math>k \neq n</math> gives</p>
+</div>
+<div data-bbox="365 698 861 718" data-label="Equation-Block">
+<math display="block">c_k^{(1)} = V_{kn} / (E_n^{(0)} - E_k^{(0)}) \text{ for } k \neq n, \quad (38.7)</math>
+</div>
+<div data-bbox="138 729 861 785" data-label="Text">
+<p>while <math>c_n^{(1)}</math> remains arbitrary; it must be chosen so that the function <math>\psi_n = \psi_n^{(0)} + \psi_n^{(1)}</math> is normalized up to and including terms of the first order. For this we must put <math>c_n^{(1)} = 0</math>. For the functions</p>
+</div>
+<div data-bbox="367 792 863 834" data-label="Equation-Block">
+<math display="block">\psi_n^{(1)} = \sum_m' \frac{V_{mn}}{E_n^{(0)} - E_m^{(0)}} \psi_m^{(0)} \quad (38.8)</math>
+</div>
+<div data-bbox="140 845 863 898" data-label="Text">
+<p>(the prime means that the term with <math>m = n</math> is omitted from the sum) are orthogonal to <math>\psi_n^{(0)}</math>, and hence the integral of <math>|\psi_n^{(0)} + \psi_n^{(1)}|^2</math> differs from unity only by a quantity of the second order of smallness.</p>
+</div>

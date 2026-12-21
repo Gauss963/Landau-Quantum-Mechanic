@@ -1,0 +1,60 @@
+<div data-bbox="135 64 173 81" data-label="Page-Header">298</div>
+<div data-bbox="452 64 549 81" data-label="Page-Header">The Atom</div>
+<div data-bbox="820 64 861 81" data-label="Page-Header">§77</div>
+<div data-bbox="135 86 862 115" data-label="Text">
+<p><math>A_z = A = -(c\mathcal{G}_0\omega) \sin \omega t</math>. Then the Hamiltonian of the electron in the region outside the well is</p>
+</div>
+<div data-bbox="368 124 628 153" data-label="Equation-Block">
+<math display="block">H = \frac{1}{2m} \left( -i\hbar \frac{\dot{c}}{\dot{c}z} + \frac{|e|\mathcal{G}_0}{\omega} \sin \omega t \right)^2;</math>
+</div>
+<div data-bbox="136 162 804 178" data-label="Text">
+<p>see (111.3). It does not contain <math>z</math>. With the dimensionless variables and parameters</p>
+</div>
+<div data-bbox="279 188 713 217" data-label="Equation-Block">
+<math display="block">\tau = \frac{\hbar\kappa^2}{2m}t, \quad \eta = 2\kappa z, \quad \Omega = \frac{2m\omega}{\hbar\kappa^2} = \frac{\hbar\omega}{|E|}, \quad F = \frac{|e|m\mathcal{G}_0}{\hbar^2\kappa^3}.</math>
+</div>
+<div data-bbox="136 229 521 245" data-label="Text">
+<p>we can write Schrödinger's equation in the form</p>
+</div>
+<div data-bbox="372 252 616 281" data-label="Equation-Block">
+<math display="block">i \frac{\dot{c}\Psi}{\dot{c}t} = - \left( \frac{\dot{c}}{\dot{c}\eta} + \frac{iF}{\Omega} \sin \Omega \tau \right)^2 \Psi.</math>
+</div>
+<div data-bbox="136 292 863 321" data-label="Text">
+<p>The boundary condition is that the solution <math>\Psi(\eta, \tau)</math> with <math>\eta \rightarrow 0</math> should be the same as the electron wave function in the well (with energy <math>E = -|E|</math>), unperturbed by the wave:</p>
+</div>
+<div data-bbox="410 329 865 346" data-label="Equation-Block">
+<math display="block">\Psi \rightarrow e^{it} \quad \text{as} \quad \eta \rightarrow 0. \quad (7)</math>
+</div>
+<div data-bbox="136 354 865 410" data-label="Text">
+<p>Since the problem is quasi-classical, we seek the solution (with exponential accuracy) in the form <math>\Psi = \exp(iS)</math>, where <math>S(\eta, \tau)</math> is the classical action. Since the Hamiltonian is independent of the coordinate <math>\eta</math>, the generalized momentum <math>p_\eta = p</math> is conserved along the classical path, so that</p>
+</div>
+<div data-bbox="256 417 865 463" data-label="Equation-Block">
+<math display="block">S = - \int_{\tau_0}^{\tau} H(p, \tau') d\tau' + \eta p + A, \quad H(p, \tau) = 4 \left( p + \frac{F}{\Omega} \sin \Omega \tau \right)^2, \quad (8)</math>
+</div>
+<div data-bbox="136 476 866 531" data-label="Text">
+<p>where <math>A</math> and <math>\tau_0</math> are constants. From the significance of the action as a function of the coordinates (see <i>Mechanics</i>, §43), we must take <math>p</math> as the value which brings the path to the specified point <math>\eta</math> at time <math>\tau</math>, i.e. regard <math>p</math> as a function of <math>\eta</math> and <math>\tau</math> determined by the equation of motion <math>\partial S / \partial p = \text{constant}</math>:</p>
+</div>
+<div data-bbox="425 539 866 586" data-label="Equation-Block">
+<math display="block">\eta = \int_{\tau_0}^{\tau} \frac{\partial H(p, \tau')}{\partial p} d\tau'; \quad (9)</math>
+</div>
+<div data-bbox="136 596 865 665" data-label="Text">
+<p>the constant is chosen so that <math>\eta = 0</math> for <math>\tau = \tau_0</math>. Formulae (8) and (9) give the action as a function of the two constants <math>\tau_0</math> and <math>A</math>. In order to obtain a solution satisfying the condition (1) we must (as in finding the general integral of the Hamilton-Jacobi equation; see the footnote in <i>Mechanics</i>, §47) regard <math>A</math> as a function of <math>\tau_0</math>, and <math>\tau_0</math> as a function of coordinate and time defined by</p>
+</div>
+<div data-bbox="452 672 865 687" data-label="Equation-Block">
+<math display="block">\partial S / \partial \tau_0 = 0. \quad (10)</math>
+</div>
+<div data-bbox="136 698 864 728" data-label="Text">
+<p>It is evident that <math>A(\tau_0) = \tau_0</math>; then, for <math>\eta = 0</math> and <math>\tau = \tau_0</math>, we have <math>S = \tau_0</math>, i.e. <math>S = \tau</math> in accordance with the condition (7). Equation (10) then becomes</p>
+</div>
+<div data-bbox="433 738 865 754" data-label="Equation-Block">
+<math display="block">H(p, \tau_0) + 1 = 0. \quad (11)</math>
+</div>
+<div data-bbox="136 766 865 795" data-label="Text">
+<p>Equations (9) and (11) together determine the functions <math>\tau_0(\eta, \tau)</math> and <math>p(\eta, \tau)</math>, and hence (after substitution in (8)) the wave function <math>\Psi(\eta, \tau)</math>.</p>
+</div>
+<div data-bbox="136 792 866 861" data-label="Text">
+<p>The required probability <math>w</math> is proportional to the current density along the <math>z</math>-axis. In the classically accessible region, this is <math>v_z |\Psi|^2</math>. The coordinate value at which this region begins is given by the point where <math>\text{im } S</math> ceases to increase. At that point (<math>\partial \text{im } S / \partial \eta)_\tau = 0</math>, and since <math>\partial S / \partial \eta = p</math>, <math>\text{im } p = 0</math>; from (9) and (11) it then follows that <math>\text{re } p = 0</math> also. From this condition we find the value of <math>\tau_0</math>, and substituting <math>p = 0</math> in (11) gives</p>
+</div>
+<div data-bbox="424 871 580 898" data-label="Equation-Block">
+<math display="block">\frac{4F^2}{\Omega^2} \sin^2 \Omega \tau_0 = -1,</math>
+</div>

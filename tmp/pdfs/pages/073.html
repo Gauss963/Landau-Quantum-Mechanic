@@ -1,0 +1,69 @@
+<div data-bbox="134 63 162 80" data-label="Page-Header">56</div>
+<div data-bbox="384 63 600 83" data-label="Page-Header">Schrödinger's Equation</div>
+<div data-bbox="820 63 860 83" data-label="Page-Header">§19</div>
+<div data-bbox="134 84 742 105" data-label="Text">
+<p>Using the expression (17.5) for <math>\hat{H}</math> and formula (16.5), we obtain</p>
+</div>
+<div data-bbox="451 112 860 131" data-label="Equation-Block">
+<math display="block">\hat{v} = \hat{p}/m. \quad (19.1)</math>
+</div>
+<div data-bbox="134 143 860 179" data-label="Text">
+<p>Similar relations will clearly hold between the eigenvalues of the velocity and momentum, and between their mean values in any state.</p>
+</div>
+<div data-bbox="134 179 862 301" data-label="Text">
+<p>The velocity, like the momentum of a particle, cannot have a definite value simultaneously with the coordinates. But the velocity multiplied by an infinitely short time interval <math>dt</math> gives the displacement of the particle in the time <math>dt</math>. Hence the fact that the velocity cannot exist at the same time as the coordinates means that, if the particle is at a definite point in space at some instant, it has no definite position at an infinitely close subsequent instant.</p>
+</div>
+<div data-bbox="134 299 860 356" data-label="Text">
+<p>We may notice a useful formula for the operator <math>\hat{f}</math> of the derivative, with respect to time, of some quantity <math>f(\mathbf{r})</math> which is a function of the radius vector of the particle. Bearing in mind that <math>f</math> commutes with <math>U(\mathbf{r})</math>, we find</p>
+</div>
+<div data-bbox="320 359 682 382" data-label="Equation-Block">
+<math display="block">\hat{f} = (i/\hbar)(\hat{H}f - f\hat{H}) = (i/2m\hbar)(\hat{p}^2f - f\hat{p}^2).</math>
+</div>
+<div data-bbox="134 390 386 409" data-label="Text">
+<p>Using (16.4), we can write</p>
+</div>
+<div data-bbox="394 416 598 436" data-label="Equation-Block">
+<math display="block">\hat{p}^2f = \hat{p} \cdot (f\hat{p} - i\hbar \nabla f),</math>
+</div>
+<div data-bbox="402 442 590 462" data-label="Equation-Block">
+<math display="block">f\hat{p}^2 = (\hat{p}f + i\hbar \nabla f) \cdot \hat{p}.</math>
+</div>
+<div data-bbox="134 470 532 492" data-label="Text">
+<p>Thus we obtain the required expression:</p>
+</div>
+<div data-bbox="369 497 860 520" data-label="Equation-Block">
+<math display="block">\hat{f} = (1/2m)(\hat{p} \cdot \nabla f + \nabla f \cdot \hat{p}). \quad (19.2)</math>
+</div>
+<div data-bbox="155 527 653 546" data-label="Text">
+<p>Next, let us find the acceleration operator. We have</p>
+</div>
+<div data-bbox="212 554 778 576" data-label="Equation-Block">
+<math display="block">\hat{v} = (i/\hbar)(\hat{H}\hat{v} - \hat{v}\hat{H}) = (i/m\hbar)(\hat{H}\hat{p} - \hat{p}\hat{H}) = (i/m\hbar)(U\hat{p} - \hat{p}U).</math>
+</div>
+<div data-bbox="155 589 439 608" data-label="Text">
+<p>Using formula (16.4), we find</p>
+</div>
+<div data-bbox="427 612 860 635" data-label="Equation-Block">
+<math display="block">m\hat{v} = -\nabla U. \quad (19.3)</math>
+</div>
+<div data-bbox="134 646 860 682" data-label="Text">
+<p>This operator equation is exactly the same in form as the equation of motion (Newton's equation) in classical mechanics.</p>
+</div>
+<div data-bbox="134 681 860 735" data-label="Text">
+<p>The integral <math>\int |\Psi|^2 dV</math>, taken over some finite volume <math>V</math>, is the probability of finding the particle in this volume. Let us calculate the derivative of this probability with respect to time. We have</p>
+</div>
+<div data-bbox="170 750 815 789" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \int |\Psi|^2 dV = \int \left( \Psi \frac{\partial \Psi^*}{\partial t} + \Psi^* \frac{\partial \Psi}{\partial t} \right) dV = \frac{i}{\hbar} \int (\Psi \hat{H} \Psi^* - \Psi^* \hat{H} \Psi) dV.</math>
+</div>
+<div data-bbox="134 796 302 815" data-label="Text">
+<p>Substituting here</p>
+</div>
+<div data-bbox="337 821 658 842" data-label="Equation-Block">
+<math display="block">\hat{H} = \hat{H}^* = -(\hbar^2/2m)\Delta + U(\mathbf{x}, \mathbf{y}, \mathbf{z})</math>
+</div>
+<div data-bbox="134 853 352 872" data-label="Text">
+<p>and using the identity</p>
+</div>
+<div data-bbox="318 884 700 903" data-label="Equation-Block">
+<math display="block">\Psi \Delta \Psi^* - \Psi^* \Delta \Psi = \text{div}(\Psi \nabla \Psi^* - \Psi^* \nabla \Psi),</math>
+</div>

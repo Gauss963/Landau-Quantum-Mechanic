@@ -1,0 +1,45 @@
+<div data-bbox="135 62 174 82" data-label="Page-Header">
+<p>§50</p>
+</div>
+<div data-bbox="316 62 677 82" data-label="Page-Header">
+<p>Penetration through a potential barrier</p>
+</div>
+<div data-bbox="826 62 864 80" data-label="Page-Header">
+<p>181</p>
+</div>
+<div data-bbox="134 87 863 125" data-label="Text">
+<p>will be only the wave that has passed through the barrier and is propagated to the right; the wave function in this region may be written</p>
+</div>
+<div data-bbox="342 137 865 190" data-label="Equation-Block">
+<math display="block">\psi = \sqrt{\frac{D}{v}} \exp \left( \frac{i}{\hbar} \int_0^x p \, dx + \frac{1}{2} i\pi \right), \quad (50.3)</math>
+</div>
+<div data-bbox="135 211 866 264" data-label="Text">
+<p>where <math>v = p/m</math> is the particle velocity and <math>D</math> the current density in the wave. Using the rule (50.2), we can now find the wave function in region II, within the barrier:</p>
+</div>
+<div data-bbox="300 270 865 396" data-label="Equation-Block">
+<math display="block">\begin{aligned} \psi &amp;= \sqrt{\frac{D}{|v|}} \exp \left( \frac{1}{\hbar} \int_x^b p \, dx \right) \\ &amp;= \sqrt{\frac{D}{|v|}} \exp \left( \frac{1}{\hbar} \int_x^b p \, dx - \frac{1}{\hbar} \int_a^x p \, dx \right). \end{aligned} \quad (50.4)</math>
+</div>
+<div data-bbox="135 397 862 418" data-label="Text">
+<p>Finally, applying the rule (47.5), we have in region I in front of the barrier</p>
+</div>
+<div data-bbox="256 431 733 486" data-label="Equation-Block">
+<math display="block">\psi = 2 \sqrt{\frac{D}{v}} \exp \left( \frac{1}{\hbar} \int_a^b |p| \, dx \right) \cos \left( \frac{1}{\hbar} \int_x^a p \, dx - \frac{1}{2} i\pi \right).</math>
+</div>
+<div data-bbox="157 487 297 507" data-label="Text">
+<p>If we put here</p>
+</div>
+<div data-bbox="366 508 863 562" data-label="Equation-Block">
+<math display="block">D = \exp \left( -\frac{2}{\hbar} \int_a^b |p| \, dx \right), \quad (50.5)</math>
+</div>
+<div data-bbox="134 563 260 581" data-label="Text">
+<p>this becomes</p>
+</div>
+<div data-bbox="197 586 789 710" data-label="Equation-Block">
+<math display="block">\begin{aligned} \psi &amp;= \frac{2}{\sqrt{v}} \cos \left( \frac{1}{\hbar} \int_a^x p \, dx + \frac{1}{2} i\pi \right) \\ &amp;= \frac{1}{\sqrt{v}} \exp \left( \frac{i}{\hbar} \int_a^x p \, dx + \frac{1}{2} i\pi \right) + \frac{1}{\sqrt{v}} \exp \left( -\frac{i}{\hbar} \int_a^x p \, dx - \frac{1}{2} i\pi \right). \end{aligned}</math>
+</div>
+<div data-bbox="130 727 859 852" data-label="Text">
+<p>This first term (which becomes a plane wave <math>\psi = e^{i(t/h)px}</math> as <math>x \rightarrow -\infty</math>) represents a wave incident on the barrier, and the second a reflected wave. The normalization chosen corresponds to a unit current density in the incident wave, and therefore <math>D</math>, the current density in the transmitted wave, is equal to the required transmission coefficient for the barrier. Note that this formula is applicable only if the exponent is large, so that <math>D</math> itself is small. <math>\dagger</math></p>
+</div>
+<div data-bbox="132 863 862 906" data-label="Footnote">
+<p><math>\dagger</math> The exponential smallness of <math>D</math> is related to the fact that the amplitudes of the incident and reflected waves in region I are found to be the same; the exponentially small difference between them is lost in the quasi-classical approximation.</p>
+</div>

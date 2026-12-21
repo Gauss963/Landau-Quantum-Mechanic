@@ -1,0 +1,57 @@
+<div data-bbox="134 64 170 83" data-label="Page-Header">§23</div>
+<div data-bbox="402 63 590 81" data-label="Page-Header">The linear oscillator</div>
+<div data-bbox="834 63 863 79" data-label="Page-Header">69</div>
+<div data-bbox="134 88 863 124" data-label="Text">
+<p>The result (23.5) can also be obtained by solving Schrödinger's equation. For an oscillator, this has the form</p>
+</div>
+<div data-bbox="353 134 863 172" data-label="Equation-Block">
+<math display="block">\frac{d^2\psi}{dx^2} + \frac{2m}{\hbar^2}(E - \frac{1}{2}m\omega^2x^2)\psi = 0. \quad (23.6)</math>
+</div>
+<div data-bbox="132 187 860 224" data-label="Text">
+<p>Here it is convenient to introduce, instead of the coordinate <math>x</math>, the dimensionless variable <math>\xi</math> by the relation</p>
+</div>
+<div data-bbox="427 231 864 250" data-label="Equation-Block">
+<math display="block">\xi = \sqrt{(m\omega/\hbar)x}. \quad (23.7)</math>
+</div>
+<div data-bbox="134 262 400 280" data-label="Text">
+<p>Then we have the equation</p>
+</div>
+<div data-bbox="383 290 865 310" data-label="Equation-Block">
+<math display="block">\psi'' + [(2E/\hbar\omega) - \xi^2]\psi = 0; \quad (23.8)</math>
+</div>
+<div data-bbox="134 321 668 340" data-label="Text">
+<p>here the prime denotes differentiation with respect to <math>\xi</math>.</p>
+</div>
+<div data-bbox="134 339 867 446" data-label="Text">
+<p>For large <math>\xi</math>, we can neglect <math>2E/\hbar\omega</math> in comparison with <math>\xi^2</math>; the equation <math>\psi'' = \xi^2\psi</math> has the asymptotic integrals <math>\psi = e^{\pm it^2}</math> (for differentiation of this function gives <math>\psi'' = \xi^2\psi</math> on neglecting terms of order less than that of the term retained). Since the wave function <math>\psi</math> must remain finite as <math>\xi \rightarrow \pm\infty</math>, the index must be taken with the minus sign. It is therefore natural to make in equation (23.8) the substitution</p>
+</div>
+<div data-bbox="440 453 866 472" data-label="Equation-Block">
+<math display="block">\psi = e^{-t^2/2} \chi(\xi). \quad (23.9)</math>
+</div>
+<div data-bbox="136 483 864 521" data-label="Text">
+<p>For the function <math>\chi(\xi)</math> we obtain the equation (with the notation <math>(2E/\hbar\omega) - \xi^2 = 2n</math>; since we already know that <math>E &gt; 0</math>, we have <math>n &gt; -\frac{1}{2}</math>)</p>
+</div>
+<div data-bbox="407 529 866 548" data-label="Equation-Block">
+<math display="block">x'' - 2\xi\chi' + 2n\chi = 0, \quad (23.10)</math>
+</div>
+<div data-bbox="136 560 867 614" data-label="Text">
+<p>where the function <math>\chi</math> must be finite for all finite <math>\xi</math>, and for <math>\xi \rightarrow \pm\infty</math> must not tend to infinity more rapidly than every finite power of <math>\xi</math> (in order that the function <math>\psi</math> should tend to zero).</p>
+</div>
+<div data-bbox="136 612 869 721" data-label="Text">
+<p>Such solutions of equation (23.10) exist only for positive integral (and zero) values of <math>n</math> (see §a of the Mathematical Appendices); this gives the eigenvalues (23.5) for the energy, which we know already. The solutions of equation (23.10) corresponding to various integral values of <math>n</math> are <math>\chi = \text{constant} \times H_n(\xi)</math>, where <math>H_n(\xi)</math> are what are called <i>Hermite polynomials</i>; these are polynomials of the <math>n</math>th degree in <math>\xi</math>, defined by the formula</p>
+</div>
+<div data-bbox="369 727 869 747" data-label="Equation-Block">
+<math display="block">H_n(\xi) = (-1)^n e^{it^2} d^n(e^{-t^2})/d\xi^n. \quad (23.11)</math>
+</div>
+<div data-bbox="136 758 864 793" data-label="Text">
+<p>Determining the constants so that the functions <math>\psi_n</math> satisfy the normalization condition</p>
+</div>
+<div data-bbox="427 790 586 828" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \psi_n^2(x) dx = 1,</math>
+</div>
+<div data-bbox="142 839 340 857" data-label="Text">
+<p>we obtain (see (a.7))</p>
+</div>
+<div data-bbox="278 860 871 900" data-label="Equation-Block">
+<math display="block">\psi_n(x) = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4} \frac{1}{2^{n/2}\sqrt{(n!)}} e^{-m\omega x^2/2\hbar} H_n(x\sqrt{[m\omega/\hbar]}). \quad (23.12)</math>
+</div>

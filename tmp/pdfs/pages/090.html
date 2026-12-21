@@ -1,0 +1,55 @@
+<div data-bbox="133 64 171 83" data-label="Page-Header">§23</div>
+<div data-bbox="406 64 596 82" data-label="Page-Header">The linear oscillator</div>
+<div data-bbox="833 64 863 80" data-label="Page-Header">73</div>
+<div data-bbox="133 90 863 119" data-label="Text">
+<p>(taking values from 0 to <math>\infty</math>) and the notation (we consider the discrete spectrum, so that <math>E &lt; 0</math>)</p>
+</div>
+<div data-bbox="338 117 863 133" data-label="Equation-Block">
+<math display="block">s = \sqrt{(-2mE)/a\hbar}, \quad n = \sqrt{(2mA)/a\hbar} - (s+\frac{1}{2}). \quad (1)</math>
+</div>
+<div data-bbox="133 148 481 164" data-label="Text">
+<p>Schrödinger's equation then takes the form</p>
+</div>
+<div data-bbox="363 175 635 206" data-label="Equation-Block">
+<math display="block">\psi'' + \frac{1}{\xi}\psi' + \left( -\frac{1}{2} + \frac{n+s+\frac{1}{2}}{\xi} - \frac{s^2}{\xi^2} \right) \psi = 0.</math>
+</div>
+<div data-bbox="133 223 863 265" data-label="Text">
+<p>As <math>\xi \rightarrow \infty</math>, the function <math>\psi</math> behaves asymptotically as <math>e^{\pm it}</math>, while as <math>\xi \rightarrow 0</math> it is proportional to <math>\xi^{\pm s}</math>. From considerations of finiteness we must choose the solution which behaves as <math>e^{-it}</math> as <math>\xi \rightarrow \infty</math> and as <math>\xi^2</math> as <math>\xi \rightarrow 0</math>. We make the substitution</p>
+</div>
+<div data-bbox="445 274 555 289" data-label="Equation-Block">
+<math display="block">\psi = e^{-i/2} \xi^s w(\xi)</math>
+</div>
+<div data-bbox="133 299 370 313" data-label="Text">
+<p>and obtain for <math>w</math> the equation</p>
+</div>
+<div data-bbox="396 318 863 334" data-label="Equation-Block">
+<math display="block">\xi w'' + (2s+1-\xi) w' + nw = 0, \quad (2)</math>
+</div>
+<div data-bbox="133 349 863 392" data-label="Text">
+<p>which has to be solved with the conditions that <math>w</math> is finite as <math>\xi \rightarrow 0</math>, while as <math>\xi \rightarrow \infty</math>, <math>w</math> tends to infinity not more rapidly than every finite power of <math>\xi</math>. Equation (2) is the equation for a confluent hypergeometric function (see §d of the Mathematical Appendices):</p>
+</div>
+<div data-bbox="423 401 574 416" data-label="Equation-Block">
+<math display="block">w = F(-n, 2s+1, \xi).</math>
+</div>
+<div data-bbox="133 429 863 471" data-label="Text">
+<p>A solution satisfying the required conditions is obtained for non-negative integral <math>n</math> (when the function <math>F</math> reduces to a polynomial). According to the definitions (1), we thus obtain for the energy levels the values</p>
+</div>
+<div data-bbox="380 478 611 508" data-label="Equation-Block">
+<math display="block">-E_n = A \left[ 1 - \frac{\alpha \hbar}{\sqrt{(2mA)}} (n+\frac{1}{2}) \right]^2,</math>
+</div>
+<div data-bbox="133 537 866 593" data-label="Text">
+<p>where <math>n</math> takes positive integral values from zero to the greatest value for which <math>\sqrt{(2mA)}/\alpha \hbar &gt; n+\frac{1}{2}</math> (so that the parameter <math>s</math> is positive in accordance with its definition). Thus the discrete spectrum contains only a limited number of levels. If <math>\sqrt{(2mA)}/\alpha \hbar &lt; \frac{1}{2}</math>, there is no discrete spectrum at all.</p>
+</div>
+<div data-bbox="311 610 688 762" data-label="Figure"><img/></div>
+<div data-bbox="473 765 528 779" data-label="Caption">
+<p>FIG. 4</p>
+</div>
+<div data-bbox="153 813 758 829" data-label="Text">
+<p><b>PROBLEM 5.</b> The same as Problem 4, but with <math>U = -U_0/\cosh^2 \alpha x</math> (Fig. 4).</p>
+</div>
+<div data-bbox="135 830 866 860" data-label="Text">
+<p><b>SOLUTION.</b> The spectrum of positive eigenvalues of the energy is continuous, while that of negative values is discrete; we shall consider the latter. Schrödinger's equation is</p>
+</div>
+<div data-bbox="392 874 604 904" data-label="Equation-Block">
+<math display="block">\frac{d^2\psi}{dx^2} + \frac{2m}{\hbar^2} \left( E + \frac{U_0}{\cosh^2 \alpha x} \right) \psi = 0.</math>
+</div>

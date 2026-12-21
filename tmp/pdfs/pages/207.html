@@ -1,0 +1,70 @@
+<div data-bbox="134 64 171 81" data-label="Page-Header">190</div>
+<div data-bbox="377 63 615 82" data-label="Page-Header">The Quasi-Classical Case</div>
+<div data-bbox="819 64 857 82" data-label="Page-Header">§51</div>
+<div data-bbox="435 96 556 109" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="135 114 861 143" data-label="Text">
+<p><b>PROBLEM 1.</b> Calculate the quasi-classical matrix elements (exponential factor only) in a field <math>U = U_0 e^{-\alpha x}</math>.</p>
+</div>
+<div data-bbox="135 145 860 174" data-label="Text">
+<p><b>SOLUTION.</b> <math>U(x)</math> becomes infinite only for <math>x \rightarrow -\infty</math>. Accordingly, we put <math>x_0 = -\infty</math> in (51.6). We can extend the integration to <math>+\infty</math>.</p>
+</div>
+<div data-bbox="135 172 863 200" data-label="Text">
+<p>Each of the integrals diverges at the lower limit. Hence we first calculate them from <math>-x</math> to <math>\infty</math>, and then pass to the limit <math>x \rightarrow \infty</math>. We find</p>
+</div>
+<div data-bbox="427 214 568 228" data-label="Equation-Block">
+<math display="block">f_{12} \sim e^{-(\pi m/a) N v_1 - v_1},</math>
+</div>
+<div data-bbox="135 238 865 267" data-label="Text">
+<p>where <math>v_1 = \sqrt{(2E_1/m)}</math>, <math>v_2 = \sqrt{(2E_2/m)}</math> are the velocities of the particle at infinity (<math>x \rightarrow \infty</math>), where the motion is free.</p>
+</div>
+<div data-bbox="135 273 863 302" data-label="Text">
+<p><b>PROBLEM 2.</b> The same as Problem 1, but in a Coulomb field <math>U = \alpha/r</math>, for transitions between states with <math>l = 0</math>.</p>
+</div>
+<div data-bbox="135 304 864 334" data-label="Text">
+<p><b>SOLUTION.</b> The only singular point of the function <math>U(r)</math> is <math>r = 0</math>. The corresponding integral has been calculated in §50, Problem 2. As a result we have by formula (51.8)</p>
+</div>
+<div data-bbox="408 348 598 379" data-label="Equation-Block">
+<math display="block">f_{12} \sim \exp \left[ \frac{\pi \alpha}{\hbar} \left( \frac{1}{v_2} - \frac{1}{v_1} \right) \right].</math>
+</div>
+<div data-bbox="135 388 860 416" data-label="Text">
+<p><b>PROBLEM 3.</b> The same as Problem 1, but for an anharmonic oscillator with potential energy <math>U(x) = \frac{1}{2} m \omega^2 x^2 + \beta x^4</math>, under the condition</p>
+</div>
+<div data-bbox="411 426 860 442" data-label="Equation-Block">
+<math display="block">\hbar \omega \ll E_1, E_2 \ll m^2 \omega^4 / \beta. \quad (1)</math>
+</div>
+<div data-bbox="135 453 861 494" data-label="Text">
+<p><b>SOLUTION.</b> The generalization of the analysis given in the text to the case of finite motion shows that (51.6) remains valid. As <math>x_0</math> we must take the points <math>x \rightarrow \pm \infty</math>, both of which give contributions of the same order. Then</p>
+</div>
+<div data-bbox="246 502 746 552" data-label="Equation-Block">
+<math display="block">f_{12} \sim \exp \left( -\frac{1}{\hbar} \left[ \int_{a_2}^x \sqrt{[2m(U - E_2)]} dx - \int_{a_1}^x \sqrt{[2m(U - E_1)]} dx \right] \right).</math>
+</div>
+<div data-bbox="135 559 650 574" data-label="Text">
+<p>With the condition (1), the main contribution comes from the range</p>
+</div>
+<div data-bbox="331 584 860 601" data-label="Equation-Block">
+<math display="block">\sqrt{(E_1/m\omega^2)}, \quad \sqrt{(E_2/m\omega^2)} \ll |x| \ll \sqrt{(m\omega^2/\beta)}, \quad (2)</math>
+</div>
+<div data-bbox="135 611 207 626" data-label="Text">
+<p>in which</p>
+</div>
+<div data-bbox="417 637 578 654" data-label="Equation-Block">
+<math display="block">\frac{1}{2} m \omega^2 x^2 \gg E_1, E_2, \beta x^4.</math>
+</div>
+<div data-bbox="135 664 862 692" data-label="Text">
+<p>Expanding the exponent in powers of <math>E_{1,2}/U</math> (the zero-order terms cancel) and neglecting <math>\beta x^4</math>, we have</p>
+</div>
+<div data-bbox="354 700 639 735" data-label="Equation-Block">
+<math display="block">f_{12} \sim \exp \left( -\frac{E_2}{\hbar \omega} \int \frac{d|x|}{|x|} + \frac{E_1}{\hbar \omega} \int \frac{d|x|}{|x|} \right).</math>
+</div>
+<div data-bbox="135 742 862 772" data-label="Text">
+<p>The logarithmically divergent integrals are to be cut off at the ends of the range (2): <math>x \sim \sqrt{(m\omega^2/\beta)}</math> above and <math>x \sim a_2 \sim \sqrt{(E_2/m\omega^2)}</math>, <math>x \sim a_1 \sim \sqrt{(E_1/m\omega^2)}</math> below. The result is</p>
+</div>
+<div data-bbox="329 783 665 817" data-label="Equation-Block">
+<math display="block">f_{12} \sim \exp \left( -\frac{E_2}{2\hbar \omega} \log \frac{m^2 \omega^4}{\beta E_2} + \frac{E_1}{2\hbar \omega} \log \frac{m^2 \omega^4}{\beta E_1} \right).</math>
+</div>
+<div data-bbox="135 829 680 846" data-label="Text">
+<p>With the state numbers <math>n_1 \approx (E_1/\hbar \omega)</math>, <math>n_2 \approx (E_2/\hbar \omega)</math>, we can write this as</p>
+</div>
+<div data-bbox="404 852 586 886" data-label="Equation-Block">
+<math display="block">f_{12} \sim \frac{n_2^{n_1/2}}{n_1^{n_1/2}} \left( \frac{\beta \hbar}{m\omega^3} \right)^{n_2} n_1^{-n_1/2}</math>
+</div>

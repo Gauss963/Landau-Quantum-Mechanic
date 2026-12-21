@@ -1,0 +1,54 @@
+<div data-bbox="137 63 176 82" data-label="Page-Header">§79</div>
+<div data-bbox="347 63 650 81" data-label="Page-Header">The intersection of electron terms</div>
+<div data-bbox="820 63 861 80" data-label="Page-Header">303</div>
+<div data-bbox="134 85 861 140" data-label="Text">
+<p>determine the values of the terms <math>U_1(r)</math>, <math>U_2(r)</math> at the point <math>r_0 + \delta r</math> by means of perturbation theory, <math>\mathcal{V}</math> being regarded as a perturbation to the operator <math>\hat{H}_0</math>.</p>
+</div>
+<div data-bbox="134 139 861 263" data-label="Text">
+<p>The ordinary method of perturbation theory is here inapplicable, however, since the eigenvalues <math>E_1, E_2</math> of the energy in the unperturbed problem are very close to each other, and their difference is in general not large compared with the magnitude of the perturbation; the condition (38.9) is not fulfilled. Since, in the limit as the difference <math>E_2 - E_1</math> tends to zero, we have the case of degenerate eigenvalues, it is natural to attempt to apply to the case of close eigenvalues a method similar to that developed in §39.</p>
+</div>
+<div data-bbox="134 262 863 317" data-label="Text">
+<p>Let <math>\psi_1, \psi_2</math> be the eigenfunctions of the unperturbed operator <math>\hat{H}_0</math> which correspond to the energies <math>E_1, E_2</math>. As an initial zero-order approximation we take, instead of <math>\psi_1</math> and <math>\psi_2</math> themselves, linear combinations of them of the form</p>
+</div>
+<div data-bbox="427 326 863 345" data-label="Equation-Block">
+<math display="block">\psi = c_1\psi_1 + c_2\psi_2. \quad (79.1)</math>
+</div>
+<div data-bbox="136 357 650 377" data-label="Text">
+<p>Substituting this expression in the perturbed equation</p>
+</div>
+<div data-bbox="418 387 863 406" data-label="Equation-Block">
+<math display="block">(\hat{H}_0 + \mathcal{V})\psi = E\psi, \quad (79.2)</math>
+</div>
+<div data-bbox="136 415 231 432" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="321 439 671 460" data-label="Equation-Block">
+<math display="block">c_1(E_1 + \mathcal{V} - E)\psi_1 + c_2(E_2 + \mathcal{V} - E)\psi_2 = 0.</math>
+</div>
+<div data-bbox="136 472 861 508" data-label="Text">
+<p>Multiplying this equation on the left by <math>\psi_1^*</math> and <math>\psi_2^*</math> in turn, and integrating, we have two algebraic equations:</p>
+</div>
+<div data-bbox="366 518 863 566" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} c_1(E_1 + \mathcal{V}_{11} - E) + c_2 V_{12} &amp;= 0, \\ c_1 V_{21} + c_2(E_2 + \mathcal{V}_{22} - E) &amp;= 0, \end{aligned} \right\} \quad (79.3)</math>
+</div>
+<div data-bbox="136 579 864 618" data-label="Text">
+<p>Since the operator <math>\mathcal{V}</math> is Hermitian, the matrix elements <math>V_{11}</math> and <math>V_{22}</math> are real, while <math>V_{12} = V_{21}^*</math>. The compatibility condition for these equations is</p>
+</div>
+<div data-bbox="336 629 670 672" data-label="Equation-Block">
+<math display="block">\left| \begin{array}{cc} E_1 + \mathcal{V}_{11} - E &amp; V_{12} \\ V_{21} &amp; E_2 + \mathcal{V}_{22} - E \end{array} \right| = 0,</math>
+</div>
+<div data-bbox="138 686 214 701" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="226 713 868 733" data-label="Equation-Block">
+<math display="block">E = \frac{1}{2}(E_1 + E_2 + \mathcal{V}_{11} + \mathcal{V}_{22}) \pm \sqrt{[\frac{1}{2}(E_1 - E_2 + \mathcal{V}_{11} - \mathcal{V}_{22})^2 + |\mathcal{V}_{12}|^2]}. \quad (79.4)</math>
+</div>
+<div data-bbox="140 744 867 779" data-label="Text">
+<p>This formula gives the required eigenvalues of the energy in the first approximation.</p>
+</div>
+<div data-bbox="140 779 869 868" data-label="Text">
+<p>If the energy values of the two terms become equal at the point <math>r_0 + \delta r</math> (i.e. the terms intersect), this means that the two values of <math>E</math> given by formula (79.4) are the same. For this to happen, the expression under the radical in (79.4) must vanish. Since it is the sum of two squares, we obtain, as the condition for there to be points of intersection of the terms, the equations</p>
+</div>
+<div data-bbox="347 879 868 898" data-label="Equation-Block">
+<math display="block">E_1 - E_2 + \mathcal{V}_{11} - \mathcal{V}_{22} = 0, \quad \mathcal{V}_{12} = 0. \quad (79.5)</math>
+</div>

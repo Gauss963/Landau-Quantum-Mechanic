@@ -14,3 +14,24 @@
  motion/.default=.55
 }
 
+
+% Projected symmetry elements in the point-group diagrams.
+\newcommand{\symplane}[2]{%
+  \draw[BodyBlue,fill=BodyBlue!10,fill opacity=.85]
+    (0,#2)--++(#1)--++(0,{-2*#2})--(0,-#2)--cycle;}
+\newcommand{\symrod}[2]{%
+  \foreach \s in {-1,1}{%
+    \draw[FieldTeal,thick] (0,0)--({\s*(#1)},{\s*(#2)}) ++(0,-.075)--++(0,.15);}}
+\newcommand{\sympole}[2]{%
+  \draw[ForceRed,thick] (0,-#2)--(0,#2);
+  \foreach \s in {-1,1}{\begin{scope}[shift={(0,{\s*#2})}]
+   \ifcase#1\or\or
+    \draw[ForceRed,fill=white] (0,0) ellipse (.142 and .064);
+   \or
+    \draw[ForceRed,fill=white] (-.136,.065)--(.136,.065)--(0,-.093)--cycle;
+   \or
+    \draw[ForceRed,fill=white] (-.14,-.067)--(.06,-.067)--(.14,.067)--(-.06,.067)--cycle;
+   \or\or
+    \draw[ForceRed,fill=white] (-.14,0)--(-.08,.066)--(.08,.066)--(.14,0)--(.08,-.066)--(-.08,-.066)--cycle;
+   \fi
+  \end{scope}}}

@@ -1,0 +1,54 @@
+<div data-bbox="134 63 172 80" data-label="Page-Header">112</div>
+<div data-bbox="311 63 678 81" data-label="Page-Header">Motion in a Centrally Symmetric Field</div>
+<div data-bbox="818 63 859 81" data-label="Page-Header">§34</div>
+<div data-bbox="155 87 529 102" data-label="Text">
+<p>The wave functions of the stationary states are</p>
+</div>
+<div data-bbox="311 113 861 130" data-label="Equation-Block">
+<math display="block">\psi_{n,n,n} = \text{constant} \times e^{-i\tau'/\hbar} H_n(\alpha x) H_n(\alpha y) H_n(\alpha z), \quad (1)</math>
+</div>
+<div data-bbox="135 139 863 193" data-label="Text">
+<p>where <math>\alpha = \sqrt{(m\omega/\hbar)}</math> and <math>m</math> is the mass of the particle. When the sign of the coordinate is changed, the polynomial <math>H_n</math> is multiplied by <math>(-1)^n</math>. The parity of the function (1) is therefore <math>(-1)^{n_1+n_2+n_3} = (-1)^n</math>. Taking linear combinations of these functions with a given sum <math>n_1 + n_2 + n_3 = n</math>, we can form the functions</p>
+</div>
+<div data-bbox="208 201 861 218" data-label="Equation-Block">
+<math display="block">\psi_{n,m} = \text{constant} \times e^{-i\tau'/\hbar} \tau' (1 + c_1 \tau^2 + \dots + c_{n-1} \tau^{n-1}) Y_{lm}(\theta, \phi) F(-\frac{1}{2}n + \frac{1}{2}l, l + \frac{1}{2}, \alpha^2 \tau^2), \quad (2)</math>
+</div>
+<div data-bbox="135 228 863 295" data-label="Text">
+<p>where <math>|m| = 0, 1, \dots, l</math> and <math>l</math> takes the values 0, 2, ..., <math>n</math> for even <math>n</math> and 1, 3, ..., <math>n</math> for odd <math>n</math>; <math>F</math> is the confluent hypergeometric function. This is evident from a comparison of the parities <math>(-1)^n</math> of the functions (1) and <math>(-1)^l</math> of the functions (2), which must be the same. This determines the possible values of the orbital angular momentum corresponding to the energy levels considered.</p>
+</div>
+<div data-bbox="135 294 862 322" data-label="Text">
+<p>The order of levels of the three-dimensional oscillator is, therefore, with the same notation as in Problems 2 and 3,</p>
+</div>
+<div data-bbox="352 331 644 346" data-label="Equation-Block">
+<math display="block">(1s), (1p), (1d, 2s), (1f, 2p), (1g, 2d, 3s), \dots,</math>
+</div>
+<div data-bbox="137 356 587 372" data-label="Text">
+<p>where the parentheses enclose sets of degenerate states.†</p>
+</div>
+<div data-bbox="135 397 487 415" data-label="Section-Header">
+<h3>§34. Resolution of a plane wave</h3>
+</div>
+<div data-bbox="133 419 860 470" data-label="Text">
+<p>Let us consider a free particle moving with a given momentum <math>p = k\hbar</math> in the positive direction of the <math>z</math>-axis. The wave function of such a particle is of the form</p>
+</div>
+<div data-bbox="405 474 581 490" data-label="Equation-Block">
+<math display="block">\psi = \text{constant} \times e^{ikz},</math>
+</div>
+<div data-bbox="135 501 860 606" data-label="Text">
+<p>Let us expand this function in terms of the wave functions <math>\psi_{klm}</math> of free motion with various angular momenta. Since, in the state considered, the energy has the definite value <math>k^2\hbar^2/2m</math>, it is clear that only functions with this <math>k</math> will appear in the required expansion. Moreover, since the function <math>e^{ikz}</math> has axial symmetry about the <math>z</math>-axis, its expansion can contain only functions independent of the angle <math>\phi</math>, i.e. functions with <math>m = 0</math>. Thus we must have</p>
+</div>
+<div data-bbox="329 612 649 649" data-label="Equation-Block">
+<math display="block">e^{ikz} = \sum_{l=0}^{\infty} a_l \psi_{kl0} = \sum_{l=0}^{\infty} a_l R_{kl} Y_{l0},</math>
+</div>
+<div data-bbox="136 668 865 703" data-label="Text">
+<p>where the <math>a_l</math> are constants. Substituting the expressions (28.8) and (33.9) for the functions <math>Y_{l0}</math> and <math>R_{kl}</math>, we obtain</p>
+</div>
+<div data-bbox="234 713 750 755" data-label="Equation-Block">
+<math display="block">e^{ikz} = \sum_{l=0}^{\infty} C_l P_l(\cos \theta) \left(\frac{r}{k}\right)^l \left(\frac{1}{r} \frac{d}{dr}\right)^l \frac{\sin kr}{kr} \quad (z = r \cos \theta),</math>
+</div>
+<div data-bbox="135 766 861 853" data-label="Text">
+<p>where the <math>C_l</math> are other constants. These constants are conveniently determined by comparing the coefficients of <math>(r \cos \theta)^n</math> in the expansions of the two sides of the equation in powers of <math>r</math>. On the right-hand side of the equation this term occurs only in the <math>n</math>th summand; for <math>l &gt; n</math>, the expansion of the radial function begins at a higher power of <math>r</math>, while for <math>l &lt; n</math> the polynomial</p>
+</div>
+<div data-bbox="134 870 863 898" data-label="Footnote">
+<p>† Note that levels with different angular momenta <math>l</math> are mutually degenerate; see the footnote at the end of §36.</p>
+</div>

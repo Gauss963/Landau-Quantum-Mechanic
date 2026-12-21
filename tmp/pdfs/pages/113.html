@@ -1,0 +1,54 @@
+<div data-bbox="135 63 163 80" data-label="Page-Header">96</div>
+<div data-bbox="405 63 596 81" data-label="Page-Header">Angular Momentum</div>
+<div data-bbox="820 63 861 81" data-label="Page-Header">§30</div>
+<div data-bbox="134 87 860 123" data-label="Text">
+<p>by finding, for example, the matrix elements of <math>n_z = \cos \theta</math> for a zero angular-momentum component, <math>m = 0</math>;</p>
+</div>
+<div data-bbox="270 136 716 179" data-label="Equation-Block">
+<math display="block">\langle l-1, 0 | n_z | l0 \rangle = \int_0^\pi \Theta_{l-1,0}^* \cos \theta \cdot \Theta_{l0} \sin \theta d\theta,</math>
+</div>
+<div data-bbox="134 199 861 219" data-label="Text">
+<p>with the functions <math>\Theta_{l0}</math> given by (28.11). The evaluation of the integral gives</p>
+</div>
+<div data-bbox="311 234 687 254" data-label="Equation-Block">
+<math display="block">\langle l-1, 0 | n_z | l0 \rangle = il/\sqrt{[(2l-1)(2l+1)]}.</math>
+</div>
+<div data-bbox="133 270 862 306" data-label="Text">
+<p>The matrix elements for transitions <math>l \rightarrow l</math> are zero (as for any polar vector of an individual particle; see (30.8) below). Comparison with (29.7) then gives</p>
+</div>
+<div data-bbox="319 322 861 367" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \langle l-1 | n | l \rangle &amp;= -\langle l | n | l-1 \rangle = i\sqrt{l}, \\ \langle l | n | l \rangle &amp;= 0. \end{aligned} \right\} \quad (29.14)</math>
+</div>
+<div data-bbox="439 393 550 406" data-label="Section-Header">
+<h4>PROBLEM</h4>
+</div>
+<div data-bbox="132 405 863 447" data-label="Text">
+<p>Average the tensor <math>n_i n_k - \frac{1}{2} \delta_{ik}</math> (where <math>n</math> is a unit vector along the radius vector of a particle) over a state where the magnitude but not the direction of the vector <math>l</math> is given (i.e. <math>l_z</math> is indeterminate).</p>
+</div>
+<div data-bbox="132 452 860 480" data-label="Text">
+<p><b>SOLUTION.</b> The required mean value is an operator which can be expressed in terms of the operator <math>\hat{l}</math> alone. We seek it in the form</p>
+</div>
+<div data-bbox="363 492 627 509" data-label="Equation-Block">
+<math display="block">\bar{n}_i \bar{n}_k - \frac{1}{2} \delta_{ik} = a[l_i l_k + l_k l_i - \frac{1}{2} \delta_{ik} l(l+1)];</math>
+</div>
+<div data-bbox="132 519 862 600" data-label="Text">
+<p>this is the most general symmetrical tensor of rank two with zero trace that can be formed from the components of <math>\hat{l}</math>. To determine the constant <math>a</math> we multiply this equation on the left by <math>l_i</math> and on the right by <math>l_k</math> (summing over <math>i</math> and <math>k</math>). Since the vector <math>n</math> is perpendicular to the vector <math>\hat{l}</math> in <math>\hat{l} = \hat{l} \times \hat{p}</math>, we have <math>n_i l_i = 0</math>. The product <math>l_i l_k l_k = (\hat{l}^2)^2</math> is replaced by its eigenvalue <math>l^2(l+1)^2</math>, and the product <math>l_i l_k l_i l_k</math> is transformed by means of the commutation relations (26.7) as follows:</p>
+</div>
+<div data-bbox="385 604 603 701" data-label="Equation-Block">
+<math display="block">\begin{aligned} l_i l_k l_i l_k &amp;= l_i l_k l_k - i e_{ik} l_i l_k l_k \\ &amp;= (\hat{l}^2)^2 - \frac{1}{2} i e_{ik} l_i (l_i l_k - l_k l_i) \\ &amp;= (\hat{l}^2)^2 + \frac{1}{2} e_{ik} i e_{ik} l_i l_k \\ &amp;= (\hat{l}^2)^2 - \hat{l}^2 \\ &amp;= l^2(l+1)^2 - l(l+1) \end{aligned}</math>
+</div>
+<div data-bbox="132 713 791 729" data-label="Text">
+<p>(using the fact that <math>e_{ik} i e_{mk} = 2\delta_{im}</math>). After a simple reduction we obtain the result</p>
+</div>
+<div data-bbox="417 741 583 756" data-label="Equation-Block">
+<math display="block">a = -1/(2l-1)(2l+3).</math>
+</div>
+<div data-bbox="132 798 362 816" data-label="Section-Header">
+<h3>§30. Parity of a state</h3>
+</div>
+<div data-bbox="130 820 859 857" data-label="Text">
+<p>Besides the parallel displacements and rotations of the coordinate system, the invariance under which represents the homogeneity and isotropy of space</p>
+</div>
+<div data-bbox="132 872 862 900" data-label="Footnote">
+<p>† By <math>l-1</math> times integrating by parts with <math>d \cos \theta</math>; the general formula for integrals of this type is (107.14).</p>
+</div>

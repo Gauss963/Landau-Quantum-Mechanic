@@ -1,0 +1,69 @@
+<div data-bbox="134 63 162 80" data-label="Page-Header">70</div>
+<div data-bbox="385 63 600 83" data-label="Page-Header">Schrödinger's Equation</div>
+<div data-bbox="820 65 859 83" data-label="Page-Header">§23</div>
+<div data-bbox="134 87 568 104" data-label="Text">
+<p>Thus the wave function of the normal state is</p>
+</div>
+<div data-bbox="371 113 861 132" data-label="Equation-Block">
+<math display="block">\psi_0(x) = (m\omega/\pi\hbar)^{1/4} e^{-m\omega x^2/2\hbar}. \quad (23.13)</math>
+</div>
+<div data-bbox="134 140 615 158" data-label="Text">
+<p>It has no zeros for finite <math>x</math>, which is as it should be.</p>
+</div>
+<div data-bbox="134 158 861 221" data-label="Text">
+<p>By calculating the integrals <math>\int_0^\infty \psi_n \psi_m \xi d\xi</math>, we can determine the matrix elements of the coordinate; this calculation leads, of course, to the same values (23.4).</p>
+</div>
+<div data-bbox="134 221 863 275" data-label="Text">
+<p>Finally, we shall show how the wave functions <math>\psi_n</math> may be calculated by the matrix method. We notice that, in the matrices of the operators <math>\hat{x} \pm i\omega\hat{x}</math>, the only elements different from zero are</p>
+</div>
+<div data-bbox="273 283 863 302" data-label="Equation-Block">
+<math display="block">(\hat{x} - i\omega x)_{n-1,n} = -(\hat{x} + i\omega x)_{n,n-1} = -i\sqrt{(2\omega\hbar n/m)}. \quad (23.14)</math>
+</div>
+<div data-bbox="134 309 863 345" data-label="Text">
+<p>Using the general formula (11.11), and taking into account the fact that <math>\psi_{-1} \equiv 0</math>, we conclude that</p>
+</div>
+<div data-bbox="420 353 567 372" data-label="Equation-Block">
+<math display="block">(\hat{x} - i\omega x)\psi_0 = 0.</math>
+</div>
+<div data-bbox="134 379 858 399" data-label="Text">
+<p>After substituting the expression <math>\hat{x} = -i(\hbar/m)d/dx</math>, we obtain the equation</p>
+</div>
+<div data-bbox="380 406 610 425" data-label="Equation-Block">
+<math display="block">d\psi_0/dx = -(m\omega/\hbar)x\psi_0,</math>
+</div>
+<div data-bbox="134 432 603 450" data-label="Text">
+<p>whose normalized solution is (23.13). And, since</p>
+</div>
+<div data-bbox="273 458 755 478" data-label="Equation-Block">
+<math display="block">(\hat{x} + i\omega\hat{x})\psi_{n-1} = (\hat{x} + i\omega x)_{n,n-1}\psi_n = i\sqrt{(2\omega\hbar n/m)}\psi_n,</math>
+</div>
+<div data-bbox="134 485 456 502" data-label="Text">
+<p>we obtain the recurrence formula</p>
+</div>
+<div data-bbox="214 511 769 576" data-label="Equation-Block">
+<math display="block">\begin{aligned} \psi_n &amp;= \sqrt{(m/2\omega\hbar n)}[-(\hbar/m)d/dx + \omega x]\psi_{n-1} \\ &amp;= \frac{1}{\sqrt{(2n)}} \left( -\frac{d}{d\xi} + \xi \right) \psi_{n-1} = -\frac{1}{\sqrt{(2n)}} \frac{d}{d\xi} (e^{\xi^2/2} \psi_{n-1}); \end{aligned}</math>
+</div>
+<div data-bbox="134 585 861 621" data-label="Text">
+<p>when this is applied <math>n</math> times to the function (23.13), we obtain the expression (23.12) for the normalized functions <math>\psi_n</math>.</p>
+</div>
+<div data-bbox="436 666 557 680" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="134 686 861 713" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the probability distribution of the various values of the momentum for an oscillator.</p>
+</div>
+<div data-bbox="134 716 863 773" data-label="Text">
+<p><b>SOLUTION.</b> Instead of expanding the wave function of the stationary state in terms of the eigenfunctions of momentum, it is simpler in the case of the oscillator to start directly from Schrödinger's equation in the momentum representation. Substituting in (23.1) the coordinate operator <math>\hat{x} = i\hbar d/dp</math> (15.12), we obtain the Hamiltonian in the <math>p</math> representation,</p>
+</div>
+<div data-bbox="390 780 605 797" data-label="Equation-Block">
+<math display="block">\hat{H} = \frac{1}{2}p^2/m - \frac{1}{2}m\omega^2\hbar^2/d^2/dp^2.</math>
+</div>
+<div data-bbox="134 807 863 835" data-label="Text">
+<p>The corresponding Schrödinger's equation <math>\hat{H}a(p) = Ea(p)</math> for the wave function <math>a(p)</math> in the momentum representation is</p>
+</div>
+<div data-bbox="380 843 610 875" data-label="Equation-Block">
+<math display="block">\frac{d^2a(p)}{dp^2} + \frac{2}{m\omega^2\hbar^2} \left( E - \frac{p^2}{2m} \right) a(p) = 0.</math>
+</div>
+<div data-bbox="134 884 859 900" data-label="Text">
+<p>This equation is of exactly the same form as (23.6); hence its solutions can be written down</p>
+</div>

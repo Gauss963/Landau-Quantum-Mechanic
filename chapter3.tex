@@ -8,7 +8,7 @@
 The form of the Hamiltonian for a free particle is established by the general requirements imposed by the homogeneity and isotropy of space and by Galileo's relativity principle. In classical mechanics, these requirements lead to a quadratic dependence of the energy of the particle on its momentum: $E = p^2/2m$, where the constant $m$ is called the mass of the particle (see \emph{Mechanics}, \S{}4). In quantum mechanics, the same requirements lead to a corresponding relation for the energy and momentum eigenvalues, these quantities being conserved and simultaneously measurable (for a free particle).
 
 If the relation $E = p^2/2m$ holds for every eigenvalue of the energy and momentum, the same relation must hold for their operators also:
-\[\hat{H} = (1/2m)(\hat{p}_e^2 + \hat{p}_v^2 + \hat{p}_s^2).\tag{17.1}\]
+\[\hat{H} = (1/2m)(\hat{p}_x^2 + \hat{p}_y^2 + \hat{p}_z^2).\tag{17.1}\]
 Substituting here from (15.2), we obtain the Hamiltonian of a freely moving particle in the form
 \[\hat{H} = -(\hbar^2/2m)\Delta,\tag{17.2}\]
 where $\Delta = \partial^2/\partial x^2 + \partial^2/\partial y^2 + \partial^2/\partial z^2$ is the Laplacian operator.
@@ -34,13 +34,13 @@ The equations (17.6) and (17.7) were obtained by Schrödinger in 1926 and are ca
 For a free particle, equation (17.7) has the form
 \[(\hbar^2/2m)\Delta\psi + E\psi = 0.\tag{17.8}\]
 This equation has solutions finite in all space for any positive value of the energy $E$. For states with definite directions of motion, these solutions are eigenfunctions of the momentum operator, with $E = p^2/2m$. The complete (time-dependent) wave functions of such stationary states are
-\[\Psi = \text{constant} \times e^{-(i/\hbar)Et + (i/\hbar)\mathbf{p}\cdot\mathbf{r}}\tag{17.9}\]
+\[\Psi = \text{constant} \times \e^{-(\ii/\hbar)Et + (\ii/\hbar)\mathbf{p}\cdot\mathbf{r}}\tag{17.9}\]
 Each such function, a \emph{plane wave}, describes a state in which the particle has a definite energy $E$ and momentum $\mathbf{p}$. The angular frequency of this wave is $E/\hbar$ and its wave vector $\mathbf{k} = \mathbf{p}/\hbar$; the corresponding wavelength $2\pi\hbar/p$ is called the \emph{de Broglie wavelength} of the particle.\fn{The idea of a wave related to a particle was first introduced by L. de Broglie in 1924.}
 
 The energy spectrum of a freely moving particle is thus found to be continuous, extending from zero to $+\infty$. Each of these eigenvalues (except $E = 0$) is degenerate, and the degeneracy is infinite. For there corresponds to every value of $E$, different from zero, an infinite number of eigenfunctions (17.9), differing in the direction of the vector $\mathbf{p}$, which has a constant absolute magnitude.
 
-Let us enquire how the passage to the limit of classical mechanics occurs in Schrödinger's equation, considering for simplicity only a single particle in an external field. Substituting in Schrödinger's equation (17.6) the limiting expression (6.1) for the wave function, $\Psi = a\e^{\ii /\hbar S}$, we obtain, on performing the differentiation,
-\[\frac{\partial S}{\partial t} - \ii \hbar\frac{\partial a}{\partial t} + \frac{a}{2m}(\nabla S)^2 - \frac{\ii \hbar}{2m}a\Delta S - \frac{\ii \hbar}{m}\nabla S \cdot \nabla a - \frac{\hbar^2}{2m}\Delta a + Ua = 0.\]
+Let us enquire how the passage to the limit of classical mechanics occurs in Schrödinger's equation, considering for simplicity only a single particle in an external field. Substituting in Schrödinger's equation (17.6) the limiting expression (6.1) for the wave function, $\Psi = a\e^{(\ii/\hbar) S}$, we obtain, on performing the differentiation,
+\[a\frac{\partial S}{\partial t} - \ii \hbar\frac{\partial a}{\partial t} + \frac{a}{2m}(\nabla S)^2 - \frac{\ii \hbar}{2m}a\Delta S - \frac{\ii \hbar}{m}\nabla S \cdot \nabla a - \frac{\hbar^2}{2m}\Delta a + Ua = 0.\]
 
 % Source PDF 69
 \origpage{52}%
@@ -49,7 +49,7 @@ In this equation there are purely real and purely imaginary terms (we recall tha
 \[\frac{\partial a}{\partial t} + \frac{a}{2m} \Delta S + \frac{1}{m} \nabla S \cdot \nabla a = 0.\]
 Neglecting the term containing $\hbar^2$ in the first of these equations, we obtain
 \[\frac{\partial S}{\partial t} + \frac{1}{2m}(\nabla S)^2 + U = 0,\tag{17.10}\]
-that is; the classical Hamilton-Jacobi equation for the action $S$ of a particle, as it should be. We see, incidentally, that, as $\hbar \rightarrow 0$, classical mechanics is valid as far as quantities of the first (and not only the zero) order in $\hbar$ inclusive.
+that is; the classical Hamilton--Jacobi equation for the action $S$ of a particle, as it should be. We see, incidentally, that, as $\hbar \rightarrow 0$, classical mechanics is valid as far as quantities of the first (and not only the zero) order in $\hbar$ inclusive.
 
 The second equation obtained above, on multiplication by $2a$, can be rewritten in the form
 \[\frac{\partial a^2}{\partial t} + \nabla\cdot \left( a^2 \frac{\nabla S}{m} \right) = 0.\tag{17.11}\]
@@ -62,10 +62,681 @@ Find the transformation law for the wave function in a Galilean transformation.
 \solution Let us apply the transformation to the wave function for free motion of a particle (a plane wave). Since any function $\Psi$ can be expanded in plane waves, this will also give the transformation law for any wave function.
 
 The plane waves in the frames of reference $K$ and $K'$ ($K'$ moving with velocity $\mathbf{V}$ relative to $K$) are
-\[\Psi(\mathbf{r}, t) = \text{constant} \times \e^{\ii (i/\hbar)(\mathbf{p} \cdot \mathbf{r} - Et)},\]
-\[\Psi''(\mathbf{r}', t) = \text{constant} \times \e^{\ii (i/\hbar)(\mathbf{p}' \cdot \mathbf{r}' - E't)},\]
+\[\Psi(\mathbf{r}, t) = \text{constant} \times \e^{(\ii/\hbar)(\mathbf{p} \cdot \mathbf{r} - Et)},\]
+\[\Psi'(\mathbf{r}', t) = \text{constant} \times \e^{(\ii/\hbar)(\mathbf{p}' \cdot \mathbf{r}' - E't)},\]
 where $\mathbf{r} = \mathbf{r}' + \mathbf{V}t$; the particle momenta and energies in the two frames are related by
 \[\mathbf{p} = \mathbf{p}' + m\mathbf{V}, \quad E = E' + \mathbf{V} \cdot \mathbf{p}' + \frac{1}{2}mV^2\]
 (see \emph{Mechanics}, \S{}8). Substitution of these expressions in $\Psi$ gives
-\[\begin{aligned} \Psi'(\mathbf{r}, t) &= \Psi''(\mathbf{r}', t) \exp \left[ -\frac{\ii}{\hbar} (m\mathbf{V} \cdot \mathbf{r}' + \frac{1}{2}mV^2 t) \right] \\ &= \Psi''(\mathbf{r} - \mathbf{V}t, t) \exp \left[ -\frac{\ii}{\hbar} (m\mathbf{V} \cdot \mathbf{r} - \frac{1}{2}mV^2 t) \right]. \end{aligned}\tag{1}\]
+\[\begin{aligned} \Psi(\mathbf{r}, t) &= \Psi'(\mathbf{r}', t) \exp \left[ \frac{\ii}{\hbar} (m\mathbf{V} \cdot \mathbf{r}' + \frac{1}{2}mV^2 t) \right] \\ &= \Psi'(\mathbf{r} - \mathbf{V}t, t) \exp \left[ \frac{\ii}{\hbar} (m\mathbf{V} \cdot \mathbf{r} - \frac{1}{2}mV^2 t) \right]. \end{aligned}\tag{1}\]
 This formula does not contain the parameters of the free motion of the particle, and gives the required general transformation law for the wave function of any state of the particle. For a system of particles, the exponent in (1) contains a summation over the particles.
+
+% Source PDF 70
+\origpage{53}%
+\section{The fundamental properties of Schrödinger's equation}
+
+The conditions which must be satisfied by solutions of Schrödinger's equation are very general in character. First of all, the wave function must be single-valued and continuous in all space. The requirement of continuity is maintained even in cases where the field $U(x, y, z)$ itself has a surface of discontinuity. At such a surface both the wave function and its derivatives must remain continuous. The continuity of the derivatives, however, does not hold if there is some surface beyond which the potential energy $U$ becomes infinite. A particle cannot penetrate at all into a region of space where $U = \infty$, i.e.~we must have $\psi = 0$ everywhere in this region. The continuity of $\psi$ means that $\psi$ vanishes at the boundary of this region; the derivatives of $\psi$, however, in general are discontinuous in this case.
+
+If the field $U(x, y, z)$ nowhere becomes infinite, then the wave function also must be finite in all space. The same condition must hold in cases where $U$ becomes infinite at some point but does so only as $1/r^s$ with $s < 2$ (see also \S{}35).
+
+Let $U_{\min}$ be the least value of the function $U(x, y, z)$. Since the Hamiltonian of a particle is the sum of two terms, the operators of the kinetic energy ($\hat{T}$) and of the potential energy, the mean value $\bar E$ of the energy in any state is equal to the sum $\bar T + \bar{U}$. But all the eigenvalues of the operator $\hat{T}$ (which is the Hamiltonian of a free particle) are positive; hence the mean value $\bar T \geq 0$. Recalling also the obvious inequality $\bar{U} > U_{\min}$, we find that $\bar E > U_{\min}$. Since this inequality holds for any state, it is clear that it is valid for all the eigenvalues of the energy:
+\[E_n > U_{\min}.\tag{18.1}\]
+Let us consider a particle moving in an external field which vanishes at infinity; we define the function $U(x, y, z)$, in the usual way, so that it vanishes at infinity. It is easy to see that the spectrum of negative eigenvalues of the energy will then be discrete, i.e.~all states with $E < 0$ in a field which vanishes at infinity are bound states. For, in the stationary states of a continuous spectrum, which correspond to infinite motion, the particle reaches infinity (see \S{}10); however, at sufficiently large distances the field may be neglected, the motion of the particle may be regarded as free, and the energy of a freely moving particle can only be positive.
+
+The positive eigenvalues, on the other hand, form a continuous spectrum and correspond to an infinite motion; for $E > 0$, Schrödinger's equation in general has no solutions (in the field concerned) for which the integral $\int |\psi|^2 \dd V$ converges.\fn{However, it must be mentioned that, for some particular mathematical forms of the function $U(x, y, z)$ (which have no physical significance), a discrete set of values may be absent from the otherwise continuous spectrum.}
+
+Attention must be drawn to the fact that, in quantum mechanics, a particle in a finite motion may be found in those regions of space where $E < U$; the probability $|\psi|^2$ of finding the particle tends rapidly to zero as the distance into such a region increases, yet it differs from zero at all finite distances.
+
+% Source PDF 71
+\origpage{54}%
+Here there is a fundamental difference from classical mechanics, in which a particle cannot penetrate into a region where $U > E$. In classical mechanics the impossibility of penetrating into this region is related to the fact that, for $E < U$, the kinetic energy would be negative, that is, the velocity would be imaginary. In quantum mechanics, the eigenvalues of the kinetic energy are likewise positive; nevertheless, we do not reach a contradiction here, since, if by a process of measurement a particle is localized at some definite point of space, the state of the particle is changed, as a result of this process, in such a way that it ceases in general to have any definite kinetic energy.
+
+If $U(x, y, z) > 0$ in all space (and $U \rightarrow 0$ at infinity), then, by the inequality (18.1), we have $E_n > 0$. Since, on the other hand, for $E > 0$ the spectrum must be continuous, we conclude that, in this case, the discrete spectrum is absent altogether, i.e.~only an infinite motion of the particle is possible.
+
+Let us suppose that, at some point (which we take as origin), $U$ tends to $-\infty$ in the manner
+\[U \approx -\alpha r^{-s} \quad (\alpha > 0).\tag{18.2}\]
+We consider a wave function finite in some small region (of radius $r_0$) about the origin, and equal to zero outside this region. The uncertainty in the values of the coordinates of a particle in such a wave packet is of the order of $r_0$; hence the uncertainty in the value of the momentum is $\sim \hbar/r_0$. The mean value of the kinetic energy in this state is of the order of $\hbar^2/mr_0^2$, and the mean value of the potential energy is $\sim -\alpha/r_0^s$. Let us first suppose that $s > 2$. Then the sum
+\[\hbar^2/mr_0^2 - \alpha/r_0^s\]
+takes arbitrarily large negative values for sufficiently small $r_0$. If, however, the mean energy can take such values, this always means that the energy has negative eigenvalues which are arbitrarily large in absolute value. The motion of the particle in a very small region of space near the origin corresponds to the energy levels with large $|E|$. The ``normal'' state corresponds to a particle at the origin itself, i.e.~the particle ``falls'' to the point $r = 0$.
+
+If, however, $s < 2$, the energy cannot take arbitrarily large negative values. The discrete spectrum begins at some finite negative value. In this case the particle does not fall to the centre. It should be mentioned that, in classical mechanics, the fall of a particle to the centre would be possible in principle in any attractive field (i.e.~for any positive $s$). The case $s = 2$ will be specially considered in \S{}35.
+
+Next, let us investigate how the nature of the energy spectrum depends on the behaviour of the field at large distances. We suppose that, as $r \rightarrow \infty$, the potential energy, which is negative, tends to zero according to the power law (18.2) ($r$ is now large in this formula), and consider a wave packet ``filling'' a spherical shell of large radius $r_0$ and thickness $\Delta r \ll r_0$. Then the order of magnitude of the kinetic energy is again $\hbar^2/m(\Delta r)^2$, and of the potential energy, $-\alpha/r_0^s$. We increase $r_0$, at the same time increasing $\Delta r$, in such a way that $\Delta r$ increases proportionally to $r_0$. If $s < 2$, then the sum $\hbar^2/m(\Delta r)^2 - \alpha/r_0^s$ becomes negative for sufficiently large $r_0$. Hence it follows that there
+% Source PDF 72
+\origpage{55}%
+are stationary states of negative energy, in which the particle may be found, with a fair probability, at large distances from the origin. This, however, means that there are levels of arbitrarily small negative energy (it must be recalled that the wave functions rapidly tend to zero in the region of space where $U > E$). Thus, in this case, the discrete spectrum contains an infinite number of levels, which become denser and denser towards the level $E = 0$.
+
+If the field diminishes as $-1/r^s$ at infinity, with $s > 2$, then there are not levels of arbitrarily small negative energy. The discrete spectrum terminates at a level with a non-zero absolute value, so that the total number of levels is finite.
+
+Schrödinger's equation for the wave functions $\psi$ of stationary states is real, as are the conditions imposed on its solution. Hence its solutions can always be taken as real.\fn{These assertions are not valid for systems in a magnetic field.} The eigenfunctions of non-degenerate values of the energy are automatically real, apart from the unimportant phase factor. For $\psi^*$ satisfies the same equation as $\psi$, and therefore must also be an eigenfunction for the same value of the energy; hence, if this value is not degenerate, $\psi$ and $\psi^*$ must be essentially the same, i.e.~they can differ only by a constant factor (of modulus unity). The wave functions corresponding to the same degenerate energy level need not be real, however, but by a suitable choice of linear combinations of them we can always obtain a set of real functions.
+
+The complete (time-dependent) wave functions $\Psi$ are determined by an equation in whose coefficients $\ii$ appears. This equation, however, retains the same form if we replace $t$ in it by $-t$ and at the same time take the complex conjugate.\fn{It is assumed that the potential energy $U$ does not depend explicitly on the time: the system is either closed or in a constant (non-magnetic) field.} Hence we can always choose the functions $\Psi$ in such a way that $\Psi$ and $\Psi^*$ differ only by the sign of the time.
+
+As is well known, the equations of classical mechanics are unchanged by \emph{time reversal}, i.e.~when the sign of the time is reversed. In quantum mechanics, the symmetry with respect to the two directions of time is expressed, as we see, in the invariance of the wave equation when the sign of $t$ is changed and $\Psi$ is simultaneously replaced by $\Psi^*$. However, it must be recalled that this symmetry here relates only to the equation, and not to the concept of measurement itself, which plays a fundamental part in quantum mechanics (as we have explained in detail in \S{}7).
+
+\section{The current density}
+
+In classical mechanics the velocity $\mathbf{v}$ of a particle is related to its momentum by $\mathbf{p} = m\mathbf{v}$. A similar relation holds between the corresponding operators in quantum mechanics, as we should expect. This is easily shown by calculating the operator $\hat{\mathbf{v}} = \widehat{\dot{\mathbf r}}$ by the general rule (9.2) for the differentiation of operators with respect to time:
+\[\hat{\mathbf{v}} = (\ii/\hbar)(\hat{H}\mathbf{r} - \mathbf r\hat{H}).\]
+
+% Source PDF 73
+\origpage{56}%
+Using the expression (17.5) for $\hat{H}$ and formula (16.5), we obtain
+\[\hat{\mathbf v} = \hat{\mathbf p}/m.\tag{19.1}\]
+Similar relations will clearly hold between the eigenvalues of the velocity and momentum, and between their mean values in any state.
+
+The velocity, like the momentum of a particle, cannot have a definite value simultaneously with the coordinates. But the velocity multiplied by an infinitely short time interval $\dd t$ gives the displacement of the particle in the time $\dd t$. Hence the fact that the velocity cannot exist at the same time as the coordinates means that, if the particle is at a definite point in space at some instant, it has no definite position at an infinitely close subsequent instant.
+
+We may notice a useful formula for the operator $\widehat{\dot f}$ of the derivative, with respect to time, of some quantity $f(\mathbf{r})$ which is a function of the radius vector of the particle. Bearing in mind that $f$ commutes with $U(\mathbf{r})$, we find
+\[\widehat{\dot f} = (\ii/\hbar)(\hat{H}f - f\hat{H}) = (\ii/2m\hbar)(\hat{\mathbf p}^2f - f\hat{\mathbf p}^2).\]
+Using (16.4), we can write
+\[\hat{\mathbf p}^2f = \hat{\mathbf p} \cdot (f\hat{\mathbf p} - \ii \hbar \nabla f),\]
+\[f\hat{\mathbf p}^2 = (\hat{\mathbf p}f + \ii \hbar \nabla f) \cdot \hat{\mathbf p}.\]
+Thus we obtain the required expression:
+\[\widehat{\dot f} = (1/2m)(\hat{\mathbf p} \cdot \nabla f + \nabla f \cdot \hat{\mathbf p}).\tag{19.2}\]
+Next, let us find the acceleration operator. We have
+\[\widehat{\dot{\mathbf v}} = (\ii/\hbar)(\hat{H}\hat{\mathbf v} - \hat{\mathbf v}\hat{H}) = (\ii/m\hbar)(\hat{H}\hat{\mathbf p} - \hat{\mathbf p}\hat{H}) = (\ii/m\hbar)(U\hat{\mathbf p} - \hat{\mathbf p}U).\]
+Using formula (16.4), we find
+\[m\widehat{\dot{\mathbf v}} = -\nabla U.\tag{19.3}\]
+This operator equation is exactly the same in form as the equation of motion (Newton's equation) in classical mechanics.
+
+The integral $\int |\Psi|^2 \dd V$, taken over some finite volume $V$, is the probability of finding the particle in this volume. Let us calculate the derivative of this probability with respect to time. We have
+\[\frac{\dd }{\dd t} \int |\Psi|^2 \dd V = \int \left( \Psi \frac{\partial \Psi^*}{\partial t} + \Psi^* \frac{\partial \Psi}{\partial t} \right) \dd V = \frac{\ii}{\hbar} \int (\Psi \hat{H}^* \Psi^* - \Psi^* \hat{H} \Psi) \dd V.\]
+Substituting here
+\[\hat{H} = \hat{H}^* = -(\hbar^2/2m)\Delta + U(x,y,z)\]
+and using the identity
+\[\Psi \Delta \Psi^* - \Psi^* \Delta \Psi = \nabla\cdot (\Psi \nabla \Psi^* - \Psi^* \nabla \Psi),\]
+% Source PDF 74
+\origpage{57}%
+we obtain
+\[\frac{\dd }{\dd t} \int |\Psi|^2 \dd V = - \int \nabla\cdot \mathbf{j} \dd V,\]
+where $\mathbf{j}$ denotes the vector\fn{If $\psi$ is written as $|\psi|\e^{\ii\alpha}$, then
+\[\mathbf{j} = (\hbar/m) |\psi|^2 \nabla \alpha.\tag{19.4a}\]}
+\[\begin{aligned} \mathbf{j} &= (\ii \hbar/2m)(\Psi \nabla \Psi^* - \Psi^* \nabla \Psi). \\ &= \frac{1}{2m} (\Psi \hat{\mathbf{p}}^* \Psi^* + \Psi^* \hat{\mathbf{p}} \Psi). \end{aligned}\tag{19.4}\]
+The integral of $\nabla\cdot \mathbf{j}$ can be transformed by Gauss's theorem into an integral over the closed surface which bounds the volume $V$:
+\[\frac{\dd }{\dd t} \int |\Psi|^2 \dd V = - \oint \mathbf{j} \cdot \dd \mathbf{f}.\tag{19.5}\]
+It is seen from this that the vector $\mathbf{j}$ may be called the \emph{probability current density} vector, or simply the \emph{current density}. The integral of this vector over a surface is the probability that the particle will cross the surface during unit time. The vector $\mathbf{j}$ and the probability density $|\Psi|^2$ satisfy the equation
+\[\partial |\Psi|^2 / \partial t + \nabla\cdot \mathbf{j} = 0,\tag{19.6}\]
+which is analogous to the classical equation of continuity.
+
+The wave function of free motion (the plane wave (17.9)) can be normalized so as to describe a flow of particles with unit current density (in which, on average, one particle crosses a unit cross-section of the flow per unit time). This function is then
+\[\Psi = \frac{1}{\sqrt{v}} \e^{-(\ii/\hbar)(Et - \mathbf{p} \cdot \mathbf{r})},\tag{19.7}\]
+where $v$ is the velocity of the particle, since substitution of this in (19.4) gives $\mathbf{j} = \mathbf{p}/mv$, i.e.~a unit vector in the direction of the motion.
+
+It is useful to show how the orthogonality of the wave functions of states with different energies follows immediately from Schrödinger's equation. Let $\psi_m$ and $\psi_n$ be two such functions; they satisfy the equations
+\[\begin{aligned} -(\hbar^2/2m) \Delta \psi_m + U \psi_m &= E_m \psi_m, \\ -(\hbar^2/2m) \Delta \psi_n^* + U \psi_n^* &= E_n \psi_n^*. \end{aligned}\]
+We multiply the first of these by $\psi_n^*$ and the second by $\psi_m$ and subtract corresponding terms; this gives
+\[\begin{aligned} (E_m - E_n) \psi_m \psi_n^* &= (\hbar^2/2m) (\psi_m \Delta \psi_n^* - \psi_n^* \Delta \psi_m) \\ &= (\hbar^2/2m) \nabla\cdot (\psi_m \nabla \psi_n^* - \psi_n^* \nabla \psi_m). \end{aligned}\]
+% Source PDF 75
+\origpage{58}%
+If we now integrate both sides of this equation over all space, the right-hand side, on transformation by Gauss's theorem, reduces to zero, and we obtain
+\[(E_m - E_n) \int \psi_m \psi_n^* \dd V = 0,\]
+whence, by the hypothesis $E_m \neq E_n$, there follows the required orthogonality relation
+\[\int \psi_m \psi_n^* \dd V = 0.\]
+\section{The variational principle}
+
+Schrödinger's equation, in the general form $\hat{H}\psi = E\psi$, can be obtained from the variational principle
+\[\delta \int \psi^*(\hat{H} - E)\psi \dd q = 0.\tag{20.1}\]
+Since $\psi$ is complex, we can vary $\psi$ and $\psi^*$ independently. Varying $\psi^*$, we have
+\[\int \delta\psi^*(\hat{H} - E)\psi \dd q = 0,\]
+whence, because $\delta\psi^*$ is arbitrary, we obtain the required equation $\hat{H}\psi = E\psi$. The variation of $\psi$ gives nothing different. For, varying $\psi$ and using the fact that the operator $\hat{H}$ is Hermitian, we have
+\[\int \psi^*(\hat{H} - E)\delta\psi \dd q = \int \delta\psi(\hat{H}^* - E)\psi^* \dd q = 0,\]
+from which we obtain the complex conjugate equation $\hat{H}^*\psi^* = E\psi^*$.
+
+The variational principle (20.1) requires an unconditional extremum of the integral. It can be stated in a different form by regarding $E$ as a Lagrangian multiplier in a problem with the conditional extremum requirement
+\[\delta \int \psi^* \hat{H} \psi \dd q = 0,\tag{20.2}\]
+the condition being
+\[\int \psi \psi^* \dd q = 1.\tag{20.3}\]
+The least value of the integral in (20.2) (with the condition (20.3)) is the first eigenvalue of the energy, i.e.~the energy $E_0$ of the normal state. The function $\psi$ which gives this minimum is accordingly the wave function $\psi_0$ of the normal state.\fn{In the rest of this section we shall suppose the wave functions $\psi$ to be real; they can always be so chosen (if there is no magnetic field).} The wave functions $\psi_n$ ($n > 0$) of the other stationary states correspond only to an extremum, and not to a true minimum of the integral.
+
+In order to obtain, from the condition that the integral in (20.2) is a minimum, the wave function $\psi_1$ and the energy $E_1$ of the state next to the normal one, we must restrict our choice to those functions $\psi$ which satisfy not only the
+% Source PDF 76
+\origpage{59}%
+normalization condition (20.3) but also the condition of orthogonality with the wave function $\psi_0$ of the normal state: $\int \psi \psi_0 \dd q = 0$. In general, if the wave functions $\psi_0, \psi_1, \dots, \psi_{n-1}$ of the first $n$ states (arranged in order of increasing energy) are known, the wave function of the next state gives a minimum of the integral in (20.2) with the additional conditions
+\[\int \psi^2 \dd q = 1, \quad \int \psi \psi_m \dd q = 0 \quad (m = 0, 1, 2, \dots, n-1).\tag{20.4}\]
+We shall give here some general theorems which can be proved from the variational principle.\fn{The proof of theorems concerning the zeros of eigenfunctions (see also \S{}21) is given by M. A. Lavrent'ev and L. A. Lyusternik, \emph{The Calculus of Variations (Kurs variatsionnogo ischisleniya)}, 2nd edition, chapter IX, Moscow, 1950; R. Courant and D. Hilbert, \emph{Methods of Mathematical Physics}, volume I, chapter VI, Interscience, New York, 1953.}
+
+The wave function $\psi_0$ of the normal state does not become zero (or, as we say, has no \emph{nodes}) for any finite values of the coordinates.\fn{This theorem and its consequences are not in general valid for the wave functions of systems consisting of several identical particles (see the end of \S{}63).} In other words, it has the same sign in all space. Hence, it follows that the wave functions $\psi_n$ ($n > 0$) of the other stationary states, being orthogonal to $\psi_0$, must have nodes (if $\psi_n$ is also of constant sign, the integral $\int \psi_0 \psi_n \dd q$ cannot vanish).
+
+Next, from the fact that $\psi_0$ has no nodes, it follows that the normal energy level cannot be degenerate. For, suppose the contrary to be true, and let $\psi_0, \psi_0'$ be two different eigenfunctions corresponding to the level $E_0$. Any linear combination $c\psi_0 + c'\psi_0'$ will also be an eigenfunction; but by choosing the appropriate constants $c, c'$, we can always make this function vanish at any given point in space, i.e.~we can obtain an eigenfunction with nodes.
+
+If the motion takes place in a bounded region of space, we must have $\psi = 0$ at the boundary of this region (see \S{}18). To determine the energy levels, it is necessary to find, from the variational principle, the minimum value of the integral in (20.2) with this boundary condition. The theorem that the wave function of the normal state has no nodes means in this case that $\psi_0$ does not vanish anywhere inside this region.
+
+We notice that, as the dimensions of the region containing the motion increase, all the energy levels $E_n$ decrease; this follows immediately from the fact that an extension of the region increases the range of functions which can make the integral a minimum, and consequently the least value of the integral can only diminish.
+
+The expression
+\[\int \psi \hat{H} \psi \dd q = \int \left[ - \sum_a (\hbar^2/2m_a) \psi \Delta_a \psi + U \psi^2 \right] \dd q\]
+for the states of the discrete spectrum of a particle system may be transformed into another expression which is more convenient in practice. In the first term of the integrand we write
+\[\psi \Delta_a \psi = \nabla_a\cdot (\psi \nabla_a \psi) - (\nabla_a \psi)^2.\]
+
+% Source PDF 77
+\origpage{60}%
+The integral of $\nabla_a\cdot (\psi \nabla_a \psi)$ over all space is transformed into an integral over an infinitely distant closed surface, and since the wave functions of the states of a discrete spectrum tend to zero sufficiently rapidly at infinity, this integral vanishes. Thus
+\[\int \psi \hat{H} \psi \, \dd q = \int \left[ \sum_a (\hbar^2/2m_a)(\nabla_a \psi)^2 + U \psi^2 \right] \dd q.\tag{20.5}\]
+\section{General properties of motion in one dimension}
+
+If the potential energy of a particle depends on only one coordinate ($x$), then the wave function can be sought as the product of a function of $y$ and $z$ and a function of $x$ only. The former of these is determined by Schrödinger's equation for free motion, and the second by the one-dimensional Schrödinger's equation
+\[\frac{\dd^2 \psi}{\dd x^2} + \frac{2m}{\hbar^2} [E - U(x)] \psi = 0.\tag{21.1}\]
+Similar one-dimensional equations are evidently obtained for the problem of motion in a field whose potential energy is $U(x, y, z) = U_1(x) + U_2(y) + U_3(z)$, i.e.~can be written as a sum of functions each of which depends on only one of the coordinates. In \S{}\S{}22--24 we shall discuss a number of actual examples of such ``one-dimensional'' motion. Here we shall obtain some general properties of the motion.
+
+We shall show first of all that, in a one-dimensional problem, none of the energy levels of a discrete spectrum is degenerate. To prove this, suppose the contrary to be true, and let $\psi_1$ and $\psi_2$ be two different eigenfunctions corresponding to the same value of the energy. Since both of these satisfy the same equation (21.1), we have
+\[\psi_1'' / \psi_1 = (2m/\hbar^2)(U - E) = \psi_2'' / \psi_2,\]
+or $\psi_1'' \psi_2 - \psi_1 \psi_2'' = 0$ (the prime denotes differentiation with respect to $x$). Integrating this relation, we find
+\[\psi_1' \psi_2 - \psi_1 \psi_2' = \text{constant}.\tag{21.2}\]
+Since $\psi_1 = \psi_2 = 0$ at infinity, the constant must be zero, and so
+\[\psi_1' \psi_2 - \psi_1 \psi_2' = 0,\]
+or $\psi_1' / \psi_1 = \psi_2' / \psi_2$. Integrating again, we obtain $\psi_1 = \text{constant} \times \psi_2$, i.e.~the two functions are essentially identical.
+
+The following theorem (called the \emph{oscillation theorem}) may be stated for the wave functions $\psi_n(x)$ of a discrete spectrum. The function $\psi_n(x)$ corresponding to the $(n+1)$th eigenvalue $E_n$ (the eigenvalues being arranged in order of magnitude), vanishes $n$ times (for finite values of $x$).\fn{If the particle can be found only on a limited segment of the $x$-axis, we must consider the zeros of $\psi_n(x)$ within that segment.}
+
+% Source PDF 78
+\origpage{61}%
+We shall suppose that the function $U(x)$ tends to finite limiting values as $x \rightarrow \pm\infty$ (though it need not be a monotonic function). We take the limiting value $U(+\infty)$ as the zero of energy (i.e.~we put $U(+\infty) = 0$), and we denote $U(-\infty)$ by $U_0$, supposing that $U_0 > 0$. The discrete spectrum lies in the range of energy values for which the particle cannot move off to infinity; for this to be so, the energy must be less than both limiting values $U(\pm\infty)$, i.e.~it must be negative:
+\[E < 0,\tag{21.3}\]
+and we must, of course, have in any case $E > U_{\min}$, i.e.~the function $U(x)$ must have at least one minimum with $U_{\min} < 0$.
+
+Let us now consider the range of positive energy values less than $U_0$:
+\[0 < E < U_0.\tag{21.4}\]
+In this range the spectrum will be continuous, and the motion of the particle in the corresponding stationary states will be infinite, the particle moving off towards $x = +\infty$. It is easy to see that none of the eigenvalues of the energy in this part of the spectrum is degenerate either. To show this, it is sufficient to notice that the proof given above (for the discrete spectrum) still holds if the functions $\psi_1, \psi_2$ are zero at only one infinity (in the present case they tend to zero as $x \rightarrow -\infty$).
+
+For sufficiently large positive values of $x$, we can neglect $U(x)$ in Schrödinger's equation (21.1):
+\[\psi'' + (2m/\hbar^2)E\psi = 0.\]
+This equation has real solutions in the form of a \emph{stationary plane wave}
+\[\psi = a \cos(kx + \delta),\tag{21.5}\]
+where $a$ and $\delta$ are constants, and the \emph{wave number} $k = p/\hbar = \sqrt{2mE}/\hbar$. This formula determines the asymptotic form (for $x \rightarrow +\infty$) of the wave functions of the non-degenerate energy levels in the range (21.4) of the continuous spectrum. For large negative values of $x$, Schrödinger's equation is
+\[\psi'' - (2m/\hbar^2)(U_0 - E)\psi = 0.\]
+The solution which does not become infinite as $x \rightarrow -\infty$ is
+\[\psi = b\e^{\kappa x}, \quad \text{where } \kappa = \sqrt{2m(U_0-E)}/\hbar.\tag{21.6}\]
+This is the asymptotic form of the wave function as $x \rightarrow -\infty$. Thus the wave function decreases exponentially in the region where $E < U$.
+
+Finally, for
+\[E > U_0\tag{21.7}\]
+the spectrum will be continuous, and the motion will be infinite in both directions. In this part of the spectrum all the levels are doubly degenerate. This follows from the fact that the corresponding wave functions are deter%
+% Source PDF 79
+\origpage{62}%
+mined by the second-order equation (21.1), and both of the two independent solutions of this equation satisfy the necessary conditions at infinity (whereas, for instance, in the previous case one of the solutions became infinite as $x \rightarrow -\infty$, and therefore had to be rejected). The asymptotic form of the wave function as $x \rightarrow +\infty$ is
+\[\psi = a_1 \e^{\ii kx} + a_2 \e^{-\ii kx},\tag{21.8}\]
+and similarly for $x \rightarrow -\infty$. The term $\e^{\ii kx}$ corresponds to a particle moving to the right, and $\e^{-\ii kx}$ corresponds to one moving to the left.
+
+Let us suppose that the function $U(x)$ is even $[U(-x) = U(x)]$. Then Schrödinger's equation (21.1) is unchanged when the sign of the coordinate is reversed. It follows that, if $\psi(x)$ is some solution of this equation, then $\psi(-x)$ is also a solution, and coincides with $\psi(x)$ apart from a constant factor: $\psi(-x) = c\psi(x)$. Changing the sign of $x$ again, we obtain $\psi(x) = c^2\psi(x)$, whence $c = \pm 1$. Thus, for a potential energy which is symmetrical (relative to $x = 0$), the wave functions of the stationary states must be either even $[\psi(-x) = \psi(x)]$ or odd $[\psi(-x) = -\psi(x)]$.\fn{In this discussion it is assumed that the stationary state is not degenerate, i.e.~the motion is not infinite in both directions. Otherwise, when the sign of $x$ is changed, two wave functions belonging to the energy level concerned may be transformed into each other. In this case, however, although the wave functions of the stationary states need not be even or odd, they can always be made so (by choosing appropriate linear combinations of the original functions).} In particular, the wave function of the ground state is even, since it cannot have a node, while an odd function always vanishes for $x = 0$ $[\psi(0) = -\psi(0) = 0]$.
+
+To normalize the wave functions of one-dimensional motion (in a continuous spectrum), there is a simple method of determining the normalization coefficient directly from the asymptotic expression for the wave function for large values of $|x|$.
+
+Let us consider the wave function of a motion infinite in one direction, $x \rightarrow +\infty$. The normalization integral diverges as $x \rightarrow \infty$ (as $x \rightarrow -\infty$, the function decreases exponentially, so that the integral rapidly converges). Hence, to determine the normalization constant, we can replace $\psi$ by its asymptotic value (for large positive $x$), and perform the integration, taking as the lower limit any finite value of $x$, say zero; this amounts to neglecting a finite quantity in comparison with an infinite one. We shall show that the wave function normalized by the condition
+\[\int \psi_p^* \psi_{p'} \dd x = \delta\left(\frac{p-p'}{2\pi\hbar}\right) = 2\pi\hbar \delta(p-p'),\tag{21.9}\]
+where $p$ is the momentum of the particle at infinity, must have the asymptotic form (21.5) with $a = 2$:
+\[\psi_p \approx 2 \cos(kx + \delta) = \e^{\ii (kx + \delta)} + \e^{-\ii (kx + \delta)}.\tag{21.10}\]
+Since we do not intend to verify the orthogonality of the functions corre%
+% Source PDF 80
+\origpage{63}%
+sponding to different $p$, on substituting the functions (21.10) in the normalization integral we shall suppose the momenta $p$ and $p'$ to be arbitrarily close; we can therefore put $\delta = \delta'$ (in general $\delta$ is a function of $p$). Next, we retain in the integrand only those terms which diverge for $p = p'$; in other words, we omit terms containing the factor $\e^{\pm\ii (k+k')x}$. Thus we obtain
+\[\int \psi_p^* \psi_{p'} \dd x = \int_0^\infty \e^{\ii (k'-k)x} \dd x + \int_0^\infty \e^{-\ii (k'-k)x} \dd x = \int_{-\infty}^\infty \e^{\ii (k'-k)x} \dd x,\]
+which, from (15.7), is the same as (21.9).
+
+The change to normalization by the delta function of energy is effected, in accordance with (5.14), by multiplying $\psi_p$ by
+\[\left( \frac{\dd (p/2\pi\hbar)}{\dd E} \right)^{1/2} = \frac{1}{\sqrt{2\pi\hbar v}},\]
+where $v$ is the velocity of the particle at infinity. Thus
+\[\begin{aligned} \psi_E &= \frac{1}{\sqrt{2\pi\hbar v}} \psi_p \\ &= \frac{1}{\sqrt{2\pi\hbar v}} (\e^{\ii (kx+\delta)} + \e^{-\ii (kx+\delta)}). \end{aligned}\tag{21.11}\]
+The current density is $1/2\pi\hbar$ in each of the travelling waves that make up the stationary wave (21.11). Thus we can formulate the following rule for the normalization of the wave function for a motion infinite in one direction by the delta function of energy: having represented the asymptotic expression for the wave function in the form of a sum of two plane waves travelling in opposite directions, we must choose the normalization coefficient in such a way that the current density in the wave travelling towards (or away from) the origin is $1/2\pi\hbar$.
+
+Similarly, we can obtain an analogous rule for normalizing the wave functions of a motion infinite in both directions. The wave function will be normalized by the delta function of energy if the sum of the probability currents in the waves travelling towards the origin from $x = +\infty$ and $x = -\infty$ is $1/2\pi\hbar$.
+
+\section{The potential well}
+
+As a simple example of one-dimensional motion, let us consider motion in a square potential well, i.e.~in a field where $U(x)$ has the form shown in Fig.~1 (p. 64): $U(x) = 0$ for $0 < x < a$, $U(x) = U_0$ for $x < 0$ and $x > a$. It is evident \emph{a priori} that for $E < U_0$ the spectrum will be discrete, while for $E > U_0$ we have a continuous spectrum of doubly degenerate levels.
+
+% Source PDF 81
+\origpage{64}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig001}
+  \caption{}\label{fig:1}
+\end{figure}
+In the region $0 < x < a$ we have Schrödinger's equation
+\[\psi'' + (2m/\hbar^2)E\psi = 0\tag{22.1}\]
+(the prime denotes differentiation with respect to $x$), while in the region outside the well
+\[\psi'' + (2m/\hbar^2)(E - U_0)\psi = 0.\tag{22.2}\]
+For $x = 0$ and $x = a$ the solutions of these equations must be continuous together with their derivatives, while for $x = \pm\infty$ the solution of equation (22.2) must remain finite (for the discrete spectrum when $E < U_0$, it must vanish).
+
+For $E < U_0$, the solution of equation (22.2) which vanishes at infinity is
+\[\psi = \text{constant} \times \e^{\mp \kappa x}, \quad \text{where } \kappa = \sqrt{[(2m/\hbar^2)(U_0 - E)]};\tag{22.3}\]
+the signs $-$ and $+$ in the exponent refer to the regions $x > a$ and $x < 0$ respectively. The probability $|\psi|^2$ of finding the particle decreases exponentially in the region where $E < U(x)$. Instead of the continuity of $\psi$ and $\psi'$ at the edge of the potential well, it is convenient to require the continuity of $\psi$ and of its logarithmic derivative $\psi'/\psi$. Taking account of (22.3), we obtain the boundary condition in the form
+\[\psi'/\psi = \mp \kappa.\tag{22.4}\]
+We shall not pause here to determine the energy levels in a well of arbitrary depth $U_0$ (see Problem 2), and shall analyse fully only the limiting case of infinitely high walls ($U_0 \rightarrow \infty$).
+
+For $U_0 = \infty$, the motion takes place only between the points $x = 0$ and $x = a$ and, as was pointed out in \S{}18, the boundary condition at these points is
+\[\psi = 0.\tag{22.5}\]
+(It is easy to see that this condition is also obtained from the general condition (22.4). For, when $U_0 \rightarrow \infty$, we have also $\kappa \rightarrow \infty$ and hence $\psi'/\psi \rightarrow \infty$; since $\psi'$ cannot become infinite, it follows that $\psi = 0$.) We seek a solution of equation (22.1) inside the well in the form
+\[\psi = c \sin(kx + \delta), \quad \text{where } k = \sqrt{(2mE/\hbar^2)}.\tag{22.6}\]
+% Source PDF 82
+\origpage{65}%
+The condition $\psi = 0$ for $x = 0$ gives $\delta = 0$, and then the same condition for $x = a$ gives $\sin ka = 0$, whence $ka = n\pi$, $n$ being a positive integer,\fn{For $n = 0$ we should have $\psi = 0$ identically.} or
+\[E_n = (\pi^2 \hbar^2 / 2ma^2)n^2, \quad n = 1, 2, 3, \dots\tag{22.7}\]
+This determines the energy levels of a particle in a potential well. The normalized wave functions of the stationary states are
+\[\psi_n = \sqrt{2/a} \sin(n\pi x/a).\tag{22.8}\]
+From these results we can immediately write down the energy levels for a particle in a rectangular `potential box', i.e.~for three-dimensional motion in a field whose potential energy $U = 0$ for $0 < x < a$, $0 < y < b$, $0 < x < c$ and $U = \infty$ outside this region. In fact, these levels are given by the sums
+\[E_{n_1, n_2, n_3} = \frac{\pi^2 \hbar^2}{2m} \left( \frac{n_1^2}{a^2} + \frac{n_2^2}{b^2} + \frac{n_3^2}{c^2} \right) (n_1, n_2, n_3 = 1, 2, 3, \dots),\tag{22.9}\]
+and the corresponding wave functions by the products
+\[\psi_{n_1, n_2, n_3} = \sqrt{\frac{8}{abc}} \sin \frac{\pi n_1}{a} x \sin \frac{\pi n_2}{b} y \sin \frac{\pi n_3}{c} z.\tag{22.10}\]
+It may be noted that the energy $E_0$ of the ground state is, by (22.7) or (22.9), of the order of $\hbar^2/ml^2$, where $l$ is the linear dimension of the region in which the particle moves. This result is in accordance with the uncertainty relation; when the uncertainty in the coordinate is $\sim l$, the uncertainty in the momentum, and therefore the order of magnitude of the momentum itself, is $\sim \hbar/l$. The corresponding energy is $\sim (\hbar/l)^2/m$.
+
+\problems
+
+\problem Determine the probability distribution for various values of the momentum for the normal state of a particle in an infinitely deep square potential well.
+
+\solution The coefficients $a(p)$ in the expansion of the function $\psi_1$ (22.8) in terms of the eigenfunctions of the momentum are
+\[a(p) = \int \psi_p^* \psi_1 \, \dd x = \sqrt{\frac{2}{a}} \int_0^a \sin\left(\frac{\pi}{a}x\right) \e^{-(\ii/\hbar)px} \, \dd x.\]
+Calculating the integral and squaring its modulus, we obtain the required probability distribution:
+\[|a(p)|^2 \frac{\dd p}{2\pi\hbar} = \frac{4\pi\hbar^3 a}{(p^2 a^2 - \pi^2 \hbar^2)^2} \cos^2 \frac{pa}{2\hbar} \dd p.\]
+\problem Determine the energy levels for the potential well shown in Fig.~2 (p. 66).
+
+\solution The spectrum of energy values $E < U_1$, which we shall consider, is discrete. In the region $x < 0$ the wave function is
+\[\psi = c_1 \e^{\kappa_1 x}, \text{ where } \kappa_1 = \sqrt{(2m/\hbar^2)(U_1 - E)},\]
+% Source PDF 83
+\origpage{66}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig002}
+  \caption{}\label{fig:2}
+\end{figure}
+while in the region $x > a$
+\[\psi = c_2 \e^{-\kappa_2 x}, \text{ where } \kappa_2 = \sqrt{(2m/\hbar^2)(U_2 - E)}.\]
+Inside the well ($0 < x < a$) we look for $\psi$ in the form
+\[\psi = c \sin(kx + \delta), \text{ where } k = \sqrt{(2mE/\hbar^2)}.\]
+The condition of the continuity of $\psi'/\psi$ at the edges of the well gives the equations
+\[k \cot \delta = \kappa_1 = \sqrt{(2m/\hbar^2)U_1 - k^2}, \quad k \cot(ka + \delta) = -\kappa_2 = -\sqrt{(2m/\hbar^2)U_2 - k^2},\]
+or
+\[\sin \delta = k\hbar/\sqrt{(2mU_1)}, \quad \sin(ka + \delta) = -k\hbar/\sqrt{(2mU_2)}.\]
+Eliminating $\delta$, we obtain the transcendental equation
+\[ka = n\pi - \sin^{-1}[k\hbar/\sqrt{(2mU_1)}] - \sin^{-1}[k\hbar/\sqrt{(2mU_2)}]\tag{1}\]
+(where $n = 1, 2, 3, \dots$, and the values of the inverse sine are taken between 0 and $\frac{1}{2}\pi$), whose roots determine the energy levels $E = k^2\hbar^2/2m$. For each $n$ there is in general one root; the values of $n$ number the levels in order of increasing energy.
+
+Since the argument of the inverse sine cannot exceed unity, it is clear that the values of $k$ can lie only in the range from 0 to $\sqrt{(2mU_1/\hbar^2)}$. The left-hand side of equation (1) increases monotonically with $k$, and the right-hand side decreases monotonically. Hence it is necessary, for a root of equation (1) to exist, that for $k = \sqrt{(2mU_1/\hbar^2)}$ the right-hand side should be less than the left-hand side. In particular, the inequality
+\[a\sqrt{2mU_1}/\hbar > \frac{1}{2}\pi - \sin^{-1}\sqrt{(U_1/U_2)},\tag{2}\]
+which is obtained for $n = 1$, is the condition that at least one energy level exists in the well. We see that for given and unequal $U_1, U_2$ there are always widths $a$ of the well which are so small that there is no discrete energy level. For $U_1 = U_2$, the condition (2) is evidently always satisfied.
+
+For $U_1 = U_2 = U_0$ (a symmetrical well), equation (1) reduces to
+\[\sin^{-1}[k\hbar/\sqrt{(2mU_0)}] = \frac{1}{2}(n\pi - ka).\tag{3}\]
+Introducing the variable $\xi = \frac{1}{2}ka$, we obtain for odd $n$ the equation
+\[\cos \xi = \pm \gamma\xi, \text{ where } \gamma = (\hbar/a)\sqrt{(2/mU_0)},\tag{4}\]
+and those roots of this equation must be taken for which $\tan \xi > 0$. For even $n$ we obtain the equation
+\[\sin \xi = \pm \gamma\xi,\tag{5}\]
+and we must take those roots for which $\tan \xi < 0$. The roots of these two equations determine the energy levels $E = 2\xi^2\hbar^2/ma^2$. The number of levels is finite when $\gamma \neq 0$.
+
+In particular, for a shallow well in which $U_0 \ll \hbar^2/ma^2$, we have $\gamma \gg 1$ and equation (5) has no root. Equation (4) has one root (with the upper sign on the right-hand side), $\xi \simeq 1/\gamma - 1/2\gamma^3$. Thus the well contains only one energy level,
+\[E_0 \simeq U_0 - (ma^2/2\hbar^2)U_0^2,\]
+which is near the top of the well.
+
+% Source PDF 84
+\origpage{67}%
+\problem Determine the pressure exerted on the walls of a rectangular ``potential box'' by a particle inside it.
+
+\solution The force on the wall perpendicular to the $x$-axis is the mean value of the derivative $-\partial H/\partial a$ of the Hamilton's function of the particle with respect to the length of the box in the direction of the $x$-axis. The pressure is obtained by dividing this force by the area $bc$ of the wall. According to the formula (11.16), the required mean value is found by differentiating the eigenvalue (22.9) of the energy. The result is
+\[p^{(x)} = \pi^2\hbar^2 n_1^2/ma^3bc.\]
+\section{The linear oscillator}
+
+Let us consider a particle executing small oscillations in one dimension (what is called a \emph{linear oscillator}). The potential energy of such a particle is $\frac{1}{2}m\omega^2x^2$, where $\omega$ is, in classical mechanics, the characteristic (angular) frequency of the oscillations. Accordingly, the Hamiltonian of the oscillator is
+\[\hat H = \frac{1}{2} \hat p^2 / m + \frac{1}{2}m\omega^2x^2.\tag{23.1}\]
+Since the potential energy becomes infinite for $x = \pm \infty$, the particle can have only a finite motion, and the energy eigenvalue spectrum is entirely discrete.
+
+Let us determine the energy levels of the oscillator, using the matrix method\fn{This was done by Heisenberg in 1925, before Schrödinger's discovery of the wave equation.}. We shall start from the equations of motion in the form (19.3); in this case they give
+\[\widehat{\ddot x} + \omega^2x = 0.\tag{23.2}\]
+In matrix form, this equation reads
+\[(\ddot{x})_{mn} + \omega^2x_{mn} = 0.\]
+For the matrix elements of the acceleration we have, according to (11.8), $(\ddot{x})_{mn} = \ii \omega_{mn}(\dot{x})_{mn} = -\omega_{mn}^2x_{mn}$. Hence we obtain
+\[(\omega_{mn}^2 - \omega^2)x_{mn} = 0.\]
+Hence it is evident that all the matrix elements $x_{mn}$ vanish except those for which $\omega_{mn} = \omega$ or $\omega_{mn} = -\omega$. We number all the stationary states so that the frequencies $\pm\omega$ correspond to transitions $n \rightarrow n \mp 1$, i.e.~$\omega_{n, n \mp 1} = \pm\omega$. Then the only non-zero matrix elements are $x_{n, n \pm 1}$.
+
+We shall suppose that the wave functions $\psi_n$ are taken real. Since $x$ is a real quantity, all the matrix elements $x_{mn}$ are real. The Hermitian condition (11.10) now shows that the matrix $x_{mn}$ is symmetrical:
+\[x_{mn} = x_{nm}.\]
+To calculate the matrix elements of the coordinate which are different
+% Source PDF 85
+\origpage{68}%
+from zero, we use the commutation rule
+\[\widehat{\dot x}\hat x - \hat x\widehat{\dot x} = -\ii\hbar/m,\]
+written in the matrix form
+\[(\dot{x}x)_{mn} - (x\dot{x})_{mn} = -(\ii \hbar/m)\delta_{mn}.\]
+By the matrix multiplication rule (11.12) we hence have for $m = n$
+\[\ii \sum_l (\omega_{nl}x_{nl}x_{ln} - x_{nl}\omega_{ln}x_{ln}) = 2\ii \sum_l \omega_{nl}x_{nl}^2 = -\ii \hbar/m.\]
+In this sum, only the terms with $l = n \pm 1$ are different from zero, so that we have
+\[(x_{n+1,n})^2 - (x_{n,n-1})^2 = \hbar/2m\omega.\tag{23.3}\]
+From this equation we deduce that the quantities $(x_{n+1,n})^2$ form an arithmetic progression, which is unbounded above, but is certainly bounded below, since it can contain only positive terms. Since we have as yet fixed only the relative positions of the numbers $n$ of the states, but not their absolute values, we can arbitrarily choose the value of $n$ corresponding to the first (normal) state of the oscillator, and put this value equal to zero. Accordingly $x_{0,-1}$ must be regarded as being zero identically, and the application of equations (23.3) with $n = 0, 1, \dots$ successively leads to the result
+\[(x_{n,n-1})^2 = n\hbar/2m\omega.\]
+Thus we finally obtain the following expression for the matrix elements of the coordinate which are different from zero:\fn{We choose the indeterminate phases $\alpha_n$ (see the second footnote to \S{}11) so as to obtain the plus sign in front of the radical in all the matrix elements (23.4). Such a choice is always possible for a matrix in which only those elements are different from zero which correspond to transitions between states with adjacent numbers.}
+\[x_{n,n-1} = x_{n-1,n} = \sqrt{(n\hbar/2m\omega)}.\tag{23.4}\]
+The matrix of the operator $\hat{H}$ is diagonal, and the matrix elements $H_{nn}$ are the required eigenvalues $E_n$ of the energy of the oscillator. To calculate them, we write
+\[\begin{aligned} H_{nn} &= E_n = \frac{1}{2}m[(\dot{x}^2)_{nn} + \omega^2(x^2)_{nn}] \\ &= \frac{1}{2}m[\sum_l \ii \omega_{nl}x_{nl}\ii \omega_{ln}x_{ln} + \omega^2 \sum_l x_{nl}x_{ln}] \\ &= \frac{1}{2}m \sum_l (\omega^2 + \omega_{nl}^2)x_{ln}^2. \end{aligned}\]
+In the sum over $l$, only the terms with $l = n \pm 1$ are different from zero; substituting (23.4), we obtain
+\[E_n = (n + \frac{1}{2})\hbar\omega, \quad n = 0, 1, 2, \dots.\tag{23.5}\]
+Thus the energy levels of the oscillator lie at equal intervals of $\hbar\omega$ from one another. The energy of the normal state ($n = 0$) is $\frac{1}{2}\hbar\omega$; we call attention to the fact that it is not zero.
+
+% Source PDF 86
+\origpage{69}%
+The result (23.5) can also be obtained by solving Schrödinger's equation. For an oscillator, this has the form
+\[\frac{\dd^2\psi}{\dd x^2} + \frac{2m}{\hbar^2}(E - \frac{1}{2}m\omega^2x^2)\psi = 0.\tag{23.6}\]
+Here it is convenient to introduce, instead of the coordinate $x$, the dimensionless variable $\xi$ by the relation
+\[\xi = \sqrt{m\omega/\hbar}\,x.\tag{23.7}\]
+Then we have the equation
+\[\psi'' + [(2E/\hbar\omega) - \xi^2]\psi = 0;\tag{23.8}\]
+here the prime denotes differentiation with respect to $\xi$.
+
+For large $\xi$, we can neglect $2E/\hbar\omega$ in comparison with $\xi^2$; the equation $\psi'' = \xi^2\psi$ has the asymptotic integrals $\psi = \e^{\pm \xi^2/2}$ (for differentiation of this function gives $\psi'' = \xi^2\psi$ on neglecting terms of order less than that of the term retained). Since the wave function $\psi$ must remain finite as $\xi \rightarrow \pm\infty$, the index must be taken with the minus sign. It is therefore natural to make in equation (23.8) the substitution
+\[\psi = \e^{-\xi^2/2} \chi(\xi).\tag{23.9}\]
+For the function $\chi(\xi)$ we obtain the equation (with the notation $(2E/\hbar\omega) - 1 = 2n$; since we already know that $E > 0$, we have $n > -\frac{1}{2}$)
+\[\chi'' - 2\xi\chi' + 2n\chi = 0,\tag{23.10}\]
+where the function $\chi$ must be finite for all finite $\xi$, and for $\xi \rightarrow \pm\infty$ must not tend to infinity more rapidly than every finite power of $\xi$ (in order that the function $\psi$ should tend to zero).
+
+Such solutions of equation (23.10) exist only for positive integral (and zero) values of $n$ (see \S{}a of the Mathematical Appendices); this gives the eigenvalues (23.5) for the energy, which we know already. The solutions of equation (23.10) corresponding to various integral values of $n$ are $\chi = \text{constant} \times H_n(\xi)$, where $H_n(\xi)$ are what are called \emph{Hermite polynomials}; these are polynomials of the $n$th degree in $\xi$, defined by the formula
+\[H_n(\xi) = (-1)^n \e^{\xi^2} \dd^n(\e^{-\xi^2})/\dd \xi^n.\tag{23.11}\]
+Determining the constants so that the functions $\psi_n$ satisfy the normalization condition
+\[\int_{-\infty}^{\infty} \psi_n^2(x) \dd x = 1,\]
+we obtain (see (a.7))
+\[\psi_n(x) = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4} \frac{1}{2^{n/2}\sqrt{n!}} \e^{-m\omega x^2/2\hbar} H_n(x\sqrt{[m\omega/\hbar]}).\tag{23.12}\]
+% Source PDF 87
+\origpage{70}%
+Thus the wave function of the normal state is
+\[\psi_0(x) = (m\omega/\pi\hbar)^{1/4} \e^{-m\omega x^2/2\hbar}.\tag{23.13}\]
+It has no zeros for finite $x$, which is as it should be.
+
+By calculating the integrals $\int_{-\infty}^\infty \psi_n \psi_m \xi \dd \xi$, we can determine the matrix elements of the coordinate; this calculation leads, of course, to the same values (23.4).
+
+Finally, we shall show how the wave functions $\psi_n$ may be calculated by the matrix method. We notice that, in the matrices of the operators $\widehat{\dot x} \pm \ii \omega\hat{x}$, the only elements different from zero are
+\[(\dot{x} - \ii \omega x)_{n-1,n} = -(\dot{x} + \ii \omega x)_{n,n-1} = -\ii \sqrt{(2\omega\hbar n/m)}.\tag{23.14}\]
+Using the general formula (11.11), and taking into account the fact that $\psi_{-1} \equiv 0$, we conclude that
+\[(\widehat{\dot x} - \ii \omega x)\psi_0 = 0.\]
+After substituting the expression $\widehat{\dot x} = -\ii(\hbar/m)\dd/\dd x$, we obtain the equation
+\[\dd \psi_0/\dd x = -(m\omega/\hbar)x\psi_0,\]
+whose normalized solution is (23.13). And, since
+\[(\widehat{\dot x} + \ii \omega\hat{x})\psi_{n-1} = (\dot{x} + \ii \omega x)_{n,n-1}\psi_n = \ii \sqrt{(2\omega\hbar n/m)}\psi_n,\]
+we obtain the recurrence formula
+\[\begin{aligned} \psi_n &= \sqrt{(m/2\omega\hbar n)}[-(\hbar/m)\dd/\dd x + \omega x]\psi_{n-1} \\ &= \frac{1}{\sqrt{(2n)}} \left( -\frac{\dd }{\dd \xi} + \xi \right) \psi_{n-1} = -\frac{1}{\sqrt{(2n)}} \e^{\xi^2/2}\frac{\dd }{\dd \xi} (\e^{-\xi^2/2} \psi_{n-1}); \end{aligned}\]
+when this is applied $n$ times to the function (23.13), we obtain the expression (23.12) for the normalized functions $\psi_n$.
+
+\problems
+
+\problem Determine the probability distribution of the various values of the momentum for an oscillator.
+
+\solution Instead of expanding the wave function of the stationary state in terms of the eigenfunctions of momentum, it is simpler in the case of the oscillator to start directly from Schrödinger's equation in the momentum representation. Substituting in (23.1) the coordinate operator $\hat{x} = \ii \hbar \dd/\dd p$ (15.12), we obtain the Hamiltonian in the $p$ representation,
+\[\hat{H} = \frac{1}{2}p^2/m - \frac{1}{2}m\omega^2\hbar^2\dd^2/\dd p^2.\]
+The corresponding Schrödinger's equation $\hat{H}a(p) = Ea(p)$ for the wave function $a(p)$ in the momentum representation is
+\[\frac{\dd^2a(p)}{\dd p^2} + \frac{2}{m\omega^2\hbar^2} \left( E - \frac{p^2}{2m} \right) a(p) = 0.\]
+This equation is of exactly the same form as (23.6); hence its solutions can be written down
+% Source PDF 88
+\origpage{71}%
+at once by analogy with (23.12). Thus we find the required probability distribution to be
+\[|a_n(p)|^2 \frac{\dd p}{2\pi\hbar} = \frac{1}{2^n n! \sqrt{(\pi m \omega \hbar)}} \e^{-p^2/m\omega\hbar} H_n^2(p/\sqrt{m\omega\hbar}) \dd p.\]
+\problem Determine the lower limit of the possible values of the energy of an oscillator, using the uncertainty relation (16.7).
+
+\solution Since $\overline{x^2} = \bar{x}^2 + (\delta x)^2$, $\overline{p^2} = \bar{p}^2 + (\delta p)^2$, (16.7) gives for the mean value of the energy of the oscillator
+\[\bar{E} = \frac{1}{2} m \omega^2 \overline{x^2} + \frac{1}{2} \overline{p^2} / m \geq \frac{1}{2} m \omega^2 (\delta x)^2 + \frac{1}{2} (\delta p)^2 / m \geq m \omega^2 \hbar^2 / 8 (\delta p)^2 + (\delta p)^2 / 2m.\]
+On determining the minimum value of this expression (regarded as a function of $\delta p$), we find the lower limit of the mean values of the energy, and therefore that of all possible values:
+\[E > \frac{1}{2} \hbar \omega.\]
+\problem Find the wave functions of the states of a linear oscillator that minimize the uncertainty relation, i.e.~in which the standard deviations of the coordinate and momentum in the wave packet are related by $\delta p \delta x = \frac{1}{2} \hbar$ (E. Schrödinger 1926).\fn{These are called \emph{coherent states}.}
+
+\solution The required wave functions must have the form
+\[\Psi(x, t) = \frac{1}{(2\pi)^{1/4} (\delta x)^{1/2}} \exp \left\{ \frac{\ii\bar{p}x}{\hbar} - \frac{(x - \bar{x})^2}{4(\delta x)^2} - \ii \phi(t) \right\}.\tag{1}\]
+Their dependence on the coordinate at any instant is in accordance with (16.8), $\bar{x} = \bar{x}(t)$ and $\bar{p} = \bar{p}(t) = m\dot{\bar{x}}(t)$ being the mean values of the coordinate and the momentum; according to (19.3), we have, for a linear oscillator ($U = \frac{1}{2} m \omega^2 x^2$), $\widehat{\dot p} = -m\omega^2 x$, and therefore for the mean values $\dot{\bar p} = -m\omega^2 \bar{x}$ or
+\[\ddot{\bar{x}} + \omega^2 \bar{x} = 0,\tag{2}\]
+i.e.~the function $\bar{x}(t)$ satisfies the classical equation of motion. The constant factor in (1) is determined by the normalization condition
+\[\int_{-\infty}^\infty |\Psi|^2 \dd x = 1;\]
+in addition to this factor, $\Psi$ may contain a phase factor with a time-dependent phase $\phi(t)$. The unknown constant $\delta x$ and the unknown function $\phi(t)$ are found by substituting (1) in the wave equation
+\[-\frac{\hbar^2}{2m} \frac{\partial^2 \Psi}{\partial x^2} + \frac{1}{2} m \omega^2 x^2 \Psi = \ii \hbar \frac{\partial \Psi}{\partial t}.\]
+With (2), the substitution gives
+\[\left( \frac{1}{2} x^2 - x\bar{x} \right) \left( \frac{m^2 \omega^2}{\hbar^2} - \frac{1}{4(\delta x)^4} \right) + \left[ \frac{m^2 \dot{\bar{x}}^2}{2\hbar^2} - \frac{\bar{x}^2}{8(\delta x)^4} + \frac{1}{4(\delta x)^2} - \frac{m}{\hbar} \dot\phi(t) \right] = 0.\]
+Hence $(\delta x)^2 = \hbar/2m\omega$ and
+\[\dot\phi = \frac{m}{2\hbar} (\dot{\bar{x}}^2 - \omega^2 \bar{x}^2) + \frac{1}{2} \omega,\]
+\[\phi = \frac{1}{2\hbar} \bar{p} \bar{x} + \frac{1}{2} \omega t.\]
+Thus we have finally
+\[\Psi(x, t) = \left( \frac{m\omega}{\pi\hbar} \right)^{1/4} \exp \left\{ \frac{\ii\bar{p}x}{\hbar} - \frac{m\omega(x - \bar{x})^2}{2\hbar} \right\} \exp \left\{ -\frac{1}{2} \ii \omega t - \frac{\ii\bar{p}\bar{x}}{2\hbar} \right\}.\tag{3}\]
+When $\bar{x} = 0$ and $\bar{p} = 0$, this becomes $\psi_0(x) \e^{-\ii \omega t/2}$, the wave function of the oscillator ground state.
+
+% Source PDF 89
+\origpage{72}%
+The mean energy of the oscillator in a coherent state is
+\[\begin{aligned}\bar{E} &= \frac{\overline{p^2}}{2m} + \frac{1}{2}m\omega^2\overline{x^2} \\ &= \frac{\bar{p}^2}{2m} + \frac{1}{2}m\omega^2\bar{x}^2 + \frac{1}{2}\hbar\omega \equiv \hbar\omega(\bar{n} + \frac{1}{2}),\end{aligned}\tag{4}\]
+the quantity $\bar{n}$ is the mean ``number'' of quanta $\hbar\omega$ in the state. We see that the coherent state is completely specified by the function $\bar{x}(t)$ satisfying the classical equation (2). The general form of this function may be given as
+\[\frac{m\omega\bar{x} + \ii\bar{p}}{\sqrt{(2m\hbar\omega)}} = a\e^{-\ii \omega t}, \quad |a|^2 = \bar{n}.\tag{5}\]
+The function (3) can be expanded in wave functions of the stationary states of the oscillator:
+\[\begin{aligned}\Psi &= \sum_{n=0}^{\infty} a_n \Psi_n, \\ \Psi_n(x, t) &= \psi_n(x) \exp \{-\ii(n + \frac{1}{2})\omega t\}.\end{aligned}\]
+The coefficients in this expansion are (cf.~\S{}41, Problem 1)
+\[a_n = \int_{-\infty}^{\infty} \Psi_n^* \Psi \, \dd x.\tag{6}\]
+The probability for the oscillator to be in the $n$th state is therefore
+\[w_n = |a_n|^2 = \e^{-\bar{n}}\bar{n}^{\,n} / n!,\tag{7}\]
+the Poisson distribution.
+\begin{figure}[htbp]
+  \centering\input{figures/fig003}
+  \caption{}\label{fig:3}
+\end{figure}
+\problem Determine the energy levels for a particle moving in a field of potential energy (Fig.~3)
+\[U(x) = A(\e^{-2\alpha x} - 2\e^{-\alpha x})\]
+(P. M. Morse).
+
+\solution The spectrum of positive eigenvalues of the energy is continuous (and the levels are not degenerate), while the spectrum of negative eigenvalues is discrete.
+
+Schrödinger's equation reads
+\[\dd^2\psi/\dd x^2 + (2m/\hbar^2)(E - A\e^{-2\alpha x} + 2A\e^{-\alpha x})\psi = 0.\]
+We introduce a new variable
+\[\xi = \frac{2\sqrt{(2mA)}}{\alpha\hbar} \e^{-\alpha x}\]
+% Source PDF 90
+\origpage{73}%
+(taking values from 0 to $\infty$) and the notation (we consider the discrete spectrum, so that $E < 0$)
+\[s = \sqrt{-2mE}/\alpha\hbar, \quad n = \sqrt{2mA}/\alpha\hbar - (s+\frac{1}{2}).\tag{1}\]
+Schrödinger's equation then takes the form
+\[\psi'' + \frac{1}{\xi}\psi' + \left( -\frac{1}{4} + \frac{n+s+\frac{1}{2}}{\xi} - \frac{s^2}{\xi^2} \right) \psi = 0.\]
+As $\xi \rightarrow \infty$, the function $\psi$ behaves asymptotically as $\e^{\pm\xi/2}$, while as $\xi \rightarrow 0$ it is proportional to $\xi^{\pm s}$. From considerations of finiteness we must choose the solution which behaves as $\e^{-\xi/2}$ as $\xi \rightarrow \infty$ and as $\xi^s$ as $\xi \rightarrow 0$. We make the substitution
+\[\psi = \e^{-\xi/2} \xi^s w(\xi)\]
+and obtain for $w$ the equation
+\[\xi w'' + (2s+1-\xi) w' + nw = 0,\tag{2}\]
+which has to be solved with the conditions that $w$ is finite as $\xi \rightarrow 0$, while as $\xi \rightarrow \infty$, $w$ tends to infinity not more rapidly than every finite power of $\xi$. Equation (2) is the equation for a confluent hypergeometric function (see \S{}d of the Mathematical Appendices):
+\[w = F(-n, 2s+1, \xi).\]
+A solution satisfying the required conditions is obtained for non-negative integral $n$ (when the function $F$ reduces to a polynomial). According to the definitions (1), we thus obtain for the energy levels the values
+\[-E_n = A \left[ 1 - \frac{\alpha \hbar}{\sqrt{(2mA)}} (n+\frac{1}{2}) \right]^2,\]
+where $n$ takes positive integral values from zero to the greatest value for which $\sqrt{(2mA)}/\alpha \hbar > n+\frac{1}{2}$ (so that the parameter $s$ is positive in accordance with its definition). Thus the discrete spectrum contains only a limited number of levels. If $\sqrt{(2mA)}/\alpha \hbar < \frac{1}{2}$, there is no discrete spectrum at all.
+\begin{figure}[htbp]
+  \centering\input{figures/fig004}
+  \caption{}\label{fig:4}
+\end{figure}
+\problem The same as Problem 4, but with $U = -U_0/\cosh^2 \alpha x$ (Fig.~4).
+
+\solution The spectrum of positive eigenvalues of the energy is continuous, while that of negative values is discrete; we shall consider the latter. Schrödinger's equation is
+\[\frac{\dd^2\psi}{\dd x^2} + \frac{2m}{\hbar^2} \left( E + \frac{U_0}{\cosh^2 \alpha x} \right) \psi = 0.\]
+
+% Source PDF 91
+\origpage{74}%
+We put $\xi = \tanh \alpha x$ and use the notation
+\[\varepsilon = \sqrt{-2mE}/\hbar\alpha, \quad 2mU_0/\alpha^2 \hbar^2 = s(s+1),\]
+\[s = \frac{1}{2} \left( -1 + \sqrt{\left[ 1 + \frac{8mU_0}{\alpha^2 \hbar^2} \right]} \right),\]
+obtaining
+\[\frac{\dd }{\dd \xi} \left[ (1 - \xi^2) \frac{\dd \psi}{\dd \xi} \right] + \left[ s(s+1) - \frac{\varepsilon^2}{1 - \xi^2} \right] \psi = 0.\]
+This is the equation of the associated Legendre polynomials; it can be brought to hypergeometric form by making the substitution $\psi = (1 - \xi^2)^{\varepsilon/2} w(\xi)$ and temporarily changing the variable to $u = \frac{1}{2}(1 - \xi)$:
+\[u(1 - u)w'' + (\varepsilon + 1)(1 - 2u)w' - (\varepsilon - s)(\varepsilon + s + 1)w = 0.\]
+The solution finite for $\xi = 1$ (i.e.~for $x = \infty$) is
+\[\psi = (1 - \xi^2)^{\varepsilon/2} F[\varepsilon - s, \varepsilon + s + 1, \varepsilon + 1, \frac{1}{2}(1 - \xi)].\]
+If $\psi$ remains finite for $\xi = -1$ (i.e.~for $x = -\infty$), we must have $\varepsilon - s = -n$, where $n = 0, 1, 2, \dots$; then $F$ is a polynomial of degree $n$, which is finite for $\xi = -1$.
+
+Thus the energy levels are determined by $s - \varepsilon = n$, or
+\[E = -\frac{\hbar^2 \alpha^2}{8m} \left[ -(1 + 2n) + \sqrt{\left( 1 + \frac{8mU_0}{\alpha^2 \hbar^2} \right)} \right]^2.\]
+There is a finite number of levels, determined by the condition $\varepsilon > 0$, i.e.~$n < s$.
+
+\section{Motion in a homogeneous field}
+
+Let us consider the motion of a particle in a homogeneous external field. We take the direction of the field as the axis of $x$; let $F$ be the force acting on the particle in this field. In an electric field of intensity $E$, this force is $F = eE$, where $e$ is the charge on the particle.
+
+The potential energy of the particle in the homogeneous field is of the form $U = -Fx + \text{constant}$; choosing the constant so that $U = 0$ for $x = 0$, we have $U = -Fx$. Schrödinger's equation for this problem is
+\[\dd^2\psi/\dd x^2 + (2m/\hbar^2)(E + Fx)\psi = 0.\tag{24.1}\]
+Since $U$ tends to $+\infty$ as $x \rightarrow -\infty$, and vice versa, it is clear that the energy levels form a continuous spectrum occupying the whole range of energy values $E$ from $-\infty$ to $+\infty$. None of these eigenvalues is degenerate, and they correspond to motion which is finite towards $x = -\infty$ and infinite towards $x = +\infty$.
+
+Instead of the coordinate $x$, we introduce the dimensionless variable
+\[\xi = (x + E/F)(2mF/\hbar^2)^{1/3}.\tag{24.2}\]
+Equation (24.1) then takes the form
+\[\psi'' + \xi\psi = 0.\tag{24.3}\]
+% Source PDF 92
+\origpage{75}%
+This equation does not contain the energy parameter. Hence, if we obtain a solution of it which satisfies the necessary conditions of finiteness, we at once have the eigenfunction for arbitrary values of the energy.
+
+The solution of equation (24.3) which is finite for all $x$ has the form (see \S{}b of the Mathematical Appendices)
+\[\psi(\xi) = A\Phi(-\xi),\tag{24.4}\]
+where
+\[\Phi(\xi) = \frac{1}{\sqrt{\pi}} \int_0^{\infty} \cos(\frac{1}{3}u^3 + u\xi) \dd u\]
+is called the \emph{Airy function}, while $A$ is a normalization factor which we shall determine below.
+
+As $\xi \rightarrow -\infty$, the function $\psi(\xi)$ tends exponentially to zero. The asymptotic expression which determines $\psi(\xi)$ for large negative values of $\xi$ is (see (b.4))
+\[\psi(\xi) \approx \frac{A}{2|\xi|^{1/4}} \exp[-\frac{2}{3}|\xi|^{3/2}].\tag{24.5}\]
+For large positive values of $\xi$, the asymptotic expression for $\psi(\xi)$ is (see (b.5))\fn{It may be noted, by way of anticipation, that the asymptotic expressions (24.5) and (24.6) correspond to the quasi-classical expressions for the wave function in the classically inaccessible and accessible regions (\S{}47).}
+\[\psi(\xi) = A\xi^{-1/4} \sin(\frac{2}{3}\xi^{3/2} + \frac{1}{4}\pi).\tag{24.6}\]
+Using the general rule (5.4) for the normalization of eigenfunctions of a continuous spectrum, let us reduce the function (24.4) to the form normalized by the delta function of energy, for which
+\[\int_{-\infty}^{\infty} \psi(\xi) \psi(\xi') \dd x = \delta(E' - E).\tag{24.7}\]
+In \S{}21 we gave a simple method of determining the normalization coefficient by means of the asymptotic expression for the wave functions. Following this method, we represent the function (24.6) as the sum of two travelling waves:
+\[\psi(\xi) \approx \frac{1}{2}A\xi^{-1/4} \exp(\ii [\frac{2}{3}\xi^{3/2} - \frac{1}{4}\pi]) + \frac{1}{2}A\xi^{-1/4} \exp(-\ii [\frac{2}{3}\xi^{3/2} - \frac{1}{4}\pi]).\]
+The current density, calculated from each of these two terms, is
+\[v(A/2\xi^{1/4})^2 = \sqrt{[2(E + Fx)/m]}(A/2\xi^{1/4})^2 = A^2(2\hbar F)^{1/3}/4m^{2/3},\]
+and equating this to $1/2\pi\hbar$ we find
+\[A = \frac{(2m)^{1/3}}{\pi^{1/2}F^{1/6}\hbar^{2/3}}.\tag{24.8}\]
+% Source PDF 93
+\origpage{76}%
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the wave functions in the momentum representation for a particle in a homogeneous field.
+
+\solution The Hamiltonian in the momentum representation is
+\[\hat{H} = p^2/2m - \ii \hbar F \dd/\dd p,\]
+so that Schrödinger's equation for the wave function $a(p)$ has the form
+\[-\ii \hbar F \frac{\dd a}{\dd p} + \left(\frac{p^2}{2m} - E\right)a = 0\]
+Solving this equation, we find the required functions
+\[a_E(p) = (2\pi\hbar F)^{-1/2} \e^{(\ii/\hbar F)(Ep-p^3/6m)}\]
+These functions are normalized by the condition
+\[\int_{-\infty}^{\infty} a_E^*(p) a_{E'}(p) \dd p = \delta(E'-E)\]
+\section{The transmission coefficient}
+
+Let us consider the motion of particles in a field of the type shown in Fig.~5: $U(x)$ increases monotonically from one constant limit ($U = 0$ as $x \rightarrow -\infty$) to another ($U = U_0$ as $x \rightarrow +\infty$). According to classical mechanics, a particle of energy $E < U_0$ moving in such a field from left to right, on reaching such a ``potential wall'', is reflected from it, and begins to move in the opposite direction; if, however, $E > U_0$, the particle continues to move in its original direction, though with diminished velocity. In quantum mechanics, a new phenomenon appears: even for $E > U_0$, the particle may be reflected from the potential wall. The probability of reflection must in principle be calculated as follows.
+\begin{figure}[htbp]
+  \centering\input{figures/fig005}
+  \caption{}\label{fig:5}
+\end{figure}
+Let the particle be moving from left to right. For large positive values of $x$, the wave function must describe a particle which has passed ``above the wall'' and is moving in the positive direction of $x$, i.e.~it must have the asymptotic form
+\[\text{for } x \rightarrow \infty, \psi \approx A \e^{\ii k_2 x}, \text{ where } k_2 = (1/\hbar)\sqrt{[2m(E - U_0)]}\tag{25.1}\]
+and $A$ is a constant. To find the solution of Schrödinger's equation which satisfies this boundary condition, we calculate the asymptotic expression for
+% Source PDF 94
+\origpage{77}%
+$x \rightarrow -\infty$; it is a linear combination of the two solutions of the equation of free motion, i.e.~it has the form
+\[\text{for } x \rightarrow -\infty, \psi \approx \e^{\ii k_1x} + B\e^{-\ii k_1x}, \text{ where } k_1 = \sqrt{2mE}/\hbar.\tag{25.2}\]
+The first term corresponds to a particle incident on the wall (we suppose $\psi$ normalized so that the coefficient of this term is unity); the second term represents a particle reflected from the wall. The probability current density in the incident wave is $k_1$, in the reflected wave $k_1|B|^2$, and in the transmitted wave $k_2|A|^2$. We define the \emph{transmission coefficient} $D$ of the particle as the ratio of the probability current density in the transmitted wave to that in the incident wave:
+\[D = (k_2/k_1)|A|^2.\tag{25.3}\]
+Similarly we can define the \emph{reflection coefficient} $R$ as the ratio of the density in the reflected wave to that in the incident wave. Evidently $R = 1 - D$:
+\[R = |B|^2 = 1 - (k_2/k_1)|A|^2\tag{25.4}\]
+(this relation between $A$ and $B$ is automatically satisfied).
+
+If the particle moves from left to right with energy $E < U_0$, then $k_2$ is purely imaginary, and the wave function decreases exponentially as $x \rightarrow +\infty$. The reflected current is equal to the incident one, i.e.~we have 'total reflection' of the particle from the potential wall. We emphasize, however, that in this case the probability of finding the particle in the region where $E < U$ is still different from zero, though it diminishes rapidly as $x$ increases.
+
+In the general case of an arbitrary stationary state (with energy $E > U_0$), the asymptotic form of the wave function is given, both for $x \rightarrow -\infty$ and for $x \rightarrow +\infty$, by a sum of waves propagated in each direction:
+\[\left. \begin{aligned} \psi &= A_1 \e^{\ii k_1x} + B_1 \e^{-\ii k_1x} & \text{for } x \rightarrow -\infty, \\ \psi &= A_2 \e^{\ii k_2x} + B_2 \e^{-\ii k_2x} & \text{for } x \rightarrow +\infty. \end{aligned} \right\}\tag{25.5}\]
+Since these expressions are asymptotic forms of the same solution of a linear differential equation, there must be a linear relation between the coefficients $A_1, B_1$ and $A_2, B_2$. Let $A_2 = \alpha A_1 + \beta B_1$, where $\alpha, \beta$ are constants (in general complex) which depend on the specific form of the field $U(x)$. The corresponding relation for $B_2$ can then be written down from the fact that Schrödinger's equation is real. This shows that, if $\psi$ is a solution of a given Schrödinger's equation, the complex conjugate function $\psi^*$ is also a solution. The asymptotic forms
+\[\begin{aligned} \psi^* &= A_1^* \e^{-\ii k_1x} + B_1^* \e^{\ii k_1x} & \text{for } x \rightarrow -\infty, \\ \psi^* &= A_2^* \e^{-\ii k_2x} + B_2^* \e^{\ii k_2x} & \text{for } x \rightarrow +\infty \end{aligned}\]
+differ from (25.5) only in the nomenclature of the constant coefficients; we therefore have $B_2^* = \alpha B_1^* + \beta A_1^*$ or $B_2 = \alpha^* B_1 + \beta^* A_1$. Thus the coefficients
+% Source PDF 95
+\origpage{78}%
+in (25.5) are related by equations of the form
+\[A_2 = \alpha A_1 + \beta B_1, \quad B_2 = \beta^* A_1 + \alpha^* B_1.\tag{25.6}\]
+The condition of constant current along the $x$-axis leads to the relation
+\[k_1(|A_1|^2 - |B_1|^2) = k_2(|A_2|^2 - |B_2|^2).\]
+Expressing $A_2, B_2$ in terms of $A_1, B_1$ by (25.6), we find
+\[|\alpha|^2 - |\beta|^2 = k_1/k_2.\tag{25.7}\]
+Using the relation (25.6), we can show, in particular, that the reflection coefficients are equal (for a given energy $E > U_0$) for particles moving in the positive and negative directions of the $x$-axis; the former case corresponds to putting $B_2 = 0$ in (25.5), and the latter case to $A_1 = 0$. In these two cases, $B_1/A_1 = -\beta^*/\alpha^*$ and $A_2/B_2 = \beta/\alpha^*$ respectively. The corresponding reflection coefficients are
+\[R_1 = |B_1/A_1|^2 = |\beta^*/\alpha^*|^2,\]
+\[R_2 = |A_2/B_2|^2 = |\beta/\alpha^*|^2,\]
+whence it is clear that $R_1 = R_2$.
+
+It is natural to call $B_1/A_1 = -\beta^*/\alpha^*$ and $A_2/B_2 = \beta/\alpha^*$ the \emph{reflection amplitudes} for motion in the positive and negative directions respectively. They are equal in modulus but may have different phase factors.
+
+\problems
+
+\problem Determine the reflection coefficient of a particle from a rectangular potential wall (Fig.~6); the energy of the particle $E > U_0$.
+\begin{figure}[htbp]
+  \centering\input{figures/fig006}
+  \caption{}\label{fig:6}
+\end{figure}
+\solution Throughout the region $x > 0$, the wave function has the form (25.1), while in the region $x < 0$ its form is (25.2). The constants $A$ and $B$ are determined from the condition that $\psi$ and $\dd \psi/\dd x$ are continuous at $x = 0$:
+\[1 + B = A, \quad k_1(1 - B) = k_2 A,\]
+whence
+\[A = 2k_1/(k_1 + k_2), \quad B = (k_1 - k_2)/(k_1 + k_2).\]
+The reflection coefficient is (25.4)
+\[R = \left( \frac{k_1 - k_2}{k_1 + k_2} \right)^2 = \left( \frac{p_1 - p_2}{p_1 + p_2} \right)^2.\]
+For $E = U_0$ ($k_2 = 0$), $R$ becomes unity, while for $E \rightarrow \infty$ it tends to zero as $(U_0/4E)^2$.\fn{In the limiting case of classical mechanics, the reflection coefficient must become zero. The expression obtained here, however, does not contain the quantum constant at all. This apparent contradiction is explained as follows. The classical limiting case is that in which the de Broglie wavelength of the particle $\lambda \sim \hbar/p$ is small in comparison with the characteristic dimensions of the problem, i.e.~the distances over which the field $U(x)$ changes noticeably. In the schematic example considered, however, this distance is zero (at the point $x = 0$), so that the passage to the limit cannot be effected.}
+
+% Source PDF 96
+\origpage{79}%
+\problem Determine the transmission coefficient for a rectangular potential barrier (Fig.~7).
+\begin{figure}[htbp]
+  \centering\input{figures/fig007}
+  \caption{}\label{fig:7}
+\end{figure}
+\solution Let $E$ be greater than $U_0$, and suppose that the incident particle is moving from left to right. Then we have for the wave function in the different regions expressions of the form
+\[\begin{aligned} \text{for } x < 0, \quad \psi &= \e^{\ii k_1x} + A\e^{-\ii k_1x}, \\ \text{for } 0 < x < a, \quad \psi &= B\e^{\ii k_2x} + B'\e^{-\ii k_2x}, \\ \text{for } x > a, \quad \psi &= C\e^{\ii k_1x} \end{aligned}\]
+(on the side $x > a$ there can be only the transmitted wave, propagated in the positive direction of $x$). The constants $A$, $B$, $B'$ and $C$ are determined from the conditions of continuity of $\psi$ and $\dd \psi/\dd x$ at the points $x = 0$ and $a$. The transmission coefficient is determined as $D = k_1|C|^2/k_1 = |C|^2$. On calculating this, we obtain
+\[D = \frac{4k_1^2 k_2^2}{(k_1^2 - k_2^2)^2 \sin^2 a k_2 + 4k_1^2 k_2^2}.\]
+For $E < U_0$, $k_2$ is a purely imaginary quantity; the corresponding expression for $D$ is obtained by replacing $k_2$ by $\ii\kappa_2$, where $\hbar\kappa_2 = \sqrt{2m(U_0 - E)}$:
+\[D = \frac{4k_1^2 \kappa_2^2}{(k_1^2 + \kappa_2^2)^2 \sinh^2 a \kappa_2 + 4k_1^2 \kappa_2^2}.\]
+\problem Determine the reflection coefficient for a potential wall defined by the formula $U(x) = U_0/(1 + \e^{-\alpha x})$ (Fig.~5); the energy of the particle is $E > U_0$.
+
+\solution Schrödinger's equation is
+\[\frac{\dd^2\psi}{\dd x^2} + \frac{2m}{\hbar^2} \left( E - \frac{U_0}{1 + \e^{-\alpha x}} \right) \psi = 0.\]
+We have to find a solution which, as $x \rightarrow +\infty$, has the form
+\[\psi = \text{constant} \times \e^{\ii k_2x}\]
+We introduce a new variable
+\[\xi = -\e^{-\alpha x}\]
+(which takes values from $-\infty$ to 0), and seek a solution of the form
+\[\psi = \xi^{-\ii k_2/\alpha} w(\xi),\]
+
+
+% Source PDF 97
+\origpage{80}%
+where $w(\xi)$ tends to a constant as $\xi \rightarrow 0$ (i.e.~as $x \rightarrow \infty$). For $w(\xi)$ we find an equation of hypergeometric type:
+\[\xi(1-\xi)w'' + (1-2\ii k_2/\alpha)(1-\xi)w' + (k_2^2-k_1^2)w/\alpha^2=0,\]
+which has as its solution the hypergeometric function
+\[w = F(\ii[k_1 - k_2]/\alpha, -\ii[k_1 + k_2]/\alpha, -2\ii k_2/\alpha + 1, \xi)\]
+(we omit a constant factor). As $\xi \rightarrow 0$, this function tends to 1, i.e.~it satisfies the condition imposed.
+
+The asymptotic form of the function $\psi$ as $\xi \rightarrow -\infty$ (i.e.~$x \rightarrow -\infty$) is\fn{See formula (e.6), in each of whose two terms we must take only the first term of the expansion, i.e.~replace the hypergeometric functions of $1/x$ by unity.}
+\[\begin{aligned}
+\psi &\approx \xi^{-\ii k_2/\alpha} [C_1(-\xi)^{\ii(k_2-k_1)/\alpha} + C_2(-\xi)^{\ii(k_1+k_2)/\alpha}]\\
+&= (-1)^{-\ii k_2/\alpha} [C_1 \e^{\ii k_1x} + C_2 \e^{-\ii k_1x}],\end{aligned}\]
+where
+\[C_1 = \frac{\Gamma(-2\ii k_1/\alpha)\Gamma(-2\ii k_2/\alpha+1)}{\Gamma(-\ii(k_1+k_2)/\alpha)\Gamma(-\ii(k_1+k_2)/\alpha+1)},\]
+\[C_2 = \frac{\Gamma(2\ii k_1/\alpha)\Gamma(-2\ii k_2/\alpha+1)}{\Gamma(\ii(k_1-k_2)/\alpha)\Gamma(\ii(k_1-k_2)/\alpha+1)}.\]
+The required reflection coefficient is $R = |C_2/C_1|^2$; on calculating it by means of the well known formula
+\[\Gamma(x)\Gamma(1-x) = \pi/\sin \pi x,\]
+we have
+\[R = \left( \frac{\sinh[\pi(k_1-k_2)/\alpha]}{\sinh[\pi(k_1+k_2)/\alpha]} \right)^2.\]
+For $E = U_0$ ($k_2 = 0$), $R$ becomes unity, while for $E \rightarrow \infty$ it tends to zero as
+\[\left( \frac{\pi U_0}{\alpha \hbar} \right)^2 \frac{2m}{E} \e^{-4\pi\sqrt{2mE}/\alpha \hbar}.\]
+In the limiting case of classical mechanics, $R$ becomes zero, as it should.
+
+\problem Determine the transmission coefficient for a potential barrier defined by the formula
+\[U(x) = U_0/\cosh^2 \alpha x\]
+(Fig.~8); the energy of the particle is $E < U_0$.
+\begin{figure}[htbp]
+  \centering\input{figures/fig008}
+  \caption{}\label{fig:8}
+\end{figure}
+
+% Source PDF 98
+\origpage{81}%
+\solution The Schrödinger's equation is the same as that obtained in the solution of Problem 5, \S{}23; it is necessary merely to alter the sign of $U_0$ and to regard the energy $E$ now as positive. A similar calculation gives the solution
+\[\psi = (1 - \xi^2)^{-ik/2a} F[-ik/a - s, -ik/a + s + 1, -ik/a + 1, \frac{1}{2}(1 - \xi)],\]
+where
+\[\xi = \tanh \alpha x, \quad k = \sqrt{(2mE)/\hbar},\]
+\[s = \frac{1}{2} \left( -1 + \sqrt{\left[ 1 - \frac{8mU_0}{x^2 \hbar^2} \right]} \right).\]
+This solution satisfies the condition that, as $x \rightarrow \infty$ (i.e.~as $\xi \rightarrow 1$, $(1 - \xi) \approx 2e^{-2ax}$), the wave function should include only the transmitted wave ($\sim \e^{\ii kx}$). The asymptotic form of the wave function as $x \rightarrow -\infty$ ($\xi \rightarrow -1$) is found by transforming the hypergeometric function with the rid of formula (e.7):
+\[\psi \sim \e^{-\ii kx} \frac{\Gamma(ik/a) \Gamma(1 - ik/a)}{\Gamma(-s) \Gamma(1 + s)} + \e^{\ii kx} \frac{\Gamma(-ik/a) \Gamma(1 - ik/a)}{\Gamma(-ik/a - s) \Gamma(-ik/a + s + 1)},\tag{2}\]
+Taking the squared modulus of the ratio of coefficients in this function, we obtain the following expression for the transmission coefficient $D = 1 - R$:
+\[D = \frac{\sinh^2(\pi k/a)}{\sinh^2(\pi k/a) + \cos^2\left[\frac{1}{2}\pi \sqrt{(1 - 8mU_0/\hbar^2 x^2)}\right]}\]
+(if $8mU_0/\hbar^2 \alpha^2 < 1$), or
+\[D = \frac{\sinh^2(\pi k/a)}{\sinh^2(\pi k/a) + \cosh^2\left[\frac{1}{2}\pi \sqrt{(8mU_0/\hbar^2 \alpha^2 - 1)}\right]}\]
+(if $8mU_0/\hbar^2 \alpha^2 > 1$). The first of these formulae holds also for the case $U_0 < 0$, i.e.~when the particle is passing over a potential well instead of a potential barrier. It is interesting to note that in that case $D = 1$ if $1 + 8m|U_0|/\hbar^2 \alpha^2 = (2n + 1)^2$; thus, for certain values of the depth $|U_0|$ of the well, particles passing over it are not reflected. This is evident from equation (2), where the term in $\e^{-\ii kx}$ vanishes for positive integral $s$.
+
+\problem Determine how the transmission coefficient tends to zero as $E \rightarrow 0$, assuming that the potential energy $U(x)$ decreases rapidly at distances $|x| \gg a$, where $a$ is the dimension of the interaction region.
+
+\solution For distances $k|x| \ll 1$, $E$ can be neglected in Schrödinger's equation. If also $|x| \gg a$, the potential energy can also be neglected, and the equation becomes $-(\hbar^2/2m) \dd^2\psi/\dd x^2 = 0$; the solution of this may be written as
+\[\psi = a_1 + b_1 x \quad \text{for } x < 0, \quad \psi = a_2 + b_2 x \quad \text{for } x > 0.\tag{1}\]
+The relation between $a_1$, $b_1$ and $a_2$, $b_2$ can be found by solving the equation at distances $|x| \sim a$. It is linear:
+\[a_1 = \rho a_2 + \mu b_2, \quad b_1 = v a_2 + \tau b_2.\tag{2}\]
+The coefficients $\rho$, $\mu$, $v$ and $\tau$ are real and independent of the energy, which does not appear in the equation.\fn{Since the flux is constant, $\rho\tau - \mu\nu = 1$.} The solution (1) must be the same as the first two terms in the expansion of (25.1) and (25.2) in powers of $x$, so that
+\[a_1 = 1 + B, \quad b_1 = ik(1 - B), \quad a_2 = A, \quad b_2 = ikA.\]
+Substituting these in (2) and solving for $A$, we get, for small $k$, $A \approx 2ik/v$, whence $D \approx 4k^2/v^2 \sim E$. The transmission coefficient thus tends to zero in proportion to the particle energy. This is of course true for the examples in Problems 2 and 4.

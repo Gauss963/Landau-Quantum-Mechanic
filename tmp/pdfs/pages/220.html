@@ -1,0 +1,60 @@
+<div data-bbox="134 62 172 82" data-label="Page-Header">
+<p>§55</p>
+</div>
+<div data-bbox="417 62 583 81" data-label="Page-Header">
+<p><i>The spin operator</i></p>
+</div>
+<div data-bbox="823 62 863 80" data-label="Page-Header">
+<p>203</p>
+</div>
+<div data-bbox="444 86 554 100" data-label="Section-Header">
+<p><b>PROBLEM</b></p>
+</div>
+<div data-bbox="136 103 863 133" data-label="Text">
+<p>A particle with spin <math>\frac{1}{2}</math> is in a state with a definite value <math>s_z = \frac{1}{2}</math>. Determine the probabilities of the possible values of the component of the spin along an axis <math>z'</math> at an angle <math>\theta</math> to the <math>z</math>-axis.</p>
+</div>
+<div data-bbox="136 130 866 186" data-label="Text">
+<p><b>SOLUTION.</b> The mean spin vector <math>\vec{s}</math> is evidently along the <math>z</math>-axis and has magnitude <math>\frac{1}{2}</math>. Taking the component along the <math>z'</math>-axis, we find that the mean value of the spin in that direction is <math>\vec{s}_{z'} = \frac{1}{2} \cos \theta</math>. We also have <math>\vec{s}_{z'} = \frac{1}{2}(w_+ - w_-)</math>, where <math>w_{\pm}</math> are the probabilities of the values <math>s_{z'} = \pm \frac{1}{2}</math>. Since <math>w_+ + w_- = 1</math>, we find <math>w_+ = \cos^2 \frac{1}{2} \theta</math>, <math>w_- = \sin^2 \frac{1}{2} \theta</math>.</p>
+</div>
+<div data-bbox="138 231 383 250" data-label="Section-Header">
+<p><b>§55. The spin operator</b></p>
+</div>
+<div data-bbox="138 258 867 365" data-label="Text">
+<p>In the rest of this chapter we shall not be interested in the dependence of the wave functions on the coordinates. For example, in speaking of the behaviour of the functions <math>\psi(x, y, z; \sigma)</math> when the system of coordinates is rotated, we can suppose that the particle is at the origin, so that its coordinates remain unchanged by such a rotation, and the results obtained will characterize the behaviour of the function <math>\psi</math> with regard to the spin variable <math>\sigma</math>.</p>
+</div>
+<div data-bbox="138 364 867 417" data-label="Text">
+<p>The variable <math>\sigma</math> differs from the ordinary variables (the coordinates) by being discrete. The most general form of a linear operator acting on functions of a discrete variable <math>\sigma</math> is</p>
+</div>
+<div data-bbox="387 433 867 456" data-label="Equation-Block">
+<math display="block">(f \psi)(\sigma) = \sum_{\sigma'} f_{\sigma\sigma'} \psi(\sigma'), \quad (55.1)</math>
+</div>
+<div data-bbox="138 474 867 564" data-label="Text">
+<p>where the <math>f_{\sigma\sigma'}</math> are constants. We put <math>f\psi</math> in parentheses in order to emphasize that the spin argument following it is not that of the original function <math>\psi</math> but that of the function resulting from it under the action of the operator <math>f</math>. It is easy to see that the quantities <math>f_{\sigma\sigma'}</math> are the same as the matrix elements of the operator, defined by the usual rule (11.5).†</p>
+</div>
+<div data-bbox="138 563 867 599" data-label="Text">
+<p>The integration over the coordinates in (11.5) is here replaced by summation over the discrete variable, so that the definition of the matrix element is</p>
+</div>
+<div data-bbox="357 614 867 639" data-label="Equation-Block">
+<math display="block">f_{\sigma_1 \sigma_1} = \sum_{\sigma} \psi_{\sigma_1}^*(\sigma) [f \psi_{\sigma_1}(\sigma)]. \quad (55.2)</math>
+</div>
+<div data-bbox="138 656 867 728" data-label="Text">
+<p>Here <math>\psi_{\sigma_1}(\sigma)</math> and <math>\psi_{\sigma_1}(\sigma)</math> are the eigenfunctions of the operator <math>f_z</math> corresponding to the eigenvalues <math>s_z = \sigma_1</math> and <math>\sigma_2</math>; each such function corresponds to a state in which the particle has a definite value of <math>s_z</math>, i.e. in which only one component of the wave function is non-zero:‡</p>
+</div>
+<div data-bbox="353 744 867 764" data-label="Equation-Block">
+<math display="block">\psi_{\sigma_1}(\sigma) = \delta_{\sigma\sigma_1}, \quad \psi_{\sigma_1}(\sigma) = \delta_{\sigma\sigma_1}. \quad (55.3)</math>
+</div>
+<div data-bbox="141 786 869 815" data-label="Footnote">
+<p>† Note that the suffixes in the matrix elements on the right of (55.1) are written in an order which is, in a sense, the reverse of the usual order in (11.11).</p>
+</div>
+<div data-bbox="158 813 433 829" data-label="Footnote">
+<p>‡ More precisely, we should write</p>
+</div>
+<div data-bbox="417 837 595 853" data-label="Equation-Block">
+<math display="block">\psi_{\sigma_1}(\sigma) = \psi(x, y, z) \delta_{\sigma, \sigma_1};</math>
+</div>
+<div data-bbox="141 860 796 877" data-label="Footnote">
+<p>in (55.3) the coordinate factors are omitted, being unimportant in this connection.</p>
+</div>
+<div data-bbox="141 873 871 903" data-label="Footnote">
+<p>We must once again emphasize the distinction between the specified eigenvalue <math>\sigma_1</math> or <math>\sigma_2</math> of <math>s_z</math> and the independent variable <math>\sigma</math>.</p>
+</div>

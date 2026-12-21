@@ -1085,8 +1085,17 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 
 
 
-] [2]) [3] (ch3.aux)
+] [2] [3] [4] [5] [6] [7] [8] [9] [10]
+[11] (figures/fig001
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 2.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 2.
+) [12] (figures/fig002) [13] [14] [15] [16] [17] [18]
+(figures/fig003) [19] (figures/fig004) [20] [21] [22] (figures/fig005) [23]
+[24] (figures/fig006) (figures/fig007) [25] [26] (figures/fig008) [27])
+[28] (ch3.aux)
 Package rerunfilecheck Info: File `ch3.out' has not changed.
-(rerunfilecheck)             Checksum: 0DDFF71FEC1206A395E197976206034B;330.
+(rerunfilecheck)             Checksum: E562CB2529F8AEFEA22F4A1A095E2253;2034.
  )
-Output written on ch3.xdv (3 pages, 66716 bytes).
+Output written on ch3.xdv (28 pages, 685892 bytes).

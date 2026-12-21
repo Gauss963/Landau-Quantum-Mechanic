@@ -1,0 +1,39 @@
+<div data-bbox="136 64 174 81" data-label="Page-Header">148</div>
+<div data-bbox="397 64 593 82" data-label="Page-Header">Perturbation Theory</div>
+<div data-bbox="820 64 860 82" data-label="Page-Header">§41</div>
+<div data-bbox="132 87 861 176" data-label="Text">
+<p>small. In the limit when the applied perturbation varies arbitrarily slowly, the probability of any transition with change of energy (i.e. with a non-zero frequency <math>\omega_{fi}</math>) tends to zero. Thus, when the applied perturbation changes sufficiently slowly (<i>adiabatically</i>), a system in any non-degenerate stationary state will remain in that state (see also §53).</p>
+</div>
+<div data-bbox="134 176 863 264" data-label="Text">
+<p>In the opposite limiting case of a very rapid, "instantaneous" application of the perturbation, the derivatives <math>\partial V_{fi}/\partial t</math> become infinite at the "instant of application". In the integral of <math>(\partial V_{fi}/\partial t)e^{i\omega_{fi}t}</math>, we can take outside the integral the comparatively slowly varying factor <math>e^{i\omega_{fi}t}</math> and use its value at this instant. The integral is then found at once, and we obtain</p>
+</div>
+<div data-bbox="419 280 866 300" data-label="Equation-Block">
+<math display="block">w_{fi} = |V_{fi}|^2/\hbar^2\omega_{fi}^2. \quad (41.5)</math>
+</div>
+<div data-bbox="135 312 867 526" data-label="Text">
+<p>The transition probabilities in instantaneous perturbations can also be found in cases where the perturbation is not small. Let the system be in a state described by one of the eigenfunctions <math>\psi_i^{(0)}</math> of the original Hamiltonian <math>\hat{H}_0</math>. If the change in the Hamiltonian occurs instantaneously (i.e. in a time short compared with the periods <math>1/\omega_{fi}</math> of transitions from the given state <math>i</math> to other states), then the wave function of the system is "unable" to vary and remains the same as before the perturbation. It will no longer, however, be an eigenfunction of the new Hamiltonian <math>\hat{H}</math> of the system, i.e. the state <math>\psi_i^{(0)}</math> will not be a stationary state. The probabilities <math>w_{fi}</math> for transitions of the system into the new stationary states are determined, according to the general rules of quantum mechanics, by the coefficients in the expansion of the function <math>\psi_i^{(0)}</math> in terms of the eigenfunctions <math>\psi_f</math> of the Hamiltonian <math>\hat{H}</math>:</p>
+</div>
+<div data-bbox="388 539 870 566" data-label="Equation-Block">
+<math display="block">w_{fi} = \left| \int \psi_i^{(0)} \psi_f^* dq \right|^2. \quad (41.6)</math>
+</div>
+<div data-bbox="137 585 866 621" data-label="Text">
+<p>We shall show how this general formula becomes (41.5) if the change <math>\mathcal{V} = \hat{H} - \hat{H}_0</math> in the Hamiltonian is small. We multiply the equations</p>
+</div>
+<div data-bbox="307 634 697 654" data-label="Equation-Block">
+<math display="block">\hat{H}_0 \psi_i^{(0)} = E_i^{(0)} \psi_i^{(0)}, \quad \hat{H}^* \psi_f^* = E_f \psi_f^*</math>
+</div>
+<div data-bbox="139 665 870 702" data-label="Text">
+<p>by <math>\psi_f^*</math> and <math>\psi_i^{(0)}</math> respectively, integrate with respect to <math>q</math> and subtract. Using also the self-conjugacy of the operator <math>\hat{H}</math>, we obtain</p>
+</div>
+<div data-bbox="288 713 709 740" data-label="Equation-Block">
+<math display="block">(E_f - E_i^{(0)}) \int \psi_f^* \psi_i^{(0)} dq = \int \psi_f^* \mathcal{V} \psi_i^{(0)} dq.</math>
+</div>
+<div data-bbox="141 755 871 826" data-label="Text">
+<p>If the perturbation <math>\mathcal{V}</math> is small, in the first approximation we can replace <math>E_f</math> by the adjoining unperturbed level <math>E_f^{(0)}</math>, and the wave function <math>\psi_f</math> (on the right-hand side of the equation) by the corresponding function <math>\psi_f^{(0)}</math>. This gives</p>
+</div>
+<div data-bbox="317 829 700 868" data-label="Equation-Block">
+<math display="block">\int \psi_f^* \psi_i^{(0)} dq = \frac{1}{\hbar \omega_{fi}} \int \psi_f^{(0)*} \mathcal{V} \psi_i^{(0)} dq,</math>
+</div>
+<div data-bbox="141 881 476 899" data-label="Text">
+<p>and formula (41.6) becomes (41.5).</p>
+</div>

@@ -1,0 +1,57 @@
+<div data-bbox="135 63 163 80" data-label="Page-Header">68</div>
+<div data-bbox="385 63 600 82" data-label="Page-Header">Schrödinger's Equation</div>
+<div data-bbox="821 63 861 82" data-label="Page-Header">§23</div>
+<div data-bbox="135 87 516 105" data-label="Text">
+<p>from zero, we use the commutation rule</p>
+</div>
+<div data-bbox="405 111 571 130" data-label="Equation-Block">
+<math display="block">\dot{x}\dot{x} - \dot{x}\dot{x} = -i\hbar/m,</math>
+</div>
+<div data-bbox="135 140 388 156" data-label="Text">
+<p>written in the matrix form</p>
+</div>
+<div data-bbox="355 166 638 185" data-label="Equation-Block">
+<math display="block">(\dot{x}x)_{mn} - (x\dot{x})_{mn} = -(i\hbar/m)\delta_{mn}.</math>
+</div>
+<div data-bbox="135 192 779 211" data-label="Text">
+<p>By the matrix multiplication rule (11.12) we hence have for <math>m = n</math></p>
+</div>
+<div data-bbox="273 218 736 242" data-label="Equation-Block">
+<math display="block">i \sum_l (\omega_{nl}x_{nl}x_{ln} - x_{nl}\omega_{ln}x_{ln}) = 2i \sum_l \omega_{nl}x_{nl}^2 = -i\hbar/m.</math>
+</div>
+<div data-bbox="133 249 864 283" data-label="Text">
+<p>In this sum, only the terms with <math>l = n \pm 1</math> are different from zero, so that we have</p>
+</div>
+<div data-bbox="373 285 865 304" data-label="Equation-Block">
+<math display="block">(x_{n+1,n})^2 - (x_{n,n-1})^2 = \hbar/2m\omega. \quad (23.3)</math>
+</div>
+<div data-bbox="131 312 863 455" data-label="Text">
+<p>From this equation we deduce that the quantities <math>(x_{n+1,n})^2</math> form an arithmetic progression, which is unbounded above, but is certainly bounded below, since it can contain only positive terms. Since we have as yet fixed only the relative positions of the numbers <math>n</math> of the states, but not their absolute values, we can arbitrarily choose the value of <math>n</math> corresponding to the first (normal) state of the oscillator, and put this value equal to zero. Accordingly <math>x_{0,-1}</math> must be regarded as being zero identically, and the application of equations (23.3) with <math>n = 0, 1, \dots</math> successively leads to the result</p>
+</div>
+<div data-bbox="404 463 583 481" data-label="Equation-Block">
+<math display="block">(x_{n,n-1})^2 = n\hbar/2m\omega.</math>
+</div>
+<div data-bbox="131 488 862 524" data-label="Text">
+<p>Thus we finally obtain the following expression for the matrix elements of the coordinate which are different from zero:†</p>
+</div>
+<div data-bbox="357 534 861 552" data-label="Equation-Block">
+<math display="block">x_{n,n-1} = x_{n-1,n} = \sqrt{(n\hbar/2m\omega)}. \quad (23.4)</math>
+</div>
+<div data-bbox="130 558 862 612" data-label="Text">
+<p>The matrix of the operator <math>\hat{H}</math> is diagonal, and the matrix elements <math>H_{nn}</math> are the required eigenvalues <math>E_n</math> of the energy of the oscillator. To calculate them, we write</p>
+</div>
+<div data-bbox="270 621 692 689" data-label="Equation-Block">
+<math display="block">\begin{aligned} H_{nn} &amp;= E_n = \frac{1}{2}m[(\dot{x}^2)_{nn} + \omega^2(x^2)_{nn}] \\ &amp;= \frac{1}{2}m[\sum_l i\omega_{nl}x_{nl}i\omega_{ln}x_{ln} + \omega^2 \sum_l x_{nl}x_{ln}] \\ &amp;= \frac{1}{2}m \sum_l (\omega^2 + \omega_{nl}^2)x_{ln}^2. \end{aligned}</math>
+</div>
+<div data-bbox="129 693 860 730" data-label="Text">
+<p>In the sum over <math>l</math>, only the terms with <math>l = n \pm 1</math> are different from zero; substituting (23.4), we obtain</p>
+</div>
+<div data-bbox="347 743 859 762" data-label="Equation-Block">
+<math display="block">E_n = (n + \frac{1}{2})\hbar\omega, \quad n = 0, 1, 2, \dots. \quad (23.5)</math>
+</div>
+<div data-bbox="129 772 859 825" data-label="Text">
+<p>Thus the energy levels of the oscillator lie at equal intervals of <math>\hbar\omega</math> from one another. The energy of the normal state (<math>n = 0</math>) is <math>\frac{1}{2}\hbar\omega</math>; we call attention to the fact that it is not zero.</p>
+</div>
+<div data-bbox="129 845 861 900" data-label="Footnote">
+<p>† We choose the indeterminate phases <math>\alpha_n</math> (see the second footnote to §11) so as to obtain the plus sign in front of the radical in all the matrix elements (23.4). Such a choice is always possible for a matrix in which only those elements are different from zero which correspond to transitions between states with adjacent numbers.</p>
+</div>

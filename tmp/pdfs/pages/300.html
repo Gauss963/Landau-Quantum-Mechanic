@@ -1,0 +1,81 @@
+<div data-bbox="132 62 170 81" data-label="Page-Header">§75</div>
+<div data-bbox="406 62 587 81" data-label="Page-Header">Multipole moments</div>
+<div data-bbox="822 62 862 79" data-label="Page-Header">283</div>
+<div data-bbox="129 85 860 140" data-label="Text">
+<p>Hence, if the spin-orbit interaction is negligible, so that <math>L</math> and <math>S</math> are separately conserved, the matrix elements of the multipole moments are subject to selection rules with respect to the quantum number <math>L</math> as well as <math>J</math>.</p>
+</div>
+<div data-bbox="450 161 572 175" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="129 178 860 220" data-label="Text">
+<p><b>PROBLEM 1.</b> Find the relation between the operators of the quadrupole moment of an atom in states corresponding to various components of the fine structure of a level (i.e. states with different values of <math>J</math> but given values of <math>L</math> and <math>S</math>).</p>
+</div>
+<div data-bbox="129 222 862 278" data-label="Text">
+<p><b>SOLUTION.</b> In states with given values of <math>L</math> and <math>S</math>, the operator of the quadrupole moment, a purely orbital quantity, depends only on the operator <math>\hat{L}</math>, and so is given by the same formula (75.2) with <math>\hat{J}</math> replaced by <math>\hat{L}</math> and with a different constant <math>Q</math>. The operator (75.2) is obtained by a further averaging over the state with a given value of <math>J</math>:</p>
+</div>
+<div data-bbox="340 282 858 350" data-label="Equation-Block">
+<math display="block">\begin{aligned} \hat{Q}_{lk} &amp;= \frac{3Q_J}{2J(2J-1)} [J_i J_k + J_k J_i - \frac{1}{2} J(J+1) \delta_{lk}] \\ &amp;= \frac{3Q_L}{2L(L-1)} [L_i L_k + \bar{L}_i L_k - \frac{1}{2} L(L+1) \delta_{lk}]. \end{aligned} \quad (1)</math>
+</div>
+<div data-bbox="129 355 859 400" data-label="Text">
+<p>It is required to find the relation between the coefficients <math>Q_J</math> and <math>Q_L</math>. To do so, we multiply equation (1) on the left by <math>\hat{J}_i</math> and on the right by <math>\hat{J}_k</math>, sum over <math>i</math> and <math>k</math>, and take the eigenvalues of the diagonal operators. We have</p>
+</div>
+<div data-bbox="433 405 565 422" data-label="Equation-Block">
+<math display="block">J_i L_i L_k J_k = (J.L.)^2,</math>
+</div>
+<div data-bbox="132 419 270 435" data-label="Text">
+<p>where, by (31.4),</p>
+</div>
+<div data-bbox="373 432 624 447" data-label="Equation-Block">
+<math display="block">2J.L = J(J+1) + L(L+1) - S(S+1).</math>
+</div>
+<div data-bbox="132 454 692 473" data-label="Text">
+<p>The product <math>\hat{J}_i L_k L_i \hat{J}_k</math> can be transformed by means of the formulae</p>
+</div>
+<div data-bbox="373 482 622 500" data-label="Equation-Block">
+<math display="block">(L_i L_k) = i e_{lki} L_{li}, \quad (J_i L_i) = i e_{llm} L_{lm},</math>
+</div>
+<div data-bbox="132 507 389 522" data-label="Text">
+<p>as in §29, Problem; the result is</p>
+</div>
+<div data-bbox="416 525 583 542" data-label="Equation-Block">
+<math display="block">J_i L_k L_i J_k = (J.L.)^2 - J.L.</math>
+</div>
+<div data-bbox="132 552 208 567" data-label="Text">
+<p>Similarly</p>
+</div>
+<div data-bbox="416 552 533 568" data-label="Equation-Block">
+<math display="block">J_i J_k J_k = (J^2)^2,</math>
+</div>
+<div data-bbox="416 572 563 589" data-label="Equation-Block">
+<math display="block">J_i J_k J_i = J^2 (J^2 - 1).</math>
+</div>
+<div data-bbox="132 597 427 612" data-label="Text">
+<p>Thus we obtain from (1) the relation</p>
+</div>
+<div data-bbox="362 618 860 651" data-label="Equation-Block">
+<math display="block">Q_J = Q_L \frac{3J.L(2J.L-1) - 2J(J+1)L(L+1)}{(J+1)(2J+3)L(2L-1)}. \quad (2)</math>
+</div>
+<div data-bbox="149 662 490 678" data-label="Text">
+<p>In particular, for <math>S = \frac{1}{2}</math> this formula gives</p>
+</div>
+<div data-bbox="421 685 611 700" data-label="Equation-Block">
+<math display="block">Q_J = Q_L \quad \text{for } J = L + \frac{1}{2},</math>
+</div>
+<div data-bbox="341 705 860 738" data-label="Equation-Block">
+<math display="block">Q_J = Q_L \frac{(L-1)(2L+3)}{L(2L+1)} \quad \text{for } J = L - \frac{1}{2}. \quad \left. \right\} (3)</math>
+</div>
+<div data-bbox="132 747 862 777" data-label="Text">
+<p><b>PROBLEM 2.</b> Express the quadrupole moment of an electron (charge <math>-|e|</math>) with orbital angular momentum <math>l</math> in terms of the mean square of its distance from the centre.</p>
+</div>
+<div data-bbox="149 778 535 794" data-label="Text">
+<p><b>SOLUTION.</b> We have to average the expression</p>
+</div>
+<div data-bbox="322 803 677 820" data-label="Equation-Block">
+<math display="block">Q_{ll} = -|e|r^2(3 \cos^2\theta - 1) = -|e|r^2(3n_z^2 - 1)</math>
+</div>
+<div data-bbox="132 829 863 873" data-label="Text">
+<p>over a state with given angular momentum <math>l</math> and component <math>m = l</math>. The mean value of the angle factor is found immediately from the formula derived in §29, Problem (where <math>l_z</math> must be replaced by <math>l</math>); the result is</p>
+</div>
+<div data-bbox="435 875 862 902" data-label="Equation-Block">
+<math display="block">Q_l = |e|r^2 \frac{2l}{2l+3}. \quad (4)</math>
+</div>

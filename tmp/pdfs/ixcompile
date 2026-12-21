@@ -1,0 +1,12 @@
+Q=tmp/pdfs
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+$P $Q/index.py
+sed '/^\\begin{document}/q' main.tex >$Q/check-index.tex
+cat >>$Q/check-index.tex <<'TEX'
+\mainmatter\backmatter
+\renewcommand{\hyperlink}[2]{#2}
+\input{index}
+\end{document}
+TEX
+tectonic -Z search-path=$PWD --keep-logs $Q/check-index.tex 2>&1|tail -10
+grep -E 'Underfull|Overfull|Missing character|Warning:' $Q/check-index.log|head

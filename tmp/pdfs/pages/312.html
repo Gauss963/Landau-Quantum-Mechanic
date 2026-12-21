@@ -1,0 +1,51 @@
+<div data-bbox="132 63 169 81" data-label="Page-Header">§77</div>
+<div data-bbox="329 63 658 81" data-label="Page-Header"><i>A hydrogen atom in an electric field</i></div>
+<div data-bbox="814 63 854 79" data-label="Page-Header">295</div>
+<div data-bbox="131 87 859 123" data-label="Text">
+<p>vanishingly small. It increases exponentially with the field, however, and becomes considerable in fairly strong fields.†</p>
+</div>
+<div data-bbox="435 146 556 159" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="131 165 857 194" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the probability (per unit time) of the ionization of a hydrogen atom (in the ground state) in an electric field such that <math>\mathcal{E} \ll 1</math> (in ordinary units, <math>\mathcal{E} \ll m^2|e|^2/\hbar^4</math>).</p>
+</div>
+<div data-bbox="130 199 860 295" data-label="Text">
+<p><b>SOLUTION.</b>† In parabolic coordinates there is a potential barrier "along the <math>\eta</math> coordinate" (Fig. 26); the "extraction" of the electron from the atom in the direction <math>z \rightarrow -\infty</math> corresponds to its passage into the region of large <math>\eta</math>. To determine the ionization probability, it is necessary to investigate the form of the wave function for large <math>\eta</math> (and small <math>\xi</math>; we shall see below that small values of <math>\xi</math> are the important ones in the integral which determines the total probability current for the emerging electron). The wave function of the electron in the normal state (in the absence of the field) is</p>
+</div>
+<div data-bbox="431 304 859 319" data-label="Equation-Block">
+<math display="block">\psi = e^{-\xi+\eta/2}/\sqrt{\pi}. \quad (1)</math>
+</div>
+<div data-bbox="131 332 860 375" data-label="Text">
+<p>When the field is present, the dependence of <math>\psi</math> on <math>\xi</math> in the region in which we are interested can be regarded as being the same as in (1), while to determine its dependence on <math>\eta</math> we have the equation</p>
+</div>
+<div data-bbox="366 379 860 410" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 \chi}{\partial \eta^2} + \left[ -\frac{1}{2} + \frac{1}{2\eta} + \frac{1}{4\eta^2} + \frac{1}{2}\mathcal{E}\eta \right] \chi = 0, \quad (2)</math>
+</div>
+<div data-bbox="131 422 859 505" data-label="Text">
+<p>where <math>\chi = \sqrt{\eta}\psi</math> (the second equation (77.11) with <math>E = -\frac{1}{2}</math>, <math>m = 0</math>, <math>\beta_2 = \frac{1}{2}</math>). Let <math>\eta_0</math> be some value of <math>\eta</math> (within the barrier) such that <math>1 \ll \eta_0 \ll 1/\mathcal{E}</math>. For <math>\eta \geq \eta_0</math>, the wave function is quasi-classical. Since, on the other hand, equation (2) has the form of the one-dimensional Schrödinger's equation, we can use formulae (50.2). Using as the boundary condition that <math>\psi</math> must become the wave function (1) at <math>\eta = \eta_0</math>, we obtain in the region outside the barrier the expression</p>
+</div>
+<div data-bbox="318 513 670 557" data-label="Equation-Block">
+<math display="block">\chi = \left( \frac{\eta_0|\rho_0|}{\pi \rho} \right)^{1/2} \exp \left( \frac{\xi + \eta_0}{2} + i \int_{\eta_0}^{\eta} \rho \, d\eta + \frac{1}{2}i\pi \right),</math>
+</div>
+<div data-bbox="132 562 184 575" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="371 581 615 611" data-label="Equation-Block">
+<math display="block">\rho(\eta) = \sqrt{\left[ -\frac{1}{2} + \frac{1}{2\eta} + \frac{1}{4\eta^2} + \frac{1}{2}\mathcal{E}\eta \right]}.</math>
+</div>
+<div data-bbox="131 629 859 660" data-label="Text">
+<p>We shall be interested only in the square <math>|\chi|^2</math>. Hence the imaginary part of the exponent is unimportant. Denoting by <math>\eta_1</math> the root of the equation <math>\rho(\eta) = 0</math>, we have</p>
+</div>
+<div data-bbox="352 673 864 707" data-label="Equation-Block">
+<math display="block">|\chi|^2 = \frac{\eta_0|\rho_0|}{\pi \rho} e^{-\xi} \exp \left[ -2 \int_{\eta_1}^{\eta} |\rho| \, d\eta - \eta_0 \right]. \quad (3)</math>
+</div>
+<div data-bbox="134 728 863 836" data-label="Footnote">
+<p>† This phenomenon may serve to illustrate how a small perturbation may alter the nature of the energy spectrum. Even a weak field <math>\mathcal{E}</math> is sufficient to create a potential barrier and produce a region, far from the nucleus, which is in principle accessible to the electron. As a result, the motion of the electron becomes, strictly speaking, infinite, and hence the energy spectrum becomes continuous instead of discrete. Nevertheless, the formal solution obtained by the methods of perturbation theory has a physical significance: it gives the energy levels of states which are not quite but "almost" stationary. An atom that is in such a state at some initial instant remains in it for a long period of time.</p>
+</div>
+<div data-bbox="136 833 863 889" data-label="Footnote">
+<p>However, the series given by perturbation theory for the Stark splitting of the levels cannot be convergent in the strict sense, but is merely an asymptotic series: after a certain point in the series (which becomes later as the perturbation is reduced in magnitude) the terms increase, not decrease.</p>
+</div>
+<div data-bbox="155 888 464 902" data-label="Footnote">
+<p>† In this problem we use atomic units.</p>
+</div>

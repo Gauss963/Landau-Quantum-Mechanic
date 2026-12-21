@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\draw[BodyBlue,fill=BodyBlue!6] (-3.75,-1.16)--(2.12,-1.16)--(4.44,1.16)--(-1.43,1.16)--cycle;
+\draw[FieldTeal,dashed] (0,0)--(0,-1.16);
+\draw[FieldTeal,thick] (0,-1.16)--(0,-2.95) node[below] {$P'$} node[pt,fill=FieldTeal]{};
+\draw[FieldTeal,thick] (0,0)--(0,2.95) node[above] {$P$} node[pt,fill=FieldTeal]{};
+\draw[track,dashed] (0,0)--(2.49,.94) node[right] {$a$};
+\draw[track] (0,0)--(2.41,0) node[right] {$b$};
+\draw[track] (0,0)--(1.49,-.87) node[right] {$a$};
+\draw[ForceRed,<->] (1.74,0) arc (0:20.684:1.74) node[midway,right=2pt] {$\phi$};
+\draw[ForceRed,<->] (1.13,0) arc (0:-30.28:1.13) node[midway,right=2pt] {$\phi$};
+\node[draw,fill=white,circle,inner sep=1.6pt,label=left:$O$] at (0,0) {};
+\end{tikzpicture}%

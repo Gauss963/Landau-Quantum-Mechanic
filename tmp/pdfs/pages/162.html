@@ -1,0 +1,75 @@
+<div data-bbox="138 63 177 82" data-label="Page-Header">
+<p>§40</p>
+</div>
+<div data-bbox="353 63 650 82" data-label="Page-Header">
+<p><i>Perturbations depending on time</i></p>
+</div>
+<div data-bbox="825 63 866 80" data-label="Page-Header">
+<p>145</p>
+</div>
+<div data-bbox="136 86 860 123" data-label="Text">
+<p>spectrum lies above all the levels of the discrete spectrum, then, for instance the condition (40.10) must be supplemented by the condition</p>
+</div>
+<div data-bbox="408 133 866 151" data-label="Equation-Block">
+<math display="block">E_{min}^{(0)} - E_n^{(0)} &gt; \hbar\omega, \quad (40.12)</math>
+</div>
+<div data-bbox="136 164 853 184" data-label="Text">
+<p>where <math>E_{min}^{(0)}</math> is the energy of the lowest level of the continuous spectrum.</p>
+</div>
+<div data-bbox="445 228 554 242" data-label="Section-Header">
+<p><b>PROBLEM</b></p>
+</div>
+<div data-bbox="136 246 868 288" data-label="Text">
+<p>Determine the change in the <math>n</math>th and <math>m</math>th solutions of Schrödinger's equation in the presence of a periodic perturbation (of the form (40.6)), of frequency <math>\omega</math> such that <math>E_m^{(0)} - E_n^{(0)} = \hbar(\omega + \epsilon)</math>, where <math>\epsilon</math> is a small quantity.</p>
+</div>
+<div data-bbox="136 290 868 371" data-label="Text">
+<p>SOLUTION. The method developed in the text is here inapplicable, since the coefficient <math>a_{mn}^{(1)}</math> in (40.9) becomes large. We start afresh from the exact equations (40.3), with <math>V_{mb}(t)</math> given by (40.8). It is evident that the most important effect is due to those terms, in the sums on the right-hand side of equations (40.3), in which the time dependence is determined by the small frequency <math>\omega_{mn} - \omega</math>. Omitting all other terms, we obtain a system of two equations:</p>
+</div>
+<div data-bbox="358 374 640 411" data-label="Equation-Block">
+<math display="block">\begin{aligned} i\hbar da_m/dt &amp;= F_{mn} e^{i(\omega_{mn} - \omega)t} a_n = F_{mn} e^{itt} a_n, \\ i\hbar da_n/dt &amp;= F_{mn}^* e^{-itt} a_m. \end{aligned}</math>
+</div>
+<div data-bbox="158 426 363 440" data-label="Text">
+<p>We make the substitution</p>
+</div>
+<div data-bbox="460 453 538 467" data-label="Equation-Block">
+<math display="block">a_n e^{itt} = b_n</math>
+</div>
+<div data-bbox="141 477 338 491" data-label="Text">
+<p>and obtain the equations</p>
+</div>
+<div data-bbox="358 507 639 522" data-label="Equation-Block">
+<math display="block">i\hbar da_m = F_{mn} b_n, \quad i\hbar(b_n - i\epsilon b_n) = F_{mn}^* a_m.</math>
+</div>
+<div data-bbox="139 539 333 554" data-label="Text">
+<p>Eliminating <math>a_m</math>, we have</p>
+</div>
+<div data-bbox="405 561 593 576" data-label="Equation-Block">
+<math display="block">b_n - i\epsilon b_n + |F_{mn}|^2 b_n / \hbar^2 = 0.</math>
+</div>
+<div data-bbox="139 593 619 608" data-label="Text">
+<p>We can take as two independent solutions of these equations</p>
+</div>
+<div data-bbox="373 620 867 636" data-label="Equation-Block">
+<math display="block">a_n = A e^{ia_n t}, \quad a_m = -A / i x_1 e^{ia_1 t} F_{mn}^* \quad (1)</math>
+</div>
+<div data-bbox="139 641 172 654" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="371 658 867 673" data-label="Equation-Block">
+<math display="block">a_n = B e^{-ia_n t}, \quad a_m = B \hbar x_2 e^{-ia_2 t} F_{mn}^*, \quad (2)</math>
+</div>
+<div data-bbox="136 696 867 723" data-label="Text">
+<p>where <math>A</math> and <math>B</math> are constants (which have to be determined from the normalization condition), and we have used the notation</p>
+</div>
+<div data-bbox="379 738 625 774" data-label="Equation-Block">
+<math display="block">\begin{aligned} \alpha_1 &amp;= -\frac{1}{2}\epsilon + \Omega, &amp; \alpha_2 &amp;= \frac{1}{2}\epsilon + \Omega, \\ \Omega &amp;= \sqrt{(\frac{1}{2}\epsilon^2 + |\eta|^2)}, &amp; \eta &amp;= F_{mn}/\hbar. \end{aligned}</math>
+</div>
+<div data-bbox="139 790 866 820" data-label="Text">
+<p>Thus, under the action of the perturbation, the functions <math>\Psi_n^{(0)}</math>, <math>\Psi_m^{(0)}</math> become <math>a_n \Psi_n^{(0)} + a_m \Psi_m^{(0)}</math>, with <math>a_n</math> and <math>a_m</math> given by (1) and (2).</p>
+</div>
+<div data-bbox="136 816 867 858" data-label="Text">
+<p>Let the system be in the state <math>\Psi_m^{(0)}</math> at the initial instant (<math>t = 0</math>). The state of the system at subsequent instants is given by a linear combination of the two functions which we have obtained, which becomes <math>\Psi_m^{(0)}</math> for <math>t = 0</math>:</p>
+</div>
+<div data-bbox="255 868 866 896" data-label="Equation-Block">
+<math display="block">\Psi = e^{itt/2} \left( \cos \Omega t - \frac{i\epsilon}{2\pi} \sin \Omega t \right) \Psi_m^{(0)} - (i\eta^*/\Omega) e^{-itt/2} \sin \Omega t \cdot \Psi_n^{(0)}. \quad (3)</math>
+</div>

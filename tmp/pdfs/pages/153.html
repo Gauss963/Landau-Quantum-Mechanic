@@ -1,0 +1,66 @@
+<div data-bbox="133 63 170 80" data-label="Page-Header">136</div>
+<div data-bbox="395 63 588 82" data-label="Page-Header">Perturbation Theory</div>
+<div data-bbox="817 63 857 82" data-label="Page-Header">§38</div>
+<div data-bbox="133 87 514 106" data-label="Text">
+<p>following expression is easily obtained:</p>
+</div>
+<div data-bbox="275 118 861 162" data-label="Equation-Block">
+<math display="block">f_{nm} = f_{nm}^{(0)} + \sum_k' \frac{V_{nk} f_{km}^{(0)}}{E_n^{(0)} - E_k^{(0)}} + \sum_k' \frac{V_{km} f_{nk}^{(0)}}{E_m^{(0)} - E_k^{(0)}}. \quad (38.12)</math>
+</div>
+<div data-bbox="133 179 611 196" data-label="Text">
+<p>In the first sum <math>k \neq n</math>, while in the second <math>k \neq m</math>.</p>
+</div>
+<div data-bbox="432 223 553 236" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="133 238 858 267" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the correction <math>\psi_n^{(1)}</math> in the second approximation to the eigenfunctions.</p>
+</div>
+<div data-bbox="133 269 862 324" data-label="Text">
+<p><b>SOLUTION.</b> The coefficients <math>c_k^{(1)}</math> (<math>k \neq n</math>) are calculated from equations (38.4) with <math>k \neq n</math>, written out up to terms of the second order, and the coefficient <math>c_n^{(1)}</math> is chosen so that the function <math>\psi_n = \psi_n^{(0)} + \psi_n^{(1)} + \psi_n^{(2)}</math> is normalized up to terms of the second order. As a result we find</p>
+</div>
+<div data-bbox="260 337 739 372" data-label="Equation-Block">
+<math display="block">\psi_n^{(1)} = \sum_m' \sum_k' \frac{V_{mk} V_{kn}}{\hbar^2 \omega_{nk} \omega_{nm}} \psi_m^{(0)} - \sum_m' \frac{V_{nn} V_{mn}}{\hbar^2 \omega_{nm}^2} \psi_m^{(0)} - \frac{1}{2} \psi_n^{(0)} \sum_m' \frac{|V_{mn}|^2}{\hbar^2 \omega_{nm}^2},</math>
+</div>
+<div data-bbox="133 387 467 402" data-label="Text">
+<p>where we have introduced the frequencies</p>
+</div>
+<div data-bbox="432 413 590 428" data-label="Equation-Block">
+<math display="block">\omega_{nm} = (E_n^{(0)} - E_m^{(0)})/\hbar.</math>
+</div>
+<div data-bbox="133 438 862 467" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the correction in the third approximation to the eigenvalues of the energy</p>
+</div>
+<div data-bbox="133 470 862 498" data-label="Text">
+<p><b>SOLUTION.</b> Writing out the terms of the third order of smallness in equation (38.4) with <math>k = n</math>, we obtain</p>
+</div>
+<div data-bbox="334 507 666 541" data-label="Equation-Block">
+<math display="block">E_n^{(1)} = \sum_k' \sum_m' \frac{V_{nm} V_{mk} V_{kn}}{\hbar^2 \omega_{mn} \omega_{kn}} - V_{nn} \sum_m' \frac{|V_{nm}|^2}{\hbar^2 \omega_{mn}^2}.</math>
+</div>
+<div data-bbox="133 561 860 588" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the energy levels of an anharmonic linear oscillator whose Hamiltonian is</p>
+</div>
+<div data-bbox="374 597 619 613" data-label="Equation-Block">
+<math display="block">\hat{H} = \frac{1}{2} \hat{p}^2 / m + \frac{1}{2} m \dot{x}^2 \omega^2 + \alpha x^3 + \beta x^4.</math>
+</div>
+<div data-bbox="133 624 862 666" data-label="Text">
+<p><b>SOLUTION.</b> The matrix elements of <math>x^3</math> and <math>x^4</math> can be obtained directly according to the rule of matrix multiplication, using the expression (23.4) for the matrix elements of <math>x</math>. We find for the matrix elements of <math>x^3</math> that are not zero</p>
+</div>
+<div data-bbox="323 679 678 696" data-label="Equation-Block">
+<math display="block">(x^2)_{n-2,n} = (x^2)_{n,n-3} = (\hbar/m\omega)^2/\hbar^2 \sqrt{[\frac{1}{2}n(n-1)(n-2)]},</math>
+</div>
+<div data-bbox="323 699 613 716" data-label="Equation-Block">
+<math display="block">(x^2)_{n-1,n} = (x^2)_{n,n-1} = (\hbar/m\omega)^2/\hbar^2 \sqrt{(9n^2/8)}.</math>
+</div>
+<div data-bbox="133 728 862 783" data-label="Text">
+<p>The diagonal elements in this matrix vanish, so that the correction in the first approximation due to the term <math>\alpha x^3</math> in the Hamiltonian (regarded as a perturbation of the harmonic oscillator) is zero. The correction in the second approximation due to this term is of the same order as that in the first approximation due to the term <math>\beta x^4</math>. The diagonal matrix elements of <math>x^4</math> are</p>
+</div>
+<div data-bbox="380 796 617 811" data-label="Equation-Block">
+<math display="block">(x^4)_{n,n} = (\hbar/m\omega)^2 \cdot \frac{1}{2}(2n^2 + 2n + 1).</math>
+</div>
+<div data-bbox="133 826 862 855" data-label="Text">
+<p>Using the general formulae (38.6) and (38.10), we find the following approximate expression for the energy levels of the anharmonic oscillator:</p>
+</div>
+<div data-bbox="265 868 729 899" data-label="Equation-Block">
+<math display="block">E_n = \hbar\omega(n+\frac{1}{2}) - \frac{15}{4} \frac{\alpha^2}{\hbar\omega} \left( \frac{\hbar}{m\omega} \right)^2 \left( n^2 + n + \frac{11}{30} \right) + \frac{3}{2} \beta \left( \frac{\hbar}{m\omega} \right)^2 (n^2 + n + \frac{1}{2}).</math>
+</div>

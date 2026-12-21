@@ -1,0 +1,57 @@
+<div data-bbox="132 61 168 80" data-label="Page-Header">§23</div>
+<div data-bbox="409 61 597 79" data-label="Page-Header">The linear oscillator</div>
+<div data-bbox="833 61 862 78" data-label="Page-Header">67</div>
+<div data-bbox="132 85 864 114" data-label="Text">
+<p>PROBLEM 3. Determine the pressure exerted on the walls of a rectangular "potential box" by a particle inside it.</p>
+</div>
+<div data-bbox="132 116 866 185" data-label="Text">
+<p>SOLUTION. The force on the wall perpendicular to the <math>x</math>-axis is the mean value of the derivative <math>-\partial H/\partial a</math> of the Hamilton's function of the particle with respect to the length of the box in the direction of the <math>x</math>-axis. The pressure is obtained by dividing this force by the area <math>bc</math> of the wall. According to the formula (11.16), the required mean value is found by differentiating the eigenvalue (22.9) of the energy. The result is</p>
+</div>
+<div data-bbox="423 191 572 206" data-label="Equation-Block">
+<math display="block">p^{(x)} = \pi^2 h^2 n_1^2 / m a^2 \rho c.</math>
+</div>
+<div data-bbox="132 250 411 268" data-label="Section-Header">
+<h3>§23. The linear oscillator</h3>
+</div>
+<div data-bbox="130 275 863 361" data-label="Text">
+<p>Let us consider a particle executing small oscillations in one dimension (what is called a <i>linear oscillator</i>). The potential energy of such a particle is <math>\frac{1}{2}m\omega^2x^2</math>, where <math>\omega</math> is, in classical mechanics, the characteristic (angular) frequency of the oscillations. Accordingly, the Hamiltonian of the oscillator is</p>
+</div>
+<div data-bbox="402 369 863 390" data-label="Equation-Block">
+<math display="block">H = \frac{1}{2} \dot{p}^2 / m + \frac{1}{2}m\omega^2x^2. \quad (23.1)</math>
+</div>
+<div data-bbox="132 399 863 452" data-label="Text">
+<p>Since the potential energy becomes infinite for <math>x = \pm \infty</math>, the particle can have only a finite motion, and the energy eigenvalue spectrum is entirely discrete.</p>
+</div>
+<div data-bbox="132 453 865 506" data-label="Text">
+<p>Let us determine the energy levels of the oscillator, using the matrix method†. We shall start from the equations of motion in the form (19.3); in this case they give</p>
+</div>
+<div data-bbox="438 514 866 533" data-label="Equation-Block">
+<math display="block">\ddot{x} + \omega^2x = 0. \quad (23.2)</math>
+</div>
+<div data-bbox="135 544 473 562" data-label="Text">
+<p>In matrix form, this equation reads</p>
+</div>
+<div data-bbox="420 574 595 592" data-label="Equation-Block">
+<math display="block">(\ddot{x})_{mn} + \omega^2x_{mn} = 0.</math>
+</div>
+<div data-bbox="135 602 866 640" data-label="Text">
+<p>For the matrix elements of the acceleration we have, according to (11.8), <math>(\ddot{x})_{mn} = i\omega_{mn}(\ddot{x})_{mn} = -\omega_{mn}^2x_{mn}</math>. Hence we obtain</p>
+</div>
+<div data-bbox="406 650 593 668" data-label="Equation-Block">
+<math display="block">(\omega_{mn}^2 - \omega^2)x_{mn} = 0.</math>
+</div>
+<div data-bbox="137 679 868 750" data-label="Text">
+<p>Hence it is evident that all the matrix elements <math>x_{mn}</math> vanish except those for which <math>\omega_{mn} = \omega</math> or <math>\omega_{mn} = -\omega</math>. We number all the stationary states so that the frequencies <math>\pm\omega</math> correspond to transitions <math>n \rightarrow n \mp 1</math>, i.e. <math>\omega_{n, n \mp 1} = \pm\omega</math>. Then the only non-zero matrix elements are <math>x_{n, n \pm 1}</math>.</p>
+</div>
+<div data-bbox="137 749 869 803" data-label="Text">
+<p>We shall suppose that the wave functions <math>\psi_n</math> are taken real. Since <math>x</math> is a real quantity, all the matrix elements <math>x_{mn}</math> are real. The Hermitian condition (11.10) now shows that the matrix <math>x_{mn}</math> is symmetrical:</p>
+</div>
+<div data-bbox="448 813 556 828" data-label="Equation-Block">
+<math display="block">x_{mn} = x_{nm}.</math>
+</div>
+<div data-bbox="164 835 869 853" data-label="Text">
+<p>To calculate the matrix elements of the coordinate which are different</p>
+</div>
+<div data-bbox="136 866 869 896" data-label="Footnote">
+<p>† This was done by Heisenberg in 1925, before Schrödinger's discovery of the wave equation.</p>
+</div>
