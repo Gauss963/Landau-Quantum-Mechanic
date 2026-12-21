@@ -1,0 +1,6 @@
+from show import *
+d=fitz.open(q/'test.pdf')
+p=d[0]; pix=p.get_pixmap(matrix=fitz.Matrix(3.3,3.3))
+im=Image.frombytes("RGB",(pix.width,pix.height),pix.samples)
+im=im.crop(ImageChops.invert(im).getbbox()).transpose(Image.Transpose.ROTATE_270)
+im.save(q/'fig24.png')

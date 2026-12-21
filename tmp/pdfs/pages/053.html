@@ -1,0 +1,51 @@
+<div data-bbox="134 64 162 81" data-label="Page-Header">36</div>
+<div data-bbox="378 64 597 83" data-label="Page-Header">Energy and Momentum</div>
+<div data-bbox="816 64 858 82" data-label="Page-Header">§12</div>
+<div data-bbox="132 88 859 142" data-label="Text">
+<p>i.e. the inverse operator is equal to the Hermitian conjugate operator. Operators having this property are said to be <i>unitary</i>. Owing to this property, the transformation <math>\psi_n = \mathcal{S}^{-1}\psi_n'</math> inverse to (12.1) is given by</p>
+</div>
+<div data-bbox="410 149 860 173" data-label="Equation-Block">
+<math display="block">\psi_n = \sum_m S_{nm} * \psi_m'. \quad (12.4)</math>
+</div>
+<div data-bbox="132 194 862 231" data-label="Text">
+<p>Writing the equations <math>\mathcal{S}^+ \mathcal{S} = 1</math> and <math>\mathcal{S} \mathcal{S}^+ = 1</math> in matrix form, we obtain the following forms of the unitarity condition:</p>
+</div>
+<div data-bbox="411 239 863 262" data-label="Equation-Block">
+<math display="block">\sum_l S_{lm} * S_{ln} = \delta_{mn}, \quad (12.5)</math>
+</div>
+<div data-bbox="413 273 863 297" data-label="Equation-Block">
+<math display="block">\sum_l S_{ml} * S_{nl} = \delta_{mn}. \quad (12.6)</math>
+</div>
+<div data-bbox="134 313 863 367" data-label="Text">
+<p>Let us now consider some physical quantity <math>f</math> and write down its matrix elements in the “new” representation, i.e. with respect to the functions <math>\psi_n'</math>. These are given by the integrals</p>
+</div>
+<div data-bbox="334 383 665 504" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int \psi_m' * f \psi_n' dq &amp;= \int (\mathcal{S} * \psi_m *) (f \mathcal{S} \psi_n) dq \\ &amp;= \int \psi_m * \mathcal{S} * f \mathcal{S} \psi_n dq \\ &amp;= \int \psi_m * \mathcal{S}^{-1} f \mathcal{S} \psi_n dq. \end{aligned}</math>
+</div>
+<div data-bbox="134 520 863 558" data-label="Text">
+<p>Hence we see that the matrix of the operator <math>f</math> in the new representation is equal to the matrix of the operator</p>
+</div>
+<div data-bbox="440 564 863 584" data-label="Equation-Block">
+<math display="block">f' = \mathcal{S}^{-1} f \mathcal{S} \quad (12.7)</math>
+</div>
+<div data-bbox="134 592 395 610" data-label="Text">
+<p>in the old representation.†</p>
+</div>
+<div data-bbox="136 609 859 645" data-label="Text">
+<p>The sum of the diagonal elements of a matrix is called the <i>trace</i> or <i>spur</i>† of the matrix and denoted by <math>\text{tr } f</math>:</p>
+</div>
+<div data-bbox="436 660 863 682" data-label="Equation-Block">
+<math display="block">\text{tr } f = \sum_n f_{nn}. \quad (12.8)</math>
+</div>
+<div data-bbox="134 694 863 730" data-label="Text">
+<p>It may be noted first of all that the trace of a product of two matrices is independent of the order of multiplication:</p>
+</div>
+<div data-bbox="417 739 863 757" data-label="Equation-Block">
+<math display="block">\text{tr}(fg) = \text{tr}(gf), \quad (12.9)</math>
+</div>
+<div data-bbox="134 781 866 876" data-label="Footnote">
+<p>† If <math>\{f, g\} = -i\hbar \dot{\epsilon}</math> is the commutation rule for two operators <math>f</math> and <math>g</math>, the transformation (12.7) gives <math>\{f', g'\} = -i\hbar \dot{\epsilon}'</math>, i.e. the rule is unchanged. We have shown in the footnote in §9 that <math>\dot{\epsilon}</math> is the quantum analogue of the classical Poisson bracket <math>[f, g]</math>. In classical mechanics, however, the Poisson brackets are invariant under canonical transformations of the variables (generalized coordinates and momenta); see <i>Mechanics</i>, §45. In this sense we can say that unitary transformations in quantum mechanics play a role analogous to that of canonical transformations in classical mechanics.</p>
+</div>
+<div data-bbox="136 874 863 901" data-label="Footnote">
+<p>† From the German word <i>Spur</i>. The notation <math>\text{sp } f</math> is also used. The trace can be defined, of course, only if the sum over <math>n</math> is convergent.</p>
+</div>

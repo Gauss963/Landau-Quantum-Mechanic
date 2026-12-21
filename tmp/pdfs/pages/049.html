@@ -1,0 +1,60 @@
+<div data-bbox="134 63 162 80" data-label="Page-Header">32</div>
+<div data-bbox="380 63 597 81" data-label="Page-Header">Energy and Momentum</div>
+<div data-bbox="816 63 856 81" data-label="Page-Header">§11</div>
+<div data-bbox="134 83 343 101" data-label="Text">
+<p>we consequently have</p>
+</div>
+<div data-bbox="437 99 857 116" data-label="Equation-Block">
+<math display="block">f_{nm} = f_{mn}^* \quad (11.10)</math>
+</div>
+<div data-bbox="134 125 861 160" data-label="Text">
+<p><math>(f_{mn}^*</math> stands for <math>(f_{mn})^*</math>). Such matrices, like the corresponding operators, are said to be <i>Hermitian</i>.</p>
+</div>
+<div data-bbox="136 160 862 215" data-label="Text">
+<p>Matrix elements with <math>n = m</math> are called <i>diagonal elements</i>. These are independent of time, and (11.10) shows that they are real. The element <math>f_{nn}</math> is the mean value of the quantity <math>f</math> in the state <math>\psi_n</math>.</p>
+</div>
+<div data-bbox="136 214 862 250" data-label="Text">
+<p>It is not difficult to obtain the 'multiplication rule' for matrices. To do so, we first observe that the formula</p>
+</div>
+<div data-bbox="415 257 862 279" data-label="Equation-Block">
+<math display="block">f\psi_n = \sum_m f_{mn}\psi_m \quad (11.11)</math>
+</div>
+<div data-bbox="136 285 863 357" data-label="Text">
+<p>holds. This is simply the expansion of the function <math>f\psi_n</math> in terms of the functions <math>\psi_m</math>, the coefficients being determined in accordance with the general formula (3.5). Remembering this formula, let us write down the result of the product of two operators acting on the function <math>\psi_n</math>:</p>
+</div>
+<div data-bbox="257 363 752 389" data-label="Equation-Block">
+<math display="block">f\hat{g}\psi_n = f(\hat{g}\psi_n) = f \sum_k g_{kn}\psi_k = \sum_k g_{kn}f\psi_k = \sum_{k,m} g_{kn}f_{mk}\psi_m.</math>
+</div>
+<div data-bbox="136 394 520 412" data-label="Text">
+<p>Since, on the other hand, we must have</p>
+</div>
+<div data-bbox="402 419 586 443" data-label="Equation-Block">
+<math display="block">f\hat{g}\psi_n = \sum_m (fg)_{mn}\psi_m,</math>
+</div>
+<div data-bbox="136 449 860 485" data-label="Text">
+<p>we arrive at the result that the matrix elements of the product <math>fg</math> are determined by the formula</p>
+</div>
+<div data-bbox="408 481 862 503" data-label="Equation-Block">
+<math display="block">(fg)_{mn} = \sum_k f_{mk}g_{kn}. \quad (11.12)</math>
+</div>
+<div data-bbox="132 519 858 572" data-label="Text">
+<p>This rule is the same as that used in mathematics for the multiplication of matrices: the rows of the first matrix in the product are multiplied by the columns of the second matrix.</p>
+</div>
+<div data-bbox="132 576 859 630" data-label="Text">
+<p>If the matrix is given, then so is the operator itself. In particular, if the matrix is given, it is in principle possible to determine the eigenvalues of the physical quantity concerned and the corresponding eigenfunctions.</p>
+</div>
+<div data-bbox="132 628 859 700" data-label="Text">
+<p>We shall now consider the values of all quantities at some definite instant, and expand an arbitrary wave function <math>\Psi</math> (at that instant) in terms of the eigenfunctions of the Hamiltonian, i.e. of the wave functions <math>\psi_m</math> of the stationary states (these wave functions are independent of time).</p>
+</div>
+<div data-bbox="428 704 859 727" data-label="Equation-Block">
+<math display="block">\Psi = \sum_m c_m\psi_m, \quad (11.13)</math>
+</div>
+<div data-bbox="134 730 863 785" data-label="Text">
+<p>where the expansion coefficients are denoted by <math>c_m</math>. We substitute this expansion in the equation <math>f\Psi = f\Psi</math> which determines the eigenvalues and eigenfunctions of the quantity <math>f</math>. We have</p>
+</div>
+<div data-bbox="389 792 605 815" data-label="Equation-Block">
+<math display="block">\sum_m c_m(f\psi_m) = f \sum_m c_m\psi_m.</math>
+</div>
+<div data-bbox="134 825 864 898" data-label="Text">
+<p>We multiply both sides of this equation by <math>\psi_n^*</math> and integrate over <math>q</math>. Each of the integrals <math>\int \psi_n^* f\psi_m dq</math> on the left-hand side of the equation is the corresponding matrix element <math>f_{nm}</math>. On the right-hand side, all the integrals <math>\int \psi_n^* \psi_m dq</math> with <math>m \neq n</math> vanish by virtue of the orthogonality of the functions</p>
+</div>

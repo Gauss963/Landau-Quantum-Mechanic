@@ -1,0 +1,51 @@
+<div data-bbox="136 64 164 80" data-label="Page-Header">44</div>
+<div data-bbox="385 62 603 81" data-label="Page-Header">Energy and Momentum</div>
+<div data-bbox="823 60 863 78" data-label="Page-Header">§15</div>
+<div data-bbox="157 87 669 106" data-label="Text">
+<p>The integration is effected by means of the formula†</p>
+</div>
+<div data-bbox="385 128 861 183" data-label="Equation-Block">
+<math display="block">\frac{1}{2\pi} \int_{-\infty}^{\infty} e^{i\epsilon t} d\xi = \delta(\alpha). \quad (15.7)</math>
+</div>
+<div data-bbox="135 199 861 236" data-label="Text">
+<p>This shows that the constant in (15.5) is equal to unity if the normalization is according to (15.6):†</p>
+</div>
+<div data-bbox="438 234 861 254" data-label="Equation-Block">
+<math display="block">\psi_{\mathbf{p}} = e^{(i/\hbar)\mathbf{p}\cdot\mathbf{r}}. \quad (15.8)</math>
+</div>
+<div data-bbox="135 269 861 322" data-label="Text">
+<p>The expansion of an arbitrary wave function <math>\psi(\mathbf{r})</math> of a particle in terms of the eigenfunctions <math>\psi_{\mathbf{p}}</math> of its momentum operator is simply the expansion as a Fourier integral:</p>
+</div>
+<div data-bbox="219 328 863 369" data-label="Equation-Block">
+<math display="block">\psi(\mathbf{r}) = \int a(\mathbf{p}) \psi_{\mathbf{p}}(\mathbf{r}) \frac{d^3p}{(2\pi\hbar)^3} = \int a(\mathbf{p}) e^{(i/\hbar)\mathbf{p}\cdot\mathbf{r}} \frac{d^3p}{(2\pi\hbar)^3} \quad (15.9)</math>
+</div>
+<div data-bbox="135 377 861 414" data-label="Text">
+<p>(where <math>d^3p = dp_x dp_y dp_z</math>). The expansion coefficients <math>a(\mathbf{p})</math> are, according to formula (5.3),</p>
+</div>
+<div data-bbox="276 430 871 458" data-label="Equation-Block">
+<math display="block">a(\mathbf{p}) = \int \psi(\mathbf{r}) \psi_{\mathbf{p}}^*(\mathbf{r}) dV = \int \psi(\mathbf{r}) e^{-(i/\hbar)\mathbf{p}\cdot\mathbf{r}} dV. \quad (15.10)</math>
+</div>
+<div data-bbox="137 473 864 527" data-label="Text">
+<p>The function <math>a(\mathbf{p})</math> can be regarded (see §5) as the wave function of the particle in the "momentum representation"; <math>|a(\mathbf{p})|^2 d^3p/(2\pi\hbar)^3</math> is the probability that the momentum has a value in the interval <math>d^3p</math>.</p>
+</div>
+<div data-bbox="137 526 864 615" data-label="Text">
+<p>Just as the operator <math>\hat{\mathbf{p}}</math> corresponds to the momentum, determining its eigenfunctions in the coordinate representation, we can introduce the operator <math>\hat{\mathbf{r}}</math> of the coordinates of the particle in the momentum representation. It must be defined so that the mean value of the coordinates can be represented in the form</p>
+</div>
+<div data-bbox="376 632 863 672" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{r}} = \int a^*(\mathbf{p}) \hat{\mathbf{r}} a(\mathbf{p}) \frac{d^3p}{(2\pi\hbar)^3}. \quad (15.11)</math>
+</div>
+<div data-bbox="139 698 864 735" data-label="Text">
+<p>On the other hand, this mean value is determined from the wave function <math>\psi(\mathbf{r})</math> by</p>
+</div>
+<div data-bbox="439 739 587 766" data-label="Equation-Block">
+<math display="block">\bar{\mathbf{r}} = \int \psi^* \mathbf{r} \psi dV.</math>
+</div>
+<div data-bbox="139 780 869 822" data-label="Footnote">
+<p>† The conventional meaning of this formula is that the function on the left-hand side has the property (5.8) of the delta function. Substituting <math>\delta(x-a)</math> in the form (15.7), we obtain from (5.8) the well-known Fourier integral formula</p>
+</div>
+<div data-bbox="375 825 626 857" data-label="Equation-Block">
+<math display="block">f(a) = \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} f(x) e^{i(x-a)} dx d\xi/2\pi.</math>
+</div>
+<div data-bbox="139 859 868 901" data-label="Footnote">
+<p>† Note that with this normalization the probability density <math>|\psi|^2 = 1</math>, i.e. the function is normalized to "one particle per unit volume". This agreement of normalizations is, of course, no accident; see the last footnote to §48.</p>
+</div>

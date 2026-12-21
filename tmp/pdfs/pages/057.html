@@ -1,0 +1,48 @@
+<div data-bbox="135 64 163 81" data-label="Page-Header">40</div>
+<div data-bbox="380 63 599 81" data-label="Page-Header">Energy and Momentum</div>
+<div data-bbox="820 63 862 81" data-label="Page-Header">§14</div>
+<div data-bbox="133 88 860 159" data-label="Text">
+<p>set of measuring processes such that they lead with certainty to definite results (mathematically, this means that <math>\Psi</math> is an eigenfunction of some operator). For states having only a density matrix, on the other hand, there is no complete set of measuring processes whose result can be uniquely predicted.</p>
+</div>
+<div data-bbox="133 159 860 266" data-label="Text">
+<p>Let us now suppose that the system is closed, or became so at some instant. Then we can derive an equation giving the change in the density matrix with time, similar to the wave equation for the <math>\Psi</math> function. The derivation can be simplified by noticing that the required linear differential equation for <math>\rho(x, x', t)</math> must be satisfied in the particular case where the system has a wave function, i.e.</p>
+</div>
+<div data-bbox="354 269 637 287" data-label="Equation-Block">
+<math display="block">\rho(x, x', t) = \Psi'(x, t)\Psi'^*(x', t).</math>
+</div>
+<div data-bbox="133 296 858 330" data-label="Text">
+<p>Differentiating with respect to time and using the wave equation (8.1), we have</p>
+</div>
+<div data-bbox="288 334 704 400" data-label="Equation-Block">
+<math display="block">\begin{aligned} i\hbar \frac{\partial \rho}{\partial t} &amp;= i\hbar \Psi^*(x', t) \frac{\partial \Psi(x, t)}{\partial t} + i\hbar \Psi(x, t) \frac{\partial \Psi^*(x', t)}{\partial t} \\ &amp;= \Psi^*(x', t) \hat{H} \Psi(x, t) - \Psi(x, t) \hat{H}'^* \Psi^*(x', t), \end{aligned}</math>
+</div>
+<div data-bbox="133 410 858 483" data-label="Text">
+<p>where <math>\hat{H}</math> is the Hamiltonian of the system, acting on a function of <math>x</math>, and <math>\hat{H}'</math> is the same operator acting on a function of <math>x'</math>. The functions <math>\Psi^*(x', t)</math> and <math>\Psi(x, t)</math> can obviously be placed behind the respective operators <math>\hat{H}</math> and <math>\hat{H}'</math>, and we thus obtain the required equation:</p>
+</div>
+<div data-bbox="307 494 864 513" data-label="Equation-Block">
+<math display="block">i\hbar \partial \rho(x, x', t) / \partial t = (\hat{H} - \hat{H}'^*) \rho(x, x', t). \quad (14.5)</math>
+</div>
+<div data-bbox="133 526 861 596" data-label="Text">
+<p>Let <math>\Psi'_n(x, t)</math> be the wave functions of the stationary states of the system, i.e. the eigenfunctions of its Hamiltonian. We expand the density matrix in terms of these functions; the expansion consists of a double series in the form</p>
+</div>
+<div data-bbox="281 615 861 668" data-label="Equation-Block">
+<math display="block">\begin{aligned} \rho(x, x', t) &amp;= \sum_m \sum_n a_{mn} \Psi'_n(x', t) \Psi'_m(x, t) \\ &amp;= \sum_m \sum_n a_{mn} \psi_n^*(x') \psi_m(x) e^{i(\hbar x E_n - E_m)t}. \end{aligned} \quad (14.6)</math>
+</div>
+<div data-bbox="133 683 861 753" data-label="Text">
+<p>For the density matrix, this expansion plays a part analogous to that of the expansion (10.3) for wave functions. Instead of the set of coefficients <math>a_n</math>, we have here the double set of coefficients <math>a_{mn}</math>. These clearly have the property of being "Hermitian", like the density matrix itself:</p>
+</div>
+<div data-bbox="440 766 860 782" data-label="Equation-Block">
+<math display="block">a_{nm}^* = a_{mn}. \quad (14.7)</math>
+</div>
+<div data-bbox="133 794 860 812" data-label="Text">
+<p>For the mean value of some quantity <math>f</math> we have, substituting (14.6) in (14.4),</p>
+</div>
+<div data-bbox="330 826 661 853" data-label="Equation-Block">
+<math display="block">f = \sum_m \sum_n a_{mn} \int \Psi'_n(x, t) f \Psi'_m(x, t) dx,</math>
+</div>
+<div data-bbox="133 861 160 876" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="277 876 860 901" data-label="Equation-Block">
+<math display="block">f = \sum_m \sum_n a_{mn} f_{nm}(t) = \sum_m \sum_n a_{mn} f_{nm} e^{i(\hbar x E_n - E_m)t}, \quad (14.8)</math>
+</div>

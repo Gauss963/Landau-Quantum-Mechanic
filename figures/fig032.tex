@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\draw[BodyBlue] (0,-2.62)--(0,2.93);
+\draw[BodyBlue] (0,2.45)--(2.1,2.45) node[draw,fill=white,circle,inner sep=1.9pt,label=right:$P$] {};
+\draw[FieldTeal,thick] (0,-2.45)--(1.64,-3.47) node[draw,fill=white,circle,inner sep=1.9pt,label=right:$P'$] {};
+\draw[Guide,dashed] (0,2.45)--(1.64,1.43)--(1.64,-3.38);
+\draw[BodyBlue,fill=BodyBlue!8] (-3.27,-.8)--(1.12,-.8)--(3.27,.8)--(-1.12,.8)--cycle;
+\draw[BodyBlue] (0,0)--(0,.81);
+\draw[Guide,dashed] (1.64,0)--(1.64,.81);
+\draw[ang] (.82,2.45) arc(0:-31.88:.82);
+\node[AngleInk] at (1.42,2.08) {$2\pi/n$};
+\end{tikzpicture}%

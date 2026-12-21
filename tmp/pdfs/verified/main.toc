@@ -11,3 +11,13 @@
 \contentsline {section}{\numberline {5}The continuous spectrum}{12}{section.1.5}%
 \contentsline {section}{\numberline {6}The passage to the limiting case of classical mechanics}{15}{section.1.6}%
 \contentsline {section}{\numberline {7}The wave function and measurements}{16}{section.1.7}%
+\contentsline {chapter}{\numberline {II}Energy and Momentum}{20}{chapter.2}%
+\contentsline {section}{\numberline {8}The Hamiltonian operator}{20}{section.2.8}%
+\contentsline {section}{\numberline {9}The differentiation of operators with respect to time}{21}{section.2.9}%
+\contentsline {section}{\numberline {10}Stationary states}{22}{section.2.10}%
+\contentsline {section}{\numberline {11}Matrices}{24}{section.2.11}%
+\contentsline {section}{\numberline {12}Transformation of matrices}{28}{section.2.12}%
+\contentsline {section}{\numberline {13}The Heisenberg representation of operators}{30}{section.2.13}%
+\contentsline {section}{\numberline {14}The density matrix}{31}{section.2.14}%
+\contentsline {section}{\numberline {15}Momentum}{33}{section.2.15}%
+\contentsline {section}{\numberline {16}Uncertainty relations}{36}{section.2.16}%

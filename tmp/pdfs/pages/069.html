@@ -1,0 +1,63 @@
+<div data-bbox="136 63 164 80" data-label="Page-Header">52</div>
+<div data-bbox="382 63 598 83" data-label="Page-Header">Schrödinger's Equation</div>
+<div data-bbox="823 63 863 82" data-label="Page-Header">§17</div>
+<div data-bbox="134 88 863 141" data-label="Text">
+<p>In this equation there are purely real and purely imaginary terms (we recall that <math>S</math> and <math>a</math> are real); equating each separately to zero, we obtain two equations</p>
+</div>
+<div data-bbox="344 138 662 182" data-label="Equation-Block">
+<math display="block">\frac{\partial S}{\partial t} + \frac{1}{2m}(\nabla S)^2 + U - \frac{\hbar^2}{2ma} \Delta a = 0,</math>
+</div>
+<div data-bbox="384 186 662 224" data-label="Equation-Block">
+<math display="block">\frac{\partial a}{\partial t} + \frac{a}{2m} \Delta S + \frac{1}{m} \nabla S \cdot \nabla a = 0.</math>
+</div>
+<div data-bbox="134 234 862 254" data-label="Text">
+<p>Neglecting the term containing <math>\hbar^2</math> in the first of these equations, we obtain</p>
+</div>
+<div data-bbox="395 262 863 300" data-label="Equation-Block">
+<math display="block">\frac{\partial S}{\partial t} + \frac{1}{2m}(\nabla S)^2 + U = 0, \quad (17.10)</math>
+</div>
+<div data-bbox="133 311 862 365" data-label="Text">
+<p>that is; the classical Hamilton-Jacobi equation for the action <math>S</math> of a particle, as it should be. We see, incidentally, that, as <math>\hbar \rightarrow 0</math>, classical mechanics is valid as far as quantities of the first (and not only the zero) order in <math>\hbar</math> inclusive.</p>
+</div>
+<div data-bbox="134 365 863 400" data-label="Text">
+<p>The second equation obtained above, on multiplication by <math>2a</math>, can be rewritten in the form</p>
+</div>
+<div data-bbox="375 398 863 437" data-label="Equation-Block">
+<math display="block">\frac{\partial a^2}{\partial t} + \operatorname{div} \left( a^2 \frac{\nabla S}{m} \right) = 0. \quad (17.11)</math>
+</div>
+<div data-bbox="131 445 863 553" data-label="Text">
+<p>This equation has an obvious physical meaning: <math>a^2</math> is the probability density for finding the particle at some point in space (<math>|\Psi|^2 = a^2</math>); <math>\nabla S/m = \mathbf{p}/m</math> is the classical velocity <math>\mathbf{v}</math> of the particle. Hence equation (17.11) is simply the equation of continuity, which shows that the probability density "moves" according to the laws of classical mechanics with the classical velocity <math>\mathbf{v}</math> at every point.</p>
+</div>
+<div data-bbox="440 572 551 586" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="151 585 790 600" data-label="Text">
+<p>Find the transformation law for the wave function in a Galilean transformation.</p>
+</div>
+<div data-bbox="132 599 866 640" data-label="Text">
+<p><b>SOLUTION.</b> Let us apply the transformation to the wave function for free motion of a particle (a plane wave). Since any function <math>\Psi</math> can be expanded in plane waves, this will also give the transformation law for any wave function.</p>
+</div>
+<div data-bbox="132 638 866 666" data-label="Text">
+<p>The plane waves in the frames of reference <math>K</math> and <math>K'</math> (<math>K'</math> moving with velocity <math>\mathbf{V}</math> relative to <math>K</math>) are</p>
+</div>
+<div data-bbox="373 668 617 684" data-label="Equation-Block">
+<math display="block">\Psi(\mathbf{r}, t) = \text{constant} \times e^{i(i/\hbar)(\mathbf{p} \cdot \mathbf{r} - Et)},</math>
+</div>
+<div data-bbox="364 693 630 709" data-label="Equation-Block">
+<math display="block">\Psi''(\mathbf{r}', t) = \text{constant} \times e^{i(i/\hbar)(\mathbf{p}' \cdot \mathbf{r}' - E't)},</math>
+</div>
+<div data-bbox="132 714 821 730" data-label="Text">
+<p>where <math>\mathbf{r} = \mathbf{r}' + \mathbf{V}t</math>; the particle momenta and energies in the two frames are related by</p>
+</div>
+<div data-bbox="364 736 633 752" data-label="Equation-Block">
+<math display="block">\mathbf{p} = \mathbf{p}' + m\mathbf{V}, \quad E = E' + \mathbf{V} \cdot \mathbf{p}' + \frac{1}{2}mV^2</math>
+</div>
+<div data-bbox="134 761 648 778" data-label="Text">
+<p>(see <i>Mechanics</i>, §8). Substitution of these expressions in <math>\Psi</math> gives</p>
+</div>
+<div data-bbox="331 783 862 853" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Psi'(\mathbf{r}, t) &amp;= \Psi''(\mathbf{r}', t) \exp \left[ -\frac{i}{\hbar} (m\mathbf{V} \cdot \mathbf{r}' + \frac{1}{2}mV^2 t) \right] \\ &amp;= \Psi''(\mathbf{r} - \mathbf{V}t, t) \exp \left[ -\frac{i}{\hbar} (m\mathbf{V} \cdot \mathbf{r} - \frac{1}{2}mV^2 t) \right]. \end{aligned} \quad (1)</math>
+</div>
+<div data-bbox="132 857 866 900" data-label="Text">
+<p>This formula does not contain the parameters of the free motion of the particle, and gives the required general transformation law for the wave function of any state of the particle. For a system of particles, the exponent in (1) contains a summation over the particles.</p>
+</div>

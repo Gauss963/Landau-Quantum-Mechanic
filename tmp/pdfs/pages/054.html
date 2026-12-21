@@ -1,0 +1,60 @@
+<div data-bbox="135 64 174 83" data-label="Page-Header">§13</div>
+<div data-bbox="295 62 689 82" data-label="Page-Header">The Heisenberg representation of operators</div>
+<div data-bbox="833 63 863 80" data-label="Page-Header">37</div>
+<div data-bbox="135 84 557 103" data-label="Text">
+<p>since the rule of matrix multiplication gives</p>
+</div>
+<div data-bbox="295 110 703 135" data-label="Equation-Block">
+<math display="block">\text{tr}(fg) = \sum_n \sum_k f_{nk} g_{kn} = \sum_k \sum_n g_{kn} f_{nk} = \text{tr}(gf).</math>
+</div>
+<div data-bbox="135 146 866 183" data-label="Text">
+<p>Similarly we can easily see that, for a product of several matrices, the trace is unaffected by a cyclic permutation of the factors; for example,</p>
+</div>
+<div data-bbox="364 191 866 210" data-label="Equation-Block">
+<math display="block">\text{tr}(fgh) = \text{tr}(hfg) = \text{tr}(ghf). \quad (12.10)</math>
+</div>
+<div data-bbox="135 217 866 269" data-label="Text">
+<p>An important property of the trace is that it does not depend on the choice of the set of functions with respect to which the matrix elements are defined, since</p>
+</div>
+<div data-bbox="315 267 863 285" data-label="Equation-Block">
+<math display="block">(\text{tr}f)' = \text{tr}(S^{-1}fS) = \text{tr}(SS^{-1}f) = \text{tr}f. \quad (12.11)</math>
+</div>
+<div data-bbox="132 297 861 333" data-label="Text">
+<p>A unitary transformation leaves unchanged the sum of the squared moduli of the functions that are transformed: from (12.6) we have</p>
+</div>
+<div data-bbox="229 349 861 377" data-label="Equation-Block">
+<math display="block">\sum_i |\psi_i'|^2 = \sum_{k,l,i} S_{ki} \psi_k S_{li}^* \psi_i^* = \sum_{k,l} \psi_k \psi_i^* \delta_{ki} = \sum_k |\psi_k|^2. \quad (12.12)</math>
+</div>
+<div data-bbox="155 387 544 405" data-label="Text">
+<p>Any unitary operator may be written as</p>
+</div>
+<div data-bbox="452 418 861 439" data-label="Equation-Block">
+<math display="block">S = e^{i\hat{R}}, \quad (12.13)</math>
+</div>
+<div data-bbox="133 455 711 477" data-label="Text">
+<p>where <math>\hat{R}</math> is an Hermitian operator: since <math>\hat{R}^+ = \hat{R}</math>, we have</p>
+</div>
+<div data-bbox="355 485 632 506" data-label="Equation-Block">
+<math display="block">S^+ = e^{-i\hat{R}^+} = e^{-i\hat{R}} = S^{-1}.</math>
+</div>
+<div data-bbox="135 515 283 533" data-label="Text">
+<p>The expansion</p>
+</div>
+<div data-bbox="199 547 863 568" data-label="Equation-Block">
+<math display="block">f' = S^{-1} f S = f + \{f, i\hat{R}\} + \frac{1}{2} \{f, i\hat{R}\}, i\hat{R}\} + \dots \quad (12.14)</math>
+</div>
+<div data-bbox="135 583 864 639" data-label="Text">
+<p>is easily verified by a direct expansion of the factors <math>\exp(\pm i\hat{R})</math> in powers of <math>\hat{R}</math>. This expansion may be useful when <math>\hat{R}</math> is proportional to a small parameter, so that (12.14) becomes an expansion in powers of the parameter.</p>
+</div>
+<div data-bbox="135 659 657 678" data-label="Section-Header">
+<h3>§13. The Heisenberg representation of operators</h3>
+</div>
+<div data-bbox="135 681 866 770" data-label="Text">
+<p>In the mathematical formalism of quantum mechanics described here, the operators corresponding to various physical quantities act on functions of the coordinates and do not usually depend explicitly on time. The time dependence of the mean values of physical quantities is due only to the time dependence of the wave function of the state, according to the formula</p>
+</div>
+<div data-bbox="372 777 868 804" data-label="Equation-Block">
+<math display="block">f(t) = \int \Psi^*(q, t) f(q, t) dq. \quad (13.1)</math>
+</div>
+<div data-bbox="135 814 869 904" data-label="Text">
+<p>The quantum-mechanical treatment can, however, be formulated also in a somewhat different but equivalent form, in which the time dependence is transferred from the wave functions to the operators. Although we shall not use this <i>Heisenberg representation</i> (as opposed to the <i>Schrödinger representation</i>) of operators in the present volume, a statement of it is given here with</p>
+</div>

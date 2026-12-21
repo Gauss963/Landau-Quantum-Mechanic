@@ -1,0 +1,71 @@
+% Source PDF 67
+\chapter{Schrödinger's Equation}
+\origpage{50}%
+\section{Schrödinger's equation}
+
+\lead{The} form of the wave equation of a physical system is determined by its Hamiltonian, which is therefore of fundamental significance in the whole mathematical formalism of quantum mechanics.
+
+The form of the Hamiltonian for a free particle is established by the general requirements imposed by the homogeneity and isotropy of space and by Galileo's relativity principle. In classical mechanics, these requirements lead to a quadratic dependence of the energy of the particle on its momentum: $E = p^2/2m$, where the constant $m$ is called the mass of the particle (see \emph{Mechanics}, \S{}4). In quantum mechanics, the same requirements lead to a corresponding relation for the energy and momentum eigenvalues, these quantities being conserved and simultaneously measurable (for a free particle).
+
+If the relation $E = p^2/2m$ holds for every eigenvalue of the energy and momentum, the same relation must hold for their operators also:
+\[\hat{H} = (1/2m)(\hat{p}_e^2 + \hat{p}_v^2 + \hat{p}_s^2).\tag{17.1}\]
+Substituting here from (15.2), we obtain the Hamiltonian of a freely moving particle in the form
+\[\hat{H} = -(\hbar^2/2m)\Delta,\tag{17.2}\]
+where $\Delta = \partial^2/\partial x^2 + \partial^2/\partial y^2 + \partial^2/\partial z^2$ is the Laplacian operator.
+
+The Hamiltonian of a system of non-interacting particles is equal to the sum of the Hamiltonians of the separate particles:
+\[\hat{H} = -\frac{1}{2}\hbar^2 \sum_a (1/m_a) \Delta_a\tag{17.3}\]
+(the suffix $a$ is the number of the particle; $\Delta_a$ is the Laplacian operator in which the differentiation is with respect to the coordinates of the $a$th particle).
+
+In classical (non-relativistic) mechanics, the interaction of particles is described by an additive term in the Hamiltonian, the potential energy of the interaction $U(\mathbf{r}_1, \mathbf{r}_2, \dots)$, which is a function of the coordinates of the particles. By adding a similar function to the Hamiltonian of the system, the interaction of particles can be represented in quantum mechanics:\fn{This statement is, of course, not a logical consequence of the basic principles of quantum mechanics, and is to be regarded as a deduction from experiment.}
+\[\hat{H} = -\frac{1}{2}\hbar^2 \sum_a \Delta_a / m_a + U(\mathbf{r}_1, \mathbf{r}_2, \dots).\tag{17.4}\]
+% Source PDF 68
+\origpage{51}%
+The first term can be regarded as the operator of the kinetic energy and the second as that of the potential energy. In particular, the Hamiltonian for a single particle in an external field is
+\[\hat{H} = \hat{p}^2/2m + U(x, y, z) = -(\hbar^2/2m)\Delta + U(x, y, z),\tag{17.5}\]
+where $U(x, y, z)$ is the potential energy of the particle in the external field.
+
+Substituting the expressions (17.2) to (17.5) in the general equation (8.1), we obtain the wave equations for the corresponding systems. We shall write out here the wave equation for a particle in an external field:
+\[i\hbar \partial\Psi/\partial t = -(\hbar^2/2m)\Delta\Psi + U(x, y, z)\Psi.\tag{17.6}\]
+The equation (10.2), which determines the stationary states, takes the form
+\[(\hbar^2/2m)\Delta\psi + [E - U(x, y, z)]\psi = 0.\tag{17.7}\]
+The equations (17.6) and (17.7) were obtained by Schrödinger in 1926 and are called \emph{Schrödinger's equations}.
+
+For a free particle, equation (17.7) has the form
+\[(\hbar^2/2m)\Delta\psi + E\psi = 0.\tag{17.8}\]
+This equation has solutions finite in all space for any positive value of the energy $E$. For states with definite directions of motion, these solutions are eigenfunctions of the momentum operator, with $E = p^2/2m$. The complete (time-dependent) wave functions of such stationary states are
+\[\Psi = \text{constant} \times e^{-(i/\hbar)Et + (i/\hbar)\mathbf{p}\cdot\mathbf{r}}\tag{17.9}\]
+Each such function, a \emph{plane wave}, describes a state in which the particle has a definite energy $E$ and momentum $\mathbf{p}$. The angular frequency of this wave is $E/\hbar$ and its wave vector $\mathbf{k} = \mathbf{p}/\hbar$; the corresponding wavelength $2\pi\hbar/p$ is called the \emph{de Broglie wavelength} of the particle.\fn{The idea of a wave related to a particle was first introduced by L. de Broglie in 1924.}
+
+The energy spectrum of a freely moving particle is thus found to be continuous, extending from zero to $+\infty$. Each of these eigenvalues (except $E = 0$) is degenerate, and the degeneracy is infinite. For there corresponds to every value of $E$, different from zero, an infinite number of eigenfunctions (17.9), differing in the direction of the vector $\mathbf{p}$, which has a constant absolute magnitude.
+
+Let us enquire how the passage to the limit of classical mechanics occurs in Schrödinger's equation, considering for simplicity only a single particle in an external field. Substituting in Schrödinger's equation (17.6) the limiting expression (6.1) for the wave function, $\Psi = ae^{i/\hbar S}$, we obtain, on performing the differentiation,
+\[\frac{\partial S}{\partial t} - i\hbar\frac{\partial a}{\partial t} + \frac{a}{2m}(\nabla S)^2 - \frac{i\hbar}{2m}a\Delta S - \frac{i\hbar}{m}\nabla S \cdot \nabla a - \frac{\hbar^2}{2m}\Delta a + Ua = 0.\]
+
+% Source PDF 69
+\origpage{52}%
+In this equation there are purely real and purely imaginary terms (we recall that $S$ and $a$ are real); equating each separately to zero, we obtain two equations
+\[\frac{\partial S}{\partial t} + \frac{1}{2m}(\nabla S)^2 + U - \frac{\hbar^2}{2ma} \Delta a = 0,\]
+\[\frac{\partial a}{\partial t} + \frac{a}{2m} \Delta S + \frac{1}{m} \nabla S \cdot \nabla a = 0.\]
+Neglecting the term containing $\hbar^2$ in the first of these equations, we obtain
+\[\frac{\partial S}{\partial t} + \frac{1}{2m}(\nabla S)^2 + U = 0,\tag{17.10}\]
+that is; the classical Hamilton-Jacobi equation for the action $S$ of a particle, as it should be. We see, incidentally, that, as $\hbar \rightarrow 0$, classical mechanics is valid as far as quantities of the first (and not only the zero) order in $\hbar$ inclusive.
+
+The second equation obtained above, on multiplication by $2a$, can be rewritten in the form
+\[\frac{\partial a^2}{\partial t} + \nabla\cdot \left( a^2 \frac{\nabla S}{m} \right) = 0.\tag{17.11}\]
+This equation has an obvious physical meaning: $a^2$ is the probability density for finding the particle at some point in space ($|\Psi|^2 = a^2$); $\nabla S/m = \mathbf{p}/m$ is the classical velocity $\mathbf{v}$ of the particle. Hence equation (17.11) is simply the equation of continuity, which shows that the probability density ``moves'' according to the laws of classical mechanics with the classical velocity $\mathbf{v}$ at every point.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the transformation law for the wave function in a Galilean transformation.
+
+\solution Let us apply the transformation to the wave function for free motion of a particle (a plane wave). Since any function $\Psi$ can be expanded in plane waves, this will also give the transformation law for any wave function.
+
+The plane waves in the frames of reference $K$ and $K'$ ($K'$ moving with velocity $\mathbf{V}$ relative to $K$) are
+\[\Psi(\mathbf{r}, t) = \text{constant} \times \e^{i(i/\hbar)(\mathbf{p} \cdot \mathbf{r} - Et)},\]
+\[\Psi''(\mathbf{r}', t) = \text{constant} \times \e^{i(i/\hbar)(\mathbf{p}' \cdot \mathbf{r}' - E't)},\]
+where $\mathbf{r} = \mathbf{r}' + \mathbf{V}t$; the particle momenta and energies in the two frames are related by
+\[\mathbf{p} = \mathbf{p}' + m\mathbf{V}, \quad E = E' + \mathbf{V} \cdot \mathbf{p}' + \frac{1}{2}mV^2\]
+(see \emph{Mechanics}, \S{}8). Substitution of these expressions in $\Psi$ gives
+\[\begin{aligned} \Psi'(\mathbf{r}, t) &= \Psi''(\mathbf{r}', t) \exp \left[ -\frac{i}{\hbar} (m\mathbf{V} \cdot \mathbf{r}' + \frac{1}{2}mV^2 t) \right] \\ &= \Psi''(\mathbf{r} - \mathbf{V}t, t) \exp \left[ -\frac{i}{\hbar} (m\mathbf{V} \cdot \mathbf{r} - \frac{1}{2}mV^2 t) \right]. \end{aligned}\tag{1}\]
+This formula does not contain the parameters of the free motion of the particle, and gives the required general transformation law for the wave function of any state of the particle. For a system of particles, the exponent in (1) contains a summation over the particles.

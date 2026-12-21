@@ -1,0 +1,504 @@
+% Source PDF 42
+\chapter{Energy and Momentum}
+\origpage{25}%
+\section{The Hamiltonian operator}
+
+\lead{The} wave function $\Psi$ completely determines the state of a physical system in quantum mechanics. This means that, if this function is given at some instant, not only are all the properties of the system at that instant described, but its behaviour at all subsequent instants is determined (only, of course, to the degree of completeness which is generally admissible in quantum mechanics). The mathematical expression of this fact is that the value of the derivative $\partial\Psi/\partial t$ of the wave function with respect to time at any given instant must be determined by the value of the function itself at that instant, and, by the principle of superposition, the relation between them must be linear. In the most general form we can write
+\[\ii \hbar \partial\Psi/\partial t = \hat{H}\Psi,\tag{8.1}\]
+where $\hat{H}$ is some linear operator; the factor $\ii \hbar$ is introduced here for a reason that will become apparent.
+
+Since the integral $\int\Psi^*\Psi \dd q$ is a constant independent of time, we have
+\[\frac{\dd }{\dd t} \int |\Psi|^2 \dd q = \int \frac{\partial\Psi^*}{\partial t} \Psi \dd q + \int \Psi^* \frac{\partial\Psi}{\partial t} \dd q = 0.\]
+Substituting here (8.1) and using in the first integral the definition of the transpose of an operator, we can write (omitting the common factor $\ii/\hbar$)
+\[\begin{aligned} \int \Psi \hat{H}^*\Psi^* \dd q - \int \Psi^* \hat{H}\Psi \dd q &= \int \Psi^* \tilde{\hat{H}}^*\Psi \dd q - \int \Psi^* \hat{H}\Psi \dd q \\ &= \int \Psi^* (\tilde{\hat{H}}^* - \hat{H})\Psi \dd q = 0. \end{aligned}\]
+Since this equation must hold for an arbitrary function $\Psi$, it follows that we must have identically $\hat{H}^+ = \hat{H}$; the operator $\hat{H}$ is therefore Hermitian. Let us find the physical quantity to which it corresponds. To do this, we use the limiting expression (6.1) for the wave function and write
+\[\frac{\partial\Psi}{\partial t} = \frac{\ii}{\hbar} \frac{\partial S}{\partial t}\Psi;\]
+the slowly varying amplitude $a$ need not be differentiated. Comparing this equation with the definition (8.1), we see that, in the limiting case, the operator $\hat{H}$ reduces to simply multiplying by $-\partial S/\partial t$. This means that
+% Source PDF 43
+\origpage{26}%
+$-\partial S/\partial t$ is the physical quantity into which the Hermitian operator $\hat{H}$ passes.
+
+The derivative $-\partial S/\partial t$ is just Hamilton's function $H$ for a mechanical system. Thus the operator $\hat{H}$ is what corresponds in quantum mechanics to Hamilton's function; this operator is called the \emph{Hamiltonian operator} or, more briefly, the \emph{Hamiltonian} of the system. If the form of the Hamiltonian is known, equation (8.1) determines the wave functions of the physical system concerned. This fundamental equation of quantum mechanics is called the \emph{wave equation}.
+
+\section{The differentiation of operators with respect to time}
+
+The concept of the derivative of a physical quantity with respect to time cannot be defined in quantum mechanics in the same way as in classical mechanics. For the definition of the derivative in classical mechanics involves the consideration of the values of the quantity at two neighbouring but distinct instants of time. In quantum mechanics, however, a quantity which at some instant has a definite value does not in general have definite values at subsequent instants; this was discussed in detail in \S{}1.
+
+Hence the idea of the derivative with respect to time must be differently defined in quantum mechanics. It is natural to define the \emph{derivative $\dot f$} of a quantity $f$ as the quantity whose mean value is equal to the derivative, with respect to time, of the mean value $\bar f$. Thus we have the definition
+\[\overline{\dot f} = \dot{\bar f}.\tag{9.1}\]
+Starting from this definition, it is easy to obtain an expression for the quantum-mechanical operator $\widehat{\dot f}$ corresponding to the quantity $\dot f$:
+\[\begin{aligned}\overline{\dot f}=\dot{\bar f}&=\frac{\dd}{\dd t}\int\Psi^*\hat f\Psi\,\dd q\\&=\int\Psi^*\frac{\partial\hat f}{\partial t}\Psi\,\dd q+\int\frac{\partial\Psi^*}{\partial t}\hat f\Psi\,\dd q+\int\Psi^*\hat f\frac{\partial\Psi}{\partial t}\,\dd q.\end{aligned}\]
+Here $\partial \hat f / \partial t$ is the operator obtained by differentiating the operator $\hat f$ with respect to time; $\hat f$ may depend on the time as a parameter. Substituting for $\partial \Psi / \partial t$, $\partial \Psi^* / \partial t$ their expressions according to (8.1), we obtain
+\[\overline{\dot f} = \int \Psi^* \frac{\partial \hat f}{\partial t} \Psi \, \dd q + \frac{\ii}{\hbar} \int (\hat{H}^* \Psi^*) \hat f \Psi \, \dd q - \frac{\ii}{\hbar} \int \Psi^* \hat f (\hat{H} \Psi) \, \dd q.\]
+Since the operator $\hat{H}$ is Hermitian, we have
+\[\int (\hat{H}^* \Psi^*) (\hat f \Psi) \, \dd q = \int \Psi^* \hat{H} \hat f \Psi \, \dd q:\]
+thus
+\[\overline{\dot f} = \int \Psi^* \left( \frac{\partial \hat f}{\partial t} + \frac{\ii}{\hbar} \hat{H} \hat f - \frac{\ii}{\hbar} \hat f \hat{H} \right) \Psi \, \dd q.\]
+Since, on the other hand, we must have, by the definition of mean values, $\overline{\dot f} = \int \Psi^* \widehat{\dot f} \Psi \, \dd q$, it is seen that the expression in parentheses in the inte%
+% Source PDF 44
+\origpage{27}%
+grand is the required operator $\widehat{\dot f}$:\fn{In classical mechanics we have for the total derivative, with respect to time, of a quantity $f$ which is a function of the generalized coordinates $q_i$ and momenta $p_i$ of the system
+\[\frac{\dd f}{\dd t} = \frac{\partial f}{\partial t} + \sum_i \left( \frac{\partial f}{\partial q_i} \dot{q}_i + \frac{\partial f}{\partial p_i} \dot{p}_i \right)\]
+Substituting, in accordance with Hamilton's equations, $\dot{q}_i = \partial H / \partial p_i$ and $\dot{p}_i = -\partial H / \partial q_i$, we obtain
+\[\dd f/\dd t = \partial f / \partial t + [H, f],\]
+where
+\[[H, f] \equiv \sum_i \left( \frac{\partial f}{\partial q_i} \frac{\partial H}{\partial p_i} - \frac{\partial f}{\partial p_i} \frac{\partial H}{\partial q_i} \right)\]
+is what is called the \emph{Poisson bracket} for the quantities $f$ and $H$ (see \emph{Mechanics}, \S{}42). On comparing with the expression (9.2), we see that, as we pass to the limit of classical mechanics, the operator $\ii(\hat H\hat f-\hat f\hat H)$ reduces in the first approximation to zero, as it should, and in the second approximation (with respect to $\hbar$) to the quantity $\hbar[H, f]$. This result is true also for any two quantities $f$ and $g$; the operator $\ii(\hat f\hat g-\hat g\hat f)$ tends in the limit to the quantity $\hbar[f, g]$, where $[f, g]$ is the Poisson bracket
+\[[f, g] \equiv \sum_i \left( \frac{\partial g}{\partial q_i} \frac{\partial f}{\partial p_i} - \frac{\partial g}{\partial p_i} \frac{\partial f}{\partial q_i} \right).\]
+This follows from the fact that we can always formally imagine a system whose Hamiltonian is $\hat{g}$.}
+\[\widehat{\dot f} = \frac{\partial\hat f}{\partial t} + \frac{\ii}{\hbar}(\hat H\hat f-\hat f\hat H).\tag{9.2}\]
+If the operator $\hat{f}$ is independent of time, $\widehat{\dot f}$ reduces, apart from a constant factor, to the commutator of the operator $\hat{f}$ and the Hamiltonian.
+
+A very important class of physical quantities is formed by those whose operators do not depend explicitly on time, and also commute with the Hamiltonian, so that $\widehat{\dot f} = 0$. Such quantities are said to be \emph{conserved}. For these $\overline{\dot f} = \dot{\bar f} = 0$, that is, $\bar f$ is constant. In other words, the mean value of the quantity remains constant in time. We can also assert that, if in a given state the quantity $f$ has a definite value (i.e.~the wave function is an eigenfunction of the operator $\hat{f}$), then it will have a definite value (the same one) at subsequent instants also.
+
+\section{Stationary states}
+
+The Hamiltonian of a closed system (and of a system in a \emph{constant} external field) cannot contain the time explicitly. This follows from the fact that, for such a system, all times are equivalent. Since, on the other hand, any operator of course commutes with itself, we reach the conclusion that Hamilton's function is conserved for systems which are not in a varying external field. As is well known, a Hamilton's function which is conserved is called the \emph{energy}. The law of conservation of energy in quantum mechanics signifies that, if in a given state the energy has a definite value, this value remains constant in time.
+
+% Source PDF 45
+\origpage{28}%
+States in which the energy has definite values are called \emph{stationary states} of a system. They are described by wave functions $\Psi_n$ which are the eigenfunctions of the Hamiltonian operator, i.e.~which satisfy the equation $\hat{H}\Psi_n = E_n\Psi_n$, where $E_n$ are the eigenvalues of the energy. Correspondingly, the wave equation (8.1) for the function $\Psi_n$,
+\[\ii \hbar \partial \Psi_n / \partial t = \hat{H}\Psi_n = E_n\Psi_n\]
+can be integrated at once with respect to time and gives
+\[\Psi_n = \e^{-(\ii/\hbar)E_nt} \psi_n(q),\tag{10.1}\]
+where $\psi_n$ is a function of the coordinates only. This determines the relation between the wave functions of stationary states and the time.
+
+We shall denote by the small letter $\psi$ the wave functions of stationary states without the time factor. These functions, and also the eigenvalues of the energy, are determined by the equation
+\[\hat{H}\psi = E\psi.\tag{10.2}\]
+The stationary state with the smallest possible value of the energy is called the \emph{normal} or \emph{ground state} of the system.
+
+The expansion of an arbitrary wave function $\Psi$ in terms of the wave functions of stationary states has the form
+\[\Psi = \sum_n a_n \e^{-(\ii/\hbar)E_nt} \psi_n(q).\tag{10.3}\]
+The squared moduli $|a_n|^2$ of the expansion coefficients, as usual, determine the probabilities of various values of the energy of the system.
+
+The probability distribution for the coordinates in a stationary state is determined by the squared modulus $|\Psi_n|^2 = |\psi_n|^2$; we see that it is independent of time. The same is true of the mean values
+\[\bar f = \int \Psi_n^* \hat f \Psi_n \dd q = \int \psi_n^* \hat f \psi_n \dd q\]
+of any physical quantity $f$ (whose operator does not depend explicitly on the time).
+
+As has been said, the operator of any quantity that is conserved commutes with the Hamiltonian. This means that any physical quantity that is conserved can be measured simultaneously with the energy.
+
+Among the various stationary states, there may be some which correspond to the same value of the energy (the same \emph{energy level} of the system), but differ in the values of some other physical quantities. Such energy levels, to which several different stationary states correspond, are said to be \emph{degenerate}. Physically, the possibility that degenerate levels can exist is related to the fact that the energy does not in general form by itself a complete set of physical quantities.
+
+If there are two conserved physical quantities $f$ and $g$ whose operators do not commute, then the energy levels of the system are in general degenerate. For, let $\psi$ be the wave function of a stationary state in which, besides the
+% Source PDF 46
+\origpage{29}%
+energy, the quantity $f$ also has a definite value. Then we can say that the function $\hat{g}\psi$ does not coincide (apart from a constant factor) with $\psi$; if it did, this would mean that the quantity $g$ also had a definite value, which is impossible, since $f$ and $g$ cannot be measured simultaneously. On the other hand, the function $\hat{g}\psi$ is an eigenfunction of the Hamiltonian, corresponding to the same value $E$ of the energy as $\psi$:
+\[\hat{H}(\hat{g}\psi) = \hat{g}\hat{H}\psi = E(\hat{g}\psi).\]
+Thus we see that the energy $E$ corresponds to more than one eigenfunction, i.e.~the energy level is degenerate.
+
+It is clear that any linear combination of wave functions corresponding to the same degenerate energy level is also an eigenfunction for that value of the energy. In other words, the choice of eigenfunctions of a degenerate energy level is not unique. Arbitrarily selected eigenfunctions of a degenerate energy level are not, in general, orthogonal. By a proper choice of linear combinations of them, however, we can always obtain a set of orthogonal (and normalized) eigenfunctions (and this can be done in infinitely many ways; for the number of independent coefficients in a linear transformation of $n$ functions is $n^2$, while the number of normalization and orthogonality conditions for $n$ functions is $\frac{1}{2}n(n+1)$, i.e.~less than $n^2$).
+
+These statements concerning the eigenfunctions of a degenerate energy level relate, of course, not only to eigenfunctions of the energy, but also to those of any operator. Only those functions are automatically orthogonal which correspond to different eigenvalues of the operator concerned; functions which correspond to the same degenerate eigenvalue are not in general orthogonal.
+
+If the Hamiltonian of the system is the sum of two (or more) parts, $\hat{H} = \hat{H}_1 + \hat{H}_2$, one of which contains only the coordinates $q_1$ and the other only the coordinates $q_2$, then the eigenfunctions of the operator $\hat{H}$ can be written down as products of the eigenfunctions of the operators $\hat{H}_1$ and $\hat{H}_2$, and the eigenvalues of the energy are equal to the sums of the eigenvalues of these operators.
+
+The spectrum of eigenvalues of the energy may be either discrete or continuous. A stationary state of a discrete spectrum always corresponds to a finite motion of the system, i.e.~one in which neither the system nor any part of it moves off to infinity. For, with eigenfunctions of a discrete spectrum, the integral $\int |\Psi|^2 \dd q$, taken over all space, is finite. This certainly means that the squared modulus $|\Psi|^2$ decreases quite rapidly, becoming zero at infinity. In other words, the probability of infinite values of the coordinates is zero; that is, the system executes a finite motion, and is said to be in a \emph{bound state}.
+
+For wave functions of a continuous spectrum, the integral $\int |\Psi|^2 \dd q$ diverges. Here the squared modulus $|\Psi|^2$ of the wave function does not directly determine the probability of the various values of the coordinates, and must be regarded only as a quantity proportional to this probability. The divergence of the integral $\int |\Psi|^2 \dd q$ is always due to the fact that $|\Psi|^2$ does not become
+% Source PDF 47
+\origpage{30}%
+zero at infinity (or becomes zero insufficiently rapidly). Hence we can say that the integral $\int |\Psi|^2 \dd q$, taken over the region of space outside any arbitrarily large but finite closed surface, will always diverge. This means that, in the state considered, the system (or some part of it) is at infinity. For a wave function which is a superposition of the wave functions of various stationary states of a continuous spectrum, the integral $\int |\Psi|^2 \dd q$ may converge, so that the system lies in a finite region of space. However, in the course of time, this region moves unrestrictedly, and eventually the system moves off to infinity. This can be seen as follows. Any superposition of wave functions of a continuous spectrum has the form
+\[\Psi = \int a_E \e^{-(\ii/\hbar)Et} \psi_E(q) \dd E.\]
+The squared modulus of $\Psi$ can be written in the form of a double integral:
+\[|\Psi|^2 = \iint a_E a_{E'}^* \e^{(\ii/\hbar)(E' - E)t} \psi_E(q) \psi_{E'}^*(q) \dd E \dd E'.\]
+If we average this expression over some time interval $T$, and then let $T$ tend to infinity, the mean values of the oscillating factors $\e^{(\ii/\hbar)(E' - E)t}$, and therefore the whole integral, tend to zero in the limit. Thus the mean value, with respect to time, of the probability of finding the system at any given point of configuration space tends to zero. This is possible only if the motion takes place throughout infinite space.\fn{Note that, for a function $\Psi$ which is a superposition of functions of a discrete spectrum, we should have
+\[\overline{|\Psi|^2} = \sum_n \sum_m a_n a_m^* \overline{\e^{(\ii/\hbar)(E_m-E_n)t}}\,\psi_n \psi_m^* = \sum_n |a_n \psi_n(q)|^2,\]
+i.e.~the probability density remains finite on averaging over time.} Thus the stationary states of a continuous spectrum correspond to an infinite motion of the system.
+
+\section{Matrices}
+
+We shall suppose for convenience that the system considered has a discrete energy spectrum; all the relations obtained below can be generalized at once to the case of a continuous spectrum. Let $\Psi = \sum a_n \Psi_n$ be the expansion of an arbitrary wave function in terms of the wave functions $\Psi_n$ of the stationary states. If we substitute this expansion in the definition (3.8) of the mean value of some quantity $f$, we obtain
+\[\bar f = \sum_n \sum_m a_n^* a_m f_{nm}(t),\tag{11.1}\]
+where $f_{nm}(t)$ denotes the integral
+\[f_{nm}(t) = \int \Psi_n^* \hat f \Psi_m \dd q.\tag{11.2}\]
+The set of quantities $f_{nm}(t)$ with all possible $n$ and $m$ is called the \emph{matrix} of the
+% Source PDF 48
+\origpage{31}%
+quantity $f$, and each of the $f_{nm}(t)$ is called the \emph{matrix element} corresponding to the \emph{transition} from state $m$ to state $n$.\fn{The matrix representation of physical quantities was introduced by Heisenberg in 1925, before Schrödinger's discovery of the wave equation. ``Matrix mechanics'' was later developed by M. Born, W. Heisenberg and P. Jordan.}
+
+The dependence of the matrix elements $f_{nm}(t)$ on time is determined (if the operator $\hat f$ does not contain the time explicitly) by the dependence of the functions $\Psi_n$ on time. Substituting for them the expressions (10.1), we find that
+\[f_{nm}(t) = f_{nm} \e^{\ii \omega_{nm}t},\tag{11.3}\]
+where
+\[\omega_{nm} = (E_n - E_m)/\hbar\tag{11.4}\]
+is what is called the \emph{transition frequency} between the states $n$ and $m$, and the quantities
+\[f_{nm} = \int \psi_n^* \hat f \psi_m \dd q\tag{11.5}\]
+form the matrix of the quantity $f$ which is independent of time, and which is commonly used.\fn{Because of the indeterminacy of the phase factor in normalized wave functions (see \S{}2), the matrix elements $f_{nm}$ (and $f_{nm}(t)$) also are determined only to within a factor of the form $\e^{\ii (\alpha_m - \alpha_n)}$. Here again this indeterminacy has no effect on any physical results.}
+
+The matrix elements of the derivative $\dot f$ are obtained by differentiating the matrix elements of the quantity $f$ with respect to time; this follows directly from the fact that
+\[\overline{\dot f}=\dot{\bar f}=\sum_m\sum_n a_n^*a_m\dot f_{nm}(t).\tag{11.6}\]
+From (11.3) we thus have for the matrix elements of $\dot f$
+\[\dot f_{nm}(t) = \ii \omega_{nm} f_{nm}(t)\tag{11.7}\]
+or (cancelling the time factor $\e^{\ii \omega_{nm}t}$ from both sides) for the matrix elements independent of time
+\[(\dot f)_{nm} = \ii \omega_{nm} f_{nm} = (\ii/\hbar)(E_n - E_m) f_{nm}.\tag{11.8}\]
+To simplify the notation in the formulae, we shall derive all our relations below for the matrix elements independent of time; exactly similar relations hold for the matrices which depend on the time.
+
+For the matrix elements of the complex conjugate $f^*$ of the quantity $f$ we obtain, taking into account the definition of the Hermitian conjugate operator,
+\[(f^*)_{nm} = \int \psi_n^* \hat f^+ \psi_m \dd q = \int \psi_n^* \tilde{\hat f}^* \psi_m \dd q = \int \psi_m \hat f^* \psi_n^* \dd q\]
+or
+\[(f^*)_{nm} = (f_{mn})^*.\tag{11.9}\]
+For real physical quantities, which are the only ones we usually consider,
+% Source PDF 49
+\origpage{32}%
+we consequently have
+\[f_{nm} = f_{mn}^*\tag{11.10}\]
+$(f_{mn}^*$ stands for $(f_{mn})^*$). Such matrices, like the corresponding operators, are said to be \emph{Hermitian}.
+
+Matrix elements with $n = m$ are called \emph{diagonal elements}. These are independent of time, and (11.10) shows that they are real. The element $f_{nn}$ is the mean value of the quantity $f$ in the state $\psi_n$.
+
+It is not difficult to obtain the ``multiplication rule'' for matrices. To do so, we first observe that the formula
+\[\hat f\psi_n = \sum_m f_{mn}\psi_m\tag{11.11}\]
+holds. This is simply the expansion of the function $\hat f\psi_n$ in terms of the functions $\psi_m$, the coefficients being determined in accordance with the general formula (3.5). Remembering this formula, let us write down the result of the product of two operators acting on the function $\psi_n$:
+\[\hat f\hat{g}\psi_n = \hat f(\hat{g}\psi_n) = \hat f \sum_k g_{kn}\psi_k = \sum_k g_{kn}\hat f\psi_k = \sum_{k,m} g_{kn}f_{mk}\psi_m.\]
+Since, on the other hand, we must have
+\[\hat f\hat{g}\psi_n = \sum_m (fg)_{mn}\psi_m,\]
+we arrive at the result that the matrix elements of the product $fg$ are determined by the formula
+\[(fg)_{mn} = \sum_k f_{mk}g_{kn}.\tag{11.12}\]
+This rule is the same as that used in mathematics for the multiplication of matrices: the rows of the first matrix in the product are multiplied by the columns of the second matrix.
+
+If the matrix is given, then so is the operator itself. In particular, if the matrix is given, it is in principle possible to determine the eigenvalues of the physical quantity concerned and the corresponding eigenfunctions.
+
+We shall now consider the values of all quantities at some definite instant, and expand an arbitrary wave function $\Psi$ (at that instant) in terms of the eigenfunctions of the Hamiltonian, i.e.~of the wave functions $\psi_m$ of the stationary states (these wave functions are independent of time).
+\[\Psi = \sum_m c_m\psi_m,\tag{11.13}\]
+where the expansion coefficients are denoted by $c_m$. We substitute this expansion in the equation $\hat f\Psi = f\Psi$ which determines the eigenvalues and eigenfunctions of the quantity $f$. We have
+\[\sum_m c_m(\hat f\psi_m) = f \sum_m c_m\psi_m.\]
+We multiply both sides of this equation by $\psi_n^*$ and integrate over $q$. Each of the integrals $\int \psi_n^* \hat f\psi_m \dd q$ on the left-hand side of the equation is the corresponding matrix element $f_{nm}$. On the right-hand side, all the integrals $\int \psi_n^* \psi_m \dd q$ with $m \neq n$ vanish by virtue of the orthogonality of the functions
+% Source PDF 50
+\origpage{33}%
+$\psi_m$, and $\int \psi_n^* \psi_n \dd q = 1$ by virtue of their normalization.\fn{In accordance with the general rule (\S{}5), the set of coefficients $c_n$ in the expansion (11.13) can be considered as the wave function in the ``energy representation'' (the variable being the suffix $n$ that gives the number of the energy eigenvalue). The matrix $f_{nm}$ here acts as the operator $\hat f$ in this representation, the action of which on the wave function is given by the left-hand side of (11.14). The formula $\bar f = \sum_n\sum_m c_n^* (f_{nm} c_m)$ then corresponds to the general expression for the mean value of a quantity in terms of its operator and the wave function of the state concerned.} Thus
+\[\sum_m f_{nm} c_m = f c_n,\tag{11.14}\]
+or
+\[\sum_m (f_{nm} - f\delta_{nm}) c_m = 0,\]
+where $\delta_{nm} = 0$ for $m \neq n$ and $= 1$ for $m = n$.
+
+Thus we have obtained a system of homogeneous algebraic equations of the first degree (with the $c_m$ as unknowns). As is well known, such a system has solutions different from zero only if the determinant formed by the coefficients in the equations vanishes, i.e.~only if
+\[|f_{nm} - f\delta_{nm}| = 0.\tag{11.15}\]
+The roots of this equation (in which $f$ is regarded as the unknown) are the possible values of the quantity $f$. The set of values $c_m$ satisfying the equations (11.14) when $f$ is equal to any of these values determines the corresponding eigenfunction.
+
+If, in the definition (11.5) of the matrix elements of the quantity $f$, we take as $\psi_n$ the eigenfunctions of this quantity, then from the equation $\hat f \psi_n = f_n \psi_n$ we have
+\[f_{nm} = \int \psi_n^* \hat f \psi_m \dd q = f_m \int \psi_n^* \psi_m \dd q.\]
+By virtue of the orthogonality and normalization of the functions $\psi_m$, this gives $f_{nm} = 0$ for $n \neq m$ and $f_{mm} = f_m$. Thus only the diagonal matrix elements are different from zero, and each of these is equal to the corresponding eigenvalue of the quantity $f$. A matrix with only these elements different from zero is said to be put in \emph{diagonal form}. In particular, in the usual representation, with the wave functions of the stationary states as the functions $\psi_n$, the energy matrix is diagonal (and so are the matrices of all other physical quantities having definite values in the stationary states). In general, the matrix of a quantity $f$, defined with respect to the eigenfunctions of some operator $\hat{g}$, is said to be the matrix of $f$ in a representation in which $g$ is diagonal. We shall always, except where the subject is specially mentioned, understand in future by the matrix of a physical quantity its matrix in the usual representation, in which the energy is diagonal. Everything that has been said above regarding the dependence of matrices on time refers, of course, only to this usual representation.\fn{Bearing in mind the diagonality of the energy matrix, it is easy to see that equation (11.8) is the operator relation (9.2) written in matrix form.}
+
+% Source PDF 51
+\origpage{34}%
+By means of the matrix representation of operators we can prove the theorem mentioned in \S{}4: if two operators commute with each other, they have their entire sets of eigenfunctions in common. Let $\hat f$ and $\hat{g}$ be two such operators. From $\hat f\hat{g} = \hat{g}\hat f$ and the matrix multiplication rule (11.12), it follows that
+\[\sum_k f_{mk} g_{kn} = \sum_k g_{mk} f_{kn}.\]
+If we take the eigenfunctions of the operator $\hat f$ as the set of functions $\psi_n$ with respect to which the matrix elements are calculated, we shall have $f_{mk} = 0$ for $m \neq k$, so that the above equation reduces to $f_{mm} g_{mn} = g_{mn} f_{nn}$, or
+\[g_{mn}(f_m - f_n) = 0.\]
+If all the eigenvalues $f_n$ of the quantity $f$ are different, then for all $m \neq n$ we have $f_m - f_n \neq 0$, so that we must have $g_{mn} = 0$. Thus the matrix $g_{mn}$ is also diagonal, i.e.~the functions $\psi_n$ are eigenfunctions of the physical quantity $g$ also. If, among the values $f_n$, there are some which are equal (i.e.~if there are eigenvalues to which several different eigenfunctions correspond), then the matrix elements $g_{mn}$ corresponding to each such group of functions $\psi_n$ are, in general, different from zero. However, linear combinations of the functions $\psi_n$ which correspond to a single eigenvalue of the quantity $f$ are evidently also eigenfunctions of $f$; one can always choose these combinations in such a way that the corresponding non-diagonal matrix elements $g_{mn}$ are zero, and thus, in this case also, we obtain a set of functions which are simultaneously the eigenfunctions of the operators $\hat f$ and $\hat{g}$.
+
+The following formula is useful in applications:
+\[(\partial \hat H / \partial \lambda)_{nn} = \partial E_n / \partial \lambda,\tag{11.16}\]
+where $\lambda$ is a parameter on which the Hamiltonian $\hat H$ (and therefore the energy eigenvalues $E_n$) depends. It is proved as follows. Differentiating the equation $(\hat H - E_n)\psi_n = 0$ with respect to $\lambda$ and then multiplying on the left by $\psi_n^*$, we obtain
+\[\psi_n^*(\hat H - E_n) \frac{\partial \psi_n}{\partial \lambda} = \psi_n^* \left( \frac{\partial E_n}{\partial \lambda} - \frac{\partial \hat H}{\partial \lambda} \right) \psi_n.\]
+On integration with respect to $q$, the left-hand side gives zero, since
+\[\int \psi_n^*(\hat H - E_n) \frac{\partial \psi_n}{\partial \lambda} \dd q = \int \frac{\partial \psi_n}{\partial \lambda} (\hat H - E_n)^* \psi_n^* \dd q,\]
+the operator $\hat H$ being Hermitian. The right-hand side gives the required equation.
+
+A widely used notation (introduced by Dirac) in recent literature is that
+% Source PDF 52
+\origpage{35}%
+which denotes the matrix elements $f_{nm}$ by\fn{Both notations are used in the present book. The form (11.17) is especially convenient when each suffix has to be written as several letters.}
+\[\langle n | f | m \rangle.\tag{11.17}\]
+This symbol is written so that it may be regarded as ``consisting'' of the quantity $f$ and the symbols $|m\rangle$ and $\langle n |$ which respectively stand for the initial and final states as such (independently of the representation of the wave functions of the states). With the same symbols we can construct notations for the expansion coefficients of wave functions: if there is a complete set of wave functions corresponding to the states $|n_1\rangle, |n_2\rangle, \dots$, the coefficients in the expansion in terms of these of the wave function of a state $|m\rangle$ are denoted by
+\[\langle n_i | m \rangle = \int \psi_{n_i}^* \psi_m \dd q.\tag{11.18}\]
+\section{Transformation of matrices}
+
+The matrix elements of a given physical quantity can be defined with respect to various sets of wave functions, for example the wave functions of stationary states described by various sets of physical quantities, or the wave functions of stationary states of the same system in various external fields. The problem therefore arises of the transformation of matrices from one representation to another.
+
+Let $\psi_n(q)$ and $\psi_n'(q)$ ($n = 1, 2, \dots$) be two complete sets of orthonormal functions, related by some linear transformation:
+\[\psi_n' = \sum_m S_{mn} \psi_m,\tag{12.1}\]
+which is simply an expansion of the function $\psi_n'$ in terms of the complete set of functions $\psi_n$. This transformation may be conventionally written in the operator form
+\[\psi_n' = \hat S \psi_n.\tag{12.2}\]
+The operator $\hat S$ must satisfy a certain condition in order that the functions $\psi_n'$ should be orthonormal if the functions $\psi_n$ are. Substituting (12.2) in the condition
+\[\int \psi_m^{\prime *}\psi_n'\dd q = \delta_{mn},\]
+and using the definition of the transposed operator (3.14), we have
+\[\int (\hat S\psi_n)\hat S^*\psi_m^* \dd q = \int \psi_m^* \tilde{\hat S}^*\hat S\psi_n\dd q=\delta_{mn}.\]
+If these equations hold for all $m$ and $n$, we must have $\tilde{\hat S}^*\hat S = 1$, or
+\[\tilde{\hat S}^*\equiv \hat S^+=\hat S^{-1},\tag{12.3}\]
+% Source PDF 53
+\origpage{36}%
+i.e.~the inverse operator is equal to the Hermitian conjugate operator. Operators having this property are said to be \emph{unitary}. Owing to this property, the transformation $\psi_n = \hat S^{-1}\psi_n'$ inverse to (12.1) is given by
+\[\psi_n = \sum_m S_{nm}^* \psi_m'.\tag{12.4}\]
+Writing the equations $\hat S^+ \hat S = 1$ and $\hat S \hat S^+ = 1$ in matrix form, we obtain the following forms of the unitarity condition:
+\[\sum_l S_{lm}^* S_{ln} = \delta_{mn},\tag{12.5}\]
+\[\sum_l S_{ml}^* S_{nl} = \delta_{mn}.\tag{12.6}\]
+Let us now consider some physical quantity $f$ and write down its matrix elements in the ``new'' representation, i.e.~with respect to the functions $\psi_n'$. These are given by the integrals
+\[\begin{aligned}
+\int\psi_m^{\prime *}\hat f\psi_n'\dd q
+&= \int(\hat S^*\psi_m^*)(\hat f\hat S\psi_n)\dd q\\
+&= \int\psi_m^*\tilde{\hat S}^*\hat f\hat S\psi_n\dd q\\
+&= \int\psi_m^*\hat S^{-1}\hat f\hat S\psi_n\dd q.
+\end{aligned}\]
+Hence we see that the matrix of the operator $\hat f$ in the new representation is equal to the matrix of the operator
+\[\hat f' = \hat S^{-1}\hat f\hat S\tag{12.7}\]
+in the old representation.\fn{If $\{\hat f,\hat g\} = -\ii \hbar \hat c$ is the commutation rule for two operators $\hat f$ and $\hat g$, the transformation (12.7) gives $\{\hat f',\hat g'\} = -\ii \hbar \hat c'$, i.e.~the rule is unchanged. We have shown in the footnote in \S{}9 that $\hat c$ is the quantum analogue of the classical Poisson bracket $[f, g]$. In classical mechanics, however, the Poisson brackets are invariant under canonical transformations of the variables (generalized coordinates and momenta); see \emph{Mechanics}, \S{}45. In this sense we can say that unitary transformations in quantum mechanics play a role analogous to that of canonical transformations in classical mechanics.}
+
+The sum of the diagonal elements of a matrix is called the \emph{trace} or \emph{spur}\fn{From the German word \emph{Spur}. The notation $\operatorname{sp} f$ is also used. The trace can be defined, of course, only if the sum over $n$ is convergent.} of the matrix and denoted by $\tr f$:
+\[\tr f = \sum_n f_{nn}.\tag{12.8}\]
+It may be noted first of all that the trace of a product of two matrices is independent of the order of multiplication:
+\[\tr(fg)=\tr(gf),\tag{12.9}\]
+% Source PDF 54
+\origpage{37}%
+since the rule of matrix multiplication gives
+\[\tr (fg) = \sum_n \sum_k f_{nk} g_{kn} = \sum_k \sum_n g_{kn} f_{nk} = \tr (gf).\]
+Similarly we can easily see that, for a product of several matrices, the trace is unaffected by a cyclic permutation of the factors; for example,
+\[\tr (fgh) = \tr (hfg) = \tr (ghf).\tag{12.10}\]
+An important property of the trace is that it does not depend on the choice of the set of functions with respect to which the matrix elements are defined, since
+\[(\tr f)' = \tr (S^{-1}fS) = \tr (SS^{-1}f) = \tr f.\tag{12.11}\]
+A unitary transformation leaves unchanged the sum of the squared moduli of the functions that are transformed: from (12.6) we have
+\[\sum_i |\psi_i'|^2 = \sum_{k,l,i} S_{ki} \psi_k S_{li}^* \psi_l^* = \sum_{k,l} \psi_k \psi_l^* \delta_{kl} = \sum_k |\psi_k|^2.\tag{12.12}\]
+Any unitary operator may be written as
+\[\hat S = \e^{\ii \hat{R}},\tag{12.13}\]
+where $\hat{R}$ is an Hermitian operator: since $\hat{R}^+ = \hat{R}$, we have
+\[\hat S^+ = \e^{-\ii \hat{R}^+} = \e^{-\ii \hat{R}} = \hat S^{-1}.\]
+The expansion
+\[\hat f' = \hat S^{-1}\hat f\hat S = \hat f + \{\hat f,\ii\hat R\} + \tfrac12\{\{\hat f,\ii\hat R\},\ii\hat R\}+\dots\tag{12.14}\]
+is easily verified by a direct expansion of the factors $\exp(\pm \ii \hat{R})$ in powers of $\hat{R}$. This expansion may be useful when $\hat{R}$ is proportional to a small parameter, so that (12.14) becomes an expansion in powers of the parameter.
+
+\section{The Heisenberg representation of operators}
+
+In the mathematical formalism of quantum mechanics described here, the operators corresponding to various physical quantities act on functions of the coordinates and do not usually depend explicitly on time. The time dependence of the mean values of physical quantities is due only to the time dependence of the wave function of the state, according to the formula
+\[\bar f(t) = \int \Psi^*(q,t)\hat f\Psi(q,t)\dd q.\tag{13.1}\]
+The quantum-mechanical treatment can, however, be formulated also in a somewhat different but equivalent form, in which the time dependence is transferred from the wave functions to the operators. Although we shall not use this \emph{Heisenberg representation} (as opposed to the \emph{Schrödinger representation}) of operators in the present volume, a statement of it is given here with
+% Source PDF 55
+\origpage{38}%
+a view to applications in the relativistic theory.
+
+We define the operator (which is unitary; see (12.13))
+\[\hat{S} = \exp[-(\ii/\hbar)\hat{H}t],\tag{13.2}\]
+where $\hat{H}$ is the Hamiltonian of the system. By definition, its eigenfunctions are the same as those of the operator $\hat{H}$, i.e.~the stationary-state wave functions $\psi_n(q)$, where
+\[\hat{S}\psi_n(q) = \e^{-(\ii/\hbar)E_n t}\psi_n(q).\tag{13.3}\]
+Hence it follows that the expansion (10.3) of an arbitrary wave function $\Psi$ in terms of the stationary-state wave functions can be written in the operator form
+\[\Psi(q, t) = \hat{S}\Psi(q, 0),\tag{13.4}\]
+i.e.~the effect of the operator $\hat{S}$ is to convert the wave function of the system at some initial instant into the wave function at an arbitrary instant.
+
+Defining, as in (12.7), the time-dependent operator
+\[\hat f(t) = \hat{S}^{-1}\hat f\hat{S},\tag{13.5}\]
+we have
+\[\bar f(t) = \int \Psi^*(q, 0)\hat f(t)\Psi(q, 0) \dd q,\tag{13.6}\]
+and thus obtain the formula (3.8) for the mean value of the quantity $f$ in a form in which the time dependence is entirely transferred to the operator (for our definition of an operator rests on formula (3.8)).
+
+It is evident that the matrix elements of the operator (13.5) with respect to the stationary-state wave functions are the same as the time-dependent matrix elements $f_{nm}(t)$ defined by formula (11.3).
+
+Finally, differentiating the expression (13.5) with respect to time (assuming that the operators $\hat f$ and $\hat{H}$ do not themselves involve $t$), we obtain
+\[\frac{\partial}{\partial t}\hat f(t) = \frac{\ii}{\hbar}[\hat{H}\hat f(t) - \hat f(t)\hat{H}],\tag{13.7}\]
+which is similar in form to (9.2) but has a somewhat different significance: the expression (9.2) defines the operator $\widehat{\dot f}$ corresponding to the physical quantity $\dot f$, while the left-hand side of equation (13.7) is the time derivative of the operator of the quantity $f$ itself.
+
+\section{The density matrix}
+
+The description of a system by means of a wave function is the most complete description possible in quantum mechanics, in the sense indicated at the end of \S{}1.
+
+States that do not allow such a description are encountered if we consider a system that is part of a larger closed system. We suppose that the closed system as a whole is in some state described by the wave function $\Psi(q, x)$, where $x$ denotes the set of coordinates of the system considered, and $q$ the remaining coordinates of the closed system. This function in general does
+% Source PDF 56
+\origpage{39}%
+not fall into a product of functions of $x$ and of $q$ alone, so that the system does not have its own wave function.\fn{In order that $\Psi(q, x)$ should (at a given instant) fall into such a product, the measurement as a result of which this state was brought about must completely describe the system considered and the remainder of the closed system separately. In order that $\Psi(q, x)$ should continue to have this form at subsequent instants, it is necessary in addition that these parts of the closed system should not interact (see \S{}2). Neither of these conditions is now assumed.}
+
+Let $f$ be some physical quantity pertaining to the system considered. Its operator therefore acts only on the coordinates $x$, and not on $q$. The mean value of this quantity in the state considered is
+\[\bar f = \iint \Psi^*(q, x) \hat f \Psi(q, x) \dd q \dd x.\tag{14.1}\]
+We introduce the function $\rho(x, x')$ defined by
+\[\rho(x, x') = \int \Psi(q, x) \Psi^*(q, x') \dd q,\tag{14.2}\]
+where the integration is extended only over the coordinates $q$; this function is called the \emph{density matrix} of the system. From the definition (14.2) it is evident that the function is ``Hermitian'':
+\[\rho^*(x, x') = \rho(x', x).\tag{14.3}\]
+The ``diagonal elements'' of the density matrix
+\[\rho(x, x) = \int |\Psi(q, x)|^2 \dd q\]
+determine the probability distribution for the coordinates of the system.
+
+Using the density matrix, we can write the mean value $\bar f$ in the form
+\[\bar f = \int [\hat f \rho(x, x')]_{x'=x} \dd x.\tag{14.4}\]
+Here $\hat f$ acts only on the variables $x$ in the function $\rho(x, x')$; after calculating the result of its action, we put $x' = x$. We see that, if we know the density matrix, we can calculate the mean value of any quantity characterizing the system. It follows from this that, by means of $\rho(x, x')$, we can also determine the probabilities of various values of the physical quantities in the system. Thus the state of a system which does not have a wave function can be described by means of a density matrix. This does not contain the coordinates $q$ which do not belong to the system concerned, though, of course, it depends essentially on the state of the closed system as a whole.
+
+The description by means of the density matrix is the most general form of quantum-mechanical description of the system. The description by means of the wave function, on the other hand, is a particular case of this, corresponding to a density matrix of the form $\rho(x, x') = \Psi(x) \Psi^*(x')$. The following important difference exists between this particular case and the general one.\fn{States having a wave function are called ``pure'' states, as distinct from ``mixed'' states, which are described by a density matrix.} For a state having a wave function there is always a complete
+% Source PDF 57
+\origpage{40}%
+set of measuring processes such that they lead with certainty to definite results (mathematically, this means that $\Psi$ is an eigenfunction of some operator). For states having only a density matrix, on the other hand, there is no complete set of measuring processes whose result can be uniquely predicted.
+
+Let us now suppose that the system is closed, or became so at some instant. Then we can derive an equation giving the change in the density matrix with time, similar to the wave equation for the $\Psi$ function. The derivation can be simplified by noticing that the required linear differential equation for $\rho(x, x', t)$ must be satisfied in the particular case where the system has a wave function, i.e.
+\[\rho(x, x', t) = \Psi(x, t)\Psi^*(x', t).\]
+Differentiating with respect to time and using the wave equation (8.1), we have
+\[\begin{aligned} \ii \hbar \frac{\partial \rho}{\partial t} &= \ii \hbar \Psi^*(x', t) \frac{\partial \Psi(x, t)}{\partial t} + \ii \hbar \Psi(x, t) \frac{\partial \Psi^*(x', t)}{\partial t} \\ &= \Psi^*(x', t) \hat{H} \Psi(x, t) - \Psi(x, t) \hat{H}^{\prime *} \Psi^*(x', t), \end{aligned}\]
+where $\hat{H}$ is the Hamiltonian of the system, acting on a function of $x$, and $\hat{H}'$ is the same operator acting on a function of $x'$. The functions $\Psi^*(x', t)$ and $\Psi(x, t)$ can obviously be placed behind the respective operators $\hat{H}$ and $\hat{H}'$, and we thus obtain the required equation:
+\[\ii \hbar \partial \rho(x, x', t) / \partial t = (\hat{H} - \hat{H}^{\prime *}) \rho(x, x', t).\tag{14.5}\]
+Let $\Psi_n(x, t)$ be the wave functions of the stationary states of the system, i.e.~the eigenfunctions of its Hamiltonian. We expand the density matrix in terms of these functions; the expansion consists of a double series in the form
+\[\begin{aligned} \rho(x, x', t) &= \sum_m \sum_n a_{mn} \Psi_n^*(x', t) \Psi_m(x, t) \\ &= \sum_m \sum_n a_{mn} \psi_n^*(x') \psi_m(x) \e^{(\ii/\hbar)(E_n-E_m)t}. \end{aligned}\tag{14.6}\]
+For the density matrix, this expansion plays a part analogous to that of the expansion (10.3) for wave functions. Instead of the set of coefficients $a_n$, we have here the double set of coefficients $a_{mn}$. These clearly have the property of being ``Hermitian'', like the density matrix itself:
+\[a_{nm}^* = a_{mn}.\tag{14.7}\]
+For the mean value of some quantity $f$ we have, substituting (14.6) in (14.4),
+\[\bar f = \sum_m \sum_n a_{mn} \int \Psi_n^*(x, t) \hat f \Psi_m(x, t) \dd x,\]
+or
+\[\bar f = \sum_m \sum_n a_{mn} f_{nm}(t) = \sum_m \sum_n a_{mn} f_{nm} \e^{(\ii/\hbar)(E_n-E_m)t},\tag{14.8}\]
+% Source PDF 58
+\origpage{41}%
+where $f_{nm}$ are the matrix elements of the quantity $f$. This expression is similar to formula (11.1).\fn{The quantities $a_{mn}$ form the density matrix in the energy representation. The description of the states of a system by means of this matrix was introduced independently by L. Landau and F. Bloch in 1927.}
+
+The quantities $a_{mn}$ must satisfy certain inequalities. The ``diagonal elements'' $\rho(x, x)$ of the density matrix, which determine the probability distribution for the coordinates, must obviously be positive quantities. It therefore follows from the expression (14.6) (with $x' = x$) that the quadratic form
+\[\sum_n \sum_m a_{mn} \xi_n^* \xi_m\]
+constructed with the coefficients $a_{mn}$ (where the $\xi_n$ are arbitrary complex quantities) must be positive. This places certain conditions, known from the theory of quadratic forms, on the quantities $a_{nm}$. In particular, all the ``diagonal'' quantities must clearly be positive:
+\[a_{nn} > 0,\tag{14.9}\]
+and any three quantities $a_{nn}$, $a_{mm}$ and $a_{mn}$ must satisfy the inequality
+\[a_{nn} a_{mm} > |a_{mn}|^2.\tag{14.10}\]
+To the ``pure'' case, where the density matrix reduces to a product of functions, there evidently corresponds a matrix $a_{mn}$ of the form
+\[a_{mn} = a_m a_n^*.\tag{14.11}\]
+We shall indicate a simple criterion which enables us to decide, from the form of the matrix $a_{mn}$, whether we are concerned with a ``pure'' or a ``mixed'' state. In the pure case we have
+\[\begin{aligned} (a^2)_{mn} &= \sum_k a_{mk} a_{kn} \\ &= \sum_k a_k^* a_m a_n^* a_k \\ &= a_m a_n^* \sum_k |a_k|^2 \\ &= a_m a_n^*, \end{aligned}\]
+or
+\[(a^2)_{mn} = a_{mn},\tag{14.12}\]
+i.e.~the density matrix is equal to its own square.
+
+\section{Momentum}
+
+Let us consider a closed system of particles not in an external field. Since all positions in space of such a system as a whole are equivalent, we can say, in particular, that the Hamiltonian of the system does not vary when the system undergoes a parallel displacement over any distance. It is sufficient that this condition should be fulfilled for an arbitrary small displacement.
+
+An infinitely small parallel displacement over a distance $\delta r$ signifies a transformation under which the radius vectors $\mathbf{r}_a$ of all the particles ($a$ being the number of the particle) receive the same increment $\delta r$: $\mathbf{r}_a \rightarrow \mathbf{r}_a + \delta r$. An
+% Source PDF 59
+\origpage{42}%
+arbitrary function $\psi(\mathbf{r}_1, \mathbf{r}_2, \dots)$ of the coordinates of the particles, under such a transformation, becomes the function
+\[\begin{aligned}\psi(\mathbf{r}_1 + \delta\mathbf{r}, \mathbf{r}_2 + \delta\mathbf{r}, \dots) &= \psi(\mathbf{r}_1, \mathbf{r}_2, \dots) + \delta\mathbf{r} \cdot \sum_a \nabla_a \psi \\ &= (1 + \delta\mathbf{r} \cdot \sum_a \nabla_a) \psi(\mathbf{r}_1, \mathbf{r}_2, \dots)\end{aligned}\]
+($\nabla_a$ denotes the operator of differentiation with respect to $\mathbf{r}_a$). The expression
+\[1 + \delta\mathbf{r} \cdot \sum_a \nabla_a\]
+is the operator of an infinitely small displacement, which converts the function $\psi(\mathbf{r}_1, \mathbf{r}_2, \dots)$ into the function
+\[\psi(\mathbf{r}_1 + \delta\mathbf{r}, \mathbf{r}_2 + \delta\mathbf{r}, \dots).\]
+The statement that some transformation does not change the Hamiltonian means that, if we make this transformation on the function $\hat{H}\psi$, the result is the same as if we make it only on the function $\psi$ and then apply the operator $\hat{H}$. Mathematically, this can be written as follows. Let $\hat{O}$ be the operator which effects the transformation in question. Then we have $\hat{O}(\hat{H}\psi) = \hat{H}(\hat{O}\psi)$, whence
+\[\hat{O}\hat{H} - \hat{H}\hat{O} = 0,\]
+i.e.~the Hamiltonian must commute with the operator $\hat{O}$.
+
+In the case considered, the operator $\hat{O}$ is the operator of an infinitely small displacement. Since the unit operator (the operator of multiplying by unity) commutes, of course, with any operator, and the constant factor $\delta\mathbf{r}$ can be taken in front of $\hat{H}$, the condition $\hat{O}\hat{H} - \hat{H}\hat{O} = 0$ reduces here to
+\[\Bigl(\sum_a \nabla_a\Bigr)\hat{H} - \hat{H}\Bigl(\sum_a \nabla_a\Bigr) = 0.\tag{15.1}\]
+As we know, the commutability of an operator (not containing the time explicitly) with $\hat{H}$ means that the physical quantity corresponding to that operator is conserved. The quantity whose conservation for a closed system follows from the homogeneity of space is the \emph{momentum} of the system (cf.~\emph{Mechanics}, \S{}7). Thus the relation (15.1) expresses the law of conservation of momentum in quantum mechanics; the operator $\sum \nabla_a$ must correspond, apart from a constant factor, to the total momentum of the system, and each term $\nabla_a$ of the sum to the momentum of an individual particle.
+
+The coefficient of proportionality between the operator $\hat{\mathbf{p}}$ of the momentum of a particle and the operator $\nabla$ can be determined by means of the passage to the limit of classical mechanics, and is $-\ii \hbar$:
+\[\hat{\mathbf{p}} = -\ii \hbar\nabla,\tag{15.2}\]
+or, in components,
+\[\hat p_x = -\ii \hbar\partial/\partial x, \quad \hat p_y = -\ii \hbar\partial/\partial y, \quad \hat p_z = -\ii \hbar\partial/\partial z.\]
+Using the limiting expression (6.1) for the wave function, we have
+\[\hat{\mathbf{p}}\Psi = -\ii \hbar(\ii/\hbar)\Psi\nabla S = \Psi\nabla S,\]
+% Source PDF 60
+\origpage{43}%
+i.e.~in the classical approximation the effect of the operator $\hat{\mathbf{p}}$ reduces to multiplication by $\nabla S$. The gradient $\nabla S$ of the action is the classical momentum $\mathbf{p}$ of the particle (see \emph{Mechanics}, \S{}43).
+
+It is easy to see that the operator (15.2) is Hermitian, as it should be. For, with arbitrary functions $\psi(x)$ and $\phi(x)$ which vanish at infinity, we have
+\[\int \phi \hat p_x \psi \, \dd x = -\ii \hbar \int \phi \frac{\partial \psi}{\partial x} \, \dd x = \ii \hbar \int \psi \frac{\partial \phi}{\partial x} \, \dd x = \int \psi \hat p_x^* \phi \, \dd x,\]
+and this is the condition that the operator should be Hermitian.
+
+Since the result of differentiating functions with respect to two different variables is independent of the order of differentiation, it is clear that the operators of the three components of momentum commute with one another:
+\[\hat p_x\hat p_y-\hat p_y\hat p_x=0,\quad \hat p_x\hat p_z-\hat p_z\hat p_x=0,\quad \hat p_y\hat p_z-\hat p_z\hat p_y=0.\tag{15.3}\]
+This means that all three components of the momentum of a particle can simultaneously have definite values.
+
+Let us find the eigenfunctions and eigenvalues of the momentum operators. They are determined by the vector equation
+\[-\ii \hbar \nabla \psi = \mathbf{p} \psi.\tag{15.4}\]
+The solutions are of the form
+\[\psi = C \e^{(\ii/\hbar) \mathbf{p} \cdot \mathbf{r}},\tag{15.5}\]
+where $C$ is a constant. If all three components of the momentum are given simultaneously, we see that this completely determines the wave function of the particle. In other words, the quantities $\hat p_x,\hat p_y,\hat p_z$ form one of the possible complete sets of physical quantities for a particle. Their eigenvalues form a continuous spectrum extending from $-\infty$ to $+\infty$.
+
+According to the rule (5.4) for normalizing the eigenfunctions of a continuous spectrum, the integral $\int \psi_{\mathbf{p}'}^*\psi_{\mathbf p}\, \dd V$ taken over all space ($\dd V = \dd x \, \dd y \, \dd z$) must be equal to the delta function $\delta(\mathbf{p}' - \mathbf{p})$.\fn{The three-dimensional function $\delta(\mathbf{a})$ of a vector $\mathbf{a}$ is defined as a product of delta functions of the components of the vector $\mathbf{a}$: $\delta(\mathbf{a}) = \delta(a_x)\delta(a_y)\delta(a_z)$.} However, for reasons that will become clear from subsequent applications, it is more natural to normalize the eigenfunctions of the particle momentum by the delta function of the momentum difference divided by $2\pi\hbar$:
+\[\int \psi_{\mathbf{p}'}^*\psi_{\mathbf{p}} \, \dd V = \delta \left( \frac{\mathbf{p}' - \mathbf{p}}{2\pi\hbar} \right),\]
+or, equivalently,
+\[\int \psi_{\mathbf{p}'}^*\psi_{\mathbf{p}} \, \dd V = (2\pi\hbar)^3 \delta(\mathbf{p}' - \mathbf{p})\tag{15.6}\]
+(since each of the three factors in the three-dimensional delta function is $\delta[(p'_x - p_x)/2\pi\hbar] = 2\pi\hbar \delta(p'_x - p_x)$, and so on).
+
+% Source PDF 61
+\origpage{44}%
+The integration is effected by means of the formula\fn{The conventional meaning of this formula is that the function on the left-hand side has the property (5.8) of the delta function. Substituting $\delta(x-a)$ in the form (15.7), we obtain from (5.8) the well-known Fourier integral formula
+\[f(a) = \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} f(x) \e^{\ii\xi(x-a)} \dd x \dd \xi/2\pi.\]}
+\[\frac{1}{2\pi} \int_{-\infty}^{\infty} \e^{\ii\alpha\xi} \dd \xi = \delta(\alpha).\tag{15.7}\]
+This shows that the constant in (15.5) is equal to unity if the normalization is according to (15.6):\fn{Note that with this normalization the probability density $|\psi|^2 = 1$, i.e.~the function is normalized to ``one particle per unit volume''. This agreement of normalizations is, of course, no accident; see the last footnote to \S{}48.}
+\[\psi_{\mathbf{p}} = \e^{(\ii/\hbar)\mathbf{p}\cdot\mathbf{r}}.\tag{15.8}\]
+The expansion of an arbitrary wave function $\psi(\mathbf{r})$ of a particle in terms of the eigenfunctions $\psi_{\mathbf{p}}$ of its momentum operator is simply the expansion as a Fourier integral:
+\[\psi(\mathbf{r}) = \int a(\mathbf{p}) \psi_{\mathbf{p}}(\mathbf{r}) \frac{\dd^3p}{(2\pi\hbar)^3} = \int a(\mathbf{p}) \e^{(\ii/\hbar)\mathbf{p}\cdot\mathbf{r}} \frac{\dd^3p}{(2\pi\hbar)^3}\tag{15.9}\]
+(where $\dd^3p = \dd p_x \dd p_y \dd p_z$). The expansion coefficients $a(\mathbf{p})$ are, according to formula (5.3),
+\[a(\mathbf{p}) = \int \psi(\mathbf{r}) \psi_{\mathbf{p}}^*(\mathbf{r}) \dd V = \int \psi(\mathbf{r}) \e^{-(\ii/\hbar)\mathbf{p}\cdot\mathbf{r}} \dd V.\tag{15.10}\]
+The function $a(\mathbf{p})$ can be regarded (see \S{}5) as the wave function of the particle in the ``momentum representation''; $|a(\mathbf{p})|^2 \dd^3p/(2\pi\hbar)^3$ is the probability that the momentum has a value in the interval $\dd^3p$.
+
+Just as the operator $\hat{\mathbf{p}}$ corresponds to the momentum, determining its eigenfunctions in the coordinate representation, we can introduce the operator $\hat{\mathbf{r}}$ of the coordinates of the particle in the momentum representation. It must be defined so that the mean value of the coordinates can be represented in the form
+\[\bar{\mathbf{r}} = \int a^*(\mathbf{p}) \hat{\mathbf{r}} a(\mathbf{p}) \frac{\dd^3p}{(2\pi\hbar)^3}.\tag{15.11}\]
+On the other hand, this mean value is determined from the wave function $\psi(\mathbf{r})$ by
+\[\bar{\mathbf{r}} = \int \psi^* \mathbf{r} \psi \dd V.\]
+
+% Source PDF 62
+\origpage{45}%
+Substituting $\psi(\mathbf{r})$ in the form (15.9) we have (integrating by parts)
+\[\begin{aligned} \mathbf{r}\psi(\mathbf{r}) &= (2\pi\hbar)^{-3} \int \mathbf{r} a(\mathbf{p}) \e^{(\ii/\hbar)\mathbf p\cdot\mathbf r} \dd^3p \\ &= (2\pi\hbar)^{-3} \int \ii \hbar \e^{(\ii/\hbar)\mathbf p\cdot\mathbf r} [\partial a(\mathbf{p})/\partial \mathbf{p}] \dd^3p. \end{aligned}\]
+Using this expression and (15.10), we find
+\[\begin{aligned} \bar{\mathbf{r}} &= (2\pi\hbar)^{-3} \iint \psi^*(\mathbf{r}) \ii \hbar [\partial a(\mathbf{p})/\partial \mathbf{p}] \e^{(\ii/\hbar)\mathbf p\cdot\mathbf r} \dd^3p \dd V \\ &= \int \ii \hbar a^*(\mathbf{p}) [\partial a(\mathbf{p})/\partial \mathbf{p}] \frac{\dd^3p}{(2\pi\hbar)^3}. \end{aligned}\]
+Comparing with (15.11), we see that the radius vector operator in the momentum representation is
+\[\hat{\mathbf{r}} = \ii \hbar \partial / \partial \mathbf{p}.\tag{15.12}\]
+The momentum operator in this representation reduces simply to multiplication by $\mathbf{p}$.
+
+Finally, we shall express in terms of $\hat{\mathbf{p}}$ the operator of a parallel displacement in space over any finite (not only infinitesimal) distance $\mathbf{a}$. By the definition of this operator ($\hat{T}_a$) we must have
+\[\hat{T}_a \psi(\mathbf{r}) = \psi(\mathbf{r} + \mathbf{a}).\]
+Expanding the function $\psi(\mathbf{r} + \mathbf{a})$ in a Taylor series, we have
+\[\psi(\mathbf{r} + \mathbf{a}) = \psi(\mathbf{r}) + \mathbf{a} \cdot \partial \psi(\mathbf{r}) / \partial \mathbf{r} + \dots,\]
+or, introducing the operator $\hat{\mathbf{p}} = -\ii \hbar \nabla$,
+\[\psi(\mathbf{r} + \mathbf{a}) = \left[ 1 + \frac{\ii}{\hbar} \mathbf{a} \cdot \hat{\mathbf{p}} + \frac{1}{2} \left( \frac{\ii}{\hbar} \mathbf{a} \cdot \hat{\mathbf{p}} \right)^2 + \dots \right] \psi(\mathbf{r}).\]
+The expression in brackets is the operator
+\[\hat{T}_a = \e^{(\ii/\hbar)\mathbf a\cdot\hat{\mathbf p}}.\tag{15.13}\]
+This is the required operator of the finite displacement.
+
+\section{Uncertainty relations}
+
+Let us derive the rules for commutation between momentum and coordinate operators. Since the result of successively differentiating with respect to one of the variables $x$, $y$, $z$ and multiplying by another of them does not depend on the order of these operations, we have
+\[\hat{p}_x y - y \hat{p}_x = 0, \quad \hat{p}_x z - z \hat{p}_x = 0,\tag{16.1}\]
+and similarly for $\hat{p}_y$, $\hat{p}_z$.
+
+% Source PDF 63
+\origpage{46}%
+To derive the commutation rule for $\hat{p}_x$ and $x$, we write
+\[\begin{aligned} (\hat{p}_x x - x \hat{p}_x) \psi &= -\ii \hbar \partial(x\psi)/\partial x + \ii \hbar x \partial\psi/\partial x \\ &= -\ii \hbar \psi. \end{aligned}\]
+We see that the result of the action of the operator $\hat{p}_x x - x \hat{p}_x$ reduces to multiplication by $-\ii \hbar$; the same is true, of course, of the commutation of $\hat{p}_y$ with $y$ and $\hat{p}_z$ with $z$. Thus we have\fn{These relations, discovered in matrix form by Heisenberg in 1925, formed the genesis of quantum mechanics.}
+\[\hat{p}_x x - x \hat{p}_x = -\ii \hbar, \quad \hat{p}_y y - y \hat{p}_y = -\ii \hbar, \quad \hat{p}_z z - z \hat{p}_z = -\ii \hbar.\tag{16.2}\]
+All the relations (16.1) and (16.2) can be written jointly in the form
+\[\hat{p}_i x_k - x_k \hat{p}_i = -\ii \hbar \delta_{ik} \quad (i, k = x, y, z).\tag{16.3}\]
+Before going on to examine the physical significance of these relations and their consequences, we shall set down two formulae which will be useful later. Let $f(\mathbf{r})$ be some function of the coordinates. Then
+\[\hat{\mathbf{p}}f(\mathbf{r}) - f(\mathbf{r})\hat{\mathbf{p}} = -\ii \hbar \nabla f.\tag{16.4}\]
+For
+\[(\hat{\mathbf{p}}f - f\hat{\mathbf{p}})\psi = -\ii \hbar[\nabla(f\psi) - f \nabla \psi] = -\ii \hbar\psi \nabla f.\]
+A similar relation holds for the commutator of $\mathbf{r}$ with a function of the momentum operator:
+\[f(\hat{\mathbf{p}})\mathbf{r} - \mathbf{r}f(\hat{\mathbf{p}}) = -\ii \hbar\partial f/\partial\mathbf{p}.\tag{16.5}\]
+It can be derived in the same way as (16.4) if we calculate in the momentum representation, using the expression (15.12) for the coordinate operators.
+
+The relations (16.1) and (16.2) show that the coordinate of a particle along one of the axes can have a definite value at the same time as the components of the momentum along the other two axes; the coordinate and momentum component along the same axis, however, cannot exist simultaneously. In particular, the particle cannot be at a definite point in space and at the same time have a definite momentum $\mathbf{p}$.
+
+Let us suppose that the particle is in some finite region of space, whose dimensions along the three axes are (of the order of magnitude of) $\Delta x$, $\Delta y$, $\Delta z$. Also, let the mean value of the momentum of the particle be $\mathbf{p}_0$. Mathematically, this means that the wave function has the form $\psi = u(\mathbf{r})\e^{(\ii/\hbar)\mathbf{p}_0 \cdot \mathbf{r}}$, where $u(\mathbf{r})$ is a function which differs considerably from zero only in the region of space concerned. We expand the function $\psi$ in terms of the eigenfunctions of the momentum operator (i.e.~as a Fourier integral). The coefficients $a(\mathbf{p})$ in this expansion are determined by the integrals (15.10) of functions of the form $u(\mathbf{r})\e^{(\ii/\hbar)(\mathbf{p}_0-\mathbf{p}) \cdot \mathbf{r}}$. If this integral is to differ considerably from zero, the periods of the oscillatory factor $\e^{(\ii/\hbar)(\mathbf{p}_0-\mathbf{p}) \cdot \mathbf{r}}$ must not be small in comparison with the dimensions $\Delta x$, $\Delta y$, $\Delta z$ of the region in which the function $u(\mathbf{r})$ is different from zero. This means that $a(\mathbf{p})$ will be con%
+% Source PDF 64
+\origpage{47}%
+siderably different from zero only for values of $\mathbf{p}$ such that $(1/\hbar)(p_{0x} - p_x)\Delta x \lesssim 1$, etc. Since $|a(\mathbf{p})|^2$ determines the probability of the various values of the momentum, the ranges of values of $p_x, p_y, p_z$ in which $a(\mathbf{p})$ differs from zero are just those in which the components of the momentum of the particle may be found, in the state considered. Denoting these ranges by $\Delta p_x, \Delta p_y, \Delta p_z$, we thus have
+\[\Delta p_x \Delta x \sim \hbar, \quad \Delta p_y \Delta y \sim \hbar, \quad \Delta p_z \Delta z \sim \hbar.\tag{16.6}\]
+These relations, known as the \emph{uncertainty relations}, were obtained by Heisenberg in 1927.
+
+We see that, the greater the accuracy with which the coordinate of the particle is known (i.e.~the less $\Delta x$), the greater the uncertainty $\Delta p_x$ in the component of the momentum along the same axis, and \emph{vice versa}. In particular, if the particle is at some completely definite point in space ($\Delta x = \Delta y = \Delta z = 0$), then $\Delta p_x = \Delta p_y = \Delta p_z = \infty$. This means that all values of the momentum are equally probable. Conversely, if the particle has a completely definite momentum $\mathbf{p}$, then all positions of it in space are equally probable (this is seen directly from the wave function (15.8), whose squared modulus is quite independent of the coordinates).
+
+If the uncertainties of the coordinates and momenta are specified by the standard deviations
+\[\delta x = \sqrt{\overline{(x-\bar x)^2}},\qquad\delta p_x = \sqrt{\overline{(p_x-\bar p_x)^2}},\]
+we can specify exactly the least possible value of their product (H. Weyl). Let us consider the one-dimensional case of a wave packet with wave function $\psi(x)$ depending on only one coordinate, and assume for simplicity that the mean values of $x$ and $p_x$ in this state are zero. We consider the obvious inequality
+\[\int_{-\infty}^{\infty} \left| \alpha x \psi + \frac{\dd \psi}{\dd x} \right|^2 \dd x > 0,\]
+where $\alpha$ is an arbitrary real constant. On calculating this integral, noticing that
+\[\begin{aligned} \int x^2 |\psi|^2 \dd x &= (\delta x)^2, \\ \int \left( x \frac{\dd \psi^*}{\dd x} \psi + x \psi^* \frac{\dd \psi}{\dd x} \right) \dd x &= \int x \frac{\dd |\psi|^2}{\dd x} \dd x = - \int |\psi|^2 \dd x = -1, \\ \int \frac{\dd \psi^*}{\dd x} \frac{\dd \psi}{\dd x} \dd x &= - \int \psi^* \frac{\dd^2\psi}{\dd x^2} \dd x = \frac{1}{\hbar^2} \int \psi^* \hat{p}_x^2 \psi \dd x = \frac{1}{\hbar^2} (\delta p_x)^2, \end{aligned}\]
+we obtain
+\[\alpha^2 (\delta x)^2 - \alpha + (1/\hbar^2)(\delta p_x)^2 \geq 0.\]
+
+% Source PDF 65
+\origpage{48}%
+If this quadratic (in $\alpha$) trinomial is positive for all $\alpha$, its discriminant must be negative, which gives the inequality
+\[\delta x \delta p_x \geq \frac{1}{2}\hbar.\tag{16.7}\]
+The least possible value of the product is $\frac{1}{2}\hbar$, and occurs for wave packets with wave functions of the form
+\[\psi = \frac{1}{(2\pi)^{1/4}\sqrt{\delta x}} \exp\left(\frac{\ii}{\hbar} p_0 x - \frac{x^2}{4(\delta x)^2}\right),\tag{16.8}\]
+where $p_0$ and $\delta x$ are constants. The probabilities of the various values of the coordinates in such a state are
+\[|\psi|^2 = \frac{1}{\sqrt{2\pi} \cdot \delta x} \exp\left(-\frac{x^2}{2(\delta x)^2}\right),\]
+and thus have a Gaussian distribution about the origin (the mean value $\bar{x} = 0$) with standard deviation $\delta x$. The wave function in the momentum representation is
+\[a(p_x) = \int_{-\infty}^{\infty} \psi(x) \e^{-(\ii/\hbar)p_x x} \dd x.\]
+Calculation of the integral gives
+\[a(p_x) = \text{constant} \times \exp\left[-\frac{(\delta x)^2(p_x - p_0)^2}{\hbar^2}\right].\]
+The distribution of probabilities of values of the momentum, $|a(p_x)|^2$, is also Gaussian about the mean value $\bar{p}_x = p_0$, with standard deviation $\delta p_x = \hbar/2\delta x$, so that the product $\delta p_x \delta x$ is indeed $\frac{1}{2}\hbar$.
+
+Finally, we shall derive another useful relation. Let $f$ and $g$ be two physical quantities whose operators obey the commutation rule
+\[\hat f\hat g-\hat g\hat f = -\ii \hbar\hat c,\tag{16.9}\]
+where $\hat c$ is the operator of some physical quantity $c$. On the right-hand side of the equation the factor $\hbar$ is introduced in accordance with the fact that in the classical limit (i.e.~as $\hbar \rightarrow 0$) all operators of physical quantities reduce to multiplication by these quantities and commute with one another. Thus, in the ``quasi-classical'' case, we can, to a first approximation, regard the right-hand side of equation (16.9) as being zero. In the next approximation, the operator $\hat c$ can be replaced by the operator of simple multiplication by the quantity $c$. We then have
+\[\hat f\hat g-\hat g\hat f = -\ii \hbar c.\]
+This equation is exactly analogous to the relation $\hat{p}_x x - x\hat{p}_x = -\ii \hbar$, the only
+% Source PDF 66
+\origpage{49}%
+difference being that, instead of the constant $\hbar$, we have\fn{The classical quantity $c$ is the Poisson bracket of the quantities $f$ and $g$; see the footnote in \S{}9.} the quantity $\hbar c$. We can therefore conclude, by analogy with the relation $\Delta x \Delta p_x \sim \hbar$, that in the quasi-classical case there is an uncertainty relation
+\[\Delta f \Delta g \sim \hbar c\tag{16.10}\]
+for the quantities $f$ and $g$.
+
+In particular, if one of these quantities is the energy ($f \equiv H$) and the operator ($\hat g$) of the other does not depend explicitly on the time, then by (9.2) $c = \dot{g}$, and the uncertainty relation in the quasi-classical case is
+\[\Delta E \Delta g \sim \hbar \dot{g}.\tag{16.11}\]

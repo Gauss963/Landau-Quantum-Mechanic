@@ -1,0 +1,57 @@
+<div data-bbox="133 65 170 84" data-label="Page-Header">§15</div>
+<div data-bbox="428 65 536 82" data-label="Page-Header">Momentum</div>
+<div data-bbox="833 64 863 80" data-label="Page-Header">43</div>
+<div data-bbox="132 89 863 144" data-label="Text">
+<p>i.e. in the classical approximation the effect of the operator <math>\hat{\mathbf{p}}</math> reduces to multiplication by <math>\nabla S</math>. The gradient <math>\nabla S</math> of the action is the classical momentum <math>\mathbf{p}</math> of the particle (see <i>Mechanics</i>, §43).</p>
+</div>
+<div data-bbox="132 144 860 180" data-label="Text">
+<p>It is easy to see that the operator (15.2) is Hermitian, as it should be. For, with arbitrary functions <math>\psi(x)</math> and <math>\phi(x)</math> which vanish at infinity, we have</p>
+</div>
+<div data-bbox="231 186 768 224" data-label="Equation-Block">
+<math display="block">\int \phi \hat{\mathbf{p}}_z \psi \, dx = -i\hbar \int \phi \frac{\partial \psi}{\partial x} \, dx = i\hbar \int \psi \frac{\partial \phi}{\partial x} \, dx = \int \psi \hat{\mathbf{p}}_z^* \phi \, dx,</math>
+</div>
+<div data-bbox="130 231 760 250" data-label="Text">
+<p>and this is the condition that the operator should be Hermitian.</p>
+</div>
+<div data-bbox="130 250 861 303" data-label="Text">
+<p>Since the result of differentiating functions with respect to two different variables is independent of the order of differentiation, it is clear that the operators of the three components of momentum commute with one another:</p>
+</div>
+<div data-bbox="253 310 861 331" data-label="Equation-Block">
+<math display="block">\hat{\mathbf{p}}_z \hat{\mathbf{p}}_v - \hat{\mathbf{p}}_v \hat{\mathbf{p}}_z = 0, \quad \hat{\mathbf{p}}_z \hat{\mathbf{p}}_s - \hat{\mathbf{p}}_s \hat{\mathbf{p}}_z = 0, \quad \hat{\mathbf{p}}_v \hat{\mathbf{p}}_s - \hat{\mathbf{p}}_s \hat{\mathbf{p}}_v = 0. \quad (15.3)</math>
+</div>
+<div data-bbox="130 337 860 374" data-label="Text">
+<p>This means that all three components of the momentum of a particle can simultaneously have definite values.</p>
+</div>
+<div data-bbox="132 374 860 409" data-label="Text">
+<p>Let us find the eigenfunctions and eigenvalues of the momentum operators. They are determined by the vector equation</p>
+</div>
+<div data-bbox="425 425 860 444" data-label="Equation-Block">
+<math display="block">-i\hbar \nabla \psi = \mathbf{p} \psi. \quad (15.4)</math>
+</div>
+<div data-bbox="132 461 420 478" data-label="Text">
+<p>The solutions are of the form</p>
+</div>
+<div data-bbox="432 484 863 503" data-label="Equation-Block">
+<math display="block">\psi = C e^{i/\hbar \mathbf{p} \cdot \mathbf{r}}, \quad (15.5)</math>
+</div>
+<div data-bbox="132 511 863 602" data-label="Text">
+<p>where <math>C</math> is a constant. If all three components of the momentum are given simultaneously, we see that this completely determines the wave function of the particle. In other words, the quantities <math>\hat{\mathbf{p}}_z, \hat{\mathbf{p}}_v, \hat{\mathbf{p}}_z</math> form one of the possible complete sets of physical quantities for a particle. Their eigenvalues form a continuous spectrum extending from <math>-\infty</math> to <math>+\infty</math>.</p>
+</div>
+<div data-bbox="132 600 864 709" data-label="Text">
+<p>According to the rule (5.4) for normalizing the eigenfunctions of a continuous spectrum, the integral <math>\int \psi^* \cdot \psi \, dV</math> taken over all space (<math>dV = dx \, dy \, dz</math>) must be equal to the delta function <math>\delta(\mathbf{p}' - \mathbf{p})</math>. However, for reasons that will become clear from subsequent applications, it is more natural to normalize the eigenfunctions of the particle momentum by the delta function of the momentum difference divided by <math>2\pi\hbar</math>:</p>
+</div>
+<div data-bbox="367 708 636 746" data-label="Equation-Block">
+<math display="block">\int \psi_{\mathbf{p}'} \cdot \psi_{\mathbf{p}} \, dV = \delta \left( \frac{\mathbf{p}' - \mathbf{p}}{2\pi\hbar} \right),</math>
+</div>
+<div data-bbox="134 747 294 765" data-label="Text">
+<p>or, equivalently,</p>
+</div>
+<div data-bbox="342 780 864 808" data-label="Equation-Block">
+<math display="block">\int \psi_{\mathbf{p}'} \cdot \psi_{\mathbf{p}} \, dV = (2\pi\hbar)^3 \delta(\mathbf{p}' - \mathbf{p}) \quad (15.6)</math>
+</div>
+<div data-bbox="134 822 866 862" data-label="Text">
+<p>(since each of the three factors in the three-dimensional delta function is <math>\delta[(p'_x - p_x)/2\pi\hbar] = 2\pi\hbar \delta(p'_x - p_x)</math>, and so on).</p>
+</div>
+<div data-bbox="134 873 870 905" data-label="Footnote">
+<p>† The three-dimensional function <math>\delta(\mathbf{a})</math> of a vector <math>\mathbf{a}</math> is defined as a product of delta functions of the components of the vector <math>\mathbf{a}</math>: <math>\delta(\mathbf{a}) = \delta(a_x)\delta(a_y)\delta(a_z)</math>.</p>
+</div>

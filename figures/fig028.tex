@@ -1,0 +1,16 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(0,4.9) node[above] {$U$};
+\draw[axisline] (0,0)--(-1.52,-1.52) node[below left] {$r_1$};
+\draw[axisline] (0,0)--(5.48,0) node[right] {$r_2$};
+\begin{scope}[shift={(2.32,2.44)},rotate=8]
+\foreach \a/\b/\col in {-1.04/1.55/FieldTeal,.92/1.37/BodyBlue}{
+ \path[fill=\col!8] (0,0)--({-.08*\a-\b},\a) arc(180:360:\b\space and .34)--cycle;
+ \foreach \n in {1,...,10}{
+  \begin{scope}[scale=.1*\n]
+   \draw[thin,\col] ({-.08*\a-\b},\a) arc(180:360:\b\space and .34);
+  \end{scope}}
+ \draw[\col,thick] ({-.08*\a-\b},\a)--(0,0)--({-.08*\a+\b},\a);}
+\draw[FieldTeal,dashed] (1.6332,-1.04) arc(0:180:1.55 and .34);
+\draw[BodyBlue,thick,fill=white] (-.0736,.92) ellipse(1.37 and .34);
+\end{scope}
+\end{tikzpicture}%

@@ -1,9 +1,9 @@
 note: Running TeX ...
-note: Rerunning TeX because "main.aux" changed ...
+note: Rerunning TeX because "main.toc" changed ...
 note: Running xdvipdfmx ...
-note: Writing `tmp/pdfs/verified/main.toc` (1.083984375 KiB)
-note: Writing `tmp/pdfs/verified/main.out` (2.8642578125 KiB)
-note: Writing `tmp/pdfs/verified/main.pdf` (202.6787109375 KiB)
-note: Writing `tmp/pdfs/verified/main.aux` (2.4228515625 KiB)
-note: Writing `tmp/pdfs/verified/main.log` (41.5390625 KiB)
 note: Writing `tmp/pdfs/verified/cover.aux` (822 B)
+note: Writing `tmp/pdfs/verified/main.out` (4.611328125 KiB)
+note: Writing `tmp/pdfs/verified/main.pdf` (311.79296875 KiB)
+note: Writing `tmp/pdfs/verified/main.toc` (1.9033203125 KiB)
+note: Writing `tmp/pdfs/verified/main.aux` (3.716796875 KiB)
+note: Writing `tmp/pdfs/verified/main.log` (41.6513671875 KiB)

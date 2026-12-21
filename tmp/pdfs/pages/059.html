@@ -1,0 +1,57 @@
+<div data-bbox="135 63 163 80" data-label="Page-Header">42</div>
+<div data-bbox="384 63 603 81" data-label="Page-Header">Energy and Momentum</div>
+<div data-bbox="822 63 862 80" data-label="Page-Header">§15</div>
+<div data-bbox="133 85 858 121" data-label="Text">
+<p>arbitrary function <math>\psi(\mathbf{r}_1, \mathbf{r}_2, \dots)</math> of the coordinates of the particles, under such a transformation, becomes the function</p>
+</div>
+<div data-bbox="273 127 711 173" data-label="Equation-Block">
+<math display="block">\begin{aligned}\psi(\mathbf{r}_1 + \delta\mathbf{r}, \mathbf{r}_2 + \delta\mathbf{r}, \dots) &amp;= \psi(\mathbf{r}_1, \mathbf{r}_2, \dots) + \delta\mathbf{r} \cdot \sum_a \nabla_a \psi \\ &amp;= (1 + \delta\mathbf{r} \cdot \sum_a \nabla_a) \psi(\mathbf{r}_1, \mathbf{r}_2, \dots)\end{aligned}</math>
+</div>
+<div data-bbox="132 182 860 201" data-label="Text">
+<p>(<math>\nabla_a</math> denotes the operator of differentiation with respect to <math>\mathbf{r}_a</math>). The expression</p>
+</div>
+<div data-bbox="437 205 558 228" data-label="Equation-Block">
+<math display="block">1 + \delta\mathbf{r} \cdot \sum_a \nabla_a</math>
+</div>
+<div data-bbox="132 231 858 268" data-label="Text">
+<p>is the operator of an infinitely small displacement, which converts the function <math>\psi(\mathbf{r}_1, \mathbf{r}_2, \dots)</math> into the function</p>
+</div>
+<div data-bbox="399 276 589 294" data-label="Equation-Block">
+<math display="block">\psi(\mathbf{r}_1 + \delta\mathbf{r}, \mathbf{r}_2 + \delta\mathbf{r}, \dots).</math>
+</div>
+<div data-bbox="133 298 862 387" data-label="Text">
+<p>The statement that some transformation does not change the Hamiltonian means that, if we make this transformation on the function <math>\hat{H}\psi</math>, the result is the same as if we make it only on the function <math>\psi</math> and then apply the operator <math>\hat{H}</math>. Mathematically, this can be written as follows. Let <math>\hat{O}</math> be the operator which effects the transformation in question. Then we have <math>\hat{O}(\hat{H}\psi) = \hat{H}(\hat{O}\psi)</math>, whence</p>
+</div>
+<div data-bbox="427 394 567 412" data-label="Equation-Block">
+<math display="block">\hat{O}\hat{H} - \hat{H}\hat{O} = 0,</math>
+</div>
+<div data-bbox="134 422 672 441" data-label="Text">
+<p>i.e. the Hamiltonian must commute with the operator <math>\hat{O}</math>.</p>
+</div>
+<div data-bbox="134 441 860 513" data-label="Text">
+<p>In the case considered, the operator <math>\hat{O}</math> is the operator of an infinitely small displacement. Since the unit operator (the operator of multiplying by unity) commutes, of course, with any operator, and the constant factor <math>\delta\mathbf{r}</math> can be taken in front of <math>\hat{H}</math>, the condition <math>\hat{O}\hat{H} - \hat{H}\hat{O} = 0</math> reduces here to</p>
+</div>
+<div data-bbox="376 523 863 548" data-label="Equation-Block">
+<math display="block">(\sum_a \nabla_a)\hat{H} - \hat{H}(\sum_a \nabla_a) = 0. \quad (15.1)</math>
+</div>
+<div data-bbox="133 560 863 702" data-label="Text">
+<p>As we know, the commutability of an operator (not containing the time explicitly) with <math>\hat{H}</math> means that the physical quantity corresponding to that operator is conserved. The quantity whose conservation for a closed system follows from the homogeneity of space is the <i>momentum</i> of the system (cf. <i>Mechanics</i>, §7). Thus the relation (15.1) expresses the law of conservation of momentum in quantum mechanics; the operator <math>\sum \nabla_a</math> must correspond, apart from a constant factor, to the total momentum of the system, and each term <math>\nabla_a</math> of the sum to the momentum of an individual particle.</p>
+</div>
+<div data-bbox="133 700 862 755" data-label="Text">
+<p>The coefficient of proportionality between the operator <math>\hat{\mathbf{p}}</math> of the momentum of a particle and the operator <math>\nabla</math> can be determined by means of the passage to the limit of classical mechanics, and is <math>-i\hbar</math>:</p>
+</div>
+<div data-bbox="434 767 857 787" data-label="Equation-Block">
+<math display="block">\hat{\mathbf{p}} = -i\hbar\nabla, \quad (15.2)</math>
+</div>
+<div data-bbox="133 795 317 812" data-label="Text">
+<p>or, in components,</p>
+</div>
+<div data-bbox="275 820 718 841" data-label="Equation-Block">
+<math display="block">\hat{\mathbf{p}}_x = -i\hbar\partial/\partial x, \quad \hat{\mathbf{p}}_y = -i\hbar\partial/\partial y, \quad \hat{\mathbf{p}}_z = -i\hbar\partial/\partial z.</math>
+</div>
+<div data-bbox="132 853 774 872" data-label="Text">
+<p>Using the limiting expression (6.1) for the wave function, we have</p>
+</div>
+<div data-bbox="332 884 634 903" data-label="Equation-Block">
+<math display="block">\hat{\mathbf{p}}\Psi = -i\hbar(i/\hbar)\Psi\nabla S = \Psi\nabla S,</math>
+</div>
