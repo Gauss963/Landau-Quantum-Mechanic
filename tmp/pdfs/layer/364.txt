@@ -1,0 +1,39 @@
+§90 Pre-dissociation 347
+however, that these vectors are not simply the vectors § and L. Hence they
+have non-zero matrix elements for transitions in which S and \ change by
+0, +1. The case where AS and AA are both zero (and A ¥ 0) must be
+omitted, since the symmetry of the term would then be unchanged in the
+transition. The transition between two = terms is possible if one of them is
+a =* term and the other a =~ term; an axial vector has non-zero matrix
+elements only for transitions between Z* and =~ (see §87).
+The term in the Hamiltonian which corresponds to the interaction between
+the rotation of the molecule and its orbital angular momentum is proportional
+to J.L. Its matrix elements are non-zero for transitions with AA = +1
+without change of spin (only the {-component of the vector, i.e. L;, has ele-
+ments with AA = 0, but L, is diagonal with respect to the electron states).
+As well as the terms we have considered, there is also a perturbation due
+to the fact that the operator of the kinetic energy of the nuclei (i.e. the operator
+of differentiation with respect to the coordinates of the nuclei) acts, not only
+on the wave function of the nuclei, but also on the electron function, which
+depends on r as a parameter. The corresponding terms in the Hamiltonian
+are of the same symmetry as the unperturbed Hamiltonian. Hence they can
+lead only to transitions between electron terms of like symmetry, the prob-
+ability of which is negligible in view of the non-intersection of these terms.
+Let us go on to the actual calculation of the transition probability. For
+definiteness, we shall consider a collision of the second kind. According to
+the general formula (43.1), the required probability is given by the expression
+2m 2
+=F J xouca” Moves 8» (90.3)
+where Xnuc = Wnuc (Prue being the wave function of the radial motion of the
+nuclei) and V(r) is the perturbing energy; we have taken, as the quantity vy in
+(43.1), the energy E and integrated with respect to it. The final wave func-
+tion Ypyc2 Must be normalized by the delta function of energy. The quasi-
+classical function (47.5), thus normalized, is
+Xouea = Af Tig, con! [rs dr—jn:. (90.4)
+The normalizing factor is determined by the rule given at the end of §21.
+The wave function of the initial state can be written in the form
+2 if )
+Yuet = mf Jr dr—tn!, (905)
+It is normalized so that the current density is unity in each of the two travelling
+waves into which the stationary wave (90.5) can be resolved; v, and v, are
+the velocities of the relative radial motion of the nuclei. On substituting

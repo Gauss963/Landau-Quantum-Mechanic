@@ -1,0 +1,92 @@
+§81 
+Valency 
+309 
+turn L and parity P, we can obtain, on moving the constituent atoms apart, 
+molecular terms with spin S and angular momentum about the axis Λ = 
+0 , 1 , . . . , L, with one term for each of these values of Λ. 
+T h e parity of the 
+molecular term is the same as the parity Ρ of the atomic term (g for Ρ = 
++ 1 
+and u for Ρ — — 1). T h e molecular term with Λ = 0 is a Z
+f term if 
+( - 1 )
+LP = + l , a n d a Z - t e r m i f ( - l ) * < P = - 1 . 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the possible terms for the molecules Η», Ν», O a, CI, which can 
+be obtained by combining atoms in the normal state. 
+SOLUTION. 
+According to the rules given above, we find the following possible terms: 
+H, molecule (atoms in the 
+lS state): 
+ιΣ+„ 
+« Σ \ ; 
+Ν , molecule (atoms in the * S state): 
+*Σ+ 
+3
+Σ+ 
+*Σ+ 
+7
+Σ+ · 
+Cl t molecule (atoms in the *P state): 
+2*Σ%, >Σ-Μ, 
+>Π„ 
+Ή . , 
+»Δ„ 
+2»Σ\, 
+*Σ-„ 
+»Π„ 
+3
+Π„, 
+»Δ„; 
+Ο, molecule (atoms in the *P state): 
+2»Σ*„ 
+ι
+Σ-„, 
+m„ 
+»Π„, 
+Χ
+Δ#, 
+2»Σ\, 
+*Σ-„ 
+>ΠΜ, 
+»Π„ 
+»Δβ, 
+2»Σ\, 
+·Σ-„, 
+»Π„ 
+»ΠΜ, 
+'Δ,. 
+The figures in front of the symbols indicate the number of terms of the type concerned, if 
+this number exceeds unity. 
+PROBLEM 2. 
+T h e same as Problem 1, but for the molecules HC1, CO. 
+SOLUTION. 
+When unlike atoms are combined, the parity of their states is important 
+also. From formula (31.6) we find that the normal states of the Η. Ο and C atoms are even, 
+while that of the CI atom is odd (see Table 3 for the electron configurations of these atoms). 
+From the rules given above, we have 
+HC1 molecule (atoms in the *Sg and 
+2PU 
+states): 
+CO molecule (both atoms in the 
+zPg 
+state): 
+2 Ι Α $Σ +, 
+Ι Α 4
+Σ - 
+2ι·3·»Π, 
+^ Δ . 
+§81. 
+V a l e n c y 
+T h e property of atoms of combining with one another to form molecules 
+is described by means of the concept of valency. 
+T o each atom we ascribe 
+a definite valency, and when atoms combine their valencies must be mutually 
+satisfied, i.e. to each valency bond of an atom there must correspond a 
+valency bond of another atom. 
+For example, in the methane molecule 
+C H 4 , the four valency bonds of the quadrivalent carbon atom are satisfied 
+by the four univalent hydrogen atoms. In going on to give a physical inter­
+pretation of valency, we shall begin with the simplest example, the com­
+bination of two hydrogen atoms to form the molecule H 2. 

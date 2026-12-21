@@ -1,0 +1,45 @@
+§60 Time reversal and Kramers’ theorem 223
+For a particle of arbitrary spin s, the density matrix is a spinor p4#---,4,
+of rank 4s, symmetrical in the first 2s and the last 2s indices and satisfying the
+conditions
+pie (59.7)
+ager (59.8)
+(p*
+To calculate the number of independent components of the density matrix,
+we note that, among the possible sets of values of the indices A, p, ... (or p, o, ...)
+there are only 2s+1 which are essentially different. Using also the fact that
+the components of the spinor p4#--y¢,,. are related by (59.7), we find that the
+number of different components is (2s+1)?-1 = 4s(s+1). Although these
+components are complex, the relation (59.8) shows that this does not increase
+the total number of independent quantities describing the state of partial
+polarization of the particle, which is therefore 4s(s+1).¢ For comparison, it
+may be remarked that the state of complete polarization of the particle is de-
+scribed by only 4s quantities (the 2s + 1 complex components of the wave function
+y4#---, related by one normalization condition and containing one common
+phase which is unimportant in the description of the state).
+Like any spinor of rank 4s, the spinor p4#---y,... is equivalent to a set of
+irreducible tensors of ranks 4s, 4s—2, ..., 0. In the present case there is only
+one tensor of each rank, since, on account of the symmetry properties of the
+spinor p4#---,¢,.., each contraction of it can be carried out in only one way:
+with respect to any one of the indices A, p, ..., and ere of p, a, .... In addition,
+the scalar (tensor of rank 0) does not appear, reducing to unity by virtue of the
+condition (59.7).
+§60. Time reversal and Kramers’ theorem
+The symmetry of motion with respect to a change in the sign of the time is
+expressed in quantum mechanics by the fact that, if y is the wave function of
+a stationary state of the system, the “‘time-reversed’”’ wave function (which we
+denote by ev) describes a possible state with the same energy. At the end of
+§18 it has been pointed out that rev is the same as the complex conjugate
+function Y*. In this simple form the statement applies to wave functions where
+the spin of particles is neglected. When spin is present, a refinement is necessary.
+Let us take the wave function of a particle of spin s in the form of the contra-
+variant spinor ¢'\:-- (of rank 2s). On taking the complex conjugate function
+ye---* we obtain a set of quantities which are transformed as components of a
+covariant spinor. Hence the gperation of time reversal corresponds to a change
+from the wave function y#--- to a new wave function whose covariant com-
+ponents are given by
+rev
+RL = pres, (60.1)
++ When these quantities are given, so are the mean values of the components of the vector $
+and all their powers and products 2, 3, .., 2s at a time, which do not reduce to lower powers
+(see §55, Problem 3).

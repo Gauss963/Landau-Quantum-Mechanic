@@ -1,0 +1,63 @@
+§26 
+Angular momentum 
+83 
+T h e coefficient of proportionality must be put equal to - f t ; then the 
+expression for the angular momentum operator of a particle is - f t r χ V = 
+r x p and corresponds exactly to the classical expression r x p . 
+Hencefor­
+ward we shall always use the angular momentum measured in units of A. T h e 
+angular momentum operator of a particle, so defined, will be denoted by 1, 
+and that of the whole system by L. T h u s the angular momentum operator 
+of a particle is 
+hi = r x p = - f t r x V , 
+(26.2) 
+or, in components, 
+hlx =yp,-*Pv, 
+hlv =zpx-xp2t 
+A/, 
+=xpy-y£x. 
+For a system which is in an external field, the angular momentum is in 
+general not conserved. 
+However, it may still be conserved if the field has a 
+certain symmetry. 
+Thus, if the system is in a centrally symmetric field, all 
+directions in space at the centre are equivalent, and hence the angular momen­
+tum about this centre will be conserved. 
+Similarly, in an axially symmetric 
+field, the component of angular momentum along the axis of symmetry is 
+conserved. 
+All these conservation laws holding in classical mechanics are 
+valid in quantum mechanics also. 
+In a system where angular momentum is not conserved, it does not have 
+definite values in the stationary states. In such cases the mean value of the 
+angular momentum in a given stationary state is sometimes of interest. 
+It is 
+easily seen that, in any non-degenerate stationary state, the mean value of the 
+angular momentum is zero. For, when the sign of the time is changed, the 
+energy does not alter, and, since only one stationary state corresponds to a 
+given energy level, it follows that when t is changed into — t the state of the 
+system must remain the same. 
+This means that the mean values of all 
+quantities, and in particular that of the angular momentum, must remain 
+unchanged. But when the sign of the time is changed, so is that of the angular 
+momentum, and we have L = — L, whence it follows that L = 0. T h e same 
+result can be obtained by starting from the mathematical definition of the 
+mean value L as being the integral of ^*L^r. T h e wave functions of non-
+degenerate states are real (see the end of §18). Hence the expression 
+L . - f t j 
+ψ*(Σταχνα)ψάς 
+is purely imaginary, and since L must, of course, be real, it is evident that 
+L = 0. 
+Let us derive the rules for commutation of the angular momentum operators 
+with those of coordinates and linear momenta. 
+By means of the relations 
+(16.2) we easily find 
+{/x,x} = 0, {lXfy} 
+= &, {/x,s} = - r y , ] 
+{h,y} - 0, {lv,z} 
+= ix, {/„,*} = -£*, - 
+(26.3) 
+{/„*} = 0 , 
+{/„*> - r y , 
+{/„>} = 
+J 

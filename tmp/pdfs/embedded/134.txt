@@ -1,0 +1,70 @@
+§36 
+Motion in a Coulomb 
+field 
+117 
+as for free motion, i.e. ψ ~ rl (see §33). Finally, if the field becomes infinite 
+more rapidly than 1/r
+2 (as — l / r
+# with s > 2), the wave function near the 
+origin is proportional to r**"
+1 (see §49, Problem). 
+In all these cases the 
+product τφ tends to zero at r = 0. 
+Next, let us investigate the properties of the solutions of Schrodinger's 
+equation in a field which diminishes at large distances according to the law 
+U « —)S/
+rtf
+ 
+a
+nd has any form at small distances. 
+We first suppose that 
+γ < \. 
+It is easy to see that in this case only a finite number of negative 
+energy levels can exist.f 
+For with energy Ε = 0 Schrodinger's equation 
+at large distances has the form (35.1), with the general solution (35.4). 
+T h e 
+function (35.4), however, has no zeros (for r Φ 0); hence all zeros of the 
+required radial wave function lie at finite distances from the origin, and their 
+number is always 
+finite. 
+In other words, the ordinal number of the level 
+Ε = 0 which terminates the discrete spectrum is finite. 
+If y > 
+on the other hand, the discrete spectrum contains an infinite 
+number of negative energy levels. 
+For the wave function of the state with 
+Ε = 0 has, at large distances, the form (35.9), with an infinite number of 
+zeros, so that its ordinal number is always infinite. 
+Finally, let the field be U = — /J/r
+a in all space. 
+Then, for y > J, the 
+particle falls, but if y < J there are no negative energy levels. For the 
+wave function of the state with Ε = 0 is of the form (35.7) in all space; it has 
+no zeros at finite distances, i.e. it corresponds to the lowest energy level (for 
+the given /). 
+§36. M o t i o n i n a C o u l o m b field ( s p h e r i c a l polar c o o r d i n a t e s ) 
+A very important case of motion in a centrally symmetric field is that of 
+motion in a Coulomb field 
+U = ±a/r 
+(where a is a positive constant). W e shall first consider a Coulomb attraction, 
+and shall therefore write U = — α/r. 
+It is evident from general considera­
+tions that the spectrum of negative eigenvalues of the energy will be discrete 
+(with an infinite number of levels), while that of the positive eigenvalues will 
+be continuous. 
+Equation (32.8) for the radial functions has the form 
+d*R 2dR 
+1(1+1) 
+2m/ 
+a\ 
+If we are concerned with the relative motion of two attracting particles, m 
+must be taken as the reduced mass. 
+In calculations connected with the Coulomb field it is convenient to use, 
+instead of the ordinary units, special units for the measurement of all quanti­
+ties, which we shall call Coulomb units. 
+As the units of measurement of 
+mass, length and time, we take respectively 
+m, A*/mot, ft
+3/ma*. 
+t It is assumed that for small r the field is such that the particle does not fall. 

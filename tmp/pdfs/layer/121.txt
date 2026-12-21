@@ -1,0 +1,43 @@
+104 Motion in a Centrally Symmetric Field §32
+radial part R(r). Hence it follows that y(r) must vanish for r = 0:
+x(0) = 0. (32.11)
+This condition actually holds also (see §35) for a field which becomes infinite
+asr +0.
+Equation (32.10) is formally identical with Schrédinger’s equation for
+one-dimensional motion in a field of potential energy
+At 1+
+uly = Un EO
+. (32.12)
+2
+which is the sum of the energy U(r) and a term
+WAU(141)/2mr® = h8l/2mrt,
+which may be called the centrifugal energy. Thus the problem of motion in a
+centrally symmetric field reduces to that of one-dimensional motion in a
+region bounded on one side (the boundary condition for r = 0). The nor-
+malization condition for the function y is also “one-dimensional”, being
+determined by the integral
+frie dr = f iyitar.
+In one-dimensional motion in a region bounded on one side, the energy
+levels are not degenerate (§21). Hence we can say that, if the energy is given,
+the solution of equation (32.10), i.e. the radial part of the wave function, is
+completely determined. Bearing in mind also that the angular part of the
+wave function is completely determined by the values of / and m, we reach
+the conclusion that, for motion in a centrally symmetric field, the wave func-
+tion is completely determined by the values of E,/ and m. In other words,
+the energy, the squared angular momentum and the z-component of the
+angular momentum together form a complete set of physical quantities for
+such a motion.
+The reduction of the problem of motion in a centrally symmetric field to a
+one-dimensional problem enables us to apply the oscillation theorem (see
+§21). We arrange the eigenvalues of the energy (discrete spectrum) for a
+given / in order of increasing magnitude, and give them numbersm,, the lowest
+level being given the number n, = 0. Then n, determines the number of
+nodes of the radial part of the wave function for finite values of r (excluding
+the point r = 0). The number ny is called the radial quantum number. The
+number / for motion in a centrally symmetric field is sometimes called the
+azimuthal quantum number, and m the magnetic quantum number.
+There is an accepted notation for states with various values of the angular
+momentum / of the particle: they are denoted by Latin letters, as follows:
+1m01234567..
+(32.13)
+spdfghik..

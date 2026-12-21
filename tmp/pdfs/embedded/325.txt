@@ -1,0 +1,86 @@
+308 
+The Diatomic Molecule 
+§80 
+spherical polar coordinates, r 
+r, θ - > π - 0 , φ -+π-φ. 
+Then cos θ 
+- c o s 0, and the function P/(cos Θ) is multiplied by (-1)*. 
+Thus we conclude that, as a result of reflection in a vertical plane, the func­
+tion 0<^o is multiplied by ( - l )
+L, P i . 
+Similarly, φ
+{2)ο 
+is multiplied by 
+(-1)
+L.P2, so that the wave function 
+φ = φ
+{1)οΦ
+{2)ο 
+is multiplied 
+by 
+( — l ) Li 
++
+ 
+LtP\P2. 
+T h e term is Σ + or Σ * according as this factor is -hi or — 1. 
+Summarizing the results obtained, we find that, of the total number 
+2L2+I of Σ terms (with every possible multiplicity), L2+I terms are 
+Σ
++andL2areΣ-, i f ( - l ) W i P 2 
+= + 1, and vice versa if ( - l ) V
+L. P i P 2 
+= - 1 . 
+Let us now turn to a molecule consisting of similar atoms. T h e rules for 
+the addition of the spins and orbital angular momenta of the atoms to form 
+the total S and Λ for the molecule remain the same here as for a molecule 
+composed of different atoms. The difference is that the terms may be even 
+or odd. 
+Here we must distinguish two cases, according as the combined 
+atoms are in the same or different states. 
+If the atoms are in different states,f the total number of possible terms is 
+doubled in comparison with the number when the atoms are different. 
+For a 
+reflection with respect to the origin (this being the point bisecting the axis of 
+the molecule) results in an interchange of the states of the two atoms. 
+Sym­
+metrizing or antisymmetrizing the wave function of the molecule with respect 
+to an interchange of the states of the atoms, we obtain two terms (with the 
+same Λ and 5), of which one is even and the other odd. 
+T h u s we have al­
+together the same number of even and odd terms. 
+If, on the other hand, both atoms are in the same state, the total number of 
+states is the same as for a molecule with different ttoms. 
+An investigation 
+which we shall not give here on account of its length J leads to the following 
+results for the parity of these states. Let Ngy Nu be the numbers of even and 
+odd terms with given values of Λ and S. 
+Then 
+if Λ is odd, Ng = Nu\ 
+if Λ is even and S is even ( 5 = 0, 2, 4, . . . ) , Ng = Nu 
++1; 
+if Λ is even and 5 is odd ( 5 = 1, 3, 5,...), Nu = Ng+l. 
+Finally, we must distinguish, among the Σ terms, between Σ+and Σ". Here, 
+if S is even, A
+T
+f+ = Nu' + l = 
+L + l ; 
+if S is odd, Nu+ = Ng~ + l = L + l, 
+where Zq = L^ = L. 
+All the Σ
++ terms are of parity ( — 1)*', and all 
+Σ " 
+terms are of parity ( — l )
+s + 1. 
+Besides the problem that we have examined of the relation between the 
+molecular terms and those of the atoms obtained as r -* 0 0 , we may also 
+propose the question of the relation between the molecular terms and those 
+of the 'Composite atom" obtained as r 
+0, i.e. when both nuclei are brought 
+to a single point (for example, between the terms of the H 2 molecule and those 
+of the He atom). 
+T h e following rules can be deduced without difficulty. 
+From a term of the
+ 4 Composite" atom having spin 5 , orbital angular momen-
+t In particular, we may be discussing the combination of a neutral and an ionized atom. 
+X See E. Wigner and E. Witmer, Zeitschrift 
+fur Physik 51, 859, 1928. 

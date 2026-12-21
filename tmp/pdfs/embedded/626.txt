@@ -1,0 +1,73 @@
+§145 
+Brett and Wigner's formulae 
+609 
+Mab = 
+UiaUib, 
+(145.6) 
+first term appears only if a = b, and represents the amplitude of potential 
+elastic scattering in channel a; 
+the constants δ α are the .same as the phases 
+δ/<
+0) which appear in (134.12). T h e second term in (145.1) corresponds to 
+resonance processes. T h e form of the coefficient of the resonance factor in 
+this term is chosen so as to simplify the result of applying the unitarity 
+conditions (see below). 
+Since we are considering scattering for a given value of the absolute 
+magnitude of the orbital angular momentum, a quantity which does not 
+change sign under time reversal, the reciprocity theorem (symmetry with 
+respect to time reversal) is expressed simply by the symmetry of the ampli­
+tudes fab
+{l) 
+with respect to the suffixes a and ό. Hence it follows that the 
+coefficients Mab 
+must also be symmetrical (Mab 
+= Μ to)-
+T h e unitarity conditions for the amplitudes fab
+(l) 
+are 
+imfab^^^kcfacilfoc^; 
+(145.2) 
+cf. (144.8). Substituting the expressions (145.1), we find after a straight­
+forward calculation 
+Mab* 
+Mab 
+tT^MacMbc* 
+£ - £ ο - * ι Τ ~" £ - £ 04 - i x T
+ 
+= ( £ - £ ο ) 2 + έΓ2' 
+If this equation is satisfied identically for all energies E9 we must have first 
+of all Mab 
+= ^ α * Λ i-
+e- the quantities Mab 
+are real. We then find 
+Mab=ZMacMbc, 
+(145.3) 
+i.e. the matrix of coefficients Mab must be equal to its own square. 
+T h e real symmetrical matrix Mab can be brought to diagonal form by a 
+suitable orthogonal linear transformation U. Denoting the diagonal elements 
+(eigenvalues) of the matrix by M<
+e>, we can write this transformation in the 
+form 
+ZUaaUfibMab=MWoa0t 
+atb 
+where the transformation coefficients satisfy the orthogonality relations 
+I t / e ci / , c = S e,. 
+(145.4) 
+c 
+Conversely 
+Mat>= 
+ZUaaU*bMW. 
+(145.5) 
+a 
+T h e relations (145.3) give the conditions M<*> = (Λί<*>)
+2 f °
+r 
+t
+he eigen­
+values M
+(a\ 
+so that these must be zero or unity. If only one of the M
+ia) 
+is 
+different from zero (say 
+= 1), then (145.5) gives 

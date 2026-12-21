@@ -1,0 +1,50 @@
+570 
+Elastic Collisions 
+§136 
+The wave functions for an attractive Coulomb field are found by simul­
+taneously changing the signs of k and r: 
+ψ< + ) = *»r(l-ilk)**-*F(ilk91, 
+Λ Γ - Λ .r), 
+(136.8) 
+T h e functions φ^
+) and </f|,"
+) play an important part in problems relating to 
+the application of perturbation theory in the continuous spectrum. Let us 
+suppose that, as a result of some perturbation Ϋ, the particle makes a tran­
+sition between states of the continuous spectrum. T h e transition probability 
+is determined by the matrix element 
+j φ^Ϋφιάν. 
+(136.12) 
+T h e question arises of which solutions of the wave equation are to be taken 
+as the initial (φι) and final (φ/) wave functions, in order to obtain the ampli­
+tude for a transition of the particle from a state with momentum 
+to one with 
+momentum hk' at infinity.f We shall show that this requires that 
+Φί = Φί
++\ 
+Φ/ = Φί^ 
+(136.13) 
+(Α. Sommerfeld 1931). 
+t An example of such a process is an electron colliding with a heavy nucleus at rest and 
+emitting a photon, thereby changing its energy and its direction of motion; the perturbation Ϋ 
+is the interaction between the electron and the radiation field, and the Coulomb field of the 
+nucleus is the field U for which the functions φ^' and φ± ' are defined (see RQT, §§92 and 96). 
+Another example is a collision of an electron with an atom, accompanied by ionization of the latter; 
+sec §148, Problem 4. 
+= *n*r(l+ilky*-*F(-ilk9 
+1, - Λ Γ - Λ . Γ ) . 
+(136.9) 
+T h e action of the Coulomb field on the motion of the particle near the 
+origin may be characterized by the ratio of the squared modulus of φΙ
++) or 
+at the point r = 0 to the squared modulus of the wave function </rk = 
+^
+k ,r for free motion. Using the formula 
+Γ(1 + ί/*)Γ(1 - ilk) = (ι/Λ)Γ(ί/*)Γ(1 - ί/Α) 
+= π/k sinh(7r/A), 
+we easily find, for a repulsive field, 
+and for an attractive field, 
+\Φί+)(0)\2 _\Φί-\0)\2. 
+2" 
+m ,
+m 

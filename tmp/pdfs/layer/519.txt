@@ -1,0 +1,37 @@
+502 Nuclear Structure §122
+Let us first consider the diatomic molecule. The first averaging gives an
+interaction of each nucleus with the electrons that is expressed by an operator
+proportional to the scalar Qjxninx formed from the operator of the quad-
+tupole moment tensor of the nucleus and the unit vector n along the axis of
+the molecule—the only quantity which determines the orientation of the
+molecule with respect to the direction of the nuclear spin. Since Ou =0,
+this operator can be written in the form
+Divée(mime — 451x); (122.1)
+for a given value of the component i; of the nuclear spin along the axis of the
+molecule, this quantity is b[i,2— 42(7+ 1)].
+When the operator (122.1) is averaged with respect to the rotation of the
+molecule, it is expressed in terms of the operator K of the conserved rotational
+angular momentum. The averaging of the product nn, is effected by means
+of the formula derived in §29, Problem (with the vector K in place of 1),
+and the result is
+b
+- AK naR TH Ret Riki 35ueK(K+1)]. (122.2)
+The eigenvalues of this operator are found in the same way as for (121.6).
+For a polyatomic molecule we obtain in general, instead of (122.1), an
+operator of the form
+biadite, (122.3)
+where bj, is a tensor with zero trace which is a certain characteristic of the
+electron state of the molecule. After averaging with respect to the rotation of
+the molecule, this tensor is given in terms of the total rotational angular
+momentum J by a formula of the type
+bi = OS Set Se Si— Ft Sx]. (122.4)
+The coefficient 6 can in principle be expressed in terms of the components
+of the tensor bj relative to the principal axes of inertia of the molecule
+0; since these axes are fixed in the molecule, the components by, etc.
+are a property of the molecule and unaffected by the averaging. Let us con-
+sider the scalar bixJ;Jx. A calculation using (122.4) gives
+bade = bI(I+1)($(I+1)—1]; (122.5)
+the method is similar to that used in §29, Problem. Expanding the tensor
+product in components along the axes £,n,f, we obtain
+BadiTe = be T+ Onyd qe t beh, (122.6)
+where we have used the fact that the mean values of the products J,J; etc.

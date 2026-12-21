@@ -1,0 +1,59 @@
+This expression as a function of Ztti has a minimum at Ζ tit = Z— fV. T h e corresponding 
+value of the energy is 
+E--(Z-4tY-
+For the helium atom this gives — Ε « 2·85. 
+It may be noted that the wave function (1) with the above value of Ztti is in fact the best 
+not only of ail functions of the form (1) but of all functions which depend only on the sum 
+ri + r2. 
+260 
+The Atom 
+§ 6 9 
+S O L U T I O N . 
+In the ground state of the ion, both electrons are in s states. T h e unperturbed 
+value of the energy is twice the ground level of a hydrogen-like ion (because of the two 
+electrons): 
+£ « » » 2 f - i Z 2) = - £ 2 · 
+T h e correction in the first approximation is given by the mean value of the electron inter­
+action energy in a state with wave function 
+Z 3 
+*-*Ι(ΓΙ>ΜΊ)« 
+e-*"*r.) 
+(1) 
+π 
+ι the product of two hydrogen functions with / = 0). T h e integral 
+is most simply calculated as 
+00 
+^ ft 
+£™ - ljdV2.p2—jpidVu 
+dVi - 
+tirrfdn, 
+ο 
+2
+o 
+dV2 = 4Trr2
+2dr2, 
+the energy of the charge distribution p2 = I Φ2 I2 in the field of the spherically symmetric 
+distribution px = \ φχ\*\ the integrand with dVt is the energy of the charge p 2(r 2) in the field 
+of the sphere rl < r 2, and the factor 2 takes account of the contribution from configurations 
+in which rl > r 2. Thus we 
+find 
+= 5 Z / 8 , and finally 
+For the helium atom ( Z = 2) this gives —E= 
+1 1 / 4 = 2-75 ; the actual value of the ground-
+state energy of this atom is —E = 2-90 atomic units = 78-9 eV\ 
+PROBLEM 2. 
+The same as Problem 1, Lut using the variational principle, approximating 
+the wave function by a product of two hydrogen functions with some effective nuclear charge. 
+S O L U T I O N . 
+W e calculate the integral 
+[[φβφ*ν&νι9 
+# = - Κ Δ 1 + Δ 2 ) - — 
+with the function φ given by ( 1 ) , Problem 1, but with Zc{{ instead of Z. T h e integral of 0*/r lt 
+is calculated as in Problem 1 ; the integral of φΔχφ 
+can be reduced to that of φ*Ιτχ% since, by 
+Schrodinger's equation, 
+Zefl 
+( - * Δ ι 
+-
+T h e result is 
+J j φ/ttd Vtd V2 ~ Zeir2 - 2 Z Z e f l+ | Z . f l. 

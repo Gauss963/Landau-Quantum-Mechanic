@@ -1,0 +1,43 @@
+260 The Atom §69
+SOLUTION. In the ground state of the ion, both electrons are in s states. The unperturbed
+value of the energy is twice the ground level of a hydrogen-like ion (because of the two
+electrons):
+BO me 20-422) = —Z2,
+The correction in the first approximation is given by the mean value of the electron inter-
+action energy in a state with wave function
+$= dalraddalrs) = Ze tnns o
+(the product of two hydrogen functions with [ = 0). The integral
+De sface Vide
+is most simply calculated as
+© 1"
+Be 2 [arse [nar dV, = 4nrztdn,
+ny,
+é cg
+dV: = 4eratdre,
+the energy of the charge distribution pz = | yz I? in the field of the spherically symmetric
+distribution p, = |4|*; the integrand with dV’, is the energy of the charge p3(r,) in the field
+of the sphere 7, < rs, and the factor 2 takes account of the contribution from configurations
+in which r, > 73. Thus we find E™ = 52/8, and finally
+Em B04 EY = ~ 272442,
+For the helium atom (Z = 2) this gives ~E = 11/4 = 2-75; the actual value of the ground-
+state energy of this atom is —E = 2-90 atomic units = 78-9 eV.
+Propiem 2. The same as Problem 1, Lut using the variational principle, approximating
+the wave function by a product of two hydrogen functions with some effective nuclear charge
+Sovution. We calculate the integral
+ZZi1
+[fetverar, B= -orra0-2-2 4%
+none
+with the function ¢ given by (1), Problem 1, but with Zefrinstead of Z. The integral of ¥#/r1s
+is calculated as in Problem 1; the integral of ¥A,y can be reduced to that of ¥#/7,, since, by
+Schrédinger's equation,
+2
+(-4a1- mh = Zahn
+The result is
+[JvAbavravs = Zert-222 00+ bZe.
+This expression as a function of Zett has a minimum at Zett = Z— fr. The corresponding
+value of the energy is
+E=-(Z-4).
+For the helium atom this gives —E = 2:85.
+It may be noted that the wave function (1) with the above value of Zerr is in fact the best
+not only of all functions of the form (1) but of all functions which depend only on the sum.
+n+r.

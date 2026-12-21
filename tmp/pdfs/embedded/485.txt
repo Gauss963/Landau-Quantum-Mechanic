@@ -1,0 +1,75 @@
+468 
+Motion in a Magnetic Field 
+§113 
+By definition, 
+gnjMj 
+= <nJMj\Lz + 2Sz\nJMjy. 
+The quantitiesgsLjMj, 
+w h e r e g s υ is the Lande factor (113.7) corresponding 
+to LS coupling, are the diagonal matrix elements 
+gsuMj 
+= (SLJMj\Lz + 2Sz\SLJMjy, 
+calculated with a different complete set of wave functions. T h e functions in 
+each set are obtained from the other set by a linear unitary transformation. 
+But this transformation leaves unchanged the sum of the diagonal matrix 
+elements (§12). Hence we conclude that 
+Σ gnjMj = 5Σ 
+gsuMj, 
+or, since gnj 
+and g s u 
+do not depend on M, 
+ZgnJ 
+= ZgSLJ- 
+(113.16) 
+n 
+S,L 
+The summation is taken over all states with the given value of J which are 
+possible for the given electron configuration. This is the required relation. 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the splitting of a term with 5 = i by the Paschen-Back effect. 
+SOLUTION. 
+The magnetic field and the spin-orbit interaction have to be taken into 
+account simultaneously by perturbation theory, i.e. the perturbation operator ist 
+Γ = At' 
+S + MA(Z., + 2.S,)//. 
+As the initial wave functions for the zero-order approximation, we take functions correspond­
+ing to states with definite values of L,.S = i , ML>MS(L 
+given; ML = — £ , . . . ,L\Ms 
+β
+ 
+± έ). 
+In the perturbed states, only the sum MsMj 
+= ML + MS 
+is conserved 
+commutes with 
+Jt)t 
+so that we can ascribe definite values of Μ to the components of the split term. 
+The values Μ 
+= 
+± ( L + £) can occur in only one way each: with \MLAIS> 
+= |Li> and 
+I —L, — i ) . Hence the corrections to the energy of the states with these Μ are simply equal 
+to the diagonal matrix elements (MLMS\ 
+V\MLMS)> 
+with the indicated values of 
+\MLMS}> 
+The remaining values of Μ can occur in two ways each: | M —£, J> and | M + £ , — J>. Here 
+two different values of the energy correspond to each M\ they are determined from the secular 
+equation formed from the matrix elements for transitions between these two states. 
+The 
+matrix elements of L . S are calculated by directly multiplying the matrices 
+< M L | L | M ' L > 
+and <Ms|S|M's>, and are 
+<MLMs\L 
+. S\MLMsy 
+- 
+Λ/*.*/*. 
+<M+l 
+- § | L . S\M-l 
+4) « < Λ / - { , J j L . SI.V+A, - } > 
+t We do not include in Ϋ the term proportional to (L . §)* (the spin-spin interaction). 
+It 
+must be borne in mind, however, that, for a spin .S = £, the expression (L. §)* reduces by 
+virtue of the properties of the Pauli matrices (see §55) to L . δ, and is therefore included in 
+the formula as written here. 

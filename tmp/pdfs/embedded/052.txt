@@ -1,0 +1,48 @@
+§12 
+Transformation of matrices 
+which denotes the matrix elements fnm 
+byf 
+35 
+< » l / l « > . 
+(11.17) 
+This symbol is written so that it may be regarded as "consisting" of the 
+quantity / and the symbols |m> and <n| which respectively stand for the 
+initial and final states as such (independently of the representation of the 
+wave functions of the states). With the same symbols we can construct 
+notations for the expansion coefficients of wave functions: if there is a 
+complete set of wave functions corresponding to the states |/*i>, |n2>, ... , 
+the coefficients in the expansion in terms of these of the wave function of a 
+state |m> are denoted by 
+§12. T r a n s f o r m a t i o n of m a t r i c e s 
+T h e matrix elements of a given physical quantity can be defined with 
+respect to various sets of wave functions, for example the wave functions of 
+stationary states described by various sets of physical quantities, or the wave 
+functions of stationary states of the same system in various external 
+fields. 
+T h e problem therefore arises of the transformation of matrices from one 
+representation to another. 
+Let φη(ς) and $n'(q) (n = 1,2,...) be two complete sets of orthonormal 
+functions, related by some linear transformation: 
+which is simply an expansion of the function ψη' in terms of the complete set 
+of functions ψη. This transformation may be conventionally written in the 
+operator form 
+Φη = 
+(12.2) 
+T h e operator S must satisfy a certain condition in order that the functions 
+φη' 
+should be orthonormal if the functions φη are. Substituting (12.2) in 
+the condition 
+and using the definition of the transposed operator (3.14), we have 
+(11.18) 
+(12.1) 
+j ($φη)$·ψη· 
+dq - j ψη·§·δφη 
+dq = S M„. 
+If these equations hold for all m and n, we must have S**S = 1, or 
+(12.3) 
+t Both notations are used in the present book. T h e form (11.17) is especially convenient 
+when each suffix has to be written as several letters. 
+φη' - Σ S m„i/r m, 
+771 
+0<|m> = j ψηι*ψτη dq. 
+j Φτη'*Φη dq = 8 m n, 

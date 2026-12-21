@@ -1,0 +1,60 @@
+472 
+Motion in a Magnetic Field 
+§115 
+and from (1) we obtain the equations 
+φ1 m ίωΗ(Φ
+ι cos $ + φ*£-
+Μ sin 0), 
+φι « ίωΗ{Φ
+1^ 
+sin θ-φ
+2 cos θ), 
+where α>// « μΗ/Λ. T h e substitution 0 l = * - * < ωψ ι, ι/»2 = **»ω^2 converts these 
+equa­
+tions into linear equations with constant coefficients, whose solution gives 
+^2 - 2wHeM<2 
+sin 0 Γ 
+^-mi/2"J, 
+LQ + ω+ΐωχ 
+COS 0 
+Ω— ω — 2ω//COS 0 
+J 
+where 
+Ω « v/[(w + 2 W/ / c o s 0 ) 2 + 4w/f2sin20]. 
+§115. The current density in a m a g n e t i c 
+field 
+We shall now derive the quantum-mechanical expression for the current 
+density when a charged particle moves in a magnetic field. 
+We start from the formulaf 
+W - -(1/c) Jj.SAdF; 
+(115.1) 
+this determines the change in the Hamilton's function of charges distributed 
+in space when the vector potential is varied.J In quantum mechanics this 
+formula must be applied to the mean value of the Hamiltonian of the charged 
+particle: 
+# = | ψ · [ ( £ - * Α / * ) 2 / 2 , η - ( Μ/ * ) Η . §]Ψ dV. 
+(115.2) 
+Effecting the variation and bearing in mind that δΗ = curl δΑ, we find 
+δ # = (ψ*[-—(ρ.ΒΑ+&Α.ρ)+— 
+AJtkhrdV-Ms) 
+( curlhAW&VdV. 
+J 
+L 2mc 
+mc2 
+J 
+J 
+(115.3) 
+T h e term in p . δΑ is transformed by integration by parts: 
+jΨ*ρ 
+.ΒΑΨ dV = - 
+ihjT*V^A.T)dF 
+= ihJBA.y¥Vy¥*dV 
+t In this section, j denotes the electric current density, i.e. the particle flux density multi­
+plied by the particle charge e. 
+X Lagrange's function for a charge in a magnetic field contains a term ev . A/c, or, if the 
+charge is distributed in space, (1 jc) J j . A dV. 
+The change in the Lagrange's function when A is varied is therefore 
+SI « ( l / c ) 
+jj.hAdV. 
+An infinitely small change in Hamilton's function is, however, equal to the change in 
+Lagrange's function, taken with the opposite sign (see Mechanics, §40). 

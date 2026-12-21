@@ -1,0 +1,37 @@
+34 Energy and Momentum §ll
+By means of the matrix representation of operators we can prove the
+theorem mentioned in §4: if two operators commute with each other, they
+have their entire sets of eigenfunctions in common. Let f and be two
+such operators. From /g = gf and the matrix multiplication rule (11.12),
+it follows that
+ESmeBen = £ Smufen-
+{f we take the eigenfunctions of the operator / as the set of functions ¥, with
+respect to which the matrix elements are calculated, we shall have f,,, = 0
+for m # k, so that the above equation reduces to frnm&mn = &mninn» OF
+8mnlfn—Sn) = 0.
+If all the eigenvalues f, of the quantity f are different, then for all m # n we
+have f,,—f, #0, so that we must have g,,, = 0. Thus the matrix gm_ is
+also diagonal, i.e. the functions y,, are eigenfunctions of the physical quantity
+g also. If, among the values f,,, there are some which are equal (i.e. if there
+are eigenvalues to which several different eigenfunctions correspond), then
+the matrix elements g,,, corresponding to each such group of functions ¥,
+are, in general, different from zero. However, linear combinations of the
+functions ¥,, which correspond to a single eigenvalue of the quantity f are
+evidently also eigenfunctions of f; one can always choose these combinations
+in such a way that the corresponding non-diagonal matrix elements gmp are
+zero, and thus, in this case also, we obtain a set of functions which are
+simultaneously the eigenfunctions of the operators f and £.
+The following formula is 1 seful.in applications:
+(@H/AA)nn = GEn/2A, (11.16)
+where A is a parameter on which the Hamiltonian A (and therefore the
+energy eigenvalues En) depends. It is proved as follows. Differentiating
+the equation (H —E,)yn = 0 with respect to A and then multiplying on the
+left by pn*, we obtain
+(1 — E,)om = yge(GEn _ OF
+n(A Edt = va F om) be
+On integration with respect to g, the left-hand side gives zero, since
+wit ote do — (2Umt— preg.
+ic (A Ba) Et ag [ee En)*Ya® dg,
+the operator H being Hermitian. The right-hand side gives the required
+equation.
+A widely used notation (introduced by Dirac) in recent literature is that

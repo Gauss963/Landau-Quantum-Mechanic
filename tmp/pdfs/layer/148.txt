@@ -1,0 +1,38 @@
+§37 Motion in a Coulomb field 131]
+Thus each stationary state of the discrete spectrum is determined in para-
+bolic coordinates by three integers: the parabolic quantum numbers n and
+nz, and the magnetic quantum number m. For n, the principal quantum
+number, we have from (37.9) and (37.12)
+n= mtnyt|m| +1. (37.13)
+For the energy levels, of course, we obtain our previous result (36.9).
+For given n, the number |m| can take n different values from 0 to n—1.
+For fixed n and |m| the number n, takes n—|m| values, from 0 to n—|m|—1.
+Taking into account also that for given |m| we can choose the functions with
+m = +\|m\, we find that for a given n there are altogether
+2°E (n—m)+(n—0) = nt
+mal
+different states, in agreement with the result obtained in §36.
+The wave functions n,nym of the discrete spectrum must be normalized
+by the condition
+JWonjal dV = 2 i JlWnysyul"€-+n) dédédn = 1. (37.14)
+000
+The normalized functions are
+v2 é an me
+Yaa = Ftan(2\ tee) (37.15)
+where
+1 /(p+|m))!
+fonle) = e ee F(—p, Iml-+1, perymus, (37.16)
+The wave functions in parabolic coordinates, unlike those in spherical
+polar coordinates, are not symmetrical about the plane z = 0. For m > nz
+the probability of finding the particle in the direction z > 0 is greater than
+that for z < 0, and vice versa for m, < no.
+To the continuous spectrum (E > 0) there corresponds a continuous spec-
+trum of real values of the parameters ,, 8, in equations (37.8) (connected as
+before, of course, by the relation (37.9)). We shall not pause to write out here
+the corresponding wave functions, since it is not usually necessary to employ
+them. Equations (37.8), regarded as equations for the “eigenvalues” of the
+quantities fi, Bz, have also (for E > 0) a spectrum of complex values. The
+corresponding wave functions are written out in §135, where we shall use
+them to solve a problem of scattering in a Coulomb field.
+The existence of stationary states |%,72m) leads to an additional conser-
+vation law (36.29). In these states, the quantities /, = mand A,, as well as

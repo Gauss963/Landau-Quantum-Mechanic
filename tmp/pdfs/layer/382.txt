@@ -1,0 +1,36 @@
+993 Point groups 365
+symmetry are equivalent, and the reflections in them belong to a single class.
+Among rotations about the axis there are 2p operations apart from the identity,
+and these are conjugate in pairs, forming p classes each of two elements
+(Cypti* and Cy,417*, k = 1, 2,...,p); moreover, E forms an extra class.
+Thus there are p +2 classes altogether.
+Coy Cay 05 %
+Fic. 34
+If, on the other hand, 1 is even (n = 2p), only every alternate plane can
+be interchanged by successive rotations C,; two adjacent planes cannot be
+carried into each other. Thus there are two sets of p equivalent planes, and
+accordingly two classes of p elements (reflections) each. Of the rotations
+about the axis, C,,?” = E and C,,” = C, each form a class by themselves,
+while the remaining 2p—2 rotations are conjugate in pairs and give another
+p—1 classes, each of two elements. The group C,,, thus nas p+3 classes
+altogether.
+Vv. D,, groups
+If we add to an axis of symmetry of the nth order an axis of the second
+order perpendicular to it, this involves the appearance of a further n—1
+such axes, so that there are altogether » horizontal axes of the second order,
+intersecting at angles 7/n. The resulting group D, contains 2n elements:
+n rotations about an axis of the nth order, and x rotations through an angle
+about horizontal axes (we shall denote the latter by U;, reserving the notation
+C, for a rotation through an angle 7 about a vertical axis). Fig. 34 shows, as
+an example, the systems of axes for the groups D, and D,.
+In an exactly similar manner to case IV, we may verify that the axis of the
+nth order is bilateral, while the horizontal axes of the second order are all
+equivalent if n is odd, or form two non-equivalent sets if n is even. Con-
+sequently, the group D,, has the following p+3 classes: E, 2 classes each of
+p rotations U;, the rotation C,, and p—1 classes each of two rotations about
+the vertical axis, The group D,,,,, on the other hand, has p+2 classes:
+E, 2p+1 rotations U,, and p classes each of two rotations about the vertical
+axis.
+An important particular case is the group D,. Its system of axes is
+composed of three mutually perpendicular axes of the second order. This
+group is also denoted by V.

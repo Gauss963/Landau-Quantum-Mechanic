@@ -1,0 +1,45 @@
+242 Identity of Particles §64
+Let Yi(£), Wa(é), ... be some complete set of orthogonal and normalized
+wave functions of stationary states of a single particle.t These may be states
+of a particle in some arbitrarily chosen external field, but are usually taken to
+be simply plane waves, i.e. the wave functions of a free-particle having definite
+values of the momentum (and spin projection). In order to make the spectrum
+of states discrete, we shall consider the motion of particles in a large but finite
+region, for which the eigenvalues of the momentum components form a
+discrete series, the intervals between adjacent values being inversely pro-
+portional to the linear dimensions of the region and tending to zero as these
+increase.
+In a system of free particles, the particle momenta are separately con-
+served. The occupation numbers of the states are therefore also conserved,
+i.e. the numbers Nj, No, ... which show how many particles are in each of the
+states #1, 2, .... In a system of interacting particles, the momentum of each
+particle is not conserved, and so the occupation numbers are not conserved.
+For such a system we can consider only the probability distribution of the
+various values of the occupation numbers. Let us seek to construct a
+mathematical formalism in which the occupation numbers (and not the
+coordinates and spin projections of the particles) play the part of independent
+variables.
+In this formalism, it is convenient to use the Dirac notation (see the end of
+§11), taking N,,N2, ... as quantum numbers defining the state. The states
+corresponding to the wave functions (61.3) and (61.5) will be denoted by
+|N,,N2, ...>. The coordinate and spin variables of the particles are not
+shown explicitly.
+In accordance with this choice of the independent variables, the operators
+of the various physical quantities (including the Hamiltonian of the system)
+must be formulated in terms of their action on functions of the occupation
+numbers. Such a formulation can he obtained on the basis of the usual matrix
+representation of operators. The operator matrix elements must be con-
+sidered in relation to the wave functions of the stationary states of a system
+of non-interacting particles. Since these states can be described by speci-
+fying definite values of the occupation numbers, this will also show the nature
+of the action of the operators on these variables.
+Let us first consider systems of particles obeying Bose statistics. Let fq
+be the operator of some quantity pertaining to the ath particle, i.e. acting only
+on functions of the variables £g. We introduce the operator
+Fos Ef, (64.1)
+which is symmetrical with respect to all the particles (the summation being
+over all particles), and determine its matrix elements with respect to the wave
+functions (61.3). First of all, it is easy to see that the matrix elements will
++ As in §61, € denotes the set of the coordinates and the spin projection @ of the particle,
+and integration with respect to £ is taken to mean integration over the coordinates and sum-
+mation over ¢.

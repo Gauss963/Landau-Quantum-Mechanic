@@ -1,0 +1,43 @@
+438 Addition of Angular Momenta §106
+X [(ja+ m)!(ja— a)! (je + mt2)!(j2— me)!(ja + m3)!(ja—ms)!}/? x
+(= 1)ethicderms
+x - .
+2 2\(jr+j2—j3— 2)!(ja— m1 — 2)! jo + m2 —2)!(ja— jot mi + 2)!(js—ji—me+z)!
+(106.14)
+The summation is over all integers 2 but, since the factorial of a negative
+number is infinite, the sum contains only a finite number of terms. The
+coefficient of the sum is obviously symmetrical in the suffixes 1, 2, 3; the
+symmetry of the sum itself appears if the values of the summation variable
+z are interchanged.
+Besides the symmetry properties (106.5) and (106.6), which follow imme-
+diately from the definition of the 3j-symbols, the latter also have other
+symmetry properties, though the derivation of these is more complex and
+will not be given here. The properties in question can be conveniently
+formulated in terms of a three-by-three array of numbers derived from the
+parameters of the 3j-symbol as follows:
+jetf—h jets fitije-je
+ee )-[ am ja-m fam } (106.15)
+m, m2 m3
+jitm, — jetme, — jatms
+the sum of the numbers in each row and each column of this array is 1 +J2+js-
+Then (1) interchange of any two columns of the array multiplies the 3;-
+symbol by (—1)/:+4:+4> (the same property as that given by (106.5)); (2) the
+same is true for interchange of any two rows (for the two lower r>ws, the same
+property as that given by (106.6)); (3) the 3/-symbol is unchanged when the
+rows and columns of the array are interchanged.
+Some of the simpler formulae for particular cases will be given here. The
+value
+(. j ) = (=m (106.16)
+m —m 0, V(Qj+1)
+corresponds to formula (106.2). The formulae
+(” je fitie
+) = (= 1)s- emits x
+m, m2 —m\—me,
+(2jx)!(2ja)!(ja +52 + 1 + me)!(jr+j2— m1 — me)! 006 17)
+(Qa + ja 1)!Gja + max)!(ja—ma)!(jn-+ ma) !(jo— ma)! S
+(' ” *) = (=I )nfitietms x
+J1 —ji—m3 msg,
++See T. Regge, I nuovo cimento [10] 10, 544, 1958; 11, 116, 1959. The more profound
+mathematical features of the symmetry property (106.15) (and of the property (108.3) of the
+6j-symbols) are discussed in the review article by Ya. A. Smorodinskii and L. A. Shelepin,
+Soviet Physics Uspekhi 15, 1, 1972.

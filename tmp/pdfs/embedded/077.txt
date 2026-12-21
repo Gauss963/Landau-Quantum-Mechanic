@@ -1,0 +1,55 @@
+60 
+Schrodinger's Equation 
+§21 
+The integral of div a (φ\7αφ) 
+over all space is transformed into an integral 
+over an infinitely distant closed surface, and since the wave functions of the 
+states of a discrete spectrum tend to zero sufficiently rapidly at infinity, this 
+integral vanishes. 
+Thus 
+j φ&φ dj - J [Σ (*2/2ma)(Va<«
+2+ tyZ] dq. 
+(20.5) 
+§21. General properties of motion in o n e d i m e n s i o n 
+If the potential energy of a particle depends on only one coordinate (x), 
+then the wave function can be sought as the product of a function of y and ζ 
+and a function of χ only. T h e former of these is determined by Schrodinger's 
+equation for free motion, and the second by the one-dimensional Schrodin-
+ger's equation 
+dV 2m 
+^+-[£-tf(*)]0 = O. 
+(21.1) 
+Similar one-dimensional equations are evidently obtained for the problem of 
+motion in a field whose potential energy is U(x, y, z) = Ui(x) + Uz(y) + Uz{z), 
+i.e. can be written as a sum of functions each of which depends on only one 
+of the coordinates. In §§22-24 we shall discuss a number of actual examples 
+of such "one-dimensional" motion. 
+Here we shall obtain some general 
+properties of the motion. 
+We shall show first of all that, in a one-dimensional problem, none of the 
+energy levels of a discrete spectrum is degenerate. 
+T o prove this, suppose 
+the contrary to be true, ana let φχ and φ2 be two different eigenfunctions 
+corresponding to the same value of the energy. 
+Since both of these satisfy 
+the same equation (21.1), we have 
+ΦιΊΦι = 
+(2>*Ιϋ
+2)(υ-Ε)=φ2"Ιφν 
+or φι'φϊ — φιφϊ' = 0 (the prime denotes differentiation with respect to x). 
+Integrating this relation, we find 
+Φι'Φζ-ΦιΦι 
+= constant. 
+(21.2) 
+Since φχ = φ2 = 0 at infinity, the constant must be zero, and so 
+ΦιΦ*-ΦιΦ% 
+= 0, 
+or ΦιΙΦχ = Φ%ΙΦν 
+Integrating again, we obtain φχ = constant χ φ%) i.e. the 
+two functions are essentially identical. 
+The following theorem (called the oscillation theorem) may be stated for the 
+wave functions φη(χ) of a discrete spectrum. T h e function φη{χ) correspond­
+ing to the ( n + l ) t h eigenvalue En (the eigenvalues being arranged in order of 
+magnitude), vanishes π times (for finitef values of x). 
+t If the particle can be found only on a limited segment of the x-axis, we must consider 
+the zeros of ψη(χ) within that segment. 

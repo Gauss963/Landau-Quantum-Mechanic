@@ -1,0 +1,37 @@
+§65 Second quantization. The case of Fermi statistics 249
+On substituting these expressions in (64.13), we in fact obtain (65.2), (65.3).
+Multiplying 4;*, 4, in the opposite order, we have
+le Oxlanas */01, 1e> = Clay Oelaa|lis Ve>< 1a, Velae*|04, Led
+= (—1)20 fae aiH, k-wZa, i041,
+or
+14, Oglanas *|0:, Le) = —(—1) 2041 kn, (65.7)
+Comparing (65.7) with (65.5), we see that these quantities have opposite signs,
+ie.
+GG, +4,4;* =0 (i # R).
+For the diagonal matrix 4,4;*+, we find
+44+ =1-N. (65.8)
+Adding this to (65.6), we obtain
+Gat+4 74, = 1.
+Both the above equations can be written in the form
+did +aytd, = By. (65.9)
+On carrying out similar calculations, we find for the products 4,4, the re-
+lations
+Gide t+deds = 0, (65.10)
+and in particular 4,4; = 0.
+Thus we see that the operators d; and d, (or d,*) for i # k anticommute,
+whereas in the case of Bose statistics they commuted with one another. This
+difference is perfectly natural. In the case of Bose statistics, the operators
+4, and 4, were completely independent; each of the operators 4; acted only
+on a single variable N,, and the result of this action did not depend on the
+values of the other occupation numbers. In the case of Fermi statistics,
+however, the result of the action of the operator 4; depends not only on the
+number JN, itself, but also on the occupation numbers of all the preceding
+states, as we see from the definition (65.4). Hence the action of the various
+operators d,, d, cannot be considered independent.
+The properties of the operators d,, d;+ having been thus defined, all the
+remaining formulae (64.13)-(64.18) remain valid. The formulae (64.23)-
+(64.25), which express the operators of physical quantities in terms of the
+w-operators defined by (64.20), also hold good. The commutation rules
+(64.21), (64.22), however, are now replaced by
+b-(E) HE) + HEEE) = E-), (65.11)
+HEHE) + HOKE) = 0. (65.12)

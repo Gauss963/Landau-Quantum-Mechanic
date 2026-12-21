@@ -1,0 +1,72 @@
+114 
+Motion in a Centrally Symmetric Field 
+§35 
+P R O B L E M 
+Expand a plane wave in wave functions of states having definite values of the y-components 
+m 
+of the angular momentum and p, of the momentum. 
+Solution. 
+We take cylindrical polar coordinates y> ρ, φ with the axis in the ^-direction. 
+The wave functions of the states in question have the form Qm(p)e'
+m*e*>-
+tlh. If the angle φ is 
+measured from the ^-axis, the expansion can be written as 
+OO 
+,.*c = 
+=
+ 
+£ 
+Qm(p)e'
+m+ 
+m - - oo 
+(in this case py = 0), whence 
+Q m ( p) 
+= έ J
+ά
+Ί
+> 
+- «'V-(*P). 
+0 
+where Jm(x) 
+is a Bessel function. When hp > 1, we have the asymptotic expression 
+QJp)*imJ^sin\kp 
+-\n{m -\)}. 
+§35. Fall of a particle to the centre 
+T o reveal certain properties of quantum-mechanical motion it is useful to 
+examine a case which, it is true, has no direct physical meaning: the motion 
+of a particle in a field where the potential energy becomes infinite at some 
+point (the origin) according to the law U(r) « — jS/r
+1, β > 0; the form of the 
+T h e squared modulus of the coefficient of ^ * I 0~ (
+o r ^*io
++) *
+n t r i*
+s expansion 
+determines, according to the usual rules, the probability that a particle in a 
+current converging to (or diverging from) the centre has an angular momen­
+tum / (about the origin). 
+Since the wave function v~*eik* corresponds to a 
+current of particles of unit density, this "probability*' has the dimensions of 
+length squared; it can be conveniently interpreted as the magnitude of the 
+"cross-section" (in the #y-plane) on which the particle must fall if its angular 
+momentum is /. Denoting this quantity by ah 
+we have 
+σι = TT(2/+1)/*2. 
+(34.5) 
+For large values of /, the sum of the cross-sections over a range Δ/ of / 
+(such that 1 < Δ/ < /) is 
+Σ
+π 
+/Α' 
+σ, » —2/Δ/ = 2π.—Δ/. 
+Λ ; 
+* 
+Ρ* 
+On substituting the classical expression for the angular momentum, hi = 
+pp 
+(where ρ is what is called the impact parameter), 
+this expression becomes 
+ΙπρΔρ, 
+in agreement with the classical result. 
+This is no accident; we shall see 
+below that, for large values of /, the motion is quasi-classical (see §49). 

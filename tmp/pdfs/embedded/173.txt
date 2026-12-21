@@ -1,0 +1,65 @@
+156 
+Perturbation Theory 
+of transitions, by direct analogy with (43.1): 
+§43 
+It may happen that the matrix element F/< for the transition considered 
+vanishes. The effect is then zero in the first approximation, and (43.6) 
+becomes 
+dwfi = j 
+j* l ^ - ' 
+dv 
+2S(Ef-E() 
+dvf. 
+(43.7) 
+In applications of this formula, the point Ε* = Εχ is not usually a pole of the 
+integrand; the manner of integrating with respect to Ev is then unimportant, 
+and the integral can be taken along the real axis. 
+T h e states ν for which V/v and Κν 1· are not zero are usually called inter­
+mediate states for the transition i -*· / . 
+Intuitively, we may say that this 
+transition takes place as if in two steps i -> ν and ν ->/(but such a description 
+must not be taken literally, of course). It may happen that the transition 
+i 
+/ can take place not through one but only through several successive 
+intermediate states. Formula (43.7) can be at once generalized to such cases. 
+For example, if two intermediate states are needed, we have 
+η ι J 
+(bi-hv)(ti-bv) 
+Lastly, to clarify the mathematical significance of the integrals taken along 
+a path of the form (43.4), we shall prove the formula 
+r m * L 
+= Ρ \ m ^
++
+i
+n
+f
+{
+a
+)
+y 
+(
+43.9) 
+J x-a-iO 
+J 
+x-a 
+where the integration is along a segment of the real axis including the point 
+χ = a. If we pass round the pole χ = a along a semicircle of radius p, we find 
+that the whole integral is equal to the sum of the integrals along the real axis 
+from the lower limit to a - ρ and from a + ρ to the upper limit, together with 
+in times the residue of the integrand at the pole. In the limit ρ 
+0, the 
+integrals along the real axis make the integral along the complete segment, 
+taken as a principal value (denoted by P), and the result is (43.9), which may 
+also be symbolically written 
+ί — 
+= P—L 
++ m S ( * - f l ) ; 
+(43.10) 
+x-a-iO 
+x-a 
+dwfi = 2j Vfi + f E^fr
+E
+V*{0 
+d" Vi ~ Ef) dvf. 
+(43.6) 
+Ρ here denotes the taking of the principal value when integrating the function 

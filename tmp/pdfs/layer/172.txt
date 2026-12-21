@@ -1,0 +1,41 @@
+§43 Transitions in the continuous spectrum 155
+In the limit as A + 0, the factor e4# becomes unity. The term +10, denoting
+the limit of 7A as A tends to zero from positive values, determines the manner
+of integration with respect to the variable Ey (dE; occurs as a factor in dvy
+together with the differentials of other quantities which describe the states of
+the continuous spectrum). Without the term iA, the integrand in (43.3)
+would have a pole at Ey = Ej, near which the integral would diverge. The
+term 7A moves this pole into the upper half-plane of the complex variable Ey.
+After the limit A + 0 is taken, the pole returns to the real axis, but we know
+that the path of integration must pass beneath it:
+gj
+ont
+0
+(43.4)
+The time factor in (43.3) shows that this function belongs, as it should, to
+the same energy E; as the original unperturbed function. In other words, the
+function
+Vn
+— tt _ 0 g
+FoE,x0
+te = Wx + J
+satisfies Schrédinger’s equation
+(Aot+V ype = Ets.
+It is therefore natural that the expression obtained should correspond exactly
+to (38.8).t
+The calculations given above correspond to the first approximation of
+perturbation theory. It is not difficult to calculate the second approximation
+as well. To do this, »‘e must derive the formula for the next approximation
+to ¥;; this is easily effected by using the method of §38 (now that we know the
+method of dealing with the “divergent” integrals). A simple calculation
+gives the formula
+ViVi
+= (0)
+¥ {vs + [ve fix peta] *
+x 1 dry wim, (43.5)
+E,-E;+i0
+Comparing this expression with formula (43.3), we can write down the
+corresponding formula for the probability (or, more precisely, the number)
++ With this formula, the way in which the integral is to be taken can be found from the
+condition that the asymptotic expression for yx at large distances should contain only an
+outgoing (and not an ingoing) wave (see §136)

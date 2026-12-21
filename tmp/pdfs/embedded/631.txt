@@ -1,0 +1,54 @@
+614 
+Inelastic Collisions 
+§145 
+σ . - £ | 5 - 1 | » , 
+a r = ^ ( l - | S | 2 ) , 
+σ* = 
+2 ( 1 - r e 5), 
+(145.19) 
+the elastic and inelastic scattering cross-sections, and therefore the total 
+cross-section, are expressed in terms of the same quantity 5 (the index (0) 
+is omitted for brevity). In averaging over the energy interval, the total cross-
+section, which depends linearly on 5 , is given in terms of the mean value of 
+S by 
+a t = ( 7 r / * 2 ) . 2 ( l - r e £ ) ; 
+(145.20) 
+the factor 1/&2, which varies only slowly, is unaffected by the averaging. T h e 
+averaged "elastic" cross-section is defined as 
+a eo p t e( w/ * 2 ) | £ _ l | 2 , 
+(145.21) 
+which is not in general equal to the mean value de. 
+In other words, we define 
+the elastic scattering by first averaging the amplitude in the outgoing wave 
+Seikrjr. 
+With this definition the elastic scattering of a wave packet leaves it 
+unchanged in form; we can say that the cross-section (145.21) relates to the 
+"coherent" part of the scattering. This means that the part of the elastic 
+scattering which occurs through the formation of a compound nucleus is 
+excluded: when a long-lived compound nucleus is formed and then dis­
+integrates, the specific features of the incident wave packet are, of course, 
+lost. 
+T h e "inelastic" scattering in the averaged model is now naturally 
+defined as the difference σ α
+ο ρ1 = dt - o e o p t, i.e. 
+a . o p t e( i r/ * « X l - | 5 | * ) . 
+(145.22) 
+This includes, therefore, not only the various inelastic processes but also that 
+part of the elastic scattering which occurs with the formation of an inter­
+mediate compound nucleus. 
+It is easy to see that this interpretation gives a correct account of the limit­
+ing cases, and therefore serves as a reasonable interpolation. 
+In the region of low energies, where the resonances are well resolved 
+(Γ <^ Z>), 5 is given near each level by the formula 
+S=e»^ (\ 
+*Il 
+\ 
+\ E-Eo+lirf 
+t The following method of averaging (for proceeding to what is called the optical model of 
+nuclear scattering) was proposed by V. F. Weisskopf, C. E. Porter and H. Feshbach (1954). 
+divide the scattering only into "elastic" and "inelastic" (in the sense defined 
+below).f 
+T o demonstrate the significance of the averaging processes, we again omit 
+the complexities associated with spin, and consider the partial cross-sections 
+for scattering with / = 0. 
+According to formulae (142.7), 

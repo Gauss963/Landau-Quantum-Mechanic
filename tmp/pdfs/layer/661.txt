@@ -1,0 +1,49 @@
+644 Inelastic Collisions g152
+and (3), so that they are all zero except the diagonal element 00; 1m these conditions, of
+course, only elastic scattering 1s possible. The elastic scattering cross-secuion in this case is
+dorm Sa 4 PREM NE PM
+Prosiem 3. Determine the cross-section for the scattering of neutrons by a bound
+proton, regarded as an isotropic three-dimensional oscillator of frequency w (E. Fermi 1936)
+SoLuTIoN. Considering the proton as oscillating about a point fixed in space, we must
+put in formula (151.3), from its derivation, Mm = M and Ma = $M (M being the mass of the
+proton). Then
+don = 2 PE ife-t0rYoo0(eMbeyms(F)A[8do,
+pr
+where oo = 4mifl? is the cross-section for scattering by a free proton, and Yninyny are the
+eigenfunctions of the three-dimensional oscillator corresponding to the energy levels En =
+hw(n+3/2); the summation is over all values of m1, nz and ny whose sum has a given value n.
+The functions ¢nynyns are products of the wave functions of three linear oscillators (see §33,
+Problem 4). The required integral therefore falls into the product of three integrals of the
+form .
+fe
+(x = V(Mu/h)), which are found by substituting Hn,(x) in the form (a.4) and integrating
+ny times by parts. The result is
+4 (Re-atstAe-as"72H, (ax)dx
+le
+don = —~ <
+egy tg
+mv 2ngin
+m!naing!
+The summation is effected by the binomial theorem, and the final result is
+Ey gt
+don = 22. =( cs
+wat N E\ 2a
+) ena" /2atdo,
+In particular, the elastic scattering cross-section (n = 0, E = E’) is
+oo hw
+dog = e-e"l24do, og = op ——{1 — e-tB Ih
+7 E
+as E/hw +0, o + 400.
+§152. Inelastic scattering at high energies
+The eikonal approximation used in §131 for the problem of mutual
+scattering of two particles can be generalized to cover also processes (including
+inelastic ones) in the collision of a fast particle with a system of particles, or
+“target” (R. J. Glauber 1958).
+In this generalization, the principal assumptions made are as before. The
+energy E of the incident particle is assumed so large that E > |U| and ka > 1,
+where U is the energy of interaction between this particle and the target
+particles, and a the range of this interaction. We consider scattering with a
+relatively small momentum transfer: the change fq in the momentum of the
+incident particle is small in comparison with its original value Ak (g < k).
+This condition, however, now implies not only that the angle of scattering is
+small but also that the energy transferred is relatively small.

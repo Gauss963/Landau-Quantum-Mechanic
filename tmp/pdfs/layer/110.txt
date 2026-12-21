@@ -1,0 +1,37 @@
+§29 Matrix elements of vectors 93
+proof of this assertion can be obtained from the commutativity of the
+operators f and L.:
+fL,.-Lif = 0. (29.2)
+Let us write down the matrix element of this equation corresponding to the
+transition n, L, M>n', L, M+1. Taking into account the fact that the
+matrix of the quantity L + has only elements with n, L, M>n, L, M+1, we
+obtain
+dn’, L, M+] f|n, L, M+1) <n, L, M+] |Leln, L, My =
+dn’, L, M+1|Laln’, L, My <n’, L, M| f|n, L, Mp,
+and since the matrix elements of the quantity L, are independent of the suffix
+n, we find
+<n’, L, M+] f|n, L, M+1) = (n', L, MI f|n, L, My, (29.3)
+whence it follows that all the quantities (n’, L, M| f |n, L, M) for different M
+(the other suffixes being the same) are equal.
+If we apply this result to the Hamiltonian itself, we obtain our previous
+result that the energy of the stationary states is independent of M, i.e. that
+the energy levels have (2L +1)-fold degeneracy.
+Next, let A be some vector physical quantity characterizing a closed
+system. When the system of coordinates is rotated (and, in particular, in
+an infinitely small rotation, i.e. when the angular momentum operator
+is applied), the components of a vector are transformed into linear functions
+of one another. Hence, as a result of the commutation of the operators Li
+with the operators Aj, we must again obtain components of the same vector,
+Aj. The exact form can be found by noticing that, in the particular case
+where A is the radius vector of the particle, the formulae (26.4) must be
+obtained. Thus we find the commutation rules
+{Li Ae} = ier Ar. (29.4)
+These relations enable us to obtain several results concerning the form
+of the matrices of the components of the vector A (M. Born, W. Heisenberg
+and P. Jordan 1926). First of all, it is possible to derive selection rules which
+determine the transitions for which the matrix elements can be different
+from zero. We shall not go through the fairly lengthy calculations here,
+however, since it will appear later (§107) that these rules are actually a direct
+consequence of the general transformation properties of vector quantities
+and can be derived from the latter with hardly any calculation at all. Here
+we shall merely give the rules, without proof.

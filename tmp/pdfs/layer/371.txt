@@ -1,0 +1,52 @@
+354 The Diatomic Molecule §90
+The integration with respect to p must be taken from zero up to the value for which the
+velocity v vanishes. As a result we have
+4V(2u)n*Virgt V(E-U)
+nF, —F
+Prosem 2. The same as Problem 1, but for transitions pertaining to the interaction be-
+tween the rotation of the molecule and its orbital angular momentum (L. D. Landau 1932).
+SoLution. The matrix element V is of the form V(r) = MDj/ur*, where D(r) is the matrix
+element of the electron orbital angular momentum. By the same method as in Problem 1 we
+obtain
+16\/2n?D? (E—U)?
+= VID (E-UP?
+VARA E
+Propem 3. Determine the transition probability for energies E close to the value Uy
+of the potential energy at the point of intersection.
+So.ution. For small values of E—Uy, formula (90.7) is inapp'ica’sle, since the velocity
+v of the nuclei cannot be regarded as constant near the point of intersection, and hence it
+cannot be taken outside the integral as it was in deriving (90.7).
+Near the point of intersection we replace the curves of Uy,, Us; by the straight lines
+Un
+s- Fung Us = Us~ Fag
+r=10
+‘The wave functions Xsec: 2nd Xew2 in this region are wave functions of one-dimensional
+motion in a homogeneour field (§24). The calculations are conveniently effected by means
+of wave functions in the momentum representation. The wave function normalized by the
+delta function of energy is of the form (see §24, Problem)
+1 oa
+% * TaehiFal) OP RE Uae P10) .
+while the wave furction normalized to uni current density in the incident and reflected waves
+is obtained by nn alying by (20h):
+4
+1 cet '
+- e-usyp—p
+Tei? Tee wea,
+On integrating, the perturbing energy (matrix element) V may again be taken outside the
+integral, replacing it by its value at the point of intersection;
+w= aly f a,a,° af.
+n
+As a result we obtain
+nV H2u)80
+en
+WPF Fy) (Fy,
+(E- wn) “Ga-m)
+where ®() is the Airy function (see §b of the Mathematical Appendices). For large E—Uy,
+this formula reduces to (90.7).
+nn)
+Prostem 4, Determine the probability of charge exchange in a distant slow (relative
+velocity v<1) collision between a hydrogen atom and a hydrogen ion (proton) (O. B. Firsov
+1951).
+SoLution. We shall regard the system H+H* as a molecular hydrogen ion (see §81,
+Problem). Charge exchange consists in the transfer of the electron from a state 4, localized
++ In this problem, atomic units are used.

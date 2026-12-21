@@ -1,0 +1,55 @@
+262 
+The Atom 
+§70 
+Equating the expressions (70.1) and (70.2), we obtain 
+η = [2(*-<ω]
+3 / 2/3π=, 
+(70.3) 
+a relation between the electron density and the potential at every point in the 
+atom. 
+For <j> =<f>0 the density η vanishes; η must clearly be put equal to zero also 
+in the whole of the region where φ < <£0, and where the relation (70.2) would 
+give a negative maximum kinetic energy. 
+T h u s the equation φ = φ0 deter­
+mines the boundary of the atom. 
+There is, however, no field outside a 
+centrally symmetric system of charges whose total charge is zero. Hence we 
+must have φ = 0 at the boundary of a neutral atom. It follows from this that, 
+for a neutral atom, the constant φ0 must be put equal to zero. On the other 
+hand, φ0 is not zero for an ion. 
+Below we shall consider a neutral atom, putting accordingly φ0 = 0. 
+According to Poisson's electrostatic equation, we have Αφ = 4πη; substitut­
+ing (70.3) in this, we obtain the fundamental equation of the Thomas-Fermi 
+method: 
+Αφ = (Ζ^ΙβπψΡ. 
+(70.4) 
+T h e field distribution in the normal state of the atom is determined by the 
+centrally symmetric solution of this equation that satisfies the following 
+boundary conditions: for r 
+0 the field must become the Coulomb field of 
+the nucleus, i.e. φτ -> Ζ, while for r -> oo we must have^r 
+0. 
+Introducing 
+here, in place of the variable r, a new variable χ according to the definitions 
+r = xbZ-V\ b = K£*)
+2/3 = 0-885, 
+(70.5) 
+and, in place of φ, a new unknown function χ by f 
+we obtain the equation 
+with the boundary conditions χ = 1 for χ =* 0 and χ = 0 for χ = oo. This 
+equation contains no parameters, and thus defines a universal function 
+χ(χ). 
+Table 2 gives values of this function obtained by numerical integration of 
+equation (70.7). T h e function χ(χ) decreases monotonically, and vanishes 
+only at infinity.^ In other words, the atom has no boundaries in the Thomas-
+Fermi model, and formally extends to infinity. 
+t In ordinary units, 
+φ{τ) = (Ζί/ΟχίΓΖ^ΐΛ^/Ο-βδδΛ1). 
+X The equation ( 7 0 . 7 ) has the exact solution χ(χ) = 144A*~8, which vanishes at infinity 
+but does not satisfy the boundary condition at χ = 0 . It could be used as an asymptotic 
+expression for the function χ(χ) for large x. However, this expression gives fairly exact values 
+only for very large x, whilst the Thomas-Fermi 
+equation becomes inapplicable at large 
+distances (see below). 
+(70.6) 
+(70.7) 

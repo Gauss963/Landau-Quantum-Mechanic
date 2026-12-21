@@ -1,0 +1,70 @@
+414 
+Polyatomic 
+Molecules 
+§103 
+t Not to be confused with the components (not simultaneously measurable) along two axes 
+fixed in space. 
+THE SYMMETRICAL TOP 
+There is also no difficulty in calculating the energy levels in the case where 
+only two of the moments of inertia of the top are the same: IA 
+= IΒ Φ /<?· 
+This holds for molecules having one axis of symmetry of order above the 
+second. The Hamiltonian (103.1) takes the form 
+# = 
+h
+2Ui2+Jr,2)IUA+h*Jfl2Ic 
+= A
+2J
+2/2^ + ^
+2 ( ^ ~ ^ ) y c
+2 . 
+(103.5) 
+Hence we see that, in a state with given values of J and k> the energy is 
+k
+2 
+/ 1 
+1 \ 
+Ε = — J U + V + M ~ -
+T 
+)k\ 
+(103.6) 
+MA 
+V C 
+IAJ 
+which determines the energy levels of a symmetrical top. 
+The degeneracy with respect to values of k which occurred for a spherical 
+top is here partly removed. The values of the energy are the same only for 
+values of k differing in sign alone, corresponding to opposite directions of 
+the angular momentum relative to the axis of the top. Thus the energy 
+levels of a symmetrical top are (for k Φ 0) doubly degenerate. 
+The stationary states of a symmetrical top are thus described by three 
+quantum numbers: the angular m o m e n t u m / and its components along the 
+axis of the top ( / ζ = k) and along the s-axis fixed in space (Jz 
+= M)\ 
+the 
+energy of the top is independent of the last of these. The simultaneous 
+measurability of the angular momentum and its components along an axis 
+fixed in space and along an axis rigidly attached to a physical systemf 
+follows since the operators j
+2 and j
+z commute not only with each other but 
+also with the operator / ζ = J . η, where η is a unit vector along the ζ-axis. 
+This is easily shown by direct calculation, but is also obvious a priori: 
+the 
+angular momentum operator is that of an infinitesimal rotation, and the 
+scalar product J . η of two vectors fixed to the top is invariant under any 
+rotation of the coordinate axes. 
+The determination of the wave functions of the stationary states of a 
+symmetrical top therefore amounts to finding the common eigenfunctions 
+of the operators J
+2, Jz and 
+This is in turn mathematically dependent on 
+the law of transformation of the angular momentum eigenfunctions under 
+finite rotations. With a change in the notation for the quantum numbers, we 
+can write this law (58.7) as 
+tJM 
+= Σ £>$(«> ft y)4*Jk. 
+(103.7) 
+We shall take \\)JM to be the wave function of a state of the top described in 
+terms of the fixed coordinates JC, y , z, and the $jk to be the wave functions of 
+states described in terms of the axes ξ, η, ζ attached to the top. In coordinates 

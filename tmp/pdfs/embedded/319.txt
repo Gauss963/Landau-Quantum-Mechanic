@@ -1,0 +1,60 @@
+302 
+The Diatomic Molecule 
+§79 
+P R O B L E M 
+Effect the separation of variables in Schrodinger's equation for the electron terms of the 
+ion H , ~ , using elliptic coordinates. 
+SOLUTION. Schrodinger's equation for an electron in the field of two protons at rest is 
+(using atomic units) 
+The elliptic coordinates ξ, η are defined by 
+ξ - (Ί + r2)IR. 
+η - ( Γ 2- Γ Ι ) / Λ ; 
+l < f < O O , - l < I | < l , 
+and the third coordinate φ is the angle of rotation about an axis passing through the two 
+nuclei at a distance R apart. (See Mechanics, 
+§48.) T h e Laplacian operator in these co­
+ordinates is 
+4 r a 
+* 
+d 
+an 
+1 
+a* 
+Δ 
+—(£*-1)— + — ( l - η 2) — 
++ 
+· 
+RHP-**)Ldf 
+« 
+%S 
+Λ ^ - ΐ χ ΐ - ι » » ) ^ 
+Putting 
+φ - 
+Xtf)YW», 
+we obtain for X and Y the equations 
+d r 
+dX-l 
+/ 
+Λ* \ 
+where A is the separation parameter. 
+Each electron term E(R) is described by three quantum numbers: Λ, and two "elliptical 
+quantum numbers" η., n, which determine the number of zeros of the functions X(() and 
+§79. The intersection of electron terms 
+The electron terms in a diatomic molecule, as functions of the distance r 
+between the nuclei, can be represented graphically by plotting the energy as 
+a function of r. It is of considerable interest to examine the intersection 
+of the curves representing the different terms. 
+Let Ux(r), Ut(r) be two different electron terms. If they intersect at some 
+point, then the functions Ux and Ut will have neighbouring values near this 
+point. T o decide whether such an intersection can occur, it is convenient to 
+put the problem as follows. Let us consider a point r 0 where the functions 
+£/i(r), UJjr) have very close but not equal values (which we denote by 2^, Ef), 
+and examine whether or not we can make Ux and Ut equal by displacing the 
+point a short distance Sr. The energies El and Et are eigenvalues of the 
+Hamiltonian # 0 of the system of electrons in the field of the nuclei, which 
+are at a distance r 0 from each other. If we add to the distance r 0 an increment 
+Sr, the Hamiltonian becomes # 0 + P , where Ϋ « hr . dtt^jdr is a small cor­
+rection; the values of the functions Uv Ut at the point r0+8r 
+can be regarded 
+as eigenvalues of the new Hamiltonian. 
+This point of view enables us to 

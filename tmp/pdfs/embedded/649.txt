@@ -1,0 +1,61 @@
+t The cross-section can also be calculated for arbitrary n. By numerical calculation, we can 
+obtain also the total cross-section for inelastic scattering by a hydrogen atom: 
+aT = ~ l o g ( z 2/ 0 160). 
+v2 
+This includes the following contributions from collisions in which states of the discrete 
+spectrum are excited, and from those in which the atom is ionized: 
+o r = ~ l o g ( f 2/ 0 1 6 0 ) . 
+σ,0 « 
+0-285 log(t/2/0012). 
+632 
+Inelastic Collisions 
+§148 
+The wave function of the normal state is 
+The matrix elements are non-zero only for transitions to states with m = 0. 
+The wave 
+functions of these states are the functions 
+«Κ,η,ο = 
+(\IV"n*)e'W+**F(-nlt\,(!n)F(-n2,l.v!n) 
+(n = Hi+η, + Ι). The required matrix elements are the integrals 
+00 OL 
+0 
+0 
+^ 
+The integration is effected by means of the formulae of §f in the Mathematical Appendices 
+The result is 
+Κ»ι»*0|^Ί000>|« = 2in V | ( w " \ >' + 
+- 
+W 2
+) 2 + (y W)2] 
+[ ( » + l ) 2 + ( ? n ) 2] n' 3 
+All states with the same Wi+n, = π —1 have the same energy. Summing over all possible 
+values of ηϊ—η% 
+for the given n, and substituting the result in (148.9), we obtain the required 
+cross-section: 
+PROBLEM 3. 
+Determine the total cross-section for the excitation of the first excited state 
+of the hydrogen atom. 
+SOLUTION. 
+We have to integrate 
+1 
+dq 
+daz =s 2*π 
+f2 ?(?2+9/4)* 
+over all q from q ^ — (£,— EJIv 
+« 3/8v to ^max — 2t;» only the terms of the highest degree 
+in ν being retained. The integration is elementary, and the result isf 
+oo - 
+log (4r) 
+= — 0-555 og 
+. 
+PROBLEM 4. 
+Determine the cross-section for the ionization of a hydrogen atom (in the 
+normal state), with the emission of a secondary electron in a given direction; the energy of the 
+secondary electron is small in comparison with that of the primary, and so exchange effects 
+are unimportant (H. S. W. Massey and C. B. O. Mohr 1933). 
+SOLUTION. 
+T h e wave function of the atom in the initial state is φ9 •« e~rly/n. 
+In the 
+final state, the atom is ionized, and the secondary electron emitted from it has a wave vector 
+which we denote by κ (and energy c = i * 2) . This state is described by a function 
+φ^ϊΚ 

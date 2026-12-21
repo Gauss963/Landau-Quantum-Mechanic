@@ -1,0 +1,61 @@
+§113 
+An atom in a magnetic 
+field 
+465 
+formula (31.4). Determining the constant from the second equation and 
+substituting in the first equation, we therefore have 
+Sz 
+= Mj]. 
+S/J2. 
+(113.5) 
+Collecting the above expressions and substituting in (113.4), we find the 
+following final expression for the amount of the splitting: 
+ΔΕ = fiBgMj/H, 
+(113.6) 
+where 
+„ _ 2 ι 7 ( 7 + l ) - I ( I + l) + S ( S + l ) 
+(H3.7) 
+2 / ( 7 + 1 ) 
+is called the Lande factor 
+or the gyromagnetic factor. 
+If there is no spin 
+(S = 0, and s o / = L\g 
+= l ; i f L = 0 (and s o / = S),g 
+= 2/f 
+Formulae (113.6) gives different values of the energy for all the 2 / + 1 
+values Mj 
+= 
+- / - h i , 
+/ . 
+T h u s the magnetic field completely 
+removes the degeneracy of the levels with respect to directions of the angular 
+momentum, unlike the electric field, which leaves the levels with Mj 
+= 
+± | M j | unsplit (§76).J 
+However, the linear splitting described by (113.6) 
+does not occur if g = 0; this can refer even to states for w h i c h 7 ^ 0 , such as 
+4£ l / 2 . 
+We have seen in §76 that there is a relation between the displacement of an 
+energy level of an atom in an electric field and its mean electric dipole 
+moment. A similar relation exists in the magnetic case. T h e potential energy 
+of a system of charges is given, in classical theory, by — μ . Η, where μ is the 
+magnetic moment of the system. In the quantum theory, it is replaced by the 
+corresponding, operator, so that the Hamiltonian of the system is 
+U = ΐ10-μ.Η 
+= 
+Now, applying (11.16), with the field Η as the parameter λ, we find that the 
+mean value of the magnetic moment is 
+βζ = - ΘΔΕ/δΗ, 
+(113.8) 
+where ΔΕ is the displacement of the energy level for the given state of the 
+atom. Substituting (113.6), we see that an atom in a state with a definite 
+t The splitting is described by the general formulae (113.6) and (113.7) is often called the 
+anomalous 
+Zeeman 
+effect. 
+This unfortunate name arose because, before the spin of the 
+electron was discovered, the effect described by (113.6) with g = 1 was regarded as normal. 
+X T h e arguments applied to the electric-field case in §76 are not valid for a magnetic field. 
+The reason is that Η is an axial vector and therefore changes sign on reflection in any plane 
+containing it. Hence the states obtained from each other by this operation belong to atoms in 
+different fields, not in the same field 

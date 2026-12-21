@@ -1,0 +1,57 @@
+496 
+Nuclear Structure 
+§120 
+§120. 
+Isotopic shift 
+T h e specific properties of the nucleus (finite mass, dimensions, spin) 
+which distinguish it from a fixed point centre of a Coulomb field have a 
+certain influence on the electron energy levels of the atom. 
+One such effect is called the isotopic shift of levels, that is, a change in the 
+energy of a level from one isotope of an element to another. In practice, 
+of course, what is of interest is not the change in energy of one level but the 
+change in the distance between two levels observed as a spectral line. For 
+this reason we must in practice consider not the energy of the entire electron 
+envelope of the atom but only the part due to the electron involved in the 
+transition in question. 
+In light atoms the isotopic shift is due mainly to the finite mass of the 
+nucleus. When the motion of the nucleus is taken into account a term 
+P R O B L E M S 
+PROBLEM 1. 
+Express the quadrupole moment Q of a rotating nucleus in terms of the 
+quadrupole moment Qlt relative to axes fixed to the nucleus (A. Bohr 1951). 
+SOLUTION. 
+T h e operator of the quadrupole moment tensor of a rotating nucleus is given 
+in terms of Qo by 
+Qik = iQo{ni>*k-bo*ik)\ 
+this is a symmetrical tensor with zero trace, formed from the components of the unit vector 
+η along the axis of the nucleus, and Qn = Qo. T h e averaging with respect to the rotational 
+state of the nucleus is effected similarly to the solution in §29, Problem (with the difference 
+that π<7< = Ω, not zero), and leads to an expression of the form (75.2) with 
+3Ω=-7(7+1) 
+Q=Qo 
+. 
+For the ground state of a nucleus with Ω = 7 w : obtain 
+( 2 7 - 1 ) 7 
+Q=Qo— 
+· 
+(274-3X74-1) 
+As 7 increases, the ratio QiQo tends to 1, but only slowly. 
+PROBLEM 2. 
+Determine the magnetic moment in the ground state of a nucleus with 
+SOLUTION. 
+In this case the magnetic moment operator can be written by means of the 
+operator σ introduced in the text, in the form 
+μ = 2/χ'*+*ΓΚ, K = J - d . 
+T h e subsequent calculation is similar to that in the text. If the value 7 = ^ corresponds to 
+the ground level of the nucleus (and Κ = 7 — t = 0), we have μ = μ ; if in the ground state 
+7 = 3/2 (and Κ = 7 + * = 2), then μ = ( 9 * r- 3 / 0 / 5 . 
+PROBLEM 3. 
+Determine the energies of the first few levels of the rotational structure of 
+the ground state of an even-even nucleus having ellipsoidal symmetry. 
+SOLUTION. 
+The ground state of an even-even nucleus corresponds to the most symmetrical 
+wave function of the "fixed" nucleus, i.e. the function whose symmetry corresponds to the 
+representation A of the group D%. There are therefore altogether $ 7 + 1 (for even 7) or 
+J(7—1) (for odd 7) different levels for a given value of 7. For 7 = 2 they are given by formula 
+(7) in §103, Problem 3, and for 7 - 3 by formula (8) in §103, Problem 4. 
+i 

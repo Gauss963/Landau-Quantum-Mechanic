@@ -1,0 +1,38 @@
+646 Inelastic Collisions §152
+term in (152.5) represents the scattered wave. This expression, however, is
+appropriate for determining the scattering amplitude only if the change in
+the energy of the incident particle is sufficiently small, i.e. if the change in the
+internal energy of the nucleus is sufficiently small; thus, by considering the
+motion of the particle in the constant field of “rigidly fixed” nucleons
+(corresponding to equation (152.3)), we neglect a possible change in the
+energy of this motion.
+To separate the scattering amplitude with a definite change of the internal
+state of the nucleus, we must put y in the form
+b= eM D+ Z fy(n’, n)ye'*7/r, (152.6)
+where the summation is over various states of the nucleus; fy;(n’, m) then
+gives the required scattering amplitude with a particular transition i> f of
+the nucleus, as a function of the scattering angle (the angle between n and
+n’). Comparison of (152.6) and (152.5) shows that
+fla’, n) = [ OFF; dr, (152.7)
+where dr = d3Rjd3Rz ... is the volume element in the configuration space
+of the nucleus. We must again emphasize that this formula is valid only when
+the energies of the states i and f have a relatively slight difference.
+The solution (152.4) itself of equation (152.3) is found by the method
+described in §131.t Similarly to (131.7) we have
+F(n’, n; Ri, Ro, ...) = Hf se. Rj, Re, ...)—I]e-*# d2p, (152.8)
+where
+S(p, Ri, Re,
+§(p, Ri, Re, .
+= exp[2i5(p, Ri, Ra, ...)),
+2 Sa(p— Raj),
+(152.9)
+8e(9-Ra,) = x i) Ua(r — Ra)dz.
+It will be recalled that p is the component of the radius vector r in the
+xy-plane (perpendicular to k), and Ra, is the corresponding component of
+the radius vector Ra; Aq = p'—p is the change in momentum of the
++ It has been noted in §131 that the initial expression (131.4) for the wave function is valid
+only at distances z < ka*. This was not important in the further derivation in §131, but for
+scattering by a system of particles (such as a nucleus) it leads to another limitation: the
+expgession (131.4) must be valid throughout the volume occupied by the scattering system,
+i.e. we must have Ry < ka?, where Ry is the radius of the nucleus and a the range of the
+potentials U.

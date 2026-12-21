@@ -1,0 +1,72 @@
+376 
+The Theory of Symmetry 
+§94 
+i.e. they are a basis of the ath irreducible representation. By giving various 
+values to k we obtain in this way fa different sets o f base functions φ^ 
+for 
+one irreducible representation, in accordance with the fact that 
+each 
+irreducible representation appears fa times in the regular representation. 
+Any function φ may be written as a sum o f functions transformed by the 
+irreducible representations o f the group. 
+This problem is solved by the 
+formulae 
+0 = Σ Σ ^
+< ( β )·
+ 
+φ ί { α
+) 
+= ~ Σ 
+G
+» {
+a
+)
+* Gt ' 
+( 9
+4· 1
+9) 
+α 
+ι 
+8 G 
+T o prove this, we substitute the second formula in the first and calculate 
+the sum over ι", obtaining 
+Since the dimensions fa 
+coincide with the characters χ
+{α)(Ε) 
+o f the unit 
+element of the group, we can use the orthogonality relation (94.12) to show 
+that the sum in (94.20) is non-zero (and equal to g) only if G is the unit 
+element of the group. Hence the right-hand side o f (94.20) is identically 
+equal to φ. 
+Let us consider two different systems of functions </Ί
+((Χ), ..., Φι
+ ( o t) and 
+Φι^\ ..., Φί^* 
+which form two irreducible representations of a group. 
+By forming the products φ^φ^
+ 
+w
+e obtain a system of faf$ 
+new functions, 
+which can serve as the basis for a new representation of dimension / a/ ^ . 
+This representation is called the direct product or Kronecker 
+product of the 
+other two; it is irreducible only if fa or ffi is unity. It is easy to see that the 
+characters of the direct product are equal to the products of the characters 
+of the two component representations. For, if 
+= Σ GK<«W°", 
+όφΡ 
+= Σ 
+Οη)}*φην», 
+then 
+l,m 
+hence we have for the characters, which we denote by ( χ ^ Χ χ ^ Χ ^ ) » 
+(χ«Χχ^0(Ο) = I G , W 
+- Σ C„w Σ Gkk(*t 
+i.e. 
+(x
+( a )Xx^)(G) = ^(G)XV>(G). 
+(94.21) 
+T h e two irreducible representations so multiplied may, in particular, be 
+the same; in this case we have two different sets of functions φΐ9 ..., φ/ 
+and φι, ..., φ/ giving the same representation, while the direct product of 

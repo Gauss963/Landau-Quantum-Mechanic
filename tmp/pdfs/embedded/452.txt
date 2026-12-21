@@ -1,0 +1,80 @@
+§106 
+3j-symbols 
+435 
+The wave function of the system under consideration is the sum 
+Φο = 7 
+(
+}i 
+12 
+; 3 V
+1 W '
+2 W
+, 3 , ; , m , . 
+(106.4) 
+τη ι, τη t, τη 3 
+taken over the values of each rm from -j\ to/j. The coefficients in this formula 
+are termed Wigner 3j-symbols. 
+By definition they are non-zero only if 
+mi + m2 + 
+m2 — 0. 
+When the suffixes 1, 2, 3 are permuted, the wave function (106.4) can 
+change only by an unimportant phase factor. The 3/-symbols can in fact be 
+defined as purely real quantities (see below), and then the indeterminacy of 
+φο can consist only in its sign as a whole being indefinite (as is true of the 
+function (106.2) also). This means that interchanging the columns of a 
+3/-symbol can either leave it unchanged or change its sign. 
+The most symmetrical way of defining the coefficients in the sum (106.4), 
+which is the definition generally used for the 3/-symbols, is as follows. In 
+spinor notation, φο is a scalar formed by contracting the product of the three 
+spinors φΐ1^*1-, 
+φΜ**1-, 
+0(3)*/*... with respect to all pairs of indices belonging 
+to two different spinors. In each pair belonging to particles 1 and 2 the spinor 
+index will be written superior with φΜ and inferior with φ&; in a pair belong­
+ing to particles 2 and 3, superior with </r<2> and inferior with 0<
+3>; and in a pair 
+belonging to particles 3 and 1, superior with </r<3) and inferior with φΜ. It 
+is easily seen that the total number of pairs of each kind is j\ + 72 — 73,72 + 73 — 71» 
+71+73—72 respectively. This rule determines uniquely the sign of φο. 
+It is evident that, with this definition, cyclic interchange of the indices 
+1, 2 and 3 leaves φο unchanged. This means that the 37-symbol is unchanged 
+when its columns are cyclically permuted. Interchange of any two indices 
+is easily seen to require the raising of the lower indices and lowering of the 
+upper indices in all 71+72+73 pairs. This means that φο is multiplied by 
+(—l)ji+ji+ja; in other words, the 37-symbols have the property 
+f 
+j = (_iyi+/a+M 
+j etc., 
+(106.5) 
+\nt2 
+τπι m^l 
+\m\ mo τη^/ 
+i.e. they change sign when two columns are interchanged if 71+72+73 is odd. 
+Finally, we easily see that 
+(
+ 
+h
+ 
+h
+ 
+J
+3
+) =
+{ - i y ^ j J
+h 
+*
+ 
+j
+3)
+: 
+(106.6) 
+\  — 7ti\  — mo. —τη$/ 
+\m\ m<i m^J 
+a change in the sign of the ^-component of each angular momentum can 
+be regarded as the result of a rotation through an angle π about the jy-axis, 
+and this is equivalent to raising all the lower spinor indices and lowering all 
+the upper ones (see (58.5)). 
+From (106.4) we can derive an important formula which gives the wave 
+function φ ) ϊ η of a system consisting of two particles and having given values 
+of/ and m. To do so, we consider the particles 1 and 2 together as one system. 
+Since the angular momentum j of this system together with the angular 

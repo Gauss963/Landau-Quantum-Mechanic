@@ -1,0 +1,36 @@
+§141 Regge poles 589
+sign of one of the vectors n and n’ (cf. §137). From these conditions we obtain the relations
+on 6) = a(), Hr) = -H9), v-8) = ~ A),
+dln 8) = a), w—8) = a8).
+(2)
+Owing to isotopic invariance, the scattering amplitude is the same for nn and pp scattering
+and for np scattering in the isotopic state with T = 1, For the mp system, however, the state
+with T = 0 is also possible, and the np scattering amplitude is therefore described by other
+coefficients a, 5, ... in (1), which do not possess the symmetry properties (2).
+§141. Regge poles
+In §128 we have considered the analytical properties of the scattering
+amplitude as a function of the complex variable E, the energy of the particle;
+the orbital angular momentum / acted as a parameter having real integral
+values. Further properties of the scattering amplitude that are of metho-
+dological importance appear if we now regard / as a continuous complex
+variable for real values of the energy E.t
+As in §128, we shall take radial wave functions whose asymptotic form
+(as r +00) is
+xi = rR = Al, E) exp(-"*),)
++B(l, E) exp( VL), (141.1)
+These functions are solutions of Schrédinger’s equation (32.8) (in which / is
+now regarded as a complex parameter); the choice from the two independent
+solutions is governed by the condition
+R, = constant xr! for r-+0. (141.2)
+It is immediately evident that this condition places a certain limitation on
+the permissible values of the parameter /: the general form of the solution of
+equation (32.8) for small r is
+Ry & cyr' + cqr-t-)
+(see the end of §32). In order for the second solution to be clearly distin-
+guished from the first solution and eliminated, the term in 7~!-! must exceed
+that in 7! as +0. For complex /, this leads to the condition re />re(—/—1),
+or
+re (+4) >0. (141.3)
+In the following, we shall consider only this half of the complex /-plane, to the
+right of the vertical line / = —}.
++ These properties were first investigated by T. Regge (1958).

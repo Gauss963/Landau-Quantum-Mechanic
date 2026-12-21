@@ -1,0 +1,38 @@
+§144 The scattering matrix in the presence of reactions 605
+satisfy the unitarity condition. For we can write the wave function in the
+input channel as a set of ingoing and outgoing waves, as in §125:
+_ _ ew tear _ . i etka
+de = Fn = (14 Dif Fa)
+- Fait! _ SuF(n’) se (144.6)
+ry rV¥y
+Here, for convenience, we have introduced a further factor 1/1/v; in com-
+parison with (125.3). Then, with the amplitudes as defined above, the wave
+function in channel f is
+by = Bik Nada an
+m ru
+= Stay (144.7)
+The flux in the ingoing waves must be equal to the sum of the fluxes in
+the outgoing waves in all channels. This requirement expresses the obvious
+condition that the sum of the probabilities of all processes (elastic and in-
+elastic) which can occur in the collision must be unity. On account of the
+factor +/v in the denominators of the spherical waves, the velocity does not
+appear in the flux densities in these waves. The above ce:.dition therefore
+means simply that the normalizations of the ingoing wave and the assembly of
+outgoing waves must be the same. It is consequently again expressed by the
+condition of unitarity of the scattering operator, regarded as a matrix, with
+respect to (in particular) the channel numbers. For the operator fy; this
+condition becomes
+Sufi = > bafndis (144.8)
+which is analogous to (125.7). The index + denotes taking the complex
+conjugate and transposing with respect to all the matrix suffixes except the
+channel number.
+The S-matrix is diagonal with respect to states having definite values of
+the orbital angular momentum /; the corresponding matrix elements are
+distinguished by the index (/). By applying the operators fy; and fj; to the
+function (125.17), we obtain the amplitudes for elastic and inelastic scattering
+processes in the form
+fu= ai > (2+ (Se — 1) (cos 6),
+ne (144.9)
+12
+tne (21+ 1)SpiPi(cos 8).
+2iv (kiky)

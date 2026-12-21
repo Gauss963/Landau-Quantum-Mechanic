@@ -1,0 +1,77 @@
+t By comparison of (141.15) with (e.2) we can express PI(M) as a hypergeometric function: 
+Ρ,{μ) 
+= F ( - / , / + l f 1; 
+J - J M ) . 
+I A more detailed account of the ideas discussed in this section (for non-relativistic theory) 
+is given in the book by de Alfaro and Regge quoted in §123. 
+594 
+Elastic Collisions 
+§141 
+00 
+ί{μ) = Λ Τ (
+2/+ '^'·
+ £)" " W . f* =
+ c o s *· 
+<
+1 4 U 4) 
+i«o 
+To obtain this, we must first define the functions Ρι{μ) not only for integral 
+/ ^ 0 but also for complex /. This can be done by taking Ρι(μ) 
+as the solution 
+of equation (c.2): 
+(1 - Μ2)Ρ,"(/χ)-2 ΜΡ,'(/χ) + /(/+1)/
+>,(μ) = 0 
+(141.15) 
+with the boundary condition P/(l) = 1. T h e Ρι(μ) 
+thus defined as a function 
+of / has no singularities for finite values of /.f 
+It is easily seen that the series (141.14) is equal to the integral 
+- Ίϊ [—{5{1,Ε)-\)Ρι{-μ)άΙ, 
+(141.16) 
+\k 
+sin πΐ 
+δ 
+taken along a contour C that passes in a negative direction (clockwise) round 
+all the points / = 0, 1, 2, ... on the real axis and is closed at infinity: 
+ι ( 
+ι 
+ί 
+I 
+I 
+I 
+- ' / 2 ^ 
+0 
+' 
+2 
+3 
+4 
+c
+All the poles / = αχ, <*2, ... of the function S(/, E) (which are not on the real 
+axis if E>0) 
+must remain outside the contour C. T h e integral (141.16) 
+reduces to - 2m times the sum of the residues of the integrand at the points 
+/ = 0, 1,2, 
+which are poles of the function 1/sin π/, and the residues of 
+this function itself are 
+Since for integral / we have Ρι( — μ) = 
+( _ 
+we arrive at (141.14) from (141.16)4 
+P R O B L E M 
+Show that the phase shifts corresponding to successive integral values of / satisfy the inequality 
+* , +, ( £ ) - * , ( £ ) < £ * . 
+SOLUTION. 
+We will regard / as a continuous real variable, and differentiate (32.10) with respect 
+to it: 
+Multiplication of this by χ and the original equation by δχ/δΐ,
+ and subtraction, gives 
+We integrate this over r from 0 to oo. For r = 0 the expression in the square brackets is zero, and 
+for τ -> oo we can use for χ the asymptotic expression (33.20). The result is 
+X 
+4* ({π - Βδ,ΙδΙ) = (2/ + 1) | ( x 2/ r ' 2) d r > 0 , 
+ο 
+so that δδ,/δΐ < 7,π. Integration over / from / to / + 1 gives the required inequality. Together with 
+1.133.17], it shows that the number n, of discrete levels does not increase with /. As Ε -» oo and the 
+Born approximation becomes valid, the scattering phases tend to zero, so that £,(oo) = 0 . Then 
+nfi , - « , = (1/π)[<5/4 ,(0) -6,(0)] 
+< J , 
+n / +1 - n ^ O . 

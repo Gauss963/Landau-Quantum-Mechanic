@@ -1,0 +1,56 @@
+542 
+Elastic Collisions 
+§131 
+where ro is the minimum distance from the centre, a root of the equation 
+l-lfllf*-UIE 
+= 0; 
+(131.12) 
+see (127.5). T h e case of interest to us corresponds to the range of angles 
+which cannot occur in the scattering of a classical particle. J \ These angles 
+therefore correspond to complex solutions ρ(θ) of equation\ (131.11)|(with 
+corresponding complex values of ro). From the function ρ(θ) thus found and 
+the classical orbital angular momentum tnvp of the particle we calculate the 
+action 
+S(d) = την$Ρ(θ)άθ, 
+(131.13) 
+where ν is the velocity of the particle at infinity. T h e scattering amplitude is 
+/ ~ exp(--iimS(fl)). 
+(131.14) 
+Equation (131.12) has in general more than one complex root. The value of ro 
+in (131.11) must be taken as that root which gives the smallest positive 
+imaginary part im 5 . In addition, if the function U(r) has complex singu­
+larities, they must also be considered as possible values of ro. j| 
+T h e region r ~ ro is the most important in the integral (131.11). For large 
+energies 2?, the term U/E under the radical can be omitted. Carrying out the 
+integration, we then have 
+ρ = r 0c o s ^ . 
+(131.15) 
+If ro is a singular point of the function C/(r), it depends only on the pro­
+perties of the field, but not on ρ or E. Calculating 5 from (131.13), we find 
+in this case that the scattering amplitude is 
+(
+2mv 
+\ 
+— sinJ0imr oJ. 
+(131.16) 
+f A discussion of the coefficient of the exponential is given by A. Z. Patashinskii, V. L. 
+Pokrovskii and I. M. Khalatnikov, Soviet 
+Physics JETP 
+18, 683, 1964. 
+J The method described here is valid not only for large Ε but generally for all cases of 
+exponentially small scattering. 
+II It may be recalled (see §126) that, if U(r) has a singularity for real r, the decrease of the 
+cross-section is not exponential. 
+cross-sections can be determined by considering *'complex paths" in the 
+classically inaccessible region of motion.f 
+In the classical scattering problem the relation between the angle of devia­
+tion θ of the particle in a field U(r) and the impact parameter ρ is given by 
+W-'U.-WBi
+ 
+<
+1
+3
+U
+1
+) 
+Γβ 

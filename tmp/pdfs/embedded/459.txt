@@ -1,0 +1,57 @@
+442 
+Addition of Angular Momenta 
+§107 
+the factor \/(2k+1); cf. (106.2).f This definition can also be written in the 
+form 
+(fkgk)oo = Zfkqgkq* 
+if we note that the complex conjugate of a spherical tensor is given by 
+- (-!)*-«/*.-·; 
+cf. (28.9)4 
+The representation of physical quantities in the form of spherical tensors is 
+particularly convenient for the calculation of their matrix elements, since it 
+allows the direct application of the results of the theory of addition of angular 
+momenta. 
+By the definition of the matrix elements we have 
+fk^n)m= 
+Σ 
+(rijim'\fkq\njm>>il>n.}.m., 
+(107.5) 
+n'j'm' 
+where the φη)ηι are the wave functions of the stationary states of the system, 
+described by its angular momentum /, component thereof m and the set of 
+the remaining quantum numbers n. 
+As regards transformation properties, 
+the functions on the right-hand and left-hand sides of equation (107.5) 
+correspond to the respective sides of equation (106.11). Hence we imme­
+diately obtain the selection rules: the matrix elements of the components fkq 
+of an irreducible tensor of rank k are zero except for transitions jm -> j'm' 
+which satisfy the "angular momentum addition rule" j ' = j + k; the numbers 
+k must satisfy the "triangle rule", i.e. must be able to form the sides of a 
+closed triangle, and m 
+= m + q. In particular, the diagonal matrix elements 
+can be different from zero only if 2j ^ k. 
+Next, it follows from the same transformation correspondence that the 
+coefficients in the sum (107.5) must be proportional to the coefficients in 
+(106.11) (the Wigner-Eckart theorem). 
+This determines the dependence of 
+the coefficients on the numbers m and m\ and the matrix elements are there­
+fore written in the form 
+{njm'\fkQ\njmy 
+= i * ( - l ) W - m ' ( 
+J't 
+* 
+1 W ; l fk\\nj\ (107.6) 
+\-m 
+q mj 
+where ; m ax is the greater of j and 
+and the (n'j'\\ fk\\nj} are quantities 
+independent of m, m and q, called the reduced matrix elements. This formula 
+gives the solution to the problem of determining the dependence of the 
+matrix elements on the angular momentum components. The dependence 
+t If A and Β are two vectors corresponding to the spherical tensors fxq 
+and giq 
+according to 
+formulae (107.1), then ( / , ^ ο ο = A . Β. 
+{ H e r e we may repeat the comment made concerning formula (106.8): with this rule, 
+taking the complex conjugate of the tensors of ranks kx and k2 on the right of (107.3) leads to 
+a similar result for the tensor of rank Κ on the left. 

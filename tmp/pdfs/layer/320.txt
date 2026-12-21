@@ -1,0 +1,39 @@
+§79 The intersection of electron terms 303
+determine the values of the terms U,(r), U;(r) at the point r9+5r by means of
+Perturbation theory, V being regarded as a perturbation to the operator
+o
+The ordinary method of perturbation theory is here inapplicable, however,
+since the eigenvalues E,, E, of the energy in the unperturbed problem are very
+close to each other, and their difference is in general not large compared with
+the magnitude of the perturbation; the condition (38.9) is not fulfilled. Since,
+in the limit as the difference E, —E, tends to zero, we have the case of degener-
+ate eigenvalues, it is natural to attempt to apply to the case of close eigenvalues
+a method similar to that developed in §39.
+Let 4, , be the eigenfunctions of the unperturbed operator Hy which
+correspond to the energies E,, EZ, As an initial zero-order approximation we
+take, instead of y, and y, themselves, linear combinations of them of the form
+o = cibabeate (79.1)
+Substituting this expression in the perturbed equation
+(Apt 0 )p = Ey, (79.2)
+we obtain
+6 (E+ 0—E),+e(E,+0—Eyyy = 0.
+Multiplying this equation on the left by ¥,* and 2 in turn, and integrating,
+we have two algebraic equations:
+e(E,+Vin-£) eV = 0,
+Vn tex(Es+Vex—E) = 0,
+(79.3)
+Since the operator D is Hermitian, the matrix elements Vi; and V2 are
+real, while Vig = Voi* The compatibility condition for these equations is
+| E,tVy-E Vn!
+=0,
+| Vy Ext Vy E
+whence
+E = HEtE tat Va)E VUE Ert Vi— Ves) +|Maal?) (79-4)
+This formula gives the required eigenvalues of the energy in the first approxi-
+mation.
+If the energy values of the two terms become equal at the point ry +r
+(i.e. the terms intersect), this means that the two values of E given by formula
+(79.4) are the same. For this to happen, the expression under the radical in
+(79.4) must vanish. Since it is the sum of two squares, we obtain, as the
+condition for there to be points of intersection of the terms, the equations
+E,-Ey+Vin—-Ven = 0, Vig = 0. (79.5)

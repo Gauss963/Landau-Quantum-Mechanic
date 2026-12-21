@@ -1,0 +1,53 @@
+§133 
+Resonance scattering at low energies 
+553 
+in the "inner" region of the field (r < a) we can neglect Ε in comparison 
+with 17: 
+x'-(2mlh*)U(r)x 
+= 0, 
+r ~ a. 
+(133.1) 
+In the "outer" region (r ^> a)t on the other hand, we can neglect U: 
+χ* + (2/π/Λ2)£ χ = o, 
+r > a . 
+(133.2) 
+T h e solution of equation (133.2) must be "joined" at some r\ (such that 
+\/k 5> r\ > a) to thesolution of equation(133.1) whichsatisfies the boundary 
+condition χ(0) = 0; the joining condition is that the ratio χ /χ should be 
+continuous. This ratio does not depend on the normalization factor in the 
+wave function. 
+However, instead of considering the motion in the region r ~ a, we apply 
+to the solution in the outer region a suitably chosen boundary condition on 
+χ/χ 
+for small r; since the solution in the outer region varies only slowly 
+as r 
+0, we can formally apply this condition at the point r = 0. T h e 
+equation (133.1) for the region r ~ a does not contain E\ the boundary 
+condition which replaces it must therefore also be independent of the energy 
+of the particle. In other words, it must be of the form 
+[κ'/χίτ-ο = 
+(133.3) 
+where κ is some constant. But, κ being independent of E, the same condition 
+(133.3) must also apply to the solution of Schrodinger's equation for small 
+negative energy Ε = - | c | , i.e. to the wave function of the corresponding 
+stationary state of the particle. For Ε = — \e\ we have from (133.2) 
+χ = , 4 o ' - f V ( 2 m , i , , /
+A , 
+(133.4) 
+where Ao is a constant, and substitution of this function in (133.3) shows that 
+κ is a positive quantity, 
+κ = V(2m|c|)/A. 
+(133.5) 
+Let us now apply the boundary condition (133.3) to the wave equation for 
+free motion, 
+χ = constant x sin(Ar+So), 
+which is the exact general solution of equation (133.2) for Ε > 0. T h u s we 
+have for the required phase δο 
+cotSo = — κ/k 
+= -V(| e|/2T). 
+(133.6) 
+Since the energy Ε is here restricted only by the condition ka <ξ 1, and need 
+not be small compared with |e|, the phase δο and the i-wave scattering 
+amplitude may not be small. 
+T h e phases δ/ with / > 0 and the corresponding partial amplitudes are 
+again small. Hence we can again regard the total amplitude as being equal to 

@@ -1,0 +1,88 @@
+(106.15) 
+the sum of the numbers in each row and each column of this array is^i +72 +73. 
+Then (1) interchange of any two columns of the array multiplies the 37-
+symbol by ( — \y\+U+U 
+(the same property as that given by (106.5)); (2) the 
+same is true for interchange of any two row
+rs (for the two lower r )vvs, the same 
+property as that given by (106.6)); (3) the 37-symbol is unchanged when the 
+rows and columns of the array are interchanged.! 
+Some of the simpler formulae for particular cases will be given here. The 
+value 
+r 
+) = ( - i y - m 
+(106.16) 
+\m -m 0/ 
+V(2/+l) 
+corresponds to formula (106.2). The formulae 
+\τπ\ 
+m2 
+—7721 — 
+m2l 
+Γ 
+(2yi)!(2>2)!(ii+;2+m1 + «2)!(ji+>2-mi-m 2)! 
+" |
+1 / 2, Ι Λ, . . . 
+χ 
+, 
+(106.17) 
+L (2/Ί + 2>2 -:-1 )!(ji + mi)!(ji - mi)!(j2 + m2)!0'2 - m2)U 
+(
+h 
+h 
+>
+3)=(-l)-^. x 
+Vi -7i-"*3 mzl 
+f ' S e e T . Regge, 11 nuovo cimento [10] 10, 544, 1958; 11, 116, 1959. T h e more profound 
+mathematical features of the symmetry property (106.15) (and of the property (108.3) of the 
+6;'-symbols) are discussed in the review article by Ya. A. Smorodinskii and L. A. Shelepin, 
+Soviet 
+Physics 
+Uspekhi 15, 1, 1972. 
+. 
+. 
+. 
+γ-h+h-h 
+73+7W2 71 +72—73—1 
+/71 72 73 \ 
+I 
+) = 
+I 
+Ji-mi 
+j2-tn2 
+jz-mz 
+Γ, 
+\mi 
+rri2 τη$ I 
+Ι 
+I 
+71 + ^1 
+72 + W2 
+73 + ^3 -
+4 
+438 
+Addition 
+of Angular 
+Momenta 
+§106 
+x [(ji + rni)\(ji - mi)!(j2 + m 2)!0 2- m2)!(73 + m)Kh~ 
+™*W2 
+* 
+. 
+ζ 
+zKh + 7*2 -73 - *)!(ji - mi - z)\(J2 + m 2 - *)!( 73-72+"*i + *)!( ja -71 ~ 
+m2 + * ) ! 
+(106.14) 
+The summation is over all integers ζ but, since the factorial of a negative 
+number is infinite, the sum contains only a finite number of terms. 
+T h e 
+coefficient of the sum is obviously symmetrical in the suffixes 1 , 2 , 3 ; 
+the 
+symmetry of the sum itself appears if the values of the summation variable 
+ζ are interchanged. 
+Besides the symmetry properties (106.5) and (106.6), which follow imme­
+diately from the definition of the 37-symbols, the latter also have other 
+symmetry properties, though the derivation of these is more complex and 
+will not be given here. The properties in question can be conveniently 
+formulated in terms of a three-by-three array of numbers derived from the 
+parameters of the 37-symbol as follows: 

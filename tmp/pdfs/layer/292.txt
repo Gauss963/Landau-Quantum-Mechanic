@@ -1,0 +1,44 @@
+§73 The Mendeleev periodic system 275
+tom. Thus, the aluminium atom has the electron configuration 1s? 2s? 2p$ 3s?
+3p Pie
+The values of L and S in the normal state of the atom can be determined
+(the electron configuration being known) by means of Hund’s rule (§67), and
+the value of J is determined by the rule given in §72.
+Tastes 3
+Electron configurations of the atoms of elements in the principal groups
+: ? tp apt apt tpt apt tpt
+n=2 sli «Be 3B. 6C_ —-2N_ 00g F_— apNe 8?
+3 Na owMg sal Si tsP eS asCl Ar 2s 2pt
+4 aK Ca 3s" 3p
+4 wCu Zn Ga axGe_asAsnsSeasBraeKr_ 3°
+S Rb asSr 454 4p
+S «Ag «aCd ln 50Sn_—siSb_—s sae sal = suXe 4?
+6 ssCs seBa Ss* Spt
+6 Au wHg Tl Pb ssBi_sPogsAt_ eR 4" Sd*
+7 Fr ssRa 65" 6p*
+Sip Se "Pip Po “Sip *Ps "Pan 'Se
+The atoms of the inert gases (He, Ne, Ar, Kr, Xe, Rn) occupy a special
+position in the table: the filling up of one of the groups of states listed in
+(73.1) is completed in each of them. Their electron configuraticus have
+unusual stability (their ionization potentials are the greatest in their respective
+series). This causes the chemical inertness of these elements.
+We see that the occupation of different states occurs very regularly in the
+series of elements of the principal groups: first the s states and then the p
+States are occupied for each principal quantum number n. The electron
+configurations of the ions of these elements are also regular (until electrons
+from the d and f shells are removed in the ionization): each ion has the con-
+figuration corresponding to the preceding atom. Thus, the Mgt ion has
+the configuration of the sodium atom, and the Mg*+ ion that of neon.
+Let us now turn to the elements of the intermediate groups. The filling
+up of the 3d, 4d, and 5d shells takes place in groups of elements called
+respectively the iron group, the palladium group and the platinum group.
+Table 4 gives those electron configurations and terms of the atoms in these
+groups that are known from experimental spectroscopic data. As is seen from
+this table, the d shells are filled up with considerably less regularity than the
+s and p shells in the atoms of elements of the principal groups. Here a
+characteristic feature is the ‘‘competition” between the s and d states. It is
+seen in the fact that, instead of a regular sequence of configurations of the
+type d? s? with increasing p, configurations of the type d?*!s or d?+? are often
+found. Thus, in the irom group, the chromium atom has the configuration
+3d5 4s, and not 3d4 452; after nickel with 8 d electrons, there follows at once
+the copper atom with a completely filled d shell (and hence we place this

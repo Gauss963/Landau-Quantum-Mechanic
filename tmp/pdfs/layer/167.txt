@@ -1,0 +1,46 @@
+150 Perturbation Theory §41
+ProsLem 3. Determine the total probability of excitation and ionization of an atom of
+hydrogen which receives a sudden “jolt” (see Problem 2).
+SoLution. The required probability can be calculated as the difference
+1=tyo = 1=| [ yoteser av?
+is the probability that the atom will remain in the ground state (yy = (ma*)-"/te-r/e
+Deing the wave function of the ground state of the hydrogen atom, with @ the Bohr radius)
+Calculation of the integral gives
+1 = tp = 1=1/(1 + 4g%a?)s,
+In the limiting case ga € 1 this probability tends to zero as ga, while for qa > 1 it tends to
+unity as 1—(2/qa)8.
+ProsLem 4, Determine the probability that an electron will leave the K-shell of an atom
+with large atomic number Z when the nucleus undergoes B-decay. The velocity of the
+B-partiéle is assumed large in comparison with that of the K-electron (A. B. Migdal and
+E. L. Feinberg 1941).
+SoLution.t In the conditions stated the time taken by the B-particle to pass through the
+K-shell is small compared with the period of revolution of the electron, so that the change in
+the nuclear charge can be regarded as instantaneous. The perturbation is here represented
+by the change V = 1/r in the field of the nucleus when the change in its charge is small
+(1 compared with Z). According to (41.5) the transition probability for one of the two K-shell
+electrons with energy Eo = —}Z? (here and below we use the fact that the state of the K-
+electrons is hydrogen-like; see §74) to a state of the continuous spectrum with energy
+E = 3k? in the range dE = k dk is
+4|For!®
+de = 2
+In the range which determines the matrix elemerit Vor, the important part is that of short
+distances (~1/Z) from the nucleus, in which the hydrogen-like expression can again be used
+for the wave function of a state of the continuous spectrum. The final state of the electron
+must have angular momentum | = 0 (the same as that of the initial state), By means of the
+functions Rio, and Ree (normalized on the k/2m scale), derived in §36 and formula (f.3) in the
+Mathematical Appendices we findt
+() Av(Qmk) (1-4 ik/Z)'2/4(1 —ih/Z)-12*
+or
+Fee” Wane) Taz
+and, since [(1 + ia)[? = exp[—(2/e) tanta},
+7
+we obtain finally be = aa tI dh,
+with  exp[—(4/s) tan}
+The limiting values of the function f(a) are e¢ for a €1 and a/2» for « > 1.
+‘Vhe total probability of ionization of the K-shell is obtained by integration of dw over all
+energies of the emergent electron. A numerical evaluation gives w = 0:65Z-?.
+Prostem 5. Determine the probability of emergence of an electron from the K-shell
+of an atom with large Z in a-decay of the nucleus, The velocity of the a-particle is small
+t In Problems 4 and 5, atomic units are used.
+1 In the calculation it is convenient to use Coulomb units and then return to atomic units
+in the final result.

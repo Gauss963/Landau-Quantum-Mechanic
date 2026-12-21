@@ -1,0 +1,37 @@
+282 The Atom §75
+is the “vector” j. Thus the operator on must have the form
+One = ct Sadi — iPS), (75.2)
+aK Teron
+where the expression in parentheses is constructed so as to be symmetrical
+in the suffixes 7 and k and to vanish on contraction with respect to them; the
+significance uf the coefficient Q will be explained later. The operators J;
+must inere Le understood as the familiar (§§27 and 54) matrices with respect
+to states having different values of My. The operator J? can, of course, be
+simply replaced by its eigenvalue J(J +1).
+Since the three components of the angular momentum J cannot simul-
+taneously have definite values, the same is true of the components of the
+tensor Qix. For the component Q,2, we have
+Ors “aH (J2-4 5%,
+In a state with given values of J? = J(J+1) and Jz = My, Qzz also has a
+definite value:
+39
+Que = Fat MUD (75.3)
+For My = J (when the angular momentum is “entirely” in the z-direction),
+we have Qz2 = Q; this quantity is usually called simply the quadrupole
+moment.
+For J = 0, all the elements of the angular-momentum matrix are zero,
+and the operators (75.2) therefore also vanish. They likewise vanish identi-
+cally when J = 3. This is easily seen by direct multiplication of the Pauli
+matrices (55.7), which are the matrices of the components of any angular
+momentum equal to }.
+This is no accident, but is a particular case of the general rule that the
+tensor of a 2!-~pole moment (with even /) is non-zero only for states of the
+system with total angular momentum
+J24i (75.4)
+The tensor of a 2!-pole moment is an irreducible tensor of rank / (see Fields,
+§41), and the condition (75.4) follows from the general angular-momentum
+selection rules for the matrix elements of such tensors —the condition for
+the diagonal matrix elements to be non-zero (§107). As already mentioned,
+the parity selection rules then require that / should be even.
+It should also be noted that the electric multipole moments are purely
+“orbital” quantities; their operators do not involve the spin operators.

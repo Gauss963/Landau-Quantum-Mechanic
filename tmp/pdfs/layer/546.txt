@@ -1,0 +1,41 @@
+§128 Analytical properties of the scattering amplitude 529
+here A and B are taken on the upper edge of the cut.
+Considering now the scattering amplitude as a function of E over the whole
+physical sheet, we see that the discrete energy levels are simple poles of this
+function. If the field U(r) satisfies the condition (128.6a), the above dis-
+cussion shows that the scattering amplitude has no other singular points. t
+Let us calculate the residue of the scattering amplitude at its pole for some
+discrete level E = Ey < 0. To do so, we write down the equations satisfied
+by the function y and its derivative with respect to energy:
++4 BUY = 0 (2)+Fe uy 2m
+ar) x= 0 (oe) + GeO OE =
+Multiplying the first by 2x/@E, the second by y, subtracting, and integrating
+with respect to r, we obtain
+‘om
+x2-x() = = fxte (128.10)
+°
+We apply this relation for E = Ep and r > oo. The integral on the right-
+hand side becomes unity for r > 00 if the wave function of the bound state is
+normalized by the usual condition { x? dr = 1. On the left-hand side we
+substitute x from (128.1), using the fact that, near the point E = Eo,
+A(E) = A(Eo) = Ao, —-B(E) = (E+|Eol)[dB/4E]e-2, = B(E+|Eol)-
+The result is
+a 1 J m
+~~ AghN 2\Eol,
+By means of these expressions we find that, near the point E = Ep, the prin-
+cipal term in the scattering amplitude (i.e. the amplitude for / = 0) has the
+form
+RAR 1
+2m E+|Eol
+Thus the residue of the scattering amplitude at the discrete level is deter-
+mined by the coefficient Ao in the asymptotic expression
+Vinita)
+A
+(128.11)
+x= Ao exe(- (128.12)
+of the normalized wave function of the corresponding stationary state.
+Returning to the examination of the analytical properties of the scattering
+amplitude, let us consider cases where the condition (128.6) is not satisfied.
++ Except the point E = 0, which is singular, because of the singularity of A(E) and B(E)
+previously mentioned. The scattering amplitude, however, remains finite as E +0 (see §132).
+In future we shall, for brevity, omit this qualification.

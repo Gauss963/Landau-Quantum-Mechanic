@@ -1,0 +1,64 @@
+§107 
+Matrix elements of tensors 
+441 
+§107. M a t r i x e l e m e n t s of tensors 
+In §29 formulae have been obtained which give the matrix elements of a 
+vector physical quantity in terms of the value of the angular momentum 
+component. These formulae are really a particular case of the corresponding 
+general formulae for an irreducible (see §57) tensor of any rank.f 
+T h e set of 2k + 1 components of an irreducible tensor of rank k (an integer) 
+are equivalent, as regards their transformation properties, to a set of 2Λ+1 
+spherical harmonic functions YkQt q = — A , k (see the last footnote to 
+§57). 
+This means that, by means of appropriate linear combinations of the 
+components of the tensor, we can obtain a set of quantities which are trans­
+formed under rotations as the functions Y ^ . A set of such quantities, which 
+will be denoted here by fkq, is called a spherical tensor of rank k. 
+For example, k = 1 for a vector, and the quantities f\q are related to the 
+components of the vector by the formulae 
+_ i 
+fio = iat9 
+/ i , ±i = + —{ax±iay)\ 
+(107.1) 
+v 2 
+cf. (57.7). T h e corresponding formulae for a tensor of rank two are 
+/20 = — V i ^ M i 
+/2,±i = 
+±(^IR*±iay x), 
+/2,±2 = 
+- K f lx * - f lV V ± 2 w * x y ) , 
+with axx + ayy 
++ azz 
+= 0.J 
+T h e construction of tensor products from two (or more) spherical tensors 
+i> h%a% ι* effected in accordance with the rules for addition of angular 
+momenta, with k\, k2 formally representing the "angular momenta" corres­
+ponding to these tensors. T h u s from two spherical tensors of ranks k\ and 
+Α2» one can form spherical tensors of ranks Κ = k\ + A
+2 ,
+— 
+kz\ by means 
+of the formulae 
+( / * i £ * . ) * Q = ^ 
+< ? I ? 2 | ^ 0 > / J M . £ * . < 7 I 
+= 
+( - l ) * I - * , + V ( 2 K + l ) 2 
+C
+1 ^ 
+n V * ' * » ' * ; 
+(
+1
+0
+7
+· 3 ) 
+Qi.Qt 
+cf. (106.9). T h e scalar product of two spherical tensors of the same rank k is, 
+however, usually defined as 
+(/tf*)oo - Σ ( - 1)*-·/Η» Β-,, 
+(107.4) 
+which differs from the definition according to (107.3) with Κ = Q = 0 by 
+f The analysis of the problems discussed in §§107-109, and most of the results given, are 
+due to G. Racah (1942-1943). 
+t It is assumed that the quantities fkq are complex only because of the use of spherical 
+components, i.e. that the original Cartesian components of the tensor are real. 
+} (107.2) 

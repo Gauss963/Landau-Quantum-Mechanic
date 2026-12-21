@@ -1,0 +1,63 @@
+§86 
+Symmetry of molecular terms 
+333 
+odd and negative), it is symmetric with respect to the nuclei. If, on the other 
+hand, it is even and negative (or odd and positive), then it is antisymmetric 
+with respect to the nuclei. 
+At the end of §62 we have established a general theorem that the coordinate 
+wave function of a system of two identical particles is symmetrical when the 
+total spin of the system is even, and antisymmetrical when it is odd. 
+If we 
+apply this result to the two nuclei of a molecule composed of similar atoms, 
+we firid that the symmetry of a term is related to the parity of the total spin 
+/ obtained by adding the spins / of the two nuclei. 
+T h e term is symmetric 
+when / is even, and antisymmetric when / is odd.f In particular, if the nuclei 
+have no spin (i = 0), / is zero also; hence the molecule has no antisymmetric 
+terms. 
+We see that the nuclear spin has an important indirect influence on 
+the molecular terms, although its direct influence (the hyperfine structure of 
+the terms) is quite unimportant. 
+When the spin of the levels is taken into account, an additional degeneracy 
+of the levels results. Again in §62, we have calculated the number of states 
+with even and odd values of J that are obtained on adding two spins i. 
+Thus, 
+when i is half-integral, the number of states with even / is z(2z + l), and with 
+odd / is (ί+1)(2ί + 1). 
+From what was said above, we conclude that the 
+ratio of the degrees gs> ga of the degeneracy J of symmetric and antisymmetric 
+terms for terms with half-integral i is 
+We have seen that the sign of the rotational components of a Σ+ term is 
+determined by the number ( —1)*. Hence, for example, the rotational com­
+ponents of a Σ
++
+α term for even Κ are positive, and therefore symmetric, while 
+for odd Κ they are negative and consequently antisymmetric. 
+Bearing in 
+mind the results obtained above, we conclude that the nuclear statistical 
+weights of the rotational components of a Σ
+4^ level with successive values 
+of Κ take alternate values, in the ratios (86.1) or (86.2). A similar situa­
+tion is found for Σ
++„ , Σ~0 and Σ~~„ levels. 
+In particular, for i = 0 the 
+statistical weights of levels with even Κ for Σ+„ and Σ~0 terms, and of levels 
+with odd Κ for Σ + α and Σ~η terms, are zero. In other words, in the electron 
+states Σ+ Μ, Σ"·^ there are no rotational states with even K, and in Σ+ α, Σ~ Μ 
+states there are none with odd K. 
+Because of the extremely weak interaction of the nuclear spins with the 
+electrons, the probability of a change in / is very small, even in collisions of 
+f Recalling the relation between the parity, sign and symmetry of terms, we conclude that, 
+when the total spin / of the nuclei is even, the positive levels are even and the negative levels 
+odd, and vice versa when / is odd. 
+X T h e degree of degeneracy of a level is often referred to in this connection as its 
+statistical 
+weight. 
+Formulae (86.1), (86.2) determine the ratio of the nuclear statistical weights of sym­
+metric and antisymmetric levels. 
+-«/(«'+1)· 
+For i n t e g r a l w e similarly find that this ratio is 
+g.lga 
+= ( ' + l ) / « . 
+(86.1) 
+(86.2) 

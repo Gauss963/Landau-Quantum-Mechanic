@@ -1,0 +1,63 @@
+§67 
+Electron states in the atom 
+253 
+accordance with what is usual for the hydrogen atom. However, the sequence 
+of levels of increasing energy for various / in complex atoms is iri general 
+different from that found in the hydrogen atom. In the latter, the energy 
+is independent of /, so that the states with larger values of η always have 
+higher energies. In complex atoms, on the other hand, the level with η = 5, 
+/ = 0, for example, is found to lie below that with η = 4, / = 2 (this is 
+discussed in more detail in §73). 
+T h e states of individual electrons with different values of η and / are 
+customarily denoted by a figure which gives the value of the principal 
+quantum number, followed by a letter which gives the value of /:f thus \d 
+denotes the state with η = 4, / = 2. A complete description of the atom 
+demands that, besides the values of the total L, S and / , the states of all the 
+electrons should also be enumerated. T h u s the symbol Is 2p
+ 
+3Po denotes a 
+state of the helium atom in which Ζ , = 1 , £ = 1 , / = 0 and the two electrons 
+are in the Is and 2p states. If several electrons are in states with the same / 
+and n, this is usually shown for brevity by means of an index: thus 
+3p2 
+denotes two electrons in the 3p state. T h e distribution of the electrons in the 
+atom among states with different / and η is called the electron configuration. 
+For given values of η and /, the electron can have different values of the 
+projections of the orbital angular momentum (m) and of the spin (σ) on the 
+s-axis. 
+For a given /, the number m takes 2 / + 1 values; the number σ is 
+restricted to only two values, 
+Hence there are altogether 2(2/+1) 
+different states with the same η and /; these states are said to be equivalent. 
+According to Pauli's principle there can be only one electron in each such 
+state. 
+T h u s at most 2(2/+1) electrons in an atom can simultaneously have 
+the same η and /. An assembly of electrons occupying all the states with the 
+given η and / is called a closed shell of the type concerned. 
+T h e difference in energy between atomic levels having different L and S 
+but the same electron configuration^ is due to the electrostatic interaction 
+of the electrons. 
+These energy differences are usually small, and several 
+times less than the distances between the levels of different configurations. 
+T h e following empirical principle (Hund's rule\ F. Hund 1925) is known 
+concerning the relative position of levels with the same configuration but 
+different L and S: 
+T h e term with the greatest possible value of S (for the given electron con­
+figuration) and the greatest possible value of L (for this 5 ) has the lowest energy. || 
+We shall show how the possible atomic terms can be found for a given elec­
+tron configuration. 
+If the electrons are not equivalent, the possible values 
+t Another terminology often used is that in which electrons with principal quantum 
+numbers η = 1, 2, 3, ... are said to belong to the AT, L, M , ... shells (see §74). 
+X We here ignore the fine structure of each multiplet level. 
+'! T h e requirement that S should be as large as possible can be explained as follows. 
+Let 
+us consider, for example, a system of two electrons. Here we can have S = 0 or S = 1; the 
+spin 1 corresponds to an antisymmetrical coordinate wave function ^(r^ rs). 
+For r\ = r2, 
+this function vanishes; in other words, in the state with 5 = 1 
+the probability of finding the 
+two electrons close together is small 
+This means that their electrostatic repulsion is com­
+paratively small, and hence the energy is less. Similarly, for a system of several electrons, the 
+"most antisymmetncal" coordinate wave function corresponds to the greatest spin. 

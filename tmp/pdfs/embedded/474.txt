@@ -1,0 +1,49 @@
+§111 
+Schrodinger's equation in a magnetic 
+field 
+457 
+Thus p and A commute if div A = 0. This holds, in particular, for a 
+uniform field, if its vector potential is expressed in the form 
+A = i H x r . 
+(111.7) 
+T h e equation ihdVjdt = ΐίψ 
+with the Hamiltonian (111.4) is a generaliza­
+tion of Schrodinger's equation to the case where a magnetic field is present. 
+T h e wave functions on which the Hamiltonian acts in this equation are 
+symmetrical spinors of rank 2s. 
+T h e wave functions of a particle in an electromagnetic field are not 
+uniquely defined, because the choice of the field potentials is not unique: they 
+are defined (see Fields, §18) only to within a gauge transformation 
+(111.8) 
+w h e r e / i s an arbitrary function of the coordinates and the time. This trans­
+formation does not affect the values of the field strengths, and it is therefore 
+clear that it cannot essentially alter the solutions of the wave equation; in 
+particular, it must leave \Ψ\
+ 2 unchanged, since it is easy to see that the original 
+equation is restored if we make the changes (111.8) in the Hamiltonian and 
+at the same time change the wave function according to 
+xV^Wexp{ieflhc). 
+(111.9) 
+This non-uniqueness of the wave function does not affect any quantity 
+having a physical significance (in whose definition the potentials do not 
+appear explicitly). 
+In classical mechanics, the generalized momentum of a particle is related to 
+its velocity by 
+m\ = p—eAjc. 
+In order to find the operator ν in quantum mechanics, we have to commute 
+the vector r with the Hamiltonian. A simple calculation gives the result 
+mv = p-eA/c, 
+(111.10) 
+which is exactly analogous to the classical expression. For the operators of 
+the velocity components we have the commutation rules 
+{vx, vy) = i(eh/m*c)H2, > 
+= i{ehjm*c)HXi \ 
+(111.11) 
+{vt% vx} = i(ehlm2c)Hy, 
+, 
+which are easily verified directly. 
+We see that, in a magnetic field, the 
+operators of the three velocity components of a (charged) particle do not 
+commute. This means that the particle cannot simultaneously have definite 
+values of the velocity components in all three directions. 
+c ot 

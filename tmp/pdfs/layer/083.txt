@@ -1,0 +1,42 @@
+66 Schrédinger's Equation §22
+juCx)
+&
+a x
+Fic, 2
+while in the region x > a
+vce, where «= V{(2mili(U,—£))
+Inside the well (0 < x < a) we look for ¥ in the form
+=csin(kx+8), where k= /(2mE/A).
+‘The condition of the continuity of ¥//y at the edges of the well gives the equations
+cot Bm ey = y/[(2mjht)U,—H), k cot(hat8) = ay = — 4 [(2m,h7)U,— 2),
+or
+sin 8 = Rhi/(2mU,), sin(ha+5) = —Rh'y/(2mUj).
+Eliminating 8, we obtain the transcendental equation
+ha = nn—sin-![Rh}/(2mU,)}]—sin[Ah//(2mU,)) i)
+(where n = 1, 2, 3,..., and the values of the inverse sine are taken between 0 and $n), whose
+roots determine the energy levels E = k*A*/2m. For each m there is in general one root;
+the values of n number the levels in order of increasing energy
+Since the argument of the inverse sine cannot exceed unity, it is clear that the values of &
+can lie only in the range from 0 to ¥/(2mU,/R). ‘The left-hand side of equation (1) increases
+monotonically with k, and the right-hand side decreases monotonically. Hence it is neces-
+sary, for a root of equation (1) to exist, that for k = V/(2mU;/ht) the right-hand side should
+be less than the left-hand side. In particular, the inequality
+ay/(2mU,)ih > 4n—siny/(U,/U,), (2)
+which is obtained for n = 1, is the condition that at least one energy level exists in the well.
+We see that for given and unequal U;, U; there are always widths a of the well which are so
+small that there is no discrete energy level. For U; = U,, the condition (2) is evidently always
+satisfied.
+For U, = U, = U, (a symmetrical well), equation (1) reduces to
+sin-}[kiy/(2mU,)) = A(nm— ha). 6)
+Introducing the variable ¢ = ha, we obtain for odd n the equation
+cosg = yf, where y = (h/a)\/(2/mU,), 4)
+and those roots of this equation must be taken for which tan ¢ > 0. For even n we obtain
+the equation
+sin€ = +y6, (s)
+and we must take those roots for which tan £ <0. The roots of these two equations deter-
+mine the energy levels E = 2¢*h?/mat, The number of levels is finite when y # 0.
+In particular, for a shallow well in which Uo < A?/ma?, we have y > 1 and equation (5)
+has no root. Equation (4) has one root (with the upper sign on the right-hand side),
+€ = 1/y—1/2y*. ‘Thus the well contains only one energy level,
+Eo = Uo—(ma/2A2)Uc?,
+which is near the top of the well.

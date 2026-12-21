@@ -1,0 +1,41 @@
+638 Inelastic Collisions §150
+this, we start from formula (148.1); in a system of coordinates in which the
+atom is at rest before the collision, the argument of the delta function which
+expresses the law of conservation of energy is of the form
+$p?/M—4p?/M+4(p’—p)*/Ma+En—Eo, (150.1)
+where M is the mass of the incident particle and M, that of the atom. The
+third term is the kinetic recoil energy of the atom (and could be entirely
+neglected when considering a collision between an atom and an electron).
+For a collision of a fast heavy particle with an atom, the change in the
+momentum of the particle is almost always small in comparison with its
+original momentum. If this condition holds, we can neglect the recoil energy
+of the atom in the argument of the delta function, and we then arrive at
+exactly the same formula (148.3), except that m in the latter must be replaced
+by the mass M of the incident particle (and not by the reduced mass of the
+particle and the atom). Bearing in mind that the transfer of momentum is
+supposed small in comparison with the original momentum, we put p ~ p’;
+then the cross-section in a system of coordinates in which the atom is at rest
+before the collision is
+don = (M?/4n2h4)| f f Uearpin%o drd V[? do. (150.2)
+Taking into account the fact that the charge on the particle may differ from
+that on the electron, we write ze* in place of e?, where ze is the charge on
+the incident particle. The general formula for inelastic scattering, written
+in the form (148.9):
+don = (= =). [nl emejorieSd (150.3)
+does not contain the mass of the particle. Hence it follows that all the formulae
+derived from it remain applicable to collisions with heavy particles, provided
+that these formulae are expressed in terms of v and g.
+It is easy to see how the formulae must be modified when they are expressed
+in terms of the scattering angle $ (the angle of deviation of the heavy particle
+on colliding with the atom). To see this, we notice first of all that the angle
+% is always small in an inelastic collision with a heavy particle. For, when
+the momentum transfer is large (compared with the momenta of the atomic
+electrons), we can regard the inelastic collision with the atom as an elastic
+collision with free electrons; when a heavy particle collides with a light one
+(the electron), however, the heavy particle hardly deviates at all. In other
+words, the transfer of momentum from the heavy particle to the atom is
+small in comparison with the original momentum of the particle; an excep-
+tion is formed by elastic scattering through large angles, but this is extremely
+improbable.
+Thus, over the whole range of angles, we can put
+9 = Vi{l(En—Zo)/o}?-+(Mo8)?}/h, (150.4)

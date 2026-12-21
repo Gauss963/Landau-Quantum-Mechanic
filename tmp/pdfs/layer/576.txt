@@ -1,0 +1,44 @@
+§134 Resonance at a quasi-discrete level 559
+Prostem 4. Express the integral
+fe dr
+°
+of the squared wave function of the s state in terms of the phase 5,(&) for a field U(r) that is
+zero outside a sphere of radius a (G. Liiders 1955).
+Souution. According to (128.10),
+(cdr o LP pe a]
+2dr = —| yA - y(t
+fx " alt ek (5 | Irwa
+i
+where the prime denotes differentiation with respect to 7 (and the derivatives with respect to
+E in (128.10) are replaced by those with respect to k = /(2mE)/h). Since, at r = a, there
+is no field, we can use on the right-hand side the wave function of free motion, x = 2 sin
+(kr + 8,) (normalized as in (33.20)). The result is
+fe dr= (2+) -t sin 2(ka + 89) >0.
+Since the integral of x? is certainly positive, the expression on the right must also be positive.t
+§134. Resonance at a quasi-discr2.e level
+A system which can disintegrate does not, strictly speaking, have a discrete
+energy spectrum. The particle leaving it when it disintegrates recedes to
+infinity; in this sense, the motion of the system is infinite, and hence the
+energy spectrum is continuous.
+It may happen, however, that the disintegration probability of the system
+is very small. The simplest example of this kind is given by a particle sur-
+rounded by a fairly high and wide potential barrier. Another possible
+reason for metastability of a state is that the syin of the system must change
+in a disintegration due to a weak spin-orbit interaction.
+For such systems with a small disintegration probability, we can introduce
+the concept of quasi-stationary states, in which the particles move “inside
+the system” for a considerable period of time, leaving it only when a fairly
+long time interval + has elapsed; + may be called the Lifetime of the almost
+stationary state concerned (7 ~ 1/w, where w is the disintegration prob-
+ability per unit time). The energy spectrum of these states will be quasi-
+discrete; it consists of a series of broadened levels, whose width is related
+to the lifetime by I ~ fi/r (see (44.7) ). The widths of the quasi-discrete
+levels are small compared with the distances between them.
+In discussing the quasi-stationary states, we can use the following formal
+method. Until now we have always considered solutions of Schrédinger’s
+equation with a boundary condition requiring the finiteness of the wave
+function at infinity. Instead of this, we shall now look for solutions which
+represent an outgoing spherical wave at infinity; this corresponds to the
+particle finally leaving the system when it disintegrates. Since such a
+boundary condition is complex, we cannot assert that the eigenvalues of
++ This inequality had previously been derived in a different manner by Wigner (1955).+

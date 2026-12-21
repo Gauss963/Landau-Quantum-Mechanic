@@ -1,0 +1,53 @@
+§30 
+Parity of a state 
+97 
+respectively, there is another transformation which leaves unaltered the 
+Hamiltonian of a closed system. This is what is called the inversion trans­
+formation, 
+which consists in simultaneously changing the sign of all the 
+coordinates, i.e. a reversal of the direction of each coordinate axis; a right-
+handed coordinate system then becomes left-handed, and vice versa. 
+T h e 
+invariance of the Hamiltonian under this transformation expresses the 
+symmetry of space under mirror reflections.f 
+In classical mechanics, the 
+invariance of Hamilton's function with respect to inversion does not lead to a 
+conservation law, but the situation is different in quantum mechanics. 
+Let us denote by Ρ (for "parity") an inversion operator whose effect on a 
+wave function φ(τ) is to change the sign of the coordinates: 
+Ρφ(τ) = φ(-ν). 
+(30.1) 
+It is easy to find the eigenvalues Ρ of this operator, which are determined 
+by the equation 
+Ρφ{τ) = Ρφ(τ). 
+(30.2) 
+T o do so, we notice that a double application of the inversion operator 
+amounts to identity: the argument of the function is unchanged. In other 
+words, we have Ρ2φ 
+— Ρ2φ 
+= φ, i.e. Ρ2 
+= 1, whence 
+Ρ = ± 1 . 
+(30.3) 
+Thus the eigenfunctions of the inversion operator are either unchanged or 
+change in sign when acted upon by this operator. In the first case, the wave 
+function (and the corresponding state) is said to be even, and in the second it 
+is said to be odd. 
+T h e invariance of the Hamiltonian under inversion (i.e. the fact that the 
+operators Η and Ρ commute) thus expresses the law of conservation of parity: 
+if the state of a closed system has a definite parity (i.e. if it is even, or odd) 
+then this parity is conserved in the course of time.J 
+T h e angular momentum operator also is invariant under inversion, which 
+changes the sign of the coordinates and of the operators of differentiation with 
+respect to them; the operator (26.2) thus remains unaltered. In other words, 
+the inversion operator commutes with the angular momentum operator, and 
+this means that the system can have a definite parity simultaneously with 
+definite values of the angular momentum L and its component M. 
+All states 
+that differ only in the value of Μ have the same parity; this is evident because 
+the properties of a closed system are independent of its orientation in space, 
+f Invariance under inversion exists also for the Hamiltonian of a system of particles in a 
+centrally symmetric field with the centre at the origin. 
+J T o avoid misunderstanding, it should be mentioned that this refers to the non-relativistic 
+theory. There exist interactions in Nature, falling in the realm of relativistic theory, which 
+violate the conservation of parity. 

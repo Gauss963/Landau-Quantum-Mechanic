@@ -1,0 +1,35 @@
+352 The Diatomic Molecule §90
+condition is always satisfied; since Uq < Up, the path used must be in the
+upper half-plane, passing round the point fo‘*) (cf. §53). The function a(t)
+then becomes 4(t), with
+tr b
+|b)? = exp {rim [| Ualt) dt-+ | vasa]
+%, it
+ite
+= exp | — Fim J AU ar},
+4
+where t; may be taken to be any point on the real axis, for instance t) = 0.
+According to (90.12) we have
+AU = V(Fo- Fy)? 222 +42], (90.17)
+and the required integral, with the substitution f = i7, becomes
+te
+i | v[4V2-(Fo-F,)2e2r2] dr = 7?
+} a oF Fil’
+Thus we have the following final expression for the transition probabil:ty:
+2nV2 2nV2
+= 2exp(- exp (-— 27? __ 90.1
+w = Bexp( mer! ox ( mAeA)] 08)
+(C. Zener 1932). We see that the transition probability becomes small in two
+limiting cases. For V2 > hv|F2—Fy| it is exponentially small (the adiabatic
+case), and for
+V2 < he|Fo- Fil (90.19)
+formula (90.18) becomes (90.7). From (90.17) we see thatr ~ |V|/|F2—Fy|v
+is the ‘‘passage time” for the nuclei through the point of intersection; the
+corresponding frequency w, ~ 1/7. Hence the attainment of the two limiting
+cases mentioned is determined by the relation between fw, and the charac-
+teristic energy |V| of the problem.
+Finally, let us consider the phenomenon, akin to pre-dissociation, of what
+are called perturbations in the spectra of diatomic molecules. If two discrete
+molecular levels E, and E, corresponding to two intersecting electron terms
+are close together, the possibility of a transition between the two electron
+states results in a displacement of the levels. According to the general

@@ -1,0 +1,41 @@
+§38 Perturbations independent of time 137
+Propuem 4. A spherical potential well with infinitely high walls is subjected to a small
+deformation (without change of volume) which gives it the form of a slightly prolate or
+oblate spheroid with semi-axes a = band c. Find the splitting of the energy levels of a particle
+in the deformed well (A. B. Migdal 1959).
+SoLuTION. The equation of the well boundary is
+xtyyt oat
+ey ,ted,
+a a
+and by the change of variables x +ax/R, y +ay/R, s+ cx/R it is converted into
+x'+y"+21 = Rt, the equation of a sphere with radius R. The same change of variables
+converts the Hamiltonian of the particle, A = §*/2M = —A*A/2M (where M is the mass of
+the particle and the energy is measured from the bottom of the well) into A = A, +P, where
+Ao = -AhtO/2M,
+-_# £-\(%+3)+ £-)s
+2M ( xt bya (3 Pal
+‘Thus the problem of motion in an ellipsoidal well reduces to that of motion in « spherical
+well. If the ellipsoid is almost a sphere of radius R = (a'c)'/*, D may be regarded as a small
+perturbation. If the ellipsoidality  (|8| < 1) is defined by
+a= R(\-¥8),  ¢ = R(1 +38),
+the perturbation operator may be written
+D = (B/3M\B*- 31).
+In the first order of perturbation theory, the change in the energy levels of the particle from
+their values in the spherical well is
+BEnim = Entm—Eni'
+= Cnlm|V|nlm),
+where / and m are the angular momentum of the particle and its component along the axis of
+the spheroid; n numbers the levels in the spherical well for a given /, which are independent
+of m. Since p*—3p;" is the 2-component of an irreducible tensor, up*—3pipe, with zero
+trace, we find from (107.2) and (107.6) that the matrix element (nlm|”|nim> is proportional to
+(-or(_) 5)
+and therefore
+_ 3m?
+rors)
+<nlm|V|nim) = ( 1 <0 nt.
+A table of 3j-symbols is given in §106.
+Next,
+CalO|Vint0> = 38Eu% + BX cnt Into
+vex |
+= YBE qi - on | Ses dr do;
+in the first term we have used Schrédinger’s equation Ay paim = Eni\ paim for a spherical well,

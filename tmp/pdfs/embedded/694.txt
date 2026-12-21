@@ -1,0 +1,65 @@
+Index 
+677 
+Vibrations, molecular 
+anharmonic 
+405 
+classification of 
+398 - 405 
+interaction with rotations 
+4 2 1 - 5 
+Virtual level 
+554 
+Wall, potential 
+7 6 - 8 , 170 
+Wave equation 
+26 
+Wave function 
+6, 21 - 4, 57 ff. 
+antisymmetrical 
+228 
+of boson system 
+229 
+coordinate 
+230 
+of fermion system 
+229 
+in magnetic field 
+457, 4 5 8 - 9 
+near nucleus 
+266 - 7 
+orbital 
+230 
+quasi-classical 
+164 ff. 
+radial 
+1 0 3 - 5 , 1 0 6 - 9 , 1 1 7 - 2 6 
+spin 
+230 
+for arbitrary spin 
+210-12 
+symmetrical 
+228 
+Wave mechanics 
+2 
+Wave number 
+61, 106 
+Wave packet 
+21, 47 
+Well, potential, set Potential well 
+Width 
+of channel 
+6 1 0 - 1 1 
+of level 
+159, 559, 610 
+Wigner-Eckart theorem 
+442 
+Wigner 3/-symbols 
+435 
+X-ray terms 
+2 7 9 - 8 1 
+Young diagrams 
+236 - 41 
+Zeeman effect 
+464 - 70, 501 
+anomalous 
+465 n. 

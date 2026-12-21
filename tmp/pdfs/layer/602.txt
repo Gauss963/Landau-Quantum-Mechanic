@@ -1,0 +1,39 @@
+§140 Scattering with spin-orbit interaction 585
+On determining a; and 5; from (140.2) and substituting in (140.3), we
+have finally
+f = A+2Bv.8, (140.4)
+A= 5 [(L+ 1)(e24* = 1) + (624 — 1) ]Pi(c0 8),
+2ik & ,
+(140.5)
+«
+1
+=— 8% — 928)
+Bas > (e2181* — €218:7)P}1(cos 8).
+The matrix elements of this operator give the scattering amplitude for
+definite values of the spin component in the initial (c) and final (c’) states.
+Let us consider the cross-section summed over all possible values of o’ and
+averaged with respect to the probabilities of various values o in the initial
+state (in the incident beam). The cross-section is given by
+do = (Ff Jeo do; (140.6)
+by taking the diagonal matrix elements of the product f+/ we effect the
+summation over final states, and the bar denotes the averaging with respect
+to initial states.t If all spin directions are equally probable in the initial
+state, this averaging reduces to taking the trace of the matrix, divided by the
+number of possible values of the spin component o:
+do = $tr( +f) do. (140.7)
+On substitution of (140.4) in (140.6) the mean value of the square (v,s)?
+is calculated as $v?s? = }s(s+1) = }. The result is
+do/do = |A|2+|B|2+2 re(AB®)v. P, (140.8)
+where P = 28 is the initial polarization of the beam, defined as the ratio
+of the mean spin in the initial state to its maximum possible value (}).
+In the case of spin } the vector § completely describes the spin state (§59).
+It may be pointed out that the polarization of the incident beam leads
+to an azimuthal asymmetry of the scattering: owing to the factor v.P in
+the last term, the cross-section (140.8) depends not only on the polar angle 0
++ If the squared modulus | fox|? of the matrix element of some operator for the transition
+0 +n is summed over final states n, we have
+E | fonl? = E fon fon)* = E fon f)n0
+= (Lf 0:
+To avoid misunderstanding, it should be emphasized that the sign * denoting the con-
+jugate refers in (140.6) and henceforward to fas a spin operator; in particular, the transposition
+of mand n’ is not implied.

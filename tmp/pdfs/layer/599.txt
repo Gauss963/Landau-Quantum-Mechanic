@@ -1,0 +1,38 @@
+582 Elastic Collisions §139
+that, in the Thomas-Fermi model, n(r) has the form
+n(r) = Z2f(rZ2/9/b);
+all quantities in this and the following formulae are measured in atomic units.
+It is easy to see that the integral (139.3), when calculated with such a function
+n(r), will contain q only in the combination gZ-*:
+F(q) = Z2$(6gZ-*4). (139.9)
+Table 11 gives, for reference, the valaes of the function ¢(x), which holds
+for all atoms.t
+TaBLe 11
+The atomic form factor on the Thomas-Fermi model
+x (x) x (x) x $x)
+0 1-000 |} 1-08 | 0-422 || 2:17 | 0-224
+0-15 | 0-922 | 1:24 | 0-378 }} 2:32 | 0-205
+0-31 0-796 1:39 | 0-342 || 2-48 | 0-189
+0-46 | 0-684 || 1-55 | 0-309 |) 2-64 | 0-175
+0-62 | 0-589 1:70 | 0-284 || 2:79 | 0-167
+0:77 | 0-522 |} 1-86 | 0:264 || 2:94 0-156
+0-93 | 0-469 || 2:02 | 0-240
+With the atomic form factor (139.9), the cross-section (139.4) will have the
+form
+do = (422/g4)[1 — 4(bgZ-1/8)}? do = Z2/3@(Z-1/p sin}9) do,-(139.10)
+where ®(x) is a new function holding for all atoms. The total cross-section
+may be obtained by integration. The chief part in the integral is played by the
+range of small 9. Hence we can write
+do = 22/9(Z-1/9p8/2)2n8 d2,
+and extend the integration over $ to infinity:
+© °
+o = 2nZ2/8 f '@(Z-1/8y9/2)9 dd = (8n/v2)Z4/3 J (x) de.
+° 0
+Thus c is of the form
+o = constant x Z4/3/v2, (139.11)
+Similarly, it is easy to see that the constant y in formula (139.8) will be
+proportional to 2-1/3,
++ It must be borne in mind that this formula is not applicable for small g, since the integral
+of nr* cannot in practice be calculated by the Thomas-Fermi method (see the third note to
+§113). It should also be mentioned that the Thomas-Fermi model does not represent the
+individual properties of atoms or their systematic variation with atomic number.

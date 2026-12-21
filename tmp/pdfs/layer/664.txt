@@ -1,0 +1,27 @@
+§152 Inelastic scattering at high energies 647
+scattered particle, and only its transverse components appear in (152.8). The
+functions 5g determine the amplitudes for elastic scattering of the particle
+by the individual free nucleons:
+f@ = ra | {exp[2i8a(p)] — 1} e-** d2p. (152.10)
+When i = f, (152.7) and (152.8) give the amplitude for elastic scattering by
+the nucleus:
+ful’, 2) = } [S(o)—He-* dp, (152.11)
+where the bar denotes averaging with respect to the internal state of the
+nucleus:
+S(o) = [Se Ri, Ra, ...)|®(Ri, Re, ...)]? dr. (152.12)
+This formula generalizes the previous formula (131.7).
+Putting in (152.11) mn’ = n and using the optical theorem (142.10), we
+obtain the total scattering cross-section:
+a = 2 f (1-re 5) dép. (152.13)
+The integrated elastic scattering cross-section o¢ is obtained by integrating
+| fas? over the directions of n’. For small scattering angles 8, we haveg = kO
+and the solid-angle element do ~ d2g/k?. Hence
+oe = [| ful? d2q/h2.
+Writing f*/4, with fy, from (152.11), as a double integral over d@pd?p’, we
+can carry out the integration with respect to d@q by means of the formula
+ferte-r9 d2q = (2n)*5(0-
+and the delta function is then eliminated by integration over d@p’. The
+result is
+oe = [ |S-118 dp. (152.14)
+The total reaction cross-section is
+or = oe = f (1-|S|2) dp. (152.15)

@@ -1,0 +1,39 @@
+594 Representations of groups 377
+the representation with itself is given by the f? functions ¥,4,, and has the
+characters
+(xxx)(G) = X(G)}*.
+This reducible representation can be at once decomposed into two represen-
+tations of smaller dimension (although these are, in general, themselves
+reducible). One of them is given by the }f(f+1) functions $4,+,$, the
+other by the $/(f—1) functions ¥4,—y,¢,,1 # &; it is evident that the func-
+tions in each of these sets are transformed only into combinations of them-
+selves. The former is called the symmetric product of the representation with
+itself, and its characters are denoted by the symbol [x*](G); the latter is
+called the antisymmetric product, and its characters are denoted by {x} (G).
+To determine the characters of the symmetric product, we write
+CWidet didi) = E C.Gmaldidnt Yn)
+=F E(GiGmetGmiGie) bebmt¥nbh)-
+Hence we have for the character
+LENG) = 4X (GuGurt GG).
+But BGu = x(G), and Z GiGur = x(G); thus we finally obtain the
+formula ,
+L71(G) = HOP +x}, (94.22)
+which enables us to determine the characters of the symmetric product of a
+representation with itself from the characters of the representation. In an
+exactly similar manner, we find for the characters of the antisymmetric
+product the formulat
+(2G) = HA(O)P—-x(@)}. (94.23)
+If the functions %,; and ¢, are the same, we can evidently construct from
+them only the symmetric product, formed by the squares y,? and the pro-
+ducts y,, i # . In applications, symmetric products of higher orders are
+also encountered; their characters may be obtained in a similar manner.
+An important property of direct products is the following. The decom-
+position of the direct product of two different irreducible representations into
+irreducible parts contains the unit representation (and only once) only if
+the representations multiplied together are complex conjugates. For real
+representations, the unit representation is present only in the direct product
+of an irreducible representation with itself, and is of course in the symmetric
+part. In order to know whether the unit representation is present in the
++ It is useful to note that, for representations of dimension 2, the characters (x?}(G) are
+equal to the determinants of the linear transformations G, as can easily be shown by direct
+calculation

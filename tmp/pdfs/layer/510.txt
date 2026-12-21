@@ -1,0 +1,45 @@
+§1i9 Non-spherical nuclei 493
+Let us first consider the classification of states of the “fixed’’ nucleus.
+Ina field with axial symmetry, only the component of the angular momentum
+along the axis of symmetry is conserved. Each state of the nucleus is there-
+fore described first of all by the value Q of the component ofits total angular
+momentum, which can be either integral or half-integral. The levels are
+described as even (g) or odd (u) according to the behaviour of the wave
+function when the coordinates of all the nucleons (with respect to the
+centre of the nucleus) change sign.
+In addition, for Q = 0 positive and negative states are distinguished,
+according to the behaviour of the wave function on reflection in a plane
+passing through the axis of the nucleus (see §78).
+The ground states of even-even non-spherical nuclei are 0F (the zero
+indicating the value of Q), corresponding to zero angular momentum and the
+highest symmetry of the wave function. This is a result of the pairing of all
+the neutrons and protons. If the nucleus contains an odd number of protons
+or neutrons, however, we can consider the state of the “odd” nucleon in the
+self-consistent field of the even-even remainder of the nucleus. Here the
+value of Q is determined by the component w of theangular momentum of this
+nucleon. Similarly, in an odd-odd nucleus the value of Q is obtained from the
+angular momentum components of the odd neutron and proton:
+Q=|wptun|.
+It should be emphasized at the same time that we cannot speak of definite
+values of the components of the orbital angular momentum and spin of the
+nucleon. The reason is that, although the spin-orbit coupling of the nucleon
+is small in comparison with the energy of its interaction with the self-
+consistent field of the remainder of the nucleus, it is not small compared
+with the distances between adjoining energy levels of the nucleon in that
+field, as it would have to be for perturbation theory to be applicable, so that
+the orbital angular momentum and the spin of the nucleon could, to a good
+approximation, be considered separately.
+Let us now consider the rotational structure of a non-spherical nucleus.
+The intervals in this structure are small compared with the spin-orbit
+interaction of the nucleons in the nucleus. This corresponds to case a in
+the theory of diatomic molecules (§83).
+The total angular momentum J of a rotating nucleus is, of course, con-
+served. For given Q its magnitude J takes values from Q upwards:
+J=Q, 241,942,005 (119.1)
+see (83.2). An additional restriction on the possible values of J occurs for
++ By definition, > 0 (just as the quantum number A is positive for diatomic molecules). It
+may be recalled that negative values of Q for diatomic molecules could arise only because 2
+was defined as the sum A+E, and E can be either positive or negative, depending on the
+relative directions of the orbital angular momentum and the spin
+1 In spherical nuclei this was still possible, owing to the simultaneous conservation of parity
+and angular momentum.

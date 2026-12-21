@@ -1,0 +1,67 @@
+§39 
+The secular equation 
+139 
+t T h e name is taken from celestial mechanics. 
+T h e coefficients in these combinations are determined, together with the 
+corrections in the first approximation to the eigenvalues, as follows. 
+We write out equations (38.4) with k = τζ, η', ... , and substitute in them, 
+in the first approximation, Ε = En
+{0)+Eil)) 
+for the quantities ck it suffices 
+to take the zero-order values cn = cn
+{0\ cn. = cn.{0\ ... ; cm = 0 for m Φ «, 
+η', ... . We then obtain 
+or 
+l(Vnn>-P»8nn>)cn>™ 
+= 0 , 
+(39.1) 
+where η, η' take all values denumerating states belonging to the given un­
+perturbed eigenvalue £ n
+( 0 ). 
+This system of homogeneous linear equations 
+for the quantities c n
+( 0) has solutions which are not all zero if the determinant 
+of the coefficients of the unknowns vanishes. 
+Thus we obtain the equation 
+\V„>-m„>\
+ = 0 . 
+(39.2) 
+This equation is of the sth degree in 
+and has, in general, s different real 
+roots. These roots are the required corrections to the eigenvalues in the first 
+approximation. 
+Equation (39.2) is called the secular equation.^ 
+We notice 
+that the sum of its roots is equal to the sum of the diagonal matrix elements 
+Vnnt Vn.n.,... (this being the coefficient of [Ea)]3-1 
+in the equation). 
+Substituting in turn the roots of equation (39.2) in the system (39.1) and 
+solving, we find the coefficients cn{0) 
+and so determine the eigenfunctions 
+in the zeroth approximation. 
+As a result of the perturbation, an originally degenerate energy level 
+ceases in general to be degenerate (the roots of equation (39.2) are in general 
+distinct); the perturbation removes the degeneracy, as we say. T h e removal 
+of the degeneracy may be either total or partial (in the latter case, after the 
+perturbation has been applied, there remains a degeneracy of degree less than 
+the original one). 
+It may happen that for some reason all the matrix elements are particularly 
+small (or even zero) for transitions within a group of mutually degenerate 
+states n, n\ ... . It may then be useful to take into account not only in the first 
+order the matrix elements Vnn- 
+but also in the higher orders the matrix 
+elements Vnm 
+(m Φ η, n\ ...) for transitions to states with a different energy. 
+Let us do this for the matrix elements Vmn 
+in the second order. 
+In equation (38.4) with k = η we put on the left Ε = £y°> 4- £ n
+( 1) (retaining 
+the notation E^l) 
+for the correction to the energy in the approximation 
+considered), and replace cn by cn(Q). Since cmi
+0) 
+= 0 for all m Φ n, n\ 
+we 
+have 
+m 
+n' 

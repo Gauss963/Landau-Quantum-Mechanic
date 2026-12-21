@@ -1,0 +1,37 @@
+666 Mathematical Appendices §f
+§f. The calculation of integrals containing confluent hypergeometric
+functions
+Let us consider an integral of the form
+©
+Jey’ = i} e-AtzF(a,y, kz) dz. (f.1)
+0°
+We assume that it converges. If this is so we must have re y > —1 and
+re A > |rek]; if « is a negative integer, the latter condition can be replaced
+by re A > 0. Using for F(a, y, kz) the integral representation (d.9) and
+effecting the integration over z under the contour integral, we have
+T(1—a)P(y)
+mi P(y—a)
+1 M1—a)P(y)
+= arnt 1) x
+2ni T(y—a) +1)
+$f e-A-kbegy(— 1)a-1(]—s)r-@-1 didz
+co
+x gf (—8e4 aad —aeay-r dt.
+o
+Using (e.3), we have finally
+Jay? = P(v+1)A-Y-AF (2,041, y, R/A)- (f.2)
+In the cases where the function F(a, v+1, y, k/A) reduces to a polynomial,
+we have for the integral J,,”an expression in terms of elementary functions:
+dn
+Jay7**) = (—1)T(y) pel 70—-A)*), (£.3)
+ye (HOt DO Oe oO age pyr
+Fon Olena) DRO OTA, EA)
+(=1)m- an
+ala a or A
++n (m= nH) (mI AAR) Aone
+pe-ia—aesy}; (65)
+here m, n are integers, with 0 < n < m—2.
+Next, let us calculate the integral
+©
+Jr= J evktay-I[F(—n, y, ha)? dz, (£.6)
+0

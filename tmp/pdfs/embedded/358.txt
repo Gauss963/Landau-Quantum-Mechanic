@@ -1,0 +1,63 @@
+§89 
+The interaction of atoms at large distances 
+341 
+value of / , the positive level is below the negative one, then in the doublet 
+for / + 1 the order is opposite, the positive level being above the negative 
+one, and so on; the order varies alternately as the total angular momentum 
+takes successive values. We are speaking here of case a terms; for case i, the 
+same holds for successive values of the angular momentum 
+K. 
+P R O B L E M 
+Determine the Λ-splitting for a 1Δ term. 
+SOLUTION. 
+Here the effect appears in the fourth approximation of perturbation theory. 
+Its dependence on Κ is determined by the products of the four matrix elements ( 8 8 . 1 ) for 
+transitions ?vith change of Λ : 2 - » 1, 1 
+0 , 0 
+— 1 , — 1 
+— 2 . This gives 
+Δ£ - constantx(AT-l)/:(/C+l)(/:+2), 
+where the constant is of order of 
+Bljt\ 
+§89. The interaction of atoms at large distances 
+Let us consider two atoms which are at a great distance from each other 
+(relative to their size), and determine the energy of their interaction. 
+In 
+other words, we shall discuss the determination of the form of the electron 
+terms when the distance between the nuclei is large. 
+T o solve this problem we apply perturbation theory, regarding the two 
+isolated atoms as the unperturbed system, and the potential energy of their 
+electrical interaction as the perturbation operator. As we know (see Fields, 
+§§41,42), the electrical interaction of two systems of charges at a large distance 
+r apart can be expanded in powers of 1/r, and successive terms of this expan­
+sion correspond to the interaction of the total charges, dipole moments, 
+quadrupole moments, etc., of the two systems. For neutral atoms, the total 
+charges are zero. T h e expansion here begins with the dipole-dipole inter­
+action ( ~ l / r
+3) ; then follow the dipole-quadrupole terms ( ^ 1 / r
+4) , 
+the 
+quadrupole-quadrupole (and dipole-octupole) terms ( ~ l / r
+5) , and so on. 
+Let us first suppose that both atoms are in the 5 state. Then it is easily 
+seen that there is no interaction between the atoms in the first approximation 
+of perturbation theory. T h e energy of the interaction of the atoms is there 
+determined as the diagonal matrix element of the perturbation operator, 
+calculated with respect to the unperturbed wave functions of the system 
+(expressed in terms of products of the wave functions for the two atoms).f 
+In S states, however, the diagonal matrix elements, i.e. the mean values of 
+the dipole, quadrupole, etc., moments, are zero; this follows immediately, 
+since the distribution of charge density in the atoms is spherically symmetri­
+cal. 
+Hence each term of the expansion of the perturbation operator in powers 
+of 1/r is zero in the first approximation of perturbation theory. J 
+f Here we neglect the exchange effects, which decrease exponentially with increasing 
+distance; cf. §62, Problem 1, and § 8 1 , Problem. 
+X This, of course, does not imply that the mean value of the interaction energy of the atoms 
+is precisely zero. 
+It diminishes exponentially with distance, i.e. more rapidly than every 
+finite power of 1/r, and hence each term of the expansion vanishes. This occurs because the 
+expansion of the interaction operator in terms of the multipole moments involves the assump­
+tion that the charges of the two atoms are at a large distance r apart, whereas in quantum 
+mechanics the electron density distribution has finite (though exponentially small) values 
+even at large distances. 

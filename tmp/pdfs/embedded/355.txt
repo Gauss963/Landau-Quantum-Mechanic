@@ -1,0 +1,73 @@
+338 
+The Diatomic Molecule 
+§88 
+§88. 
+Λ-doubling 
+The double degeneracy of the terms with Λ Φ 0 (§78) is in fact only 
+approximate. 
+It occurs only so long as we neglect the effect of the rotation 
+of the molecule on the electron state (and also the higher approximations with 
+respect to the spin-orbit interaction), as we have done throughout the above 
+theory. 
+When the interaction between the electron state and the rotation is 
+taken into account, a term with Λ Φ 0 is split into two levels close together. 
+This phenomenon is called Α-doubling (E. Hill and J. H. van Vleck, and 
+R. de L. Kronig, 1928). 
+T o consider this effect quantitatively, we again begin with the singlet 
+terms ( 5 = 0). 
+We have calculated (in §82) the energy of the rotational 
+levels in the first approximation of perturbation theory, determining the 
+diagonal matrix elements (i.e. the mean value) of the operator 
+£ ( r ) ( R - L ) » . 
+T o calculate the subsequent approximations, we must consider the elements 
+of this operator that are not diagonal with respect to Λ. 
+T h e operators fc
+f 
+and L
+2 are diagonal with respect to Λ, so that we need consider only the oper­
+ator 2 5 K . L. 
+t It may seem that there is here a contradiction of the general assertion that there is no 
+linear Stark effect (§76). In fact, of course, there is no contradiction, since the presence of a 
+linear Stark effect is here due to the double degeneracy of the levels with Ω Φ 0; the formula 
+obtained is therefore applicable provided that the energy of the Stark splitting is large com­
+pared with that of what is called the Λ-doubling (§88). 
+Determining the diagonal matrix elements of nt in accordance with the formulae derived 
+above, we find that in case a the splitting of the levels is given by the formulat 
+±E - 
+-odMjCllJU+l). 
+PROBLEM 2. 
+The same as Problem 1, but for the case where the term belongs to case 6 
+(and Λ Φ 0). 
+SOLUTION. 
+By the same method we have 
+A £ = - 6dMj.*J^ 
++ 1) + A'(/C + 1) 
+2K( κ + i ) y ( y + i ) 
+PROBLEM 3. 
+The same as Problem 2, but for a *Σ term. 
+SOLUTION. 
+For Λ = 0 the linear effect is absent, and we must go to the second approxi­
+mation of perturbation theory. In the summation in the general formula (38.10), it is sufficient 
+to retain only those terms which correspond to transitions between rotational components of 
+the electron term concerned; for other terms the energy differences in the denominators are 
+large. 
+Thus we find 
+1 E 
+=
+ 
+d
+,,.7tt<KAfK\,h\K-\.MKy\* 
++
+ 
+\<KMK\nt\K+\tMK>\*) 
+I 
+Εχ-Εχ-ί 
+Εκ-Εκ+ι 
+) 
+where Εκ — BK(K+l). 
+A simple calculation gives 
+Δ £ 
+_ dW 
+Κ(Κ+\)-3Μκ* 
+Β 
+2K{K+\)(2K-\)(2K+3) 

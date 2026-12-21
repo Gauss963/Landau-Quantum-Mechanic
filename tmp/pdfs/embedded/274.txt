@@ -1,0 +1,56 @@
+§69 
+The self-consistent 
+field 
+257 
+Rydberg's correction is (by definition) independent of n% but it is of course 
+a function of the azimuthal quantum number / of the excited electron (which 
+we add as a suffix to Δ), and of the angular momenta L and S of the whole 
+atom. For given L and S, Δ; decreases rapidly as / increases. T h e greater /, 
+the less time the electron spends near the nucleus, and hence the energy levels 
+must approach more and more closely those of hydrogen as / increases.f 
+P R O B L E M 
+Find the asymptotic form of the wave function for the hydrogen-like s state of an electron 
+at large distances from the rest of the atom. 
+SOLUTION. At large distances, where the field U = — 1/r (in atomic units), the required 
+function φ(χ) satisfies Schrodinger's equation 
+2 
+2 
+φ" + ty 
+-κΐφ 
++ ζψ » ο, 
+r 
+r 
+where κ = χ/(2\Ε\). 
+Seeking the solution in the form φ = constant X rye~Kr 
+and neglecting 
+terms in the equation that decrease more rapidly than 0/r, we find 
+φ « constant χ Γ*/* 
+§69. T h e self-consistent 
+field 
+Schrodinger's equation for atoms containing more than one electron 
+cannot be solved in an analytical form. Approximate methods of calculating 
+the energies and wave functions of the stationary states of the atoms are 
+therefore important. T h e most important of these methods is what is called 
+the self-consistent field method. T h e idea of this method consists in regarding 
+each electron in the atom as being in motion in the "self-consistent 
+field" 
+due to the nucleus together with all the other electrons. 
+As an example, let us consider the helium atom, restricting ourselves to 
+those terms in which both the electrons are in s states (with or without the 
+same n); the states of the whole atom will then be S states also. Let Φι(τχ) 
+and <A2(r2) be the wave functions of the electrons; in the s states they are 
+functions only of the distances rv r2 of the electrons from the nuclei. T h e 
+wave function φ(/χ, r 2) of the atom as a whole is a symmetrized 
+φ-ΦάτΜΜ+ΦιϊΜτό 
+(69.1) 
+or antisymmetrized 
+Φ = ΦιϊΜ^-ΦάτύΦΑ^ 
+(69.2) 
+f As an illustration, we may give the experimental values of Rydberg's correction for the 
+highly excited states of the helium atom. 
+T h e total spin of this atom can have the values 
+5 = 0 and 1, while the total orbital angular m o m e n t u m L is, in the states considered, the 
+same as the angular m o m e n t u m / of the excited electron (the other electron being in the 
+state li). Rydberg's corrections are 
+for 5 - 0: Δο « - 0 1 4 0 , Δι - +0012, Δι - -0O022; 
+for 5 - 1: Δο - -0-296, Δι » - 0 0 6 8 , Δ 2 - -00029. 

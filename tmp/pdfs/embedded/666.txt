@@ -1,0 +1,64 @@
+§152 
+Inelastic scattering at high energies 
+649 
+S(p) 
+« J S*„* d*R. 
+For φα, it is sufficient to use the function 
+which is valid for distances Λ beyond the range of the nuclear forces between the neutron and 
+the proton (cf. (133.14); * « y/(m\€\)IHt where | c | is the deuteron binding energy and m the 
+nucleon mass). From the definition of S, 1 — S is not zero if one or both of the nucleons come 
+within the circle of radius R0 and are absorbed by the nucleus; hence 
+' « * , - / ( l - i ) d « p - J a . 
+(1) 
+is the cross-section for the capture of one or both nucleons. On the other hand, at = <*capt + 
+σ«+σ<ϋ $, where σαι% is the required cross-section for "diffractive" disintegration of the 
+deuteron. 
+Hence 
+**. - 
+- J $ ( l - 5 ) d V 
+(2) 
+When R<,K > 1, the important distances from the edge of the nucleus are those which are 
+small and - * 1 / * ; then the integration along the edge gives a factor 2nR0, and the integration 
+in the perpendicular direction can be carried out as if the shadow region were bounded by a 
+straight line. Taking the latter as the y-axis, and the x-axis outwards from the shadow, we 
+have 
+00 
+- 2nR0 f S(x)[\-S(x)] 
+dx, 
+ο 
+with the integral 
+oo 
+αο 
+2 i 
+S{x)' 
+j 
+j 
+j Φd2(R)dXdYdZ, 
+R - 
+V{X*+ 
+Y2+Z*), 
+- αο - ao - 2 » 
+taken over the region Xn, 
+Xp ^ 0 for a given χ = i(Xn + Xp) or, what is the same thing, 
+over the region \X \ = \Xn—Xp\ 
+^ 2x. T h e integral is transformed by changing to the 
+variables X and R and to the polar angle in the VZ-plane (with d Y dZ -*2rrR dR), becoming 
+S(x) = 1 -ί-<«* + 4κχ 
+oo 
+(3) 
+The integral (2) with this function S(x) is calculated by repeated integration by parts, using 
+the formula 
+00 
+J («-*-·-«*) ^ 
+- >og 2. 
+0 
+without the factor ψ*, corresponds to the expression for the incident wave in the form (131.5) 
+(it neglects the curvature of the rays by diffraction), and the factor S therefore has the same 
+significance as in §§131 and 152. 
+Analogously to (152.13) and (152.14), the total deuteron scattering cross-section 
+at 
+(including all inelastic processes) and the elastic scattering cross-section σ, are 
+σι * 2 J ( l - S ) d 2 p , 
+σ, - J ( 5 - 1 ) * d*p, 
+where ρ = \{pn + pp) and we have used the fact that 5 is real; the averaging of 5 is with 
+respect to the ground state of the deuteron, 

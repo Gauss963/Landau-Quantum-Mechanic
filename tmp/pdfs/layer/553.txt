@@ -1,0 +1,31 @@
+536 Elastic Collisions §130
+where U(q) is the Fourier component of the field U(r):+
+Ua) = J Utne AV.
+Thus Schrédinger’s equation in the momentum representation becomes
+dg? ro on gran da’
+(5E-#)aa)+ i} U(a-a')alq eG = 0. (130.4)
+Note that this is an integral, not a differential, equation.
+The wave function describing the scattering of particles with momentum
+Ak has the form
+d(t) = e+ xa(r), (130.5)
+where y,(r) is a function whose asymptotic form (as r > co) is that of an out-
+going spherical wave. Its Fourier component is
+4,(q) = (27)85(q—k) + xu(4), (130.6)
+and substitution in (130.4) gives the following equation for the function
+xu(Q):t
+Fue -9)xu(a) = U(q-k)+ J U(q— 4')xu(4')49q'/(27)%. (130.7)
+This equation may conveniently be transformed by using instead of y,(q)
+another unknown function defined by
+2m_F(k, 4)
+pao. (130.8)
+xu(Q) =
+This eliminates the singularity at g2 = k2 in the coefficients of equation
+(130.7), which becomes
+Fk, ) = - U(q-W)-2 Harari oe (130.9)
+The term i0, which denotes the limit of 73 as 8-++0, is included in the
+definition (130.8) in order to give a definite sense to the integral in (130.9),
++ For convenience of notation, we write q as an argument of the Fourier component instead
+of as a subscript.
+t According to the properties of the delta function, the product (q*—k#)8(q—k) gives zero
+when multiplied by any function f (q) (not having a singularity at q = k) and integrated over
+dq. In this sense, (g?—k#)8(q—k) =0.

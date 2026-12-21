@@ -1,0 +1,68 @@
+610 
+Inelastic Collisions 
+§145 
+t This is particularly clear in the case where all the M ( o r
+) = 1. It follows from (145.4) and 
+(145.5) that then MAT> 
+= BAH, i.e. there are no transitions between different channels. In 
+other words, this case would correspond to a number of independent quasi-discrete states, 
+each occurring in elastic scattering in one channel. 
+X These formulae were first obtained by G. Breit and E. Wigner (1936). 
+i.e. all the matrix elements Mab 
+are expressed in terms of the set of quantities 
+Uia, a = 1, 2, ... . If several of the Mia) 
+are non-zero, then the elements 
+Mab are sums expressed in terms of several sets of quantities Uia> U2a> ··· > 
+these quantities being related only by the orthogonality relations and other­
+wise independent. This case would correspond to accidental degeneracy, 
+where several different quasi-stationary states of the compound 
+nucleus 
+correspond to the same quasi-discrete energy level.f 
+Ignoring these un­
+important cases, i.e. considering non-degenerate levels, we therefore conclude 
+that the matrix elements Mab 
+are products of quantities each depending on 
+the number of only one channel. 
+With the notation 
+ν(Γα/Γ), 
+we can write formula (145.6) as 
+Mab= ±\/(ΓαΓ &)/Γ; 
+(145.7) 
+the sign of Mab depends on those of U\a and U\b, and remains indeterminate. 
+On account of the equation Σϋχοϋΐο 
+= 1, the quantities Γ α thus defined 
+satisfy the relation 
+ΣΓ α = Γ. 
+(145.8) 
+α 
+They are called the partial widths of the various channels. Formulae (145.1), 
+(145.7) and (145.8) give the required general form of the scattering amplitudes. 
+Let us now rewrite the final formulae, taking some definite channel as the 
+input channel.ί 
+The partial width of this channel will be denoted by Ve 
+(the elastic width) and the widths of channels corresponding to various reac­
+tions by Γ η , Γ Γ 2, .... 
+T h e total elastic scattering amplitude is 
+ΜΘ) =/<o.(0)_ i ^ _ i L _ _ e 2 t M . ) P
+l( c o s Θ), 
+(145.9) 
+where k is the wave number of the incident particle and /<°> the potential scat­
+tering amplitude. This formula differs from the expression (134.12) in that 
+Γ in the numerator of the resonance term is replaced by the smaller, quantity 
+IV 
+T h e amplitudes of inelastic processes are, as already mentioned, of purely 
+resonance type. T h e differential cross-sections are 
+(2/+1)2 
+r e r r e 
+dora = - 
+[P/(COS0)]2 do, 
+(145.10) 
+4*2 
+( £ - £ ο ) 2 + *Γ2 1 
+V
+ 
+n
+ 
+K
+ 
+J 

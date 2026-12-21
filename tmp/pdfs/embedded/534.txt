@@ -1,0 +1,57 @@
+§126 
+Born s formula 
+517 
+between states of the continuous spectrum is given by the expression 
+awn 
+= 
+(2nlh)\Uft\*&(Ef-Ei)dvf. 
+In the case under consideration, we have to apply this formula to a transition 
+from the state of the incident particle with momentum ρ to the state of the 
+particle, with momentum p \ scattered into the element of solid angle do'. 
+As the interval of states dv/ we can take d3p'l(2nh)
+3. 
+Substituting for the 
+difference of the final and initial energies 
+(/>'
+2-/>
+2)/2m, 
+we obtain 
+d*Vp = (*™/*)| t/p-pW
+2 - P
+2) d»/>7(2irA)3. 
+(126.9) 
+T h e wave functions of the incident and scattered particles are plane waves. 
+Since we have taken as the interval of states dv/ an element of ρ/2πΑ space, the 
+final wave function must be normalized by the delta function of ρ/2πΑ: 
+φρ. 
+e
+€
+« / w p ^ e 
+(126.10) 
+We normalize the initial wave function to unit current density: 
+ΦΡ = V(W/>y
+</A)p*
+f. 
+(126.11) 
+Then (126.9) will have the dimensions of area, and is the differential scattering 
+cross-section. 
+T h e presence of the delta function in formula (126.9) means that p' = />, 
+i.e. the absolute magnitude of the momentum is unchanged, as it should 
+be in elastic scattering. We can remove the delta function by changing to 
+spherical coordinates in momentum space (i.e. by replacing dzp' by p'2dp' 
+do 
+= i/>'d(/>'
+2)do'|) and integrating over p'2. 
+T h e integration amounts to 
+replacing p' by p in the integrand, and we obtain 
+da = (m/>/4rr
+2A4)| j0 p,*[ty pdF|*do'. 
+Substituting the functions (126.10), (126.11), we reach once more, the final 
+expression (126.7). 
+In the form (126.7), this formula is applicable to scattering in a field 
+U(xf y, z) which is any function of the coordinates, and not only a function of 
+r. In the case of a central field C/(r), however, this formula can be further 
+transformed. In the integral 
+J U{r)e-<**dV 
+we use spherical space coordinates r, 9-, φ, with the polar axis in the direction 
+of the vector q, denoting the polar angle by θ· to distinguish it from the 

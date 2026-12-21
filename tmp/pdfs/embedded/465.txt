@@ -1,0 +1,53 @@
+448 
+Addition of Angular Momenta 
+§108 
+First of all, since the transformation (108.5) is unitary and its coefficients 
+are real, the relation 
+T W + l ) W + l ) l * * { | { * * i ) - V , - 
+C08.7) 
+holds. 
+Next, let us consider the three coupling schemes of three angular momenta, 
+with intermediate sums 7*12,723 and 7*31 respectively. The coefficients (108.6) 
+of the corresponding transformations are related, according to the matrix 
+multiplication rule, by 
+? <7l2|j23></23|j31> = </12l731>. 
+Substituting here (108.6) and renumbering the suffixes we have 
+, 
+\Ji 75 7 >\J2 75 73J 
+1/4 75 W 
+Finally, by considering the various coupling schemes of four 
+angular 
+momenta, we can derivef the following addition formula for the products of 
+three 67-symbols: 
+1 
+x 
+, (108.10) 
+(Ji +72 +/4 +75 - *)K J2 +73 +75 +76 - *)!(J3 +71 +7*6 +71 - *)'· 
+where 
+A
+{
+a
+b
+C
+) 
+= 
+L 
+(a + 6 + c + l ) ! 
+J 
+' 
+and the sum is taken overall positive integers ζ for w
+Thich none of the factorials 
+in the denominator has a negative argument. 
+t See Edmonds's book quoted in §106. 
+y 
+ν» η 7 Hj7 j )<>
+_ihhh\i*hh\ 
+( 1 0 8 9 ) 
+( L / C . Biedenharn, and J. P. Elliott, 1953). 
+For reference we shall give some explicit formulae for the 67-symbols. 
+In the general case, a 67-symbol can be written as the following sum: 
+(
+ji fa jz\ 
+v 
+(-1)*(*+1)! 
+~ (*-Λ -fa ~jz)K*-7i -75 -7e)K- -74 -7Ϊ-7β)Κ*-74 -75 -7a)! 

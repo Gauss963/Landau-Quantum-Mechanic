@@ -1,0 +1,50 @@
+590 
+Elastic Collisions 
+§141 
+The wave function R(r; /, £), being a solution of a differential equation with 
+coefficients analytic in the parameter /, is an analytic function of /, having no 
+singularities in the half-plane (141.3). This applies, in particular, to the 
+asymptotic expression (141.1), and the functions A(l, E) and B(l, E) therefore 
+have no singularities with respect to /. Here, however, it is assumed that the 
+retention of both terms in (141.1) as r ->x is in fact legitimate. When E> 0 
+this is always true; when Ε < 0 it is true if the field L\r) satisfies the condition 
+(128.6) or (128.13). In these arguments it is important that the form of the 
+asymptotic behaviour (with respect to r) of the wave function depends on Ε 
+but not on /. The approach to the asymptotic form is therefore unaffected 
+by the fact that / is complex. 
+Comparing (141.1) with the asymptotic formula (128.15), we find the 
+S-matrix element in the form 
+S(/, E) = exp[2/5(/, E)] = 
+A(l, E)jB(l, 
+E), 
+(141.4) 
+which is valid for complex / also (although the "phase shift" δ is of course 
+then not real). 
+For real /, and Ε > 0, the functions A and Β are related by (128.4): A(ly E) = 
+£*(/, E). Hence it follows that, for complex /, 
+A(l*y Ε) = B*(l9 Ε) 
+tor £ > 0 , 
+(141.5) 
+and S(l, E) therefore satisfies the complex unitarity 
+condition 
+S*(/, E)S(I*, E) = 1. 
+(141.6) 
+Since A(l, E) and £(/, E) have no singularities as functions of /, the function 
+5(/, E) and thus the partial scattering amplitude / (/, E) have singularities 
+(poles) only at the zeros of the function B(l> E). The poles of the scattering 
+amplitude in the complex /-plane are called Regge poles. 
+Their position 
+depends, of course, on the value of the real parameter E. The functions 
+/ = 
+*t(E)9 
+which determine the positions of the poles, are called Regge trajectories; 
+when 
+Ε varies, the poles move along certain lines in the /-plane. The subscript i 
+which labels the poles will be omitted henceforward. 
+Going on now to study the properties of the Regge trajectories, we shall 
+show first of all that for Ε < 0 all the <x(E) are real functions. To do so, let us 
+consider the equation 
+x" + ^ - U ( r ) ) - ^ ^ X 
+= 0, 
+(141.7) 
+which is satisfied by the wave function with / = a. Multiplying this equation 

@@ -1,0 +1,43 @@
+514 Elastic Collisions §125
+This formula can also be derived directly from the expression (123.15),
+according to which |2ikf; + 1|2 = 1. The optical theorem (125.9) is also easily
+deduced directly from formulae (123.11) and (123.12) for the case of scatter-
+ing in a central field.
+Rewriting (125.14) as im(1/f:) = —k, we see that the amplitude f; must
+have the form
+Si = 1/(g1—-#k), (125.15)
+where g; = gi(k) is a real quantity; it is related to the phase 5; by
+gr = Root &. (125.16)
+We shall several times make use of this formula for the amplitude.
+Let us examine (for scattering in a central field) the relation between the
+scattering operator defined above and the quantities which appear in the
+theory given in §123.
+Since the orbital angular momentum is conserved in a central field, the
+scattering operator commutes with the angular momentum operator. In
+other words, the S matrix is diagonal in the / representation, and since the
+operator S is unitary its eigenvalues must have unit modulus, i.e. must be of
+the form ei; with real 5;. It is easy to see that these quantities are the same
+as the phase shifts of the wave functions, so that the eigenvalues of the S-
+matrix are the quantities S; defined in (123.10). The eigenvalues of the
+operator f = ($—1)/2ik are the partial amplitudes (123.15). For, if we take
+Pi(cos 8) as the function F(n) (so that F(—n) = P,(—cos 6) = (—1)!P;
+(cos @)), the wave function (125.3) must be the solution of Schrédinger’s
+equation represented by a term in the sum (123.9). Thus SPj(cos 6) =
+SiPi(cos 8).
+For a plane wave incident along the z-axis, the function F(m) in (125.3) is
+the delta function F = 48(1—cos 6), where @ is the angle between n and the
+z-axis, the delta function is defined as indicated in the second footnote to §124,
+and the coefficient of it is so chosen as to give simply f(@) on substitution on
+the right-hand side of the definition (125.5); 8 is now the angle between n’
+and the z-axis. Writing the delta function in the form (124.3):
+F = 48(1—cos8) = 5 (21+1)P(cos 8), (125.17)
+-0
+and applying the operator / to it, we find that the scattering amplitude has the
+form (123.14), as it should.
+Finally, we may add the following remark. Mathematically, the unitary
+condition (125.8) signifies that not every specified function f (n,n’) can be the
+scattering amplitude in some field. In particular, not every function f(@) can
+be the scattering amplitude in some central field. From (125.13), a certain
+relation must hold between its real and imaginary parts. If we write
+S(8) = | f|et, then, when the modulus | f | is given for all angles, (125.13)
+gives an integral equation from which the unknown phase «(6) can in principle

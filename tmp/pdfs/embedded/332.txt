@@ -1,0 +1,77 @@
+t Note that the effect sought is therefore determined by the range of distances at which the 
+electron interacts in the same way with both nuclei. 
+J T h e corresponding result for the H 2 molecule, according to the papers quoted above, is 
+Ug-Uu 
+- 
+-1·64Λ»'2*-**. 
+§81 
+Valency 
+315 
+22 u+ ) , corresponding to the electron wave functions 
+1 
+V 2 
+which are symmetrical and antisymmetrical about the plane JC = 0 which bisects the line 
+joining the nuclei (which are at ( ± $ Λ , 0, 0)). Here ΨΟ(Χ, y, z) is the wave function of the 
+electron in one of the potential wells. Exactly as in §50, Problem 3, we find 
+Ug,u(R)-E0 
+- + j j ψ<η£ ay d*. 
+0) 
+where the integration is over the plane χ = O.f 
+T h e function φο (corresponding to motion around nucleus 1, say, at χ = iR) is sought 
+in the form 
+ψο = — e-'\ 
+(2) 
+where α is a slowly varying function (for a hydrogen atom, a = 1). T h e function 
+must 
+satisfy Schrodinger's equation 
+/ 
+1 
+1 
+1 \ 
+ΐ
+Δ0 + ( . 4 _ 
++ 
+(3) 
+\ 
+R 
+η 
+r2/ 
+where n , ri are the distances of the electron from nuclei 1 and 2. In this equation the total 
+energy of the electron is £Ό — s i n c e Eo itself includes the energy \/R of the Coulomb 
+repulsion of the nuclei. 
+Since the function φο decreases rapidly away from the x-axis, only the region where y 
+and ζ are small compared with R is important in the integral (1). For y, ζ <^ R, substitution 
+of (2) in (3) gives 
+da 
+a 
+a 
+— + 
+= 0; 
+dx 
+tR+x 
+R 
+here we have neglected the second derivatives of the slowly varying function a and put 
+r f ^ 
++ 
+T h e solution of this equation which becomes unity as χ -+iR (i.e. in the 
+neighbourhood of nucleus 1) is 
+2R 
+fx 
+\ 
+Formula (1) now gives 
+4 
+°° 
+Ug.u — Eo — + — 
+*~2r». Ιιττι drj 
+πέ J 
+RI2 
+= 
++2Re-R~l. 
+The amounit of the splitting isj 
+Ug-U 
+= -4Re-R-K 
+(4) 
+At sufficiently large distances this expression decreases exponentially and becomes less 
+than the ,effect in the second approximation with respect to the dipole interaction of the Η 
+atom and the Η - ion. Since the polarizability of the hydrogen atom in the normal state is 
+9/2 (see (77.9)), and the field of the W ion is & = 1/Λ 2, the corresponding interaction energy 

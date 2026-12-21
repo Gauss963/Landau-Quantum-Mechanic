@@ -1,0 +1,69 @@
+§16 
+Uncertainty relations 
+47 
+siderably different from zero only for values of ρ such that (1/A)(/>0 j c— £ χ) Δ χ £ 
+1, etc. 
+Since |a(p)| 2 determines the probability of the various values of the 
+momentum, the ranges of values of pxi 
+pv, 
+p9 in which a(p) differs from zero 
+are just those in which the components of the momentum of the particle may 
+be found, in the state considered. 
+Denoting these ranges by Δ/>χ, Δρ„, Δρβ> 
+we thus have 
+These relations, known as the uncertainty relations, were 
+obtained 
+by 
+Heisenberg in 1927. 
+We see that, the greater the accuracy with which the coordinate of the 
+particle is known (i.e. the less Δχ), the greater the uncertainty Δρχ 
+in the 
+component of the momentum along the same axis, and vice versa. 
+In parti­
+cular, if the particle is at some completely definite point in space (Δχ =* 
+Δγ = Δζ = 0), then Δρχ 
+= Δρν 
+= Δρ9 = oo. 
+This means that all values 
+of the momentum are equally probable. 
+Conversely, if the particle has a 
+completely definite momentum p, then all positions of it in space are equally 
+probable (this is seen directly from the wave function (15.8), whose squared 
+modulus is quite independent of the coordinates). 
+If the uncertainties of the coordinates and momenta are specified by the 
+standard deviations 
+Δρ^Δχ ~ Α, ΔρνΔγ ~ Α, ΔρχΔζ ~ A. 
+(16.6) 
+δ* = V[{x-m> 
+*Ρχ = 
+V[(px-Fx)*\, 
+we can specify exactly the least possible value of their product (H. Weyl). Let 
+us consider the one-dimensional case of a wave packet with wave function 
+φ(χ) depending on only one coordinate, and assume for simplicity that the 
+mean values of χ and px 
+in this state are zero. We consider the obvious 
+inequality 
+J « ^ + - ^ - 
+dx > ° . 
+where α is an arbitrary real constant. On calculating this integral, noticing 
+that 
+j χ*\ψ\*άχ 
+= 
+(8χ)*, 
+Γ άώ* άώ 
+Γ 
+ά*ώ 
+1 f 
+1 
+ί
+*
+*
+*
+·
+-
+*
+! 
+* * » *• 
+-
+we obtain 
+β 2( δ * ) « - β + (1/Α*)(8ρ*)8 £ 0. 

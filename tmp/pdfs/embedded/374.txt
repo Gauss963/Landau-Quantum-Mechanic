@@ -1,0 +1,46 @@
+§91 
+Symmetry transformations 
+357 
+A simultaneous application of the two transformations (rotatipn and 
+reflection) gives what are called the rotary-reflection 
+axes. A body has a 
+rotary-reflection axis of the nth 
+order if it is left unaltered by a rotation 
+through an angle 2π/η about this axis, followed by a reflection in a plane 
+perpendicular to the axis (Fig. 32). It is easy to see that this is a new form 
+F I G . 32 
+of symmetry only when η is even. For, if η is odd, an π-fold repetition of the 
+rotary-reflection transformation would be equivalent to a simple reflection 
+in a plane perpendicular to the axis (since the angle of rotation is 2ττ, while 
+an odd number of reflections in the same plane amounts to a simple reflection). 
+Repeating this transformation a further η times, we have as a result that the 
+rotary-reflection axis reduces to the simultaneous presence of an axis of 
+symmetry of the nth order and an independent plane of symmetry perpen­
+dicular to this axis. If, however, η is even, an w-fold repetition of the rotary-
+reflection transformation returns the body to its initial position. 
+We denote the rotary-reflection 
+transformation 
+by the symbol 
+Sn. 
+Denoting by ah a reflection in a plane perpendicular to a given axis, we can 
+put, by definition, 
+Sn = Cnch 
+= ahCn\ 
+(91.4) 
+the order in which the operations C n and oh are performed clearly does not 
+affect the result. 
+An important particular case is a rotary-reflection axis of the second 
+order. It is easy to see that a rotation through an angle π, followed by a 
+reflection in a plane perpendicular to the axis of rotation, is the inversion 
+transformation, whereby a point Ρ of the body is carried into another point 
+P', lying on the continuation of the line which joins Ρ to the intersection Ο 
+of the axis and the plane, and such that the distances OP and OP' are the same. 
+A body symmetrical with respect to this transformation is said to have a 
+centre of symmetry. 
+We shall denote the operation of inversion by /, so that 
+we have 
+I = S2 = Ctahm 
+(91.5) 
+It is also evident that Iah 
+= C 2, IC2 = σ Λ; in other words, an axis of the 
+second order, a plane of symmetry perpendicular to it and a centre of sym-

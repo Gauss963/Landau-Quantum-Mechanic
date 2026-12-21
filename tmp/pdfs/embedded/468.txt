@@ -1,0 +1,75 @@
+§109 
+Matrix elements for addition of angular momenta 
+451 
+T o establish the relation between the reduced matrix elements on the right-
+hand sides of (109.1) and (109.2) we write, using the definition of the matrix 
+elements, 
+T h e lack of complete symmetry between the expressions (109.3) and (109.4) 
+(in the exponent of — 1) is due to the dependence of the phase of the wave 
+functions on the order of addition of the angular momenta. T h e difference 
+must be borne in mind when calculating matrix elements for both sub-systems 
+simultaneously. 
+We shall also derive a useful formula for the matrix elements, with respect 
+to the wave functions of the whole system, of a scalar product (see the defini­
+tion (107.4)) of two spherical tensors of the same rank k pertaining to different 
+sub-systems (and therefore commuting). According to (107.10), these matrix 
+elements are given in terms of the reduced matrix elements of each tensor 
+(with respect to the wave functions of the whole system) by 
+<Λΐ^>ΐ727^Ι(Α
+( 1ί/*
+( 2 ))θθ|»1«2/ΐ727ΛΓ> 
+- 
+2 <»i
+#>i7llΛ
+(1)ϊ»ι;ι7
+#,><«727"!1 U2)\\n2J2jX 
+where we have used the fact that the matrix of a quantity pertaining to one 
+<«ΐ';ΐ7'^ΊΛ«
+( 1 )Ι«ϋ'ΐ/Μ> = J <l>JM*fkqay<l>JM dq 
+' 
+\m\ 
+1712 — Μ 
+/ 
+Μΐ,ΤΛί' 
+x f
+; i 
+7 2 
+<«ι;ι
+,^ιΊΛ<?
+(1)Ι"ιΛ^ι>· 
+\mi 
+mz — Ml 
+Substituting here (109.1) and (109.2) and comparing the resulting relation 
+with formula (108.4), we see that the ratio of the reduced matrix elements in 
+(109.1) and (109.2) must be proportional to a certain 6/-symbol. A careful 
+comparison of the two relations mentioned leads to the final formula 
+<»ι';ι'/ΊΙ /*
+( 1 )ll*i;i/> = ( - i ) ^ —
++^ - ^ V [ ( 2 ^ + i ) ( 2 7 ' + 1 ) ] χ 
+* { / 
+^ ^}<«χΆΊΙ/"*
+€ 1 >Ι!»ΐ7ΐ>· 
+(109.3) 
+where;'i, m ax is the greater of ;Ί,;Υ, and / mi n the smaller of 7, 
+A similar 
+formula for the reduced matrix elements of the spherical tensor pertaining 
+to the second sub-system is 
+(nijij'i 
+U
+2K*2J2j> 
+= ( - 1 
++
+J-»+V[(2^+1)(27'+1)] 
+χ 
+XP
+2'
+ 
+J
+ 
+;! ) < « 2
+,; V H A
+( 2 )i ! « 2 ; 2 > . 
+(109.4) 
+\J 
+jz 
+k) 

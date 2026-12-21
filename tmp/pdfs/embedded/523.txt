@@ -1,0 +1,59 @@
+506 
+Elastic Collisions 
+§ 123 
+where the δ; are the phase shifts of the functions 
+This will also solve 
+the problem of expressing the scattering amplitude in terms of these phases. 
+The asymptotic form of the function R^i is given by (33.20): 
+2 
+Rki - - sin (kr - Μπ + δ;) 
+γ 
+= - ! { ( - ί)' exp[i(Ar + δ|)] - il exp[ - i(kr + δ/)]. 
+ir 
+Substituting this and (123.8) in (123.6), we obtain the asymptotic expression 
+for the wave function in the form 
+oo 
+φ * -1-2 
+(2/+l)P|(cos 
++ 
+(123.9) 
+with the notation 
+Si = exp(2i8/). 
+(123.10) 
+T h e expansion of the plane wave (34.2), with the same transformation, is 
+CO 
+eocz χ - L y (2/+l)Pi(cos 
++ *«*']. 
+We see that, in the difference φ-ε***, all terms containing the factors e~ikr 
+disappear, as they should. For the coefficient of eikrjr 
+in this difference, i.e. 
+the scattering amplitude, we obtain 
+1 
+* 
+/ W = — 7 (
+2 /+
+1 ) [
+5 ' -
+1 ϊ
+Ρ ' (
+( : ο^ ) · 
+(123.11) 
+1-0 
+T h e formula solves the problem of expressing the scattering amplitude in 
+terms of the hi (H. Faxen and J. Holtsmark 1927).f 
+If we integrate da over all angles, we obtain the total scattering cross-
+section σ, which is the ratio of the total probability (per unit time) that 
+the particle will be scattered to the probability current density in the incident 
+t The problem of recovering the form of the scattering potential from the phases hi 
+(assumed known) is of fundamental interest. This has been solved by I. M. Gel'fand, Β. M. 
+Levitan and V. A. Marchenko. It is found that, to determine U(r), it is in principle sufficient 
+to know B0(k) as a function of the wave number throughout the range from k = 0 to k = oo, 
+together with the coefficients an in the asymptotic expressions (for Γ->·ΟΟ) Λ η ο^ ( α η/ » ' ) ^ ~ κ , |Γ 
+(*n = *J(2m\En\)lh) 
+of the wave functions of states corresponding to the discrete (negative) 
+energy levels En (if any). The determination of U{r) from these data requires the solution of a 
+certain linear integral equation. 
+This topic is fully discussed by V. de Alfaro and T. Regge, 
+Potential 
+Scattering, 
+North-Holland, Amsterdam, 1965. 

@@ -1,0 +1,48 @@
+§5 
+The continuous spectrum 
+17 
+T h e manner in which the function δ(/'—/) becomes infinite f o r / = 0 
+is determined by the fact that we must have 
+J saw) 
+It is clear that, for this to be so, we must have 
+/ S ( / ' - / ) d / ' = l. 
+T h e function thus defined is called a delta function, and was first used in 
+theoretical physics by P. A. M . Dirac. W e shall write out once more the 
+formulae which define it. They are 
+δ(*) = 0 for χ Φ 0, 
+δ(0) = oo, 
+(5.5) 
+while 
+J 8 ( * ) d * = 1. 
+(5.6) 
+We can take as limits of integration any numbers such that χ = 0 lies between 
+them. 
+If f(x) is some function continuous at χ 
+0, then 
+j 8 ( * ) / ( * ) d * = / ( 0 ) . 
+(5.7) 
+This formula can be written in the more general form 
+ji(x-a)f(x)dx=f(a), 
+(5.8) 
+where the range of integration includes the point χ = α, and f(x) is continuous 
+at χ = a. It is also evident that 
+B(-x) = 8(*), 
+(5.9) 
+i.e. the delta function is even. Finally, writing 
+we can deduce that 
+8(«*)=.(1/|«|)S(*), 
+(5.10) 
+where α is any constant. 
+T h e formula (5.4) gives the normalization rule for the eigenfunctions of a 
+continuous spectrum; it replaces the condition (3.6) for a discrete spectrum. 
+We see that the functions Ψ/ and Ύ/> with f Φι are, as before, orthogonal. 
+However, the integrals of the squared moduli 
+of the functions diverge 
+for a continuous spectrum. 
+T h e functions Ψ/iq) satisfy still another relation similar to (5.4). T o derive 
+this, we substitute (5.3) in (5.1), which gives 
+v(q) = j vmvMWAq) 
+*f) <V. 
+whence we can at once deduce that we must have 
+j T A i T O i ) d/ = δ ( ? ' - ί ) · 
+(5.11) 

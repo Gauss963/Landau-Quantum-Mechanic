@@ -1,0 +1,38 @@
+§105 The classification of molecular terms 425
+between three mutually degenerate states. In accordance with the number of
+these states, this operator must have the form ti, where f is the operator of
+an angular momentum of unity (for which 2/+1 = 3) and { is a constant
+characterizing the vibrational level in question. The Hamiltonian of the
+rotational motion of the molecule is
+Bro = (P/21(J— J)?
+and, after averaging, becomes the operator
+Brot = pe Foe Soh (104.8)
+The eigenvalues of the first term give the ordinary rotational energy (103.4);
+the second term gives an unimportant constant, which does not depend on the
+rotational quantum number. The last term in (104.8) gives the desired energy
+of the Coriolis splitting of the vibrational level. The eigenvalues of the
+quantity J.1 are calculated in the usual way; it has (for a given J) three
+different values corresponding to the values J+1, J—1, J of the vector
+J+1. The result is
+Ecor/+) = —A°tJ]I,
+EcorY- = AY(J+1)/I, (104.9)
+Eco) = hPt/I.
+§105. The classification of molecular terms
+The wave function of a molecule is the product of the electron wave func-
+tion, the wave function of the vibrational motion of the nuclei, and the rota-
+tional wave function. We have already discussed the classification and types
+of symmetry of these functions separately. It now remains to examine
+the question of the classification of molecular terms as a whole, i.e. of the
+possible symmetry of the total wave function.
+It is clear that, if the symmetry of all’ three factors with respect to some
+transformation is given, the symmetry of the product with respect to that
+transformation is determined. For a complete description of the symmetry of
+the state, we must also specify the behaviour of the total wave function when
+the coordinates of all the particles in the molecule (electrons and nuclei)
+are inverted simultaneously. The state is said to be negative or positive,
+according as the wave function does or does not change sign under this
+transformation.t
+It must be remembered, however, that the characterization of the state
+with respect to inversion is significant only for molecules which do not
++ We use the same customary, though unfortunate, terminology as for diatomic molecules
+(§86).

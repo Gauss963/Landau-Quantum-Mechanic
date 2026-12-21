@@ -1,0 +1,32 @@
+186 
+The Quasi-Classical 
+Case 
+«0 
+fit = j 
+Ψι/Φ***-
+§51 
+(51.1) 
+F I G . 17 
+According to (47.5), the wave function φι in the regions on both sides of 
+the turning-point .ν = αχ, but not in its immediate neighbourhood, is of the 
+form 
+(51-2) 
+and similarly for φ% (replacing the suffix 1 by 2). 
+However, the calculation of the integral (51.1) by substituting in it these 
+asymptotic expressions for the wave functions would not give the correct 
+result. 
+T h e reason is, as we shall see below, that this integral is an exponen­
+tially small quantity, whereas the integrand is not itself small. 
+Hence even a 
+relatively small change in the integrand will in general change the order of 
+magnitude of the integral. 
+This difficulty can be circumvented as follows. 
+We represent the function φ2 as a sum φ2 = φ%" +^a~> expressing the cosine 
+(in the region χ > ai) as the sum of two exponentials. According to (50.2), we 
+have 
+(51.3) 
+χ 
+for χ > al, 
+φχ = 
+cos^- J />t d * — , 
+J 

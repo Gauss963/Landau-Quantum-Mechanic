@@ -1,0 +1,44 @@
+§104 Interaction between the vibrations and the rotation of the molecule 423
+hand side is not the complete derivative, with respect to time, of any function
+of the coordinates. Hence the above equation cannot be integrated with
+respect to time in such a way as to be formulated as the vanishing of some
+function of the coordinates. This, however, is necessary if a reasonable
+definition of the concepts of ‘‘pure vibrations” and “pure rotation” is to be
+possible.
+As a definition of the absence of rotation, we must therefore use the
+condition
+= mryxv = 0, (104.4)
+where rp are the radius vectors of the equilibrium positions of the particles.
+Putting r = ry+u, where u are the displacements in small vibrations, we
+have v= =u. The equation (104.4) can be integrated with respect to
+time, giving
+Lmr,xu =0. (104.5)
+The motion of the molecule will be regarded as a combination of the purely
+vibrational motion, in which the condition (104.5) is satisfied, and the
+rotation of the molecule as a whole.t
+Writing the angular momentum in the form
+ZI mrxv = Lmryxv+ L muxvy,
+we see that, in accordance with the definition (104.4) of the absence of
+rotation, the vibrational angular momentum must be understood as the sum
+mux v. However, it must be borne in mind that this angular momentum,
+being only a part of the total angular momentum of the system, is not con-
+served. Hence only a mean value of the vibrational angular momentum can
+be ascribed to each vibrational state.
+Molecules having no axis of symmetry of order above the second belong to
+the asymmetrical-top type. In a molecule of this type, all the frequencies
+are simple (their symmetry groups have only one-dimensional irreducible
+representations). Hence none of the vibrational levels is degenerate. In any
+non-degenerate state, however, the mean angular momentum vanishes (see
+§26). Thus, in a molecule of the asymmetrical-top type, the mean vibra-
+tional angular momentum vanishes in every state.
+If, among the symmetry elements of the molecule, there is one axis of order
+higher than the second, the molecule is of the symmetrical-top type. Such a
+molecule has vibrations with both simple and double frequencies. The mean
+vibrational angular momentum of the former again vanishes. To the double
+frequencies, however, there corresponds a non-zero mean angular momentum
+component along the axis of the molecule.
+It is easy to find an expression for the energy of the rotational motion of the
+molecule (of the symmetrical-top type), taking into account the vibrational
+angular momentum. The operator of this energy differs from (103.5) in that
++ The translational motion 1s supposed removed from the start, by choosing a system of
+coordinates in which the centre of mass of the molecule is at rest

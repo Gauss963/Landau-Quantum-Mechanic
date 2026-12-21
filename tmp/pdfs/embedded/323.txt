@@ -1,0 +1,47 @@
+306 
+The Diatomic Molecule 
+υ 
+§80 
+F I G . 28 
+This relation is not one-to-one; if we bring together two atoms in given states, 
+we may obtain a molecule in various electron states. 
+Let us first suppose that the molecule consists of two different atoms. 
+Let 
+the isolated atoms be in states with orbital angular momenta Zq, L2 and spins 
+S v 
+S2t 
+and let 
+^ L 2. 
+T h e projections of the angular momenta on the 
+line joining the nuclei take the values M 2 = — Lv 
+—Lj + 1, ..., 
+and 
+M2 = —L 2, —L 2 + l , . . . , L2. T h e absolute value of the sum Mx+M2 
+deter­
+mines the angular momentum Λ obtained on bringing the atoms together. 
+On combining all possible values of Mx and M2l 
+we find the following values 
+for the numbers of times that we obtain the various values of Λ = \MX+M2\: 
+Λ = Lx+L% 
+twice 
+Li+La— 1 
+four times 
+Ζ,χ—Lt 
+2(2L 2+1) times 
+Ζ,χ—L 2-1 
+2(2L 2+1) times 
+1 
+2(2L 2+1) times 
+0 
+2 L 2+ 1 times. 
+Remembering that all terms with Λ Φ 0 are doubly degenerate, while 
+those with Λ = 0 are not degenerate, we find that there will be 
+1 term with Λ = Lx+Ltt 
+\ 
+2 terms with Λ = L J + L J — 1 , 
+2 L 2+ 1 terms with Λ = Ζ,χ-L, 
+> 
+(80.1) 
+2L 2-f 1 terms with Λ = Z^—L2— 1, 
+2 L 2+ 1 terms with Λ = 0; 
+' 

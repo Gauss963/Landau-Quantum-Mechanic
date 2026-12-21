@@ -1,0 +1,38 @@
+634 Inelastic Collisions §149
+veniently characterized by the quantity
+dx = E(E—Eo) don, (149.1)
+which we shall call the (differential) effective retardation; the summation
+is taken, of course, over states of both the discrete and the continuous spec-
+trum. dx relates to scattering into a given element of solid angle.t
+The general formula for the effective retardation of fast electrons is
+= al 2)? © (BE, — Ep) cnlE e105 /299
+dx = 87 Z (En — Eo)|<nJE e-'*e0|2—, (149.2)
+he) 7 @ g
+where doy has been taken from (148.9). As in the derivation of (148.23), we
+exclude from consideration the region of very small angles, and suppose that
+1 > >(vo/v)*. Then q is independent of the amount of energy transferred,
+and the sum over n can therefore be calculated in a general form.
+This is done by means of a summation theorem derived as follows. The
+matrix elements of some quantity f, a function of the coordinates, and of
+its derivative f with respect to time are related by
+(fon = —(ilh)(En—Eo) fon- (149.3)
+Hence we have
+E (En—Ea)|fonl? = E (En—Es)fonfon®
+= E (En—Eo)fon(f*)no = th E (f)on(f*)no = sh(ff*)oo.
+The wave functions of the stationary states of the atom can be taken real.
+Then the matrix elements of the function f of the coordinates are related
+by fon = fno, and for the matrix elements (149.3) we accordingly have
+= —(f)no. Thus we can also write the sum in question as
+—ih E (fon f)no & —iR(f*f)oo.
+Taking half the sum of these two equations, we have the required theorem:
+E (En—Eo)| fonl? = HAUL f+—F*f oo. (149.4)
+We apply it to the quantity
+fa teton,
+According to (19.2), its derivative with respect to time is represented by the
+operator
+f = — (h[2m) E [e4-¥o(q. Vo)+(q- Va)e*-F).
+A direct calculation gives
+Pfft = —(ihimgez.
++ Ifan electron is passing through a gas, the scattering at various atoms is independent, and
+Nd« (where N is the number of gas atoms per unit volume) is the energy lost by the electron
+in unit peth by collisions in which it deviates into the given element of solid angle.

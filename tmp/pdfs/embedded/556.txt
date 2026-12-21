@@ -1,0 +1,57 @@
+§ 131 
+Scattering at high energies 
+539 
+with the notation 
+ρ being the radius vector in the ry-plane. 
+The scattering of fast particles takes place mainly through small angles, 
+and these will be considered here. T h e change in the momentum hq 
+is 
+relatively small (q <^ k), and hence the vector q may be regarded as being 
+perpendicular to the wave vector k of the incident particle, i.e. as lying in the 
+ry-plane. T h e scattered wave is obtained by subtracting from (131.5) the 
+incident wave eiJcz (the function (131.4) for ζ = - oo). T h e amplitude for 
+scattering with wave vector k' = k + q is proportional to the corresponding 
+Fourier component of the scattered wave:f 
+(d
+2p 
+= dx dy). T h e proportionality coefficient in this expression can then 
+be derived by comparison with the limiting case of the Born approximation 
+(see below). 
+T h e calculation can also be made by a different method, which leads 
+directly to a completely definite expression. For this, we use (129.2) and 
+substitute φ from (131.4). Since, according to (45.8), 
+{2m\h
+2)UF = 
+likdF/dz, 
+we obtain for the scattering amplitude (the coefficient of eikR*jRo) 
+/ = - * _ f 
+—e-i+'axayaz 
+J 
+IniJ 
+dz
+ 
+J 
+= — \ 
+[F(z = o o ) - F ( * = - oo)>-*-'dx ay. 
+2ττί J 
+t This method of determining the scattering amplitude is analogous to the one used in the 
+discussion of Fraunhofer diffraction (Fields, 
+§61). Diffraction effects make formula (131.4) 
+inapplicable for 
+z>kax. 
+for this to be applicable, the energy need only satisfy the condition \ U\ <ξ E. 
+In §45 it has been noted that this expression is valid only for ζ <ζ ka2, and so it 
+cannot be immediately extended to distances where the asymptotic expression 
+(123.3) holds. This is not necessary, however; to calculate the scattering 
+amplitude, it is sufficient to know the wave function at distances ζ such that 
+a < ζ <^ ka2, 
+and the integral in the exponent of F(r) can be extended to 
+infinity: 
+φ = e"<*S(p), 
+(131.5) 
+/"~ J" [S(p)-l>-""d
+2/> 
+CO 
+5(p) = txp[2iS(p)], 8(p) = - J L j* Udz, 
+(131.6) 
+- oo 

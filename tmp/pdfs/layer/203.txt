@@ -1,0 +1,24 @@
+186 The Quasi-Classical Case §51
+fa= frida de, (51.1)
+(x)
+a, a
+Fic. 17
+According to (47.5), the wave function 4 in the regions on both sides of
+the turning-point x = aj, but not in its immediate neighbourhood, is of the
+form
+forx<a,, =p l=; Jno}
+(51.2)
+forx>a,, yy - Fro [ nee)
+and similarly for y, (replacing the suffix 1 by 2).
+However, the calculation of the integral (51.1) by substituting in it these
+asymptotic expressions for the wave functions would not give the correct
+result. The reason is, as we shall see below, that this integral is an exponen-
+tially small quantity, whereas the integrand is not itself small. Hence even a
+relatively small change in the integrand will in general change the order of
+magnitude of the integral. This difficulty can be circumvented as follows.
+We represent the function ¥, as a sum y, = ¥*+y,", expressing the cosine
+(in the region x > a2) as the sum of two exponentials. According to (50.2), we
+have
+forx <a, yt = mite coli jn 4s],
+“ (51.3)
+forx >a, yt =

@@ -1,0 +1,43 @@
+628 Inelastic Collisions §148
+where dz = et Xq is the component of the dipole moment of the atom.
+We see that the cross-section (for small g) is given by the squared modulus
+of the matrix element of the dipole moment for the transition which corres-
+ponds to the change in state of the atom.
+It may happen, however, that the matrix element of the dipole moment
+vanishes identically for the transition considered, on account of the selection
+rules (a forbidden transition). Then the expansion of e's must be continued
+to the next term, and we obtain
+2\ 2
+don = (=) |cnl(& xe2)]0>129 dg. (148.15)
+Let us now consider the opposite limiting case of large ¢ (gay > 1). If g
+is large, this means that the atom receives a momentum which is large com-
+pared with the original intrinsic momentum of the atomic electrons. It is
+evident from physical considerations that, in this case, we can regard the
+atomic electrons as free, and the collision with the atom as an elastic col-
+lision between the incident electron and the atomic electrons, the latter
+being originally at rest. This can also be seen from the general formula
+(148.9). For large g, the integrand in the matrix element contains rapidly
+oscillating factors e~'#", and the integral is almost zero if Y» does not contain
+asimilar factor. Such a function #, corresponds to an ionized atom, with the
+electron emitted from it with momentum —/q = p-—p'’ given by the law of
+conservation of momentum, as it would be in a collision of two free electrons.
+In a collision with a large transfer of momentum, the incident electron
+and the atomic electron may have final velocities that are comparable in
+magnitude. The exchange effect arising from the identity of the colliding
+particles therefore becomes important, although it was not taken into account
+in the general formula (148.9). The scattering cross-section for fast electrons
+when exchange is allowed for is given by formula (137.9); this formula relates
+to a coordinate system in which one of the electrons is at rest before the
+collision. For a fast electron the cosine in the last term in (137.9) may be put
+equal to unity. Multiplying by the number of electrons in the atom, Z, we
+obtain the cross-section for the collision of an electron with an atom, in the
+form
+do =4Z eyy ! — di 148.16
+“* () Sint" comO sink cost. cos Bde. (148.16)
+In this formula it is convenient to express the scattering angle in terms of
+the energy which the electrons have after the collision. As is well known,
+when a particle of energy E = }mv* collides with one of the same mass at
++ The cross-section don, summed over all directions of the angular momentum of the atom
+in the final state and averaged over the directions of the angular momentum in the initial state,
+1g what is usually of physical interest. After this summation and averaging, the square
+\<n|dz|0.|? is independent of the direction of the x-

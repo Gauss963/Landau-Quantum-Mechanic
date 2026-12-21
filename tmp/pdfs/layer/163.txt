@@ -1,0 +1,33 @@
+146 Perturbation Theory §41
+The squared modulus of the coefficient of ‘Y,'") is
+Hea ~ cos 2021) (4)
+This gives the probability of finding the system in the state ¥,() at time t. We see that it isa
+periodic tunction with frequency 22, and varies from 0 to |n/*/2*.
+For « = 0 (exact resonance) the probability (4) becomes
+4(1 = cos 2|n/¢),
+It varies periodically between 0 and 1; in other words, the system makes periodic transitions
+from the state 'Ym(® to the state Fa.
+§41. Transitions under a perturbation acting for a finite time
+Let us suppose that the perturbation V(t) acts only during some finite
+interval of time (or that V(t) diminishes sufficiently rapidly as t > +00).
+Let the system be in the nth stationary state (of a discrete spectrum) before
+the perturbation begins to act (or in the limit as t + —oo). Atany subsequent
+instant the state of the system will be determined by the function
+Y= Danke,
+k
+where, in the first approximation,
+t
+Opn = Oy) = -if Vypeies! dt for k #1,
+- (41.1)
+aug = hag? = 1m} ia at;
+the limits of integration in (40.5) are taken so that, as t > — oo, all the
+@xn) tend to zero, After the perturbation has ceased to act (or in the limit
+t + +0), the coefficients a+, take constant values ax»(00), and the system
+is in the state with wave function
+Y = Fara(co)¥,
+which again satisfies the unperturbed wave equation, but is different from
+the original function Y,(°. According to the general rule, the squared
+modulus of the coefficient @4,(00) determines the probability for the system
+to have an energy E,, i.e. to be in the Ath stationary state.
+Thus, under the action of the perturbation, the system may pass from its
+initial stationary state to any other. The probability of a transition from

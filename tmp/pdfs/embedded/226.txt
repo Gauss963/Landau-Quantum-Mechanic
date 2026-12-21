@@ -1,0 +1,66 @@
+§56 
+Spinors 
+209 
+is the metric spinor in a vector space of two dimensions. T h u s we have, for 
+example, 
+Φχβ = βχ*Φ'μ> 
+Φχ, = 
+ξΐ*ξ*ρΦ"Ρ> 
+so that φ\2 = - ^ ι
+1 = -«Α
+21, Άιι = φι2 = φ22, and so on. 
+T h e quantities βλμ themselves form an antisymmetric unit spinor of rank 
+two. It is easy to see that the values of its components remain unchanged 
+under transformations of the coordinates, and that 
+gx*g>" - δ / , 
+(56.16) 
+where δι
+1 = δ 2
+2 = 1, 82l 
+= δι
+2 = 0. 
+As in ordinary tensor algebra, there are two fundamental operations in 
+spinor algebra: multiplication, and contraction with respect to a pair of in­
+dices. T h e multiplication of two spinors gives a spinor of higher r&nk; thus, 
+from two spinors of ranks two and three, φχμ and φνρα
+% we can form a spinor 
+of rank five, φχμφνρσ. 
+Contraction with respect to a pair of indices (i.e. sum­
+mation of the components over corresponding values of one covariant and 
+one contravariant index) decreases the rank of a spinor by two. Thus, a 
+contraction of the spinor φχμ
+νρσ 
+with respect to the indices μ and ν gives the 
+spinor φχμ
+μρσ 
+of rank three; the contraction of the spinor φχμ gives the scalar 
+φχλ. 
+Here there is a rule similar to that expressed by formula (56.10):! if we 
+interchange the upper and lower indices with respect to which the contraction 
+is effected, the sign is changed (i.e. φχλ = —φλχ). Hence, in particular, it 
+follows that, if a spinor is symmetrical with respect to any two of its indices, 
+the result of a contraction with respect to these indices is zero. 
+Thus, for a 
+symmetrical spinor φλμ 
+of rank two, we have φχλ = 0. 
+A spinor of rank η symmetrical with respect to all its indices is called a 
+symmetrical spinor of rank n. From an asymmetrical spinor we can construct a 
+symmetrical one by the process of symmetrization, i.e. summation of the com­
+ponents obtained by all possible interchanges of the indices. From what has 
+been said above, it is impossible to construct (by contraction) a spinor of lower 
+rank from the components of a symmetrical spinor. 
+Only a spinor of rank two can be antisymmetrical with respect to all its 
+indices. 
+For, since each index can take only two values, at least two out of 
+three or more indices must have the same value, and therefore the compo­
+nents of the spinor are zero identically. Any antisymmetrical spinor of rank 
+two is a scalar multiple of the unit spinor ξχμ. 
+We may notice here the fol­
+lowing relation: 
+ΖλμΦν+ΒμνΦλ+ίνλΦμ =
+ 0 
+(56.17) 
+(where φ χ is any spinor), which follows from the above; this rule is simply a 
+consequence of the fact that the expression on the left is (as we may easily 
+verify) an antisymmetrical spinor of rank three. 
+T h e spinor which is the product of a spinor φχμ with itself, on contraction 

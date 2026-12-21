@@ -1,0 +1,66 @@
+126 
+Motion in a Centrally Symmetric Field 
+§36 
+12 + u2 = - 1 - _L 
+2E 
+with /i again being replaced by Ε in calculating l
+2 + u
+2. Hence 
+J '
+! - * ' = - ' (
+I 
++ 
+2 i ) - «
++
+1) 
+(where j = j \ = 72), and then Ε = - 1/2(2; + l )
+2. With the notation 
+2; + l = η, 
+η = 1, 2, 3, 
+(36.35) 
+we get the required result £ = l/2n
+2. T h e degree of degeneracy of the levels 
+is (2ji + l)(2/2 + 1 ) = (2/ - h i )
+2 = n
+2, as it should be. Lastly, since 1 = j i +J2, 
+for a given value of j \ = 72 = 4(
+w"~ 
+the orbital angular momentum / takes 
+values from 0 to 2j = η - l.t 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the probability distribution of various values of the momentum 
+in the ground state of the hydrogen atom. 
+SOLUTION.J 
+T h e wave function of the ground state is φ = RioYoo = (l/V*r)*- f. 
+T h e 
+wave function of this state in the ρ representation is then given by the integral 
+*(P) - 
+\4>{r)e 
+»'dV 
+(see (15.10)). The integral is calculated by changing to spherical polar coordinates with the 
+polar axis along p; the result is 
+t The "accidental" degeneracy of levels with different values of / occurs also for motion 
+in a centrally symmetric field U = \mwlrl 
+(a three-dimensional oscillator; see §33, Problem 
+4). This degeneracy is likewise due to the extra symmetry of the Hamiltonian. In this case, 
+the symmetry arises because in fi « £*/2m + \τηωχτι 
+both the operators f>I and the coordi­
+nates Xi occur as sums of squares. If they are replaced by the operators 
+mwXi + ibi 
+at 
+« 
+ϊ — i - l t 
+\/(2mhw) 
+V(2mAcu) 
+we obtain 
+ft 
+= h«>[*\ 
+a + j]. 
+This is invariant under any unitary transformations of the operators AI + and AI forming a 
+group that is wider than that of the three-dimensional rotations (under which the particle 
+Hamiltonian is invariant in any centrally symmetric field). 
+The specific property of the Coulomb and oscillator fields in quantum mechanics (presence 
+of accidental degeneracy) is in correspondence with the fact that in classical mechanics closed 
+particle trajectories exist in these (and only these) fields. 
+X In Problems 1 and 2, atomic units are used. 

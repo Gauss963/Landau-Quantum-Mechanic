@@ -1,0 +1,55 @@
+326 
+The Diatomic Molecule 
+§84 
+n . § 
+=AtL.&IK(K+l). 
+Finally, the eigenvalue of the product Κ . S, according to the general formula 
+(31.3), is 
+K . S =l\JU+l)-K(K+Y)-S(S+l)]. 
+(84.4) 
+As a result, we arrive at the following expression for the required mean 
+value of the energy of the spin-axis interaction: 
+A(r)A[J(J+1)-S(S+ 
+l)-K(K+ 
+l)]/2K(K+l) 
+= 
+A(r)A[(J-S)(J+S+\)}l2K(K+\)-lA(r)A. 
+This expiession must be added to the energy (84.2). The term \A{r)A, 
+being 
+independent of Κ and / , can be included in U(r)1 so that we have finally for 
+the effective potential energy the expression 
+UK(r) 
+= U(r)+B(r)K(K+l)+A(r)A(J^S)(J^S+l)l2K(K+iy 
+(84.5) 
+An expansion in powers of ξ = r—r e gives, in the usual manner, an expres­
+sion for the energy levels of the molecule in case b: 
+Ε = 
+υ € + η ω ε ( ν + ^ ) + Β ε Κ ( Κ + \ ) + Α ε Α ( ] - 8 ) ( ] + 5 + 1 ) Ι 2 Κ ( Κ + 1 ) . 
+(84.6) 
+As has been pointed out in the previous section, the spin-orbit interaction 
+for Σ terms does not give a multiplet splitting in the first approximation, and 
+to determine the fine structure we must take into account the spin-spin 
+interaction, whose operator is quadratic with respect to the spins of the elec­
+trons. We are at present interested not in this operator itself, but in the result 
+of averaging it with respect to the electron state of the molecule, as was done 
+for the operator of the spin-orbit interaction. It is evident from considera­
+tions of symmetry that the required averaged operator must be proportional 
+to the squared projection of the total spin of the molecule on the axis, i.e. 
+it can be written in the form 
+«(r) (§.n) 2, 
+(84.7) 
+A(r)n . S, which is proportional to the projection η . S of the spin operator 
+on the axis of the molecule. 
+Next we average this operator with respect 
+to the rotation of the molecule, taking the direction of the spin vector 
+to be arbitrary; then η . § = ή . S. 
+The mean value ή is a vector which, 
+from considerations of symmetry, must have the same direction as the 
+"vector" K, the only vector which characterizes the rotation of the molecule. 
+T h u s we can write 
+ή = constant χ R. 
+T h e coefficient of proportionality is easily determined by multiplying both 
+sides of this equation by R; noting that the eigenvalues of η . Κ and Κ
+2 are 
+respectively Λ (see (82.4)) and K(K+ 
+1), we find 

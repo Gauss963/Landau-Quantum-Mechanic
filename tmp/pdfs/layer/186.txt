@@ -1,0 +1,35 @@
+§47 Boundary conditions in the quasi-classical case 169
+plane of the complex variable x. On this semicircle,
+x-a = ped, i V(x-a) dx = $p9/2(cos 3$+1 sin 34),
+the phase ¢ varying from 0 to 7. The exponential factor in (47.4) at first
+(for 0 < ¢ < §) increases in modulus, and then decreases to modulus 1. At
+the end of the semicircle the exponent becomes purely imaginary, equal to
+- iJ V(2m|Fol(a—x)] dx = - iJ p(s) dx.
+In the coefficient of the exponential in (47.4), the change along the semicircle
+ie
+(#-a@)-1/4 + (a—x) Whe -tn/4,
+Thus the whole function (47.4) becomes the second term in (47.2) with
+coefficient Cz = $Ce-t/4,
+The fact that by passing through the upper half-plane it is possible to
+determine only the coefficient Cz in (47.2) has a simple explanation. If we
+follow the variation of the function (47.2) along the same semicircle in the
+opposite direction (from left to right), we see that at the beginning the first
+term rapidly becomes exponentially small in comparison w'th the second
+term. But the quasi-classical approximation does not allow us to include
+exponentially small terms in y superimposed on the large principal term, and
+this is why the first term in (47.2) is “‘lost’’ in the passage along the semicircle.
+To determine the coefficient C1, we must pass from right to left along a
+semicircle in the lower half-plane of the complex variable x. In a similar
+manner, we find that formula (47.4) then becomes the first term in (47.2)
+with coefficient Cy = }$Ce!*/4.
+Thus the wave function (47.1) for x > a@ corresponds to the function
+z
+y= Ecos (; | pax in)
+forx < a. This rule of correspondence may be written in a form independent
+of the side of the turning-point on which the classically inaccessible region
+lies:
+rare foe] ofa foe-e|
+—— exp {--! dx! — cos <- dxi— 47.5
+wai | i? jie beens he
+for U(x) > E for U(x) < E
+(H. A. Kramers 1926).

@@ -1,0 +1,62 @@
+§84 
+Multiplet terms 
+327 
+P R O B L E M S 
+PROBLEM 1. Determine the multiplet splitting of a 3Σ term in case b (11. A. Kramers 
+1 9 2 9 ) . 
+SOLUTION. 
+T h e required splitting is determined by the operator ( 8 4 . 7 ) , which must be 
+averaged with respect to the rotation of the molecule. 
+W e write it in the form α«η<π*£<.$*, 
+where a, = a(ro). Since the vector S is conserved, only the products π<π* need be averaged. 
+According to the formula derived in § 2 9 , Problem, we have 
+mnk = 
+h ... ; 
+(2A>l)(2/C4-3) 
+here we have not written out the terms proportional to S<* whose contribution to the energy 
+is independent of J and therefore does not cause any splitting of the type under 
+consideration. 
+T h u s the splitting is given by the operator 
+$i§k{ZiRk+£*&)· 
+(2K-l)(2iC+3) 
+Since § commutes 
+with 
+where the eigenvalue S . Κ is given by (84.4). 
+We also have 
+- (S. 
+K)*-i($i&-S*A)i«iki& 
+= (S . K)2 + 
+\eikieikmSmki 
+= (S.K)2 + S.K. 
+where a(r) is again some function of the distance r, characterizing the given 
+electron state. Symmetry allows also a term proportional to §
+2, but this is 
+immaterial since the absolute value of the spin is just a constant. 
+We shall 
+not pause here to derive the lengthy general formula for the splitting due to 
+the operator (84.7); in Problem 1 of this section we give the derivation of the 
+formula for triplet Σ terms. 
+The doublet Σ terms form a special case. According to Kramers' theorem 
+(§60), the double degeneracy in a system of particles with total spin S = \ 
+certainly persists, even when the internal relativistic interactions in the system 
+are fully allowed for. 
+Hence the
+ 
+2 Σ terms remain unsplit, even when we 
+take account of both the spin-orbit and the spin-spin interaction, and in any 
+approximation. 
+T h e splitting is obtained here only by taking into account the relativistic 
+interaction of the spin with the rotation of the molecule; this effect is very 
+small. 
+T h e averaged operator of this interaction must evidently be of the 
+form yR . §, and its eigenvalues are determined by the formula (84.4), in 
+which we must put S = 
+/ = K±\. 
+As a result, we obtain for the
+ 
+2Σ 
+terms the formula 
+Ε = U0+hv.(v+i)+B,K(K+l)±iy(K+i); 
+(84.8) 
+a constant — {γ is included in 
+Ue. 

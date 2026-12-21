@@ -1,0 +1,49 @@
+560 
+Elastic Collisions 
+§ 134 
+t We may note that this shows the physical necessity for Γ to be positive, a condition which 
+is automatically satisfied on account of the boundary condition imposed at infinity on the 
+solution of the wave equation, or by the equivalent (see §130) rule of passage round poles in 
+the formulae of perturbation theory- Let transitions from the discrete level η to the states ν 
+of the continuous spectrum be caused by a constant perturbation V. Then the second-order 
+correction to the energy level is 
+J £ » « » - £ , + ,Ό 
+cf. (38.10) The rule (43.10) gives 
+Γ 
+- 2 i m £ n< 2 > = 2π J I Γ η ν| 2 δ ( £ n« » - £ v) a \ , 
+in agreement with (43.1) for the transition probability. 
+the energy must be real. On the contrary, by solving Schrodinger's equa­
+tion, we obtain a set of complex values, which we write in the form 
+Ε = £ 0- i i T , 
+(134.1) 
+where E0 and Γ are two constants, which are positive (see below). 
+It is easy to see the physical significance of the complex energy values. 
+T h e time factor in the wave function of a quasi-stationary state is of the form 
+eAilh)Et 
+=
+ 
+e
+-(i/h)E,te^r 
+/h)t/2m 
+Hence all the probabilities given by the squared modulus of the wave function 
+decrease with time as e-
+{r/h)t.-f 
+In particular, the probability of 
+finding 
+the particle "inside the system" decreases according to this law. Thus Γ 
+determines the lifetime of the state; the disintegration probability per unit 
+time is 
+tv = Γ/Λ. 
+(134.2) 
+At large distances the wave function of the quasi-stationary state (the 
+outgoing wave) contains the factor 
+exp[z>V{2m(£0-^T)}/*], 
+which increases exponentially as r 
+oo (the imaginary part of the root 
+is negative). Hence the normalization integral J \φ\2 dV for these functions 
+diverges. It may be noted, incidentally, that this resolves the apparent 
+contradiction between the decrease with time of \φ\2 and the fact that the 
+normalization integral can be shown from the wave equation to be a constant. 
+Let us ascertain the form of the wave function which describes the motion 
+of a particle with energy close to one of the quasi-discrete levels of the system. 
+As in §128, we write down the asymptotic form (at large distances) of the 

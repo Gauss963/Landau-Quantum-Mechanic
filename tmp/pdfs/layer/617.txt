@@ -1,0 +1,49 @@
+600 Inelastic Collisions §142
+where g; is the total scattering cross-section, and we have used the optical
+theorem (142.10). This expression corresponds to the obvious result that the
+intensity of the wave is damped according to the law
+ike|2 ~ e-Noit/V,
+etka]? we .
+As well as the absorption, the refractive index (142.18) also determines (by
+its real part) the law of refraction of the beam on entering and leaving the
+scattering medium.t
+PROBLEM
+Neutrons are scattered by a heavy nucleus whose radius a is large compared with the wave-
+length of the neutrons (ka > 1). It is assumed that all neutrons incident with orbital angular
+momentum | <ka = lo (i.e. with impact parameter p = filmu = Ik <a) are absorbed
+by the nucleus, while those with / > /o do not interact with it at all. Determine the cross-
+section for elastic scattering through small angles.
+SoLUuTION. Under the conditions stated, the motion of the neutrons is mainly quasi-
+classical, and elastic scattering results from a slight deflection entirely analogous to Fraun-
+hofer diffraction of light by a black sphere. The required cross-section can therefore be
+written immediately from the known solution of the diffraction problem:t
+J3(kad)
+do, = na? do.
+7G
+‘The same result can also be derived from (142.3). According to the conditions of the
+problem, we have S; = 0 for /</, and S; = 1 for />/o. The elastic scattering amplitude is
+therefore
+a
+1
+10) = - me (21+ 1)P;(cos).
+The chief part in the sum is played by the terms with large J. We therefore write 2/ in place
+of 2/+1, use the approximate expression (49.6) for P1 (cos @) with @ small, and change from
+summation to integration:
+£8)
+4
+i
+a feaenat
+i
+= gio/(6lo)
+t+ An interesting example of the application of (142.17) is the displacement of the higher
+levels of an alkali-metal atom in a gas. In a highly excited state, the valency electron is at a
+mean distance 7 from the centre of the atom that is large compared with the dimensions a of
+both the rest of the atom and the neutral gas atoms. The latter atoms within a sphere of
+radius ~7 act as scattering centres for the valency electron and shift its energy level by an
+amount (142.17). Since the de Broglie wavelength of the excited valency electron is also large
+in comparison with a, the amplitude f(0, E) + —a, where a is the scattering length; cf.
+(132.9), Thus this effect displaces the levels by a constant amount 2#h*av/m, where m is the
+electron mass and y the number density of the gas particles (E. Fermi 1934).
+1 See Fields, §61, Problem 3 (the problem of diffraction from a black sphere is equivalent
+to that of diffraction from a circular aperture cut in an opaque screen). The cross-section is
+obtained by dividing the intensity of the diffracted waves by the incident flux density.

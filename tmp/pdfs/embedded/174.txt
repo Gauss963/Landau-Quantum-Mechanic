@@ -1,0 +1,61 @@
+§44 
+The uncertainty relation for energy 
+157 
+§44. T h e u n c e r t a i n t y relation for e n e r g y 
+Let us consider a system composed of two weakly interacting parts. 
+We 
+suppose that it is known that at some instant these parts have definite values 
+of the energy, which we denote by Ε and * respectively. 
+Let the energy be 
+measured again after some time interval Δί; the values E\ € obtained are 
+in general different from £, c. It is easy to determine the order of magnitude 
+of the most probable value of the difference E' + * — £—c which is found as a 
+result of the measurement. 
+According to formula (42.3) with ω = 0, the probability of a transition of 
+the system (after time /), under the action of a time-independent perturbation, 
+from a state with energy Ε to one with energy E' is proportional to 
+Hence we see that the most probable value of the difference 
+—Ε is of the 
+order of hjt. 
+Applying this result to the case we are considering (the perturbation being 
+the interaction between the parts of the system), we obtain the relation 
+T h u s the smaller the time interval Δ/, the greater the energy change that is 
+observed. 
+It is important to notice that its order of magnitude 
+is inde­
+pendent of the amount of the perturbation. 
+T h e energy change determined 
+by the relation (44.1) will be observed, however weak the interaction between 
+the two parts of the system. This result is peculiar to quantum theory and has 
+a deep physical significance. 
+It shows that, in quantum mechanics, the law 
+of conservation of energy can be verified by means of two measurements only 
+to an accuracy of the order of /ζ/Δ/, where Δ* is the time interval between the 
+measurements. 
+The relation (44.1) is often called the uncertainty relation for energy. 
+How­
+ever, it must be emphasized that its significance is entirely different from 
+that of the uncertainty relation Δ/>Δχ ^ h for the coordinate and momen­
+tum. 
+In the latter, Δ/> and Δ.* are the uncertainties in the values of the 
+momentum and coordinate at the same instant; they show that these two 
+quantities can never have entirely definite values simultaneously. 
+T h e 
+energies Et c, on the other hand, can be measured to any degree of accuracy 
+at any instant. 
+T h e quantity ( f + c) — ( £ ' + e ' ) in (44.1) is the difference 
+between two exactly measured values of the energy E+€ at two different 
+instants, and not the uncertainty in the value of the energy at a given instant. 
+If we regard Ε as the energy of some system and € as that of a "measuring 
+apparatus", we can say that the energy of interaction between them can be 
+taken into account only to within hf&t. Let us denote by Δ £ , Δ*, ... the 
+errors in the measurements of the corresponding quantities. 
+In the favour­
+able case when e> t are known exactly (Δ* = Δβ' = 0), we have 
+s i n
+2[ ( F - £ ) / / 2 £ ] / ( F - £ )
+2. 
+| £ + €_ £ ' _ €' | Δ ί ~ / z . 
+(44.1) 
+1(E-E')~hl±t. 
+(44.2) 

@@ -1,0 +1,55 @@
+§43 
+Transitions in the continuous spectrum 
+155 
+Λ1/ 
+E, 
+T h e time factor in (43.3) shows that this function belongs, as it should, to 
+the same energy E\ as the original unperturbed function. In other words, the 
+function 
+* * = ^(0)+ 
+L
+ 
+νΐ 
+jf
+{o)d^ 
+satisfies Schrodinger's equation 
+(J?o + fO<Ai = Είφί. 
+It is therefore natural that the expression obtained should correspond exactly 
+to (38.8).f 
+T h e calculations given above correspond to the first approximation of 
+perturbation theory. It is not difficult to calculate the second approximation 
+as well. T o do this, * e must derive the formula for the next approximation 
+to Ψί; this is easily effected by using the method of §38 (now that we know the 
+method of dealing with the "divergent" integrals). A simple calculation 
+gives the formula 
+fr<0> dvf 
+\ e . m
+)
+E
+i
+t 
+(
+4
+3 
+5) 
+Ef-Ef+iOJ
+ 
+v 
+Comparing this expression with formula (43.3), we can write down the 
+corresponding formula for the probability (or, more precisely, the number) 
+t With this formula, the way in which the integral is to be taken can be found from the 
+condition that the asymptotic expression for φι at large distances should contain only an 
+outgoing (and not an ingoing) wave (see §136). 
+In the limit as λ -+ 0, the factor ext 
+becomes unity. T h e term +/0, denoting 
+the limit of iX as λ tends to zero from positive values, determines the manner 
+of integration with respect to the variable Ef (dEf occurs as a factor in dvy 
+together with the differentials of other quantities which describe the states of 
+the continuous spectrum). 
+Without the term ζλ, the integrand in (43.3) 
+would have a pole at Ef = Eu near which the integral would diverge. T h e 
+term ζλ moves this pole into the upper half-plane of the complex variable Ef. 
+After the limit λ -> 0 is taken, the pole returns to the real axis, but we know 
+that the path of integration must pass beneath it: 
+E,-
+(43.4) 

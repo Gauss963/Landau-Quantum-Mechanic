@@ -1,0 +1,48 @@
+324 
+The Diatomic Molecule 
+§83 
+Uj{r) = 
+U(r)+A(r)Q+B(r)(J-L-S)* 
+= t7(r)+i4(r)Q+B(r)[J«-2J. (L+ S)+L*+2L. S + S 2]. 
+The eigenvalue of J 2 is / ( / + 1). Next, by the same argument as in §82, we 
+have 
+L = ηΛ, 
+S = ηΣ, 
+(83.4) 
+and also (J—L—§) . η = 0, whence we have for the eigenvalues 
+J . n = ( L + S ) . n = Λ + Σ = Ω. 
+(83.5) 
+Substituting these values, we find 
+Uj(r) 
+= 
+1 7 ( Γ ) + Λ ( Γ ) Ω + * ( Γ ) ^ 
+The averaging with respect to the electron state is effected by means of the 
+wave functions of the zero-orderf approximation. 
+In this approximation, 
+however, the magnitude of the spin is conserved, and hence S 2 = 
+5 ( 5 + 1 ) . 
+The wave function is the product of the spin and coordinate functions; hence 
+the averaging of the angular momenta L and S takes place independently, and 
+we obtain 
+L . S = A n . S = ΛΣ. 
+Finally, the mean value of the squared orbital angular momentum L 2 is 
+independent of the spin, and is some function of r characterizing the given 
+(unsplit) electron term. 
+All the terms which are functions of r but indepen­
+dent of / and Σ can be included in C/(r), while the term proportional to Σ 
+(or, what is the same thing, to Ω) can be included in the expression A(r)Q. 
+Thus we have for the effective potential energy the formula 
+Uj(r) - C/(r)+^(r)n+5(r)[/(/+l)-2Q 2]. 
+(83.6) 
+t That is, the zero-order approximation with respect to both the effect of the rotation of 
+the molecule and the spin-axis interaction. 
+When the multiplet splitting has been determined, we can take account of 
+the rotation of the molecule as a perturbation, just as in the derivation given 
+at the beginning of §82. T h e angular momentum of the rotation of the nuclei 
+is obtained from the total angular momentum by subtracting the orbital 
+angular momentum and spin of the electrons. 
+Hence the operator of the 
+centrifugal energy now has the form 
+B(r)(J-L-S)>. 
+Averaging this quantity with respect to the electron state and adding to 
+(83.3), we obtain the required effective potential energy Uj(r): 

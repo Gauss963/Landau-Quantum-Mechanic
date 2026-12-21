@@ -1,0 +1,65 @@
+118 
+Motion in a Centrally Symmetric Field 
+§36 
+DISCRETE SPECTRUM 
+Instead of the parameter Ε and the variable r, we introduce the new 
+quantities 
+η = 1/V(-2£), 
+ρ = 2r/n. 
+(36.3) 
+For negative energies, π is a real positive number. T h e equation (36.2), on 
+making the substitutions (36.3), becomes 
+2 
+r 
+η 
+' ( / + 1 ) Ί 
+R"+-R'+\ 
+— 
+- \R =0 
+(36.4) 
+Ρ 
+L 
+ρ 
+p% 
+J 
+(the primes denote differentiation with respect to p). 
+For small p, the solution which satisfies the necessary conditions of finite-
+ness is proportional to pl (see (32.15)). T o calculate the asymptotic be­
+haviour of R for large p, we omit from (36.4) the terms in 1/p and 1/p
+2 and 
+obtain the equation 
+R" = iR, 
+whence R = £
+± i P. 
+T h e solution in which we are interested, which vanishes 
+at infinity, consequently behaves \» e~*p for large p. 
+It is therefore natural to make the substitution 
+R = ple~pihv(p\ 
+(36.5) 
+when equation (36.4) becomes 
+pw"+(2l+2-p)w'+(n-l-l)w 
+= 0. 
+(36.6) 
+t If m = 9 1 1 χ 1 0 ~ 2e g is the mass of the electron, and α β e1 (where e is the charge on 
+the electron), the Coulomb units are the same as what are called atomic units. 
+T h e atomic 
+unit of length is 
+tflme* 
+= 0 - 5 2 9 x 1 0 - · cm 
+(what is called the Bohr radius). 
+The atomic unit of energy is 
+meK\h% 
+- 4-36 X l 0 " 11 erg = 27-21 electron-volts. 
+A quantity equal to one half of this unit is called a rydberg. 
+The atomic unit of charge is 
+e = 4-80 χ 1 0 " 10 esu. We formally obtain the formulae in atomic units by putting e = m = 
+h = 1. For α = Ze* the Coulomb and atomic units are no? the same. 
+All the remaining units are derived from these; thus the unit of energy is 
+ma*/*
+1. 
+From now on, in this section and the following one, we shall always (unless 
+explicitly stated otherwise) use these units.f 
+Equation (36.1) in the new units is 
+d2R 2 dR l{l+\) 
+/ 
+1\ 

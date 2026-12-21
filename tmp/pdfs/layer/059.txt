@@ -1,0 +1,38 @@
+42 Energy and Momentum §15
+arbitrary function ¢(rj, r2, ...) of the coordinates of the particles, under
+such a transformation, becomes the function
+$(r, +54, ry+5r, ...) = Y(ry, 42, ...) dr. z Vad
+= (148. E Vat tay +)
+(Vadenotes the operator of differentiation with respect tora). The expression
+146r. z Ve
+is the operator of an infinitely small displacement, which converts the
+function ¥(r1, re, ...) into the function
+(rt, +6, r,+r, ... ).
+The statement that some transformation does not change the Hamiltonian
+means that, if we make this transformation on the function Ay, the result is
+the same as if we make it only on the function y and then apply the operator 7.
+Mathematically, this can be written as follows. Let O be the operator which
+effects the transformation in question. Then we have O(Ay) = H(Oy), whence
+OR-RO =0,
+i.e. the Hamiltonian must commute with the operator O.
+In the case considered, the operator O is the operator of an infinitely
+small displacement. Since the unit operator (the operator of multiplying
+by unity) commutes, of course, with any operator, and the constant factor 6r
+can be taken in front of A, the condition OH — HO = 0 reduces here to
+(& V)A-AME Ve) = 0. (15.1)
+As we know, the commutability of an operator (not containing the time
+explicitly) with A’ means that the physical quantity corresponding to that
+operator is conserved. The quantity whose conservation for a closed system
+follows from the homogeneity of space is the momentum of the system (cf.
+Mechanics, §7). Thus the relation (15.1) expresses the law of conservation
+of momentum in quantum mechanics; the operator Z Vg must correspond,
+apart from a constant factor, to the total momentum of the system, and
+each term Vg of the sum to the momentum of an individual particle.
+The coefficient of proportionality between the operator f of the momentum
+of a particle and the operator V7 can be determined by means of the passage
+to the limit of classical mechanics, and is — ih:
+B= -iAV, (15.2)
+or, in components,
+fa =—ihajax, f, = —ihd/ay, p, = —ihd/az.
+Using the limiting expression (6.1) for the wave function, we have
+p¥ = -ik(/h) YVS = YVS,

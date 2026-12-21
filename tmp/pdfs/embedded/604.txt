@@ -1,0 +1,55 @@
+§140 
+Scattering with spin-orbit interaction 
+587 
+In the Born approximation, the scattering has a further symmetry; 
+the 
+probabilities of processes differing by the interchange of the initial and 
+final states, without change in the signs of the momenta and spin components 
+of the particles as in time reversal, are the same (see §126). Combining this 
+property with the reciprocity theorem, we find that the scattering is sym­
+metrical with respect to a change in sign of all the momenta and spin com? 
+ponents, without interchange. Hence we easily conclude that in the Born 
+approximation there can be no polarization in the scattering of any unpolar-
+ized beam by an unpolarized target. For, under the transformation men­
+tioned, the polarization vector Ρ changes sign, while the unit vector k χ k \ 
+whose direction must be the same as that of P, remains unaltered. Thus the 
+property noted above for the scattering of particles with spin \ by particles 
+with spin zero is actually a general one. 
+In the case of arbitrary spins of the colliding particles, the general formulae 
+for the angular distributions are very complicated, and we shall not pause to 
+derive them here, but merely calculate the number of parameters by which 
+these distributions must be determined. 
+T h e case considered above of a collision between particles of spin £ and 
+0 has, in particular, the property that to given values of j and the parity there 
+corresponds only one state of the system of two particles (apart from the 
+unimportant orientation of the total angular momentum in space). 
+Each 
+such state leads to one real parameter (the phase δ) in the scattering ampli­
+tude. For other spins there are in general several different states with the 
+same total angular momentum J and parity; 
+these states differ in 
+the 
+values of the total spin S of the particles and the orbital angular momentum 
+/ of their relative motion. Let the number of such states be n. It is easy to 
+see that each such group of states contributes ln(n+l) 
+real parameters in 
+the scattering amplitude. For the S-matrix is, with respect to these states, 
+a matrix having unitary symmetry (owing to the reciprocity theorem), with 
+η . η complex elements. T h e number of independent quantities in this matrix 
+is conveniently calculated by noting that, if the operator .§ is written in the 
+form .§ = exp(/$), the unitarity condition is automatically satisfied when R is 
+any Hermitian operator (see (12.13)). If the matrix S is symmetrical, so is the 
+matrix R> which, being Hermitian, is therefore real, and a real symmetrical 
+matrix has \n(n + 1) independent components. 
+As an example, for two particles with spins £ the number η = 2: 
+for 
+given / there are in all four states, two with I = J and total spin S = 0 or 
+1, and two with / = J ± 1 , . S = 1 . It is evident that two of these states are 
+even (/ is even) and two are odd (/ is odd). 
+T h e general form of the scattering amplitude for particles with spin J, 
+as an operator relating to the spin variables of the two particles, is easily 
+written down from the necessary invariance conditions: it must be a scalar 
+invariant under time reversal. T o construct this expression we have the 
+two axial vectors si and S2 of the particle spins and two ordinary (polar) 
+vectors η and n'. Each of the operators Si and S2 must appear linearly in the 
+amplitude, since any function of an operator of spin J can be reduced to a 

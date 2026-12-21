@@ -1,0 +1,62 @@
+§76 
+An atom in an electric 
+field 
+285 
+in the sign of Mj 
+are degenerate as before. For an atom in a homogeneous 
+external electric field is symmetrical with respect to reflection in any plane 
+passing through the axis of symmetry (i.e. the axis passing through the nucleus 
+in the direction of the field; we shall take this as the s-axis). Hence the states 
+obtained from one another by such a reflection must have the same energy. 
+On reflection in a plane passing through some axis, however, the angular 
+momentum about this axis changes sign (the direction of a positive revolution 
+about the axis becomes that of a negative one). 
+We shall suppose that the electric field is so weak that the additional energy 
+due to it is small compared with the distances between neighbouring energy 
+levels of the atom, including the 
+fine-structure 
+intervals. 
+Then, in order to 
+calculate the displacement of the levels in the electric field, we can use the 
+perturbation theory developed in §§38 and 39. 
+Here the perturbation 
+operator is the energy of the system of electrons in the homogeneous field <?, 
+and this is 
+V= 
+- d . 
+g= 
+-Sdz, 
+(76.1) 
+where d is the dipole moment of the system. In the zeroth approximation, 
+the energy levels are degenerate (with respect to directions of the total angular 
+momentum); in the present case, however, this degeneracy is unimportant, 
+and in applying perturbation theory we can proceed as if we were dealing 
+with non-degenerate levels. This follows from the fact that, in the matfix 
+of the quantity dz (as in that of the ^-component of any vector), only the 
+elements for transitions without change of Mj are not zero (see §29), and hence 
+states with different values of Mj 
+behave independently when perturbation 
+theory is applied. 
+T h e displacement of the energy levels is determined, in the first approxi­
+mation, by the diagonal matrix elements of the perturbation. 
+But all the 
+diagonal matrix elements of the dipole moment vanish (§75). Thus the 
+splitting of the levels in an electric field is a second-order effect with respect 
+to the field.f 
+Being quadratic in the field, the displacement ΔΕη of the level En must be 
+of the form 
+Δ £ η = - *αι*<»>*Α, 
+(76.2) 
+where α ^ ( η) is a symmetrical tensor of rank two; taking the 2-axis in the 
+direction of the field, we obtain 
+Δ£„ = - J « f 
+(76.3) 
+T h e tensor xuc{n) is also thepolarizability 
+of the atom in the external field: 
+taking the parameters λ in the general formula (11.16) to be the components 
+of the vector 
+and putting Η = H[)-<$xdiy we find that the mean value 
+f T h e hydrogen atom forms an exception; here the Stark effect is linear in the Held (see 
+the next section). T h e atoms of other elements, when in highly excited states (and therefore 
+hydrogen-like; see §68), behave like hydrogen in sufficiently strong 
+fields. 

@@ -1,0 +1,49 @@
+§148 
+Inelastic collisions between fast electrons and atoms 
+625 
+atom. In deriving the general formulae, we can consider these two cases 
+together. 
+We start (as in § 126) from the general formula for the transition probability 
+between states of the continuous spectrum, and apply it to the system 
+consisting of the incident electron and the atom. Let ρ, p' be the momenta 
+of the incident electron before and after the collision, and E0, En the cor­
+responding energies of the atom. 
+For the transition probability, we have 
+instead of (126.9) the expression 
+du>n = | l | < r t (p ' | ( / | 0 1p > | 2 8 ( ^ £ - 2 + ^ - £ o ) ^ -
+3 , 
+(148.1) 
+where the matrix element is that of the energy of interaction between the 
+incident electron and the atom, 
+U = Z*2/r- f**/|r-r a|; 
+α-1 
+here r is the radius vector of the incident electron, ra those of the atomic 
+electrons; the origin is at the nucleus of the atom, and m is the mass of the 
+electron. 
+T h e wave functions ψρ, φρ. of the electron are determined by the previous 
+formulae (126.10), (126.11); then dw is the cross-section da for the collision. 
+The wave functions of the atom in the initial and final states we denote 
+by 0o, Φη- If the final state of the atom belongs to the discrete spectrum, 
+then φη (like φο) is normalized to unity in the usual manner. If, on the other 
+hand, the atom enters a state of the continuous spectrum, the wave function 
+is normalized by the delta function of the parameters ν which determine these 
+states (these parameters may be, for instance, the energy of the atom, and the 
+momentum components of the electron which leaves the atom in the ioniza­
+tion), T h e cross-sections thus obtained give the probability of a collision 
+in which the atom enters states of the continuous spectrum lying in the range 
+of parameters between u and i> + dv. 
+Integration of (148.1) over the absolute magnitude />' gives 
+d < 7n 
+= 
+4 ^ K ' , p ' i c /i 0 p > i 2 d o' ' 
+where p' is determined from the law of conservation of energy: 
+(/>2-/>'2)/2m = En-Eo. 
+(148.2) 
+Substituting in the matrix element the wave functions of the electron from 
+(126.10), (126.11), we obtain 
+άβα 
+= 
+c / i"" 1 'Φλ*Ψο d r d ν 
+2 d o' 
+( 1 4 8
+· 3 ) 

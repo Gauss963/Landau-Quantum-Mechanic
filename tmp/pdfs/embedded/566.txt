@@ -1,0 +1,72 @@
+§132 
+The scattering of slow particles 
+549 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the scattering cross-section for slow particles in a spherical square 
+potential well of depth U0 and radius a. 
+SOLUTION. 
+T h e wave number of the particle is assumed to satisfy the conditions 
+ka<^\ 
+and k <ζ κ, where * s y/(2mUo)lh. 
+W e are interested only in the phase ho. Hence we put 
+/ β 0 in equation (132.1), and obtain for the function x(r) = rR0(r) 
+the equation 
+χ " + κ * χ = Oforr < a. 
+T h e solution which vanishes at r «* 0 (χ/r must be finite at r — 0) is 
+χ - A sin κτ 
+(r < a). 
+For r > a, the function χ satisfies the equation χ" + Α*χ = 0 (i.e. equation (132.4) with 
+/ » 0), whence 
+χ - D sin(*r+&o) 
+(r > a). 
+From the continuity of χ'/χ at r = a, we obtain the equation 
+κ cot κα = k cot(ka + 80) & kftka + δ0), 
+from which we determine 5o. As a result, we have for the scattering amplitudet 
+tan κύ— κα 
+/ 
+· 
+κ 
+For κα 
+1 (i.e. Uo << h2jmaz) 
+this formula gives σ « (4πα*/9)(κβ)4, in accordance with 
+the result of the Born approximation (see §126, Problem 1). 
+PROBLEM 2. 
+The same as Problem 1, but for scattering by a spherical "potential hump" 
+of height 
+U0. 
+SOLUTION. 
+The solution is obtained from that of Problem 1 if we change the sign of 
+U0 
+(which means replacing κ by tV), and obtain for the scattering amplitude 
+tanh κα—κα 
+f 
+· 
+κ 
+In the limit κα ^> 1 we have 
+/ = 
+_ 
+ΰ, 
+σ
+ 
+= 4ττβ2. 
+f If η is an odd integer 2/> + l, then n —3 = 2p —2 is an even number. 
+In this case also, 
+however, the integral (132.14) has an "anomalous" part, which gives a contribution to the 
+scattering amplitude proportional to q t
+p' 2 log q. 
+X This formula becomes inapplicable if the width and depth of the well are such that κα is 
+close to an odd multiple of 
+For such values of κα the discrete spectrum of negative energy 
+levels includes one which is close to zero (see §33, Problem 1), and the scattering is described 
+by formulae which we shall derive in the next section. 
+decreases sufficiently rapidly is that f(k) 
+can be expanded in integral powers 
+of k, and all the real terms in the expansion are proportional to even powers 
+of k. When the integral (132.14) is
+ ;ntegrated several times by parts (lowering 
+the power of ξ in the denominator), we can separate from it a part containing 
+even powers of k and leave an integral convergent as qro -> 0 and proportional 
+to Α
+Λ"
+3, which, is not in general an even power.f 

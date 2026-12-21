@@ -1,0 +1,57 @@
+§146 
+Interaction in the final state in reactions 
+615 
+Averaging gives 
+S=em{9Xl-nTeID), 
+(145.23) 
+where Te and D are the elastic width and the mean distance between the levels, 
+averaged over the levels occurring in the energy range concerned; the slowly 
+varying function δ
+( 0 )( £ ) may be regarded as constant in the averaging. 
+Hence we find 
+π 2πΓ6 
+*
+β°
+Ρ'
+ = ^~5~·
+ 
+( 1 4 5 ·
+2 4 ) 
+where small terms ~ TjD 
+have been omitted.! 
+This expression in fact 
+coincides with the mean value of the cross-section (145.17), which, as pre­
+viously mentioned, corresponds to the formation of a compound nucleus. 
+As the excitation energy of the compound nucleus increases, the distances 
+between its levels decrease, and the disintegration probabilities (and so also 
+the total widths of the levels) increase, so that the levels begin to overlap 
+(in which case the concept of quasi-discrete levels loses much of its signific­
+ance). T h e irregularities of the function S(E) are then smoothed out, so that 
+the difference between the exact and the averaged functions becomes small, 
+and the cross-section (145.22) is the same as σ Γ given by (145.19). This is in 
+accordance with the fact that at high energies the disintegration of the com­
+pound nucleus through the input channel is unimportant in comparison with 
+the numerous other modes of disintegration possible at such energies. 
+In 
+this range, therefore, all processes which involve the formation of a com­
+pound nucleus may be regarded as inelastic. 
+T h u s in the averaged model the scattering is again determined by a single 
+quantity S> which is now a smooth function of energy. In the optical model, 
+in order to calculate this function, the scattering properties of the nucleus 
+are approximated by a field of force with a complex potential. T h e imaginary 
+part of the potential has the result that absorption of particles occurs as well 
+as elastic scattering. This absorption, the cross-section for which is given by 
+the expression (145.22), is identified with "inelastic" scattering in the 
+averaged model. 
+§146. Interaction in the final state in reactions 
+T h e interaction between particles formed as a result of a reaction may have 
+a considerable effect on their distribution in energy and angle. This effect 
+will naturally be particularly marked when the relative velocity of the inter­
+acting particles is small. Such a phenomenon occurs, for example, in nuclear 
+reactions accompanied by the emission of two or more nucleons, the effect 
+here being due to the nuclear forces which act between free nucleons.J 
+Let po be the momentum of the centre of mass of a pair of emergent 
+t T e r m s arising in the region of a level owing to the presence of other levels would be of the 
+same order of magnitude. 
+X T h e results given below were obtained first by A. B. Migdal (1950) and, independently, 
+by Κ. M. Watson (1952). 

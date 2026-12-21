@@ -1,0 +1,57 @@
+§92 
+Transformation groups 
+361 
+which is the inverse of A (since An~l A = An = E) \ and there will obviously 
+be a unit element. 
+The total number of elements in a group is called its order. It is easy 
+to see that the order of a sub-group is a factor of the order of the whole group. 
+T o show this, let us consider a sub-group Η of a group G, and let Gx be 
+some element of G which does not belong to H. Multiplying all the elements 
+of Η (on the right, say) by Gl9 we obtain a set (or complex, as it is called) 
+of elements, denoted by HGV 
+All the elements of this complex clearly belong 
+to the group G. However, none of them belongs to H\ for, if for any two 
+elements Ha9 
+Hb belonging to if we had HaG1 
+= Hb9 
+it would follow that 
+Gx = Ha'lHb9 
+i.e. Gr would also belong to the sub-group H, which is 
+contrary to hypothesis. Similarly we can show that, if G2 is an element of G 
+not belonging to Η or to HGV 
+none of the elements of the complex 
+HG2 
+will belong to Η or to HGV 
+Continuing this process, we finally exhaust 
+all the elements contained in the finite group G. Thus all the elements are 
+divided among the complexes (called the cosets of Η in G) 
+H9 HGl9 HG2t..., HGm 
+each of which contains h elements, h being the order of the sub-group H. 
+Hence it follows that the order g of the group G is g = hm, and this proves 
+the theorem. T h e integer m = g\h is called the index of the sub-group Η 
+in the group G. 
+If the order of a group is a prime number, it follows at once from the 
+above that the group has no sub-groups (except itself and E). T h e converse 
+theorem is also valid: a group having no sub-groups is of prime order and in 
+addition must be cyclic (since otherwise it would contain elements whose 
+period would form a sub-group). 
+We shall now introduce the important concept of conjugate elements. T w o 
+elements A and Β are said to be conjugate if 
+A = CBC-\ 
+where C is also an element of the group; multiplying this equation on the 
+right by C and on the left by C"
+1, we have the converse equation Β = 
+C~MC. 
+An important property of conjugate elements is that, if A is conjugate to B9 
+and Β to C, then A is conjugate to C; for, if Β = P~lAP, C = Q~XBQ 
+(P and Q being elements of the group), it follows that C = (PQYlA{PQ). 
+For this reason we can speak of sets of conjugate elements of a group. 
+Such sets are called classes of conjugate elements, or simply classes9 of the 
+group. Each class is completely determined by any one element A of it; 
+for, given Ay we obtain the whole class by forming the products GAG~l, 
+where G is successively every element of the group (of course, this may 
+give each element of the class several times). T h u s we can divide the whole 
+group into classes; each element of the group can clearly appear in only 
+one class. T h e unit element of the group is a class by itself, since for every 
+element of the group GEG~l = E. If the group is Abelian, each of its 
+elements is a class by itself; since all the elements, by definition, commute, 

@@ -1,0 +1,44 @@
+530 Elastic Collisions §128
+In such fields only the increasing term in (128.1) is the correct part of the
+asymptotic form of the solution of Schrédinger’s equation over the whole
+of the physical sheet. Accordingly, we can, as before, assert that the function
+B(E) has no singularity.
+The function A(E) under these conditions can be determined in the complex
+plane only as an analytical continuation of the function which is the coefficient
+in the asymptotic expression for x on the right half of the real axis, where the
+two terms in x are both legitimate. In general, however, such a continuation
+now gives different results according as it is carried out from the upper or the
+lower side of the cut. To obtain a single-valued function, we shall agree to
+define A(E) in the upper and lower half-planes as the analytical continuation
+from the upper and lower sides of the right half of the real axis respectively ;
+the cut must then in general be extended to the whole of the real axis. The
+function thus defined has as before the property A(E*) = A*(E), but in
+general is not real either on the right or on the left half of the real axis. It
+may also, in principle, possess singularities.
+We shall show, however, that there is nevertheless a class of fields for
+which the function A(E) has no singularity on the physical sheet, although
+the condition (128.6) is not satisfied.
+To do so, we regard x as a function of a complex variable r for a given
+(complex) value of E. Here we need only consider values of E in the upper
+half-plane, since the values of the function A(E) in the two half-planes are
+complex conjugates. For values of r such that Er? is real and positive, the
+two terms in the wave function (128.1) are of the same order, i.e. we return
+to the situation which occurs when E > 0 andr is real, when both terms in the
+asymptotic expression for y are legitimate for any field U(r) which tends to
+zero at infinity. We can therefore say that A(E) cannot have singular points
+for values of E such that U(r) > 0 whenr > co alonga line on which Er? > 0).
+When E takes all values in the upper half-plane, the condition Er? > 0
+selects the lower right quadrant in the complex r-plane. Thus we conclude
+that A(E) also has no singularity on the physical sheet when U(r) satisfies the
+conditiont
+U(r) > 0 when r + co in the right half-plane (128.13)
+(L. D. Landau 1961).
+‘The conditions (128.6) and (128.13) cover a very wide class of fields. We
+can therefore say that the scattering amplitude usually has no singularity in
+the two half-planes. On the left half of the axis (which is part of the physical
+sheet if not cut) the scattering amplitude has poles corresponding to the
+energies of the bound states; when the cut exists, there may be other singu-
+larities also.
+This happens, in particular, in fields of the form
+t Since U(r) is real on the real axis U(r*) = U9%(r); thus the condition (128.13) is satisfied
+throughout the right half-plane if it is satistied in the lower right quadrant

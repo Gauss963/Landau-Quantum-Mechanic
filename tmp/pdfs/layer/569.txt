@@ -1,0 +1,40 @@
+552 Elastic Collisions §133
+amplitude / is independent of the scattering angle ¢. The wave function can then be represented
+at all distances p > a by simply replacing e"*/,/p by the exact solution of Schrédinger’s equation
+for free motion, which has the same asymptotic form; see the first footnote on page 161 and §126,
+Problem 6. Thus
+We + SJ (gmk) iHG' (kp). (1)
+Here we take small distances p € 1/k, using the approximate expression for Hj!'(x) when x is small:
+HY! (x) = —(2i/m)log(2i/yx), [xl €1,
+where y = e° and C is Euler's constant. The result is
+WU B[L + SJ (2k/n) log (2 /yk)] — f/ (2k /m) log p. (2)
+This agrees, as it should, with the general solution of the equation
+Rid/( a
+-~-~(p)=-0
+2m p dp \? dp
+valid in the range I/k > p > a where the U(x) and E terms in Schrédinger’s equation are negligible:
+V Xe, + Glog p
+As in (132.3) and (132.9), the ratio of constants ¢; [cis given by the solution of Schrédinger’s equation
+with E = 0 in the range p ~ a. This ratio is real and independent of the energy. With the notation
+e1leq = — log ro, (3)
+where 15 is a constant having the dimensions of length, a comparison of (2) and (3) gives
+fo Na in)"
+whence the cross-section is
+o = In| f|? = (n7/k) (4)
+log? (2/ykro) + tx?”
+We see that in the two-dimensional case, unlike the three-dimensional one, the cross-section increases
+with decreasing energy.
+For scattering by an infinitely high cylindrical potential barrier with radius a, the constant ry in
+(3) is equal to a.
+§133. Resonance scattering at low energies
+Particular consideration must be given to the scattering of slow particles
+(ka < 1) in an attractive field when the discrete spectrum of negative energy
+levels includes an s state whose energy is small compared with the value of the
+field U within its range of action a. We denote this level by «(e > 0). The
+energy E of the particle undergoing scattering, being small, is close to «,
+ie. it is, as we say, almost in resonance with the level. This leads, as we shall
+see, to a considerable increase in the scattering cross-section.
+The existence of the shallow level can be taken into account in scattering
+theory by means of a formal method based on the following arguments.
+In the exact Schrédinger’s equation for the function x = rRo(with/ = 0),
+x" +(2m/h2)[E-U(r)]x = 0

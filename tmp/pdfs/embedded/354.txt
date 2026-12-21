@@ -1,0 +1,48 @@
+§87 
+Matrix elements for the diatomic molecule 
+337 
+with J and Ω in place of Κ and Λ. T h u s we have, for instance, 
+χ < Ω | 5 < + 
+ι 5 , | Ω - 1 > 
+= 
+Γ ( 2 7 + 1 ) ( 7 + Ω ) ( 7 - Ω + 1 ) ( 5 + Σ ) ( 5 - Σ + ΐ η ι / 8 
+L 
+4 / ( 7 + 1 ) 
+J 
+(the diagonal suffixes n9 S and Λ being omitted). 
+Next, let both states belong to case b, and let A be an orbital vector. 
+T h e 
+calculation of the matrix elements is performed in two stages. 
+First we 
+consider the rotating molecule without taking into account the addition of 
+S and K ; the matrix elements are diagonal with respect to the number 5 , 
+and are determined by the same formulae (87.2), (87.3). In the second stage, 
+the angular momentum Κ is added to S to give the total angular momentum 
+J, and the new matrix elements are obtained by the general formulae (109.3), 
+with K, Sy J in place of ju jz, J. 
+For example, the elements diagonal with 
+respect to / , Κ and A are first 
+<n'JKA\\A\\nJKA> 
+= (_ IYC+J+8+H2J+  1 )
+J
+k <η'ΚΑ\\Α\\ηΚΑ> 
+and then, with the 6/-symbol from Table 10 (§108) and the reduced matrix 
+element from (87.2), finally 
+<n'JKA\A\nJKA> 
+L / ( 7 + l ) J 
+2K(K+l) 
+T h e calculation of the matrix elements for transitions between states of 
+which one belongs to case a and the other to case b is carried out similarly. 
+We shall not pause to discuss it here. 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the Stark splitting of the terms for a diatomic molecule having 
+a constant dipole moment, in the case where the term belongs to case a. 
+SOLUTION. 
+T h e energy of a dipole d in an electric field δ 
+is —d . £. 
+From considera­
+tions of symmetry, it is evident that the dipole moment of a diatomic molecule is directed 
+along its axis; d = dn, where d is a constant. 
+Taking the direction of the field as the 2-axis, 
+we obtain the perturbation operator in the form — dn%£. 

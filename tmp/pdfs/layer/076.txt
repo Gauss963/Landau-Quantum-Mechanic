@@ -1,0 +1,43 @@
+§20 The variational principle 59
+normalization condition (20.3) but also the condition of orthogonality with
+the wave function yo of the normal state: {Yo dg = 0. In general, if the
+wave functions po, Y, ... , Har Of the first states (arranged in order of in-
+creasing energy) are known, the wave function of the next state gives a mini-
+mum of the integral in (20.2) with the additional conditions
+fag =1, J bm dg =0 (m =0,1,2,....2—1). (20.4)
+We shall give here some general theorems which can be proved from the
+variational principle.
+The wave function wp of the normal state does not become zero (or, as we
+say, has no nodes) for any finite values of the coordinates.{ In other words,
+it has the same sign in all space. Hence, it follows that the wave functions
+p(n > 0) of the other stationary states, being orthogonal to yo, must have
+nodes (if ¥, is also of constant sign, the integral f yo, dg cannot vanish).
+Next, from the fact that ¢» has no nodes, it follows that the normal energy
+level cannot be degenerate. For, suppose the contrary to be true, and let
+Yo Ho be two different eigenfunctions corresponding to the level Ey. Any
+linear combination c)+c'pf’ will also be an eigenfunction; but by choosing
+the appropriate constants c, c’, we can always make this function vanish at
+any given point in space, i.e. we can obtain an eigenfunction with nodes.
+If the motion takes place in a bounded region of space, we must have
+y = 0 at the boundary of this region (see §18). To determine the energy
+levels, it is necessary to find, from the variational principle, the minimum
+value of the integral in (20.2) with this boundary condition. The theorem that
+the wave function of the normal state has no nodes means in this case that
+ho does not vanish anywhere inside this region.
+We notice that, as the dimensions of the region containing the motion
+increase, all the energy levels E,, decrease; this follows immediately from
+the fact that an extension of the region increases the range of functions which
+can make the integral a minimum, and consequently the least value of the
+integral can only diminish.
+The expression
+J ¥Ad dq = [ [- £ (0 /2mabAab-+ Up] dg
+for the states of the discrete spectrum of a particle system may be transformed
+into another expression which is more convenient in practice. In the first
+term of the integrand we write
+Y Dav = diva(y Vap) — (Vat)?
++ The proof of theorems concerning the zeros of eigenfunctions (see also §21) is given by
+M. A. Lavrent’ev and L. A. Lyusternik, The Caleulus of Variations (Kurs variatsionnogo
+ischislentya), 2nd edition, chapter IX, Moscow, 1950; R. Courant and D. Hilbert, Methods of
+Mathematical Physics, volume I, chapter VI, Interscience, New York, 1953
+1 This theorem and its consequences are not in general valid for the wave functions of
+systems consisting of several identical particles (see the end of §63)

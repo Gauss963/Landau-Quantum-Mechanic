@@ -1,0 +1,50 @@
+T h e current density is 1 \2irh in each of the travelling waves that make up the 
+stationary wave (21.11). T h u s we can formulate the following rule for the 
+normalization of the wave function for a motion infinite in one direction by 
+the delta function of energy: having represented the asymptotic expression 
+for the wave function in the form of a sum of two plane waves travelling in 
+opposite directions, we must choose the normalization coefficient in such a 
+way that the current density in the wave travelling towards (or away from) 
+the origin is 1/2πΛ. 
+Similarly, we can obtain an analogous rule for normalizing the wave func­
+tions of a motion infinite in both directions. T h e wave function will be 
+normalized by the delta function of energy if the sum of the probability cur­
+rents in the waves travelling towards the origin from χ = + o o and χ = 
+— oo 
+is 1/2πΛ. 
+§22. T h e potential w e l l 
+As a simple example of one-dimensional motion, let us consider motion in 
+a square potential well, i.e. in a field where U(x) has the form shown in Fig. 1 
+(p. 64): U(x) = 0 for 0 < χ < a, U(x) = Uo for χ < 0 and χ > a. 
+It is 
+evident a priori 
+that for Ε < Uo the spectrum will be discrete, while for 
+Ε > Uq we have a continuous spectrum of doubly degenerate levels. 
+§22 
+The potential well 
+63 
+sponding to different/), on substituting the functions (21.10) in the normali­
+zation integral we shall suppose the momenta ρ and p' to be arbitrarily 
+close; we can therefore put δ = δ' (in general δ is a function of p). Next, we 
+retain in the integrand only those terms which diverge for / > = / > ' ; in other 
+words, we omit terms containing the factor e±«*+*')*. Thus we obtain 
+00 
+00 
+00 
+0 
+0 
+- o o 
+which, from (15.7), is the same as (21.9). 
+T h e change to normalization by the delta function of energy is effected, in 
+accordance with (5.14), by multiplying ψρ by 
+\ 
+dE 
+J 
+V{2nhv)' 
+where ν is the velocity of the particle at infinity. T h u s 
+= 
+„
+\ 
++ g - « * * + * > ) . 
+(21.11) 
+•s/{2irnv) 

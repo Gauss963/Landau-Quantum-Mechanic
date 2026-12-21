@@ -1,0 +1,51 @@
+§141 
+Regge poles 
+591 
+by χ* and integrating with respect to r (with integration by parts in the first 
+term), we obtain 
+00 
+0
+0 
+0
+0 
+- j | x ' | 2 d r + ^ | ( £ - ^ ) | X | 2 d r - a ( « + l ) ^ 
+dr 
+= 
+0. 
+Here we have used the fact that for Β = 0 (the condition determining the 
+Regge poles) the wave function decreases exponentially as r - > x , so that all 
+the integrals converge. T h e first two terms in the above equation are real, 
+and so is the integral in the last term. Hence we must have 
+ima(a-f-l) = i m ( a + . \ )
+2 = 2 r e ( * + l ) i m a = 0. 
+But, since we are considering only poles in the half-plane (141.3), we certainly 
+have re (a + A) > 0, and this gives the desired result 
+i m a ( £ ) = 0 
+f o r E < 0 . 
+(141.8) 
+Next, we proceed as follows with (141.7), in a similar manner to the 
+derivation of equation (128.10): differentiate with respect to Et multiply by χ, 
+?nd multiply (141.7) by dxIdE, and subtract. This gives the identity 
+[
+4 - *
+(
+!
+)
+'
+]
+' -
+>
++ 
+^ 
+- ° 
+Integration with respect to r from 0 to oo, again using the fact that χ -*0 as 
+r->oo, shows that the integral of the first term is zero, and we have 
+0 
+0 
+Since we know that α is real, the wave function is also real, and both integrals 
+in (141.9) are therefore positive. Hence 
+A ^ + 1) 
+= 2 ( . + J ) ± > 0 . 
+and, since α 4 \ > 0, 
+d a / d £ > 0 for £ < 0 . 
+Thus, for £ < 0 , the functions oc(E) increase monotonically with E. 

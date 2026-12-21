@@ -1,0 +1,44 @@
+§49 Quasi-classical motion in a centrally symmetric field 175
+“cells” in phase space is, however, applicable (in the quasi-classical approxi-
+mation) in the same form always. This is clear from the above-mentioned
+relationship between it and the number of characteristic vibrations of the
+wave field in a given volume of space. In the general case of a system with s
+degrees of freedom, there are
+AN = Agi... AgsApi ... Mpsl(2mh)* (48.7)
+quantum states in a volume element in phase space.t
+PROBLEMS
+PROBLEM 1. Determine (approximately) the number of discrete energy levels of a particle
+moving in an arbitrary (not central) field U(r) which satisfies the quasi-classical condition.
+SotuTion. The number of states belonging to a volume of phase space which corresponds
+to momenta in the range 0 < p < Pmax and particle coordinates in the volume element dV
+is $upmax? dV/(2h)3. For given r the particle can have (in its classical motion) a momentum
+satisfying the condition E = p?/2m + U(r) < 0. Substituting pmax = V[—2mU(n)], we
+obtain the total number of states of the discrete spectrum:
+4 mit hc uprav,
+where the integration is over the region of space in which U < 0. This integral diverges
+(i.e. the number of states is infinite) if U decreases at infinity as r-* with s < 2, in accordance
+with the results of §18.
+ProsLeM 2. The same as Problem 1, but for a quasi-classical centrally symmetric field
+U(r) (V. L. Pokrovskii).
+Sotution. In a centrally symmetric field the number of states is not the same as the
+number of energy levels, on account of the degeneracy of the latter with respect to the
+direction of the angular momentum. The required number can be found by noting that the
+number of levels with a given value of the angular momentum M is the same as the number
+of (non-degenerate) levels for a one-dimensional motion in a field with potential energy
+Uete = U(r)+M?/2mr?, The maximum possible value of the momentum pr for given rand
+energies E € 0 is Pr,wax = V(—2mUert). The number of states (i.e. the required number of
+levels) is therefore
+dr dpe V(2m)
+Sr arf l(- u- 7) «
+‘The required total number of discrete levels is obtained from this by integration with respect
+to MIA (which replaces in the quasi-classical case the summation with respect to /), and is
+(m/4nt) f (-Uydr.
+§49. Quasi-classical motion in a centrally symmetric field
+In motion in a centrally symmetric field the wave function of a particle
+falls, as we know, into an angular and a radial part. Let us first consider the
+former.
+The dependence of the angular wave function on the angle ¢ (determined
+by the quantum number m) is so simple that the question of finding approxi-
+{In particule, for one particle, dip/(2nh)? is the number of states fora range dtp of values
+of the momentum in unit volume of coordinate space. This explains the agreement of the
+two methods of normalizing the plane wave (15.8), mentioned in the footnote to that formula.

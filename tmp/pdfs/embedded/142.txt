@@ -1,0 +1,63 @@
+§36 
+Motion in a Coulomb 
+field 
+125 
+T h e existence of a further conserved quantity, which cannot be measured 
+simultaneously with the others, leads (see §10) to an additional degeneracy 
+of the levels, and this is the "accidental" degeneracy of the discrete energy 
+levels, peculiar to the Coulomb field. 
+T h e origin of this degeneracy may also be formulated in terms of the 
+increased symmetry of the Coulomb problem in quantum mechanics, in 
+comparison with the symmetry relative to spatial rotations (V. A. Fok 1935). 
+For this purpose we note that, in discrete-spectrum states with a fixed 
+negative energy, we can replace /? on the right of the second equation (36.31) 
+by £, and use instead of the A{ the operators fit = Atfy/{ 
+- 2£). T h e com­
+mutation rules for these operators are 
+{k fi*} = iemdh 
+{fit, fi*} = * W i . 
+(36.32) 
+These, together with the rule 
+1*} = ieueih, are formally identical with 
+the commutation rules for the operators of infinitesimal rotations in four-
+dimensional Euclidean space.f 
+This is the symmetry of the Coulomb 
+problem in quantum mechanics. J 
+From the commutation rules (36.32) we can again derive an expression for 
+the energy^ levels in a Coulomb 
+field.|| 
+They can be rewritten by using 
+instead of 1 and u the operators 
+j ! = i(l + u), 
+j
+2 = J ( l - u ) . 
+(36.33) 
+For these, 
+UuJit} 
+= i*iki]u, 
+{huhk} 
+= ieikijzu 
+{jiuhk} 
+= 0. 
+(36.34) 
+These are formally identical with the commutation rules for two independent 
+three-dimensional angular momentum vectors. T h e eigenvalues of j i
+2 and 
+j 2
+2 are thereforey'iO'i + 1) a n d ; 20 ' 2 + 1). where;Ί,>2 - 0, £, 1, j, ....ft On the 
+other hand, the definition of the operators ύ and Ϊ = r χ ρ shows by a simple 
+calculation that 
+ϊ . ύ 
+= 
+ύ . Ϊ = 0, 
+f Here lx, lv, lt represent the operators of infinitesimal rotations in the yzt 
+zx and xy planes 
+in four-dimensional Cartesian coordinates x, y, z, u; u z, uy, ut are the operators of infinitesimal 
+rotations in the xu, yu and zu planes. 
+X The symmetry appears explicitly in the wave functions in the momentum representation: 
+see V. A. Fok, Zeitschrift 
+fUr Physik 
+98, 145, 1935. 
+|| This derivation is essentially as given by W. Pauli (1926). 
+f t Here we anticipate the properties of the angular momentum that are to be described in 
+§54 (the possibility of integral and half-integral;). 

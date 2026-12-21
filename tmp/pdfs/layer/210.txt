@@ -1,0 +1,47 @@
+52 The transition probability in the quasi-classical case 193
+since p(x) is real everywhere on the real axis, the choice of x, is
+immaterial.t Note that the coefficient of the exponential in (52.3) is unity
+(V. L. Pokrovskii, S. K. Savvinykh and F. R. Ulinich 1958).
+As already mentioned, among the possible values of xp we must select the
+one for which the exponent in (52.3) is smallest in absolute magnitude (and
+this value must be large compared with unity).|| It is also implied that,
+if the potential energy U (x) itself has singularities in the upper half-plane,
+the integral o(x,,x) has larger values for such points§; otherwise the
+exponent would be determined by one of these points, but the coefficient
+of the exponential would not be unity as in (52.3). This condition is
+certainly not satisfied with increasing energy E if U(x) becomes infinite
+anywhere in the upper half-plane: ultimately the point x) at which U = E
+becomes so close to the point x, where U = 0 that the two points give
+comparable contributions to the reflection coefficient (the integral
+6 (Xa, %9) ~ 1), and formula (52.3) becomes invalid. In the limit where E
+is so large that this integral is small compared with unity, perturbation
+theory becomes applicable (see Problem 2).tt
+PROBLEMS
+Prosiem 1. Using the quasi-classical approximation, with exponential accuracy, determine
+the probability of disintegration of a deuteron in collision with a heavy nucleus regarded as
+the fixed centre of a Coulomb field (E. M. Lifshitz 1939).
+SoLuTION. The principal contribution to the reaction probability comes from collisions
+with zero orbital angular momentum. In the quasi-classical approximation these are the
+head-on collisions, in which the movement of the particles becomes one-dimensional.
+Let E be the deuteron energy in units of ¢, the binding energy of the proton and the neutron
+in the deuteron; Ey and Ep the energies of the released neutron and proton in the same units.
+‘We shall also use the dimensionless coordinate q =«r/Ze* (where Ze is the charge on the
+nucleus), and denote by gg its value (which is in general complex) at the “transition point”,
+i.e. at the “moment of disintegration” of the deuteron. We can write
+Eat, Epaiytst, Ba cett, )
+go Go
+here un, bp and ve are the velocities of the particles at the moment of disintegration, in units of
+‘V(elm), where mis the nucleon mass; ts is real and is the same as the velocity of the released
+neutron, but vp and vg are complex. The conditions for the conservation of energy and
+momentum at the transition point give
++ In some cases, not only the amplitude relations but also the phase relations between the incident
+and reflected waves are of interest. These are described by the reflection amplitude, expressed in
+terms of the coefficients a and B (§25). It is easily shown by the above arguments that, in particular,
+the reflection amplitude for a wave incident from the left is
+“The factor — i is due to the change in the phase of the coefficient of the exponential in passing round
+the branch point (§47)
+t The proof given here is due to L. D. Landau (1961)
+{ Of course, only points x, are considered for which @ > 0, i.c. points lying in the upper half-plane.
+§ The contour C in Fig. 19 must pass below the singularities of U(x)
+++ An intermediate case is discussed by V. L. Pokrovskii and I. M. Khalatnikov, Soviet Physics
+JETP 13, 1207, 1961.

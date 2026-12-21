@@ -1,0 +1,44 @@
+484 
+Nuclear Structure 
+§118 
+the calculation of the magnetic and higher electric multipole moments are 
+easily found to be of relative order 11 A. 
+In the non-relativistic approximation the interaction of a nucleon with the 
+self-consistent field is independent of the spin of the nucleon: such a depend­
+ence can be given only by a term proportional to s.n, where η is a unit 
+vector in the direction of the radius vector r of the nucleon, and this product 
+is a pseudoscalar, not a true scalar. 
+A dependence of the nucleon energy on the spin appears, however, when 
+relativistic terms depending on the velocity of the particle are taken into 
+account. The largest of these is the term linear in the velocity. From the 
+three vectors s, η and ν a true scalar η χ v.s can be formed. The spin-orbit 
+coupling operator of the nucleon in the nucleus is therefore 
+Ysl= -^(r)nxv.s, 
+(118.3) 
+where φ(τ) is some function of r; see also the third footnote to §117. Since 
+mpr 
+χ ν is the orbital angular momentum hi of the particle, the expression 
+(118.3) can also be written as 
+P*i= 
+-/('M 
+(118.4) 
+where / = h<$>\rmv. It should be emphasized that this interaction is of the 
+first order in v\c, whereas the spin-orbit coupling of an electron in an atom 
+is a second-order effect (§72). This difference is due to the fact that nuclear 
+forces depend on the spin even in the non-relativistic approxim?t
+:.on, whereas 
+the non-relativistic interaction of electrons (Coulomb forces) is not spin-
+dependent. 
+The energy of the spin-orbit interaction is mainly concentrated near the 
+surface of the nucleus, i.e. the function /(r) decreases inside the nucleus. 
+This is because, in infinite nuclear matter, there would be no such interaction 
+at all, as is clear from the fact that, the system being homogeneous, there is 
+no preferred direction in it which could be that of the vector n. 
+The interaction (118.4) brings about a splitting of the nucleon level with 
+orbital angular momentum / into two levels with angular momenta / = / + \. 
+Since 
+l.s = £ / f o r / = /-hi, 
+(according to formula (31.3)), the amount of this splitting is 
+ΔΕ = Ei~i — 
+(118.6) 
+J (118.5) 

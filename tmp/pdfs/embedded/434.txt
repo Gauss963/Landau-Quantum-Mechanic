@@ -1,0 +1,64 @@
+§103 
+Quantization of the rotation of a top 
+417 
+(103.13) 
+where θ and φ are the spherical angles in the axes ξ, η, ζ, and the symbol ^ 
+stands for the words "is transformed a s
+M; the complex conjugate is taken in 
+(103.13) because of the change in sign on the right of the commutation 
+relations (103.3). 
+A rotation through an angle π about the ζ-axis (i.e. the symmetry operation 
+C2<
+;>) multiplies the function (103.13) by ( - 1 ) * : 
+C2«>: £/*-K-l)*£/*. 
+T h e operation C 2W may be regarded as the result of successively per­
+forming an inversion and a reflection in the ££-plane; the first operation 
+multiplies φJk by ( — \ )
+J> and the second (a change in sign of φ) is equivalent 
+to changing the sign of k. Using the definition (28.6) of the functions 
+®j-k> 
+vve therefore have 
+C2<*>: 0 j * - * ( - i y
++t y j f- * . 
+Finally, the operation C2<*> = C2<*>C2<S) gives 
+Using these transformation rules, we find that the states corresponding 
+to the functions (103.12) belong to the following types of symmetry: 
+!
+J even, k even A 
+J even, k odd 
+B$ 
+J odd, k even B\ 
+J odd, k odd 
+B 2 
+J 
+> 
+(103.14) 
+f J even, k even B\ 
+J even, k odd 
+Bo 
+φJk~\ 
+J J odd, k even A 
+( / o d d , 
+Λ odd 
+£ 3 
+' 
+By simple counting it is easy to find the number of states of each type for 
+a given value of J. T h e following numbers of states correspond to the types 
+A and each of S i , B 2, By. 
+Α 
+Β\,Β2)Β$ 
+J
+t
+Wa 
+U
++
+1 
+U
+ 
+(103.15) 
+u-i
+y+i
+but it is simpler to begin from the more usual spherical harmonic functions, 
+noting that, as regards their symmetry properties, the wave functions of 
+states with definite values of the ζ-component of the angular momentum are 
+the same as the angular-momentum eigenfunctions 

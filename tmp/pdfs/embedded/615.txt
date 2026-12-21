@@ -1,0 +1,65 @@
+we see that the sum 1 /fi(k) + ik must be an even function of k> and if this is 
+denoted by gi{k2)> then 
+Λ * ) - - 7 Π Γ Τ 
+(
+1 4 2·
+1 3) 
+The even function gi(k2), however, is not now real as it was in (125.15).f 
+When a beam of particles passes through a scattering medium consisting 
+of a large number of scatterers, it is gradually attenuated owing to the re­
+moval of particles from it which undergo various collision processes. 
+This 
+attenuation is entirely determined by the amplitude of elastic scattering 
+through zero angle and, under certain conditions (see below), can be described 
+by the following formal method. J 
+Let /(0,E) be the amplitude of scattering through angle zero by each 
+individual particle of the medium. We shall suppose that / is small in com­
+parison with the mean distance d ~ (V/N)* between the particles. Then the 
+scattering by each particle may be considered separately. 
+We use as an 
+auxiliary quantity an "effective field" C/err of a fixed centre, so defined that 
+the Born scattering amplitude for scattering through angle zero' in this field 
+is equal to the actual amplitude f(0,E); 
+this does not mean, of course, that 
+the Born approximation can be used to calculate f(0,E) from the actual 
+interaction of the particles. Then, by definition, we have (see (126.4)) 
+Γ 
+2nh2 
+\UeUdV= 
+/(0,£), 
+(142.14) 
+J 
+m 
+where m is the mass of the scattered particle. The field thus defined is, like 
+the amplitude / , complex. The relation between its range of action a and 
+the quantity Utu 
+is obtained from an estimate of the two sides of equation 
+(142.14): 
+aWett 
+~ *
+2//m. 
+(142.15) 
+The definition (142.14) is, of course, not unique. We shall impose the 
+further condition that the field C/err satisfies the condition for perturbation 
+theory to be applicable : 
+II/eflK*
+2/"*
+2. 
+(142.16) 
+t T h e foregoing arguments, and the conclusion that the function gi is even, assume that the 
+interaction decreases sufficiently rapidly as r 
+χ , so that there are no cuts in the left half-plane 
+of Ε and a complete circuit round the point Ε = 0 is possible. 
+X T h e following treatment can be used, in particular, for the description of scattering of fast 
+neutrons (with energies of the order of hundreds of MeV) by nuclei, the wavelengths of such 
+neutrons being so small that the nucleus may be regarded as an inhomogeneous macroscopic 
+medium. 
+598 
+Inelastic Collisions 
+§142 
+Writing (142.12) in the form 
+1 
+1 
+= - 2ik, 
+/«(*) 
+/<-*) 

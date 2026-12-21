@@ -1,0 +1,56 @@
+§90 
+Pre-dissociation 
+351 
+the curves a and b. They are solutions of the equations 
+(βθ+Ρ)ψα,ό 
+= Ua,b(t)4>a,b> 
+in which t is a parameter. The solution of equation (90.13) is sought in the 
+form 
+Ψ = αφψα 
++ Κήψ*. 
+(90.14) 
+If the equation is solved with the boundary condition a = 1, b = 0 as 
+r 
+— oo, then |ό(οο)| 2 gives the probability that the molecule enters the 
+state 0b, representing a transition from curve a to curve 6, as the nuclei 
+pass through the point r = rn. 
+Similarly, |<2(oo)|2 = 1 — 16(oo)|2 is the 
+probability that the molecule remains on the curve a. 
+A transition from 
+curve a to curve b in a twofold passage through the point rn (as the nuclei 
+approach and then recede) can occur in two ways: a -+b 
+b (with the 
+transition 1 -> Γ as they approach and the molecule remaining on the curve 
+Γ2 as they recede), or Λ - > a -+ b (with 1 -> 2' as they approach and 2' -> 2 
+as they recede). Hence the required probability for such a transition is 
+w = 2 | 6 ( x ) | 2 [ l - | 6 ( o o ) | 2 ] f 
+(90.15) 
+where we have used the fact that the transition probability in a passage 
+through the point r = rn is of course independent of the direction of motion. 
+The value of b( x ) can be found by the method described in §53, without 
+making direct use of (90.13).f To do so, we note that the curves of Ua(t) 
+and 
+Ub(t) intersect at the imaginary points 
+(90.16) 
+For large negative r, the coefficient a(t) in (90.14) has a form that is "quasi-
+classical with respect to time": 
+Let us now move from the left half of the real axis in the plane of the complex 
+variable t to the right half along a contour on which the 
+< <quasi-classicalityM 
+f In §53 the process was assumed to be entirely adiabatic, and accordingly its probability 
+was found to be exponentially small. In the present case, however, this condition may be 
+violated when the nuclei are in the immediate neighbourhood of the point r 0, if their velocity 
+ν is not sufficiently small. However, it is clear from the analysis in §§52 and 53 that only the 
+adiabaticity for large |/|, and the possibility of considering just two levels in the system, are 
+important as regards the applicability of the method itself. 
+ίθ<±> = 
+± ;
+2
+|
+F' 
+= 
+± ί τ 0. 
+\Fz-Fi\v 
+a(t) 
+= e x p j - i - ί 0· α(ί) d / J . 
+- αο 

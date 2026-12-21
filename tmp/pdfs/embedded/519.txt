@@ -1,0 +1,54 @@
+502 
+Nuclear Structure 
+§122 
+T h e eigenvalues of this operator are found in the same way as for (121.6). 
+For a polyatomic molecule we obtain in general, instead of (122.1), an 
+operator of the form 
+bahik, 
+(122.3) 
+where b(k is a tensor with zero trace which is a certain characteristic of the 
+electron state of the molecule. After averaging with respect to the rotation of 
+the molecule, this tensor is given in terms of the total rotational angular 
+momentum J by a formula of the type 
+hk = b\JiJk+JkJi-P(J+ 
+1)δα·]. 
+(122.4) 
+T h e coefficient b can in principle be expressed in terms of the components 
+of the tensor bik relative to the principal axes of inertia of the molecule 
+£,77,ζ; since these axes are fixed in the molecule, the components b# etc. 
+are a property of the molecule and unaffected by the averaging. Let us con­
+sider the scalar bikJxJk. 
+A calculation using (122.4) gives 
+b M 
+= 67(7+1 )[f/(7+1) - 1]; 
+(122.5) 
+the method is similar to that used in §29, Problem. 
+Expanding the tensor 
+product in components along the axes £,77,£, we obtain 
+where we have used the fact that the mean values of the products 7^7ς etc. 
+Let us first consider the diatomic molecule. T h e first averaging gives an 
+interaction of each nucleus with the electrons that is expressed by an operator 
+proportional to the scalar Qikn%nk formed from the operator of the quad­
+rupole moment tensor of the nucleus and the unit vector η along the axis of 
+the molecule—the only quantity which determines the orientation of the 
+molecule with respect to the direction of the nuclear spin. Since On = 0, 
+this operator can be written in the form 
+biiik(nink - £δ**); 
+(122.1) 
+for a given value of the component ίς of the nuclear spin along the axis of the 
+molecule, this quantity is i f c 2 — £ 1 ( 1 + 1)]. 
+When the operator (122.1) is averaged with respect to the rotation of the 
+molecule, it is expressed in terms of the operator R of the conserved rotational 
+angular momentum. The averaging of the product ηχη* is effected by means 
+of the formula derived in §29, Problem (with the vector Κ in place of 1), 
+and the result is 
+iiik[Ki£k+- 
+tfikK(K+1)1. 
+(122.2) 
+( 2 X - l ) ( 2 K + 3 ) 
+A. t 
+3 ι» ν 
+;
+J 
+ν 
+; 

@@ -1,0 +1,46 @@
+584 
+Elastic Collisions 
+§140 
+= ^
+2 " '
++ - l ) , 
+2ik 
+(140.2) 
+where the phases δ; + and Sr correspond to states w i t h / = / + £ a n d / = /— \ 
+respectively. 
+We are interested, however, not in the diagonal elements themselves of 
+the operator / with respect to the states with given / and /, but in the scatter­
+ing amplitude as a function of the directions of the incident and scattered 
+waves. This amplitude is still an operator, but only with respect to the spin 
+variables—an operator which is non-diagonal with respect to the spin com­
+ponent σ. In the rest of this section / will denote this operator. 
+T o derive this operator we must apply the operator (140.1) to the function 
+(125.17) which corresponds to a plane wave incident along the #-axis. Thus 
+00 
+/ - Σ ( 2 /+ 1X«I+M · S)fi(cos0). 
+(140.3) 
+l-Q 
+Here we must also calculate the result of the action of the operator 1 . 8 on 
+the function P/(cos Θ). This can be done by writing 
+i.8 = KU- + Lf +) + U 
+(see (29.11)) and using formulae (27.12) for the matrix elements of the oper­
+ators / ±, or still more simply by using the operator expressions (26.14), 
+(26.15). T h e result is 
+i.8P,(cos0) - iv.sP,i(co8 0), 
+where Pi1 is the associated Legendre polynomial and ν a unit vector in the 
+direction η χ η ' which is perpendicular to the plane of scattering (n being 
+the direction of incidence (the ar-axis) and η ' the direction of scattering, 
+defined by the spherical polar angles 0, φ). 
+with the operator of the conserved quantity l 2. T h e most general form of such 
+an operator is 
+/ = 5 + M . § , 
+(140.1) 
+where a and b are orbital operators depending only on l 2. 
+The S-matrix, and therefore the matrix of the operator / , are diagonal with 
+respect to the wave functions of states with definite values of the conserved 
+quantities / a n d ; (and the component m of the total angular momentum), and 
+the diagonal elements are expressed in terms of the phases δ of the wave 
+functions by formula (123.15). For given /and given total angular momentum 
+j = / + \ or / - \ the eigenvalues of 1 . s are \l and - £(/+1) respectively (see 
+(118.5)). Hence, to determine the diagonal matrix elements of the operators 
+a and b (denoted by a\ and 6j), we have the relations 

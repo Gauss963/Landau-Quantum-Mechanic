@@ -1,0 +1,38 @@
+§101 Vibrational energy levels 405
+the end of §98), we can say that there are p vibrations of the type Ay and p—1 of the types
+Ay, Eig, Eww.
+If N is odd (N = 2p+1), similar arguments show that there are p vibrations of each of the
+types Aig, Aiu, Ew and p—I of the type Eyg.
+§101. Vibrational energy levels
+From the viewpoint of quantum mechanics, the vibrational energy of a
+molecule is determined by the eigenvalues of the Hamiltonian
+fa
+AM =4 EE (Pre +w.2 Qu), (101.1)
+where P,, = —ihd/2Q,; are the momentum operators corresponding to the
+normal coordinates Q.;. Since this Hamiltonian falls into the sum of in-
+dependent terms (P,;2 + w.?Qu12), the energy levels are given by the sums
+BO = AE O. E (tact) = E hag(tatble)s (101.2)
+where v, = Lv,,, and f, is the multiplicity of the frequency w,. The wave
+functions are given by the products of the corresponding wave functions for
+linear harmonic oscillators:
+v= Mts, (101.3)
+where p, = constant xexp(—3¢," © Qai?}IT Hogi(aQat)» (101.4)
+where H, denotes the Hermite polynomial of order v, and ¢, = V/(w,/A).
+If there are multiple frequencies among the w,, the vibrational energy levels
+are in general degenerate. The energy (101.2) depends only on the sums
+Uy = Lv; Hence the degree of degeneracy of, the level is equal to the
+number of ways of forming the given set of numbers v, from the ,,. For a
+single number », it ist
+(+hs— 1/04! fa—1)!-
+Hence the total degree of degeneracy is
+-1)!
+Tl (at h= (101.5)
+a Mal fa— 1)!
+For double frequencies, the factors in this product are v, +1, while for triple
+frequencies they are }(v,+1)(v, +2).
+It must be borne in mind that this degeneracy occurs only so long as we
+consider purely harmonic vibrations. When terms of higher order in the
+normal coordinates are taken into account in the Hamiltonian (anharmonic
+vibrations), the degeneracy is in general removed, though not completely
+(see §104 for a further discussion of this point).
++ This is the number of ways in which vq balls can be distributed among fy urns.

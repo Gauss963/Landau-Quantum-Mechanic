@@ -1,0 +1,36 @@
+§d The confluent hypergeometric function 659
+This result may be written in the symmetrical form
+fre + M2)P1(n,.M3)do, = Bust Pils +3), (¢.12)
+where nj, ne, ng are three unit vectors and the integration is with respect to
+the direction of nj.
+Finally, we give the first few normalized spherical harmonics Yim:
+Yoo = 1/V(4n);
+iv/(3/4n)cos 8, Yin = F1y/(3/8n)sin 8. e*49;
+Yoo = V/(5/167)(1—3 cos?6),
+Yo,41 = ++/(15/8) cos 8 sind . ex!6,
+Yo,22 = — (15/327) sin2@ . #21;
+Yg9 = —ix/(7/16r) cos (5 cos*#—3),
+Ya.a1 = +4/(21/647) sin 6(5 cos?@— 1)e+*6,
+Y¥3,42 = —+/(105/327) cos @ sin2@ . e#24¢,
+Y¥3,23 = + 1y/(35/64n) sin3d . e#56,
+x
+5
+u
+§d. The confluent hypergeometric function
+The confluent hypergeometric function is defined by the series
+Faye) = tt a(a-+1) 22 at
+(72) = + atiean ate (d.1)
+which converges for all finite z; the parameter « is arbitrary, while the
+parameter y is supposed not zero or a negative integer. If « is a negative
+integer (or zero), F(a, y, 2) reduces to a polynomial of degree |a|.
+The function F(a, y, 2) satisfies the differential equation
+zu” +(y—2)u’—au = 0, (4.2)
+as is easily seen by direct verification.t By the substitution u = 2'—y,,
+this equation is transformed into another of the same form,
+2uy"+(2—y—2)uy’—(a—y+ 1) = 0. (4.3)
+Hence we see that, for non-integral y, equation (d.2) has also the particular
+integral 2!-” F(a—y+1, 2—y, 2), which is linearly independent of (d.1),
+so that the general solution of equation (d.2) is of the form
+u = eF (2, y,2)+e22!-7F(a—y+ 1, 2—y, 2). (4.4)
++ The equation (d.2) with a negative integral y does not require special discussion, since it
+can be reduced to a case of positive integral y by the transformation which gives equation (4.3).

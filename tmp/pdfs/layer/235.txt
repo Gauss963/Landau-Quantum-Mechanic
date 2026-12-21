@@ -1,0 +1,33 @@
+218 Spin 958
+angles a, B, y of rotation of the system x'ys' relative to xys.
+The finite-rotation matrix can be built up by means of the spinor represen-
+tation of the functions jm. Forj = $, the two functions Yy,n(m = + 3) form
+a covariant spinor of rank 1. According to (56.13), its transformation from
+x'y'2’ to xyz is effected by the matrix U (58.6), so that DU?) = Ot Its
+elements may be written
+D2) = gim'rd(1/2)(Bygims
+mm ,
+mm
+where
+mam} -4
+an = Fy cos 48 sin 48 (58.8)
+-4} —sin 48 cos 48
+For any value of j, the functions pj», are related to the components of a
+symmetrical covariant spinor of rank 2) by (57.6). The transformation
+matrix for the components of a spinor of rank 2) is the product of 2j matrices
+4/2), each acting on one of the spinor indices. Carrying out the multipli-
+cation and returning to the functions jm, we find their transformation
+matrix:
+Di (a B, y) = ef rd) (B)eime, (58.9)
+the functions 4’), (B) being given byt
+x (sin $p)m'-m Pim mm+m(cos B), (58.10)
+where
+Pp(2, (cos B) = era —cos B)-*(1+cos B)-? x
+x (3 om aya cos B)t*"(1+cos f)>+"] (58.11)
++ Note that the matrix indices in (58.7) are placed in the order that corresponds to multi-
+plying the columns of the matrix D\) by the functions Ym’ arranged in a row. In the symbolic
+notation, (58.7) would have to be written Ym = (¥j’ D))m in accordance with (56.13).
+I The calculations are described by A. R. Edmonds, Angular Momentum in Quantum
+Mechanics, Princeton, 1957. The definition of the functions Dm'm by (58.9) differs from
+that used in Edmonds's book by the interchange of « and y, this being the more natural
+treatment in the approach given here.

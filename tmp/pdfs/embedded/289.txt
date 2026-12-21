@@ -1,0 +1,60 @@
+272 
+The Atom 
+§73 
+is 
+2st2p 
+3s, 3p 
+4J, 3d, 4/> 
+5x, 4<i, Sp 
+(*, 4/, Sd, 6p 
+7i,6rf,5/,... 
+(73.1) 
+and one electron is added to the envelope. 
+At first sight we might expect 
+the binding energy of each of the successively added electrons to vary 
+monotonically as the atomic number increases. 
+T h e actual variation, how­
+ever, is entirely different. 
+In the normal state of the hydrogen atom there is only one electron, in 
+the Is state. In the atom of the next element, helium, another'h electron is 
+added; the binding energy of the Is electrons in the helium atom is, however, 
+considerably greater than in the hydrogen atom. This is a natural conse­
+quence of the difference between the field in which the electron moves 
+in the hydrogen atom and the field encountered by an electron added to the 
+H e
++ ion. At large distances these fields are approximately the same, but 
+near the nucleus with charge Ζ = 2 the field of the H e
++ ion is stronger than 
+that of the hydrogen nucleus with Ζ = 1. In the lithium atom (Z = 3), the 
+third electron enters the 2s state, since no more than two electrons can be 
+in \s states at the same time. For a given Ζ the 2s level lies above the Is 
+level; as the nuclear charge increases, both levels become lower. 
+In the 
+transition from Ζ = 2 to Ζ = 3, however, the former effect is predominant, 
+and so the binding energy of the third electron in the lithium atom is con­
+siderably less than those of the electrons in the helium atom. Next, in the 
+atoms from Be (Z = 4) to Ne (Z = 10), first one more 2s electron and then 
+six 2p electrons are successively added. 
+T h e binding energies of these 
+electrons increase on the average, owing to the increasing nuclear charge. 
+T h e next electron added, on going to the sodium atom ( Z = 11), enters 
+the 3s state, and the binding energy again diminishes markedly, since the 
+effect of going to a higher shell predominates over that of the increase of the 
+nuclear charge. 
+This picture of the filling up of the electron envelope is characteristic of the 
+whole sequence of elements. 
+All the electron states can be divided into 
+successively occupied groups such that, as the states of each group are occu­
+pied in a series of elements, the binding energy increases on the average, but 
+when the states of the next group begin to be occupied the binding energy 
+decreases noticeably. Figure 24 shows those ionization potentials of elements 
+that are known from spectroscopic data; they give the binding energies of 
+the electrons added as we pass from each element to the next. 
+T h e different states are distributed as follows into successively occupied 
+groups : 
+2 electrons 
+8 
+8 
+18 
+18 
+32 

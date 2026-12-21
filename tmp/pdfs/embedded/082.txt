@@ -1,0 +1,84 @@
+§22 
+The potential well 
+65 
+T h e condition φ = 0 for χ = 0 gives δ = 0, and then the same condition for 
+* = fl gives sin ka = 0, whence ka = ππ, η being a positive integer,f or 
+En = (π*#βτηα*)η\ 
+η = 1,2,3,.... 
+(22.7) 
+This determines the energy levels of a particle in a potential well. 
+T h e 
+normalized wave functions of the stationary states are 
+φη = V(2/a) sm(nnxla). 
+(22.8) 
+From these results we can immediately write down the energy levels for a 
+particle in a rectangular "potential box", i.e. for three-dimensional motion 
+in a field whose potential energy £/ = 0 for 0 < χ < a, 0 <y 
+< b,0 
+< ζ 
+<c 
+and U = oo outside this region. 
+In fact, these levels are given by the sums 
+= 
+( » Ι · » . . * - 1.2,3,...). 
+(22.9) 
+and the corresponding wave functions by the products 
+/ 8 
+fttlj 
+7771 j 
+TT/tg 
+^"ι"·»·
+ = 
+/ T "
+ 
+s
+i
+n— * ^ " Τ " ^
+ s
+i
+n—
+z - 
+(22.10) 
+1 
+* 
+Ν abc 
+a 
+b 
+c 
+It may be noted that the energy Eq of the ground state is, by (22.7) or 
+(22.9), of the order of h2/ml2
+t where / is the linear dimension of the region 
+in which the particle moves. This result is in accordance with the uncertainty 
+relation; when the uncertainty in the coordinate is 
+the uncertainty in 
+the momentum, and therefore the order of magnitude of the momentum 
+itself, is ~A//. T h e corresponding energy is ~(A//)
+2/m. 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the probability distribution for various values of the momentum 
+for the normal state of a particle in an infinitely deep square potential well. 
+SOLUTION. 
+T h e coefficients a(p) in the expansion of the function φχ (22.8) in terms of the 
+eigenfunctions of the momentum are 
+α 
+a{p) » j ψρ'ψιάχ m ^-Jsin^-j^ed* 
+Calculating the integral and squaring its modulus, we obtain the required probability distri­
+bution : 
+, 
+dp 
+4ηΛ
+3α 
+.pa , 
+\o(P)
+ 2 — = 
+cos
+2*—dp. 
+PROBLEM 2. 
+Determine the energy levels for the potential well shown in Fig. 2 (p. 66). 
+SOLUTION. 
+T h e spectrum of energy values Ε < Uu 
+which we shall consider, is discrete. 
+In the region * < 0 the wave function is 
+φ = cxe*>*t where *, = v/[(2m/At)(C/l-£)], 
+f For η = 0 we should have φ = 0 identically. 

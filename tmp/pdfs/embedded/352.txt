@@ -1,0 +1,46 @@
+§87 
+Matrix elements for the diatomic molecule 
+335 
+T h e remaining non-zero elements are found from these by means of the 
+Hermitian property of the reduced matrix elements: 
+<nKA\\A\\n'K'A'> = <η'Κ'Α'\\ΑΙηΚΛ>\ 
+and of the matrix elements in the coordinates £, η, ζ, 
+(ηΑ\Αζ-%Αη\η·Α') = Ο Ι ' Λ ' Ι ^ + Ι Λ , Ι Λ Λ ) * , 
+(ηΑ\Αζ\η'Α"> = <n'A'|i4<|nA>*. 
+T h e following are the particular formulae for the matrix elements of the 
+vector A = n, a unit vector along the axis of the molecule. In this case, 
+we have simply Α ξ = Α η = 0, Α ζ = 1, and in the coordinates ξ> η, ζ only 
+the diagonal elements non-zero, </iA|i4JiiA> = 1. T h e reduced matrix 
+(corresponding to a vector) and the appropriate change in the quantum-
+number notation; from (82.4), A is equal to the ζ-component of the total 
+angular momentum K. Using the relation (107.1) between the components 
+of a spherical tensor of rank one and the Cartesian components of a vector, 
+and the values of the 3/-symbols from Table 9 (§106), we obtain the following 
+expressions for the matrix elements diagonal with respect to A: 
+<»Ά:ΛΙ^Ι|»Λ:Λ> = Λ J-^^ 
+<η'Ά\Α.\ηΑ), 
+I 
+(87.2) 
+<»', Κ- 
+1, Λ[Λ||ιι*Λ> = ij^j^- 
+<η'Α\Α,\ηΑ\ ) 
+and for those not diagonal with respect to Λ, 
+(n'KA\\A\\nK,A-\y 
+- 
+[ 2 ^ ^ ^ ± i ) f < ^
+!
++ . A N . A - i > , 
+in'KA\\A\\n,K-\,A-\y 
+- ^ Κ + Μ + * - Ι ψ 
+< „ · Λ Μ ι + 1· ΛΙ » . Λ - 1 > , 
+(87.3) 
+<η', K-\, A\\A\\nK, A-1} 
+- . ρ -
+Λ > ^ -
+Λ
++
+1
+>
+] ' " » · Α Μ
+< 
++ . Λ Ι - . Α - 1 > . 

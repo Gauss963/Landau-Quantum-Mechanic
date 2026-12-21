@@ -1,0 +1,58 @@
+§84 
+Multiplet terms 
+325 
+§84. Multiplet terms. 
+Case b 
+Let us now turn to case b. 
+Here the effect of the rotation of the molecule 
+predominates over the multiplet splitting. 
+Hence we must first consider the 
+effect of rotation, neglecting the spin-axis interaction, and then the latter 
+must be taken into account as a perturbation. 
+In a molecule with "free" spin, not only the total angular momentum J 
+but also the sum Κ of the orbital angular momentum of the electrons and the 
+angular momentum of the nuclei are conserved; the latter is related to J by 
+J = K+S. 
+(84.1) 
+T h e quantum number Κ distinguishes different states of a rotating molecule 
+with free spin that are obtained from a given electron term. 
+T h e effective 
+potential energy U^r) 
+in a state with a given value of Κ is evidently deter­
+mined by the same formula (82.5) as for terms with 5 = 0: 
+UK(r) = U(r)+B(r)K(K+l)t 
+(84.2) 
+where Κ takes the values Λ, Λ + 1 , . . . . 
+When the spin-axis interaction is included, there is a splitting of each 
+term into 2 5 + 1 terms in general (or 2K+1 
+if Κ < 5), which differ in the 
+value of the total angular m o m e n t u m ! / . 
+According to the general rule for 
+the addition of angular momenta, the number / takes (for a given K) values 
+from K+S to \K-S\: 
+\K-S\ <J <K+S. 
+(84.3) 
+T o calculate the energy of the splitting (in the first approximation of per­
+turbation theory), we must determine the mean value of the operator of the 
+spin-axis interaction energy for the state in the zero-order approximation 
+(with respect to this interaction). 
+In the case considered, this means averag­
+ing with respect to both the electron state and the rotation of the molecule 
+(for a given r). T h e result of the first averaging is an operator of the form 
+t In case b, the projection η . S of the spin on the axis of the molecule does not have 
+definite values, so that there is no quantum number Σ (or Ω). 
+T h e energy levels of the molecule can be obtained from this by the same 
+method as in §82 when using the formula (82.5). Expanding U{r) and A(r) 
+in series of powers of £, and retaining the terms up to and including the 
+second order in the expansion of C/(r), but only the terms of zero order in the 
+second and third terms, we obtain the energy levels in the form 
+Ε = υΛ+Α&+Ηω>(ν+ϊ)+ΒΛ[Μ+1)-2Ω*1 
+(83.7) 
+where Ae 
+= A(re) 
+and Be 
+are constants characterizing the given (unsplit) 
+electron term. 
+On continuing the expansion to higher terms, we obtain a 
+series of terms in higher powers of the quantum numbers, but we shall not 
+pause to write these out here. 

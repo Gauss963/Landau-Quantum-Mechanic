@@ -1,0 +1,38 @@
+§145 Breit and Wigner’s formulae 607
+Tt has been mentioned in §126 that, if perturbation theory is applicable,
+then in the first approximation we have not only the reciprocity theorem but
+also a further relation between the amplitudes of the direct and reverse
+processes (in the literal sense), i+ f and fi. This property, expressed
+by the equation fy; = fiz*, holds good for inelastic processes (in the same
+approximation). The corresponding cross-sections are then related by
+don _ dors
+prdoy — pdor
+(144.14)
+The difference between the transitions i> f and i* + f* no longer exists
+if we consider the cross-sections integrated over directions of py and summed
+over directions of the spins s1,, s2y of the resulting particles and averaged over
+the directions of the momentum p; and spins 51;, 52; of the initial particles.
+Let this cross-section be
+_— 1
+._——_—_—_—_ dosido;;
+on Tinea S| osteo
+the sum is taken over the spin components of all particles, and the factor
+before the sum and integral is due to the fact that we average, not sum, over
+quantities pertaining to the initial particles. Writing (144.13) in the form
+Pdozidoy. = py2doj.s.dos
+and effecting the integrations and summations, we obtain
+BPP opi = BpPay. (144.15)
+Here
+t= (2+ 1)(2ser+1), gy = (2srzt+1)(2sey+1); (144.16)
+these determine the numbers of possible spin orientations of the initial pair or
+the final pair of the particles, and are called the statistical weights of the states
+iand f.
+Finally, we may note the following property of the amplitudes fy. We
+have seen in §140 that the cross-section oy; varies as 1/py when p;— 0 (if
+the interaction decreases sufficiently rapidly at large distances). According to
+formula (144.4), this means that fy; -> constant as py > 0. Hence it follows
+from the symmetry property (144.12) that fy; tends to a constant limit as
+pr-> Oalso. We shall return to this result in §147.
+§145. Breit and Wigner’s formulae
+In §134 we have introduced the concept of quasi-stationary states as being
+those which have a finite but relatively long lifetime. A wide class of such

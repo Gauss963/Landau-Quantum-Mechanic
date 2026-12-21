@@ -1,0 +1,59 @@
+§146 
+Interaction in the final state in reactions 
+617 
+where κ = y/(m\€\)jh and € is the energy of the bound (or virtual) state 
+of the two-nucleon system.f Substituting this expression in (146.1), we obtain 
+d*p 
+dwp = constant χ 
+. 
+(146.3) 
+Thus the distribution with respect to direction of the momentum (in the 
+centre-of-mass system of the two nucleons) is isotropic. T h e distribution with 
+respect to energy of the relative motion is given by 
+VEdE 
+dtOE = constant χ 
+. 
+(146.4) 
+We see that the interaction of the nucleons leads to the appearance of a 
+maximum in the distribution in the range of small E, at Ε ~ | * | 4 
+In the laboratory system of coordinates, small angles θ between the 
+momenta of the two nucleons correspond to small values of the relative 
+momentum (p < po). 
+T h u s in this system an angular correlation between the 
+directions of emission of the nucleons corresponds to the maximum in the 
+distribution with respect to E> and leads to an increased probability of small 
+values of Θ. 
+Let pi and p2 be the momenta of the nucleons in the laboratory system. 
+Then 
+po = pi + p2, 
+P = K P 2 - P i ) 
+(the reduced mass of two equal particles is \m). 
+T h e vector product of these 
+equations gives po x ρ = pi χ p2, and so if ρ < po we have 
+A > A L = />ip2sin θ « \ρο2θ, 
+or θ = 4p ±//> 0, where p± is the component of the vector ρ transverse with 
+respect to the direction of po, and θ is the small angle between the directions 
+of p i and p2. Rewriting formula (146.3) in the form 
+2nPjdPjdp, 
+dtua — constant χ 
+—-
+and integrating with respect to/> (, we find the probability distribution as a 
+function of the angle Θ. Owing to the rapid convergence of the integral, the 
+integration can be extended from - 
+oo to + oo, and the final result is 
+θάθ 
+dwe = constant χ 
+— 
+. 
+(146.5) 
+V(^+4|«i/£o) 
+t We are here considering an np pair with parallel or antiparallel spins, or an nn pair with 
+antiparallel spins. For a pp pair the situation is complicated by the Coulomb repulsion, and 
+this case must be treated by means of the theory given in §138. 
+t Strictly speaking, the constant coefficients in formulae (146.3) and (146.4) may also 
+depend on Ε through the remaining parts of the wave function for the whole system of reaction 
+products. This dependence is only slight, however: the coefficient varies appreciably, as a 
+function of Et only over the whole energy range 
+E0) available to the nucleon pair in the 
+reaction considered. T h u s this dependence may be neglected, as regards the distribution 
+in the range Ε <^ £ 0, in comparison with the strong dependence given by formula (146.4). 

@@ -1,0 +1,57 @@
+This equation determines in implicit form the required energy levels (we must take those 
+roots of the equation for which cot ka < 0, as follows from (1)). 
+T h e first of these levels 
+(with / — 0) is at the same time the deepest of all energy levels whatsoever, i.e. it corresponds 
+to the normal state of the particle. 
+If the depth U9 of the potential well is small enough, there are no levels of negative energy, 
+and the particle cannot "stay" in the well. This is easily seen from equation (2), by means of 
+the following graphical construction. 
+The roots of a ·» equation of the form ± sin χ « ax 
+are given by the points oHntersection of the line y « xx with the curves y « 
+± sin x, and 
+we must take only those points of intersection for which cot χ < 0; the corresponding parts 
+of the curve y » sin χ are shown in Fig. 9 by a continuous line. 
+We see that, if α is 
+sufficiently large (C/ t small), there are no such points of intersection. 
+T h e first such point 
+appears when the line y « our occupies the position shown, i.e. for α = 2/π, and is at χ = 
+{v. 
+,<LX 
+FIG. 9 
+Putting a « hl\/(2ma%U%), 
+χ « kat we hence obtain for the minimum well depth to give a 
+single negative level 
+tf..*. 
+- ir*A«,W. 
+(3) 
+110 
+Motion in a Centrally Symmetric Field 
+§33 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the energy levels for the motion of a particle with angular momen­
+tum / = 0 in a spherical square potential well: 
+U(r) - - ί / β for r < a, U(r) - 0 for r > a. 
+SOLUTION. For / = 0 the wave functions depend only on r. Inside the well, Schrodinger's 
+equation has the form 
+- -^-W)+*V - 0, k - 1 
+V[2m{U9-\E\)}. 
+r dr* 
+Λ 
+T h e solution finite for r — 0 is 
+sin AT 
+φ - A 
+. 
+τ 
+For r > at we have the equation 
+r dr* 
+η 
+T h e solution vanishing at infinity is 
+φ m 
+A't-^fr. 
+The condition of the continuity of the logarithmic derivative of τφ at r » a gives 
+k cot ha - - « - - V[(2wC/e/A«)-Atl, 
+(1) 
+or 
+sinfci - ± ν(Λ*/2ιη«ι*£/β)*β. 
+(2) 

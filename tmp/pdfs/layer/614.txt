@@ -1,0 +1,40 @@
+§142 Elastic scattering in the presence of inelastic processes 597
+Although elastic scattering can occur without inelastic scattering (when
+|Si| = 1), the opposite situation is impossible: the presence of inelastic
+scattering necessarily implies the simultaneous presence of elastic scattering.
+For a given value of o,(), the elastic scattering cross-section must be in the
+range
+V00-V/(a0- 0) < Vol! < aot V(a0— 01"), (142.9)
+where ao = (2/+1)n/k2.
+Taking the value of f (9) from (142.2) for 8 = 0 and comparing with (142.5),
+we find
+im f(0) = ko,/47, (142.10)
+which is a generalization of the optical theorem (125.9). Here f (0) is again
+the amplitude of elastic scattering through zero angle, but the total cross-
+section o; includes the inelastic component.
+The imaginary parts of the partial amplitudes f; are related to the partial
+cross-section o,() by
+(142.11)
+which follows directly from (142.6) and (142.7).
+The fact that the coefficients S; in the asymptotic expression for the wave
+function are not of unit modulus does not affect the conclusions of §128
+concerning the singular points of the elastic scattering amplitude as a function
+of complex E. These conclusions remain valid when inelastic processes
+occur. The analytical properties of the amplitude are, however, changed in
+that it is no longer real on the negative real axis (E<0), and its values on the
+upper and lower sides of the cut for Z > 0 are not complexconjugate quantities
+(and accordingly its values at all points in the upper and lower half-planes
+symmetrical about the real axis are not complex conjugate quantities).
+When we go from the upper edge of the cut to the lower edge by passing
+round the point E = 0, the quantity »/E changes sign, i.e. this process
+changes the sign of the quantity k, which is real (for E > 0). The ingoing
+and outgoing waves in (142.1) are interchanged, and so the coefficient S; is
+replaced by its reciprocal 1/S; (which is not equal to S;*). The amplitudes
+fron the upper and lower edges of the cut may be denoted by fi(k) and f:(—)
+(only f,(&) is a physical amplitude, of course). According to (142.6) we have
+n S-1 k 1/Sj-1
+f= a HOD = Sa
+Eliminating S; from these two equations gives
+Sk) fi — 8) = 2ikfi(A)fi(— ); (142.12)
+in the absence of inelastic processes, f( —k) = f*(k), and the relations (142.11)
+and (142.12) are the same.

@@ -1,0 +1,33 @@
+§59 Partial polarization of particles 221
+We shall assign the values of the functions yjm. on the right of (58.7) to the
+z-axis, on which (for j = /)
+Yim(nz.) = i fa 1S. (58.24)
+The function jm on the left is then the spherical harmonic function Yin(B, «)
+of the spherical polar angles ¢ = a, 0 = B giving the direction of the 2’-axis.
+Substitution of (58.24) in (58.7) leads to
+Yim(B, a) = # rane By) (58.25)
+which is equivalent to (58.23).
+Lastly, there is the following expression for the function with the maximum
+possible value of m or m’:
+a{(p) = (-1)-md 9
+- Ferien di cosi+™ 1B sini-m 48. (58.26)
+§59. Partial polarization of particles
+By a suitable choice of the direction of the z-axis, we can always cause one
+component (e.g. ¥2) of a given spinor y’, the wave function of a particle with
+spin }, to vanish. This is evident from the fact that a direction in space is
+determined by two quantities (angles), i.e. the number of disposable parameters
+is just equal to the number of quantities (the real and imaginary parts of the
+complex 2) which it is desired to make zero.
+Physically this means that, if a particle with spin } (for definiteness, we shall
+speak of an electron) is in a state described by a spin wave function, then there
+is a direction in space in which the component of the particle spin has the
+definite value ¢ = $. We can say that in such a state the electron is completely
+polarized.
+There are also, however, states of an electron which may be said to be
+partially polarized. Such states are not described by wave functions but only
+by density matrices, i.e. they are mixed states (with respect to spin) (see §14).
+The spin or polarization density matrix of an electron is a spinor p+ of rank
+two normalized by the condition
+pn = pitpe= 1, (59.1)
+and satisfying the ‘Hermitian’ condition
+(p*,)* = pti (59.2)

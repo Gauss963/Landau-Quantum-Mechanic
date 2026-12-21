@@ -1,0 +1,40 @@
+522 Elastic Collisions §127
+The value of the sum (127.1) is mainly determined by the terms with large /.
+Hence we can replace P; (cos 6) by the asymptotic expression (49.7), which
+we write in the form
+‘
+Pi(cos 6) = ———————ef 1+1/2)9+m/4_¢-(U+1/200 ~t17/4),
+(0086) & Tarim ‘ }
+Substituting this expression in (127.1), we obtain
+1 1
+6) =- —fef28 40+1/200 0/4) p82 +1l+1/20+0 41},
+te) i DA aaa" ‘ }
+c (127.2)
+The exponential factors, regarded as functions of /, are rapidly oscillating
+functions, since their phases are large. The majority of the terms in the
+sum in (127.2) therefore cancel. The sum is mainly determined by the range
+of values of / near that for which one of the exponents has an extremum,
+i.e, near the root of the equation
+2d&/dl-b0 = 0. (127.3)
+In this region there are a large number of terms in the series for which the
+exponential factors have almost the same value (since the exponents vary
+slowly near the extremum), and which therefore will not cancel.
+The phases 6; in the quasi-classical case can be written (see §124) as the
+limit to which the difference between the phase
+i
+bts f V(2m{E—U(r)]—A+4)%)°) ar
+of the quasi-classical wave function in the field U(r) and the phase
+kr—}n
+(see §33) of the wave function of free motion tends as r + oo. Thus
+2
+1
+a= J \vene- U)—A%(14-4)%/r2]—k) drt yn(l4+4)—hro. (127.4)
+n
+This expression is to be substituted in equation (127.3). In finding the
+derivative of the integral, it must be remembered that the limit of integration
+1. also depends on /; the term k dy,/d/ arising trom this, however, cancels
+with the derivative of the term —r, in ,.
+A(/+ 4) is the angular momentum of the particle. In classical mechanics,
+it can be written in the form mpu, where p is the impact parameter, and 0
+is the velocity of the particle at infinity. We make this substitution; equation
+(127.3) then takes the final form

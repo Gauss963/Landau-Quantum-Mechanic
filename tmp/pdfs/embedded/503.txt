@@ -1,0 +1,49 @@
+4 8 6 
+Nuclear Structure 
+§118 
+increases, so does the centrifugal energy of the particle, and its binding 
+energy is therefore reduced. 
+Next, for a given value of / the level with j = / + i (i.e. that which corres­
+ponds to parallel vectors 1 and s) lies below the level with ; = /— i. 
+This 
+rule has already been mentioned in connection with the properties of the 
+spin-orbit coupling of the nucleon in the nucleus. 
+The following rule relates to the isotopic spin of nuclei. The component 
+Τζ of the isotopic spin is known to be determined by the atomic weight and 
+atomic number of the nucleus (see 116.1)). For a given value of Γ ζ, the 
+absolute magnitude of the isotopic spin can take any value such that 
+Τ ^ I Τζ |. Usually, the ground state of the nucleus has the smallest of these 
+possible values of the isotopic spin, i.e. 
+Τν = \Τζ\-χΝ-Ζ). 
+(118.7) 
+This rule is due to a property of the neutron-proton interaction, namely that 
+in the np system the state with isotopic spin Τ = 0 (the deuteron state) has a 
+greater binding energy than the state with Τ = 1; see the fourth footnote to 
+§117. 
+We can also formulate certain rules relating to the spins of the ground 
+states of nuclei. These rules determine the way in which the angular momenta 
+j of the individual nucleons add to give the total spin of the nucleus. They 
+represent the tendency of protons or neutrons in like states in the nucleus 
+to "pair off" with opposite angular momenta; the binding energy of such 
+pp and nn pairs is of the order of 1 or 2 MeV. 
+This phenomenon has, in particular, the result that, if the nucleus contains 
+even numbers of both protons and neutrons (an even-even 
+nucleus), then 
+the angular momenta of all the nucleons balance in pairs, so that the total 
+angular momentum of the nucleus is zero. 
+If the nucleus contains an odd number of protons or neutrons, however, 
+with all nucleons outside closed shells being in like states, the total angular 
+momentum of the nucleus is usually equal to that of one nucleon, as if a 
+single nucleon were left over after the pairing of all possible pairs of protons 
+and of neutrons (the total angular momenta of complete shells being 
+necessarily zero). 
+For odd-odd nuclei ( Z odd and Ν odd) there is no sufficiently general 
+rule to determine the spin of the ground state. 
+A discussion of the actual manner in which the shells are filled in nuclei 
+would require a detailed analysis of the available experimental results, and is 
+outside the scope of this book. Here we shall add only some general remarks. 
+In studying the properties of atoms we have seen that their electron states 
+can be divided into groups such that the binding energy of the electron 
+decreases as each group is completed and the next is begun. 
+A similar 
+situation occurs for nuclei, the nucleon states being distributed among the 

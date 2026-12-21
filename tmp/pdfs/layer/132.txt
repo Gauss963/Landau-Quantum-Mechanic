@@ -1,0 +1,38 @@
+§35 Fall of a particle to the centre 115
+field at large distances from the origin is here immaterial. We have seen in
+§18 that this is a case intermediate between those where there are ordinary
+stationary states and those where a “fall” of the particle to the origin takes
+place.
+Near the origin, Schrédinger’s equation in the present case is
+R’42R'|r+yRi = 0, (35.1)
+where R(r) is the radial part of the wave function, and we have introduced
+the constant
+y = 2mB/h—{(14-1) (35.2)
+and have omitted all terms of lower orders in 1/r; the value of the energy E
+is supposed finite, and so the corresponding term in the equation is omitted
+also.
+Let us seek R in the form R~r*; we then obtain for s the quadratic
+equation
+s(s+1)+y =0,
+which has the two roots
+4 = —tt+v(t-y), 4 = —- v(t—y)- (35.3)
+For further investigations it is convenient to proceed as follows. We draw
+a small region of radius ry round the origin, and replace the function —y/r?
+in this region by the constant —y/7,?. After determining the wave functions
+in this ‘‘cut off” field, we then examine the result of passing to the limit
+ry 20.
+Let us first suppose that y < 3. Then s, and s, are real negative quantities,
+and s, > se. For r > ro, the general solution of Schrédinger’s equation
+has the form (always restricting ourselves to small r),
+R = Arh Br’, (35.4)
+A and B being constants. For r < ro, the solution of the equation
+R'+2R'[rtyRir? = 0
+which is finite at the origin has the form
+sin kr
+R=C—, k= vylr (35.5)
+7
+For r = 79, the function R and its derivative R’ must be continuous. It is
+convenient to write one of the conditions as a condition of continuity of the
+logarithmic derivative of rR. This gives the equation
+A(s,+1)roh-+ Blsat l)ro"
+Arter 7 RO frm

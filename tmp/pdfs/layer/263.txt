@@ -1,0 +1,36 @@
+246 Identity of Particles 964
+replacing the operator 4; *d; by its eigenvalues (64.9), we have forthe energy
+levels of the system the expression
+E=EeN,
+:
+a trivial result which could have been foreseen.
+The formalism which we have developed can be put in a more compact
+form by introducing the ¢-operatorst
+HE) = BuG)d, rE) = Bwrear, (64.20)
+where the variables € are regarded as parameters. By what has been said
+above concerning the operators d;, d;*, it is clear that the operator G de-
+creases the total number of particles in the system by one, while ¢~ increases
+it by one. .
+It is easy to see that the operator ¥*(£o) creates a particle at the point £0.
+For the result of the action of the operator 4,* is to create a particle in a state
+with wave function ¥;(£). Hence it follows that the result of the action of
+the operator $+(o) is to create a particle in a state with wave function
+E di*(€)da(£o) = 8(€—&o), which corresponds to a particle with definite
+values of the coordinates (and spin). Here we have used formula (5.12).
+The commutati a rules for the ¥ operators are obtained at once from those
+for the operators dj, dj*:
+HE) HE) - HE)HE) = 0, (64.21)
+WEEE) = FEV HE) = E del e(€') = H(E-&'). (64.22)
+The second-quantized operator F() can be written by means of the
+w operators in the form
+Par = f (ef be) dé (64.23)
+where it is understood that the operator f ‘!) acts on functions of the para-
+meters € in ¥(€). For, substituting and g- in the form (64.20) and using
+the definition (64.3), we return to (64.13). Similarly, (64.15) becomes
+FO = Ef Phe FOE) de de’. (64.24)
++ Note the analogy between (64.20) and the expansion
+= Lay
+of any wave function in terms of a complete set of functions. Here it is “‘re-quantized”, and
+this is the reason for the term second quantization method.
+1 8(€—£) conventionally denotes the product
+(x= 0)5(9—Yo)8(2— 70) Bee,

@@ -1,0 +1,30 @@
+656 Mathematical Appendices §c
+Using the recurrence relations
+Ky als) -Keale) = -2K (x),
+2K,'(x) = ~—Ky-a(x)— Ky 41(x),
+we easily find for the derivative of the Airy function
+(x) = -—<—Ko)(4x9/2) for x >0. b.7
+(x) Vim) 2/a( 4x3!) for x > (b.7)
+When x = 0,
+Wa
+(0) = = 0-629,
+= sary
+, 3u/8T(3)
+0'(0) = -———' = -0-459.
+(0) va
+Figure 55 shows a graph of the Airy function.
+ho
+ost
+oat
+= of
+L)
+-0-4]
+oe
+x
+Fic. 55
+§c. Legendre polynomialst
+The Legendre polynomials P;(cos 8) are defined by the formula
+Pi(cos 6) = TCE aa 6-1). (c.1)
+t There are in the mathematical literature many good accounts of the theory of spherical
+harmonics. Here we shall give, for reference, only a few basic relations, and make no attempt
+at a systematic discussion of the theory of these functions.

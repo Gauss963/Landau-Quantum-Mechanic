@@ -1,0 +1,49 @@
+§129 
+The dispersion relation 
+533 
+incident wave and the outgoing wave. T h e latter is proportional to' e**
+r, so 
+that the corresponding part of the integral contains eik(r~z) in the integrand. 
+On the other hand, in the complex plane (going from the upper edge of the cut 
+along the right half of the real axis) ik is replaced by -\/(-2mE)jh, 
+and 
+rt\/ — E > 0 everywhere on the physical sheet. Since r ^ z} re[z£(r — z)] < 0, 
+and the integral converges for any complex E. For the incident wave in 0, 
+proportional to eikzy the exponential factors cancel in the corresponding part 
+of the integral, so that this part also converges. 
+T h e function φ in the integral (129.3) is uniquely defined for all complex 
+Ε as the solution of Schrodinger's equation which contains, in addition to the 
+plane wave, only a part which is damped as r -> oo. T h e whole of the con­
+vergent integral (129.2) is therefore uniquely determined also, and so its 
+singularities can arise only through </Ts becoming infinite. This occurs at 
+discrete energy levels.f 
+It is also easy to see that /(0,£j) remains finite as \E\ -> oo. For large 
+\E\ the term in U can be neglectechn Schrodinger's equation (129.1), so that 
+only the plane wave remains in φ: φ ~ eikz. 
+T h u s the integral (129.2) 
+becomes 
+which agrees, as it should, with the Born amplitude (126.4) for scattering 
+through zero angle (q = 0); we denote it by /s(0). 
+T h u s we conclude that the scattering amplitude for scattering angle zero is 
+regular over the whole physical sheet (including infinity), 
+except for the 
+necessary poles on the left half of the real axis at the discrete energy levels.% 
+Let us consider the integral 
+C 
+taken along the contour shown in Fig. 46, which consists of an infinitely 
+distant circle and an indentation round the cut along the right half of the 
+f T o avoid misunderstanding, we should emphasize that here we are discussing the 
+complete wave function φ of the system, normalized by the condition that the coefficient of 
+the plane wave in its asymptotic expression should be equal to unity (cf. 123.3)). In the 
+previous section we were considering the parts φι of the wave function which correspond to 
+definite values of /, and φι was assumed to be normalized in some arbitrary manner. If we 
+expand the complete function φ in terms of the functions φι, the latter will appear in φ with 
+coefficients proportional to 1/B/. For example, the function (128.3) with / = 0 must appear 
+in φ in the form 
+constant 
+1 
+—[{A + By*r-2iB 
+sin kr]. 
+Hence φ becomes infinite at the zeros of the functions Bi(E), 
+i.e. at the discrete energy- levels. 
+J The idea of the foregoing proof is due to L. D . Faddeev (1958). 

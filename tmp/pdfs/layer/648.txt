@@ -1,0 +1,40 @@
+§148 Inelastic collisions between fast electrons and atoms 631
+Thus we find the general formula
+2\ 2
+dor = (3) (Z-FHQ)+¢E, eer} (148.23)
+This formula is much simplified for small g, when we can expand in powers
+of g (v/v < gay < 1, corresponding to angles (v9/v)? <9 < v9/v). Instead
+of effecting the expansion from formula (148.23), it is more convenient to
+sum again over 7, using for do, the expression (148.14). Summing with
+the aid of the relation (148.21) with f = dz, and recalling that (dz) = 0, we
+have
+doy = (2e/hv)®dz2)do/92, (148.24)
+It is of interest to compare this expression with the cross-section (139.5)
+for elastic scattering through small angles; whereas the latter is independent
+of 9, the cross-section for inelastic scattering into the solid angle element do
+increases as 1/92 when $ decreases.
+For angles 9 such that 1 > 9 > vp/v (so that gay > 1), the second and
+third terms in the braces in (148.23) are small, and we have simply
+do, = Z(2e2/mv?)2do/ 94, (148.25)
+i.e. Rutherford scattering from the Z atomic electrons (without allowance for
+exchange). We recall that, for elastic scattering, we had the result (139.6),
+which is proportional to Z? and not to Z.
+Finally, integrating over angles, we have the total cross-section a, for
+inelastic scattering at all angles and with any excitation of the atom. In an
+exactly similar manner to the calculation of on (148.18), we obtain
+or = 8n(e/hv)2(dz2)log(Buh/e2). (148.26)
+PROBLEMSt
+Prostem 1. Determine the angular distribution for 1 >> 9 >> v-? from the inelastic
+scattering of fast electrons by a hydrogen atom (in the normal state).
+Souution. For the hydrogen atom, the third term in the braces in (148.23) vanishes,
+while the atomic form factor F(q) has been calculated in §139, Problem. Substituting, we
+find
+4 (14+0292/4)—1
+dor = aap eto jo.
+Prosiem 2. Determine the differential cross-section for collisions of electrons with a
+hydrogen atom in the normal state, the latter being excited to the nth level of the discrete
+spectrum (where nis the principal quantum number).
+Sotution. The matrix elements are conveniently calculated in parabolic coordinates.
+We take the z-axis in the direction of the vector q; then
+clare elee = ellalem,
++ We use atomic units in all the Problems.

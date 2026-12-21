@@ -1,0 +1,38 @@
+§40 Perturbations depending on time 145
+spectrum lies above all the levels of the discrete spectrum, then, for instance
+the condition (40.10) must be supplemented by the condition
+Ean E, > he, (40.12)
+where E,,,°° is the energy of the lowest level of the continuous spectrum.
+‘min
+PROBLEM
+Determine the change in the nth and mth solutions of Schrédinger's equation in the
+presence of a periodic perturbation (of the form (40.6)), of frequency w such that Eq()—E,(
+= Mw+o, where ¢ is a small quantity.
+Sotution. The method developed in the text is here inapplicable, since the coefficient
+(in (40.9) becomes large. We start afresh from the exact equations (40.3), with Vas(t)
+iven by (40.8). It is evident that the most important effect is due to those terms, in the
+sums on the right-hand side of equations (40.3), in which the time dependence is determined
+by the small frequency wa,—w. Omitting all other terms, we obtain a system of two equa-
+tions:
+thdag/dt = Fage’mMa, m Fase'lay,
+iMda/dt = Fyyte-!ag,
+We make the substitution
+aye! = by
+and obtain the equations
+Nm = Fanby, ih(b,—ied,) = Fa,
+Eliminating aq, we have
+by itbat|Frmal%y'h? = 0.
+We can take as two independent solutions of these equations
+a, = ACM, ag = — Alize Fag? i)
+and
+a, = Be, aq = Bhage-'*!F ag, (2)
+where A and B are constants (which have to be determined from the normalization condition),
+and we have used the notation
+a = —he+Q, ae = $42,
+2 = V(tesinl?), a = Fanlh
+‘Thus, under the action of the perturbation, the functions ¥4("), Yai") become ag'¥a(°-+
++a,¥.!, with a, and ae given by (1) and (2).
+Let the system be in the state Yq") at the initial instant (t = 0). ‘The state of the system
+at subsequent instants is given by a linear combination of the two functions which we have
+obtained, which becomes Yq(*) for ¢ = 0:
+y= e1r(con Or sin 2) = (in*/M)e-HH!? sin DE. Fq! (3)

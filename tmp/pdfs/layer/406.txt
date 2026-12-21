@@ -1,0 +1,44 @@
+§98 Continuous groups 389
+Qz: behaves as a scalar. Decomposing the direct products of Ey with all the representations of
+the group, we find the selection rules for the non-diagonal matrix elements of the remaining
+components Qis
+Eyetdig diy Egi Burtt, dtu Ewe
+‘The diagonal elements are non-zero (as we see from (+)) only for the states Ey and Fy.
+§98. Continuous groups
+As well as the finite point groups enumerated in §93, there exist also what
+are called continuous point groups, having an infinite number of elements.
+These are the groups of axial and spherical symmetry.
+The simplest axial symmetry group is the group C,,, which contains rota-
+tions C(¢) through any angle ¢ about the axis of symmetry; this is called the
+two-dimensional rotation group. It may be regarded as the limiting case of
+the groups C, as n + 0. Similarly, as limiting cases of the groups C,,,
+Cy, Da, Dan we obtain the continuous groups C4, Co», Do, Dan
+A molecule has axial symmetry only if it consists of atoms lying in a straight
+line. If it meets this condition, but is asymmetric about its midpoint, its
+point group will be the group C,,,, which, besides rotations about the axis,
+contains also reflections o, in any plane passing through the axis. If, on
+the other hand, the molecule is symmetrical about its midpoint, its point
+group will be D,, = C,,xC;. The groups C,, C,,,, D,, cannot appear as
+the symmetry groups of a molecule.
+The group of complete spherical symmetry contains rotations through any
+angle about any axis passing through the centre, and reflections in any plane
+passing through the centre; this group, which we shall denote by K,, is
+the symmetry group of a single atom. It contains as a sub-group the group
+K of all spatial rotations (called the three-dimensional rotation group, or simply
+the rotation group).. The group K,, can be obtained from the group K by
+adding a centre of symmetry (K, = K xC,).
+The elements of a continuous point group may be distinguished by one
+or more parameters which take a continuous range of values. Thus, in the
+rotation group, the parameters might be the three Eulerian angles, which
+define a rotation of the coordinates.
+The general properties of finite groups described in §92, and the concepts
+appertaining to them (sub-groups, conjugate elements, classes, etc.), can be
+at once generalized to continuous groups. Of course, the statements which
+directly concern the order of the group (for instance, that the order of a sub-
+group divides the order of the group) are no longer meaningful.
+In the group C,,, all planes of symmetry are equivalent, so that all reflec-
+tions c, form a single class with a continuous series of elements; the axis of
+symmetry is bilateral, so that there is a continuous series of classes, each
+containing two elements C(+¢). The classes of the group D,,, are obtained
+at once from those of the group C,,,, since D,, = C,XCy.
+In the rotation group K, all axes are equivalent and bilateral; hence the

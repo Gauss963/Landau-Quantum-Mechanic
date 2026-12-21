@@ -1,0 +1,61 @@
+§150 
+Inelastic collisions between heavy particles and atoms 
+637 
+energy sufficient to ionize the atom. Hence, in the sum of oscillator strengths, 
+the transitions to states of the discrete spectrum form only a part, of the 
+order of unity, while those which involve ionization form a part of the order 
+of Z. Hence it follows that the main part in retardation (by heavy atoms) 
+is played by those collisions which are accompanied by ionization. 
+P R O B L E M 
+Determine 
+the total effective retardation of an electron by a hydrogen atom (/ = 
+0-55 
+atomic units); for large energy transfers, the faster of the two colliding electrons is taken to 
+be the primary. 
+S O L U T I O N . 
+When the primary and secondary electrons have comparable energies 
+after 
+the collision, the exchange effect must be taken into account. 
+Hence, for retardation 
+with 
+an energy transfer between some value €l 
+(1 <^ c i ^ v*) and the maximum 
+value 
+€ mM 
+= 
+\E = \v% 
+(by our definition of the primary electron), we must use the effective 
+cross-
+section (148.17): 
+hE 
+- ^ r P o g ( £ / 8 « i ) + l ] . 
+Ε 
+Adding this to (149.14), we obtainf 
+4TT 
+rv2 
+η 
+4ττ 
+υ
+2 
+* - — log —V({<) 
+= — l o g — 
+in atomic units. 
+§150. Inelastic collisions b e t w e e n h e a v y particles and 
+a t o m s 
+T h e condition for the Born approximation to be applicable to collisions 
+between heavy particles and atoms, expressed in terms of the velocity of a 
+particle, remains the same as for electrons: 
+t>> Vo. 
+This follows immediately from the general condition (126.2) for perturbation 
+theory to be applicable (Uajhv 
+< 1), if we notice that the mass of the particle 
+does not appear there, while Uajh is of the order of magnitude of the velocity 
+of the atomic electrons. 
+In a system of coordinates in which the centre of mass of the atom and 
+the particle is at rest, the cross-section is given by the general formula 
+(148.3), in which m is now the reduced mass of the particle and the atom. It is 
+more convenient, however, to consider the collision in a system of co­
+ordinates in which the scattering atom is at rest before the collision. T o do 
+t For collisions between a positron and a hydrogen atom there is no exchange effect, and the 
+total retardation is obtained by simply substituting f m ax = Ε = fa1 in place of «t in (149.14): 
+* « (4ττ/*2) log(t/*/0-55). 

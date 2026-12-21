@@ -1,0 +1,61 @@
+588 
+Elastic Collisions 
+§140 
+linear function. T h e most general form of operator satisfying these condi­
+tions can be written as 
+f = A + B(si. X)(s2 . λ) + C(Si. μ)(§ 2 . μ) + 
++ D(si. 
+v)(t 2 · v) + E(si + s 2) . ν + P(§i - h). 
+v. 
+(140.12) 
+T h e coefficients A, B, ... are scalar quantities, which can depend only on the 
+scalar η . η', i.e. on the scattering angle θ (and on the energy); λ, μ, ν are 
+three mutually perpendicular unit vectors along η + η', n - n ' and 
+n x n ' 
+respectively. T h e operations of time reversal correspond to the changes 
+si -* —si, 
+s 2 -> —s 2, 
+η -> —η', 
+η ' -> —η, 
+so that 
+λ 
+- λ, 
+μ -> μ, 
+ν -> - ν 
+and the invariance of the operator (140.12) is obvious. 
+In the mutual scattering of nucleons (protons and neutrons) the last term 
+in (140.12) does not appear. This is evident from the fact that the nuclear 
+forces acting between nucleons conserve the absolute magnitude of the total 
+spin S of the^system; the operator §i — S2, however, does not commute with 
+the operator S 2. (The remaining terms in (140.12) are expressed, according 
+to (117.4), in terms of the total spin operator S, and therefore commute with 
+S2.) 
+In the scattering of like nucleons {pp or nn), the coefficients A, 
+B,... 
+as functions of the angle of scattering also satisfy certain symmetry relations 
+as a result of the identity of the two particles (see Problem 2). 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the polarization after the scattering of particles with spin i by 
+particles with spin zero when the polarization before scattering is non-zero. 
+SOLUTION. 
+A calculation using formula ( 1 4 0 . 9 ) is conveniently effected in components, 
+with the ?-axis in the direction of v. T h e result is 
+p, _ (\Α\*-\Β\ην+2\Β\*ν(ν.ν)+2 
+i m ( ^ B > χ P + 2 v re(^B*) 
+|Λ|2+|Β|2 + 2Γβ(Λ£·)ν.Ρ 
+PROBLEM 2 . 
+Find the symmetry conditions satisfied by the coefficients in the scattering 
+amplitude for two like nucleons, as functions of the angle θ ( R . Oehme 1 9 5 5 ) . 
+SOLUTION. 
+We regroup the terms in ( 1 4 0 . 1 2 ) in such a way that each is non-zero only 
+for singlet ( S = 0 ) or triplet ( 5 •» 1 ) states of the system of two nucleons: 
+/ - 
+fl(l!. It-i)+*(li. l2 + }) + c[i + (li .v)(*2. v)] + 
++ </[(li. n)(S2.n') + (ii. n')(*2 . n)] + ^ l l +l 2) .v. 
+( 1 ) 
+Using formulae ( 1 1 7 . 4 ) , we easily see that the first term is non-zero only for 5 — 0 and the 
+remainder only for 5 — 1 . Owing to the identity of the particles, the scattering amplitude 
+must be symmetric with respect to interchange of the particle coordinates -for S = 0 , and 
+antisymmetric for 5 — 1 . This transformation is equivalent to θ 
+tr— 0, or to a change in 

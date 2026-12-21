@@ -1,0 +1,40 @@
+528 Elastic Collisions §128
+In (128.3) the factors er and e~#r, and so also the two terms in x, are
+quantities of the same order of magnitude; an asymptotic expression of the
+form (128.3) is therefore always legitimate. Everywhere else on the physical
+sheet the first term in (128.1) decreases exponentially, and the second term
+increases exponentially, as r > co (because of (128.5)). Hence the two terms
+in (128.1) are of different orders of magnitude, and this expression may not
+be legitimate as the asymptotic form of the wave function: the small term
+compared with the large one may represent an unjustified exaggeration of
+accuracy. For the expression (128.1) to be legitimate the ratio of the small
+and large terms must not be less than the relative order of magnitude of the
+potential energy U/E, which is neglected in Schrédinger’s equation on going
+to the asymptotic region. In other words, the field U(r) must be such that
+2¥/(2m)
+U(r) decreases more rapidly than exe(- rre v-£) asr > co. (128.6)
+When this condition is satisfied, for any re v( —E) >0, that is, if U(r)
+decreases more rapidly than
+eo" (128.6a)
+with any positive constant c, the asymptotic expression of the form (128.1)
+is valid everywhere on the physical sheet. Being a solution of an equation
+with finite coefficients, it has no singularity with respect to Z. This means
+that the functions A (£) and B(E) are regular everywhere on the physical
+sheet except the point E = 0, which, being the point where the cut begins,
+is a branch point of these functions.
+The bound states of a particle in the field U(r) correspond to wave functions
+which vanish as r > 00. This means that the second term in (128.1) cannot
+appear, i.e. the discrete energy levels correspond to zeros of the function
+B(E). Since Schrédinger’s equation has only real eigenvalues, all the
+zezos of B(E) on the physical sheet are real (and lie on the left half of the real
+axis).
+The functions A(E) and B(E) for E > 0 are directly related to the scattering
+amplitude in the field U(r): comparing (128.3) with the asymptotic expression
+for x written in the form (33.20),
+X = constant x [ellkrtde) — e-tCkr+80)), (128.7)
+we see that
+— A(E)/B(E) = e280), (128.8)
+The scattering amplitude with angular momentum / = 0 is, according to
+(123.15),
+fo= syle) = (F 41); (128.9)
+2ik 2y(-2mE)\B /’ .

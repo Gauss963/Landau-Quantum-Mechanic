@@ -1,0 +1,40 @@
+402 Polyatomic Molecules §100
+Having thus determined the characters x of the total vibrational representa-
+tion, we have only to decompose it into irreducible representations, which is
+done by formula (94.16) and the character tables given in §95 (see the Prob-
+lems at the end of the present section).
+To classify the vibrations of a linear molecule there is no need to have
+recourse to group theory. The total number of vibrational degrees of freedom
+is 3N—5. Among the vibrations, we must distinguish those in which the
+atoms remain in a straight line, and those where this does not happen.t The
+number of degrees of freedom in the motion of N particles in a straight line
+is N; of these, one corresponds to the translational motion of the molecule
+as a whole. Hence the number of normal coordinates of the vibrations
+which leave the atoms in a straight line is N—1; in general, N—1 different
+eigenfrequencies correspond to them. The remaining (,3N—5)—(N—1)
+= 2N-4 normal coordinates relate to vibrations which destroy the col-
+linearity of the molecule; to these, there correspond N —2 different double
+frequencies (two normal coordinates, corresponding to the same vibrations
+in two mutually perpendicular planes, belong to each frequency).
+PROBLEMS
+Prostem 1. Classify the normal vibrations of the molecule NH; (an equilateral triangular
+pyramid, with the N atom at the vertex and the H atoms at the comers of the base; Fig. 41).
+Fic. 41
+SoLution. The point symmetry group of the molecule is C;,. Rotations about an axis
+of the third order leave only one atom (N) fixed, while reflections in planes each leave two
+atoms fixed (N and one H). From formulae (100.4), (100.6) we find the characters of the
+total vibrational representation:
+2C; 3a,
+6 [) 2
+Decomposing this representation into irreducible parts, we find that it contains the repre-
+sentations A, and E twice each. Thus there are two simple frequencies corresponding to
+vibrations of the type A,, which conserve the complete symmetry of the molecule (what are
+called totally symmetric vibrations), and two double frequencies with corresponding normal
+coordinates which are transformed into combinations of each other by the representation E.
+PROBLEM 2. The same as Problem 1, but for the molecule H,O (Fig. 42).
+SoLution. The symmetry group is Cy.. The transformation C, leaves the O atom fixed;
+the transformation o, (a reflection in the plane of the molecule) leaves all three atoms fixed;
+} If the molecule is symmetrical about its centre, a further characteristic of the vibrations
+appears; see Problem 10 at the end of this section
+I Using the notation for the irreducible representations of the group Cax (see §98), we can say
+that there are A’ I vibrations of the type 41, and N—2 of the type E

@@ -1,0 +1,158 @@
+§70 
+The Thomas-Fermi equation 
+263 
+T A B L E 
+2 
+Values of the function χ(χ) 
+X 
+x(x) 
+X 
+X(x) 
+X 
+X(x) 
+0 - 0 0 
+1 0 0 0 
+1-4 
+0 - 3 3 3 
+6 
+0 
+0 5 9 4 
+0 
+0 2 
+0 - 9 7 2 
+1-6 
+0 - 2 9 8 
+7 
+0 
+0 4 6 1 
+0 
+0 4 
+0 - 9 4 7 
+1-8 
+0 - 2 6 8 
+8 
+0 
+0 3 6 6 
+0 
+0 6 
+0 - 9 2 4 
+2 - 0 
+0 - 2 4 3 
+9 
+0 
+0 2 9 6 
+0 
+0 8 
+0 - 9 0 2 
+2 - 2 
+0 - 2 2 1 
+1 0 
+0 
+0 2 4 3 
+0 - 1 0 
+0 - 8 8 2 
+2 - 4 
+0 - 2 0 2 
+1 1 
+0 
+0 2 0 2 
+0 - 2 
+0 - 7 9 3 
+2 - 6 
+0 1 8 5 
+1 2 
+0 0 1 7 1 
+0 - 3 
+0 - 7 2 1 
+2 - 8 
+0 - 1 7 0 
+1 3 
+0 - 0 1 4 5 
+0 - 4 
+0 - 6 6 0 
+3 0 
+0 1 5 7 
+1 4 
+0 - 0 1 2 5 
+0 - 5 
+0 - 6 0 7 
+3 - 2 
+0 - 1 4 5 
+1 5 
+0 0 1 0 8 
+0 - 6 
+0 - 5 6 1 
+3 - 4 
+0 - 1 3 4 
+2 0 
+0 - 0 0 5 8 
+0 - 7 
+0 - 5 2 1 
+3 - 6 
+0 - 1 2 5 
+2 5 
+0 
+0 0 3 5 
+0 - 8 
+0 - 4 8 5 
+3 - 8 
+0 1 1 6 
+3 0 
+0 
+0 0 2 3 
+0 - 9 
+0 - 4 5 3 
+4 0 
+0 - 1 0 8 
+4 0 
+0 0 0 1 1 
+1 0 
+0 - 4 2 4 
+4 - 5 
+0 0 9 1 9 
+5 0 
+0 - 0 0 0 6 3 
+1-2 
+0 - 3 7 4 
+5 - 0 
+0 - 0 7 8 8 
+6 0 
+0 
+0 0 0 3 9 
+T h e value of the derivative y'(x) 
+for χ = 0 is χ'(0) = —1 59. Hence, as 
+χ 
+0, the function χ(χ) is of the form χ ^ 1 - l-59„r, and accordingly the 
+potential φ(τ) is 
+<£(r) * Z\r- 
+1-80Z^. 
+(70.8) 
+T h e first term is the potential of the field of the nucleus, while the second 
+is the potential at the origin due to the electrons. 
+Substituting (70.6) in (70.3), we find for the electron density an expression 
+of the form 
+η = Z*f{rZ"*lb), /(*) = ( 3 2 / 9 * 3 X ^ ) 3 , 2 . 
+( 7 0
+. 9 ) 
+We see that, in the Thomas-Fermi model, the charge density distribution in 
+diiferent atoms is similar, with Z ~
+1 3 as the characteristic length (in ordinary 
+units h2/?ne2Zl/3
+t 
+i.e. the Bohr radius divided by Z
+1'
+3) . 
+If we measure 
+distances in atomic units, the distances at which the electron density has its 
+maximum value are the same for all Z. Hence we can say that the majority 
+of ^the electrons in an atom of atomic number Ζ are at distances from the 
+nucleus of the order of Z ~
+1 / 3. A numerical calculation shows that half the 
+total electron charge in an atom lies inside a sphere of radius 1^33Z
+_1 
+3. 
+Similar considerations show that the mean velocity of the electrons in the 
+atom (taken, as an order of magnitude, as the square root of the energy) is of 
+the order of Z
+2 / 3. 
+T h e Thomas-Fermi equation becomes inapplicable both at very small and 

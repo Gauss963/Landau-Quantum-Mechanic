@@ -1,0 +1,38 @@
+452 Addition of Angular Momenta §110
+sub-system is diagonal with respect to the quantum numbers of the other
+sub-system. Substituting (109.3) and (109.4) and using the summation
+formula (108.8), we obtain the desired formula expressing the matrix elements
+of the scalar product in terms of the reduced matrix elements of each tensor
+with respect to the wave functions of the corresponding sub-systems:
+Cny'ne'jr'j2' JM (fe fe )oo|nainejrj2 JM >
+J je’ jr’
+= (~ Hyun inant :
+kj je
+jemi’ SM inrjrd<n2'j2'l| fc \2je>. (109.5)
+§110. Matrix elements for axially symmetric systems
+The basis for calculating the matrix elements of quantities pertaining to
+systems of the symmetrical-top type is the expression for the integral of the
+product of three D functions.
+To derive this, we return to the expansion (106.11):
+Yim bs, = L <jm|mym2>bjm, om = my, +mp,
+7
+and transform both sides by a finite rotation of the coordinates. Each of the
+functions y is transformed according to (58.7), so that we have
+Den Dit m4.m, YIme = LL <jmlmyme>D him.
+a a2
+Now, expressing the functions yjm- on the right by means of the expansion
+(106.9) and comparing the coefficients of the respective products YjmYj my
+we find the relations
+DY», (wD?
+= Y <my'mo'|jm')DY(w)<myme] jm>, (110.1)
+where m = m, +m, m' = my’ +mo', and w denotes the set of three Eulerian
+angles a, B, y. Expressed in terms of 3j-symbols, this formula becomes
+DY, (wD, (w)
+= 2G+0(2 je oj 1 Je J Bini (110.2)
+my,’ mo) —m']\m, m. —m
+here we have also used the property (58.19) of the D functions.
+Multiplying both sides of equation (110.2) by DW... _,,(w) and integrating
+with respect to w by means of the orthogonality relation (58.20), we have
+[ Peratoroe co 0, wi = (2 jz js \(z Je *), (110.3)
+82 my’ m2’ m3'/\m, m2 ms,
+here the indices have been renamed in an obvious manner, in order to make

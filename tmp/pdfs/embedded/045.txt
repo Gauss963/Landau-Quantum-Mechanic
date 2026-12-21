@@ -1,0 +1,53 @@
+28 
+Energy and Momentum 
+§10 
+States in which the energy has definite values are called stationary states 
+of a system. 
+They are described by wave functions Ψ Λ which are the eigen­
+functions of the Hamiltonian operator, i.e. which satisfy the equation 
+/ ? Ψ Λ = ΕηΨη} where En are the eigenvalues of the energy. 
+Correspondingly, 
+the wave equation (8.1) for the function Ψ Λ, 
+can be integrated at once with respect to time and gives 
+where ψη is a function of the coordinates only. This determines the relation 
+between the wave functions of stationary states and the time. 
+We shall denote by the small letter φ the wave functions of stationary states 
+without the time factor. 
+These functions, and also the eigenvalues of the 
+energy, are determined by the equation 
+8φ = Εφ. 
+(10.2) 
+The stationary state with the smallest possible value of the energy is called 
+the normal or ground state of the system. 
+The expansion of an arbitrary wave function Ψ in terms of the wave func­
+tions of stationary states has the form 
+Ψ ^ Σ ^ / » * . ^ } ) . 
+(10.3) 
+τ» 
+The squared moduli | a n|
+2 of the expansion coefficients, as usual, determine 
+the probabilities of various values of the energy of the system. 
+The probability distribution for the coordinates in a stationary state is 
+determined by the squared modulus | Ψ Λ|
+2 = \φη\
+2\ 
+we see that it is indepen­
+dent of time. T h e same is true of the mean values 
+/ = J > n * / T Bd ? = 
+d j 
+of any physical quantity / (whose operator does not depend explicitly on the 
+time). 
+As has been said, the operator of any quantity that is conserved commutes 
+with the Hamiltonian. 
+This means that any physical quantity that is con­
+served can be measured simultaneously with the energy. 
+Among the various stationary states, there may be some which correspond 
+to the same value of the energy (the same energy level of the system), but 
+differ in the values of some other physical quantities. Such energy levels, 
+to which several different stationary states correspond, are said to be 
+degenerate. Physically, the possibility that degenerate levels can exist is 
+related to the fact that the energy does not in general form by itself a com­
+plete set of physical quantities. 
+If there are two conserved physical quantities/ and g whose operators do 
+not commute, then the energy levels of the system are in general degenerate. 
+For, let φ be the wave function of a stationary state in which, besides the 

@@ -1,0 +1,106 @@
+418 
+Polyatomic Molecules 
+§103 
+where φΖι 
+<£y, φζ are the angles of rotation about the corresponding axes. T h e derivatives 
+with respect to these angles can be expressed in terms of those with respect to α, β, γ by 
+noting that infinitesimal rotations are added like vectors along the axes of rotation. Figure 2 0 
+(§58) shows the di motions of the vectors δα, Ββ, Βγ of the infinitesimal rotations in terms of 
+Eulerian angles. Taking components along the fixed axes .v, v, z, we obtain for the angles of 
+rotation about these axes 
+Βφχ = —sin a Ββ 4- cos α sin β 5y, 
+δ φι, = cos α &β + sin α sin β 8γ, 
+Βφζ 
+= 5α + cos β Βγ. 
+Hence, conversely, 
+δα = —cot β cos α Βφχ —cot β sin α Bφy + 
+Βφζ, 
+Ββ = —sin α Βφζ + cos α Βφγ, 
+, 
+cos α . . 
+sin α . 
+Βγ = -—- 
+Βφχ + -—- 
+οφν. 
+sin β 
+sin β 
+From these expressions we find 
+t 
+( 
+0
+ ? 
+d 
+cos α d \ 
+Jj= 
+— ;( — cos a cot β — - sin α — + 
+J, 
+\ 
+ca 
+Γβ 
+sin β CyJ 
+« 
+/ 
+ο c 
+c 
+sin α d \ 
+J,j = — /( — sin ar cot β — + cos a — + 
+) , 
+\ 
+r i 
+0β 
+sin β 
+Cy) 
+C2 
+When the operators Ji = —iclcz. and 
+= —icldy (γ being the angle of rotation about the 
+ζ-axis) act on the function φJMk, they are replaced by Μ and k (the corresponding depen-
+For the asymmetrical top there are selection rules for the matrix elements 
+of transitions between states of the types A> BLY B2F B3 \ these rules are easily 
+obtained from symmetry considerations in the usual way. Thus, for the 
+components of a vector physical quantity A we have the selection rules 
+for 
+Ag 
+: 
+A<r-> 
+Bz®, 
+B^*-* 
+Bf>\ 
+ϊοτΑη: 
+A*-+Bf*% 
+B P t - t B J * , 
+(103.16) 
+for 
+A 
+c
+ 
+: 
+A +-+ B^\ 
+Bf»<-* 
+£ 3 (
+Λ. 
+For clarity we show, as an index to the symbol for the representation, the 
+axis about which a rotation has the character + 1 in the representation 
+concerned. 
+P R O B L E M S 
+PROBLEM 1. 
+Find the wave functions of the states \JMky 
+of a symmetrical top by direct 
+calculation as the eigenfunctions of the operators j 2, jz, 
+( F . Reiche and H . Rademacher 
+1 9 2 6 ) . 
+SOLUTION. 
+In order to obtain the tyjM* as functions of the Eulerian angles α, β , y, we 
+must express in terms of them the operators of the angular m o m e n t u m components along 
+fixed axes x, y , z. Since the operator of such a component along any axis is— id/d<f>, where φ 
+is the angle of rotation about this axis, we can write 
+Jx 
+= 
+- 
+icifyr, 
+j , , = 
+- 
+tf'ityy, 
+)z 
+= 
+- 
+ί?\οφι> 

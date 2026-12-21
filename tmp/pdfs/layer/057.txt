@@ -1,0 +1,39 @@
+40 Energy and Momentum §14
+set of measuring processes such that they lead with certainty to definite
+results (mathematically, this means that ¥ is an eigenfunction of some opera-
+tor). For states having only a density matrix, on the other hand, there is no
+complete set of measuring processes whose result can be uniquely predicted.
+Let us now suppose that the system is closed, or became so at some instant.
+Then we can derive an equation giving the change in the density matrix with
+time, similar to the wave equation for the ¥ function. The derivation can be
+simplified by noticing that the required linear differential equation for
+p(x, x’, t) must be satisfied in the particular case where the system has a wave
+function, i.e.
+p(x, x, t) = ¥(x, )¥*(x', 2).
+Differentiating with respect to time and using the wave equation (8.1), we
+have
+OF(x, t) iY (x, jee t)
+ot ot
+= "(x DAY (x, 1)—¥(x, NA’ Y"(x', 1),
+a
+an = ihY*(2’, 1)
+where Af is the Hamiltonian of the system, acting on a function of x,
+and 7’ is the same operator acting on a function of x’. The functions
+‘V(x’, t) and (x, t) can obviously be placed behind the respective operators
+A and A’, and we thus obtain the required equation:
+th Op(x, x’, t)/dt = (A- A’) p(x, x’, t). (14.5)
+Let n(x, t) be the wave functions of the stationary states of the system,
+i.e. the eigenfunctions of its Hamiltonian. We expand the density matrix
+in terms of these functions; the expansion consists of a double series in the
+form
+OH, &', t) = DE aoanh 992’, 1)F (st)
+= EE amann"(* Wa(x)AMXFan Fmt, (14.6)
+For the density matrix, this expansion plays a part analogous to that of the
+expansion (10.3) for wave functions. Instead of the set of coefficients a,,
+we have here the double set of coefficients a,,. These clearly have the pro-
+perty of being “Hermitian”, like the density matrix itself:
+= dan: (14.7)
+For the mean value of some quantity f we have, substituting (14.6) in (14.4),
+J EE any { ¥at(e, t)fY m(est) de,
+or
+L = EE amnfam(t) = EE amanfamei Ea Fnl, (14.8)

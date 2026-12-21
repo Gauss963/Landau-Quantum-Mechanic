@@ -1,0 +1,47 @@
+108 
+Motion in a Centrally Symmetric Field 
+§33 
+T h e normalization of the functions R^i can be effected by means of their 
+asymptotic expressions, as was explained in §21. Comparing the asymptotic 
+formula (33.12) with the normalized function Rjco (33.6), we see that the func-
+tions Rjcu with the coefficient used in (33.9), are in fact normalized as they 
+should be. 
+Near the origin (r small) we have, expanding sin kr in series and retaining 
+only the term containing the lowest power of r after the differentiation,! 
+(
+1 d \ * sin*r 
+r 7r) 
+~r~ 
+/l a\
+lh?*+h* 
+* ( - i ) z ( — ) 
+'V 
+dr J (21+1)1 
+= 
+( _ l ) ^ 2 / + l / ( 2 / + l ) M . 
+T h u s the functions Rki near the origin have the form 
+«*· - ( & · 
+<"·"> 
+in agreement with the general result (32.15). 
+In some problems (of scattering theory) it is necessary to consider wave 
+functions which do not satisfy the usual conditions of finiteness, but corres-
+pond to a flux of particles from or to the centre. T h e wave function which 
+describes such a flux of particles with angular momentum / = 0 is obtained 
+by taking, instead of the "stationary spherical wave" (33.6), a solution in the 
+form of an outgoing spherical wave Rko* or an ingoing spherical wave Rko~> 
+with 
+Rto* = (A/r)e*i*r. 
+(33.14) 
+In the general case of an angular momentum / which is not zero, we obtain 
+a solution of equation (33.3) in the form 
+, r1 / I d \le±ikf 
+* „ ,
+= ( _ , ) * _ ( - _ ) _ . 
+(33.15) 
+These functions can be expressed in terms of Hankel functions: 
+Rkr 
+= ±iAV(hnl2r)H{^ (kr), 
+(33.16) 
+of the first and second kinds for the signs + and — respectively. 
+t The symbol !! denotes the product of all integers of the same parity up to and including 
+the number in question. 

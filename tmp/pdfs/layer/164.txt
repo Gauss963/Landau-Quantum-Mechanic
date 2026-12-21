@@ -1,0 +1,41 @@
+§41 Transitions under a perturbation acting for a finite time 147
+the initial (ith) to the final ( f th) stationary state ist
+won = Fe fret a dt!, (41.2)
+0
+Let us now consider a perturbation which, once having begun, continues
+to act for an indefinite time (always, of course, remaining small). In other
+words, V(t) tends to zero as t + —co and to a finite non-zero limit as t >
++00. Formula (41.2) cannot be applied directly here, since the integral in
+it diverges. This divergence, however, is physically unimportant and can
+easily be removed. To do this, we integrate by parts:
+Vyelont dt = —
+t
+Vyetonty factor 4)
+thug
+cay
+hoy,
+The value of the first term vanishes at the lower limit, while at the upper
+limit it is formally identical with the expansion coefficients in formula (38.8);
+the presence of an additional periodic factor ey: is merely due to the fact
+that the ay; are the expansion coefficients of the complete wave function ¥,
+while the cy in §38 are the expansion coefficients of the time-independent
+function y. Hence it is clear that its limit as t + 00 gives simply the change
+in the original wave function ‘¥;( under the action of the ‘‘constant’’ part
+V( +00) of the perturbation, and consequently has no relation to transitions
+into other states. The probability of a transition is given by the squared
+modulus of the second term and is
+2
+1! Vp,
+wy = wal | aa nt de (41.3)
+The derivation is also valid when the transition is from a state of the discrete
+spectrum to a state of the continuous spectrum. The only difference is that
+here we have the probability of the transition from a given (ith) state to states
+in a range of values of vy (see the end of §38) from vy to vy +dvy, so that, for
+example, formula (41.2) must be written
+©
+dup = a i nelont ae dyy. (41.4)
+If the perturbation V(t) varies little during time intervals of the order of
+the period 1/wy the value of the integral in (41.2) or (41.3) will be very
++ For uniformity, the initial and final states will henceforward be denoted by i and f when
+transition probabilities are discussed. The suffixes of these probabilities will be written in
+the order fi, the same as for matrix elements.

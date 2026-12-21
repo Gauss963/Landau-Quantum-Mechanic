@@ -1,0 +1,46 @@
+608 Inelastic Collisions §145
+states arises in the field of nuclear reactions at not too high energies which pass
+through the stage of formation of a compound nucleus.+
+An intuitive physical picture of the processes occurring is that the particle
+incident on the nucleus interacts with the nucleons in the nucleus and
+“coalesces’’ with them, forming a compound system in which the energy
+contributed by the particle is distributed between many nucleons. The
+resonance energies correspond to the quasi-discrete levels of this compound
+system. The long lifetime of the quasi-stationary states (compared with the
+periods of the motion of the nucleons in the nucleus) is due to the fact that
+for the greater part of the time the energy is distributed between many
+particles, so that none of them has sufficient energy to overcome the attraction
+of the other particles and leave the nucleus. Sufficient energy for this purpose
+is only comparatively rarely concentrated on one particle. The disintegration
+of the compound nucleus can then take place in various ways corresponding
+to the various possible reaction channels. t
+This description of such collisions shows that the possibility of inelastic
+processes does not affect the potential part of the elastic scattering amplitude,
+which is not related to the properties of the compound nucleus (see §134);
+inelastic processes change only the resonance part of the elastic scattering
+amplitude. For the same reason the amplitudes of inelastic scattering pro-
+cesses which pass through the stage of formation of the compound nucleus
+are purely resonance in character. The resonance denominators of all ampli-
+tudes which relate to the vanishing of the coefficient of the ingoing wave for
+E = Eo- hI retain their form (E—Eo+ }iI), P being again the total proba-
+bility of decay of any given quasi-stationary state of the compound nucleus.
+These arguments, together with the unitari:y condition which must be
+satisfied by the scattering amplitudes, are sufficient to establish the form of
+these amplitudes.
+The calculations may conveniently be made in a symmetrical form by
+numbering all possible channels of disintegration of the compound nucleus
+and not specifying beforehand which of them is the input channel for the
+reaction concerned. The suffixes denoting the channel numbers will be
+represented by a, }, c,.... We shall also consider the partial scattering
+amplitudes corresponding to the value of / for the quasi-stationary state in
+question] We accordingly seek these amplitudes in the form
+fav? = en. 1)8a0— reese Tian (145.1)
+2ika 2/(Rako) E-Eo+}T .
+(the index (/) to the constants 8¢ and Map is omitted for simplicity). The
++ The concept of the compound nucleus is due to N. Bohr (1936).
+1 The competing reactions include also radiative capture of the incident particle, in which
+the compound nucleus goes from an excited state to its ground state with the emission of a
+y-quantum. This process is also "slow", owing to the relatively low probability of the
+transition with emission
+ll We shall at first ignore the complications which arise from the spins of the particles
+involved in the process.

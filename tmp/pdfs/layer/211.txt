@@ -1,0 +1,36 @@
+194 The Quasi-Classical Case §52
+EytEy = E-1, tytty = 2a, (2)
+whence
+ty = Dittn cenitte, 2 = Bele 2ity.
+q
+The action of the system before the transition corresponds to the motion of the deuteron
+in the field of the nucleus up to the point of disintegration; its imaginary partis
+= af im _ ina *voaee. (3)
+After the transition, the action corresponds to the motion of the neutron and the proton
+away from the point of disintegration:
+imss~ 24 fi Frans [a I]
+= 24 [im {—ege-ener [2 coh Viet “
+According to (52.1), the probability of the process is
+ener {- aze He [im (Eo *V(goEs) = <2. cosh "vine ]} 6)
+In accordance with the fact that the two inverse hyperbolic cosines here come from (4) and
+(3), the signs of their imaginary parts must be the same as those of im vp and im vg respectively,
+and the signs of the latter in the solution of equations (2) are chosen so as to make
+im(S, + S;) > 0.
+Because w depends exponentially on Eq, the total probability of disintegration (with any
+values of E, and Ep = E—1—En) is given by the minimum absolute value of the exponent
+as a function of En. Analysis shows that this occurs when En +0. Then g, = 1/(E+1), and
+from (5) we find
+2zet mo 2 fE-1_ 2 JE
+w~ep{- 2 ae Fs, vE* Ve}
+‘The condition for this formula to be valid is that the exponent should be large compared
+with unity.
+Having calculated the imaginary part of the action S = S, +5, for non-zero values of
+En, we can find the energy distribution of the particles released. Near Ex = 0, we havet
+im S(Eq) - im S(0) = e{ im <)., =o
+A calculation of the derivative gives
+ge 70 { 38 testes * vee Veni}
+Propiem 2. Determine the coefficient of reflection above the barrier for particle energies
+such that perturbation theory is applicable.
++ When Ey = 0, the function im S(Eq) has a cusp from which it increases for both positive
+and negative Eq (the negative values corresponding to the capture of the neutron by the
+nucleus).

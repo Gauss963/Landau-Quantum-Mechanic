@@ -1,0 +1,71 @@
+450 
+Addition of Angular Momenta 
+§109 
+T h e equivalence of (108.11) and (108.12) can be seen by substituting in 
+(108.12) the definition (108.2) and using the orthogonality properties of 
+the 37-symbols. 
+T h e 9/-symbol has a high degree of symmetry, which follows directly from 
+the definition (108.11) and the symmetry properties of the 37-symbols. It is 
+easily seen that when any two rows or columns are interchanged the 97-symbol 
+is multiplied by (— l)
+3^. Moreover, the 9/-symbol is unaltered by transposi­
+tion, i.e. interchange of rows and columns. 
+Scalars of still higher orders depend on a still larger number of parameters 
+/. 
+It is evident that this number will always be a multiple of three (3n/-
+symbols). We shall not pause to discuss their properties, but merely mention 
+that for every η > 3 there is more than one type of 3«/-symbol, and these 
+do not reduce to one another. For example, there are two different types of 
+12/-symbol.t 
+§109. Matrix e l e m e n t s for addition of angular m o m e n t a 
+Let us again consider a system consisting of two parts (referred to as sub­
+systems 1 and 2), and let 
+be a spherical tensor pertaining to sub-system 
+1. Its matrix elements with respect to the wave functions of this sub-system 
+are given, According to (107.6), by the formula 
+T h e question arises of calculating the matrix elements of these quantities 
+with respect to the wave functions of the system as a whole. We shall show-
+how they may be expressed in terms of the same reduced matrix elements 
+as appear in the expression (109.1). 
+T h e states of the system as a whole are defined by the quantum numbers 
+7i» 72» Λ M>
+ ni>
+ 
+n2 (where J and Μ are the angular momentum and its com­
+ponent for the whole system). Since fjcq{1) 
+refers to sub-system 1, its operator 
+commutes with the angular momentum operator of sub-system 2. Its matrix 
+is therefore diagonal with respect to 72; it is also diagonal with respect to the 
+remaining quantum numbers «2 of this sub-system. These indices 72, «2 will 
+be omitted, for brevity, and the required matrix elements will be written as 
+t A more detailed account of the theory of 9/'-symbols and of the properties of 3n/-symbols 
+is given in Edmonds's book quoted in §106 and by A. P. Yutsis, I. B. Levinson and V. V. 
+Vanagas, Mathematical 
+Apparatus 
+of the Theory 
+of Angular 
+Momentum, 
+Oldbourne Press, 
+L o n d o n 1963 (Matematicheskii 
+apparat 
+teorii momenta kolichestva 
+dvizheniya, 
+Vilnius 1960). 
+(109.1) 
+<»ι';Ί'«ιΊ/*β
+(1>Ι«ι;Ί«ι>-»*(-ΐ)
+Λ·—-·"·Υ 
+*
+ ;ι>)<"ι>ΊΊ1/*
+(1,Ρ«ι;Ί>· 
+\-mi 
+q πΐ\1 
+<ni'jl'J'M'\fke
+w\»ljJM>-
+According to (107.6), their dependence on the number Μ is given by 
+<»i';'i7'"W'l/*e<1)l»yi7^>-«'*(-i>
+f--
+J''(_^, * ^)<"ι';ι7Ί!Λ
+<1,ΙΙ«ι;Ί7>· 
+9 
+(109.2) 

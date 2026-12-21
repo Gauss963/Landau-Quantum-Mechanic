@@ -1,0 +1,52 @@
+§142 
+Elastic scattering in the presence of inelastic processes 
+597 
+Although elastic scattering can occur without inelastic scattering (when 
+\Si\ = 1), the opposite situation is impossible: the presence of inelastic 
+scattering necessarily implies the simultaneous presence of elastic scattering. 
+For a given value of ar
+{l), the elastic scattering cross-section must be in the 
+range 
+Λ/σο-V(«o-a<!>) < Vo? < V*o+ VO*-^), 
+(142.9) 
+where σ 0 = (2/+1)ττ/Α
+2. 
+Taking the value of/(Θ) from (142.2) for θ = 0 and comparing with (142.5), 
+we find 
+im/(0) = Ασ,/+ττ, 
+(142.10) 
+which is a generalization of the optical theorem (125.9). H e r e / ( 0 ) is again 
+the amplitude of elastic scattering through zero angle, but the total cross-
+section at includes the inelastic component. 
+T h e imaginary parts of the partial amplitudes f\ are related to the partial 
+cross-section a^l) by 
+k 
+σ ( |) 
+i n . / , - - ^ , 
+(142.11) 
+which follows directly from (142.6) and (142.7). 
+T h e fact that the coefficients Si in the asymptotic expression for the wave 
+function are not of unit modulus does not affect the conclusions of §128 
+concerning the singular points of the elastic scattering amplitude as a function 
+of complex E. These conclusions remain valid when inelastic processes 
+occur. T h e analytical properties of the amplitude are, however, changed in 
+that it is no longer real on the negative real axis (E< 0), and its values on the 
+upper and lower sides of the cut for Ε > 0 are not complex conjugate quantities 
+(and accordingly its values at all points in the upper and lower half-planes 
+symmetrical about the real axis are not complex conjugate quantities). 
+When we go from the upper edge of the cut to the lower edge by passing 
+round the point Ε = 0, the quantity 
+Λ / Ε changes sign, i.e. this process 
+changes the sign of the quantity kt which is real (for Ε > 0). T h e ingoing 
+and outgoing waves in (142.1) are interchanged, and so the coefficient 5 / is 
+replaced by its reciprocal I/Si (which is not equal to S*). 
+T h e amplitudes 
+fx on the upper and lower edges of the cut may be denoted by fi(k) and fi( — k) 
+(only fi(k) is a physical amplitude, of course). According to (142.6) we have 
+S z - 1 
+1/5,-1 
+Eliminating Si from these two equations gives 
+/ K * ) - / K - * ) - WK*1/K-*); 
+(H2.12) 
+in the absence of inelastic processes,/( - k) = f*(k), and the relations (142.11) 
+and (142.12) are the same. 

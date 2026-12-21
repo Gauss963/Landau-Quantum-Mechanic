@@ -1,0 +1,36 @@
+570 Elastic Collisions §136
+The wave functions for an attractive Coulomb field are found by simul-
+taneously changing the signs of k and r:
+YP? = en PED (1 —ijh)ete-F(ijh, 1, thr ike), (136.8)
+YO = er AD (1+i/k)ee-#F(—i/k, 1, —ikr—ik.r). (136.9)
+The action of the Coulomb field on the motion of the particle near the
+origin may be characterized by the ratio of the squared modulus of y4*) or
+YW at the point r = 0 to the squared modulus of the wave function ¥, =
+e** for free motion. Using the formula
+T(1 + s/h) P(1 — s/h) = (i/k) TCR) PL — fh)
+= a/k sinh(x/k),
+we easily find, for a repulsive field,
+ero)? _ |YKOV® __ 2
+Wal? Wal? err)" (13610)
+and for an attractive field,
+(+Q)|2 K-Q)/2 2:
+(vero? _ (oy? __2e (136.11)
+Wal? Wel? (Lente vy
+The functions y{*? and y{~ play an important part in problems relating to
+the application of perturbation theory in the continuous spectrum. Let us
+suppose that, as a result of some perturbation P, the particle makes a tran-
+sition between states of the continuous spectrum. The transition probability
+is determined by the matrix element
+f dstPue av. (136.12)
+The question arises of which solutions of the wave equation are to be taken
+as the initial (y;) and final (yy) wave functions, in order to obtain the ampli-
+tude for a transition of the particle from a state with momentum Ak to one with
+momentum Ak’ at infinity.t We shall show that this requires that
+= MP. =P (136.13)
+(A. Sommerfeld 1931).
++ An example of such a process is an electron colliding with a heavy nucleus at rest and
+emitting # photon, thereby changing its energy and its direction of motion; the perturbation
+is the interaction between the electron and the radiation field, and the Coulomb field of the
+nucleus is the field U for which the functions yj"! and J"! are defined (see RQT, §§92 and 96).
+Another example is a collision of an electron with an atom, accompanied by ionization of the latter;
+see §148, Problem 4.

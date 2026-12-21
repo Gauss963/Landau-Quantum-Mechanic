@@ -1,0 +1,59 @@
+§73 
+The Mendeleev periodic system 
+277 
+and wc *hen calculate Ζ from the first of equations (73.2). 
+A numerical 
+calculation gives 
+Ζ = 0-155(2/+1)
+3. 
+This formula determines the value of Ζ for which electrons with a given / 
+first appear in the atom; the error is about 10 per cent. 
+Very accurate values are obtained by taking the coefficient as 0 17 instead 
+of 0 155: 
+Ζ = 0·17(2/+1)
+3. 
+(73.3) 
+f As in §70, we use atomic units. 
+T h e last group of intermediate elements begins with actinium. 
+In this 
+group the 6d and 5/ shells are filled, similarly to what happens in the group 
+of rare-earth elements (Table 6). 
+T o conclude this section, let us examine an interesting application of the 
+Thomas-Fermi method. We have seen that the electrons in the p shell first 
+appear in the fifth element (boron), the d electrons for Ζ = 21 (scandium), 
+and t h e / electrons for Ζ = 58 (cerium). These values of Ζ can be predicted 
+by the Thomas-Fermi method, as follows. 
+An electron with orbital angular momentum / in a complex atom moves 
+with an "effective potential energy"f of 
+U,(r) = _ r t r ) + J ( / + J ) « / r « . 
+T h e first term is the potential energy in an electric field described by the 
+Thomas-Fermi potential <£(r). T h e second term is the centrifugal energy, 
+in which we put ( / + £ )
+2 instead of /(/+1), since the motion is quasi-classical. 
+Since the total energy of the electron in the atom is negative, it is clear that, 
+if (for given values of Ζ and /) Ut(r) 
+> 0 for all r, there can be no electrons 
+in the atom concerned with the given value of the angular momentum /. If 
+we consider any definite value of / and vary Z, it is found that in fact U^r) > 0 
+everywhere when Ζ is sufficiently small. As Ζ is increased, a value is reached 
+for which the curve of £/z(r) touches the axis of abscissae, while for larger Ζ 
+there is a region where U^r) < 0. 
+T h u s the value of Ζ at which electrons 
+with the given / appear in the atom is determined by the condition that the 
+curve of Ut{r) touches the axis of abscissae, i.e. by the equations 
+Ut(r) = - < £ + * ( ' + i )
+2 / '
+2 = 0, 
+t/,'(r) = 
+( r ) - ( / + J ) V r » = 0. 
+Substituting here the expression (70.6) for the potential, we obtain the 
+equations 
+ZV*x(x)lx = (4/3ττ)'/3(/+*)7*', 
+Ζν'[χχ'(χ)-χ(χ)]Ιχ 
+= -2(4/3TT)'/
+3(/+J)V**. 
+Dividing each side of the second equation by the corresponding side of the 
+first, we find for χ the equation 
+x#(*)/x(*) - 
+- i / * , 
+} (73.2) 

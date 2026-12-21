@@ -1,0 +1,43 @@
+§31 Addition of angular momenta 9
+function is multiplied by (— 1)! (independent of m, in agreement with what
+was said above), i.e. the parity of a state with a given value of / is
+P=(-1). (30.7)
+We see that all-states with even / are even, and all those with odd / are odd.
+A vector physical quantity relating to an individual particle can have non-
+zero matrix elements only for transitions with / - / or +1 (§29). Remem-
+bering this, and comparing formula (30.7) with what was said above regarding
+the change of parity in the matrix elements of vectors, we reach the result.
+that the matrix elements of vectors relating to an individual particle are zero
+except for the transitions:
+polar vectors lol+1; (30.8)
+axial vectors Lol
+§31. Addition of angular momenta
+Let us consider a system composed of two parts whose interaction is weak.
+If the interaction is entirely neglected, then for each part the law of conserva-
+tion of angular momentum holds. The angular momentum L of the whole
+system can be regarded as the sum of the angular momenta Ly and Lz of its
+parts. In the next approximation, when the weak interaction is taken into
+account, L; and Lz are not exactly conserved, but the numbers L; and Lz
+which determine their squares remain “‘good” quantum numbers suitable for
+an approximate description of the state of the system. Regarding the angular
+momenta in a classical manner, we can say that in this approximation L; and
+Lz rotate round the direction of L while remaining unchanged in magnitude.
+For such systems the question arises regarding the ‘‘law of addition” of
+angular momenta: what are the possible values of L for given values of L;
+and L2? The law of addition for the components of angular momentum is
+evident: since L, = £1, + Lz, it follows that
+M = Mi+M2. (31.1)
+There is no such simple relation for the operators of the squared angular
+momenta, however, and to derive their ‘‘law of addition” we reason as
+follows.
+If we take the quantities L,?, L,?, L,,, L,, as a complete set 2f physi-
+cal quantities,+ every state will be determined by the values of the numbers
+L,, L,, M,, M,. For given L, and L,, the numbers M, and M, take (2L, +1)
+and (2L,+1) different values respectively, so that there are altogether
+(2L,+1)(2L,+1) different states with the same L, and L,, We denote the
+wave functions of the states for this representation by $7, z.3¢,m,-
+Instead of the above four quantities, we can take the four quantities
+Li2, L2?, L?2, Lz as acomplete set. Then every state is characterized by
++ Together with such other quantities as form a complete set when combined with these
+four. These other quantities play no part in the subsequent discussion, and for brevity we
+shall ignore them entirely, and conventionally call the above four quantities a complete set.

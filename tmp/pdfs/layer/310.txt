@@ -1,0 +1,38 @@
+§77 A hydrogen atom in an electric field 293
+Thus the polarizability of the hydrogen atom in the normal state (n = 1,
+m = 0) is 9/2 (see also §76, Problem +).
+The absolute value of the energy of the hydrogen terms falls rapidly as the
+principal quantum number n increases, while the Stark splitting is increased.
+Hence it is of interest to examine the Stark effect for highly excited levels in
+fields so strong that the splitting they cause is comparable with the energy
+of the level itself, and perturbation theory is inapplicable.t This can be done
+by using the fact that states with large values of n are quasi-classical.
+By the substitution
+f=xulvé f=xlva (77.10)
+the equations (77.4) are brought into the form
+d? y—1
+Get (EE Gp Hee) =
+(77.11)
+axa B, m—1
+at (42- ra +46n)n =0.
+Each of these equations, however, is the same in form as the one-dimensional
+Schrédinger’s equation, the part of the total energy of the particle being
+taken by 2£, and that of the potential energy by the functions
+a1
+uye) = See
+(77.12)
+respectively.
+Figures 25 and 26 respectively show the approximate form of these
+functions (for m > 1). By Bohr and Sommerfeld’s quantization rule (48.2)
+we write
+ts
+J veRE-Uye) af = (uti),
+& (77.13)
+J VeeE-Usa))) dy = (mH,
+4
++ The applicability of perturbation theory to high levels requires the perturbation to be
+small only in comparison with the energy of the level itself (the binding energy of the electron),
+and not with the intervals between the levels. For in the quasi-class:cal case (which corresponds
+to highly excited states) the perturbation can be regarded as small if the force due to it is
+small in comparison with those acting on the particle in the unperturbed system; and this
+condition is equivalent fo the one given above

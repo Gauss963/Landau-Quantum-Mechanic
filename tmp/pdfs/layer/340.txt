@@ -1,0 +1,44 @@
+§83 Multiplet terms 323
+total angular momentum of the molecule, including the orbital and spin
+angular momenta of the electrons and the angular momentum of the rotation
+of the nuclei.t This number takes all integral values from |Q| upwards:
+J >|Q\, (83.2)
+which is an obvious generalization of (82.6).
+Let us now derive quantitative formulae to determine the molecular levels
+in case a. First of all, we consider the fine structure of an electron term.
+In discussing the fine structure of atomic terms in §72, we used formula
+(72.4), according to which the mean value of the spin-orbit interaction is
+proportional to the projection of the total spin of the atom on the orbital
+angular momentum vector. Similarly, the spin-axis interaction in a diatomic
+molecule (averaged over electron states for a given distance r between the
+nuclei) is proportional to the projection = of the total spin of the molecule on
+its axis, so that we can write the split electron term in the form
+U(r)+A(r)E,
+where U(r) is the energy of the original (unsplit) term, and A(r) is some func-
+tion of 7; this function depends on the original term (and in particular on A),
+but not on E. Since one usually uses the quantum number Q and not £,
+it is more convenient to put AQ in place of AZ; these expressions differ by
+AA, which can be included in U(r). Thus we have for an electron term the
+expression
+U(r) + A(r)Q. (83.3)
+We may notice that the components of the split term are equidistant from
+one another: the distance between adjacent components (with values of Q
+differing by unity) is A(r), independent of Q.
+It is easy to see from general considerations that the value of A for = terms
+is zero. To show this, we perform the operation of changing the sign of the
+time. The energy must then remain unchanged, but the state of the mole-
+cule changes in that the direction of the orbital and spin angular momenta
+about the axis is reversed. In the energy A(r)5, the sign of £ is changed, and
+if the energy remains unchanged A(r) must change sign. If A # 0, we can
+draw no conclusions regarding the value of A(r), since this depends on the
+orbital angular momentum, which itself changes sign. If A = 0, however,
+we can say that A(r) is certainly unchanged, and consequently it must vanish
+identically. Thus, for the = terms, the spin-orbit interaction causes no split-
+ting in the first approximation; splitting (proportional to Z*) would occur
+only on taking account of this interaction in the second approximation or the
+spin-spin interaction in the first approximation, and would be relatively
+small. This is the reason for the fact, already mentioned, that case 5 usually
+occurs for E terms.
++ The notation K is, as usual, reserved for the total angular momentum of the molecule
+without allowance for its spin. In case a there is no quantum number K, since the angular
+momentum K is not even approximately conserved.

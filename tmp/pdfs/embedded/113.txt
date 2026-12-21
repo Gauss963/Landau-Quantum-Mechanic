@@ -1,0 +1,51 @@
+96 
+Angular Momentum 
+§30 
+with the functions 0 J O given by (28.11). The evaluation of the integral! gives 
+< / - l , 0 | n * | / 0 > = 
+t / / V [ ( 2 / - l ) ( 2 / + l ) ] . 
+T h e matrix elements for transitions / 
+/ are zero (as for any polar vector of 
+an individual particle; see (30.8) below). Comparison with ( 2 9 . 7 ) then gives 
+</-HM|/ >  =  -</|M |/-i> - i v / , 
+) 
+</|W|/ >  =  o. 
+j 
+P R O B L E M 
+Average the tensor runt —$ Sit (where η is a unit vector along the radius vector of a particle) 
+over a state where the magnitude but not the direction of the vector 1 is given (i.e. lx is 
+indeterminate). 
+S O L U T I O N . A T h e required mean value is an operator which can be expressed in terms of 
+the operator 1 alone. W e seek it in the form 
+nrnt-iolk 
+« fl[/A + W r J M ' + l ) ] ; 
+this is the most general symmetrical tense χ of rank two with zero trace that can be formed 
+from the components of 1. T o determine the constant a we multiply this equation on the left 
+by ti and on^the right by /* (summing over t and k). 
+Since the vector η is perpendicular to 
+the vector hi = ? χ β, we have mU = 0. T h e product tditkt* 
+β 
+( Ϊ 2) 2 is replaced by its 
+eigenvalue / 2( / + l ) 2, and the product LUUlk is transformed by means of the commutation 
+relations (26.7) as follows: 
+UMk * Uitktk-ieiMtk 
+« (I«)*-JW<*I/I(/|/*-WI) 
+- (!*)*+tatrttaiMii 
+- 
+(I2)2_i2 
+- 
+/ 2 ( / + 1 ) 2 _ / ( / + ! ) 
+(using the fact that dkiemki = 28tm)> After a simple reduction we obtain the result 
+a - 
+- l / ( 2 / - l ) ( 2 / + 3 ) . 
+§30. Parity of a state 
+Besides the parallel displacements and rotations of the coordinate system, 
+the invariance under which represents the homogeneity and isotropy of space 
+t Bv / —1 times integrating by parts with d cos 0; the general formula for integrals of this 
+type is (107.14). 
+by finding, for example, the matrix elements of nz - cos θ for a zero angular-
+momentum component, m = 0; 
+ir 
+< / - 1, 0|n z|/0> = \ Θι-ι,ο* 
+cos Θ.Θιο sin όάθ, 
+Ό 

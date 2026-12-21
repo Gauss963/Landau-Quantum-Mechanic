@@ -1,0 +1,56 @@
+§73 
+The Mendeleev periodic system 
+271 
+atom become stronger, and the Russell-Saunders approximation becomes 
+inapplicable.! 
+It must also be noticed that this approximation is, in parti­
+cular, inapplicable to highly excited levels, in which the atom contains an 
+electron which is in a state with large n, and which is therefore mainly at large 
+distances from the nucleus (see §68). 
+T h e electrostatic interaction of this 
+electron with the motion of the other electrons is comparatively weak, but 
+the relativistic interaction in the rest of the atom is not diminished. 
+In the opposite limiting case the relativistic interaction is large compared 
+with the electrostatic (or, more precisely, compared with that part of it which 
+governs the dependence of the energy on L and S). 
+In this case we cannot 
+speak of the orbital angular momentum and spin separately, since they are 
+not conserved. 
+T h e individual electrons are characterized by their total 
+angular momenta /, which combine to give the total angular momentum J of 
+the atom. 
+This scheme of arrangement of the atomic levels is called;)' coupl­
+ing. 
+In practice, this coupling is not found in the pure state, but various types 
+of coupling intermediate between LS and;)' are observed among the levels of 
+very heavy atoms. J 
+A peculiar type of coupling is observed in certain highly excited states. 
+Here the rest of the atom may be in a Russell-Saunders state, i.e. may be 
+characterized by the values of L and 5, while its coupling with the highly 
+excited electron is of thejy type; this is again due to the weakness of the elec­
+trostatic interaction for this electron. 
+T h e fine structure of the energy levels of the hydrogen atom has certain 
+characteristic properties. It will be calculated exactly in / ? ^ 7 ( § 3 4 ) , but here 
+we shall only mention that, for a given principal quantum number Λ, the energy 
+depends only on the total angular momentum j of the electron. T h u s the 
+degeneracy of the levels is not completely removed; to a level with given 
+η and j there correspond two states with orbital angular momenta / = j ± \ 
+(unless j has the value n — 
+which is the greatest possible for a given n). 
+T h u s the level with η = 3 is split into three levels, of which the states 
+*i/2i pi/2 correspond to one, ps/2 and dz/o to another, and ds/o to the third. 
+§73. T h e M e n d e l e e v p e r i o d i c s y s t e m 
+T h e elucidation of the nature of the periodic variation of properties, ob­
+served in the series of elements when they are placed in order of increasing 
+atomic number (D. I. Mendeleev 1869), requires an examination of the 
+peculiarities in the successive completion of the electron shells of atoms. 
+T h e theory of the periodic system is due to N. Bohr (1922). 
+When we pass from one atom to the next, the charge is increased by unity 
+t Nevertheless, although the quantitative formulae which describe this type of coupling 
+become inapplicable, the method of classifying levels according to this scheme may itself 
+remain meaningful for heavier atoms, especially for the lowest states (including the normal 
+state). 
+X For further details regarding types of coupling and the quantitative aspect of the problem, 
+see, for instance, E. U. Condon and G. H. Shortley, The Theory of Atomic Spectra, 
+Cambridge 
+University Press, 1935. 

@@ -1,0 +1,60 @@
+§34 
+Resolution of a plane wave 
+113 
+P, (cos Θ) contains only lower powers of cos 0. T h e term in cos
+1 θ in Ρ χ (cos θ) 
+has the coefficient (2/)!/2*(/!)
+2 (see formula (c.l)). 
+Using also formula 
+(33.13), we find the desired term of the expansion of the right-hand side of 
+the equation to be 
+, (2/)!(Arcos0)' 
+2'(/!)'(2/+l)H 
+On the left-hand side of the equation the corresponding term (in the expansion 
+of e
+ikr 
+c o e* ) i s 
+(lArcosfl)*//!. 
+Equating these two quantities, we find Ct = (—i)
+I(2/+l). 
+Thus we finally 
+obtain the required expansion: 
+« - . g ( - « 2 « . l ) l 5 ( « D ( j ) ( - - ) — . 
+( 3 4 . ) 
+At large distances this relation takes the asymptotic form 
+1 
+eikz « — V |/(2Z+ lJP^cosΘ) sin(Ar-i/7r). 
+(34.2) 
+In (34.1) the 2-axis is in the direction of the wave vector k of the plane 
+wave. This expansion can also be written in a more general form which does 
+not presuf ^ose a particular choice of the coordinate axes. For this purpose 
+we must use the addition theorem for spherical harmonics (see (c.l 1)) to 
+express the polynomials P\ (cos Θ) in terms of spherical harmonic functions 
+of the directions of k and r (the angle between which is Θ). T h e result is 
+= 4rr Σ 
+Σ i
+lji{kr)Ylm»Wk)Ylm(Tlr). 
+(34.3) 
+1*0 M - - 1 
+T h e functions ji(kr) (defined by (33.11)) depend only on the product kr, and 
+this makes evident the symmetry of the formula with respect to the vectors k 
+and r ; it does not matter which of the two spherical harmonics is labelled as 
+the complex conjugate. 
+We normalize the wave function e
+ifcz 
+to give a probability current density 
+of unity, i.e. so that it corresponds to a flux of particles (parallel to the z-axis) 
+with one particle passing through unit area in unit time. This function is 
+φ = ν-ι/2*<*2 = V(mlkh)e<>", 
+(34.4) 
+where ν is the velocity of the particles; see (19.7). Multiplying both sides of 
+equation (34.1) by ^(m/kh) 
+and introducing on the right-hand side the 
+normalized functions φΐοίτη* = Rtcri?) Υΐπι(θ> φ), we obtain 
+Φ =2 
+^ [ ^ + > ) ώ « ο
+4 - ^ - ) . 
+/-ο
+ 
+l
+* 

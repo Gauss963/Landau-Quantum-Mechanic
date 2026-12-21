@@ -1,0 +1,64 @@
+6 
+The Basic Concepts of Quantum Mechanics 
+§2 
+§2. The principle of superposition 
+The radical change in the physical concepts of motion in quantum 
+mechanics as compared with classical mechanics demands, of course, an 
+equally radical change in the mathematical formalism of the theory. 
+We 
+must therefore consider first of all the way in which states are described in 
+quantum mechanics. 
+We shall denote by q the set of coordinates of a quantum system, and by d^ 
+the product of the differentials of these coordinates. This dq is called an 
+element of volume in the configuration 
+space of the system; for one particle, 
+dq coincides with an element of volume dV in ordinary space. 
+The basis of the mathematical formalism of quantum mechanics lies in the 
+proposition that the state of a system can be described by a definite (in 
+general complex) function 
+of the coordinates. 
+The square of the 
+modulus of this function determines the probability distribution of the values 
+of the coordinates: |H-*|
+2d^ is the probability that a measurement performed 
+on the system will find the values of the coordinates to be in the element d^ 
+of configuration space. The function Ψ is called the wave function 
+of the 
+system.f 
+A knowledge of the wave function allows us, in principle, to calculate the 
+probability of the various results of any measurement (not necessarily of the 
+coordinates) also. 
+All these probabilities are determined by expressions 
+bilinear in Ψ and T*. The most general form of such an expression is 
+where the function 4>{q, q') depends on the nature and the result of the mea­
+surement, and the integration is extended over all configuration space. 
+The 
+probability ψψ* 
+of various values of the coordinates is itself an expression 
+of this type. J 
+T h e state of the system, and with it the wave function, in general varies 
+with time. 
+In this sense the wave function can be regarded as a function of 
+time also. 
+If the wave function is known at some initial instant, then, from 
+the very meaning of the concept of complete description of a state, it is in 
+principle determined at every succeeding instant. 
+The actual dependence 
+of the wave function on time is determined by equations which will be de­
+rived later. 
+The sum of the probabilities of all possible values of the coordinates of 
+the system must, by definition, be equal to unity. 
+It is therefore necessary 
+that the result of integrating | Ψ |
+2 over all configuration space should be equal 
+to unity: 
+t It was first introduced into q u a n t u m mechanics by Schrodinger in 1926. 
+X It is obtained from (2.1) when <f>(q, q') = B(q — q0) B(q'—q0), 
+where Β denotes the 
+delta 
+function, 
+defined in §5 below; q0 denotes the value of the coordinates whose probability 
+is required. 
+Ί Ί Ψ ( ?) Ψ · ( ?' ) <f>(q,q')aqaq't 
+(2.1) 
+(2.2) 

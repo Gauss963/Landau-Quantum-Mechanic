@@ -1,0 +1,33 @@
+§90 
+Pre-dissociation 
+349 
+on averaging over even a small interval of energy, the squared cosine can be 
+replaced by its mean value. As a result we obtain the formula 
+(L. Landau 1932). All the quantities on the right-hand side of the equation 
+are taken at the point of intersection of the potential-energy curves. 
+In the application to pre-dissociation, we are interested in the probability 
+of the disintegration of the molecule in unit time. In this time, the nuclei 
+in their vibrations pass 2(ω/2π) times through the point r = rn. Hence the 
+required pre-dissociation probability is obtained by multiplying w (the 
+probability for a double passage) by ω/2π, i.e. it is 
+2Πω/*ϋ|Λ-^|. 
+(90.8) 
+T h e following remark must be made concerning these calculations. 
+In 
+speaking of the intersection of terms, we have had in mind the eigenvalues 
+of the "unperturbed" Hamiltonian fl0 of the electron motion in the molecule; 
+in this, the terms Ϋ which lead to the transitions concerned are not taken into 
+account. 
+If we include these terms in the Hamiltonian, the intersection of 
+the terms becomes impossible, and the curves move apart slightly, as shown 
+in Fig. 31. This follows from the results of §79 when regarded from a slightly 
+different point of view. 
+Fic. 31 
+Let UJX(r) and UJ2(r) be two eigenvalues of the operator # 0 (in which r 
+is regarded as a parameter). In the region near the point r 0 where the curves 
+Uj^r) and UJ2(r) intersect, to determine the eigenvalues U(r) of the perturbed 
+operator fi0+V we must use the method given in §79, as a result of which 
+we obtain the formula 
+Vb,a(r) = J( UJI + Uj2 + Vn + V22) ± V[H UJI - UJ2 + Vn - F 2 2)
+2 4- F 1 2
+2] , 

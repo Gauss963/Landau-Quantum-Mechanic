@@ -1,0 +1,40 @@
+572 Elastic Collisions §137
+radius vector joining them. In the coordinate system in which the centre
+of mass is at rest, this means that r remains unchanged, while the angle 8
+is replaced by 7—@ (and so z = r cos @ becomes —z). Hence, instead of the
+asymptotic expression (123.3) for the wave function, we must write
+Y= ethers ett f(0) + f(m—8)]/r. (137.1)
+By virtue of the identity of the particles it is, of course, impossible to say
+which of them scatters and which is scattered. In the coordinate system
+in which the centre of mass is at rest, we have two equal incident plane waves,
+propagated in opposite directions (e'*# and e-‘*2), The outgoing spherical
+wave in (137.1) takes into account the scattering of both particles, and the
+probability current calculated from it gives the probability that either of the
+particles will be scattered into the element do of solid angle considered. The
+scattering cross-section is the ratio of this current to the current density in
+either of the incident plane waves, i.e. it is given, as before, by the squared
+modulus of the coefficient of e‘#r/r in the wave function (137.1).
+Thus, if the total spin of the colliding particles is even, the scattering
+cross-section is of the form
+dos = |f(0)+f(7—8)|? do, (137.2)
+while if the total spin is odd, it is
+dos =| f(@)—f(7—8)|? do. (137.3)
+The appearance of the interference term f (6) f* (7—0)+f (8) f (7-6)
+characterizes the exchange interaction. If the particles were different, as
+they are in classical mechanics, the probability that either of them would be
+scattered into a given element of solid angle do would simply be equal to the
+sum of the probabilities that one particle is deviated through an angle 8 and
+the other through 2 — 6; in other words, the cross-section would be
+{IFOP+1F(7—8)/?} do.
+In the limiting case of low velocities, the scattering amplitude tends to a
+constant value independent of the angle (§132) if the interaction of the
+particles decreases sufficiently rapidly with increasing distance. It is seen
+from (137.3) that dog is then zero, i.e. only particles with even total spin
+scatter each other.
+In formulae (137.2), (137.3) it is supposed that the total spin of the col-
+liding particles has a definite value. If the particles are not in definite spin
+states, then to determine the cross-section it is necessary to average, assuming
+all possible spin states to be all equally probable. We have shown in §62 that,
+of the total number of (2s + 1)? different spin states of a system of two particles
+with spin s, s(2s + 1) states correspond to an even total spin and (s+ 1)(2s+ 1)
+to an odd total spin (if s is half-integral), or vice versa if s is integral. Let us

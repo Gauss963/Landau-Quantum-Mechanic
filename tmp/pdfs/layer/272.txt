@@ -1,0 +1,44 @@
+§67 Electron states in the atom 255
+Taste 1
+Possible terms for configurations of equivalent electrons
+pp | sp
+p*, pt | sD Pp
+* | ‘PD 4s
+d,d® | »
+dd} 'SDG ‘PF
+@d' | ‘PDFGH “PF
+i 2
+djd* =| 'SDFGI *PDFGH ‘D
+are fae
+a | *SPDFGHI “PDFG *s
+example, let there be four d electrons outside the closed shells in an atom.
+The magnetic quantum number of the d electron can take five values:
+0, +1, +2. Hence all four electrons can have the same spin component
+o = }, and the maximum possible total spin is S = 2. We must then assign
+to the electrons different values of m so as to give the maximum value of
+M, = =m, namely 2, 1, 0, —1, Mz = 2. This means that the maximum
+value of L for S = 2 is also 2, and the term is 5D.
+PROBLEM
+Find the orbital wave functions of the possible states of a system of three equivalent p
+electrons.
+SoLUuTION. In the states ‘5 the spin projections ¢ of all the electrons are the same, and the
+values of m are therefore different. The wave function is given by a determinant of the form
+(61.5) composed of the functions ve, #1, #-1 (where the suffix shows the value of m).
+For the *D term we consider the state with the maximum possible value Mz, = 2. Two
+of the components m will be 1 and the other 0. Let electrons 2 and 3 have o = + and
+electron 1 have o = —} (corresponding to total spin S = }). The orbital wave function
+having the required symmetry is
+1
+tad a bo WA(3)~ volo),
+the argument of each function ¥ being the number of the electron to which iC refers.
+For the #P term we consider the state with Mz = 1 and the same values of the electron
+spin components as previously. This state can be obtained with two different sets of values
+of m, so that the orbital wave function is given by the linear combination
++ = abi + bbi00,
+Huns = ¥(1)(4-1(241(3) —#-103(2)),
+¥r00 = Ho(1)[¥a(2)b0( 3) — #u(3o(2)).
+To determine the coefficients, we use the relation
+Lop = (1041004 Leng = 0,
+which must be satisfied by the wave function with Mz = L (see (27.8). Using the matrix
+elements (27.12), we find that
+Lor = 0, baer = V 20, beso = V2

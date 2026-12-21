@@ -1,0 +1,58 @@
+2 8 4 
+The Atom 
+§ 7 6 
+taken.over the ν outer electrons (here we have used formula (4)). 
+Let us first suppose that ν ^ 2/ + 1, i.e. at most half the places in the shell are occupied. 
+Then, by Hund's rule (§67), the spins of all the ΐ' electrons are parallel (so that 5 = 
+Jy). 
+This means that the spin wave function of the atom is symmetrical, and the coordinate 
+wave function therefore antisymmetrical, with respect to these electrons. T h u s the electrons 
+must all have different values of m, so that the greatest possible value of ML (and the value 
+of L, which is the same) is 
+L = (ML)m„ 
+= 
+Σ 
+m = H 2 / - v + l ) . 
+m-Z-e+l 
+T h e required QL is the eigenvalue QLT 
+for ML — L. 
+We therefore have 
+QL = 
+> 
+K - $ / ( / + l ) ] , 
+* 
+(2/-l)(2/+3) 
+whence, on calculating the sum, 
+2/(27-2^+1) 
+* 
+(27-1X2/+3) 1 
+T h e final change from QL to Qj is effected by means of formula (2). 
+T h e case of an atom whose outer shell is more than half filled is reduced to the previous 
+one by considering holes instead of electrons: the result is therefore given by the same 
+formula (6) with the opposite sign (the "hole" charge being + M), ν being now taken not as 
+the number of electrons but as the number of unoccupied places in the shell. 
+§76. An atom in an electric field 
+If an atom is placed in an external electric field, its energy levels are altered; 
+this phenomenon is known as the Stark effect. 
+In an atom placed in a uniform external electric field, we have a system 
+of electrons in an axially symmetric field (the field of the nucleus together 
+with the external field). T h e total angular momentum of the atom is there­
+fore, strictly speaking, no longer conserved; only the projection Mj 
+of 
+the total angular momentum J on the direction of the field is conserved. 
+The states with different values of Mj have different energies, i.e. the electric 
+field removes the degeneracy with respect to directions of the angular 
+momentum. T h e removal is, however, incomplete: the states differing only 
+The sign of this quantity is opposite to that of the electron charge, as it should be: a 
+particle moving with an angular momentum in the c-direction is mainly near the plane 
+ζ = 0, and hence cos 20 < J. 
+For an electron with a given value o f ; = / ± J, formulae (3) give 
+Qj = Mr"2(2>-l)/(2; + 2). 
+(5) 
+PROBLEM 3. 
+Determine the quadrupole moment of an atom (in the ground state) in which 
+all ν electrons in excess of closed shells are in equivalent states with orbital angular momen­
+tum /. 
+SOLUTION. 
+Since the total quadrupole moment of completed shells is zero, the quad­
+rupole moment operator of the atom is given by the sum 

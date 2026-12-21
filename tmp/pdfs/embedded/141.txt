@@ -1,0 +1,51 @@
+THE NATURE OF THE COULOMB DEGENERACY 
+In classical motion of a particle in a Coulomb field, there is a conservation 
+law peculiar to this type of field; if the field is an attractive one, 
+A = r / r - p x l = constant 
+(36.29) 
+(see Mechanics, §15). In quantum mechanics, the corresponding operator is 
+A = r / r - £ ( p x i - t x p ) , 
+(36.30) 
+and is easily seen to commute'with the Hamiltonian ft 
+= i p
+2 — 1/r. 
+Direct calculation gives the following commutation rules for the operators 
+Ai with one another and with the angular momentum operators: 
+{/,, Ak) 
+= ieiklAu 
+{Au 
+Ak) 
+= - 2 i 7 W * . 
+(36.31) 
+The non-commutativity of the Ai means that the quantities Ax, Ay, 
+Az 
+cannot simultaneously have definite values in quantum mechanics. Any one 
+of the operators, say AZi 
+commutes with the corresponding angular momen­
+tum component / 2, but not with the squared angular momentum operator I
+2. 
+124 
+Motion in a Centrally Symmetric Field 
+§36 
+In a repulsive Coulomb field (U = α/r) there is only a continuous spectrum 
+of positive eigenvalues of the energy. Schrodinger's equation in this field 
+can be formally obtained from the equation for an attractive field by changing 
+the sign of r. 
+Hence the wave functions of the stationary states are found 
+immediately from (36.18) by the same alteration. T h e normalization co­
+efficient is again determined from the asymptotic expression, and as a result 
+we obtain 
+Rkl - ^ ^ - ( ^ y V ^ ^ i t V A + Z + l . 2/+2, -2£kr) 9 
+Ckl 
+= 2 **-"/**| Γ(/+1+ι/*)| 
+= ^**> f[ /Λ.+ΙΥ 
+(36.27) 
+T h e asymptotic expression for this function for large r is 
+^ * ? s i n ( A r - l l o g 2 ^
++ 5
+t ) , 
+)
+%
+) 
+8, = a r g r ( / + l + i / * ) . 
+) 

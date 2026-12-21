@@ -1,0 +1,52 @@
+CHAPTER XIV 
+A D D I T I O N 
+O F 
+A N G U L A R 
+M O M E N T A 
+§ 1 0 6 . 3;-symbols 
+THE rule of addition of angular momenta deduced in § 3 1 gives the possible 
+values of the total angular momentum of a system consisting of two particles 
+(or more complex components) with angular momenta j \ and j2-t This rule 
+is in fact closely related to the properties of wave functions with respect to 
+spatial rotations, and follows immediately from the properties of spinors. 
+T h e wave functions of particles with angular momenta j \ and 72 are sym­
+metrical spinors of ranks 2j\ and 2/2, and the wave function of the system is 
+their product, 
+0d) ^ i ^ ( 2 ) i l r . . 
+(106.1) 
+2/i 
+2 j t 
+Symmetrizing this product with respect to all the indices, we obtain a sym­
+metrical spinor of rank 2(71+72), corresponding to a state with total angular 
+momentum 71+72· If we contract the product ( 1 0 6 . 1 ) with respect to one 
+pair of indices, of which one must belong to 
+and the other to ψ(2) 
+(since 
+otherwise the result is zero), the symmetry of each of the spinors 
+and 
+0(2) shows that it does not matter which indices are taken from λ, μ,... and 
+ρ, σ, ... . After symmetrization we obtain a symmetrical spinor of rank 
+2(71+72—1), corresponding to a state with angular momentum 71+72— 1 -% 
+Continuing this process, we find, in agreement with the rule already known, 
+that 7 takes values from 71+72 to Ι7Ί-72Ι, each occurring once. 
+Mathematically, this involves the decomposition of the direct product 
+Z>U»> χ Z)W of two irreducible representations of the rotation group (with 
+f Strictly speaking, we shall always be considering (without explicitly mentioning the fact 
+each time) a system whose parts interact so weakly that their angular momenta may be 
+regarded as conserved in a first approximation. 
+All the results given below apply, of course, not only to the addition of the total angular 
+momenta of two particles (or systems) but also to the addition of the orbital angular momen­
+tum and spin of the same system, assuming that the spin-orbit coupling is sufficiently weak. 
+X T o avoid misunderstanding, the following comment is useful. T h e wave function of a 
+system of two particles is always a spinor of rank 2(jx+jt)> 
+and this is in general not equal to 
+2/, where j is the total angular momentum of the system. Such a spinor may, however, be 
+equivalent to a spinor of lower rank. For example, the wave function of a system of two 
+particles with angular momenta j x = 
+= k is a spinor of rank two; but if the total angular 
+momentum j = 0, this spinor is antisymmetrical, and therefore reduces to a scalar. 
+In 
+general, the total angular momentum j determines the symmetry of the spinor wave function 
+of the system: this is symmetrical with respect to 2j indices and antisymmetrical with respect 
+to the remainder 
+4 3 3 

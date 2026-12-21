@@ -1,0 +1,47 @@
+§83 Multiplet terms 321
+where the functions $m(qg, r) are orthonormalized solutions of the equation
+Bibm(g.r) = Unir)bn(as 7) (3)
+q denoting the set of electron coordinates; Um(r) are the eigenvalues of the Hamiltonian At,
+which depend on r as a parameter. Substituting (2) in (1), multiplying by #n%q, r) and
+integrating over g, we obtain
+(fe Vent Uale)~E peal) = ~ EP amt V'nm)xm(t), +)
+where
+Pram = team B V'am = Shp)
+nm = 5;Pam Bs m= 55{P dams
+and pan = [$a%h4m dg; (p)am are the matrix elements with respect to the electron wave
+functions; the diagonal element pan is zero, by symmetry.
+‘The electron functions $x vary appreciably only over atomic distances, and their differentia-
+tion with respect to r therefore does not introduce the large parameter M/m (where m is the
+electron mass). The quantity Van is consequently small in comparison with U,(7), in the
+ratio m/M, and may be omitted. If the terms on the right of (4) are regarded as a small
+perturbation, then in the zero-order approximation the functions xa(R) are given by the
+solutions of the equation
+[Bi + Wael ene = Eon 6
+which describes the motion of the nuclei in the field Uy(r) (the v being the quantum numbers
+for this motion). The condition for perturbation theory to be applicable is
+[Cnv'| Pum + V"umlme>| < [Ewe —
+mol
+‘The right-hand side of this inequality is the difference of the energies of different electron
+terms; these quantities are of order zero with respect to the smallness parameter m/M. The
+left-hand side contains the matrix elements with respect to the nuclear wave functions. The
+term in Vnm contains the factor m/M and is certainly small. In the matrix element of P’am,
+the operator p, acting on the function xmv, multiplies it by a quantity of the order of the
+momentum of the nuclei. If the nuclei execute small oscillations, their momentum
+~ V(Mhu); since the frequency we is itself inversely proportional to VM, the matrix
+element <nv'|V’am|mv) is of the order (m/M)?*,
+§83. Multiplet terms. Case a
+Let us now turn to the question of the classification of molecular levels with
+non-zero spin S. In the zero-order approximation, when relativistic effects
+are entirely neglected, the energy of the molecule, like that of any system of
+particles, is independent of the direction of the spin (the spin is “‘free”’), and
+this results in a (2S+1)-fold degeneracy of the levels. When relativistic
+effects are taken into account, however, the degenerate levels are split, and
+the energy consequently becomes a function of the projection of the spin on
+the axis of the molecule. We shall refer to relativistic interactions in mole-
+cules as the spin—axis interaction. The chief part in this is played (as in the
+case of atoms) by the interaction of the spins with the orbital motion of the
+electrons.t
++ Besides the spin-orbit and spin-spin interactions there is also an interaction of the spin
+and orbital motion of the electrons with the rotation of the molecule. This part of the inter-
+action is very small, however, and it is of possible interest only for terms with spin S = }
+(see §84).

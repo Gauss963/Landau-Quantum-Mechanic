@@ -1,0 +1,57 @@
+536 
+Elastic Collisions 
+§ 130 
+where U(q) is the Fourier component of the field £/(r):f 
+U(q) = j 
+U{r)e'^'
+raV. 
+T h u s Schrodinger's equation in the momentum representation becomes 
+(i£~
+E)
+aiq)+1
+ 
+U { q~
+q'
+) a { q , )§^
+= °-
+ 
+( 1 3 0 4 ) 
+Note that this is an integral, not a differential, equation. 
+T h e wave function describing the scattering of particles with momentum 
+Ak has the form 
+«£k(r) = e*-' + Xk(r), 
+(130.5) 
+where x k(r) is a function whose asymptotic form (as r ->co) is that of an out­
+going spherical wave. Its Fourier component is 
+a w(q) = (27r)3S(q-k) + x k(q), 
+(130.6) 
+and substitution in (130.4) gives the following equation for the function 
+Xu(q):t 
+£ ( *
+2- ?
+2) X u ( q ) = U(q-k)+ 
+j t/(q-q')Xn(q')dV/(2ir)
+3. 
+(130.7) 
+This equation may conveniently be transformed by using instead of 
+xk(q) 
+another unknown function defined by 
+»ω 
+- ^ · π π · 
+(
+1 3 0·
+8> 
+η2 
+q2-k2-i0 
+This eliminates the singularity at q2 = k2 in the coefficients of equation 
+(130.7), which becomes 
+^ M = - ^ - « - | f ^ y ' a . 
+( I 3
+o . , ) 
+The term ζΌ, which denotes the limit of 7S as δ-> + 0, is included in the 
+definition (130.8) in order to give a definite sense to the integral in (130.9), 
+f For convenience of notation, we write q as an argument of the Fourier component instead 
+of as a subscript. 
+X According to the properties of the delta function, the product (ga— ki)S(q— k) gives zero 
+when multiplied by any function / (q) (not having a singularity at q =s k) and integrated over 
+d*q. In this sense, ( ^ - A ^ S i q - k j s O . 

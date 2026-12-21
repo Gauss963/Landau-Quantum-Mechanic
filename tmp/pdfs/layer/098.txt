@@ -1,0 +1,45 @@
+§25 The transmission coefficient 81
+SoLution. The Schrédinger's equation is the same as that obtained in the solution of
+Problem 5, §23; it is necessary merely to alter the sign of U, and to regard the energy E
+Now as positive. A similar calculation gives the solution
+= (1- G2) F] thle —s, —ikfats+1, —ik/a+1, H1-£)),
+where
+€=tanhex, k= V(2mE)/A,
+This solution satisfies the condition that, as x -+ a (i.e. as € > 1, (1—€) © 2e~%), the wave
+function should include only the transmitted wave (~el#). The asymptotic form of the
+wave function as x + —c (£ + —1) is found by transforming the hypergeometric function
+with the rid of formula (e.7):
+Piha) OC = thea) 9 se __ EC th/ay (1 ~ ikya)
+P(=Hr(l +s) T(r ikja= 9) -ihlae r+ ly
+were
+(2)
+Taking the squared modulus of the ratio of coefficients in this function, we obtain the follow-
+ing expression for the transmission coefficient D =1 —R
+D- sinh¥(wh/a)
+sinh¥wh/a) +008} v(1—8mU 2)
+(if 8mUo/Atat <1), oF
+D- sinh nk/a)
+sinh¥(wh/a)-+cosh'(}x v/(8mUy Ma 1)]
+(if 8mUo/Ata® > 1), The first of these formulae holds also for the case Us < 0, ie. when
+the particle is passing over a potential well instead of a potential barrier. It is interesting to
+note that in that case D = 1 if 1+8m|Uol/A%a? = (2n+1)?; thus, for certain values of the
+depth |Uo! of the well, particles passing over it are not reflected. This is evident from equation
+(2), where the term in e~# vanishes for positive integral s.
+Prostem 5. Determine how the transmission coefficient tends to zero as E -+ 0, assuming that
+the potential energy U(x) decreases rapidly at distances |x|} a, where a is the dimension of the
+interaction region.
+Soution. For distances k|x| € 1, E can be neglected in Schrédinger’s equation. If also |x| > a,
+the potential energy can also be neglected, and the equation becomes ~ (h®/2m) d*y /dx? = 0; the
+solution of this may be written as
+Waa thx forx<0, Y=atbx forx>0. (1)
+The relation between a,, 6, and @,, 6, can be found by solving the equation at distances |x| ~ a.
+I is linear:
+4, = pa, + pb, b= Va, + thy. (2)
+The coefficients p, u, v and t are real and independent of the energy, which does not appear in the
+equation.t The solution (1) must be the same as the first two terms in the expansion of (25.1) and
+(25.2) in powers of x, so that
+a,=1+B, 6=ik(1-B), a, =A, by = kA.
+Substituting these in (2) and solving for A, we get, for small k, A ~ 2ik/v, whence D = 4k?/v? ~ E.
+‘The transmission coefficient thus tends to zero in proportion to the particle energy. This is of course
+true for the examples in Problems 2 and 4.
++ Since the flux is constant, pt — pv = 1.

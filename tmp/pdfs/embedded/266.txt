@@ -1,0 +1,53 @@
+§65 
+Second quantization. The case of Fermi statistics 
+249 
+On substituting these expressions in (64.13), we in fact obtain (65.2), (65.3). 
+Multiplying af, akin the opposite order, we have 
+<ι<,ο*|β*β<+|ο<> i*> = <it-,o*Klii> u-χΐί, u|e<
++|o«, u> 
+= (— 1)ΐ».<-1ΗΣ(ί+ΐ. λ-ΐ)+σ(ΐ.<-ΐ)+ι 
+or 
+<1,, 0*|e*a,+|0 <f u>= -(-l)S<+i.*-D. 
+(65.7) 
+Comparing (65.7) with (65.5), we see that these quantities have opposite signs, 
+i.e. 
+άΐ-άΗ+άΑ+ = 0 
+(ι Φ A). 
+For the diagonal matrix aiai^% we find 
+= l - ^ . 
+(65.8) 
+Adding this to (65.6), we obtain 
+aidf+ai+ai 
+= 1. 
+Both the above equations can be written in the form 
+didf+dfai 
+= i i h. 
+(65.9) 
+On carrying out similar calculations, we find for the products aiak the re­
+lations 
+dtdk+dtat = 0, 
+and in particular a^ 
+= 0. 
+Thus we see that the operators ai and ak (or ak+) for i φ k anticommute, 
+whereas in the case of Bose statistics they commuted with one another. 
+This 
+difference is perfectly natural. 
+In the case of Bose statistics, the operators 
+ai and ak were completely independent; each of the operators ai acted only 
+on a single variable Ni9 and the result of this action did not depend on the 
+values of the other occupation numbers. 
+In the case of Fermi statistics, 
+however, the result of the action of the operator a\ depends not only on the 
+number Ni itself, but also on the occupation numbers of all the preceding 
+states, as we see from the definition (65.4). Hence the action of the various 
+operators ait ak cannot be considered independent. 
+T h e properties of the operators ait af 
+having been thus defined, all the 
+remaining formulae (64.13)—(64.18) remain valid. T h e formulae (64.23)-
+(64.25), which express the operators of physical quantities in terms of the 
+0-operators defined by (64.20), also hold good. T h e commutation rules 
+(64.21), (64.22), however, are now replaced by 
+Ήη^(ί)+<Α(£)Ήη = s(f-n, 
+(65.n) 
+(65.12) 
+knkt)+to)kn =

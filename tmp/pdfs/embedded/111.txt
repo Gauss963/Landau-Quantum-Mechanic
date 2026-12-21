@@ -1,0 +1,68 @@
+94 
+Angular Momentum 
+§29 
+Moreover, it is possible to determine a general form for the matrix elements 
+of a vector as functions of the number M. 
+These important and frequently 
+used formulae are given here, also without proof, since they are actually 
+a particular case of more general relations derived in §107 for any tensor 
+quantities. 
+T h e non-zero matrix elements of the quantity Az are given by the formulae 
+Here the symbol <fl'Z/||^4||nL> denotes a reduced matrix element, a quantity 
+independent of the quantum number M.f These matrix elements are related 
+by 
+in'L'\\A\\nL> = <ηί,||Λ||η'ί/>*, 
+(29.8) 
+which follows directly from the fact that the operator Az 
+is Hermitian. 
+T h e matrix elements of the quantities A- and A+ are also determined by 
+f The appearance in formulae (29.7) and (29.9) of denominators which depend on L is in 
+accordance with the general notation used in §107. The convenience of these denominators 
+is shown, in particular, by the simple form of equation (29.12) for the matrix elements of the 
+scalar product of two vectors. 
+The symbol for the reduced matrix element is to be taken as a whole, in contrast to the 
+matrix element symbol (see the comments following (11.17)). 
+T h e matrix elements of all the components of a vector can be different 
+from zero only for transitions in which the angular momentum L changes by 
+not more than one unit: 
+L-+L 
+or 
+L±l. 
+(29.5) 
+There is a further selection rule which forbids transitions between any two 
+states with L = 0. This rule is an obvious consequence of the complete 
+spherical symmetry of states with angular momentum zero. 
+T h e selection rules for the angular momentum component Μ are different 
+for the different components of a vector: the matrix elements can be different 
+from zero for transitions where Μ changes as follows: 
+for 
+A+ = A x + iAy, 
+M - * M + 1 , χ 
+for 
+A - = Ax-iAy, 
+Μ - > M - 1 , 
+(29.6) 
+for 
+At, 
+Μ -+M. 
+J 
+/ 
+L2 - M2 
+<n-LM,A,\n, 
+M> . 
+J
+^
+-
+—
+- 
+^
+^
+.
+, 
+L
+_ 
+,>, 
+(
+2
+9
+. 7 ) 

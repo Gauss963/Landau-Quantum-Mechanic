@@ -1,0 +1,45 @@
+§95 Irreducible representations of point groups 381
+the cyclic groups (Cy, S,). A cyclic group, like any Abelian group, has only
+one-dimensional representations. Let G be a generating element of the group
+(i.e. one which, on being raised to successive powers, gives all the elements
+of the group). Since Gt = E (where g is the order of the group), it is clear
+that, when the operator G acts on a base function y, the latter can be multi-
+plied only by 11, i.e.
+Cy sero, (k = 1,2,...,8)-
+The group C2, (and the isomorphous groups Czy and De) is Abelian, so
+that all its irreducible representations are one-dimensional, and the characters
+can only be + 1 (since the square of every element is £).
+Next we consider the group C,,. As compared with the group C,, the
+reflections o, in vertical planes (all belonging to one class) are here added.
+A function invariant with respect to rotation about the axis (a base function
+of the representation A of the group C,) may be either symmetric or anti-
+symmetric with respect to the reflections o,. Functions multiplied by ¢
+and ¢? under the rotation C;, on the other hand (base functions of the com-
+plex conjugate representations E), change into each other on reflection. t
+It follows from these considerations that the group C;, (and D,, which is
+isomorphous with it) has two one-dimensional irreducible representations
+and one two-dimensional, with the characters shown in the table. The fact
+that we have indeed found all the irreducible representations may be seen
+from the result 17+ 12+2? = 6, which is the order of the group.
+Similar considerations give the characters of the representations of other
+groups of the same type (C,,, Cy).
+The group T is obtained from the group Dz = V by adding rotations about
+four oblique axes of the third order. A function invariant with respect to
+transformations of the group V (a basis of the representation A) can be
+multiplied, under the rotation C3, by 1, « or «2. The base functions of the
+three one-dimensional representations B,, Bz, Bs of the group V change into
+one another under rotations about the axes of the third order (this is seen
+for example, if we take as these functions the coordinates x, y, z themselves).
+Thus we obtain three one-dimensional irreducible representations and one
+three-dimensional (12+ 12+ 12432 = 12).
+Finally, let us consider the isomorphous groups O and Ty. The group
+T , is obtained from the group T by adding reflections og in planes each of
+which passes through two axes of the third order. A base function of the
+unit representation A of the group T may be symmetric or antisymmetric
+with respect to these reflections (which all belong to one class), and this
+gives two one-dimensional representations of the group Tg. Functions
+multiplied by ¢ or «? under a rotation about an axis of the third order (the
++ For the point group Cy we can, for example, take as the functions ¢ the functions e#,
+k= 1,2, ..n, where gis the angle of rotation about the axis, measured from some fixed direction.
+1 These functions may, for example, be taken as gy =e, ye = e-!%, On reflection in a
+vertical plane, 6 changes sign

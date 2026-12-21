@@ -1,0 +1,61 @@
+§ 116 
+Isotopic invariance 
+477 
+is an operator which, acting on a neutron wave function, converts it into a 
+proton wave function, and acting on a proton wave function gives zero. 
+Similarly, the operator 
+/ 0 
+ON 
+f -
+ 
+= 
+f' - '
+f '
+ 
+= ( i 
+o ) 
+converts a proton into a neutron and "annihilates" a neutron. Finally, the 
+operator 
+/ l 
+0\ 
+*
++ ' < - ( o 
+o ) 
+leaves a proton wave function unchanged and annihilates a neutron; on 
+multiplication by e% it may be called the nucleon charge operator. 
+We shall also show that the operator Ρ of the interchange of two particles 
+may be expressed in terms of the operators τι, Τ2 of their isotopic spins. 
+By definition, the result of the action of the interchange operator on the wave 
+function φ(τ\, σι; Γ2, ai) of the system of two particles consists in interchang­
+ing their coordinates and spins, i.e. interchanging the variables ri, σ\ and 
+Γ2, σ2· T h e eigenvalues of this operator are ± 1, and occur when it acts on a 
+symmetrical or antisymmetrical function φ: 
+Ρφ*γϊη = 0 s y m ; ^ a n t = - ^ a n t - 
+(116.2) 
+We have seen above that the functions ^ 8
+ym and ^ an t correspond to charge 
+functions ωτ with values of the total isotopic spin Τ = 0 and 7 = 1 . Hence, 
+in order to put the operator Ρ in a form in which it acts on charge variables, 
+it must have the properties 
+Pu>0 = α>ο, Ρω\ = — ωχ. 
+(116.3) 
+These conditions are satisfied by the operator 1— T
+2, as is easily seen by 
+noting that ωτ is the eigenfunction of the operator T
+2 corresponding to the 
+eigenvalue T(T+ 
+1). Finally, writing Τ = τχ + Τ2 and using the fact that τ χ 
+and 
+have the same definite values T ( T + 1) = J , we find the required ex­
+pression! 
+1 - T 2 = _ i - 2 * i . * 2. 
+(116.4) 
+For the matrix elements of different physical quantities in a system of 
+nucleons there are certain selection rules for the isotopic spin (L.A. Radicati 
+1952). Let F be some quantity (of any tensor rank) having the property of 
+additivity, in the sense that its value for the system is equal to the sum of its 
+values for the individual nucleons. We write the operator of such a quantity 
+as 
+where the summations are over all protons and all neutrons in the system. 
+f An operator of this form derived from the ordinary spins of the particles has already been 
+met in §62, Problems. 

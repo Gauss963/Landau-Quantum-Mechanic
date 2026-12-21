@@ -1,0 +1,55 @@
+434 
+Addition of Angular Momenta 
+§106 
+dimensions 2/Ί + 1 and 2/2 + 1) into irreducible parts. T h e addition rule for 
+angular momenta may then be written as 
+For a complete solution of the problem of the addition of angular momenta, 
+we must also consider the problem of constructing the wave function of a 
+system with a given total angular momentum from those of its two component 
+particles. 
+Let us begin with the simple case of the addition of two angular momenta 
+to give a zero total angular momentum. 
+Here we must evidently have 
+ji = J2 and angular momentum components m\ = — m%. Let </»;m be the 
+normalized wave functions of the states of one particle with angular momen­
+tum j and component thereof m (in the non-spinor representation). 
+T h e 
+required wave function φο of the system is the sum of the products of the wave 
+functions of the two particles with opposite values of m: 
+where j is the common value of j \ and j * . T h e factor preceding the sum is 
+due to the normalization. 
+T h e coefficients in the sum must all have the 
+same absolute value, since all values of the components m of the angular 
+momenta of the particles are equally probable. T h e sequence of signs in 
+(106.2) is easily found by means of the spinor representation of the wave 
+functions. In spinor notation the sum in (106.2) is a scalar (the total angular 
+momentum of the system being zero) 
+formed from two spinors of rank 2/. Using this, we find the signs in (106.2) 
+directly from (57.3). 
+It should be borne in mind, however, that in general only the relative 
+signs of the terms in the sum (106.2) are determinate, while the sign of the 
+whole sum may depend on the "order of addition'' of the angular momenta. 
+For, if we lower all spinor indices (j + m ones and j—m 
+twos) in φΜ and 
+raise them in φ&\ the scalar (106.3) is multiplied by (—1)
+2>', and therefore 
+changes sign w h e n ; is half-integral. 
+Next we consider a system with zero total angular momentum consisting of 
+three particles with angular momenta j\> J2, jz and components thereof mi, 
+"*2. mz. The condition for the total angular momentum to be zero is that 
+mi + W2 + W3 = 0 and / i , j 2 , jz have values such that each of them can be 
+obtained by vector addition of the other two, i.e. geometrically j \ t j 2 y jz must 
+be the sides of a closed triangle. In other words, each of them lies between 
+the difference and the sum of the other two: 
+(106.2) 
+(106.3) 
+\h-J2\ < ;*3 < ; ' i + ; 2 , etc. 
+It is evident that the algebraic sum ji+j2+jz 
+is an integer. 
+ΰ ( « χ β ( Μ 
+= 
+Z)0> +>·> + 
++ 
+... 
++D<'*-J'''>. 
+φωχμ..ψ2)λμ , 

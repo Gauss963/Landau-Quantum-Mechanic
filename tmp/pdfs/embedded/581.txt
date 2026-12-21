@@ -1,0 +1,52 @@
+which is the same as formula (133.7) (with κ = - V(2m)€o/Ay). This corres­
+ponds to resonance at the level Ε =• €n
+2/y
+2, which is a true or virtual discrete 
+level according as the constant κ is positive or negative. 
+§135. R u t h e r f o r d ' s 
+f o r m u l a 
+Scattering in a Coulomb field is of interest from the point of view of 
+physical applications. It is also of interest in that, for this case, the quantum-
+mechanical collision problem can be solved exactly. 
+When there is a direction (in this case, the direction of incidence of the 
+particle) which can be distinguished from the remainder, 
+Schrodinger's 
+equation in the Coulomb field is conveniently solved in parabolic coordi­
+nates f, η, φ (§37). T h e problem of the scattering of a particle in a central 
+field is axially symmetric. Hence the wave function φ is independent of the 
+angle φ. We write the particular solution of Schrodinger's equation (37.6) 
+in the form 
+Φ - / Ι « ) Λ 0 Ϊ ) ; 
+(135.1) 
+564 
+Elastic Collisions 
+§135 
+factor Ε—€ο + ιγ\/Ε, continued into the lower half-plane of the non-physical 
+sheet; we therefore have for the determination of Eo and Γ the equation 
+ft-iiT-e0+tyV(ft-i*T) 
+= 0 
+(134.16) 
+(the constants en and y must be positive in order that Eo and Γ should be 
+positive). For example, a level with width Γ <ζ Eo corresponds to the rela­
+tion co Ρ y2 between these constants, and from (134.16) we have Eo = €o. 
+Γ = 2 ν λ/ € ο . 
+The expression (134.15) replaces in this case formula (134.6); the subse­
+quent formulae must be correspondingly modified (everywhere replacing Eo 
+by co and Γ by 2y\/E). Hence we obtain for the scattering amplitude, instead 
+of (134.14), the expression 
+f ~ 
+~a"~ V(2m)(E-e0+iy^E) 
+(134,1/) 
+(where we have put k = \Ζ(2τηΕ)/Η, m being the reduced mass of the particle 
+and the scattering system). For Ε -> 0 this amplitude tends to a constant 
+limit, as it should, thus confirming the form of the expansion (134.15). 
+It may be noted that the expression (134.17) also covers the case of a true 
+discrete level of the compound system close to zero, which is given by an 
+appropriate relation between the constants co and y. If \*o\ <^ y
+2, the first 
+term Ε may be neglected in the denominator of the resonance term for 
+energies Ε < y
+2. 
+Neglecting also the potential scattering amplitude a, we obtain the formula 
+1 
+^ ~~ " ifc-vWco/V 

@@ -1,0 +1,48 @@
+2 The Basic Concepts of Quantum Mechanics §1
+slit and covering the first, we obtain another pattern. On observing the
+passage of the beam through both slits, we should expect, on the basis of
+ordinary classical ideas, a pattern which is a simple superposition of the other
+two: each electron, moving in its path, passes through one of the slits and
+has no effect on the electrons passing through the other slit. The phenomenon
+of electron diffraction shows, however, that in reality we obtain a diffraction
+pattern which, owing to interference, does not at all correspond to the sum
+of the patterns given by each slit separately. It is clear that this result can
+in no way be reconciled with the idea that electrons move in paths.
+Thus the mechanics which governs atomic phenomena—quantum mechanics
+or wave mechanics—must be based on ideas of motion which are fundamentally
+different from those of classical mechanics. In quantum mechanics there is
+no such concept as the path of a particle. This forms the content of what is
+called the uncertainty principle, one of the fundamental principles of quantum
+mechanics, discovered by W. Heisenberg in 1927.+
+In that it rejects the ordinary ideas of classical mechanics, the uncertainty
+principle might be said to be negative in content. Of course, this principle
+in itself does not suffice as a basis on which to construct a new mechanics of
+particles. Such a theory must naturally be founded on some positive asser-
+tions, which we shall discuss below (§2). However, in order to formulate
+these assertions, we must first ascertain the statement of the problems which
+confront quantum mechanics. To do so, we first examine the special nature
+of the interrelation between quantum mechanics and classical mechanics. A
+more general theory can usually be formulated in a logically complete manner,
+independently of a less general theory which forms a limiting case of it. Thus,
+relativistic mechanics can be constructed on the basis of its owr fundamental
+principles, without any reference to Newtonian mechanics. It is in principle
+impossible, however, to formulate the basic concepts of quantum mechanics
+without using classical mechanics. The fact that an electron{ has no definite
+path means that it has also, in itself, no other dynamical characteristics.||
+Hence it is clear that, for a system composed only of quantum objects,
+it would be entirely impossible to construct any logically independent
+mechanics. The possibility of a quantitative description of the motion of an
+electron requires the presence also of physical objects which obey classical
+mechanics to a sufficient degree of accuracy. If an electron interacts with
+such a “‘classical object”, the state of the latter is, generally speaking, altered.
+The nature and magnitude of this change depend on the state of the electron,
+and therefore may serve to characterize it quantitatively.
+In this connection the “‘classical object” is usually called apparatus, and
++ It is of interest to note that the complete mathematical formalism of quantum mechanics
+was constructed by W. Heisenberg and E. Schrédinger in 1925-6, before the discovery of
+the uncertainty principle, which revealed the physical content of this formalism.
+1 In this and the following sections we shall, for brevity, speak of “‘an electron”, meaning
+in general any object of a quantum nature, i.e. a particle or system of particles obeying
+quantum mechanics and not classical mechanics.
+i; We refer to quantities which characterize the motion of the electron, and not to those,
+such as the charge and the mass, which relate to it as a particle; these are parameters.

@@ -1,0 +1,40 @@
+542 Elastic Collisions §131
+cross-sections can be determined by considering “complex paths” in the
+classically inaccessible region of motion.t
+In the classical scattering problem the relation between the angle of devia-
+tion 6 of the particle in a field U(r) and the impact parameter p is given by
+vo = f
+To
+pdr
+0A UB) om
+where 7p is the minimum distance from the centre, a root of the equation
+1—p2/r?— U/E = 0; (131.12)
+see (127.5). The case of interest to us corresponds to the range of angles
+which cannot occur in the scattering of a classical particle.t | These angles
+therefore correspond to complex solutions p(4) of equations (131.11)|(with
+corresponding complex values of ro). From the function (9) thus found and
+the classical orbital angular momentum mvp of the particle we calculate the
+action
+S(6) = mo { p(6) do, (131.13)
+where v is the velocity of the particle at infinity. The scattering amplitude is
+1
+fr oxp(- im 1). (131.14)
+Equation (131.12) has in general more than one complex root. The value of ro
+in (131.11) must be taken as that root which gives the smallest positive
+imaginary part im S. In addition, if the function U(r) has complex singu-
+larities, they must also be considered as possible values of 7o. i
+The region r ~ ro is the most important in the integral (131.11). For large
+energies E, the term U/E under the radical can be omitted. Carrying out the
+integration, we then have
+p = 1000840. (131.15)
+If ro is a singular point of the function U(r), it depends only on the pro-
+perties of the field, but not on p or E. Calculating S from (131.13), we find
+in this case that the scattering amplitude is
+amv
+fr exp(- sinjo im). (131.16)
++ A discussion of the coefficient of the exponential is given by A. Z. Patashinskii, V. L.
+Pokrovskii and I. M. Khalatnikov, Soviet Physics JETP 18, 683, 1964.
+I The method described here is valid not only for large E but generally for all cases of
+exponentially small scattering.
+Il It may be recalled (see §126) that, if U(r) has a singularity for real r, the decrease of the
+cross-section is not exponential.

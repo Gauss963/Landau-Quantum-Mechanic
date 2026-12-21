@@ -1,0 +1,42 @@
+§60 Time reversal and Kramers’ theorem 225
+constant factor (both, of course, being expressed as similar (covariant or contra-
+variant) spinors).
+We write yieY = Cif,,... of, by (60.1),
+An
+Pent = Chrys (60.4).
+where C is a constant.
+Taking the complex conjugate of both sides of this equation, we obtain
+pe = CY), *
+We lower the indices on the left-hand side of the equation and correspond-
+ingly raise them on the right. This means that we multiply both sides of the
+equation by 248», --- and sum over the indices A, u, ... ; on the right-hand side
+we must use the fact that
+Bar8By = (— 1g Mgnt... .
+As a result we have
+Yay. = C%(— 1 ye
+Substituting y4#---* from (60.4), we find
+Pru = (WPCC ry...»
+This equation must be satisfied identically, i.e. we must have (—1)"CC* = 1.
+Since, however, |C|* is always positive, it is clear that this is possible only
+for even x (i.e. for integral values of the sum Esq). For odd n (half-integral
+values of © sa) the condition (60.4) cannot be fulfilled.
+Thus we reach the result that an electric field can completely remove the
+degeneracy only for a system with an integral value of the sum of the spins of
+the particles. For a system with a half-integral value of this sum, in an
+arbitrary electric field, all the levels must be doubly degenerate, and complex
+conjugate spinors correspond to two different states with the same energy}
+(H. A. Kramers 1930).
+One further, mathematical, comment may be made. A relation of the form
+(60.4) with a real constant C is mathematically the condition that the com-
+ponents of the spinor may be put in correspondence with a set of real
+quantities, and may be called the condition for the spinor to be “‘real’’.||_ The
+impossibility of fulfilling the condition (60.4) for odd n signifies that no real
+quantity can correspond to a spinor of odd rank. For even n, on the other
+hand, the condition (60.4) can be satisfied, and C can be real. In particular, a
++ When the sum E sy 1s integral (or half-integral), all possible values of the total spin S of
+the system are also integral (or half-integral).
+1 If the electric field possesses a high (cubic) symmetry, fourfold degeneracy may occur
+(see §99, including the Problem)
+Itis meaningless to call the spinor real in the literal
+have different laws of transformation.
+J, since complex conjugate spinors

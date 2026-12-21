@@ -1,0 +1,60 @@
+§122 
+Hyper fine structure of molecular levels 
+501 
+SOLUTION. 
+T h e vector potential and the magnetic field strength due to the magnetic 
+moment μ of the nucleus are 
+A 
+m
+ 
+H
+ 
+_ 
+2η(μ.η)-μ 
+(div A — 0). Using these expressions, we can write the interaction operator in the form 
+!iU.$ + !fi*ft.i - ^ . (ί + 3( ί . η ) η- ί ] . 
+mc 
+mc 
+r 3 
+After averaging over a state with a given value of / , the expression in the brackets is in the 
+direction of j . We can therefore write 
+Vti « ^WLJ[tJ+ 3(t^i)(iL^ - f.Jir=y>(y + 1). 
+T h e mean value of *<** has been calculated in §29, Problem. 
+Using this and taking eigen­
+values, we 
+find 
+whence, after a simple calculation, we have finally 
+^ J / + l ) 
+< 7(7 + 1) 
+where F » j + 
+and j *• / + 
+T h e averaging of r~3 is with respect to the radial part of the 
+electron wave function. 
+PROBLEM 2. 
+Determine the Zeeman splitting of the components of the hyperfine structure 
+of an atomic level ( S . A. Goudsmit and R. F. Bacher 1930). 
+SOLUTION. 
+In formula (113.4) (the field being assumed so weak that the splitting which 
+it causes is small in comparison with the hyperfine structure intervals), the averaging must 
+be effected not only with respect to the electron state but also with respect to the directions 
+of the nuclear spin. 
+From the first averaging we get Δ £ » Magy/«//, with the same g j 
+(113.7). T h e second averaging gives, analogously to (113.5), 
+/ * = ( J . F ) M W F * . 
+T h u s we have finally 
+xv 
+uvr 
+F(F+\)+J(J+\)-Hi+l) 
+§122. Hyperfine structure of m o l e c u l a r levels 
+The hyperfine structure of the energy levels of molecules is similar to that 
+of the atomic levels. 
+In the great majority of molecules the total electron spin is zero. The main 
+source of the hyperfine splitting of the levels is then the quadrupole inter­
+action of the nuclei and the electrons; here, of course, only those nuclei 
+participate in the interaction whose spin i is neither 0 nor £, since otherwise 
+their quadrupole moment is zero. 
+On account of the comparative slowness of the motion of the nuclei in the 
+molecule, the averaging of the quadrupole interaction operator with respect 
+to the state of the molecule is effected in two stages: first we must average 
+with respect to the electron state for fixed nuclei, and then with respect to 
+the rotation of the molecule. 

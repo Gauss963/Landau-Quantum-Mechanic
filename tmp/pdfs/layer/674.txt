@@ -1,0 +1,34 @@
+§c Legendre polynomials 657
+They satisfy the differential equation
+lod
+sin 6 dé
+sali" 0) ++ ys =0. (c.2)
+The associated Legendre polynomials are defined by
+Pr(cos 6) = sin™ @ dm Pi(cos 4)
+(d cos @)™
+= J ginm @_$'" _(cos? 8-1), (c.3)
+2! (d cos @)!+m
+or, equivalently,
+lim)! di-m
+Pr 0) = (-1p en mg — 9" _ (cos2 9-1), (c.
+(cos 6) = (—1) 7 mim (Teos Byram (68 1), (c.4)
+with m = 0,1,...,/. The associated polynomials satisfy the equation
+1 d/. ,4Pr .
+Le (sin 9 r+ [u+0-2F 5} = 0. (c.5)
+The normalization integral
+1
+J (Pw)l? de
+aT
+(u = cos 6) for the Legendre polynomials is calculated by substituting (c.1)
+and integrating / times by parts, which gives
+a eye Did = Je ~H?)! dy.
+Git 220172
+Substitution of u = 4(1—,) reduces this integral to Euler’s beta function,
+and the result is
+2
+[trae dp = Wet (c.6)
+Similarly, it is easily seen that the functions P;(u) with different / are
+orthogonal :
+'
+J Piu)Pi(u) du = 0, Dee. (c.7)
+A

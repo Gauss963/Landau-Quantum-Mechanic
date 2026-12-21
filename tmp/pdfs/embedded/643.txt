@@ -1,0 +1,64 @@
+626 
+Inelastic Collisions 
+§148 
+t In this form, it is a general result of perturbation theory, applicable not only to collisions 
+of electrons with an atom* but also to any inelastic collisions of two particles, and determines 
+the scattering cross-section in a system of coordinates where the centre of mass of the particles 
+is at rest (m being then the reduced mass of the two particles). 
+where C!T = dVx dV2 ... dV z is the element of configuration space of the Ζ 
+electrons in the atom, and we omit the prime to do.f For η = 0 and p = p 
+(148.3) becomes the formula for the elastic scattering cross-section. 
+Since the functions φη and φ0 are orthogonal, the term in U which contains 
+the interaction Ze2jr with the nucleus vanishes on integration over r, and 
+so we have for inelastic collisions 
+m2 
+V j 
+Λ Λ 
+e
+2 
+2 
+d a n = —
+7
+T
+- 
+y 
+• 
+*-<*·'φη·φοάτάν 
+do. 
+(148.4) 
+4 π 2Α « ρ 
+I ^ J J 
+|r —ra| 
+a 
+T h e integration over V can be effected as in §139. The integral 
+*«(*.) = / < - < « · - d F / | r - r « | 
+is formally the same as the Fourier component of the potential at the point r 
+due to charges distributed in space with density ρ = S(r — ra). 
+Formula 
+(13,9.1) therefore gives 
+Φ4τα) = ( 4 7 - 7 ^ - ' ° - . ' . . 
+(148.5) 
+Substituting this expression in (148.4), we finally obtain the following 
+general expression for the inelastic collision cross-section: 
+ά σ η = ( i ? )
+2 ^ "
+1 5 '-**-Ι°>Ι'
+ d°; 
+(
+148·
+6) 
+here the matrix element is taken with respect to the wave functions of the 
+atom, and we have introduced, in place of the momenta, the wave vectors 
+k' = ρ'/Λ, k = p/A. This formula gives the probability of a collision in 
+which the electron is scattered into an element of solid angle do and the atom 
+enters the nth excited state. T h e vector — hq is the momentum given to the 
+atom by the electron in the collision. 
+In effecting the calculations, it is more convenient to refer the cross-
+section, not to the element of solid angle, but to the element d# of the absolute 
+magnitudes of the vector q. T h e vector q is defined by q = k' — k; for its 
+absolute magnitude we have 
+q* = k*+k'*-2kk' cos*. 
+(148.7) 
+Hence, for given k} k\ i.e. for a given loss of energy by the electron, 
+qdq « kk' sin θ d$ - (kk'/2n) do. 
+(148.8) 

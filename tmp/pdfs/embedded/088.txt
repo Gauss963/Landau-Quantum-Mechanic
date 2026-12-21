@@ -1,0 +1,67 @@
+§23 
+The linear oscillator 
+71 
+at once by analogy with (23.12). Thus we find the required probability distribution to be 
+* 
+- ——J 
+-e-v*l>*~'Hn*(plV[mu>h])dp. 
+Lnh 
+2*n! 
+y{irmu>h) 
+PROBLEM 2. Determine the lower limit of the possible values of the energy of an oscillator, 
+using the uncertaintyj-elation (16.7). 
+SOLUTION. 
+Since χ* = 5*-»-(δχ)ι
+ι ρ* = β* + (δρ)2, 
+(16.7) gives for the mean value of the 
+energy of the oscillator 
+Ε « ImcuV^+iT^/m £ .>ω*(δχ)* + 
+\(Sp)2im 
+£ ι«ωΦ/8(δρ)* + (δρ)4/2Λΐ. 
+On determining the minimum value of this expression (regarded as a function of Bp), we 
+find the lower limit of the mean values of the energy, and therefore that of all possible values: 
+Ε > JAOK 
+PROBLEM 3. Find the wave functions of the states of a linear oscillator that minimize the 
+uncertainty relation, i.e. in which the standard deviations of the coordinate and momentum 
+in the wave packet are related by δρ Sx = \h (E. Schrodinger 1926).f 
+SOLUTION. T h e required wave functions must have the form 
+Their de£endence. on the coordinate at any instant is in accordance with (16.8), χ « 33(f) 
+and p = p(t) = mx(t) being the mean values of the coordinate and the momentum; according 
+to (19.3), we have, for a linear oscillator (U = imcu**2), ρ » 
+— mw%xt 
+and therefore for the 
+mean values ρ = - ι η ω ' ί or 
+ί + αΛ7 = 0, 
+(2) 
+i.e. the function x{t) satisfies the classical equation of motion. T h e constant factor in (1) is 
+determined by the normalization condition 
+30 
+/ m* d* - 1; 
+in addition to this factor, Ύ may contain a phase factor with a time-dependent phase φ(ί). 
+The unknown constant Sx and the unknown function φ(ί) are found by substituting (1) in 
+the wave equation 
++ .'.mcy-.r-^f = i h — . 
+2m Cxi 
+' 
+ct 
+With (2), the substitution gives 
+Hence ( δ * ) 1 = h12m ω and 
+φ « ^(i2-w2x2) + iu>, 
+2Λ 
+T h u s we have finally 
+.... 
+. 
+/moA1'4 
+f/px 
+mtu(.v-x)-) 
+ί .. 
+ipx) 
+(3) 
+When 3c = 0 and $ = 0, this becomes 0 ο( * ) * ~ , ω ί / 2
+» 
+t
+n
+e wave function of the oscillator ground 
+state. 
+f These are called coherent 
+states. 

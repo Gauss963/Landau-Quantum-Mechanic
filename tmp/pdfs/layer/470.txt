@@ -1,0 +1,38 @@
+§110 Matrix elements for axially symmetric systems 453
+the result more symmetrical. This is the required formula.t
+Let fg: be a spherical tensor of rank & pertaining to a top, in coordinates
+x,y, 2’ = & 7, ¢ fixed to the top (with ¢ along the axis): for example, the
+electric or magnetic multipole moment tensor. Let fxg be the components of
+the same tensor relative to the fixed coordinates x, y, s. The relation between
+these is given by the matrix of finite rotations:
+fra = E DMwlfie- (110.4)
+‘The wave functions describing the rotation of the system as a whole differ
+from the D functions only as regards normalization:
+(+l
+dime = is PEED Se), (110.5)
+where j is the total angular momentum of the system, m its component along
+the fixed z-axis, » its component along the axis of the system; the phase
+factor is chosen so that, for integral j and » = 0, the function (110.5) becomes
+the eigenfunction of the free angular momentum (cf. (103.8)). On calculating
+with respect to these functions the matrix element of the quantity (110.4) by
+means of formula (110.3), and expressing the complex conjugate D function
+by means of (58.19), we find
+<j'n'm'| fealjnm>
+= 1-9 (—1)e -m y/[(2jp +. 1)(2j' + 1] x
+«( vk 1\( Z to cw feds (110.6)
+wg p/\-m' qm
+here g’ = p'-4,q = m'-m.
+This formula gives the solution of the problem proposed, expressing the
+dependence of the matrix elements on the angular momenta j, j’ and their
+components m, m'. The dependence on the quantum numbers y, p’ is, of
+course, indeterminate; their values are related to the ‘‘internal’’ states of the
+system, between which the “internal” matrix element ¢y'| feg:|H) is taken.
+The dependence of the matrix elements (110.6) on the numbers m, m’ is, of
+course, of the same kind as for any system with a given total angular momen-
+tum. Separating out this dependence by using the reduced matrix elements
+according to (107.6), we obtain for the latter the expression
+<j''i Fx jw) oe
+= PRK 1 (2 + 2+ DE = (/. : 1 )éw'l frei (110.7)
++ For integral values of j, = y.j: = (and, = Js, and my = my’ = my’ = 0, the functions
+Dé reduce, according to (58.25), to spherical harmonic functions, and formula (110.3) gives
+an'expression for the integral of a product of three such functions (107.14).

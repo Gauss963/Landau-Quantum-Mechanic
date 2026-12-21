@@ -1,0 +1,66 @@
+§100 
+The classification of molecular vibrations 
+403 
+F I G . 
+4 2 
+the reflection o'v leaves only the Ο atom fixed. T h e characters of the total vibrational repre­
+sentation are 
+Ε 
+C\ 
+orv 
+<T 9 
+3 
+Ϊ 
+3 
+Ρ 
+This representation divides into the irreducible representations 2AU 
+\Blt 
+i.e. there are two 
+totally symmetric vibrations and one with the symmetry given by the representation Bx\ 
+all 
+the frequencies are simple. 
+Fig. 42 shows the corresponding normal vibrations. 
+PROBLEM 3. 
+T h e same as Problem 1, but for the molecule CHCI, (Fig. 43a). 
+SOLUTION. 
+T h e symmetry group of the molecule is C t #. 
+By the same method we find 
+that there are three totally symmetric vibrations Ax and three double vibrations of the type E. 
+PROBLEM 4. 
+T h e same as Problem 1, but for the molecule C H 4 (the C atom is at the centre 
+of a tetrahedron with the Η atoms at the vertices; Fig. 43b). 
+SOLUTION. 
+T h e symmetry of the molecule is T4. 
+T h e vibrations are \Alt 
+\E, 
+2FV 
+PROBLEM 5. 
+T h e same as Problem 1, but for the molecule C fH 4 (Fig. 43c). 
+SOLUTION. 
+T h e symmetry of the molecule is Dtk. 
+T h e vibrations are 2Al9t 
+\A%9, 
+lAtUt 
+\Bl9t 
+1 Β 1 β, \Bt9t 
+3Bf«, lEu, 
+3 £ 1 β, 4Et9, 
+2Ei*. 
+PROBLEM 6. 
+T h e same as Problem 1, but for the molecule O s F t (the Os atom is at the 
+centre of a cube with the F atoms a t the vertices; Fig. 43d). 
+SOLUTION. 
+T h e symmetry of the molecule is Ok. 
+T h e vibrations are \Al9t 
+XA+u, \E9t 
+\Eut 
+2Fm, 2Ft9, 
+\Ftu. 
+PROBLEM 7. 
+T h e same as Problem 1, but for the molecule U F 4 (the U atom is at the centre 
+of an octahedron with the F atoms at the vertices; Fig. 43e). 
+SOLUTION. 
+T h e symmetry of the molecule is 0 A. 
+T h e vibrations are \Al9f 
+\E9t 
+2Fl%t 

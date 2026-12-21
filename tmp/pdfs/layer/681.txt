@@ -1,0 +1,41 @@
+664 Mathematical Appendices §e
+«and B.t The second independent solution of equation (e.2) is
+a-1F(B—y +1, a—y +1, 2—y, 2);
+it has a singular point at z = 0.
+We shall give here for reference a number of relations obeyed by the hyper-
+geometric function.
+The function F(a, B, y, z) can be represented for all z, if re(y—a) > 0,
+as an integral:
+1 T(1-2)P(y)
+FlaBir2) = “oa (=1)-1(1=1yr-=-4(1 12) di,
+(e.3)
+taken along the contour C’ shown in Fig. 57. That this integral in fact
+satisfies equation (e.2) is easily seen by direct substitution; the constant
+factor is chosen so as to give unity for z = 0.
+The substitution u = (1—z)’*~4u, in equation (e.2) leads to an equation
+of the same form, with parameters y—a, y—8, y in place of «, B, y respec-
+tively. Hence we have
+F(a,B,y,2) = (1—2)1-*-4F(y—a, y—B, y, 2); (e.4)
+both sides of this equation satisfy the same equation, and they have the same
+value for z = 0.
+The substitution ¢ + t/(1—z+2t) in the integral (e.3) leads to the fol-
+lowing relation between hypergeometric functions with variables z and
+2/(z-1):
+F(a,B,y,2) = (1-2)-*F(a, y—B, y,2/(2—1)). (e.5)
+The value of the many-valued expression (1—z)~ in this formula (and of
+similar expressions in all the following formulae) is determined by the con-
+dition that the complex quantity which is raised to a power is taken with the
+argument whose absolute value is least.
+Next we shall give, without proof, an important formula relating hyper-
+geometric functions with variables z and 1/z:
+Py)T(e—
+F(a,B,y,2) = OTE AF, a+1—y,a-+1—B, 1/z)+
+T)T(a—A)
+Tergaa Feet 1—y,B-+1—a, 1/2). (e.6)
++ The confluent hypergeometric function is obtained from F(a, B, y, z) by taking the limit
+F(a,y,z) = lim F(a,B, y, 2/8).
+‘2
+The notation ,F\(a, B, y, 2) for the hypergeometric function and ,F,(a, y, z) for the confluent
+hypergeometric function is also used in the literature. The subscripts to the left and right of F
+show the numbers of parameters in the numerators and denominators respectively of the
+terms in the series.

@@ -1,0 +1,58 @@
+§55 
+The spin operator 
+205 
+Combining these with the general commutation rules (54.1), we find that 
+o i o k 
++ 
+o k o i = 28ikt 
+(55.9) 
+i.e. the Pauli matrices anticommute with one another. 
+By means of these 
+equations, we can easily verify the following useful formulae: 
+52 = 3, 
+(*. a ) ( * . b ) = a . b + ί ί . a x b . 
+(55.10) 
+where a and b are any vectors.f 
+According to these relations, any scalar 
+polynomial formed from the matrices & i can be reduced to terms independent 
+of σ and terms" linear in 
+hence it follows that any scalar function of the 
+operator b reduces to a linear function (see Problem 1). Lastly, the values of 
+the traces (sums of diagonal elements) of the Pauli matrices and their products 
+are 
+tr ot = 0, 
+tr aiok = 28ik. 
+(55.11) 
+Subsequent sections of this chapter give a more detailed account of the 
+spin properties of wave functions, including their behaviour under any 
+rotation of the coordinate system, but we may note immediately an important 
+property of these functions, namely their behaviour in respect of rotations 
+about the s-axis. 
+Let there be an infinitesimal rotation through an angle 
+about the 
+2-axis. T h e operator of such a rotation is expressed in terms of the angular 
+momentum operator (in this case, the spin operator) as 1 + ζ δ ^ . sz. 
+As a 
+result of the rotation, the functions φ(σ) therefore become φ(σ) + δφ(σ), 
+where 
+Βφ(σ) = ί8φ . ί 20(σ) = ίσφ(σ)δφ. 
+Writing this relation in the form άφ/άφ = ίσφ(σ) and integrating, we find 
+that a rotation through a finite angle φ changes the functions φ(σ) 
+into 
+φ(σγ 
+= ψ(σμ*Φ. 
+(55.12) 
+In particular, a rotation through 2π multiplies them by a factor eZnUy 
+which 
+is the same for all σ and is equal to ( - l)2s 
+(since 2σ always has the same 
+parity as 2s). Thus, in a complete rotation of the coordinate system about the 
+sr-axis, the wave functions of particles with integral spin return to their 
+original values, and those of particles with half-integral spin change sign. 
+P R O B L E M S 
+PROBLEM 1. Reduce an arbitrary function of the scalar α + b . β linear in the Pauli matrices 
+to another linear function. 
+SOLUTION. T O determine the coefficients in the required formula/(a + b , 9 ) = Λ + Β . 8 , 
+we note that, when the ?-axis is taken in the direction of b, the eigenvalues of the operator 
+t T h e terms on the right of (55.8)—(55.10) which are independent of 9 must, of course, 
+be understood as constants multiplying the unit two-by-two matrix. 

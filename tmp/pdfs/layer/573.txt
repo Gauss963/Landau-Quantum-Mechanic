@@ -1,0 +1,39 @@
+556 Elastic Collisions §133
+parameters defined above. On calculating the residue of the function (133.9)
+at its pole E = ¢ and comparing with (128.11), we find
+— = —- In. (133.13)
+The second term is a small correction to the first, since xro~Ka < 1.
+Without this correction, Ao? = 2k, i.e.
+y= V(2e)e-*, =—X_. [Ke .
+xa vOKjem, b= Eos [eo (133.14)
+corresponding to the normalization that would occur if (133.14) were valid
+in all space.
+We shall briefly discuss resonance in scattering with non-zero orbital
+angular momenta. The expansion of the function g,(k) begins with a term
+~k-*l; retaining the first two terms in the expansion, we write the partial
+scattering amplitude as
+1
+f= ~ EK e+B)+ik" (133.18)
+where b and ¢ are two constants, with b > 0 (see below). The case of resonance
+corresponds to an anomalously low value of the coefficient of E-!, i.e. an
+anomalously small «. However, since E is small, the term beE-! may still
+be large in comparison with k.
+If « < 0, the denominator in the expression (133.15) has a real root
+E = —|e|, so that ¢ is a discrete energy level (with angular momentum /),¢
+but in contrast to resonance in s-wave scattering the amplitude (133.15) is
+never large compared with a; the amplitude of resonance scattering with
+angular momentum !+1 is only of the same order of magnitude as that of
+non-resonance scattering with angular momentum /.
+If « > 0, however, the amplitude (133.15) becomes of the order of 1/k
+in the region E ~ ¢, i.e. large compared with a. The relative width of this
+region is small: AE/e ~ (ka)*!-1. Thus in this case there is a sharp resonance.
+This type of resonance scattering occurs because a positive level with / # 0,
+though not a true discrete level, is quasi-discrete: owing to the presence
+of the centrifugal potential barrier, the probability that a particle of low
+energy will escape from this state to infinity is small, so that the “lifetime”
+of the state is long (see §134). This is the reason why resonance scattering
+with / # 0 is different in nature from that in the s state, where there is no
+centrifugal barrier. The denominator in (133.15) with « > 0 vanishes when
++ For ¢<0, and E close to |«),
+A= (=I) el(E+|el).
+A comparison with (128.17) shows that 6>0.

@@ -1,0 +1,62 @@
+68 
+Schrodinger's Equation 
+§23 
+from zero, we use the commutation rule 
+ijc—xi = — ih/m, 
+written in the matrix form 
+By the matrix multiplication rule (11.12) we hence have for m = η 
+% Σ (ωηΐΧηΐΧΐη-ΧηΐωΐηΧΐη) 
+= 2i Σ ωηΐΧηΐ2 
+= 
+— 
+fA/m. 
+In this sum, only the terms with / = η ± 1 are different from zero, so that 
+we have 
+(Xn+l,n)2-(Xn,n~l)2 
+= Νίτηω. 
+(23.3) 
+From this equation we deduce that the quantities (x n+i n )
+2 form an arith­
+metic progression, which is unbounded above, but is certainly bounded 
+below, since it can contain only positive terms. 
+Since we have as yet fixed 
+only the relative positions of the numbers η of the states, but not their abso­
+lute values, we can arbitrarily choose the value of η corresponding to the first 
+(normal) state of the oscillator, and put this value equal to zero. 
+Accordingly 
+x0 _ x must be regarded as being zero identically, and the application of equa­
+tions (23.3) with η = 0, 1, ... successively leads to the result 
+( * n . n - i ) 2 = 
+ηΗβτηω. 
+T h u s we finally obtain the following expression for the matrix elements of 
+the coordinate which are different from zerorf 
+Xn^i 
+= 
+* n - i , n = V(*hl2maj). 
+(23.4) 
+The matrix of the operator i ? is diagonal, and the matrix elements 
+Hnn 
+are the required eigenvalues En of the energy of the oscillator. 
+T o calculate 
+them, we write 
+Hnn 
+= En 
+= 
+Μ(*)ηη+ω\χ*)ηη] 
+= \m[ Σ ίωη1χη1ίω1ηχ1η+ω
+2 
+Σ 
+xnixln] 
+In the sum over /, only the terms with / = n ± l are different from zero; 
+substituting (23.4), we obtain 
+En = (n+l)ha>, η = 0,1,2,.... 
+(23.5) 
+Thus the energy levels of the oscillator lie at equal intervals of hw from 
+one another. 
+The energy of the normal state (n = 0) is £Αω; we call atten­
+tion to the fact that it is not zero. 
+t We choose the indeterminate phases <xn (see the second footnote to §11) so as to obtain the 
+plus sign in front of the radical in all the matrix elements (23.4). 
+Such a choice is always 
+possible for a matrix in which only those elements are different from zero which correspond 
+to transitions between states with adjacent numbers. 

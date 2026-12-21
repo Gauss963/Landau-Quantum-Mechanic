@@ -1,0 +1,48 @@
+558 Elastic Collisions §133
+PROBLEM 2. Determine the change in the phases 5; when the field U(r) is varied.
+SovvTion. Varying U(r) in Schrédinger’s equation
+a, 2mp n+)
+wis Ble- SEP - yju=o,
+we obtain
+_ 2mp RL+1) 2m
+bx" + RE me u] x = ypu.
+Multiplying the first equation by 8x1, the second by x1, subtracting, and integrating with
+respect to r, we find
+oy am ,
+bxebut— x1 Bxi)raee = FE f x8U dr.
+°
+Substituting on the left-hand side the asymptotic expressions
+xu = sin(hr — tl 8),
+By = B(i}cos( hr — Hn +8)
+(the choice of the coefficient 1 in this expression determining the normalization used), we
+obtain
+2m >
+a) = fae er.
+Ah?
+°
+From this formula we can draw certain conclusions regarding the sign of the phases
+41, considered as continuous functions of energy. To avoid the ambiguity in the definition
+of these functions (an additive multiple of ) we shall normalize them by the condition
+3:() = 0.
+Starting from U = 0, when all the 5: are zero, and gradually increasing |Ul, we find that
+in a repulsive field (U >0) all the 8: <0, and in an attractive field (U <0) 8 >0. In a
+repulsive field 8:(0) = 0 and therefore, for small energies, the 8: are small; the scattering
+amplitude is therefore negative: f ~ So/k <0. In an attractive field the corresponding
+deduction that f is positive can be made only if there are no discrete levels. Otherwise, when
+Eis small, the phases 5; are close to nm, not to zero (see (133.17), and no conclusion can be
+drawn concerning the sign of f.
+Prosiem 3. Find the scattering length a and the effective range of interaction 7, for a
+spherical square potential well of radius a and depth Us containing a single discrete energy
+level near zero.
+SoLUTION. We proceed as in §132, Problem 1, except that in the region within the well
+we do not neglect the particle energy E = h*k/2m in comparison with Uy. The equation to
+determine the phase 5, is found to be
+1
+h cot (Sy+ak) = K cot aK, K = 4 V{2m(U,+E)).
+In order thet the well should contain only one level, close to zero, it is necessary that
+Uo = (n*h?/8ma?)(1 +A)
+with A € 1; see §33, Problem 1. Expanding the above equation in powers of ka and A, we
+find that
+cot 89 © -fa+ jak?,
+whence @ = 1/xy = 8a/n*A, ry = a. The value of x coincides, as it should, with that of
+V(2mIE;|)/A, where E is the energy of the level in the well; see §33, Problem 1.

@@ -1,0 +1,42 @@
+290 The Atom 977
+lated in §f of the Mathematical Appendices (integral (f.6)). After a simple
+calculation, we find for the corrections to the energy levels in the first approxi-
+mationt
+EM = 3&n(nm,—n), (77.2)
+or, in ordinary units,
+EQ) = §n(m —ng)\e|éh?;me?.
+The two extreme components of the split level correspond to n, = n—1,
+nz = 0 and mn, =0, n,=n—1. The distance between these two extreme
+levels is, by (77.2),
+3En(n—1),
+i.e, the total splitting of the level by the Stark effect is approximately pro-
+portional to n*. It is natural that the splitting should increase with the prin-
+cipal quantum number: the further the electrons are from the nucleus, the
+greater the dipole moment of the atom.
+The presence of the linear effect means that, in the unperturbed state, the
+atom has a dipole moment whose mean value is
+d, = —$n(m—n). (77.3)
+This is in accordance with the fact that, in a state determined by parabolic
+quantum numbers, the distribution of the charges in the atom is not sym-
+metrical about the plane z = 0 (see §37). Thus, for n, > n,, the electron is
+predominantly on the side of positive z, and hence the atom has a dipole
+Moment opposite to the external field (the charge on the electron being
+negative).
+In the previous section we have shown that a uniform electric field cannot
+entirely remove degeneracy: there always remains a twofold degeneracy of
+states differing in the sign of the projection of the angular momentum on the
+direction of the field (in this case, states whose projected angular momenta
+are + m). However, we see from formula (77.2) that even this removal of
+the degeneracy does not occur in the linear Stark effect in hydrogen: the
+displacement of the levels (for given 1 and m, — m2) is independent of m and ng.
+A further remoyal of the degeneracy occurs in the second approximation;
+the calculation of this effect is the more interesting in that the linear Stark
+effect is altogether absent in states with m = mz.
+To calculate the quadratic effect, it is not convenient to use ordinary
+perturbation theory, since it would be necessary to deal with infinite sums
+of complicated form. Instead we use the following slightly modified method.
+Schrédinger’s equation for the hydrogen atom in a uniform electric field
+is of the form
+GA+E+1/r—Ez)p = 0.
++ This result was derived by K. Schwarzschild and P. Epstein (1916), using the old
+quantum theory, and by W. Pauli and E. Schrédinger (1926) using quantum mechanics.

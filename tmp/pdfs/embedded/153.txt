@@ -1,0 +1,83 @@
+136 
+Perturbation Theory 
+§38 
+following expression is easily obtained: 
+Σ
+' 
+V ..Λ. 
+(0) 
+' 
+ΪΛ 
+f 
+CO) 
+f ^ % = + Σ ;Γ *.)· 
+(
+38·
+12) 
+In the first sum k Φ ;z, while in the second Λ Φ m. 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the correction φη{%) 
+in the second approximation to the eigen-
+functions. 
+SOLUTION. 
+T h e coefficients c * ( t) (k Φ η) are calculated from equations (38.4) with k φ 
+η, 
+written out up to terms of the second order, and the coefficient cn( t) 
+is chosen so that the 
+function φη = φη{0) 
++ ^ n ( l) + φη[1) 
+is normalized up to terms of the second order. As a result 
+we find 
+where we have introduced the frequencies 
+* n m 
+« 
+(E*>-EJ»);h. 
+PROBLEM 2. 
+Determine the correction in the third approximation to the eigenvalues of the 
+energy 
+SOLUTION. 
+Writing out the terms of the third order of smallness in equation (38.4) with 
+k — n, we obtain 
+PROBLEM 3 . Determine the energy levels of an anharmonic linear oscillator whose Hamil­
+tonian is 
+SOLUTION. 
+T h e matrix elements of x* and x 4 can be obtained directly according to the 
+rule of matrix multiplication, using the expression ( 2 3 . 4 ) for the matrix elements of*. 
+We 
+find for the matrix elements of x* that are not zero 
+(*·)·ο.. - (*•)..-· - ( A / m u , ) i' V [ i n ( n - 1 ) ( » - 2 ) ] , 
+(*)n-x.. 
+« (**)..-ι - 
+{hlmwyfiy/WI). 
+T h e diagonal elements in this matrix vanish, so that the correction in the first approximation 
+due to the term αχ* in the Hamiltonian (regarded as a perturbation of the harmonic oscillator) 
+is zero. 
+T h e correction in the second approximation due to this term is of the same order as 
+that in the first approximation due to the term βχΑ. 
+T h e diagonal matrix elements of x 4 are 
+(x*)n.» 
+- ( * / « « * ) • . «2»«+2π+1). 
+Using the general formulae ( 3 8 . 6 ) and ( 3 8 . 1 0 ) , we find the following approximate expression 
+for the energy levels of the anharmonic oscillator: 
+15 α» / 
+h W 
+11\ 
+3 / h V 
+B. _ M
+b
++
+}
+)
+_ _ _ ( _ . ) 
+( n : +
+B
++
+_ ) + . , ( _ ) 
+(
+„ , +
+n
++
+}
+)
+. 

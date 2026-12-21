@@ -1,0 +1,53 @@
+494 
+Nuclear Structure 
+§ 119 
+nuclei with Ω = 0: in states 05 and 0u the number J takes only even values, 
+and in states 07 and θ£ only odd values (see §86). In particular, in the rota­
+tional levels of the ground term for even-even nuclei (0^) the number J 
+takes the values 0, 2, 4, ... . 
+The rotational energy of the nucleus is given by the formula 
+£ r ol = W ( 7 + l ) , 
+(119.2) 
+where / is the moment of inertia of the nucleus (about an axis perpendicular 
+to its axis of symmetry); this formula corresponds to the similar expression 
+in the theory of diatomic molecules (the term depending on J in (83.6)). 
+The lowest level corresponds to the least possible value of J, i.e. J = Ω. 
+On account of (119.2) the rotational structure ot the levels is described by 
+certain interval rules which do not depend on the other characteristics of 
+the level (for given Ω). 
+For instance, the components of the rotational 
+structure of the ground term of an even-even nucleus (with J - 2, 4, 6, 8, ...) 
+are at distances in the ratio 1:3-3:7:12... from the lowest level (J = 0). 
+Formula (119.2), however, is insufficient for states with Ω = J, which 
+can occur in nuclei with an odd number of nucleons. In this case there is a 
+contribution to the energy, comparable with (119.2), due to the interaction 
+of the odd nucleon with the centrifugal field of the rotating nucleus. 
+Its 
+dependence on J can be found as follows. 
+It is known from mechanics {Mechanics, §39) that the energy of a particle 
+in a rotating coordinate system contains an additional term equal to the 
+product of the angular velocity of rotation and the angular momentum of the 
+particle. The corresponding term in the Hamiltonian of the nucleus can be 
+written in the form 2όΚ.σ, where b is some constant, Κ the angular momen­
+tum of the remainder of the nucleus (excluding the last nucleon), and σ the 
+angular momentum of that nucleon. Here the latter must be understood in a 
+purely formal sense; in reality, the angular momentum vector of the nucleon 
+does not exist in the axial field of the nucleus. This sense is that of an 
+operator analogous to the operator of spin i, which gives transitions between 
+states with values of the angular momentum component ± J, in accordance 
+with the value Ω = J.f Since Κ = J — σ, the eigenvalues of this operator are 
+ibK.c 
+= 
+ΐ ) - χ ( Λ Γ + ΐ ) . } ] . 
+Adding for convenience the constant \by which is independent of / , we find 
+that this quantity equals ± b(J + i) when J = 
+K±\, 
+This expression can be written (-\) J~ k b{J+\) if we use the fact that the 
+angular momentum Κ of the even-even remainder of the nucleus is even. 
+t T h e specific property of the case Ω = 
+i consists precisely in the existence of matrix 
+elements of the energy perturbation for transitions between states differing only in the sign of 
+the angular m o m e n t u m component and therefore belonging to the same energy. T h i s brings 
+about a shift in energy even in the first approximation of perturbation theory. 
+T h e phenomenon concerned is analogous to the Λ-doubling of the levels of a diatomic 
+molecule with Ω = i (§88). 

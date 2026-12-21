@@ -1,0 +1,47 @@
+284 The Atom §76
+‘The sign of this quantity is opposite to that of the electron charge, as it should be: a
+particle moving with an angular momentum in the =-direction is mainly near the plane
+= = 0, and hence cos <}.
+For an electron with a given value of j = / + 4, formulae (3) give
+Q, = lelP(2j~1)/K2j +2). ()
+PRoBLeM 3. Determine the quadrupole moment of an atom (in the ground state) in which
+all » electrons in excess of closed shells are in equivalent states with orbital angular momen-
+tum I.
+Sotvtion. Since the total quadrupole moment of completed shells is zero, the quad-
+rupole moment operator of the atom is given by the sum
+3el7?
+= aoiaiey Dt a+ a],
+taken.over the » outer electrons (here we have used formula (4)).
+Let us first suppose that y < 2/+1, ie. at most half the places in the shell are occupied.
+‘Then, by Hund’s rule (§67), the spins of all the » electrons are parallel (so that S = 4»).
+This means that the spin wave function of the atom is symmetrical, and the coordinate
+wave function therefore antisymmetrical, with respect to these electrons. Thus the electrons
+must all have different values of m, so that the greatest possible value of Mz (and the value
+of L, which is the same) is
+Ow
+L=(Mijmx= 2 m= p2l-r41).
+mei-rst
+The required Qz is the eigenvalue Oz for Mz = L. We therefore have
+ble?
+Om Ge,
+‘
+> bt-3+1)),
+whence, on calcn!ating the sum,
+221-2041) 7 Pn
+«= Gia iyale3)
+The final change from Qz to Qy is effected by means of formula (2).
+‘The case of an atom whose outer shell is more than half filled is reduced to the previous
+one by considering holes instead of electrons: the result is therefore given by the same
+formula (6) with the opposite sign (the “hole” charge being +|e|), » being now taken not as
+the number of electrons but as the number of unoccupied places in the shell.
+§76. An atom in an electric field
+If an atom is placed in an external electric field, its energy levels are altered;
+this phenomenon is known as the Stark effect.
+In an atom placed in a uniform external electric field, we have a system
+of electrons in an axially symmetric field (the field of the nucleus together
+with the external field). The total angular momentum of the atom is there-
+fore, strictly speaking, no longer conserved; only the projection My of
+the total angular momentum J on the direction of the field is conserved.
+The states with different values of M, have different energies, i.e. the electric
+field removes the degeneracy with respect to directions of the angular
+momentum. The removal is, however, incomplete: the states differing only

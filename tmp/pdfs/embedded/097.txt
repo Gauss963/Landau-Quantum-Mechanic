@@ -1,0 +1,40 @@
+80 
+Schrodinger's Equation 
+§25 
+where «/(£) tends to a constant as ξ -*· 0 (i.e. as χ -* χ ) . For ιυ(ζ) we find an equation of 
+hypergeometric type: 
+« l - f ) w ,' + ( l - - 2 i A 1
+,x ) ( l - f ) a ,+ ( V - A , ,) « - x i - 0, 
+which has as its solution the hypergeometric function 
+to - F W A . - y M . - i f t + A . l / a . - ^ . + l . f l 
+(we omit a constant factor). 
+As f 
+0, this function tends to 1, i.e. it satisfies the condition 
+imposed. 
+T h e asymptotic form of the function φ as £ 
+— oo (i.e. χ -*· — oo) is t 
+T h e required reflection coefficient is R » ICt/CM*; on calculating it by means of the well 
+known formula 
+In the limiting case of classical mechanics. R becomes zero, as it should. 
+PROBLEM 4. 
+Determine the transmission coefficient for a potential barrier defined by the 
+formula 
+U(x) - i/p/coshW 
+(Fig. 8); the energy of the particle is Ε < 
+U%. 
+F i g . 8 
+t See formula (e.6), in each of whose two terms we mu^t take only the first term of the 
+expansion, i.e. replace the hypergeometric functions of 1 \z by unity. 
+where 
+Γ(-**>)Γ(-2ιΑ»/α+1) 
+1 " Γ(-ί(Α1+Α,)/«)Γ(-ι(Α1+Α.)/«+1)' 
+1 " Γ(ι(Αι-Α,)/α)Γ(ί(Αι-ΑΒ)/«+1) 
+Γ(*)Γ(1-*) « ir/»inir*, 
+we have 
+" UnhWAi+AJM] / ' 
+For £ * l/ e (At " 0)» Λ becomes unity, while for 
+oo it tends to zero as 
+/ i r i / e\ t2 m 
+_ 
+\ « A / 
+£ 

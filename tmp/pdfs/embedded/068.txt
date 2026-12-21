@@ -1,0 +1,72 @@
+§17 
+Schrodinger
+1 s equation 
+51 
+T h e first term can be regarded as the operator of the kinetic energy and the 
+second as that of the potential energy. In particular, the Hamiltonian for a 
+single particle in an external field is 
+# = p*l2m+ U{x%y% ζ) = -(A
+2/2m)A + U(x,y, *), 
+(17.5) 
+where U(x> y, z) is the potential energy of the particle in the external field. 
+Substituting the expressions (17.2) to (17.5) in the general equation (8.1), 
+we obtain the wave equations for the corresponding systems. We shall write 
+out here the wave equation for a particle in an external field: 
+ih SVjdt = - ( A
+2/ 2 m ) A T + U(x,y, ζ)Ψ. 
+(17.6) 
+The equation (10.2), which determines the stationary states, takes the form 
+(Η*/2τη)Αφ 
+ϋ(χ,γ,*)]φ 
+= 0. 
+(17.7) 
+T h e equations (17.6) and (17.7) were obtained by Schrodinger in 1926 and 
+are called Schrodinger*s equations. 
+For a free particle, equation (17.7) has the form 
+(&/2ηι)Αψ+Εφ 
+= 0. 
+(17.8) 
+This equation has solutions finite in all space for any positive value of the 
+energy E. For states with definite directions of motion, these solutions are 
+eigenfunctions of the momentum operator, with Ε = p
+2j2m. 
+T h e complete 
+(time-dependent) wave functions of such stationary states are 
+Ψ = constant χΗ</λ)£Μ</λ>ρ.Γ 
+(17.9) 
+Each such function, a plane wave, describes a state in which the particle has a 
+definite energy Ε and momentum p. T h e angular frequency of this wave is 
+E\h and its wave vector k = p/A; the corresponding wavelength 2nh/p is 
+called the de Broglie wavelength of the particle.f 
+T h e energy spectrum of a freely moving particle is thus found to be con­
+tinuous, extending from zero to + o o . Each of these eigenvalues (except 
+Ε = 0) is degenerate, and the degeneracy is infinite. 
+For there corresponds 
+to every value of E, different from zero, an infinite number of eigenfunctions 
+(17.9), differing in the direction of the vector p, which has a constant absolute 
+magnitude. 
+Let us enquire how the passage to the limit of classical mechanics occurs 
+in Schrodinger's equation, considering for simplicity only a single particle 
+in an external field. Substituting in Schrodinger's equation (17.6) the limit­
+ing expression (6.1) for the wave function, Ψ = ae<
+i/h^
+s, we obtain, on per­
+forming the differentiation, 
+dS 
+da a 
+ih 
+ih 
+A
+2 
+a 
+ih—+—(VS)
+2 
+aAS 
+X/S . X7a 
+Δα+Ua = 0. 
+dt 
+dt 2m 
+2m 
+m 
+2m 
+f T h e idea of a wave related to a particle was first introduced by L. de Broglie in 1924. 

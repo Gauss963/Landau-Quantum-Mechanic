@@ -1,0 +1,62 @@
+§62 
+Exchange interaction 
+231 
+of the system on its total spin, arising ultimately from the principle of 
+indistinguishability of similar particles. 
+Let us consider a system consisting of only two identical particles. 
+By 
+solving Schrodmger's equation we find a series of energy levels, to each of 
+which there corresponds a definite symmetrical or antisymmetrical co­
+ordinate wave function φ(τι, Γ2). For, by virtue of the identity of the particles, 
+the Hamiltonian (and therefore the Schrodinger's equation) of the system 
+is invariant with respect to interchange of the particles. If the energy levels 
+are not degenerate, the function φ(τ\, r^) can change only by a constant 
+factor when the coordinates r i and ti 
+are interchanged; repeating this 
+interchange, we see that this factor can only bef 
+± 1. 
+Let us first suppose that the particles have zero spin. 
+T h e spin factor for 
+such particles is absent altogether, and the wave function reduces to the 
+coordinate function φ{τ\, tz), which must be symmetrical (since particles with 
+zero spin obey Bose statistics). 
+T h u s not all the energy levels obtained by a 
+formal solution of Schrodinger's equation can actually exist; those to which 
+antisymmetrical functions φ correspond are not possible for the system under 
+consideration. 
+The interchange of two similar particles is equivalent to the operation of 
+inversion of the coordinate system (the origin being taken to bisect the line 
+joining the two particles). 
+On the other hand, the result of inversion is to 
+multiply the wave function^ by ( — l) z, where /is the orbital angular momen­
+tum of the relative motion of the two particles (see §30). 
+By comparing 
+these considerations with those given above, we conclude that a system of two 
+identical particles with zero spin can have only an even orbital angular mo­
+mentum. 
+Next, let the system consist of two particles with spin i (say, electrons). 
+Then the complete wave function of the system (i.e. the product of the 
+function φ{τχ, *z) and the spin function χ(σι, 
+σζ)) must certainly be anti-
+symmetrical with respect to an interchange of the two particles. Hence, if 
+the coordinate function is symmetrical, the spin function must be anti-
+symmetrical, and vice versa. 
+We shall write the spin function in spinor form, 
+i.e. as a spinor χλ» of rank two, each of whose indices corresponds to the 
+spin of one of the electrons. A symmetrical spinor (χλ* 
+= χ»λ) corresponds 
+to a function symmetrical with respect to the spins of the two particles, 
+and an antisymmetrical spinor (χ** = - χ" Α) to an antisymmetrical func­
+tion. 
+We know, however, that a symmetrical spinor of rank two describes a 
+system with total spin unity, while an antisymmetrical spinor reduces to a 
+scalar, corresponding to zero spin. 
+Thus we reach the following conclusion. 
+T h e energy levels to which there 
+correspond symmetrical solutions <£(ri, Γ2) of Schrodinger's equation can 
+actually occur when the total spin of the system is zero, i.e. when the spins 
+of the two electrons are "antiparallel", giving a sum of zero. 
+The values of 
+the energy belonging to antisymmetrical functionsφ(τ ν r 2), on the other hand, 
+f When there is degeneracy we can always choose linear combinations of the functions 
+belonging to a given level, such that this condition is again satisfied. 

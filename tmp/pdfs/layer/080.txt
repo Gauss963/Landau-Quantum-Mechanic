@@ -1,0 +1,41 @@
+§22 The potential well 63
+sponding to different p, on substituting the functions (21.10) in the normali-
+zation integral we shall suppose the momenta p and p’ to be arbitrarily
+close; we can therefore put 5 = 8’ (in general 5 is a function of p). Next, we
+retain in the integrand only those terms which diverge for p = p’; in other
+words, we omit terms containing the factor et#(#+#2, Thus we obtain
+2
+o ©
+J Yods- dx = f ete er det J er -be de = f es dx,
+2 2
+which, from (15.7), is the same as (21.9).
+The change to normalization by the delta function of energy is effected, in
+accordance with (5.14), by multiplying Yp by
+d(p/2mh)\v2
+( dE ) V(2nkv)’
+where v is the velocity of the particle at infinity. Thus
+1
+~ V(nhe)
+1
+V (ako)
+ve tp
+(ef(kz +8) 4 @-W(kz +8)), (21.11)
+The current density is 1/27h in each of the travelling waves that make up the
+stationary wave (21.11). Thus we can formulate the following rule for the
+normalization of the wave function for a motion infinite in one direction by
+the delta function of energy: having represented the asymptotic expression
+for the wave function in the form of a sum of two plane waves travelling in
+opposite directions, we must choose the normalization coefficient in such a
+way that the current density in the wave travelling towards (or away from)
+the origin is 1/27h.
+Similarly, we can obtain an analogous rule for normalizing the wave func-
+tions of a motion infinite in both directions. The wave function will be
+normalized by the delta function of energy if the sum of the probability cur-
+rents in the waves travelling towards the origin from x = +00 and x = —0o
+is 1/2mh.
+§22. The potential well
+As a simple example of one-dimensional motion, let us consider motion in
+a square potential well, i.e. in a field where U(x) has the form shown in Fig. 1
+(p. 64): U(x) = 0 for 0 < x < a, U(x) = Up forx < Oandx >a. Itis
+evident @ priori that for E < Up the spectrum will be discrete, while for
+E > Uo we have a continuous spectrum of doubly degenerate levels.

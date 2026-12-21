@@ -1,0 +1,41 @@
+§133 Resonance scattering at low energies 555
+1
+fo —not hoa ik (133.9)
+(L. D. Landau and Ya. A. Smorodinskii 1944); it may be recalled that,
+when the field decreases sufficiently rapidly, the functions g,(k) can be ex-
+panded in even powers of k (see §132). In (133.9) we have denoted by — xo
+the value of go(0), in order to retain the notation « for the quantity (133.5),
+which is related to the energy level «. According to the above discussion, «
+is given by the value of —ik which makes the denominator in (133.9) equal to
+zero, i.e. by the root of the equation
+= Kot fon? (133.10)
+The correction term 479k? in the denominator in (133.9) is small compared
+with xo, since k is assumed small, but it is itself of “‘normal’’ order of magni-
+tude: the coefficient 79 ~ a and is always positive (see Problem 1). It should
+be emphasized that the inclusion of this term is a legitimate refinement in
+the formula for the scattering amplitude when contributions from angular
+momenta / # 0 are neglected; it gives a correction to f of relative order ka,
+whereas the contribution from scattering with / = 1 is of relative order
+(ka)3. When k +0, the amplitude fo >1/xo, i.e. 1/«o is equal to the scattering
+length a defined in §132. The coefficient 79 in the formula
+8o(k) = k cot8
+= =1/a+}rok (133.11)
+is called the effective range of the interaction.t
+For the cross-section we have, from (133.9),
+4
+oo eo trok
+If we neglect the term in k4 in the denominator (though it may legitimately
+be included), this formula can be written (using (133.10)) in the form
+4n(l+rox) 40h? 1+rox
+= (133.12)
++ we m E+
+Let us return to the expression (133.4) for the wave function of the bound
+state in the “outer” region, and relate the normalization coefficient to the
++ The values of the constants x and r, may be mentioned for the important case of the
+interaction of two nucleons. For a neutron and a proton with parallel spins (isotopic state with
+T = 0),a = 5-4x10-" cm, ro = 1:7 x 10-" cm; these correspond to a true level with energy
+|e] = 2:23 MeV, the ground state of the deuteron. For a neutron and a proton with anti-
+parallel spins (isotopic state with T = 1), 2 = —24x10-" cm, ro = 2:7x10-" cm; these
+values correspond to a virtual level with |«| = 0-067 MeV. Owing to isotopic invariance, the
+latter values must apply also to a system of two neutrons with antiparallel spins; parallel spins
+of the nn system in the s state are prohibited by Pauli's principle.

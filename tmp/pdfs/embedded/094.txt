@@ -1,0 +1,74 @@
+§25 
+The transmisnon coefficient 
+77 
+χ 
+— oo; it is a linear combination of the two solutions of the equation of 
+free motion, i.e. it has the form 
+for χ -» - oo, φ « 
+where kx = y/{2mE)jh. 
+(25.2) 
+T h e first term corresponds to a particle incident on the wall (we suppose 
+φ normalized so that the coefficient of this term is unity); the second term 
+represents a particle reflected from the wail. 
+T h e probability current 
+density in the incident wave is kl9 in the reflected wave kx\B\2
+t and in the 
+transmitted wave A2I^I
+2- We define the transmission coefficient D of the par­
+ticle as the ratio of the probability current density in the transmitted wave 
+to that in the incident wave: 
+D - WkJ\A\*. 
+(25.3) 
+Similarly we can define the reflection coefficient R as the ratio of the ^density 
+in the reflected wave to that in the incident wave. 
+Evidently R = 1— D: 
+* - l * P - i - ( W I 4
+e 
+(
+25·
+4) 
+(this relation between A and Β is automatically satisfied). 
+If the particle moves from left to right with energy Ε < C/0, then k2 is 
+purely imaginary, and the wave function decreases exponentially as χ 
++ co. 
+T h e reflected current is equal to the incident one, i.e. we have "total reflec­
+tion
+1 ' of the particle from the potential wall. We emphasize, however, that 
+in this case the probability of finding the particle in the region where Ε < U 
+is still different from zero, though it diminishes rapidly as χ increases. 
+In the general case of an arbitrary stationary state (with energy Ε > ί/ο), 
+the asymptotic form of the wave function is given, both for χ 
+oo and for 
+χ 
+4- oo, by a sum of waves propagated in each direction: 
+φ = Aie**i* + Bier**i* 
+for 
+* -* - oo, 
+) 
+^ 
+V 
+(25.5) 
+φ = A2^ktX+BzeriktX 
+for 
+χ -> +oo. 
+/ 
+Since these expressions are asymptotic forms of the same solution of a linear 
+differential equation, there must be a linear relation between the coefficients 
+Ai9 Bi and -42» #2- Let A2 = αιΑι+βΒι, where α, β are constants (in general 
+complex) which depend on the specific form of the field U(x). 
+T h e corres­
+ponding relation for B2 can then be written down from the fact that Schro­
+dinger's equation is real. This shows that, if φ is a solution of a given 
+Schrodinger's equation, the complex conjugate function φ* is also a solution. 
+T h e asymptotic forms 
+φ* = Ai*e~ik>x + Bi*e
+iki
+x 
+for 
+χ - o o , 
+φ* = A2*e-ik**+B2*eik*x 
+for 
+χ 
++ oo 
+differ from (25.5) only in the nomenclature of the constant coefficients; we 
+therefore have B2* = OLBI* + βΑχ* or 5 2 = α*Βι+jSMi. T h u s the coefficients 

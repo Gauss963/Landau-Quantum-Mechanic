@@ -1,0 +1,38 @@
+§57 The wave functions of particles with arbitrary spin 211
+choice of linear combinations of them), then we can assert that their law of
+transformation is equivalent to that of the components of a symmetrical spinor
+of rank 2s. Any set of any number of functions which are transformed linearly
+into one another when the coordinate system is rotated can be reduced (by
+an appropriate linear transformation) to one or more symmetrical spinors.t
+Thus an arbitrary spinor y,,,... of rank m can be reduced to symmetrical
+spinors of ranks n, n—2,n—4,.... In practice, such a reduction can be made
+as follows. By symmetrizing the spinor ,,,... with respect to all its indices,
+we form a symmetrical spinor of the same rank n. Next, by contracting the
+original spinor ,,.. with respect to various pairs of indices, we obtain
+spinors of rank n— 2, of the form #4,,..., which, in turn, we symmetrize, so
+that symmetrical spinors of rank n—2 are obtained. By symmetrizing the
+spinors obtained by contracting 4,,. with respect to two pairs of indices,
+we obtain symmetrical spinors of rank 2—4, and so on.
+We have still to establish the relation between the components of a sym-
+metrical spinor of rank 2s and the 2s +1 functions ¥(c), where o = s,s—1,...,
+—s. The component
+in whose indices 1 occurs s+o times and 2 s—o times, corresponds toa value
+a of the projection of the spin on the z-axis. For, if we again consider a system
+of n = 2s particles with spin }, instead of one particle with spin s, the product
+corresponds to the above component; this product belongs to a
+state in which sto particles have a projection of the spin equal to 4, and
+$—o a projection of — 4, so that the total projection is }(s+0)—#(s—c) =o.
+Finally, the proportionality coefficient between the above component of
+the spinor and y(c) is chosen so that the equation
+oS = 2 Wwe (87.1)
+holds; this sum is a scalar, as it should be, since it determines the probability
+of finding the particle at a given point in space. In the sum on the right-hand
+side, the components with (s-+a) indices 1 occur
+(2s)!
+(s+¢)!(s—o)!
+times. Hence it is clear that the relation between the functions ¥(¢) and the
+components of the spinor is given by the formula
+(25)! Mesod Bt
+Hie} > Jeera coal? a0 * (57.2)
+t In other words, the symmetrical spinors form what are called irreducible representations
+of the rotation group (see §98).

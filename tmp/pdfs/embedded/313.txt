@@ -1,0 +1,54 @@
+2 % 
+The Atom 
+§77 
+In the coefficient of the exponential we put for 17 ^> 1 
+ipol * l Ρ * 
+in the exponent we must keep also the next term of the expansion of ρ(η): 
+where η, ^ l/<?. Effecting the integration and neglecting η0<£ compared with 1 wherever 
+possible, we obtain 
+ivi* * — 
+. 
+w 
+' 
+mi 
+\ Ζ ( ^ - 1 ) 
+The total probability current through a plane perpendicular to the z-axis (i.e. the required 
+ionization probability 11?) is 
+eo 
+u = J |0|2i'j2irp dp, 
+0 
+where p is the cylindrical radius in this plane. For large 17 (and small f) we can put 
+dp « dV(h) 
+* i\/(i?/f)d{. 
+Substituting also for the velocity of the electron 
+* V [ 2 ( - J + i<^)] * %/(<?*?-1), 
+we have 
+00 
+· - J l x l W ( * » - l ) o " f . 
+0 
+that is, finally, 
+tv = (4/ <f 
+or, in ordinary units, 
+w « (4«»M·//*') « Φ (-2m*MV3<^«). 
+PROBLEM 2. Find the probability that an electron will be removed by an electric field from 
+a potential well with short-range forces, in which the electron is in a bound s state. The 
+electric field is assumed weak, in the sense that \e\$ ^ 
+where κ = 
+\/(2m\E\)lh, 
+Ε is the binding energy of the electron in the well and m is the electron mass (Yu. N . Demkov 
+and G. F. Drukarev 1*964). 
+SOLUTION. A S in Problem 1, for a weak electric field, large distances from the centre 
+(*r > 1) are important. At these distances the wave function of the bound state of the electron 
+in the well (without the field $ ) has the asymptotic form 
+. 
+Ay/κ 
+_ 
+r 
+where A is a dimensionless constant depending on the specific form of the well.f In parabolic 
+coordinates we have r » Κ^ + η). and in the region η > ξ the wave function has the form 
+* * 2 d ^ e x p [ - W f + l ) ] - 
+W 
+t For example, if the radius a of the well is so small that ακ <^ 1, then A = 
+\jy/{2v)\ 
+see §133. 
+(5) 

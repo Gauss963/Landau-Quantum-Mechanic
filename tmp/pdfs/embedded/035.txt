@@ -1,0 +1,57 @@
+Comparing the pair of formulae (5.1), (5.4) with the pair (5.3), (5.11), we 
+see that, on the one hand, the function Ψ(^) can be expanded in terms of 
+the functions Ψ/(ς) 
+with expansion coefficients a/ and, on the other hand, 
+formula (5.3) represents an entirely analogous expansion of the function 
+a/ = a(f) 
+in terms of the functions Ψ /
+#( ί ) , while the Y(q) 
+play the part of 
+expansion coefficients. 
+T h e function a(f), 
+like Ψ(#), completely determines 
+the state of the system; it is sometimes called a wave function in the f repre­
+sentation (while the function y¥(q) is called a wave function in the q representa­
+tion). 
+Just as |Ψ(ί)|
+2 determines the probability for the system to have co­
+ordinates lying in a given interval dq, so |a(/)|
+2 determines the probability for 
+the values of the quantity / to lie in a given interval df. 
+On the one hand, 
+the functions T/(?) are the eigenfunctions of the quantity / in the q representa­
+tion; on the other hand, their complex conjugates are the eigenfunctions of 
+the coordinate q in the / representation. 
+Let <£(/) be some function of the quantity / , such that φ and / are related in 
+a one-to-one manner. 
+Each of the functions Ψ/(ί) can then be regarded as 
+an eigenfunction of the quantity φ. 
+Here, however, the normalization of 
+these functions must be changed: the eigenfunctions Ψ^(ς) of the quantity φ 
+must be normalized by the condition 
+| W V * d i = S W / ' ) - # / ) ] . 
+whereas the functions Ψ/. are normalized by the condition (5.4). T h e argu­
+ment of the delta function becomes zero only for / ' = / . 
+As / ' approaches/, 
+we have # / ' ) - # / ) = [ d # / ) / d / ] . ( / ' - / ) · By (5.10) we can therefore writef 
+= 
+(5.13) 
+W(/)/ d/l 
+Comparing this with (5.4), we see that the functions Ψ φ and Ψ/ are related 
+There are also physical quantities which in one range of values have a 
+discrete spectrum, and in another a continuous spectrum. 
+For the eigen­
+functions of such a quantity all the relations derived in this and the previous 
+sections are, of course, true. 
+It need only be noted that the complete set 
+of functions is formed by combining the eigenfunctions of both spectra. 
+t In general, if <f>(x) is some one-valued function (the inverse function need not be one-
+valued), we have 
+i* I* (*<)! 
+where a< are the roots of the equation φ(χ) = 0. 
+18 
+The Basic Concepts of Quantum Mechanics 
+§5 
+There is, of course, an analogous relation for a discrete spectrum: 
+ΣΨ η·(?')Ψ«(?) = % ' - ? ) · 
+(5.12) 

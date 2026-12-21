@@ -1,0 +1,34 @@
+§131 Scattering at high energies 541
+in accordance with the value of 8(p) (131.6) when p = //k.t Next, for small
+angles (@ < 1) the Legendre polynomials with large / can be put in the form
+(49.6):
+Pi(cos 6) = Jo(61) -+ j ent cor 6 dg.
+3
+Substituting this in (123.11) and changing from summation (over large /) to
+integration, we obtain
+faz] [oem strat
+ke ;
+= “/ fre*? dp, (131.9)
+where q and p are two-dimensional vectors with magnitudes g = 8, p = I/k.
+Lastly, substituting for f; in the form (123.15) with 6; = (//k), we return
+to (131.7).
+For scattering in a centrally symmetric field, formula (131.7), after the
+integration over the polar angle ¢ in the xy-plane (d?p = p dp d¢) has been
+carried out, becomes
+f = ik [ (exp(2s8(o)] -1\Jolge)e de. (131.10)
+It has already been mentioned in §126 that the Born approximation is not
+applicable to the scattering of fast particles through large angles if the cross-
+section is exponentially small. The method given here is also inapplicable
+under these conditions. Such cases are actually quasi-classical, and pertur-
+bation theory cannot be used.
+In accordance with the general rules of the quasi-classical approximation
+(cf.§§52, 53), the exponent in the exponential law of decrease of the scattering
++ The quasi-classical function 2h8(p) is the change in the action, caused by the field U,
+when the particle traverses a classical path. For a fast particle, this path may be taken as a
+straight line, and 28(p) is then the difference of the classical action integrals
+In this sense, the function 28() here acts like the eikonal in geometrical optics. The approxi-
+mation in scattering theory is therefore often called the eikonal approximation. It must be
+emphasized, however, that the scattering amplitude does not reduce to its quasi-classical
+value, since the conditions 6! > 1, 6: > 1 are not in general satished.
+Ud
+—

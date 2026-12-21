@@ -1,0 +1,38 @@
+120 Motion in a Centrally Symmetric Field §36
+The wave functions of the stationary states are determined by formulae
+(36.5) and (36.7). The confluent hypergeometric functions with both
+parameters integral are the same, apart from a factor, as what are called the
+generalized Laguerre polynomials (see §d of the Mathematical Appendices).
+Hence
+Ry, = constant x, peo 2LBXp).
+The radial functions must be normalized by the condition
+j Rat dr = 1.
+Their final form ist °
+a crime (ng 4 2142, 211m);
+ni#2(2141)! V (n—/—1)! , , ,
+(36.13)
+the normalization integral is calculated by (f.6).}
+Near the origin, R,y has the form
+gn D!
+Rye te (36.14)
+n(214 1) N (n—I—1)!
+At large distances,
+2n
+Ruz (—1)-+2 pater in, (36.15)
+amt V[(n+D!(n—l—1)!)]
+The wave function Rj, of the normal state decreases exponentially at distances
+of the order r ~ 1, i.e. 7 ~ A?/mz in ordinary units.
++ We give the first few functions Rai explicitly:
+Ryy = 2",
+Rp = (1
+Ry = (12 6)e
+Ir),
+Ry = (23.3) (1 et
+= (233 1a
+” p72
+1
+Ry = (827 y/6)e" *(1-7).
+Ray = (4181 /30)e-"/97?
+t The normalization integral can also be calculated by substituting the expression (d.13)
+for the Laguerre polynomials and integrating by parts (similarly to the calculation of the
+integral (c.8) for the Legendre polynomials).

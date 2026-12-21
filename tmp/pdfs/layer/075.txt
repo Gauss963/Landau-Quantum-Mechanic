@@ -1,0 +1,35 @@
+58 Schrédinger’s Equation §20
+If we now integrate both sides of this equation over all space, the right-hand
+side, on transformation by Gauss’s theorem, reduces to zero, and we obtain
+(Em—En) [ Yaa” AV = 0,
+whence, by the hypothesis E,, # E,, there follows the required orthogonality
+relation
+J Yntn® dV =0.
+§20. The variational principle
+Schrédinger’s equation, in the general form Hy = Ey, can be obtained
+from, the variational principle
+8 f ¥*(A—E\y dg = 0. (20.1)
+Since y is complex, we can vary ¢ and ¥* independently. Varying ¥*, we
+have
+J 8¥°-B)y dq = 0,
+whence, because 8y* is arbitrary, we obtain the required equation Ay = Ey.
+The variation of gives nothing different. For, varying y and using the
+fact that the operator is Hermitian, we have
+J ee E)3p ag = f 84(°—B)y* dg = 0,
+from which we obtain the complex conjugate equation H*y* = Ey*.
+The variational principle (20.1) requires an unconditional extremum of
+the integral. It can be stated in a different form by regarding E as a Lagran-
+gian multiplier in a problem with the conditional extremum requirement
+8 J YA dg = 0, (20.2)
+the condition being
+[uve dg = 1. (20.3)
+The least value of the integral in (20.2) (with the condition (20.3)) is the first
+eigenvalue of the energy, i.e. the energy Ey of the normal state. The func-
+tion which gives this minimum is accordingly the wave function yo of the
+normal state.t The wave functions y, (n > 0) of the other stationary states
+correspond only to an extremum, and not to a true minimum of the integral.
+In order to obtain, from the condition that the integral in (20.2) is a mini-
+mum, the wave function y; and the energy E of the state next to the normal
+one, we must restrict our choice to those functions ys which satisfy not only the
++ In the rest of this section we shall suppose the wave functions ¢ to be real; they can
+always be so chosen (if there is no magnetic field).

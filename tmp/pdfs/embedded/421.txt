@@ -1,0 +1,61 @@
+404 
+Polyatomic Molecules 
+§100 
+(0) 
+(d) 
+~
+7
+' 
+1 
+F 
+1 
+(Q) 
+FIG. 
+43 
+PROBLEM 8. 
+T h e same as Problem 1, but for the molecule C , H t (Fig. 43f). 
+SOLUTION. 
+T h e symmetry of the molecule is Du. 
+T h e vibrations are 3Al9t 
+\AlUt 
+2A%%, 
+3E9t 
+3EU. 
+PROBLEM 9. 
+T h e same as Problem 1, but for the molecule C , H 4 (Fig. 43g; all the atoms 
+are coplanar). 
+SOLUTION. 
+T h e symmetry of the molecule is Dtlt. 
+T h e vibrations are 3Ax9t 
+2Bx9t 
+lBiu, 
+2Btu, 
+\Bt9t 
+2BiU; 
+the axes of coordinates are taken as shown in the figure. 
+PROBLEM 10. 
+T h e same as Problem 1, but for a linear molecule of Ν atoms symmetrica) 
+about its centre. 
+SOLUTION. 
+T o the classification of the vibrations of a linear molecule considered in the 
+text, we must add the classification from the behaviour with respect to inversion in the centre. 
+There are two distinct cases, according as Ν is even or odd. 
+If Ν is even (N — 2p)t there is no atom at the centre of the molecule. 
+On giving to the 
+p atoms in one half of the molecule independent displacements along the line, and to the re­
+maining ρ atoms equal and opposite displacements, we find that ρ of the vibrations leaving 
+the atoms in line are symmetrical with respect to the centre, while the remaining (2p—1) — ρ «• 
+ρ — 1 vibrations of this type are antisymmetrical. 
+Next, ρ atoms have 2p degrees of freedom 
+for motions in which the atoms do not remain in line. 
+On giving equal and opposite displace­
+ments to symmetrically placed atoms, we should obtain 2p symmetrical vibrations; of these, 
+however, the two corresponding to a rotation of the molecule must be removed. 
+Thus there 
+are ρ —1 double frequencies of vibrations which bring the atoms out of line and are symmetri­
+cal about the centre, and the same number [(2£—2) — (£—1) 
+β 
+£ — 1] which are antisym­
+metrical. 
+Using the notation for the irreducible representations of the group Z)QOA ( 8
+CE 

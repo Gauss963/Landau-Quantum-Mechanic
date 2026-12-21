@@ -1,0 +1,67 @@
+340 
+The Diatomic Molecule 
+§88 
+t This may be found in E. Wigner and E. Witmer, Zeitschrift 
+fur Physik 51, 859, 1928. 
+degeneracy can here be removed not only by the effect, considered above, of 
+the interaction between the orbital angular momentum and the rotation of 
+the molecule, but also by the effect of the spin-orbit interaction. T h e con­
+servation of the projection Ω of the total angular momentum on the axis of 
+the molecule is (if the nuclei are fixed) an exact conservation law, and so 
+cannot be destroyed by the spin-orbit interaction; the latter can, however, 
+change Λ and Σ (i.e. there are matrix elements for the corresponding transi­
+tions) in such a way that Ω remains unchanged. 
+This effect, alone or in 
+combination with the orbit-rotation interaction (which alters Λ but not Σ), 
+may cause Λ-doubling. 
+Let us first consider the
+ 
+2Π terms. For the
+ 
+2Π 1 /2 term (Λ = 1, Σ = — i, 
+Ω = £), the splitting is obtained on taking into account simultaneously the 
+spin-orbit and orbit-rotation interactions, each in the first approximation. 
+For the former gives the transition Λ = 1 , Σ = — i 
+Λ = 0, Σ — A, and 
+then the latter converts the state Λ = 0, Σ = \ into Λ = — 1, Σ = i, which 
+differs from the initial state by the signs of Λ and Ω being reversed. The mat­
+rix elements of the spin-orbit interaction are independent of the rotational 
+quantum number / , while the dependence of those for the orbit-rotation 
+interaction is determined by formula (88.1), in which (under the radical) 
+we must replace Κ and Λ by 7 and Ω. 
+Thus we have for the Λ-doubling 
+of a
+ 2Π 1 /2 term the expression 
+Δ £ 1 /2 = constant *{J+\\ 
+(88.3) 
+where the constant is of the order of AB\ e. 
+For a
+ 2Π 3 /2 term, on the other 
+hand, the splitting can be found only in higher approximations, so that in 
+practice Δ £ 3 /2 = 0. 
+Finally, let us consider
+ 3Π terms. 
+For a
+ 3Π 0 term (Λ = 1, Σ = —1), the 
+splitting is obtained on taking into account the spin-orbit interaction in the 
+second approximation (because of the transitions Λ = 1, Σ = —1 -> Λ = 0, 
+Σ = 0 -> Λ = — 1, Σ = 1 ) . 
+Accordingly, the Λ-doubling in this case is 
+entirely independent of / : 
+ΔΕ0 = constant ~ A%\*. 
+(88.4) 
+For a
+ 3Π ι term, Σ = 0, and so the spin has no effect on the splitting; hence 
+we again have a formula like (88.2), but with Κ replaced by J: 
+ΔΕΧ = constant xJ(J+1). 
+(88.5) 
+For a
+ 8Π 1 term, higher approximations are needed, so that we can suppose 
+A £ a = 0. 
+One of the levels of the doublet resulting from Λ-doubling is always posi­
+tive, and the other negative; we have already discussed this in §86. 
+An 
+investigation of the wave functions of the molecule enables us to establish 
+the regularities of the alternation of positive and negative levels. Here we 
+shall give only the results of the investigation.! 
+It is found that if, for some 

@@ -1,0 +1,53 @@
+§51 
+Calculation of the quasi-classical 
+matrix elements 
+187 
+(51.4) 
+where the roots are taken so as to be positive on the real axis for χ < a\t a$. 
+In the integral 
+χ 
+χ 
+f(x)dx 
+(51.5) 
+[(l'-£i)(U-E,)F< 
+we desire to displace the path of integration in such a way that the exponential 
+factor is diminished as much as possible. The exponent has an extreme value 
+only where U(x) = 00 (for Ex Φ E2, its derivative with respect to χ vanishes 
+at no other point). Hence the displacement of the contour of integration into 
+the upper half-plane is restricted only by the necessity of passing round the 
+singular points of the function U(x); according to the general theory of linear 
+differential equations, these coincide with the singular points of the wave 
+function φ(χ). 
+The actual choice of the contour depends on the actual form 
+the function φ%~ is the complex conjugate of ψ%+ : ψ%~ = 0rVO#* 
+The integral (51.1) is also divided into the sum of two complex conjugate 
+integrals /12 = /i2++/i2~> which we shall proceed to calculate. First of all, 
+we note that the integral 
+converges. 
+For, although the function 02* increases exponentially in 
+the region χ < at% the function φν in the region χ < av tends exponentially 
+to zero still more rapidly (since we have \px\ > \pt\ everywhere in the region 
+We shall regard the coordinate Λ as a complex variable, and displace the 
+path of integration off the real axis into the upper half-plane. 
+When χ 
+receives a positive imaginary increment, an increasing term appears in the 
+function φχ (in the region * > ax)t but the function φ%+ decreases still more 
+rapidly, since we have pt > px everywhere in the region χ > ax. 
+Hence the 
+integrand decreases. 
+The displaced path of integration does not pass through the points χ = ax, 
+at on the real axis, near which the quasi-classical approximation is inapplic­
+able. 
+Hence we can use for ψχ and ^ a+, over the whole path, the functions 
+which are their asymptotic expressions in the upper half-plane. 
+These are 
+Φι = 
+--«φΓ- 
+(viWU-E.)) 
+d*l, 
+\ 
+* 
+I 
+Φ,* = 
+— 
+βχρΓ— f V{2"'(^-^a)}d*l, I 

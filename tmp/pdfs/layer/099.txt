@@ -1,0 +1,35 @@
+CHAPTER IV
+ANGULAR MOMENTUM
+§26. Angular momentum
+In §15, to derive the law of conservation of momentum, we have made use
+of the homogeneity of space relative to a closed system of particles. Besides
+its homogeneity, space has also the property of isotropy: all directions in it
+are equivalent. Hence the Hamiltonian of a closed system cannot change
+when the system rotates as a whole through an arbitrary angle about an
+arbitrary axis. It is sufficient to require the fulfilment of this condition for an
+infinitely small rotation.
+Let Sep be the vector of an infinitely small rotation, equal in magnitude
+to the angle 5¢ of the rotation and directed along the axis about which the
+rotation takes place. The changes 6r, (in the radius vectors r, of the par-
+ticles) in such a rotation are
+br, = dp xr,.
+An arbitrary function ¥(r,, rz, ...) is thereby transformed into the function
+HF Tay JAE bre Vath
+= We tas EE SP 4 Val
+= (1430p. Drax Va ty +)-
+Antony tet otp,.
+The expression
+148—p.E 8x Ve
+is the operator of an infinitely small rotation. The fact that an infinitely small
+rotation does not alter the Hamiltonian of the system is expressed (cf. §15) by
+the commutability of the “rotation operator” with the operator A. Since
+5q is a constant vector, this condition reduces to the relation
+(Erex VJA—-A(E rx Ve) = 0, (26.1)
+which expresses a certain law of conservation.
+The quantity whose conservation for a closed system follows from the
+property of isotropy of space is the angular momentum of the system (cf.
+Mechanics, §9). Thus the operator E rq x Vq must correspond exactly,
+apart from a constant factor, to the total angular momentum of the system,
+and each of the terms rq x Va of this sum corresponds to the angular momen-
+tum of an individual particle.
+82

@@ -1,0 +1,47 @@
+§63 Symmetry with respect to interchange 237
+be emphasized that not all these functions are linearly independent; the
+number of independent functions is in general less than the number of possible
+distributions of the variables among the rows of the diagram. We shall not
+pause here, however, to discuss this more closely.+
+Thus any Young diagram determines some type of symmetry of functions
+with respect to permutations. By constructing all the possible Young dia-
+grams (for a given N), we find all possible types of symmetry. This amounts
+to dividing the number JN in all possible ways into a sum of smaller terms,
+including the number N itself; thus for N = 4 the possible partitions are
+4,341,24+2,24141, 1414141.
+To each energy level of the system we can make correspond a Young dia-
+gram which determines the permutational symmetry of the appropriate
+solutions of Schrédinger’s equation; in general, several different functions
+correspond to each value of the energy, and these are transformed linearly into
+each other by permutations. The existence of this ‘‘permutational de-
+generacy”’ is related to the fact that the operators P each commute with the
+Hamiltonian but not with one another (see the middle of §10). However, it
+must be emphasized that this does not signify any additional physical
+degeneracy of the energy levels. All these different coordinate wave functions,
+multiplied by the spin functions, enter into a single definite combination—
+the complete wave function—which satisfies (according to the spin of the
+particles) the condition of symmetry or antisymmetry.
+Among the various types of symmetry there are always (for any given N)
+two to each of which only one function corresponds. One of these cor-
+responds to a function symmetrical with respect to all the variables, and the
+other to one which is similarly antisymmetrical; in the first case, the Young
+diagram consists of a single row of N cells, and in the second case of a single
+column.
+Let us now consider the spin wave functions x(0}, 02, ..., @y). Their kinds
+of symmetry with respect to permutations of the particles are given by the
+same Young diagrams, with the components of the spins of the particles
+taking the part of variables. There arises the question of what diagram must
+correspond to the spin function for a given diagram of the coordinate func-
+tion. Let us first suppose that the spin of the particles is integral. Then the
+complete wave function y must be symmetrical with respect to all the particles.
+For this to be so, the symmetry of the spin and coordinate functions must be
+given by the same Young diagram, and the complete wave function ¢ is
+expressed as definite bilinear combinations of the two; we shall not here pause
+to examine more closely the problem of constructing these combinations.
+Next, suppose the spin of the particles to be half-integral. Then the com-
+plete wave function must be antisymmetrical with respect to all the particles.
+It can be shown that, for this to be so, the Young diagrams for the coordinate
++ The independent functions that are transformed into linear combinations of one another
+form the basis of an irreducible representation of the permutation group. Their number is
+the dimension of the representation. For particles with spin } the number is derived in
+Problem 1 below.

@@ -1,0 +1,35 @@
+376 The Theory of Symmetry 594
+i.e. they are a basis of the ath irreducible representation. By giving various
+values to k we obtain in this way /, different sets of base functions yj”) for
+one irreducible representation, in accordance with the fact that each
+irreducible representation appears f, times in the regular representation.
+Any function ¢% may be written as a sum of functions transformed by the
+irreducible representations of the group. This problem is solved by the
+formulae
+#= DDH bi 7D GHGd. (94.19)
+To prove this, we substitute the second formula in the first and calculate
+the sum over i, obtaining
+ve porn) OY. (94.20)
+Since the dimensions f, coincide with the characters y(E) of the unit
+element of the group, we can use the orthogonality relation (94.12) to show
+that the sum in (94.20) is non-zero (and equal to g) only if G is the unit
+element of the group. Hence the right-hand side of (94.20) is identically
+equal to y.
+Let us consider two different systems of functions ¥,™),...,y, © and
+41, 1%, which form two irreducible representations of a" group.
+By forming the products y,f,4) we obtain a system of f, fg new functions,
+which can serve as the basis for a new representation of dimension f, fg.
+This representation is called the direct product or Kronecker product of the
+other two; it is irreducible only if f, or f, is unity. It is easy to see that the
+characters of the direct product are equal to the products of the characters
+of the two component representations. For, if
+CH = EGY, — OAM = TG,
+then
+CHEM = ZUG aM;
+hence we have for the characters, which we denote by (xx x#)(G),
+(Xx xP)(G) = FGPG = F Gu E Gu,
+ie.
+(x xx¥)(G) = x(G)xA(G). (94.21)
+The two irreducible representations so multiplied may, in particular, be
+the same; in this case we have two different sets of functions y,..., py
+and ¢,, ...,¢y giving the same representation, while the direct product of

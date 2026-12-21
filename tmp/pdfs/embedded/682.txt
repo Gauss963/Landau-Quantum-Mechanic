@@ -1,0 +1,86 @@
+§e 
+The hypergeometric function 
+665 
+Ι » Γ ( ν - α - £ ) 
+/ 
+z-l\ 
+r ( y - p ) " ( y - « ) 
+V 
+* 
+/ 
++ £ ! f ^ r
+2 <
+1 - ^ ' - '
+f ( ' - ^ - ^
++ 1 - » - ^ ) - 
+«» 
+Each of the terms in the sums on the right of equations (e.6)-(e.9) is itself 
+a solution of the hypergeometric equation. 
+If α (or β) is a negative integer or zero, α = — π, the hypergeometric 
+function reduces to a polynomial of the nth degree, and can be represented 
+in the form 
+*i-r(l—*)r+*-J 
+dn 
+F ( - n , £ , y , * ) = , 
+_\ 
+' 
+Γ
+—[*?+
+η·
+ι(1-ζΥ-*1 
+(e.10) 
+y ( y + l ) . . . ( y + i r - l ) d * » 
+These polynomials are the same, apart from a constant factor, as the Jacobi 
+polynomials, defined by 
+Pn<«. »(*) = ( « + l ) ( * + 2 ) - ( « + » ) F
+(_ n > 
+β 
++ 
+4 
++ „ + , ( 
+a 
++ , t 
+k_ 
+w 
+- ^rr
+(l 
+-
+2
+)"
+Α ^
++ * ) ' * ΤΊ; t(i - * )
+β + Β( ΐ + * ) » + » ] . 
+( e . i i ) 
+2
+nw! 
+d*
+n 
+For a = b = 0, the Jacobi polynomials are the Legendre polynomials. For 
+η = 0,Ρ0<
+β·*> = 1. 
+This formula expresses F(x, β, γ, ζ) as a series which converges for \z\' > 1, 
+i.e. it is the analytical continuation of the original series (e.l). 
+The formula 
+Γ Μ Γ ( / - α - £ ) 
+r ( y - a ) r ( y - £ ) 
+Γ(γ)Γ(<χ.+β-γ) 
+Γ(«)Γ(0) 
+V ' 
+W
+ 
+(e.7) 
+relates hypergeometric functions of ζ and 1 — z \ again, the proof will not 
+be given here. Combining (e.7) with (e.6), we obtain the relations 
+Γ Μ Γ ( β - α ) 
+* M . y . « ) - 
+r
+l 
+0 -*)"F{a,γ-β,«+1 
+-β, 1/(1-»))+ 
+r(p)r(y-«) 
+Γ Μ Γ ( * - £ ) 
++ . 
+- 
+" θ -*)-'F(fi, y - « , j8+1 - « , 1/(1 - *)), 
+(e.8) 
+r(*)"(y-p) 

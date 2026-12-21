@@ -1,0 +1,37 @@
+§36 Motion in a Coulomb field 125
+The existence of a further conserved quantity, which cannot be measured
+simultaneously with the others, leads (see §10) to an additional degeneracy
+of the levels, and this is the ‘‘accidental’’ degeneracy of the discrete energy
+levels, peculiar to the Coulomb field.
+The origin of this degeneracy may also be formulated in terms of the
+increased symmetry of the Coulomb problem in quantum mechanics, in
+comparison with the symmetry relative to spatial rotations (V. A. Fok 1935).
+For this purpose we note that, in discrete-spectrum states with a fixed
+negative energy, we can replace H on the right of the second equation (36.31)
+by E, and use instead of the A; the operators & = Aj//(-2E). The com-
+mutation rules for these operators are
+{h, Gx} = ieurds, {fi Me} = tech. (36.32)
+These, together with the rule {fi, 1} = ieucls, are formally identical with
+the commutation rules for the operators of infinitesimal rotations in four-
+dimensional Euclidean space.t This is the symmetry of the Coulomb
+problem in quantum mechanics.
+From the commutation rules (36.32) we can again derive an expression for
+the energy levels in a Coulomb field.|| They can be rewritten by using
+instead of f and d the operators
+i= 40+, R= 40-8. (36.33)
+For these,
+{jas fie} = teuafu, {fou joe} = teuerjfar, (js for} = 0. (36.34)
+These are formally identical with the commutation rules for two independent
+three-dimensional angular momentum vectors. ‘The eigenvalues of ji? and
+jo? are therefore ji(j1 + 1) and jo(je+1), where j1, j2 = 0, 4, 1,4, ....tf On the
+other hand, the definition of the operators Gand = r xp shows by a simple
+calculation that
+f.a=a.f=0,
+t Here /z, ly, |: represent the operators of infinitesimal rotations in the yz, 2x and xy planes
+in four-dimensional Cartesian coordinates x, y, 2, u; ds, tly, ds are the operators of infinitesimal
+rotations in the xu, yu and zu planes.
+1 The symmetry appears explicitly in the wave functions in the momentum representation:
+see V. A. Fok, Zeitschrift fur Physik 98, 145, 1935.
+I, This derivation is essentially as given by W. Pauli (1926).
+tt Here we anticipate the properties of the angular momentum that are to be described in
+$54 (the possibility of integral and half-integral j).

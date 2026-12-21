@@ -1,0 +1,47 @@
+332 The Diatomic Molecule §86
+of all, it is clear that the spin bears no relation to the sign of the term: the
+inversion operation changes only the coordinates of the particles, leaving
+the spin part of the wave function unaltered. Hence all the components of
+the multiplet structure of any given term have the same sign. In other words,
+the sign of the term depends only on K, and not on J.t
+The wave function of the molecule is the product of the electron and
+nuclear wave functions. It has been shown in §82 that, in a S state, the motion
+of the nuclei is equivalent to that of a single particle, of orbital angular
+momentum K, in a centrally symmetric field U(r). Hence we can say that,
+when the sign of the coordinates is changed, the nuclear wave function is
+multiplied by (—1)* (see (30.7)).
+The electron wave function characterizes the electron term, and to ascertain
+its behaviour under inversion we must consider it in a system of coordinates
+rigidly connected to the nuclei and rotating with them. Let x, y, = be a sys-
+tem of coordinates fixed in space, and é, 7, {a rotating system of coordinates
+in which the molecule is fixed. The direction of the axes of £, 7, ¢ is defined
+so that the f-axis coincides with the axis of the molecule from (say) nucleus
+1 to nucleus 2, and the relative position of the positive directions of the axes
+of &, 7, {is the same as in the system x, y, 2 (i.e. if the system x, y, 2 is left-
+handed, the system €, 7, {is so too). As a result of the inversion operation,
+the direction of the axes of x, y, z is reversed, and the system changes from
+left-handed to right-handed. The system £, 7, { must also become right-
+handed, but the Z-axis, being rigidly connected to the nuclei, retains its
+former direction. Hence the direction of either one of the axes of £, 7 must
+be reversed. Thus the operation of inversion in the fixed system of co-
+ordinates is equivalent in the moving system to a reflection in a plane passing
+through the axis of the molecule. Under such a reflection, however, the
+electron wave function of a £* term is unaltered, while that of a Z- term
+changes sign.
+Thus the sign of the rotational components of a Z* term is determined by
+the factor (— 1); all the levels with even K are positive, while those with
+odd K are negative. For a Z- term, the sign of the rotational levels is deter-
+mined by the factor (—1)¥*; all levels with even K are negative, while those
+with odd K are positive.
+If the molecule consists of similar atoms, its Hamiltonian is also invariant
+with respect to an interchange of the coordinates of the two nuclei. A term
+is said to be symmetric with respect to the nuclei if its wave function is un-
+altered when they are interchanged and antisymmetric if its wave function
+changes sign, The symmetry with respect to the nuclei is closely related to
+the parity and sign of the term. An interchange of the coordinates of the
+nuclei is equivalent to a change in sign of the coordinates of all the particles
+(electrons and nuclei), followed by a change in sign of the coordinates of the
+electrons only. Hence it follows that, if the term is even and positive (or
++ We recall that case 6 usually holds for E terms, and so it is necessary to use the quantum
+numbers K and J.
+1 The two atoms must be not only of the same element, but also of the same isotope.

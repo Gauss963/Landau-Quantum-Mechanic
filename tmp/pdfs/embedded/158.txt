@@ -1,0 +1,76 @@
+which is formally identical with (38.10). 
+PROBLEM 3. At the initial instant ί — 0, a syttem is in a state ^,(°> which belongs to a 
+doubly degenerate level. 
+Determine the probability that, at a subsequent instant /, the 
+system will be in the state 0S<°> with the same energy; the transition occurs under the action 
+of a constant perturbation. 
+SOLUTION. 
+W e form the correct functions in the zeroth approximation, 
+where cu ct\ cx', c%' are two pairs o f coefficients determined by formulae (2) of Problem 1 
+(for brevity, we omit the index <°> on all quantities). 
+Conversely, 
+«iV-«s*' 
+φχ - 
+—.—-_. 
+exct 
+ct 
+T h e functions Φ and φ' belong to states with perturbed energies £ + £ (
+1> and £+£<*>', where 
+£(*) and 
+are the two values of the correction (1) in Problem 1. On introducing the time 
+factors wc pass to the time-dependent wave functions: 
+f Note that the condition for the quantities (1) and (2) to be small (and therefore the condi­
+tion for this method of perturbation theory to be applicable) again requires the conditions 
+(38.9) to be satisfied only for transitions between states belonging to different energy levels. 
+Transitions between states belonging to the same degenerate level are taken into account 
+exactly (in a certain sense) by the secular equation. 
+Σ
+' 
+v9mvmn 
+— — — , 
+(3) 
+EH
+m—Em
+m 
+§39 
+The secular equation 
+141 
+with respect to the suffixes η, η (belonging to the same group of functions of a degenerate 
+level), and the diagonal elements Vnnt Vn.%. are equal to the corresponding 
+corrections 
+EJlK Ε*.™,... 
+in the first approximation. 
+Let us consider a perturbation of the eigenfunction φη
+{0\ 
+so that in the zeroth approxima­
+tion Ε » En{0K cn
+{0) 
+• 1, cmw 
+* 0 for m Φ n. In the first approximation Ε » 
+Vnn, 
+cn -» 1 + c w< l\ cm «• Ce*1*. We write out from the system (38.4) the equation with k φ a, n' 
+retaining in it terms of the first order: 
+whence 
+cull) - VAj{E»-EJ») 
+for A # «, / 
+(1) 
+Next we write out the equation with k — n \ retaining in it terms of the second order: 
+(the terms with m — Λ, Λ', ... are omitted in the sum over m). 
+Substituting 
+— VnM and 
+the expression (1) for c m
+l l ), we obtain for η Φ η 
+«..οι 
+ί 
+J 
+V
+« ' m
+V
+™ 
+, 
+(2) 
+(In this approximation the coefficient c n
+( l) is zero.) Formulae (1) and (2) determine the 
+correction φ%(1) = lcm ( l )0m < o> to the eigenfunctions in the first approximation.! 
+Finallyt writing out the second-order terms in equation (38.4) with k •» *, we obtain for 
+the second-order corrections to the energy the formula 

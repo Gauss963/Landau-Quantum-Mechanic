@@ -1,0 +1,40 @@
+§21 General properties of motion in one dimension 61
+We shall suppose that the function U(x) tends to finite limiting values as
+x — +00 (though it need not be a monotonic function). We take the limiting
+value U(+ 00) as the zero of energy (i.e. we put U(-+00) = 0), and we denote
+U(—«) by Ug, supposing that U, > 0. The discrete spectrum lies in the
+range of energy values for which the particle cannot move off to infinity; for
+this to be so, the energy must be less than both limiting values U(+00),
+i.e. it must be negative:
+E<0, (21.3)
+and we must, of course, have in any case E > Ujnin, i.e. the function U(x)
+must have at least one minimum with U,,,, < 0.
+Let us now consider the range of positive energy values less than Uy:
+0<E<Y (21.4)
+In this range the spectrum will be continuous, and the motion of the particle
+in the corresponding stationary states will be infinite, the particle moving off
+towards x = +00. It is easy to see that none of the eigenvalues of the energy
+in this part of the spectrum is degenerate either. To show this, it is sufficient
+to notice that the proof given above (for the discrete spectrum) still holds if
+the functions y,, 2 are zero at only one infinity (in the present case they tend
+to zero as x + —0O).
+For sufficiently large positive values of x, we can neglect U(x) in Schré-
+dinger’s equation (21.1):
+b+ (2m/h2)Ep = 0.
+This equation has real solutions in the form of a stationary plane wave
+o = acos(kx+8), (21.5)
+where a and 6 are constants, and the wave number k = p/h = »/(2mE)/h.
+This formula determines the asymptotic form (for x >+ 00) of the wave
+functions of the non-degenerate energy levels in the range (21.4) of the
+continuous spectrum. For large negative values of x, Schrédinger’s equation
+1s
+oi —(2m/h*)(U—E)y = 0.
+The solution which does not become infinite as x >» —co is
+p = ber®, where x = V/[2m(Uy—E)]/A. (21.6)
+This is the asymptotic form of the wave function as x -» —oo. Thus the
+wave function decreases exponentially in the region where E < U.
+Finally, for
+E>U, (21.7)
+the spectrum will be continuous, and the motion will be infinite in both
+directions. In this part of the spectrum all the levels are doubly degenerate.
+This follows from the fact that the corresponding wave functions are deter-

@@ -1,0 +1,113 @@
+550 
+Elastic Collisions 
+§132 
+This corresponds to.scattering from an impenetrable sphere of radius a; we note that classical 
+mechanics would give a result four times smaller (σ = πα2). 
+PROBLEM 3. 
+Determine the scattering cross-section for particles of low energy in a field 
+U = a / r \ a > 0 , n > 3 . 
+SOLUTION. 
+Equation (132.1) with / = 0 is 
+X-Y2xl'n 
+= 0, 
+>· = 
+V
+'(2mx)/h. 
+By the substitutions 
+χ = φψ% 
+r = [2y/(n-2)*p/i»-» 
+it can be brought to the form 
+&φ 
+\άφ 
+/ 
+1 
+\ 
+dx* 
+xdx 
+\ 
+( n - 2 ) W 
+i.e. Bessel*s equation of order i/(n—2), with imaginary argument ix. T h e solution which 
+vanishes at r = 0 (i.e. x = oo) is, apart from a constant factor, 
+X = V>«i/(„-2) ( l ,(2jyr-<»- 2 ,' 2/(»-2)). 
+Using the well-known formulae 
+//„<»(=) = 
+ί [ . - " ν » ( * ) - 7 - » ( « ) ] / « η ^ . 
+« » / 2 » r ( i + l ) 
+( s « I ) , 
+we 
+obtain 
+for the 
+function 
+χ 
+at 
+large distances (y <^ r <^ 1/A) the 
+expression 
+χ ** constant χ ( f i r + e,), and from the ratio cj/ci we find the scattering amplitude 
+PROBLEM 4. 
+Determine the scattering amplitude 
+f o r 
+s l o w 
+particles in a 
+field 
+which 
+decreases at large distances as U ~ βτ~η with 2 < η ^ 3. 
+SOLUTION. 
+T h e principal term in the scattering amplitude is given by the expression 
+(132.14), in which the lower limit in t h e integral c a n b e 
+r e p l a c e d 
+b y 
+z e r o . 
+T h e calculation 
+of the integral leads to the result 
+πηιβ 
+<?«-3 
+/ = — - 
+, 
+2 < η < 3, 
+(1) 
+k- T(n— 1 ) c o s hnn 
+and for n = 3 
+2>ηβ 
+constant 
+/ = - — 
+log 
+. 
+(2) 
+A- 
+q 
+Expanding (1) in Legendre polynomials, we obtain the partial scattering amplitudes 
+(defined in accordance with (123.14): 
+y/ηηφ 
+r ( J n - i ) r ( / - i « + i ) 
+// = 
+An"3. 
+(j) 
+2A2 
+r(J«)r(Jn + i + /) 
+For η > 3 the same formula (1) determines the "anomalous" part of the scattering amplitude. 
+In the partial amplitudes the quantity (3) is always the principal part f o r values of / such 
+that 2 / > n —3, and instead o f (132.8) we t h e n 
+h a v e 
+ft^k"-*. 
+PROBLEM 5. 
+Determine 
+t h e scattering amplitude 
+f o r 
+s l o w particles in a 
+field 
+U(r) = 
+- l / 0e x p ( - r / a ) , 
+U0>0. 
+S O L U T I O N . 
+. A f t e r 
+t h e c h a n g e 
+o f 
+v a r i a b l e 
+ν = 2dKer'2a, 
+κ = x'(2rnL'o)ih, 
+/ = 
+/ 
+ν 
+y / " - ^ r r « - 3 ) / ( > - 2 ) } 
+\n-2j 
+Γ[(»-1)/(η-2)]' 

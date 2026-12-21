@@ -1,0 +1,40 @@
+§14 The density matrix 39
+not fall into a product of functions of x and of q alone, so that the system
+does not have its own wave function.t
+Let f be some physical quantity pertaining to the system considered. Its
+operator therefore acts only on the coordinates x, and not on g. The mean
+value of this quantity in the state considered is
+F= [J ¥%G@ a8) dade. (14.1)
+We introduce the function p(x, x’) defined by
+ls x) = J Ya, 2)P%(g, 2’) da, (14.2)
+where the integration is extended only over the coordinates q; this function
+is called the density matrix of the system. From the definition (14.2) it is
+evident that the function is “Hermitian’’:
+p(x, x") = p(s’, x). (14.3)
+The ‘‘diagonal elements”’ of the density matrix
+ets x) = f IF. 2)1? dg
+determine the probability distribution for the coordinates of the system.
+Using the density matrix, we can write the mean value f in the form
+f= f Ufols, * Nene de. (14.4)
+Here f acts only on the variables x in the function p(x, x’); after calculating
+the result of its action, we put x’ = x. We see that, if we know the density
+matrix, we can calculate the mean value of any quantity characterizing the
+system. It follows from this that, by means of p(x, x’), we can also determine
+the probabilities of various values of the physical quantities in the system.
+Thus the state of a system which does not have a wave function can be
+described by means of a density matrix. This does not contain the co-
+ordinates g which do not belong to the system concerned, though, of course,
+it depends essentially on the state of the closed system as a whole.
+The description by means of the density matrix is the most general form
+of quantum-mechanical description of the system. The description by means
+of the wave function, on the other hand, is a particular case of this, cor-
+responding to a density matrix of the form p(x, x’) = ‘¥(x)¥*(x'). The
+following important difference exists between this particular case and the
+general one.f For a state having a wave function there is always a complete
++ In order that '¥(q, x) should (at a given instant) fall into such a product, the measurement
+as a result of which this state was brought about must completely describe the system con-
+sidered and the remainder of the closed system separately. In order that ‘¥(g, x) should
+continue to have this form at subsequent instants, it is necessury in addition that these parts of
+the closed system should not interact (see §2). Neither of these conditions is now assumed.
+T States having a wave function are called “pure” states, as distinct from “mixed” states,
+which are described by a density matrix.

@@ -1,0 +1,41 @@
+604 Inelastjc Collisions §144
+particles (which may be the same or différent ones) are formed. We number
+all possible reaction channels (for a given energy), and denote quantities
+pertaining to them by appropriate suffixes.
+Let channel i be the input channel. The wave function of the relative
+motion of the colliding particles (in the centre-of-mass system) in this
+channel is given by the sum already mentioned of the incident plane wave
+and the elastically scattered outgoing wave:
+kar
+be = ees ful. (144.1)
+The square of the amplitude fj; gives the cross-section for elastic scattering
+in channel f:
+dou =| f ul?do. (144.2)
+In other channels (suffix f ) the wave functions of the relative motion of the
+particles represent outgoing waves. As explained above, these waves are
+conveniently represented in the formt
+oy = fut [me (144.3)
+where ky is the wave vector of the relative motion of the reaction products in
+channel f, @ the angle between it and the z-axis, and m;, my the reduced
+masses of the two initial and two final particles. The scattered flux in the
+solid angle do is obtained by multiplying the square | py|? by vsr2do, and the
+cross-section for the corresponding reaction is found by dividing this flux by
+the incident flux density, which is 1. Thus
+doy = | JalPbtdor, (144.4)
+t
+where the momenta py = myvi, py = myvy.
+In §125 we have defined the scattering operator §, which converts an in-
+going wave into an outgoing one. When several channels are present, this
+operator has matrix elements for transitions between different channels.
+The elements which are “diagonal” with respect to the channels correspond
+to elastic scattering, and the non-diagonal elements correspond to various
+inelastic processes. All these elements remain operators with respect to the
+other variables, They are determined as follows.
+Similarly to the method used in §125, we define operators fyi, fy: related
+to the amplitudes fiz, fyi, by
+Sy = Bye + BV (Riky fy. (144.5)
+It is easily seen that with this definition we obtain an S-matrix which must
++ Here we again denote the initial state of the system by the suffix i and the final state by f (cf.
+the first footnote to §41). In the scattering amplitude, the suffix for the final state is written
+to the left of that for the initial state, in accordance with the placing of the suffixes in the matrix
+elements. For uniformity, the suffixes in the cross-sections will be put in the same order.

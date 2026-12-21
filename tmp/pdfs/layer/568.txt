@@ -1,0 +1,45 @@
+§132 The scattering of slow particles 551
+equation (132.1) for the function x = rR, becomes
+dy 1d:
+mitre =0.
+The general solution of this equation is
+x = AJo(x)+ BNofx),
+where J, and Ny are the Bessel functions of the first and second kinds. The condition x = 0
+for r = 0 gives
+AIB = ~No(2xa)|Jo(2xa).
+The region @ <r € 1/k corresponds to x < 1 (it is assumed, of course, that ax exp(—1/ak)
+€1; here
+Br
+x = A4B2 log tyx = A422 og xay—
+A 7
+where y = eC = 1-78 ... (C is Euler’s constant). This expression corresponds to formula
+(132.3), and from the values of c, and cy thus obtained we find the scattering amplitude
+f= ~o(F+2 log x27)
+an 2
+- log xay Qua) |
+Jo(2xa)| 5 108 nav J
+In the limit «a 1, f = 2x, in accordance with the Born approximation (126.14). For
+xa > 1 we have f = —2a log xay.
+Prostem 6. Determine, in the second approximation of perturbation theory, the scattering
+amplitude in the limit of low energies (I. Ya Pomeranchuk 1948).
+Sowution. For k-+0 the integral in the second term of (130.13) becomes
+-[ae Ue aap = [freer yee"
+- -2nt fH UOUE) ay ay;
+IF-F]
+here we have used the formula
+ferrges tn dh
+# Qn)”
+see Fields, §51. ‘Thus the scattering amplitude is
+=-> V+ UU’ ay ay, 1
+f el ver+( Es} yf rs ®
+For a central field, this formula gives
+f« i ur ose If U(r)U(r'y? dr. r’ dr’,
+‘The second term in (1) is always positive (as is clear from the original form of the integral in
+k-space). Ina repulsive field (U > 0), the first Born approximation therefore always gives too
+high « value, and in an attractive field (U < 0) too low a value, for the scattering cross-section
+at low energies.
+Prose 7. Determine the energy dependence of the scattering amplitude for slow particles in
+the two-dimensional case.
+SoLuTion. The wave function at large distances in the two-dimensional case is given by (1) in
+§124, Problem. Arguments similar to those for the three-dimensional case show that the main
+contribution to the scattering at low energies comes from the state with m = 0, so that the scattering

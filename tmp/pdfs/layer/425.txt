@@ -1,0 +1,43 @@
+408 Polyatomic Molecules g102
+Let A be the Hamiltonian of the electron state of the molecule, the
+distances between the nuclei being regarded as parameters. We denote by Ay
+the value of this Hamiltonian for the symmetrical configuration considered.
+The quantities defining the small displacements of the nuclei can be taken
+as the normal vibrational coordinates Q,;. The expansion of H in powers
+of the Q,, is of the form
+=p EVaQat, FE Waa QaQnt + (102.1)
+The expansion coefficients V, W, ... are functions only of the coordinates of
+the electrons. Under a symmetry transformation, the quantities Q,,; are
+transformed into combinations of one another, and the sums in (102.1) are
+changed into other sums of the same form. Hence we can formally regard
+the symmetry transformation as a transformation of the coefficients in these
+sums, the Q,, remaining unchanged. Here, in particular, the coefficients
+V,, (for any given «) will be transformed by the same representation of the
+symmetry group as the corresponding coordinates Q,;. This follows at
+once from the fact that, by virtue of the invariance of the Hamiltonian under
+all symmetry transformations, the group of terms of any given order in its
+expansion must be invariant also, and in particular the linear terms must be
+invariant.t
+Let us consider some electron term Ey which is degenerate in the sym-
+metrical configuration. A displacement of the nuclei which destroys the
+symmetry of the molecule generally results in a splitting of the term. The
+amount of the splitting is determined, as far as terms of the first order in
+the displacements of the nuclei, by the secular equation form:zd from the
+matrix elements of the linear term in the expansion (102.1),
+Vo = EQai | UpMaitte dg, (102.2)
+where ¥,, , are the wave functions of electron states belonging to the
+degenerate term in question (and are chosen to be real). The stability of the
+symmetrical configuration requires that the splitting linear in Q should be
+zero, i.e. all the roots of the secular equation must vanish identically. This
+means that the matrix V,, must itself be zero. Here, of course, we must
+consider only those normal vibrations which destroy the symmetry of the
+molecule, i.e. we must omit the totally symmetric vibrations (which cor-
+respond to the unit representation of the group).
+Since the Q,, are arbitrary, the matrix elements (102.2) vanish only if
+all the integrals
+J 4 Vatbo dg (102.3)
++ Strictly speaking, the quantities Vi must be transformed by the representation which is
+the complex conjugate of that by which the Qa; are transformed. However, as we have
+already pointed out, if two complex conjugate representations are not the same, they must
+physically be considered together as one representation of twice the dimension. The above
+remark is therefore unimportant.

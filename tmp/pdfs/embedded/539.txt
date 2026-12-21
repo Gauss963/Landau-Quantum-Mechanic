@@ -1,0 +1,49 @@
+522 
+Elastic Collinons 
+§127 
+T h e value of the sum (127.1) is mainly determined by the terms with large /. 
+Hence we can replace Px (cos Θ) by the asymptotic expression (49.7), which 
+we write in the form 
+P/(COS0) « 
+- 
+[*<(l+l/2)*+<W4_£-<U+iy2>*-<*/4]# 
+\/(2π/ sin Θ) 
+Substituting this expression in (127.1), we obtain 
+f(0) 
+=: - 
+/__L__/e<I2iHl+l/2)^-»r/4l_.^l2*l+(I+l/2)^+»r/4]\ 
+1 
+(127.2) 
+The exponential factors, regarded as functions of /, are rapidly oscillating 
+functions, since their phases are large. The majority of the terms in the 
+sum in (127.2) therefore cancel. T h e sum is mainly determined by the range 
+of values of / near that for which one of the exponents has an extremum, 
+i.e. near the root of the equation 
+2dS z/d/±0 = 0 . 
+(127.3) 
+In this region there are a large number of terms in the series for which the 
+exponential factors have almost the same value (since the exponents vary 
+slowly near the extremum), and which therefore will not cancel. 
+T h e phases hi in the quasi-classical case can be written (see §124) as the 
+limit to which the difference between the phase 
+Γ 
+fr+j. j V{2>n[E-U(r)]-h*-(l+WI,*} 
+dr 
+of the quasi-classical wave function in the field U(r) and the phase 
+kr-\h 
+(see §33) of the wave function of free motion tends as r -+ oo. Thus 
+00 
+S, « J ( ^ ν Ρ ^ ί - ί Ο - Α ^ + έ )
+2/ ^ ] - * } d r + M ' + i ) - M > . 
+(127.4) 
+This expression is to be substituted in equation (127.3). 
+In finding the 
+derivative of the integral, it must be remembered that the limit of integration 
+r 0 also depends on /; the term k dr 0/d/ arising from this, however, cancels 
+with the derivative of the term — kr0 in δ,. 
+h(l+i) 
+is the angular momentum of the particle. In classical mechanics, 
+it can be written in the form mpv, 
+where ρ is the impact parameter, and ν 
+is the velocity of the particle at infinity. We make this substitution; equation 
+(127.3) then takes the final form 

@@ -1,0 +1,53 @@
+§ 131 
+Scattering at high energies 
+541 
+where q and ρ are two-dimensional vectors with magnitudes q = kd, ρ = //A. 
+Lastly, substituting forfi in the form (123.15) with δ; = δ(//Α), we return 
+to (131.7). 
+For scattering in a centrally symmetric field, formula (131.7), after the 
+integration over the polar angle φ in the xy-plane (d2p 
+= ρ dp άφ) has been 
+carried out, becomes 
+/ - - * * / 
+{exp[2iS( P)] - 1 }JQ(qp)p 
+dp. 
+(131.10) 
+it has already been mentioned in §126 that the Born approximation is not 
+applicable to the scattering of fast particles through large angles if the cross-
+section is exponentially small. T h e method given here is also inapplicable 
+under these conditions. Such cases are actually quasi-classical, and pertur­
+bation theory cannot be used. 
+In accordance with the general rules of the quasi-classical approximation 
+(cf.§§52, 53), the exponent in the exponential law of decrease of the scattering 
+t The quasi-classical function 2hS(p) 
+is the change in the action, caused by the field 
+Ut 
+when the particle traverses a classical path. For a fast particle, this path may be taken as a 
+straight line, and 2S(p) is then the difference of the classical action integrals 
+J V C — w > — - J * — - - » J 
+- 00 
+-
+ CO 
+-
+ eo 
+In this sense, the function 2B(p) here acts like the eikonal in geometrical optics. The approxi­
+mation in scattering theory is therefore often called the eikonal 
+approximation. 
+It must be 
+emphasized, however, that the scattering amplitude does not reduce to its quasi-classical 
+value, since the conditions BI > 1, Si > 1 are not in general satisfied. 
+in accordance with the value of S(p) (131.6) when ρ = ///e.f Next, for small 
+angles (θ <ξ 1) the Legendre polynomials with large / can be put in the form 
+(49.6): 
+Substituting this in (123.11) and changing from summation (over large /) to 
+integration, we obtain 
+/ = — f f fie~m 
+c o e * άφ I dl 
+ο 
+- ^ j / i ' - ^ d ' p . 
+(131.9) 
+P,(cos θ) *ΜΘΙ) 
+- 
+i - J e-m 
+«« * d*. 
+0 

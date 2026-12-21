@@ -1,0 +1,33 @@
+CHAPTER VII
+THE QUASI-CLASSICAL CASE
+§46. The wave function in the quasi-classical case
+Ir the de Broglie wavelengths of particles are small in comparison with the
+characteristic dimensions L which determine the conditions of a given
+problem, then the properties of the system are close to being classical, just as
+wave optics passes into geometrical optics as the wavelength tends to zero.
+Let us now investigate more closely the properties of guasi-classical
+systems. To do this, we make in Schrédinger’s equation
+yi
+> —Aad+(E-y =0
+2m,
+a 2m,
+the substitution
+b= dime, (46.1)
+For the function o we obtain the equation
+1 th
+t— > —A,o =E-U. .
+> aml V=9) > Fiber = EAU, (46.2)
+Since the system is supposed almost classical in its properties, we seek o in
+the form of a series:
+o = aot(h/i)o+(hliPayt ...5 (46.3)
+expanded in powers of h.
+We begin by considering the simplest case, that of one-dimensional motion
+of a single particle. Equation (46.2) then reduces to
+o'}/2m—iho"/2m = E—U(:), (46.4)
+where the prime denotes differentiation with respect to the coordinate x.
+In the first approximation we write o = o, and omit from the equation the
+term containing A:
+oo'?/2m = E—U(x).
+Hence we find
+o = + f V{2m[E—U(s)}} de.
+164

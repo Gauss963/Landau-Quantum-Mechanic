@@ -1,0 +1,54 @@
+§65 
+Second quantization. The case of Fermi statistics 
+247 
+In particular, the Hamiltonian of the system, expressed in terms of the 
+φ operators, is 
+n 
+= |{-^^
++(ί)
+ΔΛο+ί
++(ί)^
+( 1 )(θΛο| 
++ Hfi
++(w
++(O£/
+< a ,(f.nAni(0df df+.... (64.25) 
+T h e operator φ+(ξ)φ(ξ)> constructed from the φ operators by analogy 
+with the product φ*φ which determines the probability density for a particle 
+in a state with wave function φ, is called the particle density operator. 
+T h e 
+integral 
+Ν = f Φ + φάξ 
+(64.26) 
+represents in the second-quantization formalism the operator of the total 
+number of particles in the system. For, substituting the φ operators in the 
+form (64.20) and using the normalization and the orthogonality of the wave 
+functions, we have 
+Ν = Σ 4,+4,. 
+Each term in this sum is the operator of the number of particles in the zth 
+state; according to (64.9), its eigenvalues are equal to the occupation numbers 
+Nu and the sum of all these numbers is the total number of particles in the 
+system.f 
+Lastly, if the system consists of bosons of various kinds, operators a and a
+ + 
+for each kind of particle must be defined in the second quantization method. 
+It is evident that operators pertaining to particles of different kinds commute. 
+§65. Second quantization. 
+The case of Fermi statistics 
+T h e basic theory of the method of second quantization remains wholly 
+unchanged for systems of identical fermions, but the actual formulae for the 
+matrix elements of quantities and for the operators at are naturally different. 
+T h e wave function ΦΝΧΝ2 ···
+ 
+n° w has the form (61.5). Because of the 
+antisymmetry of this function, the question of its sign arises first of all. 
+This question did not arise in the case of Bose statistics, since, because of 
+the symmetry of the wave function, its sign, once chosen, was preserved 
+under all permutations of the particles. In order to make definite the sign 
+of the function (61.5), we shall agree to choose it as follows. We number 
+successively, once and for all, all the states φ\. We then complete the rows 
+t For systems containing a specified number of particles these statements are trivial, as 
+are the properties of the Hamiltonian (64.19) of a system of free particles. Their generalization 
+in the relativistic theory, however, yields new results that are by no means trivial (cf. 
+RQT, 
+§11) 

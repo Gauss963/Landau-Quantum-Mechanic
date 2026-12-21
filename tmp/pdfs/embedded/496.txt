@@ -1,0 +1,54 @@
+§117 
+Nuclear forces 
+479 
+T h u s it is evident that only two independent scalar quantities linear in each 
+of the spins can be constructed from the three vectors η, $1, S2, namely 
+S1.S2 and (n.si) (n.S2).f 
+Consequently, the operator of the interaction of two nucleons, as regards 
+its dependence on the spins, can be written as the sum of three independent 
+terms: 
+frord 
+= Ui(r)+ t/ 2(rX» 1.l 2)+ υ^φ^Λ^,η^ΜΙ 
+(117.1) 
+of which two depend on the spins and one does not. T h e third term is here 
+written in a form which gives zero on averaging over the directions of n. 
+T h e forces described by this term are usually called tensor forces. 
+In (117.1) we have used the suffix ord (for "ordinary") in order to emphasize 
+the fact that this operator does not affect the charge state of the nucleons. 
+There is another possible interaction which converts a proton into a neutron 
+and vice versa. T h e operator of this "exchange" interaction differs in form 
+from (117.1) by the presence of the particle interchange operator (116.4): 
+f/excn= { U 4 « + £/5(r)(M 2)+ ϋ^φ^χΛχ^η^Μ^Ρ 
+(117.2) 
+T h e total interaction operator is the sum 
+i / = t / o r (1 4- t/excn. 
+(117.3) 
+T h u s the interaction of two nucleons is described by six different functions 
+of the distance between them. All these terms are in general of the same 
+order of magnitude.! 
+T h e spin operators appearing in (117.1) and (117.2) can be expressed in 
+terms of the total-spin operator §. By squaring the equations § = §1 + §2 
+and §.n = §ι·η + §2·η and using the results S 2 = §* = f, (§i.n) 2 = (§2.n) 2 
+= i (see (55.10)), we find 
+M2 = * ( § 2- f ) . 
+(Ι1ΛΧΙ..11) = M(§.n) 2-*]. 
+(117.4) 
+T h e operator § 2 commutes with the operator §, and so the interactions 
+described by the first two terms in (117.1) and (117.2) conserve the total 
+spin vector of the system. 
+T h e tensor interaction contains the operator 
+(S.n) 2, which commutes with the square § 2 but not with the vector § itself. 
+In consequence, only the magnitude of the total spin is conserved, not its 
+direction. 
+T h e total spin S of a system of two nucleons can take the values 0 and 1, 
+as can the total isotopic spin T. Hence all possible states of this system fall 
+into four groups with various pairs of values of S and T. For states in each 
+t Here it is assumed that the nuclear forces are invariant under spatial inversion, i.e. that 
+they cannot include pseudoscalar quantities. There are at present no experimental results to 
+disprove this assumption. 
+X It may also be mentioned that the interaction dependent on the velocities of the nucleons, 
+in an approximation linear with respect to these velocities, is described by an operator of the 
+form [ φχ(τ) + ^,(r)P]L . S, where L = r Χ ρ is the orbital angular momentum of the relative 
+motion of the nucleons, ρ the linear momentum of this motion, and S » βχ+s,; this operator 
+contains two functions of r. Terms of the form ρ . η and S . η are excluded by the require­
+ments of invariance under inversion and under time reversal. 

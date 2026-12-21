@@ -1,0 +1,45 @@
+§148 Inelastic collisions between fast electrons and atoms 629
+rest, the energy of the particles after the collision is
+« = Esin’3, E-e = Ecos’.
+In order to find the cross-section referred to the interval de, we express do in
+terms of de by the relation cos $ do = 27 sin 9 cos $d 9 = (m/E) de. Sub-
+stituting in (148.16), we obtain the final formula
+1 1 de
+do, = nZe!} —4+—__~
+@ (E-ee (E-) JE
+(148.17)
+If one of the energies « and E—e is small compared with the other, only one
+of the three terms in this formula (the first or the second) is important. This
+is as it should be, since, for a great difference between the energies of the
+two electrons, the exchange etfect becomes insignificant, and we then return
+to the familiar Rutherford’s formula.t
+The integration of the differential cross-section over all angles (or, what
+is the same thing, over 9) gives the total cross-section on for acollisionin which
+the atom is excited to the state in question. The dependence of op on the
+velocity of the incident electron is closely related to the existence or otherwise
+of the matrix element, for the corresponding transition, of the dipole moment
+of the atom. Let us first suppose that this matrix element is not zero. Then,
+for small g, doy is given by formula (148.14), and we see that, as q diminishes,
+the integral over g diverges logarithmically. In ti.e region of large g, on the
+other hand, the cross-section (for a given energy transfer E, — Eo) decreases
+exponentially as g increases, because of the presence (already pointed out) of a
+rapidly oscillating factor in the integrand of the matrix element in (148.9).
+Thus the region of small g plays the principal part in the integral over g, and
+we can restrict ourselves to an integration from the minimum value (148.11)
+to some value of the order of 1/ao.
+As a result we obtain
+on = 8n(e/hv)2|<n|dz|0>|2 log(Buvh/e2), (148.18)
+where B,, is a dimensionless constant, which cannot be calculated in a general
+form.
+If, on the other hand, the matrix element of the dipole moment vanishes for
+the transition in question, the integral over g converges rapidly both for
+small q (as we see from (148.15)) and for large g. The most important range
+in the integral is in this case g ~ 1/a9. No general quantitative formula
++ For a collision of a positron with an atom there is no exchange effect, and Rutherford’s
+formula
+do, = (nZe/E) dee?
+holds for all ¢ > 1/ay.
+t We suppose that En —Ey is of the order of the energy ¢, of the atomic electrons. For larger
+energy transfers (Enx—Ey~ E > «), the formulae (148.14), (148.18) are still inapplicable,
+since the matrix element of the dipole moment becomes very small, and it is not possible to
+take only the first term of the expansion in powers of q.

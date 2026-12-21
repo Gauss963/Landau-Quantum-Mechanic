@@ -1,0 +1,39 @@
+§138 Resonance scattering of charged particles $77
+condition [x'/x]r.0 = constant, which replaces the treatment of the wave
+function in the region where nuclear forces act. Owing to the logarithmic
+divergence of the logarithmic derivative y'/x as r > 0, this condition must
+be applied at some arbitrarily small but finite value r = p, not at r = 0.
+Calculating by means of formulae (138.4) and (138.7) the derivative y‘(p)/x(p)
+and equating it to a constant, we obtain the boundary condition in the form
+kA? cot 89 + 2[log 2p +2C +h(k)] = constant.
+The expression on the left-hand side of the equation contains the constants
+2 log 2p and 4C, which are independent of &; we include these in the constant
+on the right, and then denote it by — «. The final expression for cot 8p is,
+in ordinary units,
+cotSy = — 1 (eantt0.—1){A( hae) +4406]; (138.11)
+™
+in the limit 1/a, +0, i.e. for uncharged particles, formula (138.11) becomes
+the relation cot 59 = —x«/k, i.e. (133.6).
+Figure 49 shows a graph of the function A(x).
+Thus, when there is a Coulomb interaction, the “constant” is
+2m cotdo
+2
+qem—yt + Wha) = -K. (138.12)
+We have put the word ‘“‘constant”’ in quotation marks, since « is actually the
+first term in an expansion in powers of the small quantity ka of some function
+which depends on the properties of the short-range forces. As stated in §133,
+resonance at low energies corresponds to the case where the value of the con-
+stant « is anomalously small. Consequently, in order to improve the accuracy,
+we must take account also of the next term (~ 4?) in the expansion, which
+t To calculate the function A(k), we can use the formula
+°
+ra) => =C+logk,
+X n(nt 8)
+which is easily obtained by means of the formula
+1 1
+Wa) = -C~ I+ 2 nina)"
+see Whittaker and Watson, Course of Modern Analysis, Cambridge, 1944, §12.16. The
+limiting expressions for A(R) are
+h(k) = A212 for Sk <1,
+Mk) = —C+logh+1-2/k* for kd 1;
+the latter formula gives values of h(k) which are correct to within 4% even for k> 2:5.

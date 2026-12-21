@@ -1,0 +1,39 @@
+§23 The linear oscillator 67
+ProsteM 3. Determine the pressure exerted on the walls of a rectangular “‘pétential
+box"’ by a particle inside it.
+Sotution. The force on the the wall perpendicular to the x-axis is the mean value of the
+derivative —0H/éa of the Hamilton’s function of the particle with respect to the length of
+the box in the direction of the x-axis. The pressure is obtained by dividing this force by the
+area bc of the wall. According to the formula (11.16), the required mean value is found by
+differentiating the eigenvalue (22.9) of the energy. The result is
+pls) am w2A%nt/matoe.
+§23. The linear oscillator
+Let us consider a particle executing small oscillations in one dimension
+(what is called a linear oscillator). The potential energy of such a particle
+is }mw?x®, where w is, in classical mechanics, the characteristic (angular)
+frequency of the oscillations. Accordingly, the Hamiltonian of the oscillator
+is
+A =} ptjm4jmots?, (23.1)
+Since the potential energy becomes infinite for x = + oo, the particle can
+have only a finite motion, and the energy eigenvalue spectrum is entirely
+discrete.
+Let us determine the energy levels of the oscillator, using the matrix
+methodt. We shall start from the equations of motion in the form (19.3);
+in this case they give
+S+w%x = 0. (23.2)
+In matrix form, this equation reads
+mnt Onn =
+For the matrix elements of the acceleration we have, according to (11.8),
+(2) mn = 10nn(%)mn = —Ymn*%ma- Hence we obtain
+(Omn?—w*) mn = 0.
+Hence it is evident that all the matrix elements xm vanish except those for
+which wmn = w OF Wmn = —w. We number all the stationary states so that
+the frequencies +w correspond to transitions n >nF 1, i.e. waz = tw.
+Then the only non-zero matrix elements are xn,n.1-
+We shall suppose that the wave functions ¢, are taken real. Since x is a real
+quantity, all the matrix elements xp, are real. The Hermitian condition
+(11.10) now shows that the matrix x,,, is symmetrical:
+Fmn = Xam:
+To calculate the matrix elements of the coordinate which are different
++ This was done by Heisenberg in 1925, before Schrédinger’s discovery of the wave
+equation.

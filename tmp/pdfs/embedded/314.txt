@@ -1,0 +1,68 @@
+§77 
+A hydrogen atom in an electric 
+field 
+297 
+In the rest of this solution the units of mass, length and time will be m, 1/* and m/Λ*1 
+respectively. 
+The function (6) is a product of functions of ξ and η. 
+In the presence of an electric field, 
+the dependence of φ on ξ may be taken to be the same as in (6) (cf. Problem 1). T o determine 
+its dependence on η, we use Schrodinger's equation in parabolic coordinates. 
+Unlike the 
+case of the Coulomb field, the rapid decrease of the field of the well has the result that this 
+field may be neglected at the large distances important in the problem. The separation of 
+variables in Schrodinger's equation then gives again the equations (77.11), in which we must 
+put Ε = 
+— i, m = 0, and the separation parameters now satisfy the condition 
+ft 
++ 
+ft 
+- 
+o . 
+T h e parameter j3x must be taken as J (so that the dependence φ — 
+satisfies the first 
+equation (77.11)—approximately for small £«?); then fit = — 
+and the equation for φ as a 
+function of η is 
+Solving this in the same way as (2), we have in place of (3) 
+| x | 2 . i f ! £ o ! e . i
+e
+x
+p
+(
+. 2 f | p | c / T ; - ^ ) , 
+WP 
+J 
+with 
+*»>->/[-*-1 
+& 
+H-
+PROBLEM 3. Find with exponential accuracy the probability that an electron will be removed 
+from a potential well by a uniform variable electric field δ = <?0 cos ωί; it is assumed that 
+the field frequency and amplitude satisfy the conditions 
+hw 4 
+k | < f 0 4 h£K*!m, 
+where κ = y/(2m\E\)/ti, 
+and\E\ is the binding energy of the electron in the well (L. V. Keldysh 
+1964).f 
+SOLUTION. 
+With the conditions stated, the removal probability w is exponentially small. 
+T o calculate just the exponent (not the coefficient of the exponential), it is sufficient to 
+regard the motion as one-dimensional in the direction of the field (the ar-axis). 
+It will be convenient to describe the electric field by a vector (not scalar) potential, 
+t This may refer, for example, to the ionization of a singly charged negative ion by an 
+intense light-wave; here the potential well is created by the interaction of the electron with 
+the neutral remainder of the atom. The condition Λω <^ \E\ then ensures that the field of 
+the electromagnetic wave may be treated classically. 
+Next, instead of (4) we find 
+and finally, instead of (5), 
+to = nA2(f 
+exp(-2/3<f). 
+or in ordinary units, 
+n\e\6A~ 
+( 
+Wi? 
+\ 
+w « — 
+exp ( - 
+J. 

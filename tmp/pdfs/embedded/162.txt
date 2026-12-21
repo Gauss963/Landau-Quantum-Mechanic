@@ -1,0 +1,80 @@
+§40 
+Perturbations depending on time 
+145 
+spectrum lies above all the levels of the discrete spectrum, then, for instance 
+the condition (40.10) must be supplemented by the condition 
+&*Ρ>-Ε™ 
+> Λω, 
+(40.12) 
+where Emin
+{0) 
+is the energy of the lowest level of the continuous spectrum. 
+P R O B L E M 
+Determine the change in the nth and mth solutions of Schrodinger's equation in the 
+presence of a periodic perturbation (of the form (40.6)), of frequency ω such that Em<0) 
+— 
+En
+{%) 
+« 
+Λ ( ω + 0 , where c is a small quantity. 
+SOLUTION. 
+T h e method developed in the text is here inapplicable, since the coefficient 
+<*«n(l) 
+in (40.9) becomes large. 
+W e start afresh from the exact equations (40.3), with 
+Vmk(t) 
+given by (40.8). 
+It is evident that the most important effect is due to those terms, in the 
+sums on the right-hand side of equations (40.3), in which the time dependence is determined 
+by the small frequency c o m- — ω. 
+Omitting all other terms, we obtain a system of two equa­
+tions : 
+ihuajdt - 
+FmSe-«'am. 
+We make the substitution 
+and obtain the equations 
+iham = FmnbHt 
+ih(bn-i€bn) 
+= 
+Fmn
+9am 
+Eliminating amt 
+we have 
+b n - « b H + \ F m
+n
+\ W 
+= 
+0. 
+We can take as two independent solutions of these equations 
+an 
+- 
+AM, 
+am 
+= 
+- A l i x f W F n S 
+and 
+where A and Β are constants (which have to be determined from the normalization condition), 
+and we have used the notation 
+«i - 
+- J c + Ω, 
+«2 β 
+*« + Ω, 
+Ω - 
+v/(t« 2 + N
+2). 
+η = 
+F m
+n
+l h . 
+Thus, under the action of the perturbation, the functions ΨΛ1*Κ 
+become a„*rV°> + 
++ e J F J e> , with an and am given by (1) and (2). 
+Let the system be in the state YJ°> at the initial instant (t — 0). T h e state of the system 
+at subsequent instants is given by a linear combination of the two functions which we have 
+obtained, which becomes 
+for t — 0: 
+ψ « e*'"*-(cos Ω / - i i s i n Ω ι ^ ν ° > - ( ί τ ^ / Ω ) * - " ^ s
+in Qt. <fyo>. 
+(3) 
+(1) 
+(2) 

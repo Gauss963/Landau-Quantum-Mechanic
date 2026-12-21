@@ -1,0 +1,37 @@
+§151 Scattering of neutrons 641
+if we describe the interaction of the neutron with the nucleus by a “‘point”’
+potential energy
+U(r) = — aI fle), (151.1)
+where M is the reduced mass of the neutron and the nucleus; when this
+expression is substituted in Born’s formula (126.4), the delta function makes
+the integral a constant independent of q. The “field” U(r) thus defined is
+called a pseudo-potential. It should be emphasized that the possibility of
+defining this is due to the fact that f is constant. In the general case of an
+arbitrary neutron energy, the scattering amplitude depends on the initial and
+final momenta pand p’ separately, and not only on their difference q, whereas
+the amplitude given by the Born approximation can depend only on q.t
+If the scattering nucleus executes a given motion (for example, vibrations
+in a molecule), and we average over this motion, then the interaction (151.1)
+is “smeared” over a region of dimensions in general large compared with the
+scattering amplitude f. For such a “smeared” interaction the condition
+(126.1) for the Born approximation to be valid is satisfied.
+Thus we can describe the neutron-molecule interaction by the pseudo-
+potential
+U(r) = = 2nht Ss fable Re) (151.2)
+where the summation is over all the nuclei in the molecule, Rg are their
+radius vectors, and r that of the neutron. Substituting this expression in
+formula (148.3), with .V,,, in place of m, Wm being the reduced mass of the
+molecule and the neutron, we obtain the following formula for the cross-
+section for scattering of a neutron by a molecule, in the centre-of-mass
+system:
+doy = MAE |S pp Pode eBoy Hd: (151.3)
+the matrix elements are taken with respect to the wave functions of the
+stationary states of motion of the nuclei with energies Ey and Ep, and the
+momenta p and p’ are related by the law of conservation of energy:
+(p?=p'2)/2Mm = Ey - Eo.
+Formula (151.3) describes an inelastic collision with a definite change of
++ Although the pseudo-potential gives the correct value of the scattering amplitude when
+perturbation theory is formally applied, this does not mean that perturbation theory is actually
+applicable to this field For a potential well of depth U, which tends to infinity in such a way
+that Ca? = constant (where a is the radius of the well, tending to zero), the conditions
+(126.1), (126.2) are certainly nor satisfied

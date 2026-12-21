@@ -1,0 +1,42 @@
+254 The Atom §67
+of L and S are determined immediately from the rule for the addition of
+angular momenta. Thus, for instance, with the configurations np, n'p (n, n’
+being different) the total angular momentum L can take the values 2, 1, 0,
+and the total spin S = 0,1; combining these, we obtain the terms 13S,
+ap, 13D,
+If we are concerned with equivalent electrons, however, restrictions im-
+posed by Pauli’s principle make their appearance. Let us consider, for
+example, a configuration of three equivalent p electrons. For / = 1 (the p
+state), the projection m of the orbital angular momentum can take the values
+m = 1,0, —1, so that there are six possible states, with the following values
+of mand o:
+(a) 1,4 (0)0,4 (€)-1,4
+(a) 1, —4 (6) 0, -4 (¢’) —1, 4.
+The three electrons can be one in each of any three of these states. As a
+result we obtain states of the atom with the following values of the projections
+M, = Im, Mg = Xo of the total orbital angular momentum and spin:
+(ata'+b) 2,4 (ata’+c) 1,4 (a+b+c) 0, $
+(a+b+b) 1,4 (a+b-+c') 0,4
+(a+b'+c) 0,4
+(a’+b+c) 0, }.
+The states with M, or Mg negative need not be written out, since they give
+nothing different. The presence of a state with M; = 2, Mg = } shows that
+there must be a *D term, and to this term there must correspond one state
+(1, 4) and one (0, 4). Next, there remains one state with (1, }), so that there
+must be a *P term; one of the states (0, }) corresponds to this. Finally, there
+remain the states (0, 3) and (0, }), corresponding to a‘S term. Thus, for a
+configuration of three equivalent p electrons, the only possibilities are one
+term of each of the types *D, *P, 4S.
+Table 1 gives the possible terms for various configurations of equivalent
+pand delectrons. The figures below the letters of the terms show the num-
+ber of terms of the type concerned that exist for the given configuration, if
+this number is more than one. For the configuration with the greatest
+possible number of equivalent electrons (s*, p*, d?°, ...), the term is always 1S.
+Like terms always correspond to configurations which differ in that one of
+them has as many electrons as the other lacks to form a closed shell. This is
+an evident result of the fact that the absence of an electron from the shell can
+be regarded as a “‘hole’”’, whose state is defined by the same quantum numbers
+as the state of the missing electron.
+When Hund’s rule is applied to determine the ground term of an atom
+from a known electron configuration, only the unfilled shell need be con-
+sidered, since the moments of electrons in closed shells cancel out. For

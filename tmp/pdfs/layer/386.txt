@@ -1,0 +1,28 @@
+§93 Point groups 369
+X. The group T,
+This group is obtained from T by adding a centre of symmetry: T,
+= TxC,. As a result, three mutually perpendicular planes of symmetry
+appear, passing through each pair of axes of the second order, and the axes of
+the third order become rotary-reflection axes of the sixth order (Fig. 38
+shows one of each kind of axis and one plane).
+St
+one
+Ke
+>
+Fic. 38
+The group contains 24 elements divided among eight classes, which are
+obtained at once from those of the group T.
+XI. The group O (the octahedron group)
+The system of axes of this group is the system of axes of symmetry of a
+cube: three axes of the fourth order pass through the centres of opposite
+Cy
+Fic. 39
+faces, four axes of the third order through opposite corners, and six axes of the
+second order through the midpoints of opposite edges (Fig. 39).
+It is easy to see that all the axes of a given order are equivalent, and each
+of them is bilateral. Hence the 24 elements are divided among the following
+five classes: E, eight rotations C, and C,?, six rotations C, and C,?, three
+rotations C,? and six rotations C,.
+XII. The group O,
+This is the group of all symmetry transformations of the cube.t It is
++ The groups T, Ty, Tn, O. On are called cubic groups.

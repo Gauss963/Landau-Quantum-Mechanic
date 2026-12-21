@@ -1,0 +1,42 @@
+§128 Analytical properties of the scattering amplitude 531
+U = constant x r"e-r/a (128.14)
+with any n. On the segment 0 < —E < h?/8ma? of the left half of the axis,
+the condition (128.6) holds, and so there need not be a cut; the scattering
+amplitude has only poles corresponding to the bound states. On the remainder
+of the left half of the axis there may be redundant poles and other singu-
+larities (S. T. Ma 1946). The appearance of these is due to the fact that the
+function (128.14) no longer tends to zero when r + oc along a line on which
+Er2 > 0, as soon as E moves below the left half of the axis (i.e. this line falls
+to the left of the imaginary axis in the complex r-plane).
+Next, let us consider the analytical properties of the scattering amplitude
+as |E| + oo. When E + +o along the real axis, the Born approximation is
+valid and the scattering amplitude tends to zero. According to the above
+discussion, this situation also occurs whe E tends to infinity in the complex
+plane along any line arg E = constant, if we consider complex values of r
+for which Er? > 0. If U +0 when r > 0 along a line argr = —} arg E,
+and U(r) has no singular point on this line, then the condition for the Born
+approximation to be valid is satisfied and the scattering amplitude again tends
+to zero. When arg E takes all values from 0 to 7, argr takes values from
+0 to —}.
+We therefore conclude that the scattering amplitude tends to zero at
+infinity in all directions in the E-plane if the function U(r) has no singular
+point in the right half-plane of r and tends to zero at infinity.
+Although we have have spoken throughout of scattering with angular
+momentum / = 0, all the above results are in fact valid for the partial scatter-
+ing amplitudes with any non-zero angular momentum. The only difference
+in the derivations is that, instead of the factors e+! in the asymptotic expres-
+sions for x, we should have to use the exact radial wave functions for free
+motion (33.16).
+Some changes are needed in formulae (128.9) and (128.11) when / ¥ 0.
+Instead of (128.7) we now have
+xn = rRy = constant x {expli(kr — pla +8;)] — exp[—i(kr—pr +8)]}, (128.15)
+and for the partial amplitude f; (defined according to (123.15)) we obtain
+A A
+= ———_((-1)© +1). 128.16)
+f rer "Bt ) : )
+The principal term in the scattering amplitude near the level E = Eo with
+angular momentum / is given by the formula
++ The limiting form (33.17) of these functions can be used only for E> 0; in the rest of the
+E-plane, where the two terms in x are of different orders of magnitude, the use of these
+limiting expressions would involve an error in x which is in general greater than that which
+arises from neglecting U in Schrédinger's equation.

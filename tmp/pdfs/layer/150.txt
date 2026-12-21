@@ -1,0 +1,36 @@
+CHAPTER VI
+PERTURBATION THEORY
+§38. Perturbations independent of time
+Tue exact solution of Schrédinger’s equation can be found only in a com-
+paratively small number of the simplest cases. The majority of problems
+in quantum mechanics lead to equations which are too complex to be solved
+exactly. Often, however, quantities of different orders of magnitude appear
+in the conditions of the problem; among them there may be small quantities
+such that, when they are neglected, the problem is so much simplified that its
+exact solution becomes possible. In such cases, the first step in solving the
+physical problem concerned is to solve exactly the simplified problem, and
+the second step is to calculate approximately the errors due to the small terms
+that have been neglected in the simplified problem. There is a general
+method of calculating these errors; it is called perturbation theory.
+Let us suppose that the Hamiltonian of a given physical system is of the
+form
+A=A+D,
+where P is a small correction (or perturbation) to the unperturbed operator Ay.
+In §§38, 39 we shall consider perturbations V which do not depend explicitly
+on time (the same is assumed regarding A, also). The conditions which are
+necessary for it to be permissible to regard the operator V as “small” com-
+pared with the operator Af will be derived below.
+The problem of perturbation theory for a discrete spectrum can be formu-
+lated as follows. It is assumed that the eigenfunctions y,,,° and eigenvalues
+E, of the discrete spectrum of the unperturbed operator Af, are known, i.e.
+the exact solutions of the equation
+Ay = Boy (38.1)
+are known. It is desired to find approximate solutions of the equation
+Ay = (A+ 0 = Ey, (38.2)
+i.e. approximate expressions for the eigenfunctions y, and eigenvalues E, of
+the perturbed operator A.
+In this section we shall assume that no eigenvalue of the operator A, is
+degenerate. Moreover, to simplify our results, we shall at first suppose that
+there is only a discrete spectrum of energy levels.
+The calculations are conveniently performed in matrix form throughout.
+133

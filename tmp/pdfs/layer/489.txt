@@ -1,0 +1,36 @@
+472 Motion in a Magnetic Field §115
+and from (1) we obtain the equations
+Bi = iwn(y! cos 0+ ye sin 8),
+bt = iwy(yie™ sin 6—¥? cos 8),
+where wy = wH/h. The substitution y! = e“Mutgt, y2 = etuig? converts these equa-
+tions into linear equations with constant coefficients, whose solution gives
+Bh mm er bet 2 ey e612 + get /2),
+a ee
+Pm 2, dest ino out enue),
+Pm Dew 2+ w+ 2uwy cos 6 2=w—2uy cos 6
+where
+D = V[(w+2uy cos 8)? + 4uy? sin®s].
+§115. The current density in a magnetic field
+We shall now derive the quantum-mechanical expression for the current
+density when a charged particle moves in a magnetic field.
+We start from the formulat
+bH = —(1/e) [j.8AdV; (115.1)
+this determines the change in the Hamilton’s function of charges distributed
+in space when the vector potential is varied.[ In quantum mechanics this
+formula must be applied to the mean value of the Hamiltonian of the charged
+particle:
+A= f W*[(p—eA/c)?/2m—(y/s)H . SPY AV. (115.2)
+Effecting the variation and bearing in mind that 5H = curl 8A, we find
+sf= fee [to sata. Sasa }yar—(uio f eurtsa.weevar.
+(115.3)
+The term in f. 8A is transformed by integration by parts:
+fyep.savay =~ ih[ Y°V@A.¥) av
+= ih [ALY UY! dV
++ In this section, j denotes the electric current density, i.e. the particle flux density multi-
+plied by the particle charge e.
+Y Lagrange’s function for a charge in a magnetic field contains a term ev . A/c, or, if the
+charge is distributed in space, (1/c) | j. AV.
+‘The change in the Lagrange’s function when A is varied is therefore
+aL = (je) J j-8Aav.
+An infinitely small change in Hamilton's function is, however, equal to the change in
+Lagrange’s function, taken with the opposite sign (see Mechanics, §40).

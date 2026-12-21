@@ -1,0 +1,52 @@
+16 
+The Basic Concepts of Quantum Mechanics 
+§5 
+(5.4) 
+set of eigenfunctions of a quantity with a continuous spectrum 
+This 
+expansion has the form 
+^ ( ί ) - J" 'Ρ'Μ) d/, 
+(5.1) 
+where the integration is extended over the whole range of values that can be 
+taken by the quantity / . 
+T h e subject of the normalization of the eigenfunctions of a continuous 
+spectrum is more complex than in the case of a discrete spectrum. 
+T h e 
+requirement that the integral of the squared modulus of the function should 
+be equal to unity cannot here be satisfied, as we shall see below. 
+Instead, 
+we try to normalize the functions T/ in such a way that |a/|
+2 df is the prob­
+ability that the physical quantity concerned, in the state described by the 
+wave function Ψ, has a value between / and / + df. Since the sum of the 
+probabilities of all possible values of / must be equal to unity, we have 
+jN»d/-l 
+(5.2) 
+(similarly to the relation (3.3) for a discrete spectrum). 
+Proceeding in exactly the same way as in the derivation of formula (3.5), 
+and using the same arguments, we can write, firstly, 
+j T ^ d g - j K I ' d / 
+and, secondly, 
+j ΨΨ· dq = jj β,·ψ,·Ψ dfdq. 
+By comparing these two expressions we find the formula which determines 
+the expansion coefficients, 
+a, - J Ψ( 3)Ψ/(5) df, 
+(5.3) 
+in exact analogy to (3.5). 
+T o derive the normalization condition, we now substitute (5.1) in (5.3), 
+and obtain 
+β , - J V ( J W 
+d j ) d / \ 
+This relation must hold for arbitrary a/y and therefore must be satisfied 
+identically. For this to be so, it is necessary that, first of all, the coefficient 
+of a/, in the integrand (i.e. the integral j" Ψ/Ψ/* 
+dq) should be zero for 
+all / ' # f. 
+For / ' = / , this coefficient must become infinite (otherwise the 
+integral over / ' would vanish). 
+T h u s the integral J Ψ^Ψ/* df is a function 
+of the difference /'—/, which becomes zero for values of the argument 
+different from zero and is infinite when the argument is zero. 
+We denote 
+this function by 
+/ ) : 

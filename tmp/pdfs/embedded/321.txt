@@ -1,0 +1,44 @@
+304 
+The Diatomic 
+Molecule 
+§79 
+However, we have at our disposal only one arbitrary parameter giving the 
+perturbation P, namely the magnitude 8r of the displacement. 
+Hence the 
+two equations (79.5) cannot in general be simultaneously satisfied (we sup­
+pose that the functions φν 
+ψ2 are chosen to be real, so that Vl2 also is real). 
+It may happen, however, that the matrix element VX2 vanishes identically; 
+there then remains only one equation (79.5), which can be satisfied by a suit­
+able choice of Br. 
+This happens in all cases where the two terms considered 
+are of different symmetry. By symmetry we here understand all possible forms 
+of symmetry: with respect to rotations about an axis, reflections in planes, 
+inversion, and also with respect to interchanges of electrons. 
+In the diatomic 
+molecule this means that we may be dealing with terms of different Λ, differ­
+ent parity or multiplicity, or (for Σ terms) Σ+ and Σ~ terms. 
+T h e validity of this statement depends on the fact that the perturbation 
+operator (like the Hamiltonian itself) commutes with all the symmetry 
+operators for the molecule: the operator of the angular momentum about 
+the axis, the reflection and inversion operators, and the operators of inter­
+changes of electrons. It has been shown in §§29 and 30 that, for a scalar 
+quantity whose operator commutes with the angular momentum and in­
+version operators, only the matrix elements for transitions between states 
+of the same angular momentum and parity are non-zero. This proof remains 
+valid, in essentially the same form, for the general case of an arbitrary 
+symmetry operator. We shall not pause to repeat it here, especially since 
+in §97 we shall give another general proof, based on group theory. 
+Thus we reach the result that, in a diatomic molecule, only terms of differ­
+ent symmetry can intersect, while the intersection of terms of like symmetry is 
+impossible (E. Wigner and J. von Neumann 1929). If, as a result of some 
+approximate calculation, we obtain two intersecting terms of the same 
+symmetry, they are found to move apart on calculating the next approxi­
+mation, as shown by the continuous lines in Fig. 27. 
+We emphasize that this result not only is true for the diatomic molecule, 
+but is a general theorem of quantum mechanics; it holds for any case where 
+the Hamiltonian contains some parameter and its eigenvalues are consequently 
+functions of that parameter. 
+In the terminology of group theory (see §96), the general condition for the 
+U(r) 
+Fic 27 

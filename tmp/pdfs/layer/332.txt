@@ -1,0 +1,48 @@
+§81 Valency 315
+25,+), corresponding to the electron wave functions
+1
+.ul%yt) = —[ols,y,2) + ¥o(—*,y,2)])
+Houl*y,2) va (my, ))
+which are symmetrical and antisymmetrical about the plane x = 0 which bisects the line
+joining the nuclei (which are at (+4R,0,0)). Here Yo(x, y, 2) is the wave function of the
+electron in one of the potential wells. Exactly as in §50, Problem 3, we find
+w(R)—£o = = J [woe ql)
+where the integration is over the plane x = 0.t
+The function vo (corresponding to motion around nucleus 1, say, at x = $R) is sought
+in the form
+F;
+ater, Q)
+vo Ve
+where a is a slowly varying function (for a hydrogen atom, a = 1). The function Yo must
+satisfy Schrédinger's equation
+jate(i- tat aeno, @)
+non
+where ri, 72 are the distances of the electron from nuclei 1 and 2. In this equation the total
+energy of the electron is Eo—1/R, since Eo itself includes the energy 1/R of the Coulomb
+repulsion of the nuclei.
+Since the function ¢o decreases rapidly away from the x-axis, only the region where y
+and z are small compared with R is important in the integral (1). For y, z <R, substitution
+of (2) in (3) gives
+@a a a
++
+az gR+z OR
+here we have neglected the second derivatives of the slowly varying function a and put
+ry % $¢R+x. The solution of this equation which becomes unity as x +}R (i.e. in the
+neighbourhood of nucleus 1) is
+2R
+O Rae 2(
+Formula (1) now gives
+42
+Ey= F— J et nn dry
+ve
+= F2ReAR-.
+The amount of the splitting ist
+U,—-U = —4Re-R-}. (4)
+At sufficiently large distances this expression decreases exponentially and becomes less
+than the effect in the second approximation with respect to the dipole interaction of the H
+atom and the H- ion. Since the polarizability of the hydrogen atom in the normal state is
+9/2 (see (77.9)), and the field of the H? ion is & = 1/R?, the corresponding interaction energy
++ Note that the effect sought is therefore determined by the range of distances at which the
+electron interacts in the same way with both nuclei
+} The corresponding result for the H, molecule, according to the papers quoted above, is
+Uy Uy = —164R2e 28

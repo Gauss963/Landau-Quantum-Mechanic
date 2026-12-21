@@ -1,0 +1,48 @@
+440 Addition of Angular Momenta §106
+ne ;
+J+
+2j+ N+ 2+ 3)
+a
+(2) + 1)(2j-+2)(2) + 3)(2)+ 4)
+a 0
+i+
+(a-
+int —amf_—SotmeNommet)_
+B+ NA+ 2+ +9.
+2 [Saememuemen —m+2\j—m+1) 2
+J (H+ +224 N+ ANY +S)
+1
+Re
+jem IG—m) 72
+j (42m 5
+(B= NIB i+ 2/43).
+: Gi=m+ I)G-m) pe
+1 = 26j+2m+2)[ ——U=™* DU=™) ___
+” Game | rorayerereesrers)
+42 2 enn
+; (2+ 12+ 22+ Q+ ANS)
+j—m— jm my jtm+ Nijtm42p2
+(2j—1)2j(2j + 1)(2j + 2)(2)+ 3)
+Ga m=WG—m\G— m+ 1+ m42)72
+LBB G+ D+ INGA)
+[Yemenecm imme Dom) 1a
+(B+ 12+ 22+ 3/244 N+ 5)
+ohal
+j+2
+PROBLEM
+Determine the angle dependence of the wave functions of a particle with spin ¢ in states
+with given values of the orbital angular momentum [, the total angular momentum j and
+component thereof m.
+Souvtion. The problem is solved by the general formula (106.8), in which 9) must
+be taken as the eigenfunctions of the orbital angular momentum (i.e. the spherical harmonic
+functions Yim), andy") as the spin wave function x(o) (where o = +4):
+Lob
+)Fimeoxe)
+mmo @ =m,
+dm = (=neomrayiayt) 5 (
+Substituting the values of the 3j-symbols, we obtain
+diam = [Fiat Fx Pima
+j-mtl ji+m
+vim -/ Far WMimret |e
++1 y,
+TP ima

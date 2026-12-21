@@ -1,0 +1,58 @@
+§94 
+Representations of groups 
+375 
+and let the numbers a(l\ 
+a<
+2>, ... , a<
+r> indicate how many times the cor­
+responding irreducible representations are contained in it, so that 
+(94.14) 
+where 
+are the dimensions of the irreducible representations. Then the 
+characters \(G) can be written 
+X(G) = L^(G). 
+(94.15) 
+Multiplying this equation by x
+ia)(G)* 
+and summing over all G, we have by 
+(94.10) 
+^-|ξχ(σ)χ«(σ)· 
+(94.16) 
+Let us consider a representation of dimension / = g, 
+given by the g 
+functions Οφ, φ being some general function of the coordinates (so that 
+all the g functions Οφ obtained from it are linearly independent); such a 
+representation is said to be regular. It is clear that none of the matrices of 
+this representation will contain any diagonal elements, with the exception of 
+the matrix corresponding to the unit element; hence x(G) 
+= 0 for G Φ Ε, 
+while χ(Ε) = g. 
+Decomposing this representation into irreducible ones, we 
+have for the numbers a^\ by (94.16), the values α<*> = (llg)gf{x) 
+= 
+i.e. 
+each irreducible representation is contained in the reducible one under 
+consideration as many times as its dimension. Substituting this in (94.14), 
+we find the relation 
+/ι
+%+/%*+...+fr*=g; 
+(94.17) 
+the sum of the squared dimensions of the irreducible representations of a 
+group is equal to its order.f Hence it follows, in particular, that for Abelian 
+groups (where r = g) all the irreducible representations are of dimension one 
+(Λ=Λ= - =/,= !)· 
+We may also remark, without proof, that the dimensions of the irreducible 
+representations of a group divide its order. 
+In practice, the decomposition of a regular representation into irreducible 
+parts is made by means of the formula 
+0,<*> = tl ^ Gi*<
+a>*60. 
+(94.18) 
+8 G 
+It is easy to verify that the functions φ%{Λ)(ι = 1, 2, . . . , / a) represented by 
+this formula with a given value of k are transformed according to 
+Οφ^) 
+= Σ G«<*W>, 
+f It may be mentioned that, for point groups, equation (94.17) for given r and g can in 
+practice be satisfied in only one way by a set of integers / , 
+fr. 

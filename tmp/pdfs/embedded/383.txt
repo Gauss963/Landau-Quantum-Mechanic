@@ -1,0 +1,47 @@
+366 
+The Theory of Symmetry 
+§93 
+F I G . 3 5 
+The reflection σΗ commutes with all the other elements of the group; 
+hence we can write Dnh as the direct product Dnh = DnxCs, where Cs is 
+the group consisting of the two elements Ε and σ Λ. For even η the inversion 
+operation is among the elements of the group, and we can also write 
+&2p 
+h = 
+^ 2 ρ χ € ί · 
+Hence it follows that the number of classes in the group Dnh is twice the 
+number in the group D n. Half of them are the same as those of the group 
+Dn (rotations about axes), while the remainder are obtained by multiplying 
+these by σ Λ. The reflections σν in vertical planes all belong to a single class 
+(if η is odd) or form two classes (if η is even). The rotary-reflection trans­
+formations ohCn
+k 
+and ohCn~k are conjugate in pairs. 
+VII. Dnd groups 
+There is another way of adding planes of symmetry to the system of axes 
+of the group D n. This is to draw vertical planes through the axis of the nth 
+order, midway between each adjacent pair of horizontal axes of the second 
+order. The adding of one such plane again involves the appearance of another 
+(η —1) planes. The system of axes and planes of symmetry thus obtained 
+determines the groupD nd- Figure 35 shows the axes and planes for the groups 
+D 2 da n d D 3 d. 
+The group Dnd 
+contains 4n elements. To the In elements of the group 
+Dn are added η reflections in the vertical planes (denoted by σ d—the "diago­
+nal" planes) and η transformations of the form G = L\o d. In order to 
+ascertain the nature of these latter, we notice that the rotation U2 can, by 
+(91.6), be written in the form U2 = σ Λσ ν, where σν is a reflection in the verti-
+VI· 
+D7h 
+groups 
+If we add to the system of axes of a group Dn a horizontal plane of sym­
+metry passing through the η axes of the second order, η vertical planes 
+automatically appear, each of which passes through the vertical axis and one 
+of the horizontal axes. The group Dnh 
+thus obtained contains 4;z elements; 
+besides the 2n elements of the group Dn, it contains also η reflections σν 
+and η rotary-reflection transformations Cn
+koh> 
+Figure 35 shows the system 
+of axes and planes for the group 
+Dzh. 

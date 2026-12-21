@@ -1,0 +1,80 @@
+§113 
+An atom in a magnetic 
+field 
+469 
+In the absence of a magnetic field, the term is a doublet, the distance between the com­
+ponents being € » A(L + i); see ( 7 2 . 6 ) . 
+W e take the lower of these levels as the origin of 
+energy. Then the final formulae for the levels in the magnetic field are 
+Ε * €±μβΗ(Ι.+ 
+\)(οτ 
+\f 
+= ± ( L + J), 
+E± = \<+μΒΗλί± 
+λ
+/ [ { ( € * + / ϋ , 2 / / * ) + Μ β/ / Λ / € / ( 2 Ι + 1 ) ] ι 
+Μ - L-\ 
+- L + I. 
+For μΒΗΙ*<ζ\ we have 
+E' 
+» < + μΒΗΜ. 
+2(/,+ 1)/(2Ζ,+ 1), /ν - « 
+μΒ
+Ηλί. 
+2L!(2L+\), 
+in accordance with formulae ( 1 1 3 . 6 ) , ( 1 1 3 . 7 ) (in which we must put 5 = 
+i, / 
+= 
+L ± i ) . 
+For μΒΗΙ<>\ 
+we have 
+£± - 
+M B
+/ / ( . W ± I ) + J f ± J ^ , 
+in accordance with ( 1 1 3 . 1 4 ) . 
+PROBLEM 2 . 
+Determine the Zeeman splitting for the terms of a diatomic molecule in 
+case a. 
+SOLUTION. 
+T h e magnetic moment arising from the motion of the nuclei is very small in 
+comparison with the magnetic moment of the electrons. Hence the perturbation due to the 
+magnetic field can be written for the molecule as for a system of electrons, i.e. in the form 
+used previously: Ϋ = μβΆ. 
+(L + 2 S ) , where L, S are the electron orbital and spin angular 
+momenta. 
+Averaging the perturbation with respect to the electron state, we have in case a 
+μβΗηζ(\ 
++ 2 Σ ) = μηΗη^ζΙ 
+- Λ). 
+T h e mean value of nt with respect to the rotation of the molecule is the c1-'agonal matrix 
+element 
+<JM\**\JM> 
+-
+where Μ s M j \ the matrix element is calculated from the reduced matrix element given by 
+( 8 7 . 4 ) with J and Ω in place of Κ and Λ . 
+Thus the required splitting is 
+PROBLEM 3 . 
+T h e same as Problem 2 , but for case b. 
+SOLUTION. 
+The diagonal matrix elements <A/C/| V\AKJ> 
+which determine the required 
+splitting could be calculated from the general rules given in § 8 7 . However, it is simpler and 
+more comprehensible to perform the calculation as follows. 
+Averaging the perturbation 
+operator with respect to the orbital and electron1 states, we obtain 
+μΒΗ(\ηζ 
++ 
+2$ζ) 
+(the spin operator is unaffected by this averaging). Next, we average with respect to rotation 
+of the molecule; the mean value of nt is given by formula ( 8 7 . 4 ) , and so we have 
+μΒΗ[[\νΚ{Κ+\))£ζ 
++ 
+2$:\ 
+Lastly, we average with respect to the spin wave function; after the whole averaging, the mean 
+values of the vectors must be directed parallel to the total angular momentum J , which is the 
+only conserved vector. Hence we have (cf. 
+( 1 1 3 . 5 ) ) 
+μβΗ 
+JU 
+* — \ — — — Κ 
+. J + 2S . j].V/ 

@@ -1,0 +1,31 @@
+§141 Regge poles 591
+by x® and integrating with respect to r (with integration by parts in the first
+term), we obtain
+©
+foe ars Zt {E- Ux? arden [UP =0.
+vo r
+é
+Here we have used the fact that for B = 0) (the condition determining the
+Regge poles) the wave function decreases exponentially as r +20, so that all
+the integrals converge. The first two terms in the above equation are real,
+and so is the integral in the last term. Hence we must have
+im a(a+1) = im (x+})? = 2re(x+})ima = 0.
+But, since we are considering only poles in the half-plane (141.3), we certainly
+have re (a+ 4)>0, and this gives the desired result
+ima(E)=0 for E<0. (141.8)
+Next, we proceed as follows with (141.7), in a similar manner to the
+derivation of equation (128.10): ditferentiate with respect to E, multiply by x,
+and multiply (141.7) by @x/E, and subtract. This gives the identity
+ex 2x) ‘Im, x2dala+l) _ 4
+GE (# mx * 72 dE
+Integration with respect to r from 0 to 20, again using the fact that x +0 as
+r 2, shows that the integral of the first term is zero, and we have
+“ap fae
+Since we know that 2 is real, the wave function is also real, and both integrals
+in (141.9) are therefore positive. Hence
+oh
+= nf x2dr. (141.9)
+ola+1) = Ya+4) S>0,
+and, since x+ }>0,
+da'dE >0 for E<0.
+Thus, for E <0, the functions 2(£) increase monotonically with E.

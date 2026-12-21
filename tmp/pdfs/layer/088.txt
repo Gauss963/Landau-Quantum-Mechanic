@@ -1,0 +1,43 @@
+§23 The linear oscillator 71
+at once by analogy with (23.12). Thus we find the required probability distribution to be
+lea(pyit :
+Teh Sealy wma Hae! vma]) dp.
+Prosiem 2. Determine the lower limit of the possible values of the energy of an orcillator,
+using the uncertainty relation (16.7).
+Sotution. Since x* = #*+(8x)*, p? = 6*+(8p)?, (16.7) gives for the mean value of the
+energy of the oscillator
+Tpe|m > mus Sx)t + 1(8p)2/m
+> muth?/8(5p)? + (6p)?/2m.
+On determining the minimum value of this expression (regarded as a function of 8p), we
+find the lower limit of the mean values of the energy, and therefore that of all possible values :
+E > tho.
+Propem 3. Find the wave functions of the states of a linear oscillator that minimize the
+uncertainty relation, i.e. in which the standard deviations of the coordinate and momentum
+in the wave packet are related by 8p 8x = $h (E. Schrédinger 1926).t
+“Sovution. The required wave functions must have the form
+exp fibt _ (= 8 _ 1
+ares [BF - Saat wo 0
+Their dependence. : ‘on the coordinate at any instant is in accordance with (16.8), ¥ = x(t)
+and p = p(t) = mx(t) being the mean values of the coordinate and the momentum ; according
+to (19.3), we have, for a linear oscillator (U = }mw*x?), p = —mu!x, and therefore for the
+mean values p = —mut¥ or
+¥(,t) =
+x+w%x = 0, (2)
+ie. the function X(t) satisfies the classical equation of motion. The constant factor in (1) is
+determined by the normalization condition
+five dx = 1;
+in addition to this factor, Y may contain a phase factor with a time-dependent phase 9/1).
+The unknown constant &x and the unknown function $(é) are found by substituting (1) in
+the wave equation
+AE mute = int,
+2m ext a
+With (2), the substitution gives
+2 ‘mew’ 1 mie? _ cia 1 - ™y =<
+(Gs 0( SE Te - za) * lair ~ Bap * Tene 50 °
+Hence (5x)* = A/2mw and
+$ = Fatt) + bu,
++ fot.
+‘Thus we have finally
+When ¥ = Oand § = 0, this becomes ¢,(x)e~"!/?, the wave function of the oscillator ground
+state
++ These are called coherent states.

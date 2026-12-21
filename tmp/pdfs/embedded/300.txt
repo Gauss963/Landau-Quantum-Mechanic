@@ -1,0 +1,63 @@
+§75 
+Multipole moments 
+283 
+Hence, if the spin-orbit interaction is negligible, so that L and S are separately 
+conserved, the matrix elements of the multipole moments are subject to 
+selection rules with respect to the quantum number L as well as / . 
+P R O B L E M S 
+PROBLEM 1. 
+Find the relation between the operators of the quadrupole moment of an 
+atom in states corresponding to various components of the fine structure of a level (i.e. states 
+with different values of / but given values of L and S ) . 
+SOLUTION. 
+In states with given values of L and S t the operator of the quadrupole moment, 
+a purely orbital quantity, depends only on the operator L, and so is given by the same 
+formula (75.2) with J replaced by L and with a different constant Q . T h e operator (75.2) 
+it obtained by a further averaging over the state with a given value of J: 
+6» - 
+2 / (^ 1 )ί Λ Λ + Λ Λ - * 7 ( 7 + \)M 
+IL\L— \) 
+It is required to find the relation between the coefficients Q j and QL. T O do so, we multiply 
+equation (1) on the left by J\ and on the right by J k , sum over i and ht and take the eigen­
+values of the diagonal operators. W e have 
+JtLtLtJk-dL)*, 
+where, by (31.4), 
+2 J . L « / ( / + l ) + I ( L + l ) - S ( . S + l ) . 
+T h e product J\ L* £< J k can be transformed by means of the formulae 
+{LiLk} - ieiktLi, {JXi) - ieumLm, 
+as in §29, Problem; the result is 
+7 t I * ^ A - ( J L ) 2- J L . 
+Similarly 
+JtJtJJk 
+« (J2)2, 
+;<Λ;<Λ«Ρ(Ρ-Ι). 
+Thus we obtain from (1) the relation 
+3J.L(2J.L-l)-2/(7+ \)L(L + 1) 
+0/+1XV+3W2I-1) 
+In particular, for S = J this formula gives 
+QJ-QL 
+for / » L + i , 
+χ 
+(L-l)(2L+3) 
+( ( ? ) 
+Qj-QL± 
+for J - 1 - 1 . 
+J 
+* 
+^ 
+1(21+1) 
+J
+ 
+1 
+PROBLEM 2. 
+Express the quadrupole moment of an electron (charge — |e|) with orbital 
+angular momentum / in terms of the mean square of its distance from the centre. 
+SOLUTION. 
+W e have to average the expression 
+Q t z = - M r » ( 3 c o s « 0 - l ) = 
+- | e | r « ( 3 n , * - l ) 
+over a state with given angular momentum / and component m » /. T h e mean value of the 
+angle factor is found immediately from the formula derived in §29, Problem (where /« must be 
+replaced by /); the result is 
+* " 2ΓΓΪ 
+W 

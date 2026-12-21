@@ -1,0 +1,46 @@
+90 Angular Momentum §28
+We shall see that the problem of determining the cornmon eigenfunctions
+of the operators i? and /, admits of separation of the variables 6 and ¢, and
+these functions can be sought in the form
+Yim = On($)Orm(9), (28.1)
+where ®,,() are the eigenfunctions of the operator /,, which are given by
+formula (27.3). Since the functions ®m are already normalized by the condi-
+tion (27.4), the Oim must be normalized by the condition
+.
+J l@rnl? sind 46 = 1. (28.2)
+°
+The functions Y,,, with different / or m are automatically orthogonal:
+ane
+[J Yew Yim sin 8 d63$ = By Bum’ (283)
+oo
+as being the eigenfunctions of angular momentum operators corresponding
+to different eigenvalues. The functions ©,,($) separately are themselves
+orthogonal (see (27.4)), as being the eigenfunctions of the operator /, cor-
+responding to different eigenvalues m of this operator. The functions ©,,,(8)
+are not themselves eigenfunctions of any of the angular momentum operators;
+they are mutually orthogonal for different /, but not for different m.
+The most direct method of calculating the required functions is by directly
+solving the problem of finding the eigenfunctions of the operator 1? written
+in spherical polar coordinates (formula (26.16). The equation I2y = 12y is
+1 8 ay 1 oy
+— —( sind — )+—— —+l(!4+1)y = 0.
+i (+ ) Fanaa ape T+
+Substituting in this equation the form (28.1) for y, we obtain for the function
+1. the equation
+1d dOin
+=| sine
+sin® dé de
+Fein 418m = 0. (28.4)
+sin’?
+This equation is well known’in the theory of spherical harmonics. It has
+solutions satisfying the conditions of finiteness and single-valuedness for
+positive integral values of / > |m|, in agreement with the eigenvalues of the
+angular momentum obtained above by the matrix method. The correspond-
+ing solutions are what are called associated Legendre polynomials P7(cos 6)
+(see §c of the Mathematical Appendices). Using the normalization condition
+(28.2), we findt
+Qrm(8) = (— 1)? [421+ 1)(1—m)!/(1-+-m)!]Pi™(cos 8). (28.5)
++ The choice of the phase factor is not, of course, determined by the normalization condi-
+tion. The definition (28.5) used in this book is the most natural from the viewpoint of the
+theory of addition of angular momenta. It differs by a factor i! from the one usually adopted.
+‘The advantages of this choice will be clear from the footnotes in §§60, 106 and 107

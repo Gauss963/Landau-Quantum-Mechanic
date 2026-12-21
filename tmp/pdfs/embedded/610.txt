@@ -1,0 +1,64 @@
+§141 
+Regge poles 
+593 
+an outgoing wave, and this occurs on the upper edge of the cut', cf. the 
+derivation of (128.3) from (128.1). 
+Since, for E>0> the functions x(E) are complex, they cannot here take 
+their "physical" values / = 0, 1, 2, .... They may, however, be close to these 
+values in the complex /-plane. We shall show that there is then a resonance in 
+the partial scattering amplitude (corresponding to the integral value of / in 
+question). 
+Let /o be the integral value close to the function a(£), and let Eo be the (real 
+and positive) value of the energy for which re a(£o) = /o. Then, near this 
+value, we have 
+*(E) 
+* / 0 + i7? + j S ( £ - £ o ) , 
+(141.12) 
+where η = im a(£o) is a real constant. We shall consider values <x(E) on the 
+upper edge of the cut; according to the preceding discussion, η > 0 in that 
+case (and η <ξ 1, from the assumption that α is close to /n). It is easy to see that 
+the constant β (i.e. the derivative da/dE for Ε = Eo) may be regarded as real 
+and positive: since OL(E) is almost real, so is the wave function χ{τ\ α, Ε). 
+Neglecting quantities of a higher order of smallness with respect to n, we can 
+neglect the imaginary part of χ, and then it follows that β is positive, since 
+the integrals in (141.9) are positive.! 
+Since / = <x(E) is a zero of S(/, £), the latter is proportional to a — I near the 
+point a, EQ. Using (141.12), we therefore have 
+S(/o, E) % constant x [a{E - E0) + ιη]. 
+(141.13) 
+T h e form of this expression is the same as that of (134.6), with Eo the energy 
+and Γ = 2η/α > 0 the width of the quasi-discrete level. T h u s the closeness of 
+the Regge trajectory (for E>0) 
+to integral values of / corresponds to quasi-
+stationary states of the system. For these states, therefore, there exists the 
+same principle of classification as for strictly stationary states: each Regge 
+trajectory can correspond to a family of discrete and quasi-discrete levels. 
+The treatment of / as a complex variable enables us to derive a useful 
+integral form of the total scattering amplitude (for Ε > 0), given by the series 
+(123.11): 
+f T o elucidate the structure of these integrals, we note that the asymptotic region r > a 
+(where a is the range of action of the field), in which the expression (141.1) for the wave 
+function is valid, makes only a small contribution to the integrals if η is small. For, if / = 
+ct{E) 
+is a zero of B(l,E), 
+then by (141.5) / = a* is a zero of A(l,E)- 
+Hence A(cc,E) and therefore 
+x(r\z,E) 
+in the region r > a, are small quantities ^ η ι
+,
+ζ
+\ see (134.11). 
+In estimating the 
+integrals, it is also important thut, on the upper edge of the cut (in relation to E), the wave 
+function contains a factor eikr: 
+x(r;a,£) = A{z,E)eikr. 
+On this edge, we can regard Ε as 
+/Γ+ιδ (δ 
++ 0 ) ; then k also has a small positive imaginary part, which ensures the con­
+vergence of the integrals in (141.9). 
+Physically, the smallness of the contribution to the 
+integrals from the region r t> a is due to the fact that the energy E0 corresponds to a quasi-
+stationary state (see below); the particle therefore reaches this region only as a result of an 
+improbable decay Of the state. 
+T h e principal contribution to the integrals comes from the 
+region r ^ a , in which the wave function is almost real. 

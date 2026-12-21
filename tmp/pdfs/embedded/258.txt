@@ -1,0 +1,55 @@
+§64 
+Second quantization. The case of Bose statistics 
+values 1 and 3 that are left after (b) has been labelled in the first equation: 
+<°>l 
+1 1 I 
+S ζ ι or 3 
+( b ) 
+(c ) 
+S=\ or 2 
+241 
+(2) 
+S=0 
+T h e Y j u n g diagrams for a system of four particles are obtained by adding one cell to the 
+diagram* (2), with the condition that no column should contain more than three cells: 
+(a ) 
+( b ) 
+Z E D 
+* 
+• 
+-
+I, 3 
+I 
+0 , 1 , 2 , 2 , 3 , 4 
+B 3 
+' , 2 
+(b ) 
+I 
+( c ) 
+( d ) 
+0 , 1 , 1 , 2 , 2 , 3 
+• = 
+( d ) 
+Diagram (c) can be added to (a) in (1) to form a rectangle with three-cell columns, and there­
+fore corresponds to the same values 5 = 0, 2. The values of 5 for diagram (b) are found 
+from the remainder of the second equation, and then those for (a) from the remainder of the 
+first equation: 
+α , Π Γ Π 
+( b) 
+S=0,2 or 4 
+1 
+(c ) 
+( d ) 
+S= 1,2 or3 
+S = 0 or 2 
+S =1 
+§64. Second quantization. T h e case of Bose statistics 
+In the theory of systems consisting of a large number of identical particles, 
+there is a widely used method of considering the problem, known as second 
+quantization. 
+This method is especially necessary in relativistic 
+theory, 
+where we have to deal with systems in which the number of particles is itself 
+variable.f 
+f T h e method of second quantization was developed by P. A. M . Dirac (1927) for photons 
+in radiation theory, and later extended to fermions by E. Wigner and P. Jordan (1928). 

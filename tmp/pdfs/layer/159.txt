@@ -1,0 +1,37 @@
+142 Perturbation Theory §40
+(at time ¢ = 0, ¥; = 4). Finally, again expressing y, ¥’ in terms of y4, vs, we obtain ¥,
+as a linear combination of 4, and ys, with coefficients depending on time. The squared modu-
+lus of the coefficient of yy determines the required transition probability twy,. Calculation
+with (1) and (2) from Problem 1 gives
+= 2a?
+= Trane (1-608 0!)
+We see that the probability varies periodically with time, with frequency w,
+For times t which are small compared with the period in question, the expression in the
+braces, and therefore ws1, is proportional to f?: ws, = |Vi,l"t*/A*. This formula can be very
+simply obtained by the method given in the next section (using equation (40.4)).
+§40. Perturbations depending on time
+Let us now go on to study perturbations depending explicitly on time. We
+cannot speak in this case of corrections to the eigenvalues, since, when the
+Hamiltonian is time-dependent (as will be the perturbed operator 4 = Ay+
++0(t)), the energy is not conserved, so that there are no stationary states.
+The problem here consists in approximately calculating the wave functions
+from those of the stationary states of the unperturbed system.
+To do this, we shall apply a method analogous to the well-known method
+of varying the constants to solve linear differential equations (P. A. M. Dirac
+1926). Let ‘¥; be the wave functions (including the time factor) of the
+stationary states of the unperturbed system. Then an arbitrary solution of the
+unperturbed wave equation can be written in the form of asum'¥ = La;,'¥;.
+We shall now seek the solution of the perturbed equation
+th OV /at = (A,+D)¥ (40.1)
+in the form of a sum
+¥ = Bah. (40.2)
+where the expansion coefficients are functions of time. Substituting (40.2)
+in (40.1), and recalling that the functions ‘¥',°) satisfy the equation
+th OY /t = ALY,
+da,
+ti oi” = (0),
+ih 2 7 > aPY,.
+Multiplying both sides of this equation on the left by ¥,,(°* and integrating,
+we have
+we obtain
+ine > Valen (40.3)

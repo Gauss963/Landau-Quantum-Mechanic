@@ -1,0 +1,55 @@
+§57 
+The wave functions of particles with arbitrary spin 
+213 
+In establishing this relation we must, however, make a clear distinction 
+between two aspects of the dependence of the wave functions on the component 
+m (for a given value of;). T h e wave function may be regarded as the probability 
+amplitude for various values of m, or may be considered for a given value of m. 
+These two aspects have already been discussed at the beginning of §55, 
+where we dealt with the eigenfunction δσ«,Λ of the operator sz which corres­
+ponds to st = σο. T h e mathematical difference between them is especially 
+clear for a particle of spin s = \. In this case the spin function is, with respect 
+to the variable σ, a contravariant spinor of rank 1, i.e. must be written in spinor 
+notation as 8% . With respect to σο it is therefore a covariant spinor. 
+This is evidently a general result: the eigenfunctions fom can be put in 
+correspondence with the components of a covariant symmetrical spinor of 
+rank 2j by means of formulae analogous to (57.2) :f 
+Φίτη 
+= 
+/ 
+Φϊΐ. 
+22...· 
+(57.6) 
+T h e eigenfunctions of integral angular momentum j are spherical har­
+monics Yjm- T h e case; = 1 is of particular importance. T h e three spherical 
+harmonics Y\m are 
+Yio 
+= iJl™e 
+= 
+iJ±n,, 
+where η is a unit vector along the radius vector. It is seen that these three 
+functions are equivalent, as regards their transformation properties, to the 
+components of a vector a, with the relations 
+ι 
+i 
+Φιο = iat% 
+φη = - -7^**+*'«*). 
+Φι -ι = -ζζ(
+αζ-*
+αν)- 
+(57.7) 
+V 2 
+V
+2 
+Comparing with (57.6), we see that the components of a symmetrical spinor 
+of rank two can be brought into correspondence with the components of the 
+t This result can also be regarded somewhat differently. If the wave function φ of a particle 
+in a state with angular momentum 
+is expanded in terms of the eignfunctions Φίη%: 
+φ = Σ am φίτη, 
+m 
+then the coefficients am are the probability amplitudes for various values of w. In this sense 
+they correspond to the "components" φ(τη) of a spin wave function, and this gives their law 
+of transformation. On the other hand, the value of φ at a given point in space cannot depend 
+on the choice of the coordinate system, i.e. the sum Σαηφ{τη must be a scalar. Comparing 
+with the scalar (57.3), we see that am must transform as ( —l),"m0y._m 

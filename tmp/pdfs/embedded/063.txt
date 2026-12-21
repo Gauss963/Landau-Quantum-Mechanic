@@ -1,0 +1,65 @@
+46 
+Energy and Momentum 
+§16 
+T o derive the commutation rule for px and *, we write 
+(PtX-xpM 
+= -ίΛ Β{χφ)βχ+ιΙϊχ Βφ',Βχ 
+We see that the result of the action of the operator ΡχΧ—χρχ reduces to 
+multiplication by — ih\ the same is true, of course, of the commutation of py 
+with y and pz with z. 
+Thus we havef 
+ρ,χ-χρ* 
+= -;7z, pvy-ypv 
+= 
+faz-zpt 
+= -ih. 
+(16.2) 
+All the relations (16.1) and (16.2) can be written jointly in the form 
+piXk-Xkpi 
+= -Μ* 
+(*'. * =
+ x>y> *)· 
+(16.3) 
+Before going on to examine the physical significance of these relations and 
+their consequences, we shall set down two formulae which will be useful 
+later. Let /(r) be some function of the coordinates. 
+Then 
+P/(r)-/(r)p = -,-Av/. 
+(16.4) 
+For 
+(Pf-fPW 
+- - i * [ V ( / 0 ) - / V W - 
+- i t y V / . 
+A similar relation holds for the commutator of r with a function of the 
+momentum operator: 
+/ ( P > - r / ( p ) = -ihdflop. 
+(16.5) 
+It can be derived in the same way as (16.4) if we calculate in the momentum 
+representation, using the expression (15.12) for the coordinate operators. 
+T h e relations (16.1) and (16.2) show that the coordinate of a particle along 
+one of the axes can have a definite value at the same time as the components 
+of the momentum along the other two axes; the coordinate and momentum 
+component along the same axis, however, cannot exist simultaneously. 
+In 
+particular, the particle cannot be at a definite point in space and at the same 
+time have a definite momentum p. 
+Let us suppose that the particle is in some finite region of space, whose 
+dimensions along the three axes are (of the order of magnitude of) Δ*, Ay, Δζ. 
+Also, let the mean value of the momentum of the particle be p 0. 
+Mathe­
+matically, this means that the wave function has the form φ = u(r)e^ /λ > ρ » · γ, 
+where u(r) is a function which differs considerably from zero only in the 
+region of space concerned. 
+We expand the function φ in terms of the eigen­
+functions of the momentum operator (i.e. as a Fourier integral). 
+T h e co­
+efficients fl(p) in this expansion are determined by the integrals (15.10) of 
+functions of the form η(γ)£< , / λ>< ρ·~ ρ )· γ. 
+If this integral is to differ consider­
+ably from zero, the periods of the oscillatory factor 
+(p.-p)j- must not be 
+small in comparison with the dimensions Δ*, Ay, Δζ of the region in which 
+the function u(t) is different from zero. 
+This means that a(p) will be con-
+t These relations, discovered in matrix form by Heisenberg in 1925, formed the genesis of 
+quantum mechanics. 

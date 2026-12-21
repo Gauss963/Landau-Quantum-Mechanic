@@ -1,0 +1,34 @@
+64 Schrédinger’s Equation §22
+Ue)
+ry x
+Fic. 1
+In the region 0 < x < awe have Schrédinger’s equation
+gi +(2m/h2)Ey = 0 (22.1)
+(the prime denotes differentiation with respect to x), while in the region
+outside the well
+"+ (2m/h?)(E—U,)p = 0. (22.2)
+For x = 0 and x = a the solutions of these equations must be continuous
+together with their derivatives, while for x = 4.00 the solution of equation
+(22.2) must remain finite (for the discrete spectrum when E < Ug, it must
+vanish).
+For E < Ug, the solution of equation (22.2) which vanishes at infinity is
+J = constant xeF*#, where « = /[(2m/h*\(Us—E)]; (22.3)
+the signs — and + in the exponent refer to the regions x > a and x <0
+respectively. The probability |p|? of finding the particle decreases exponen-
+tially in the region where E < U(x). Instead of the continuity of ¥ and ¢’
+at the edge of the potential well, it is convenient to require the continuity of
+and of its logarithmic derivative y’/. Taking account of (22.3), we obtain
+the boundary condition in the form
+Vib = Fe. (22.4)
+We shall not pause here to determine the energy levels in a well of arbitrary
+depth Ug (see Problem 2), and shall analyse fully only the limiting case of
+infinitely high walls (Uy + 00).
+For Uy = ©, the motion takes place only between the points x = 0 and
+x = aand, as was pointed out in §18, the boundary condition at these points
+is
+¥=0. (22.5)
+(It is easy to see that this condition is also obtained from the general condition
+(22.4). For, when U, + 00, we have also x > 00 and hence ¢’/) > 00;
+since y’ cannot become infinite, it follows that y = 0.) We seek a solution
+of equation (22.1) inside the well in the form
+y =csin(ke-+8), where k = \/(2mE/ht). (22.6)

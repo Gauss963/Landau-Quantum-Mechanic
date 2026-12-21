@@ -1,0 +1,45 @@
+877 A hydrogen atom in an electric field 295
+vanishingly small. It increases exponentially with the field, however, and
+becomes considerable in fairly strong fields.t
+PROBLEMS
+ProsteM 1. Determine the probability (per unit time) of the ionization of a hydrogen atom
+(in the ground state) in an electric field such that & < 1 (in ordinary units, & < m'[e|$/A‘).
+SoLvTiN.t In parabolic coordinates there is a potential barrier “along the 7 coordinate”
+(Fig. 26); the “extraction” of the electron from the atom in the direction z+ —c
+corresponds to its passage into the region of large 7. To determine the ionization probability,
+it is necessary to investigate the form of the wave function for large 7 (and small ¢; we shal
+see below that small values of £ are the important ones in the integral which determines the
+total probability current for the emerging electron). The wave function of the electron in the
+normal state (in the absence of the field) is
+pm eb] yn, )
+When the field is present, the dependence of ¥ on ¢ in the region in which we are interested
+can be regarded as being the same as in (1), while to determine its dependence on 7 we have
+the equation
+MT ott tate,
+ne [ t hh att ae - (2)
+where x = Vn (the second equation (77.11) with E = —}, m = 0, By = 4). Let 1 be
+some value of (within the barrier) such that 1 < 7 < 1/8. For 7 2 1, the wave function
+is quasi-classical. Since, on the other hand, equation (2) has the form of the one-dimensional
+Schrédinger’s equation, we can use formulae (50.2). Using as the boundary condition that
+¥ must become the wave function (1) at 7 = 7, we obtain in the region outside the barrier
+the expression
+»
+xe (ae)"* exp (2 + if eanetn),
+where
+xn -,/ [-tp+ tier]:
+We shall be interested only in the square |x|*. Hence the imaginary part of the exponent is
+unimportant. Denoting by m the root of the equation p(7) = 0, we have
+bat = Elec oxp(—2] Il dna @
++ This phenomenon may serve to illustrate how a small perturbation may alter the nature
+of the energy spectrum. Even a weak field & is sufficient to create a potential barrier and
+produce a region, far from the nucleus, which is in principle accessible to the electron. As a
+result, the motion of the electron becomes, strictly speaking, infinite, and hence the energy
+spectrum becomes continuous instead of discrete. Nevertheless, the formal solution obtained
+by the methods of perturbation theory has a physical significance: it gives the energy levels
+of states which are not quite but ‘‘almost” stationary. An atom that is in such a state at some
+initial instant remains in it for a long period of time.
+However, the series given by perturbation theory for the Stark splitting of the levels
+cannot be convergent in the strict sense, but is merely an asymptotic series: after a certain
+point in the series (which becomes later as the perturbation is reduced in magnitude) the
+terms increase, not decrease
+t In this problem we use atomic units.

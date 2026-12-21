@@ -1,0 +1,45 @@
+346 The Diatomic Molecule §90
+nentially small.t Transitions occur with an appreciable probability only if
+the potential energy curves intersect in the classically accessible region
+(as shown in Fig. 30). Then the exponent in formula (52.1) is zero (and this
+formula is therefore, of course, invalid); accordingly, the transition probability
+is determined by a non-exponential expression which will be derived below.
+The condition (90.1) can then be interpreted as follows. If the potential (and
+total) energies are the same, so are the linear momenta. Hence the condition
+(90.1) may also be written in the form
+"=Tn Pi = Po (90.2)
+where p is the momentum of the relative radial motion of the nuclei, and the
+suffixes 1 and 2 refer to the two electron states. Thus we can say that the
+distance between the nuclei and their relative momentum remain unchanged
+at the instant when the transition occurs (this is called Franck and Condon'’s
+principle). Physically, this is due to the fact that the electron velocities are
+large compared with those of the nuclei, and “during an electron transition”
+the nuclei cannot noticeably change their position or velocity.
+It is not difficult to establish the selection rules for the transitions in ques-
+tion. First of all, there are two obvious exact rules. The total angular
+momentum J and the sign of the term (positive or negative; see §86) cannot
+change in a transition. This follows at once from the fact that the conserva-
+tion of the total angular momentum and of the behaviour of the wave function
+under inversion of the coordinate system are exact laws for any (closed)
+system of particles.
+Next, the rule which forbids (for molecules composed of similar atoms)
+transitions between states of unlike parity is very nearly accurate. For the
+parity of the state is uniquely determined by the nuclear spin and the sign of
+the term. The conservation of the sign of the term is an exact law, however,
+while the nuclear spin is very nearly conserved by virtue of the weakness of
+its interaction with the electrons.
+The requirement that there should be a point of intersection of the potential
+energy curves means that the terms must be of different symmetry (see §79).
+Let us consider transitions occurring in the first approximation of perturba-
+tion theory; the probability of transitions which occur only in higher approxi-
+mations is relatively small. First of all, we notice that the terms in the
+Hamiltonian which lead to the transitions in question are just those which
+cause the A-doubling of the levels. Among these terms are, firstly, terms
+representing the spin-orbit interaction. They are the product of two axial
+vectors, of which one is of spin character (i.e. is composed of the operators
+of the electron spins), and the other is of coordinate character; we emphasize,
++A peculiar situation must occur in the case of a transition involving a molecular term
+which can arise from two different pairs of atomic states (see the end of §85), i.e. when the
+potential energy curve is, as it were, split into two branches with increasing distance. In this
+case the transition probability is considerably greater; an example is given by A. I. Voronin
+and E. E. Nikitin, Optics and Spectroscopy 25, 450, 1969.

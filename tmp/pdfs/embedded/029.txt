@@ -1,0 +1,40 @@
+12 
+The Banc Concepts of Quantum Mechanics 
+§3 
+in general, will be different .from the definition of the operator / * : the mean 
+value of the quantity / * in a state Ψ is 
+p = f ψ*/ +ψ dq. 
+We also have 
+(IT* = [ p - V ^ d d * 
+= 
+\ψ/·Ψ·άς 
+= f 4**/*4* d^. 
+Equating these two expressions gives 
+/ - = / * > 
+(3-16) 
+from which it is clear t h a t / ^ is in general not the same a s / * . 
+The condition (3.15) can now be written 
+/ = / - , 
+(3.17) 
+i.e. the operator of a real physical quantity is the same as its Hermitian 
+conjugate (Hermitian operators are also called self-conjugate). 
+We shall show how the orthogonality of the eigenfunctions of an Hermitian 
+operator corresponding to different eigenvalues can be directly proved. Let 
+fn and fw be two different eigenvalues of the real quantity/, and Ψη, H*m the 
+corresponding eigenfunctions: 
+η ~ fn^ni f^m
+ 
+= fm^m-
+Multiplying both sides of the first of these equations by * F m
+#, and both 
+sides of the complex conjugate of the second by Ψ Λ, and subtracting corre­
+sponding terms, we find 
+We integrate both sides of this equation over q. Since / * = / , by (3.14) the 
+integral on the left-hand side of the equation is zero, so that we have 
+whence, since fn 
+Φ / m, we obtain the required orthogonality property of the 
+functions Ψ Λ and T m. 
+We have spoken here of only one physical quantity / , whereas, as we said 
+at the beginning of this section, we should have spoken of a complete set 
+of simultaneously measurable physical quantities. We should then have 
+found that to each of these quantities/, gy ... there corresponds its operator 

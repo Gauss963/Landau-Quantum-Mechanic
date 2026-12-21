@@ -1,0 +1,98 @@
+382 
+The Theory of Symmetry 
+§96 
+= C , x C , 
+*>» = D 2x C , 
+D
+M 
+= Z>sxC, 
+= C 4x C , 
+= 
+D t X C f 
+- D.XC, 
+= C.xC, 
+s . 
+= C,xC, 
+= 
+T x C < 
+o > 
+= 
+O
+x
+C
+i 
+Each of these direct products has twice as many irreducible representations 
+as the original group, half of them being symmetric (denoted by the suffix g) 
+and the other half antisymmetric (suffix u) with respect to inversion. 
+T h e 
+characters of these representations are obtained from those of the representa­
+tions of the original group by multiplying by ± 1 (in accordance with the 
+rule (94.24)). Thus, for instance, we have for the group D^a the repre­
+sentations: 
+D M 
+Ε 
+2C S 
+3Ut 
+J 
+2 5 , 
+2at 
+A. 
+1 
+1 
+1 
+1 
+1 
+1 
+A%a 
+1 
+1 
+- 1 
+1 
+1 
+- 1 
+E. 
+2 
+- 1 
+0 
+2 
+- 1 
+0 
+A\u 
+1 
+1 
+1 
+- 1 
+- 1 
+- 1 
+A2u 
+1 
+1 
+- 1 
+- 1 
+- 1 
+1 
+Eu 
+2 
+-1 
+0 
+- 2 
+1 
+0 
+§96. Irreducible representations and the classification of terms 
+T h e quantum-mechanical applications of group theory are based on the 
+fact that the Schrodinger's equation for a physical system (an atom or 
+molecule) is invariant with respect to symmetry transformations of the 
+t Irreducible representations of higher dimension (4 and 5) occur in the icosahedron 
+groups. 
+basis of the complex conjugate representations Ε of the group Γ) change into 
+each other on reflection in a plane passing through this axis, so that one 
+two-dimensional representation is obtained. Finally, of three base functions 
+of the representation F of the group Γ, one is transformed into itself on 
+reflection (and can either remain unaltered or change sign), while the other 
+two change into each other. Thus we have altogether two one-dimensional 
+representations, one two-dimensional and two three-dimensional.f 
+The representations of the remaining point groups in which we are inter­
+ested can be obtained immediately from those already given, if we notice 
+that the remaining groups are direct products of those already considered 
+with the group C
+i (or C,): 

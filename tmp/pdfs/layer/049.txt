@@ -1,0 +1,40 @@
+32 Energy and Momentum gil
+we consequently have
+fam =Smn® (11.10)
+(fmn® stands for (fmn)*). Such matrices, like the corresponding operators,
+are said to be Hermitian.
+Matrix elements with n = m are called diagonal elements. These are
+independent of time, and (11.10) shows that they are real. The element fnn
+is the mean value of the quantity f in the state Yn.
+It is not difficult to obtain the ‘multiplication rule” for matrices. To do
+so, we first observe that the formula
+fn = E foam (11.11)
+holds. This is simply the expansion of the function fy, in terms of the func-
+tions y,,, the coefficients being determined in accordance with the general
+formula (3.5). Remembering this formule, let us write down the result of
+the product of two operators acting on the function y,:
+Sbbn =H Edn) =F E bande = E bane = Z Ben fmm
+Since, on the other hand, we must have
+Sob = E (Se) mnthms
+we arrive at the result that the matrix elements of the product fg are deter-
+mined by the formula
+(f8) mn = ESmeBen- (11.12)
+This rule is the same as that used in mathematics for the multiplication of
+matrices: the rows of the first matrix in the product are multiplied by the
+columns of the second matrix.
+If the matrix is given, then so is the operator itself. In particular, if the
+matrix is given, it is in principle possible to determine the eigenvalues of the
+physical quantity concerned and the corresponding eigenfunctions.
+We shall now consider the values of all quantities at some definite instant,
+and expand an arbitrary wave function ‘Y (at that instant) in terms of the
+eigenfunctions of the Hamiltonian, i.e. of the wave functions ym of the
+stationary states (these wave functions are independent of time).
+= Lew (11,13)
+where the expansion coefficients are denoted by ¢,,. We substitute this expan-
+sion in the equation f'¥ = f'¥ which determines the eigenvalues and eigen-
+functions of the quantity f. We have
+Een Mm) = E eat
+We multiply both sides of this equation by ¥,,* and integrate over g. Each
+of the integrals { y,"/, dg on the left-hand side of the equation is the cor-
+responding matrix element fam. On the right-hand side, all the integrals
+S¥n%m dg with m ¥ n vanish by virtue of the orthogonality of the functions

@@ -1,0 +1,51 @@
+206 
+Spin 
+§56 
+§56. 
+S p i n o r s 
+When the spin is zero, the wave function has only one component, ^(0). 
+T h e effect of the spin operator is to reduce it to zero: &φ = 0. T h e relation 
+between S and the operator of an infinitesimal rotation implies that the wave 
+function of a particle with zero spin is invariant under rotation of the co­
+ordinate system, i.e. it is a scalar. 
+T h e wave function of a particle with spin £ has two components, φ(\) and 
+φ( — £). For convenience in later generalizations, we shall distinguish these 
+components by the superscripts 1 and 2 respectively. T h e two-component 
+quantity 
+*-©-Gn>) 
+is called a spinor. 
+In any rotation of the coordinate system, the components of the spinor 
+undergo a linear transformation: 
+φΐ' - αφί + Βφ*, 
+φ* « €φ
+ι + άφ*. 
+(56.2) 
+This may be written 
+φ' = {ϋφ)\ 
+0 - ( * 
+(56.3) 
+where Ό is the transformation matrix.f Its elements are in general complex 
+functions of the angles of rotation of the coordinate axes. They are con­
+nected by relations which follow directly from the physical conditions 
+imposed on the spinor as the wave function of a particle. 
+Let us consider the bilinear form 
+φΐφ*-φ*φ\ 
+(56.4) 
+t T h e notation Ό φ implies that the rows of the matrix Ο are multiplied by the column φ. 
+β + b . b are a±b,  and the corresponding eigenvalues of the operator f(a + b .9 ) are f{a±b\ 
+Hence we find A « i [ / ( a + 6 ) + / ( * - & ) ] , Β = (bjlb) [f(a + b)-f(a-b)]. 
+PROBLEM 2. 
+Determine the values of the scalar product S i . 52 of spins ( i ) of two particles 
+in states in which the total spin of the system, S = 81 + S2, has definite values ( 0 or 1 ) . 
+SOLUTION. 
+From the general formula ( 3 1 . 3 ) , which is valid for the addition of any two 
+angular momenta, we find S i . S2 = J for 5 = 1 , Si . S2 = —} for 5 = 0.' 
+PROBLEM 3 . Which powers of the operator s of an arbitrary spin s are independent? 
+SOLUTION. 
+T h e operator 
+(/,-*Χ/«-*+1)... (/,+*), 
+formed from the differences between St and all possible eigenvalues sz, gives zero when it is 
+applied to any wave function, and is therefore itself zero. Hence it follows that ( / * ) 2 , +
+l is 
+expressed in terms of lower powers of the operator f«, so that only its powers from 1 to 2s are 
+independent. 

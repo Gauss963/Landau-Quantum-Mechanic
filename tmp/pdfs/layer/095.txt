@@ -1,0 +1,37 @@
+78 Schrédinger’s Equation §25
+in (25.5) are related by equations of the form
+Az = A,+BB,, Bz = BeAi+a*B,. (25.6)
+The condition of constant current along the x-axis leads to the relation
+y(|Ay|?—|Bil?) = &*(|Az|*—|Bal?).
+Expressing Az, Bz in terms of Ai, By by (25.6), we find
+|z|2—|Bl? = Aa/he. (25.7)
+Using the relation (25.6), we can show, in particular, that the reflection
+coefficients are equal (for a given energy E > Uo) for particles moving in the
+positive and negative directions of the x-axis; the former case corresponds to
+putting Be = 0 in (25.5), and the latter case to A; = 0. In these two cases,
+By/A, = —f*/a* and Ae/Be = B/a* respectively. The corresponding re-
+flection coefficients are
+Ry = |By/Ai|? = |Be/ae|?,
+Re = |A2/Ba|? = |B/ae|?,
+whence it is clear that Ri = Re.
+It is natural to call B,/A; = —B*/a* and A,/B, = B/a* the reflection
+amplitudes for motion in the positive and negative directions respectively.
+They are equal in modulus but may have different phase factors.
+PROBLEMS
+Prostem 1. Determine the reflection coefficient of a particle from a rectangular potential
+wall (Fig. 6); the energy of the particle E> U,.
+x)
+Fic. 6
+SoLution. Throughout the region x > 0, the wave function has the form (25.1), while in
+the region x < 0 its form is (25.2). The constants A and B are determined from the condi-
+tion that ¥ and dy/dx are continuous at x = 0:
+14B = A, h(1=B) = yA,
+A = Uyl(hythy), B= (yA) +y).
+whence
+‘The reflection coefficientt is (25.4)
+a fates) fae
+Iythy PitPs/ ”
+For E = U, (ky = 0), R becomes unity, while for E> co it tends to zero as (U,/4E)*.
+t In the limiting case of classical mechanics, the reflection coefficient must become zero.
+‘The expression obtained here, however, does not contain the quantum constant at all. This
+apparent contradiction is explained as follows. The classical limiting case is that in which

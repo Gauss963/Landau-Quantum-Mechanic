@@ -1,0 +1,67 @@
+458 
+Motion in a Magnetic Field 
+§112 
+In motion in a magnetic field, the symmetry with respect to time reversal 
+occurs only if the sign of the field Η (and of the vector potential A) is changed. 
+This means (see §§18 and 60) that Schrodinger's equation Η φ = Εφ must 
+keep the same form when we take complex conjugates and change the sign of 
+H. This is immediately evident for all terms in the Hamiltonian (111,4) 
+except — s . H. 
+The term - s . Ηφ in Schrodinger's equation becomes 
+I* . H 0 * under the transformation in question, and at first sight this destroys 
+the required invariance, since the operator s* is not the same as — s. It must 
+be remembered, however, that the wave function is in reality a contravariant 
+spinor φλμ 
+, which has the complex conjugate φλμ 
+* transformed as a 
+covariant 
+spinor 
+(see §60). The spinor t/tfM... is contravariant. 
+Using 
+(57.4) and (57.5) to find the components (s.H<//)* and expressing them in 
+terms of ψ£Μ. , we can see that under time reversal a Schrodinger's 
+equation for the ψ? μ 
+is obtained which has the same form as the original 
+equation for the 
+φλμ"' 
+§112. Motion in a uniform magnetic 
+field 
+Let us determine the energy levels of a particle in a constant uniform 
+magnetic field (L. D. Landau 1930). T h e vector potential of the uniform 
+field is conveniently taken here not in the form (111.7), but as 
+First of all, we notice that the operator sz commutes with the Hamiltonian, 
+since the latter does not contain the operators of the other components of the 
+spin. This means that the ^-component of the spin is conserved, and there­
+fore that sz can be replaced by the eigenvalue sz = σ. Then the spin depen­
+dence of the wave function becomes unimportant, and φ in Schrodinger's 
+equation can be taken as the ordinary coordinate function. For this function 
+we have the equation 
+T h e Hamiltonian of this equation does not contain the coordinates χ and ζ 
+explicitly. T h e operators px and pz (of differentiation with respect to JC and z) 
+therefore also commute with the Hamiltonian, i.e. the χ and ζ components of 
+the generalized momentum are conserved. We accordingly seek φ in the form 
+Ax = - / / y , 
+Ay = Az = 0 
+(the s-axis being taken in the direction of the field) 
+T h e Hamiltonian then becomes 
+(Π2.1) 
+Δτη 
+L τη LTTI 
+(112.2) 
+Μ { Ρ *
++ τ ή
++
+ρ»
+%
++
+ρ^ -
+, 7
+τ
+Ηφ 
+=
+ 
+Ε
+φ
+· 
+(112.3) 
+(112.4) 

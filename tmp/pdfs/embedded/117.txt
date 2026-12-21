@@ -1,0 +1,60 @@
+100 
+Angular Momentum 
+§31 
+the values of the numbers Lv L 2, L, Μ (we denote the corresponding wave 
+functions by 
+^ L . L . L A / ) - 
+For given Lx and Lj, there must of course be 
+(2L1 + l)(2L2 + l) different states as before, i.e. for given Lx and L2 the pair 
+of numbers L and Μ must take {2Li + \){2L2 + \) pairs of values. 
+These 
+values can be determined as follows. 
+By adding the various possible values of M\ and M 2, we get the corres­
+ponding'values ot My as shown below: 
+Mx 
+Mt 
+Μ 
+L»\ 
+L»i -f- Z*2 
+L , - l 
+Lt 
+L, 
+L,-2 
+I 
+We see that the greatest possible value of Μ is Μ = L\ + L2, corresponding 
+to one state φ (one pair of values of M\ and M2). T h e greatest possible value 
+of Μ in the states φ, and hence the greatest possible value of L also, is there­
+fore L\ + L2. 
+Next, there are two states φ with Μ = Li + Li — 1. 
+Con­
+sequently, there must also be two states φ with this value of M.; one of them 
+is the state with L = Li + Z,2(andM = L— 1), and the other is that with L = 
+Li-f L 2 - I (and Μ = L). 
+For the value Μ = Li + Lz-2 
+there are three 
+different states φ. 
+This means that, besides the values L = L\ + L2, L = 
+Li + L2 - 1, the value L = L\ + L2 - 2 can occur. 
+T h e argument can be continued in this way so long as a decrease of Μ by 
+1 increases by 1 the number of states with a given M. It is easily seen that 
+this is so until Μ reaches the value \L\ — L2I. When Μ decreases further, the 
+number of states no longer increases, remaining equal to 2 L 2 + 1 (if £ 2 < L\). 
+Thus |Li —L2I is the least possible value of L, and we arrive at the result 
+that, for given L\ and L2, the number L can take the values 
+L = 
+L H - 1 , - 1 , ..., 
+(31.2) 
+thai is 2L 2 + 1 different values altogether (supposing that L2 < Z^). 
+It is 
+easy to verify that we do in fact obtain (2L 1 + 1)(2L 2+1) different values of 
+the pair of numbers M, L. 
+Here it is important to note that, if we ignore 
+the 2L + 1 values of Μ for a given L, then only one state will correspond to 
+each of the possible values (31.2) of L. 
+This result can be illustrated by means of what is called the vector model. 
+If we take two vectors Lj, L 2 of lengths Lx and L 2, then the values of L are 
+represented by the integral lengths of the vectors L which are obtained by 
+vector addition of Lj and L^; the greatest value of L is L1+L2, which is 
+obtained when Lx and L 2 are parallel, and the least value is \LX—L2|, when 
+Li and L 2 are antiparallel. 
+In states with definite values of the angular momenta Lly L2 and of the 

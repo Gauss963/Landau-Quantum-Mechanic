@@ -1,0 +1,30 @@
+§a Hermite polynomials 653
+For positive integral n (including zero), on the other hand, the integrals
+along the straight parts of the path of integration cancel, and the two integrals
+(a.3), along C,’ and C,’, reduce to an integral along a closed path round the
+point u = x. Thus we have the solution
+ya) = ef" few" dul(u—ay",
+which satisfies the conditions stated. According to Cauchy’s well-known
+formula for the derivatives of an analytic function,
+poy = 2g £0
+ni J (t—x)"*1
+dt,
+y(x) is, apart from a constant factor, an Hermite polynomial:
+aa
+Hg(s) = (— tet ew, (a4)
+The polynomial H,, expanded in decreasing powers of x, has the open
+form
+n(n—1) n(n—1)(n—2)(n—3)
+Hy(x) = (2x)"— i (2x) 24 7 (2x)"-4—.... (a5)
+It contains only powers of x which are of the same parity as n. We may write
+out here the first few Hermite polynomials:
+Ho =1, Hy = 2x, He = 4x*—2, Hg = 8x9-12x, Hy = 16x4— 4822+ 12.
+(a.6)
+To calculate the normalization integral, we replace e-2' Hp by its expres-
+sion in (a.4) and integrate n times by parts:
+[etme dx = i} (—1)"Ha(a) er" de
+eas
+= f Haas
+dx”
+But d*H,,/dx" is a constant, 2%"!. Thus
+fern) dx = 2"nly/n. (a.7)

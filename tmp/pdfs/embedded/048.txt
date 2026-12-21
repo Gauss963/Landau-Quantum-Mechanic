@@ -1,0 +1,68 @@
+§11 
+Matrices 
+31 
+quantity / , and each of the fnm(t) 
+is called the matrix element corresponding 
+to the transition from state m to state n.f 
+The dependence of the matrix elements fnm[t) 
+on time is determined (if 
+the operator / does not contain the time explicitly) by the dependence of the 
+functions Ψη on time. 
+Substituting for them the expressions (10.1), we find 
+that 
+Am(0 =
+/
+»
+Λ 
+(11.3) 
+where 
+wnm 
+= (EH-Em)lH 
+(11.4) 
+is what is called the tranntion frequency between the states η and m, and the 
+quantities 
+= 
+j V / ^ d * 
+(11.5) 
+form the matrix of the quantity / which is independent of time, and which 
+is commonly used. J 
+T h e matrix elements of the derivative / are obtained by differentiating the 
+matrix elements of the quantity / with respect to time; this follows directly 
+from the fact that 
+/=/= 
+ΣΣαη*Οτη/ητη(ή. 
+(11.6) 
+τη τι 
+From (11.3) we thus have for the matrix elements of / 
+/..(O-iw.^-W 
+("-Τ) 
+or (cancelling the time factor e
+ίω^ 
+from both sides) for the matrix elements 
+independent of time 
+( / U 
+- 
+* » » · / . . = (ilh)(En-Em)fHm. 
+(Π.8) 
+T o simplify the notation in the formulae, we shall derive all our relations 
+below for the matrix elements independent of time; exactly similar relations 
+hold for the matrices which depend on the time. 
+For the matrix elements of the complex conjugate / · of the quantity / we 
+obtain, taking into account the definition of the Hermitian conjugate operator, 
+(/•U = j +n*Nm 
+« j *n*Hm-aq 
+= J tJVS 
+df 
+or 
+(/
+#)nm = (/mn)
+#. 
+(11.9) 
+For real physical quantities, which are the only ones we usually consider, 
+t T h e matrix representation of physical quantities was introduced by Heisenberg in 1925, 
+before Schrodinger's discovery of the wave equation. 
+"Matrix mechanics" was later de­
+veloped by M. Born, W. Heisenberg and P. Jordan. 
+X Because of the indeterminacy of the phase factor in normalized wave functions (see §2), 
+the matrix elements fnm (and fnm(t)) also are determined only to within a factor of the form 
+# « * m- * w) . Here again this indeterminacy has no effect on any physical results. 

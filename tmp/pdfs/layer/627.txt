@@ -1,0 +1,43 @@
+610 Inelastic Collisions §145
+ie. all the matrix elements May are expressed in terms of the set of quantities
+Uja, a = 1, 2,.... If several of the M‘@) are non-zero, then the elements
+Map are sums expressed in terms of several sets of quantities Ua, Uea,...,
+these quantities being related only by the orthogonality relations and other-
+wise independent. This case would correspond to accidental degeneracy,
+where several different quasi-stationary states of the compound nucleus
+correspond to the same quasi-discrete energy level.t Ignoring these un-
+important cases, i.e. considering non-degenerate levels, we therefore conclude
+that the matrix elements Mg» are products of quantities each depending on
+the number of only one channel.
+With the notation
+|Ura| = V(Ta/T),
+we can write formula (145.6) as
+Mo = +V(Talo)/T; (145.7)
+the sign of Map depends on those of Ujq and Uj», and remains indeterminate.
+On account of the equation ZUj-Uie = 1, the quantities Py thus defined
+satisfy the relation
+rfe=T. (145.8)
+They are called the partial widths of the various channels. Formulae (145.1),
+(145.7) and (145.8) give the required general form of the scattering amplitudes.
+Let us now rewrite the final formulae, taking some definite channel as the
+input channel.t The partial width of this channel will be denoted by I,
+(the elastic width) and the widths of channels corresponding to various reac-
+tions by Ty, Tye, ....
+The total elastic scattering amplitude is
+6) = f(0178) — 2+) ancy 145.9)
+£48) = f(6) 2k En Eos hr 'P (cos 6), ( )
+where k is the wave number of the incident particle and f the potential scat-
+tering amplitude. This formula differs from the expression (134.12) in that
+I in the numerator of the resonance term is replaced by the smaller quantity
+Te.
+The amplitudes of inelastic processes are, as already mentioned, of purely
+resonance type. The differential cross-sections are
+(2141)? Dye
+4k (E— Ey)? +40?
+dora =
+[Pi(cos 6)}? do, (145.10)
++ This is particularly clear in the case where all the M‘@ = 1. It follows from (145.4) and
+(145.5) that then Mg» = 8g», i.e. there are no transitions between different channels. In
+other words, this case would correspond to a number of independent quasi-discrete states,
+each occurring in elastic scattering in one channel.
+1 These formulae were first obtained by G. Breit and E. Wigner (1936).

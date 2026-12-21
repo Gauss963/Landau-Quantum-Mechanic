@@ -1,0 +1,38 @@
+§24 Motion in a homogeneous field 75
+This equation does not contain the energy parameter. Hence, if we obtain a
+solution of it which satisfies the necessary conditions of finiteness, we at
+once have the eigenfunction for arbitrary values of the energy.
+The solution of equation (24.3) which is finite for all x has the form (see
+§b of the Mathematical Appendices)
+HE) = AO(—€), (24.4)
+where
+a6) : fe 3( gut + ug) di
+=— | co u€) du
+vr
+is called the Airy function, while A is a normalization factor which we shall
+determine below.
+As £ + —oo, the function ¥(£) tends exponentially to zero. The asymp-
+totic expression which determines y(£) for large negative values of € is (see
+(b.4))
+A
+HE) & zene exp[—§lél*7). (24.5)
+For large positive values of £, the asymptotic expression for ¥(£) is (see
+(b.5))t
+H(€) = Ag" sin(36? +37). (24.6)
+Using the general rule (5.4) for the normalization of eigenfunctions of a
+continuous spectrum, let us reduce the function (24.4) to the form normalized
+by the delta function of energy, for which
+Jueme) dx = 8(E’—E), (24.7)
+In §21 we gave a simple method of determining the normalization coefficient
+by means of the asymptotic expression for the wave functions. Following
+this method, we represent the function (24.6) as the sum of two travelling
+waves:
+YE) = 4AEWM explil3e??— dr] +4481 exp(—i9E9—Ie).
+The current density, calculated from each of these two terms, is
+(A/2E4)2 = y[2(E + Fx)/m](A/2g14)? = A%(24F)'8/4m2,
+and equating this to 1/27h we find
+(2m)
+= aE (24.8)
++ It may be noted, by way of anticipation, that the asymptotic expressions (24.5) and (24.6)
+correspond to the quasi-classical expressions for the wave function in the classically inacces-
+sible and accessible regions (§47).

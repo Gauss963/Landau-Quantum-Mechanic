@@ -1,0 +1,37 @@
+176 The Quasi-Classical Case §49
+mate formulae for it does not arise. The dependence on the polar angle 9 is,
+according to the general rule, quasi-classical if the corresponding quantum
+number / is large (this condition will be more precisely formulated below).
+We shall here confine ourselves to deriving the quasi-classical expression
+for the angular function for the case (the most important one in applications)
+of states whose magnetic quantum number is zero (m = 0).¢ This function
+is, apart from a constant factor, the Legendre polynomial P, (cos@) (see
+(28.8)), and satisfies the differential equation
+d2P;/d62+cot 6 dP;/d6+1(/+1)P; = 0. (49.1)
+The substitution
+Pi(cos 6) = x(8)/ sin @ (49.2)
+reduces this to
+x" +[(+4)'+4 cosecté]x = 0, (49.3)
+which does not contain the first derivative and is similar in appearance to
+the one-dimensional Schrédinger’s equation.
+In equation (49.3), the part of the de Broglie wavelength is played by
+A = 2m [(14+4)*-+4 cosect@]-1/2,
+The requirement that the derivative d(A/27)/dx is small (the condition (46.6))
+gives the inequalities
+4>1, (7-8 >1, (49.4)
+which are the conditions that the angular part of the wave function is quasi-
+classical. For large / these conditions hold for almost all values of 6, exclud-
+ing only a range of angles very close to 0 or =.
+When the conditions (49.4) are satisfied, we can neglect the second term
+in the brackets in (49.3) compared with the first:
+x"+(l4+d)% = 0.
+The solution of this equation is
+x = Vsin8 P(cos 8) = A sin[(!-+4)0-+«), (49.5)
+where A and a are constants.
+For argles 6 < 1, we can put in equation (49.1) cos 6 = 1/8; replacing
+also (/+1) by the approximation (/+ })*, we obtain the equation
+vt dP, 144)P, = 0
+an tea tltHr = 9,
++ The opposite case, m = /, must correspond in the limit to motion in a classical orbit
+lying in the equatorial plane @ = $n, since P:/(cos 6) = constant x sin! 8, and as 1 - ©
+this function (and therefore | ¥|*) tends to zero for all 8 # $7.

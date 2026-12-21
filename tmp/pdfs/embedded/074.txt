@@ -1,0 +1,53 @@
+§19 
+The current dennty 
+57 
+we obtain 
+d /· 
+/· 
+— J | Ψ | « ά Ρ - - J divj d F , 
+where j denotes the vectorf 
+j = ( χ Λ / 2 ™) ( Τ ν Ψ * - Ψ * ν 4 0 . 
+(19.4) 
+2m 
+T h e integral of divj can be transformed by Gauss's theorem into an integral 
+over the closed surface which bounds the volume V: 
+ijV|«dK=-<j)j.df. 
+(19.5) 
+It is seen from this that the vector j may be called the probability current density 
+vector, or simply the current density. T h e integral of this vector over a surface 
+is the probability that the particle will cross the surface during unit time. 
+T h e vector j and the probability density | Ψ | 2 satisfy the equation 
+d\Hr\*ldt + divj 
+= 0, 
+(19.6) 
+which is analogous to the classical equation of continuity. 
+T h e wave function of free motion (the plane wave (17.9)) can be normalized 
+so as to describe a flow of particles with unit current density (in which, on 
+average, one particle crosses a unit cross-section of the flow per unit time). 
+This function is then 
+ψ = -Le-tf/AM^i-p-'), 
+(19.7) 
+where ν is the velocity of the particle, since substitution of this in (19.4) gives 
+j ·•= p/mv, i.e. a unit vector in the direction of the motion. 
+It is useful to show how the orthogonality of the wave functions of 
+states with different 
+energies follows immediately 
+from 
+Schrodinger's 
+equation. 
+Let *f/m and φη be two such functions; they satisfy the equations 
+~ ( A V 2 m ) A ^ m+ ^ m = £ m0 m, 
+-(#/2Μ)ΔφΛ·+υφη· 
+= 
+Εηφη·. 
+We multiply the first of these by φη* and the second by φη 
+and subtract 
+corresponding terms; this gives 
+(Em-EnW^n* 
+= 
+(#Ι2*)(φΜΔφη·-φΛ·άφΛ 
+= ( # / 2 m ) div (φΜ W - ^ n # 7 W . 
+t If φ is written as \<p\e*a
+t then 
+j = (A/m)|0|*7*. 
+(19.4a) 

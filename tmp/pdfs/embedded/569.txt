@@ -1,0 +1,62 @@
+552 
+Elastic Collinons 
+§133 
+amplitude / is independent of the scattering angle φ. The wave function can then be represented 
+at all distances ρ Ρ a by simply replacing t'kpljp 
+by the exact solution of Schrodinger's equation 
+for free motion, which has the same asymptotic form; see the first footnote on page 161 and §126, 
+Problem 6. Thus 
+Φ = +fsl{\nk) · iHj}'-{kp). 
+Here we take small distances ρ 4\jk, 
+using the approximate expression for H[
+0
+u(x) 
+when χ is small: 
+-(2i/jr)log(2i/y*), 
+| x | « l , 
+where γ = ec and C is Euler's constant. The result is 
+Φ * [ 1 +/V(2*/*)log(2i/yA:)] -f%/(2k/n) logp. 
+(2) 
+This agrees, as it should, with the general solution of the equation 
+2m ρ dp \ 
+dp J 
+whence the cross-section is 
+ο = 2π l / l 2« (π2/*) 
+* 
+(4) 
+log^/ytoo) + } π 2 
+We see that in the two-dimensional case, unlike the three-dimensional one, the cross-section increases 
+with decreasing energy. 
+For scattering by an infinitely high cylindrical potential barrier with radius A, the constant r() in 
+(3) is equal to a. 
+§133. Resonance scattering at l o w 
+energies 
+Particular consideration must be given to the scattering of slow particles 
+(ka <^ 1) in an attractive field when the discrete spectrum of negative energy 
+levels includes an s state whose energy is small compared with the value of the 
+field U within its range of action a. We denote this level by € (e > 0). T h e 
+energy Ε of the particle undergoing scattering, being small, is close to c, 
+i.e. it is, as we say, almost in resonance with the level. This leads, as we shall 
+see, to a considerable increase in the scattering cross-section. 
+T h e existence of the shallow level can be taken into account in scattering 
+theory by means of a formal method based on the following arguments. 
+In the exact Schrodinger's equation for the function χ = r7?o(with/ = 0), 
+X
+# + ( 2 m / * « ) [ £ - u ( r ) ] x - 0 
+valid in the range \jk Ρ ρ $> a where the U(x) and Ε terms in Schrodinger's equation are negligible: 
+φ « c, + c2 log p. 
+As in (132.3) and (132.9), the ratio of constants cjc2 is given by the solution of Schrodinger's equation 
+with Ε = 0 in the range ρ 
+a. This ratio is real and independent of the energy. With the notation 
+c,/<:2= - l o g r 0, 
+(3) 
+where r0 is a constant having the dimensions of length, a comparison of (2) and (3) gives 
+1 
+/= 
+-J{nl2k) 
+, 
+J 
+V
+V 
+' 
+Mog(2i/^r 0)' 

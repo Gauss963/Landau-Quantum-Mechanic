@@ -1,0 +1,42 @@
+8 The Basic Concepts of Quantum Mechanics §3
+i.e. we can write
+Fie Gt) = Fugu #) ¥a(e ¢)- (2.4)
+§3. Operators
+Let us consider some physical quantity f which characterizes the state
+of a quantum system. Strictly, we should speak in the following discussion
+not of one quantity, but of a complete set of them at the same time.
+However, the discussion is not essentially changed by this, and for brevity
+and simplicity we shall work below in terms of only one physical quantity.
+The values which a given physical quantity can take are called in quantum
+mechanics its eigenvalues, and the set of these is referred to as the spectrum
+of eigenvalues of the given quantity. In classical mechanics, generally speak-
+ing, quantities run through a continuous series of values. In quantum mech-
+anics also there are physical quantities (for instance, the coordinates) whose
+eigenvalues occupy a continuous range; in such cases we speak of a continuous
+spectrum of eigenvalues. As well as such quantities, however, there exist in
+quantum mechanics others whose eigenvalues form some discrete set; in
+such cases we speak of a discrete spectrum.
+We shall suppose for simplicity that the quantity f considered here has a
+discrete spectrum; the case of a continuous spectrum will be discussed in §5.
+The eigenvalues of the quantity f are denoted by f,, where the suffix n cakes
+the values 0, 1, 2,3, .... We also denote the wave function of the system, in
+the state where the quantity f has the value f,, by ‘Y,. The wave functions
+,, are called the eigenfunctions of the given physical quantity f. Each of these
+functions is supposed normalized, so that
+fl¥aldg = 1. (3.1)
+If the system is in some arbitrary state with wave function ’, a measure-
+ment of the quantity f carried out on it will give as a result one of the eigen-
+values f,. In accordance with the principle of superposition, we can assert
+that the wave function Y must be a linear combination of those eigenfunc-
+tions ‘YY, which correspond to the values f, that can be obtained, with prob-
+ability different from zero, when a measurement is made on the system and
+it is in the state considered. Hence, in the general case of an arbitrary state,
+the function ¥ can be represented in the form of a series
+¥=5a,¥,, (3.2)
+where the summation extends over all m, and the a, are some constant coeffi-
+cients.
+Thus we reach the conclusion that any wave function can be, as we say,
+expanded in terms of the eigenfunctions of any physical quantity. A set of
+functions in terms of which such an expansion can be made is called a complete
+(or closed) set.
+‘The expansion (3.2) makes it possible to determine the probability of find-

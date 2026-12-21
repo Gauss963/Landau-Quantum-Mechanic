@@ -1,0 +1,98 @@
+Contents 
+ix 
+Page 
+§128. Analytical properties of the scattering amplitude 
+526 
+§129. 
+The dispersion relation 
+532 
+§130. 
+The scattering amplitude in the momentum representation 
+535 
+§131. 
+Scattering at high energies 
+538 
+§132. The scattering of slow particles 
+545 
+§133. 
+Resonance scattering at low energies 
+552 
+§134. 
+Resonance at a quasi-discrete level 
+559 
+§135. 
+Rutherford's formula 
+564 
+§136. 
+The system of wave functions of the continuous spectrum 
+567 
+§137. 
+Collisions of like particles 
+571 
+§138. 
+Resonance scattering of charged particles 
+574 
+§139. 
+Elastic collisions between fast electrons and atoms 
+579 
+§140. 
+Scattering with spin-orbit interaction 
+583 
+§141. 
+Regge poles 
+589 
+XVIII. 
+INELASTIC COLLISIONS 
+§142. 
+Elastic scattering in the presence of inelastic processes 
+595 
+§143. 
+Inelastic scattering of slow particles 
+601 
+§144. 
+The scattering matrix in the presence of reactions 
+603 
+§145. 
+Breit and Wigner's formulae 
+607 
+§146. 
+Interaction in the final state in reactions 
+615 
+§147. 
+Behaviour of cross-sections near the reaction threshold 
+618 
+§148. 
+Inelastic collisions between fast electrons and atoms 
+624 
+§149. 
+The effective retardation 
+633 
+§150. 
+Inelastic collisions between heavy particles and atoms 
+637 
+§151. 
+Scattering of neutrons 
+640 
+§152. 
+Inelastic scattering at high energies 
+644 
+MATHEMATICAL APPENDICES 
+§a. 
+Hermite polynomials 
+651 
+§b. The Airy function 
+654 
+§c. 
+Legendre polynomials 
+656 
+§d. The confluent hypergeometric function 
+659 
+§e. 
+The hypergeometric function 
+663 
+§f. 
+The calculation of integrals containing confluent hypergeometric 
+functions 
+666 
+Index 
+671 

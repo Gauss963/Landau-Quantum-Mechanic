@@ -1,0 +1,47 @@
+§116 Isotopic invariance 475
+those of systems of two identical nucleonst; these states are, of course,
+described by antisymmetrical wave functions (the remaining states of the
+pn system are described by symmetrical wave functions and do not occur in
+the pp and mn systems).
+Isotopic invariance, like charge symmetry, is valid only if electromagnetic
+interactions are neglected. Another reason why isotopic invariance is only
+approximately true is the slight mass difference between the neutron and the
+proton; if there were exact symmetry between neutrons and protons, their
+masses would of course be identical also.}
+A convenient formalism may be used to describe the isotopic invariance.
+It follows naturally from the fact that isotopic invariance is equivalent to
+the possibility of classifying the states of a system of nucleons with respect
+to the symmetry of its coordinate-spin wave functions y, independent of the
+types of nucleons concerned. The required formalism must therefore enable
+us to define for the description of the states of the system a new quantum
+number which uniquely determines the symmetry of the functions ¥. A
+similar situation has already been encountered in connection with the pro-
+perties of a system of particles with spin }. We have seen in §63 that, if the
+total spin S of such a system is specified, then the symmetry of its coordinate
+wave function ¢ is uniquely determined, regardless of which of the two possible
+values ( + }) is taken by the component g of the spin of each particle.
+It is therefore reasonable that, for a formal description of isotopic in-
+variance, the neutron and the proton should be regarded as two different
+“charge states’ of one particle, the nucleon, differing in the value of the
+component of a new vector +, whose formal properties are analogous to those
+of the vector of spin 4. This new quantity, which is usually called the
+isotopic spin or isospin,|| is a vector in “isotopic space” &, », { (which, of
+course, is not related in any way to real space).
+The component of the isotopic spin of a nucleon along the {-axis can take
+only the two values tz = +}. The value +} is arbitrarily assigned to the
+proton and —} to the neutron.ft The isotopic spins of several nucleons add
+to give the total isotopic spin of the system in accordance with the same
+rules as for the addition of ordinary spins. The ¢-component of the total
+isotopic spin of the system is equal to the sum of the values of 7, for the
+component particles. For a nucleus in which the number of protons (i.e. the
+atomic number) is Z, the number of neutrons N and the mass number
+A = Z+N we have
+Ty = Erq=4(Z-N) = Z-34, (116.1)
+i.e. Ty gives the total charge of the system if the number of nucleons is fixed.
++ This was shown from an analysis of experimental data on the scattering of neutrons and
+protons by protons (G. Breit, E. U. Condon and R. D. Present 1936)
+t In reality this mass difference between the neutron and the proton is probably also electro-
+magnetic in origin.
+First used by W. Heisenberg (1932), and applied to the description of isotopic invariance
+by B. Cassen and E. U. Condon (1936).
++t The opposite assignment is also found in the literature.

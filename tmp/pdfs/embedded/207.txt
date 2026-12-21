@@ -1,0 +1,77 @@
+190 
+The Quasi-Classical Case 
+§51 
+P R O B L E M S 
+PROBLEM 1. 
+Calculate the quasi-classical matrix elements (exponential factor only) in a 
+field U - 
+U0e~ax. 
+SOLUTION. 
+U ( X ) becomes infinite only for 
+— oo. 
+Accordingly, we put x9 — — oo 
+in (51.6). W e can extend the integration to -f oo. 
+Each of the integrals diverges at the lower limit. Hence we first calculate them from — χ 
+to oo, and then pass to the limit χ -* oo. We find 
+where vi = \/(2Ei!m), 
+vz = V(2E2/'m) are the velocities of the particle at infinity (x 
+oo), 
+where the motion is free. 
+PROBLEM 2. 
+T h e same as Problem 1, but in a Coulomb field U «• <x/r, for transitions be­
+tween states with / =* 0. 
+SOLUTION. 
+T h e only singular point of the function U(r) is r ™ 0. 
+T h e corresponding 
+integral has been calculated in §50, Problem 2. 
+As a result we have by formula (51.8) 
+πα/ 1 
+1 1 
+PROBLEM 3. 
+The same as Problem 1, but for an anharmonic oscillator with potential energy 
+U[x) = \τηω2χ2 
++ βχ4, 
+under the condition 
+ha) <Ει,Ε.2<ζπι2ω*Ιβ. 
+(1) 
+SOLUTION. 
+The generalization of the analysis given in the text to the case of finite motion shows 
+that (51.6) remains valid. As xQ we must take the points χ -* ± o o , both of which give contributions 
+of the same order. Then 
+/ l
+2~ e x p ( - j | [ j " J[2m(U 
+-E.2)]dx- 
+j J[2m(U 
+- £,)] d* 
+Α·2 
+β
+ ι 
+With the condition (1), the main contribution comes from the range 
+yJiEJma)'2), 
+y
+J(E2lma)2)<\x\<yJ(mco2tf), 
+(2) 
+in which 
+\τηω2χ2>Εχ,Ε.2,βχ\ 
+Expanding the exponent in powers of £, 
+2jU 
+(the zero-order terms cancel) and neglecting /?x4, 
+we have 
+/ 
+E, 
+[d\x\ 
+E, 
+Cd\x\\ 
+The logarithmically divergent integrals are to be cut off at the ends of the range (2): χ ~ 
+y/(ma)'2lfi) 
+above and χ ~ a2 * ^ ( ^ / " ΐ ω 2) , χ * α, ^ ^(EJma)'2) 
+below. The result is 
+(
+E2 
+τη2ωΑ 
+£, 
+πι'2ω*\ 
+In 
+With the state numbers nl % (£,/Λω), n.2 % (Ε.2/Ηω), 
+we can write this as 
+/ U~HJ?(;H;)} 

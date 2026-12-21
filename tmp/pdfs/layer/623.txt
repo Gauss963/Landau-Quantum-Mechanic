@@ -1,0 +1,32 @@
+606 Inelastic Collisions §144
+The corresponding integral cross-sections are
+ou = > (2+ IIL Sul],
+‘=o
+(144.10)
+on = FD i+ iS
+The former is the same as (142.3). The total reaction cross-section oy (from
+input channel 2) is
+oF = den
+ft
+taken over all f # 7. Since the S-matrix is unitary, we have
+> |Srl? = 1-1Sul?,
+t
+which gives formula (142.4) for or.
+The symmetry of the scattering process with respect to time reversal (the
+reciprocity theorem) is given by the equation
+Sp = Spy, (144.11)
+or, what is the same thing,
+Sie = free (144.12)
+The symbols :* and f * denote states which differ from i and f by a change
+in the signs of the momenta and spin components of the particles;+ they are
+said to be time-reversed relative to the states i and f. The relations (144.11)
+and (144.12) generalize formulae (125.11) and (125.12) for elastic scattering. t
+Equation (144.12) leads to the following relation for the reaction cross-
+sections:
+doyi[ps doy = dopes-/pr2daye (144.13)
+This expresses the principle of detailed balancing.
++ For complex particles (atoms and nuclei) the “spin” is here to be taken as the total
+intrinsic angular momentum, consisting of the spins and the orbital angular momenta of the
+internal motions of the constituent parts.
+I Here we omit the factor —1 which may appear in collisions of particles having spin (cf.
+(140.11)). ‘This, of course, does not affect formula (144.13) for the cross-sections.

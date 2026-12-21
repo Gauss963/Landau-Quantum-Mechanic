@@ -1,0 +1,64 @@
+§47 
+Boundary conditions in the quan-classical case 
+167 
+T h e t e r m 3 of order h2 in equation (46.4) give 
+tfoV+W+K" = 0, 
+whence (substituting (46.5) and (46.8) for σο and σχ) 
+σ,' 
+-ρ"Ιφ-3ρ*β?. 
+Integrating (by parts in the first term) and introducing the force F = pp'\m, 
+we obtain 
+<rt - i m F / j » + i m « J (F*lf) dx. 
+T h e wave function in this approximation is of the form 
+φ = efil** « 
+« « / Λ Κ ^ ( 1 - ι Λ σ 2) 
+or 
+constant 
+r 
+^ = 
+[l-±imhF/p*-tMm*\ (F*/p*) dx)e«"»!p<**. 
+(46.11) 
+T h e occurrence of imaginary correction terms in the coefficient of the 
+exponential is equivalent to the presence of a similar correction in the phase of 
+the wave function, i.e. of an addition to the integral (1 jh) ]p dx in its exponent. 
+This correction is proportional to A, i.e. is of order X/L. 
+T h e second and third terms in the brackets in (46.11) must be small in 
+comparison with unity. For the second term, this condition is the same as 
+(46.7); for the third term, an estimate of the integral gives (46.7) only if F2 
+tends to zero sufficiently rapidly at distances ^ 
+L. 
+§47. Boundary conditions in the quasi-classical case 
+Let χ = a be a turning point, so that U(a) = E> and let U > Ε for all 
+χ > Λ, so that the region to the right of the turning point is classically 
+inaccessible. T h e wave function must be damped in this region. Sufficiently 
+far from the turning point, it has the form 
+*
+-
+Ϊ
+^
+Η
+-
+ϊ
+Ι
+/
+'
+Η
+)
+ 
+FOR 
+Χ >'-
+ 
+<
+4
+7 ·
+,
+) 
+Λ 
+corresponding to the first term in (46.10). T o the left of the turning point, 
+the wave function must be represented by a real combination (46.9) of two 
+quasi-classical solutions of Schrodinger's equation: 
+X 
+X 
+^=^expGJidjc)+^cxp(-i/pdx) 
+for x < a- 
+(47·2) 

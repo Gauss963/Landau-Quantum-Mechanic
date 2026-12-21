@@ -1,0 +1,66 @@
+§4 
+Addition and multiplication of operators 
+13 
+§4. Addition a n d m u l t i p l i c a t i o n of o p e r a t o r s 
+If / and g are the operators corresponding to two physical quantities/and 
+g, the sum f+g 
+has a corresponding operator f+g. 
+However, the signi­
+ficance 
+of adding different 
+physical quantities in quantum 
+mechanics 
+depends considerably on whether the quantities are or are not simul­
+taneously measurable. 
+If / and g are simultaneously measurable, the 
+operators / and g have common eigenfunctions, which are also eigen­
+functions of the o p e r a t o r / + £ , and the eigenvalues of the latter operator are 
+equal to the sums fn +gn. 
+But if / and g cannot simultaneously take definite 
+values, their sum f+g has a more restricted significance. We can assert only 
+that the mean value of this quantity in any state is equal to the sum of the 
+mean values of the separate quantities: 
+/ + * » / + * . 
+(4.1) 
+T h e eigenvalues and eigenfunctions of the o p e r a t o r / * ^ will not, in general, 
+now bear any relation to those of the quantities / and g. It is evident that, 
+if the operators / and g are Hermitian, the operator f+g 
+will be so too, so 
+that its eigenvalues are real and are equal to those of the new quantity / + g 
+thus defined. 
+T h e following theorem should be noted. 
+Let f0 and g0 be the smallest 
+eigenvalues of the quantities / and g, and (f+g)0 
+that of the quantity 
+f+g. 
+Then 
+(f+g)o > / · + * · 
+(4.2) 
+T h e equality holds if / and g can be measured simultaneously. 
+T h e proof 
+follows from the obvious fact that the mean value of a quantity is always 
+greater than or equal to its least eigenvalue. In a state in which the quantity 
+f+g 
+has the value (f+g)0 
+we have f+g = (f+g)<» and since, on the other 
+hand, f+g = f+g 
+^ / 0+£o>
+ 
+w e arrive at the inequality (4.2). 
+Next, let fznag 
+once more be quantities that can be measured simultane­
+ously. 
+Besides their sum, we can also introduce the concept of their product 
+as being a quantity whose eigenvalues are equal to the products of those of the 
+quantities / and g. 
+It is easy to see that, to this quantity, there corresponds 
+an operator whose effect consists of the successive action on the function 
+of first one and then the other operator. 
+Such an operator is represented 
+mathematically by the product of the operators / and g. For, if Ύη are the 
+/, g, ... . T h e eigenfunctions Ψη then correspond to states in which all the 
+quantities concerned have definite values, i.e. they correspond to definite 
+sets of eigenvalues / n, gn, · · , and are simultaneous solutions of the system 
+of equations 
+/ ψ = / Υ , 
+£ Ψ = * Ψ 

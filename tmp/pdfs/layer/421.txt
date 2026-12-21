@@ -1,0 +1,32 @@
+404 Polyatomic Molecules §100
+to) (b)
+cu cue ck
+y
+1
+'
+1
+1
+Fic. 43
+Prosiem 8, The same as Problem 1, but for the molecule C,H, (Fig. 43f).
+Souution. The symmetry of the molecule is Dig. The vibrations are 3Ayy, 1Avw, 2Aye,
+3Ey, 3Ew.
+Prostem 9. The same as Problem 1, but for the molecule C,H, (Fig. 43g; all the atoms
+are coplanar).
+SoLurion. The symmetry of the molecule is Djy. The vibrations are 3Aig, 14,u, 2Byy,
+1Byx, 2Byu, 1By9, 2Byu; the axes of coordinates are taken as shown in the figure.
+Prosem 10. The same as Problem 1, but for a linear molecule of N atoms symmetrical
+about its centre.
+SoLutIon. To the classification of the vibrations of a linear molecule considered in the
+text, we must add the classification from the behaviour with respect to inversion in the centre.
+There are two distinct cases, according as N is even or odd.
+If N is even (N = 2p), there is no atom at the centre of the molecule. On giving to the
+fp atoms in one half of the molecule independent displacements along the line, and to the re-
+maining p atoms equal and opposite displacements, we find that p of the vibrations leaving
+the atoms in line are symmetrical with respect to the centre, while the remaining (2p—1)—p =
+p—1 vibrations of this type are antisymmetrical. Next, p atoms have 2p degrees of freedom
+for motions in which the atoms do not remain in line. On giving.equal and opposite displace-
+ments to symmetrically placed atoms, we should obtain 2p symmetrical vibrations; of these,
+however, the two corresponding to a rotation of the molecule must be removed. Thus there
+are p —1 double frequencies of vibrations which bring the atoms out of line and are symmetri-
+cal about the centre, and the same number [(2p—2)—(p—1) = p—1] which are antisym-
+metrical. Using the notation for the irreducible representations of the group Dey (see

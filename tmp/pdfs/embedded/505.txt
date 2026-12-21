@@ -1,0 +1,55 @@
+488 
+Nuclear Structure 
+§118 
+T h e magnetic moment of the nucleus is composed of the magnetic moments 
+of the nucleons outside closed shells, since the moments of nucleons in 
+completed shells cancel out. Each nucleon produces in the nucleus a magnetic 
+moment which consists of two parts: a spin part and (in the case of the 
+proton) an orbital part, i.e. is represented by the sum £*S + £/i. (Here and 
+henceforward we omit the factor μο, assuming, as is usual, that magnetic 
+moments are measured in units of the nuclear magneton.) T h e spin and 
+orbital gyromagnetic factors are g\ = ltgs 
+= 5-585 for the proton and gi = 0, 
+g5 = —3-826 for the neutron. 
+After averaging with respect to the motion of the nucleon in the nucleus, 
+its magnetic moment becomes proportional to j ; writing it in the form gjj, 
+we have 
+-Kgi+gsK+Xgi-g,)^). 
+Multiplying both sides of this equation by j = i + s and taking eigenvalues, 
+we obtain 
+SiKJ+1) -Kfl+ft)7"0'+ i ) + K * » - * ) P ( ' + !)-*(*+1)1, 
+and, putting s = \,j 
+= 7 ± £ , 
+^ gi-gi 
+. 
+. 
+(118.11) 
+With the above values of the gyromagnetic factors, this gives for the magnetic 
+moment of the proton μρ 
+= 
+gjj 
+(
+ 
+2
+2
+9 \ 
+, 
+2-29 > 
+7+1 
+,χ„=;+2·29 
+for; = / + | , 
+and for that of the neutron 
+1-91 
+(118.12) 
+μη = — 1 91 
+for; = 
+l-l 
+for; = / + i 
+(118.13) 
+(T. Schmidt 1937). 
+If there is only one nucleon outside the closed shells, formulae (118.12) 
+and (118.13) give directly the magnetic moment of the nucleus. For two 
+nucleons, the addition of their magnetic moments is also elementary (see 
+Problem 1). When the number of nucleons exceeds two, the averaging of the 
+magnetic moment must be effected by means of the wave function of the 
+system, constructed in the appropriate manner from the wave functions of 

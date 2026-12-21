@@ -1,0 +1,41 @@
+18 The Basic Concepts of Quantum Mechanics §5
+There is, of course, an analogous relation for a discrete spectrum:
+Z¥A8(g'¥n(9) = 3(¢'—9). (5.12)
+Comparing the pair of formulae (5.1), (5.4) with the pair (5.3), (5.11), we
+see that, on the one hand, the function ‘¥(g) can be expanded in terms of
+the functions Y',(g) with expansion coefficients ay and, on the other hand,
+formula (5.3) represents an entirely analogous expansion of the function
+ay = a(f) in terms of the functions ‘;*(g), while the ‘¥(g) play the part of
+expansion coefficients. The function a(f), like Y¥(g), completely determines
+the state of the system; it is sometimes called a wave function in the f repre-
+sentation (while the function ‘¥(q) is called a wave function in the g representa-
+tion). Just as |‘¥(g)|* determines the probability for the system to have co-
+ordinates lying in a given interval dg, so |a(f)|? determines the probability for
+the values of the quantity f to lie in a given interval df. On the one hand,
+the functions Y’,(q) are the eigenfunctions of the quantity f in the q representa-
+tion; on the other hand, their complex conjugates are the eigenfunctions of
+the coordinate q in the f representation.
+Let $(f) be some function of the quantity f, such that ¢ and f are related in
+a one-to-one manner. Each of the functions Y’,(g) can then be regarded as
+an eigenfunction of the quantity ¢. Here, however, the normalization of
+these functions must be changed: the eigenfunctions ’4(q) of the quantity ¢
+must be normalized by the condition
+J YerMan® de = a146(F)-8),
+whereas the functions ¥’y. are normalized by the condition (5.4). The argu-
+ment of the delta function becomes zero only for f’ = f. As f’ approaches f,
+we have $( f’)—$( f) = [d¢d(f)/df] - A, By (5.10) we can therefore writet
+a1d(f')-#(1)] = aa sat A: (5.13)
+Comparing this with (5.4), we see that the functions ‘Y, and ’ are related
+by
+1
+Y4= ——_—_-¥,. (5.14)
+“on vases”
+There are also physical quantities which in one range of values have a
+discrete spectrum, and in another a continuous spectrum. For the eigen-
+functions of such a quantity all the relations derived in this and the previous
+sections are, of course, true. It need only be noted that the complete set
+of functions is formed by combining the eigenfunctions of both spectra.
++ In general, if ¢(x) is some one-valued function (the inverse function need not be one-
+valued), we have
+ate = Sa hai (5.138)
+where aj are the roots of the equation ¢(x) = 0.

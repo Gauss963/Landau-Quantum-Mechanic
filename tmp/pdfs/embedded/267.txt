@@ -1,0 +1,17 @@
+250 
+Identity of Particles 
+§65 
+If the system consists of particles of different kinds, second quantization 
+operators must be defined for each kind of particle (as already mentioned at 
+the end of §64). Operators belonging to bosons and fermions commute; 
+those belonging to different fermions may formally be regarded as either 
+commutative or anticommutative within the limits of non-relativistic theory. 
+On either assumption the results obtained by means of the.second quantiza-
+tion method are the same. 
+However, with a view to later applications in the relativistic theory, which 
+allows different particles to be transformed into one another, we should 
+assume that the creation and annihilation operators for different fermions 
+anticommute. This becomes evident if we regard as
+ 
+1 different" particles 
+two different internal states of a single complex particle. 

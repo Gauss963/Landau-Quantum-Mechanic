@@ -1,0 +1,27 @@
+§50 Penetration through a potential barrier 181
+will be only the wave that has passed through the barrier and is propagated
+to the right; the wave function in this region may be written
+ye {Ze ( j [oso (50.3)
+where v = p/m is the particle velocity and D the current density in the wave.
+Using the rule (50.2), we can now find the wave function in region II, within
+the barrier:
+y= [— stad (i n dr)
+Gi
+nei 7e-k
+Finally, applying the rule (47.5), we r have i in region I in front of the barrier
+y= 2 Rew (fu de) cos (j fe ds—in),
+If we put here
+i r as) (50.4)
+D = exp ( - z fu a), (50.5)
+this becomes
+ye ao (tf > de+in)
+This first term (which becomes a‘plane wave ~ = elt/MP= as x + — a)
+represents a wave incident on the barrier, and the second a reflected wave.
+The normalization chosen corresponds to a unit current density in the
+incident wave, and therefore D, the current density in the transmitted wave,
+is equal to the required transmission coefficient for the barrier. Note that
+this formula is applicable only if the exponent is large, so that D itself is
+small.t
++ The exponential smallness of D is related to the fact that the amplitudes of the incident
+and reflected waves in region I are found to be the same; the exponentially small difference
+between them is lost in the quasi-classical approximation.

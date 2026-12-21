@@ -1,0 +1,45 @@
+§51 Calculation of the quasi-classical matrix elements 187
+the function Y4~ is the complex conjugate of 4+ : 44 = (y,*)®.
+The integral (51.1) is also divided into the sum of two complex conjugate
+integrals fie = fis*+fi2™, which we shall proceed to calculate. First of all,
+we note that the integral
+fat -j Sf vst de
+converges. For, although the function ¥2* increases exponentially in
+the region x < ag, the function y,, in the region x < a,, tends exponentially
+to zero still more rapidly (since we have |p,| > |p| everywhere in the region
+*<a,).
+<i a regard the coordinate x as a complex variable, and displace the
+path of integration off the real axis into the upper half-plane. When x
+receives a positive imaginary increment, an increasing term appears in the
+function y, (in the region x > a,), but the function ,* decreases still more
+rapidly, since we have p, > p, everywhere in the region x > a,. Hence the
+integrand decreases. ‘
+The displaced path of integration does not pass through the points x = a,,
+a, on the real axis, near which the quasi-classical approximation is inapplic-
+able. Hence we can use for y, and ¥,*, over the whole path, the functions
+which are their asymptotic expressions in the upper half-plane. These are
+Cc
+a
++ Gee en[; fvemu-zy) ae],
+“ (51.4)
+iC, if
+Y= en[ -; J vem U-Ey)} 4s,
+3,
+where the roots are taken so as to be positive on the real axis for x < aj, a2.
+In the integral
+-iC\C,
+44/(2m)
+1 1
+fat = ZS f exo; [viomu—zy) de—; [ viemu—Ey) ds | x
+a, a
+f(z) dx
+“(UE UE
+we desire to displace the path of integration in such a way that the exponential
+factor is diminished as much as possible. The exponent has an extreme value
+only where U(x) = co (for E, # E,, its derivative with respect to x vanishes
+at no other point). Hence the displacement of the contour of integration into
+the upper half-plane is restricted only by the necessity of passing round the
+singular points of the function U(x); according to the general theory of linear
+differential equations, these coincide with the singular points of the wave
+function ¥(x). The actual choice of the contour depends on the actual form
+(51.5)

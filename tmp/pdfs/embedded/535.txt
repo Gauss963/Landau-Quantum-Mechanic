@@ -1,0 +1,59 @@
+5 1 8 
+Elastic Collisions 
+§ 126 
+scattering angle Θ. T h e integration over θ- and<£ can be effected, and we obtain 
+oo 2ir η 
+\\ \
+ U^
+eiQT °°'
+θΓ2 sin*
+ dW^
+dr = ^ J U(ry^¥-r dr. 
+o o o 
+Substituting this expression in (126.4), we obtain the following formula 
+for the scattering amplitude in a centrally symmetric field: 
+2m Γ 
+sin or 
+/= 
+U(r)—Lrdr. 
+(126.12) 
+h 
+ο 
+* 
+For θ = 0 (i.e. q = 0), the integral diverges when U(r) decreases at infinity 
+not more rapidly than 1/r
+3 (in acordance with the general results of §124). 
+We may call attention to the following interesting fact. The momentum p 
+of the particle and the scattering angle θ enter (126.12) only through q. Thus, 
+in the Born approximation, the scattering cross-section depends on p and θ 
+only in the combination p sin \θ. 
+Returning to the case of arbitrary fields U(xyy, z)y let us consider the 
+limiting cases of small velocities (ka <ξ 1) and large velocities (ka > 1). For 
+small velocities, we can put e~'
+qr 
+« 1 in (126.4), so that 
+while if U = 
+U{r), 
+/ = 
+- — j 
+C W d r . 
+(126.14) 
+ο 
+Here the scattering is isotropic and independent of the velocity, in accord­
+ance with the general results of §132. 
+In the opposite limiting case of high velocities, the scattering is markedly 
+anisotropic and mainly forward in a narrow cone of angle Δ0 ~ l/ka\ since 
+outside this cone the quantity q is large, the factor 
+is a rapidly oscillating 
+function, and the integral of its product with the slowly varying function 
+V is almost zero. 
+The law of decrease for large q is not universal and depends on the specific 
+form of the field. If the field U(r) 
+has a singularity at r = 0 or at any 
+other real value of r, the integral (126.12) is mainly determined by the range 
+near the singular point, and the cross-section decreases according to a power 
+law. The same applies to the case where the function U(r) has no singularity 
+but is not an even function; here the region near r = 0 is the most important 
+in the integral. If U(r) is an even function of r, however, the integration may 
+be formally extended to negative values of r, i.e. taken along the whole of the 
+real axis of the variable r, after which (if U(r) has no singularity on the real 

@@ -1,0 +1,40 @@
+CHAPTER X
+THE ATOM
+§66. Atomic energy levels
+IN the non-relativistic approximation, the stationary states of the atom are
+determined by Schrédinger’s equation for the system of electrons, which
+move in the Coulomb field of the nucleus and interact electrically with one
+another; the spin operators of the electrons do not appear in this equation.
+As we know, for a system of particles in a centrally symmetric external field
+the total orbital angular momentum L and the parity of the state are conserved.
+Hence each stationary state of the atom will be characterized by a definite
+value of the orbital angular momentum L and by its parity. Moreover, the
+coordinate wave functions of the stationary states of a system of identical
+particles have a certain permutational symmetry. We have seen in §63 that,
+for a system of electrons, a definite value of the total spin of the system cor-
+responds to each type of permutational symmetry (i.e. to each Young dia-
+gram). Hence every stationary state of the atom is characterized also by the
+total spin S of the electrons.
+The energy level having given values of S and L is degenerate to a degree
+equal to the number of different possible directions in space of the vectors S
+and L. The degree of the degeneracy from the directions of L and S is re-
+spectively 2L+1 and 2S+1. Consequently, the total degree of the degener-
+acy of a level with given L and S is equal to the product (2L +1)(2S +1).
+In fact, however, the electromagnetic interaction of the electrons contains
+relativistic effects, which depend on their spins. These effects have the
+result that the energy of the atom depends not only on the absolute magni-
+tudes of the vectors L and S but also on their relative positions. Strictly
+speaking, when the relativistic interactions are taken into account the orbital
+angular momentum L and the spin S of the atom are not separately conserved.
+Only the total angular momentum J = L +Sis conserved; this is a universal
+and exact law which follows from the isotropy of space relative to a closed
+system. For this reason, the exact energy levels must be characterized by
+the values / of the total angular momentum.
+However, if the relativistic effects are comparatively small (as often
+happens), they can be allowed for as a perturbation. Under the action of
+this perturbation, a degenerate level with given L and S is “split” into a
+number of distinct (though close) levels, which differ in the value of the
+total angular momentum J. These levels are determined (in the first approxi-
+mation) by the appropriate secular equation (§39), while their wave functions
+(in the zeroth approximation) are definite linear combinations of the wave
+251

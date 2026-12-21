@@ -1,0 +1,40 @@
+§148 Inelastic collisions between fast electrons and atoms 627
+Formula (148.6) may therefore be written
+2\ 2
+don = &"(<) Beni
+The vector q plays an important part in the following calculations.
+Let us examine more closely its relation to the scattering angle 9 and to
+the energy E,—E, transferred in the collision. We shall see below that the
+most important collisions are those which cause scattering through small
+angles (9 < 1), with a transfer of energy which is small in comparison with
+the energy E = }mv? of the incident electron: E,—E, < E. The difference
+k—k’ is in this case also small (k—k' < hk), and
+Eq — Eo = h2(k2 — k'2)/2m = APR(k—k’)/m = ho(k—k’).
+Since 9 is small, we have from (148.7)
+g = (k—k’)?-+(k9)?,
+2{0>/2, (148.9)
+and finally
+q = V{(En—Eo)/ho}?-+(k3)*). (148.10)
+The minimum value of g is
+rain = (En — Eo)/hv. (148.11)
+In the region of small angles we can further distinguish between different
+regions depending cn the relation between the small quantities $ and
+vo/v, where vo is of the order of the velocity of the atomic electrons. If we
+consider energy transfers of the order of the energy «o of the atomic electrons
+(En—Eo ~ «0 ~ mv?), then for (v0/v)?<9<1 we have
+q = ko = (mvjh)9; (148.12)
+the first term under the radical in (148.10) can be neglected in comparison
+with the second. In this range of angles, therefore, g is independent of the
+energy transfer. For $ <1, q may be either large or small in comparison with
+1/ao (where ao is a quantity of the order of atomic dimensions). On the same
+assumption regarding the energy transfer we have
+qao ~ 1 for  ~ v/v. (148.13)
+Let us now apply the general formula (148.9) for small g (gao < 1,
+i.e. 9 € vo/v). In this case we can expand the exponential factors as series of
+powers of q:
+elte x 1-iq.ta = 1—igxe;
+we choose a coordinate system with the x-axis along the vector q. On
+substituting this expansion in (148.9), the terms containing 1 give zero, by
+the orthogonality of the wave functions J) and y,, and we obtain
+= 8n(£)*99 2. (2e\7 ado
+don = 8x( EY “Aicnld0>) (FE) lentes) (148.14)

@@ -1,0 +1,41 @@
+370 
+The Theory of Symmetry 
+§94 
+F I G . 
+4 0 
+can be at once obtained from those of the group Ο; five classes are the same 
+as those of the group O, while the remainder are: /, eight rotary-reflection 
+transformations S$ and Seb, 
+six rotary-reflection transformations 
+C^ok, 
+C4
+zoh 
+about axes of the fourth order, three reflections oh in planes horizontal 
+with respect to the axes of the fourth order, and six reflections σν in planes 
+vertical with respect to these axes. 
+X I I I , XIV. 
+The groups Y> Yh (the icosahedron groups) 
+These groups occur only exceptionally in Nature as symmetry groups of 
+molecules. Hence we shall here only mention that Υ is a group of 60 rotations 
+about the axes of symmetry of the icosahedron (a regular solid with twenty 
+triangular faces) or of the pentagonal dodecahedron (a regular solid with 
+twelve pentagonal faces); there are six axes of the fifth order, ten of the 
+third and fifteen of the second. T h e group Yn is obtained by adding a centre 
+of symmetry: Y^ = Υ χ C{, and is the complete group of symmetry trans­
+formations of the above-mentioned polyhedra. 
+This exhausts all possible types of point group containing a finite number 
+of elements. In addition, we must considerwhat are called continuous point 
+groups, which contain an infinite number of elements. This we shall do in 
+§98. 
+§94. R e p r e s e n t a t i o n s of groups 
+Let us consider any symmetry group, and let ψχ be some one-valued func­
+tion of the coordinates in the configuration space of the physical system 
+concerned. 
+Under the transformation of the coordinate system which 
+corresponds to an element G of the group, this function is changed into 
+obtained by adding to the group Ο a centre of symmetry: Oh = OxC,-. 
+T h e axes of the third order in the group Ο are thereby converted into rotary-
+reflection axes of the sixth order (the spatial diagonals of the cube); in 
+addition, another six planes of symmetry appear, passing through each pair 
+of opposite edges, and three planes parallel to the faces of the cube (Fig. 
+40). The group contains 48 elements divided among ten classes, which 

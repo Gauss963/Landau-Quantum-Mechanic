@@ -1,0 +1,92 @@
+§c 
+Legendre polynomials 
+657 
+They satisfy the differential equation 
+^ d l (
+s ' "
+9 ^ )
++ '
+( '
++
+1»
+p ' -
+0 
+«- 2> 
+The associated Legendre polynomials are defined by 
+r»m/ 
+m 
+· 
+m
+ 
+n
+ d mP / ( C 0 S 0) 
+P/m(cos Θ) = sin™ 0 
+1 V 
+' 
+(d cos 0)™ 
+1 
+d * +m 
+= _ L si nw 0 
+_ 
+(cos 2 0 - 1 ) ' , 
+(c.3) 
+2'/! 
+( d c o s 0 p " V 
+V
+ 
+; 
+or, equivalently, 
+/ T ( c o s 0) = (-lynJLtlUl 
+s i n - 5 - r - ^ j — 
+(cos2 0 - 1 ) ' , 
+(c.4) 
+( / - m ) ! 2 i/ ! 
+(d cos θ)
+1-
+1* 
+with m = 0, 1, 
+/. T h e associated polynomials satisfy the equation 
+-J-jLfane^VU'+l)-—>Γ = 0. 
+(c.5) 
+sin β d0 V 
+d* / 
+L 
+sin* θ] 
+' 
+V
+ 
+; 
+T h e normalization integral 
+-1 
+(μ = cos 0) for the Legendre polynomials is calculated by substituting (c.l) 
+and integrating / times by parts, which gives 
+ι 
+ι 
+izlL 
+[ (μΖ-\γ—(μ*-\γάμ 
+= 
+f (1 - μ2)1 
+άμ. 
+2 2 / ( / ! ) 2 j 
+V
+r 
+' άμ21 
+22l(l\)2 
+J 
+- 1 
+- 1 
+Substitution of u = i(l - μ) reduces this integral to Euler's beta function, 
+and the result is 
+ι 
+j V ^ P d ^ ^ - p 
+(c.6) 
+- 1 
+Similarly, it is easily seen that the functions Ρι(μ) 
+with different / are 
+orthogonal : 
+j Ρ ^ Ρ ^ μ ) 
+άμ 
+= 0, 
+/ φ /'. 
+(C.7) 
+-1 

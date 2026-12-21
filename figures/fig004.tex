@@ -1,0 +1,6 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-3.65,0)--(3.65,0) node[right] {$x$};
+\draw[axisline] (0,-2.6)--(0,1.55) node[above] {$U(x)$};
+\draw[profile,domain=-3.36:3.36,samples=121] plot (\x,{-1.92/cosh(.6*\x)^2});
+\node[below left] at (0,-1.96) {$-U_0$};
+\end{tikzpicture}%

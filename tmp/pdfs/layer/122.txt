@@ -1,0 +1,36 @@
+§33 Spherical waves 105
+The normal state of a particle moving in a centrally symmetric field is
+always the s state; for, if / # 0, the angular part of the wave function in-
+variably has nodes, whereas the wave function of the normal state can have
+no nodes. We can also say that the least possible eigenvalue of the energy,
+for a given /, increases with |. This follows from the fact that the presence
+of an angular momentum involves the addition of the essentially positive
+term A*I(141)/2mr?, which increases with /, to the Hamiltonian.
+Let us determine the form of the radial function near the origin. Here
+we shall suppose that
+lim U(r = 0. (32.14)
+We seek R(r) in the form of a power series in r, retaining only the first term
+of the series for small 7; in other words, we seek R(r) in the form R = con-
+stantxr’. Substituting this in the equation
+d(r3 dR/dr)/dr—K(1-+1)R = 0,
+which is obtained from (32.8) by multiplying by r? and taking the limit as
+r + 0, we find
+s(s1) = Ul-+1).
+Hence
+s=l or s =—(I+1).
+The solution with s = —(/+1) does not satisfy the necessary conditions;
+it becomes infinite for r = 0 (we recall that > 0). Thus the solution with
+s = remains, i.e. near the origin the wave functions of states with a given [
+are proportional to r!:
+Ri & constant x r!, (32.15)
+The probability of a particle's being at a distance between 7 and r+dr from
+the centre is determined by the value of r*|R|? and is thus proportional to
+r+), We see that it becomes zero at the origin the more rapidly, the
+greater the value of /.
+§33. Spherical waves
+The plane wave
+yp = constant xel/Ap.r
+describes a stationary state in which a free particle has a definite momentum p
+(and energy E = p?/2m). Let us now consider stationary states of a free
+particle in which it has a definite value, not only of the energy, but also of the
+absolute value and component of the angular momentum. Instead of the

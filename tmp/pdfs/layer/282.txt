@@ -1,0 +1,36 @@
+§70 The Thomas-Fermi equation 265
+The thick line in Fig. 23 shows the curve of x(x) for a neutral atom; below
+it are two curves for ions of different degrees of ionization. The quantity
+2/Z is shown graphically by the length of the segment intercepted on the
+axis of ordinates by the tangent to the curve at x = x9.
+10
+08)
+06
+X oa)
+oz
+Equation (70.7) also has solutions which are nowhere zero; these diverge
+at infinity. They can be regarded as corresponding to negative values of the
+constant ¢o. Figure 23 also shows two such curves of x(x); they lie above the
+curve for the neutral atom. At the point x = x,, where
+x(1)—a1x'(%1) = 0, (70.11)
+the total charge inside the sphere x < x, is zero (graphically, this point is
+evidently the one where the tangent to the curve passes through the origin).
+If we cut off the curve at this point, we can say that it defines x(x) for a neutral
+atom at whose boundary the charge density remains non-zero. Physically,
+this corresponds to a ‘‘compressed” atom confined to some given finite
+volume.t
+The Thomas-Fermi equation does not take account of the exchange inter-
+action between electrons. The effects which this involves are of the next
+order of magnitude with respect to Z-*/°, Hence an allowance for the ex-
+change interaction in the Thomas-Fermi method requires a simultaneous
+consideration of both these effects and others of the same order of magnitude. }
+PROBLEM
+Find the relation between the energy of the electrostatic interaction between electrons
+and that of their interaction with the nucleus in a neutral atom, using the Thomas-Fermi
+model.
+SoLuTion. The potential ¢¢ of the field due to the electrons is found by subtracting the
+potential Z:r of the nucleus from the total potential ¢. The energy of the interaction between
++ This approach may be useful in studving the equation of state of highly compressed
+mutter
+{ This has been done by A. 5. Kompaneets and ES Pavlovskii (Soviet Physics JETP 4,
+328, 1957) and by D. Kirzhnuts (ibid. 5, 64, 1338, 1957).

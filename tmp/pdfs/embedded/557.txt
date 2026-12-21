@@ -1,0 +1,56 @@
+540 
+Elastic Colliaons 
+Substituting the expression for F, we have finallyf 
+§131 
+/-^JVOO-I^MV 
+(131.7) 
+If the energy is so high that δ~|£/|έΐ/Λν <| 1, the Born approximation is 
+valid: expanding 5 - 1 « 2ίδ, we obtain from (131.7) 
+in accordance with (126.4). 
+Using the optical theorem (125.9), we can derive the total scattering cross-
+section from (131.7). T h e amplitude for scattering at zero angle is the value 
+off 
+for q = 0. We thus have 
+a = j 2 re (1 -S)d*p 
+= j 4 sin
+2 S(p) d
+2/>. 
+(131.8) 
+T h e integrand may be regarded as the scattering cross-section for particles 
+with impact parameter in the range d
+2/>.J 
+Formula (131.7) does not presuppose that the field has central symmetry. 
+It is instructive to see how this formula can be derived, for a centrally 
+symmetric field, directly from the exact general formula (123.11). 
+Under the conditions (131.1)—(131.3), the main role in the scattering is 
+played by the partial amplitudes with large angular momenta /. T h e quasi-
+classical condition is therefore satisfied for the wave functions, and we can 
+use formula (124.1) for Sj. Putting there r 0 « //*, r
+2 = s
+2 + /
+2/*
+2, we find 
+00 
+00 
+1
+ 
+h
+2 J 
+V ( A
+2- '
+2/ '
+2) 
+A
+2* J
+ 
+J 
+Ilk 
+0 
+t In the two-dimensional case, the scattering amplitude in the field U{x>z) 
+is determined, as in 
+§123, Problem, by the analogous formula 
+/=iJ~k\[S{*)~l]e""dx' 
+The square \/\'2 άφ is the scattering cross-section per unit length along the^-axis, and φ is the angle 
+of scattering in the x^-plane; cf. also §126, Problem 6. 
+t In §152 a generalization of formulae (131.7) and (131.8) to the case of scattering by a 
+system of particles will be given. 

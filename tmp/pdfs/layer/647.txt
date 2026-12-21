@@ -1,0 +1,38 @@
+630 Inelastic Collisions §148
+can be obtained, and we can deduce only that o» is inversely proportional to
+the square of the velocity:
+Gn = constant/t?, (148.19)
+This follows at once from the general formula (148.9), according to which
+do, is proportional to 1/2? for g ~ 1/ap.
+Let us determine the cross-section do, for inelastic scattering into a
+given element of solid angle regardless of the state entered by the atom.
+To do this, we have to sum the expression (148.9) for all 2 # 0, i.e. over all
+the states of the atom (of both the discrete and the continuous spectrum)
+except the normal state. We omit from consideration the ranges of large
+and small angles, and suppose that 1 > $ > (vo/v)?. Then, by (148.12),
+qis independent of the amount of energy transferred.t
+‘The latter circumstance makes it easy to calculate the total inelastic collision
+cross-section, i.e. the sum
+dor = don = m°(F) > KKnl emrjore
+Fer} ms
+2\2
+= (=) > lead emr]0y2, (148.20)
+Fey)
+To do so, we note that, for any quantity f, we have by the multiplication rule
+for matrices
+B | foal? = Efonfon® = Efonlf*)no = (1/*).
+The summation here is over all n, including n = 0. Hence
+nzol Fon)? = & | fon|*—| fool? = (ff*)oo—| foo]. (148.21)
+Applying this relation for f = © e~‘*e, we have
+2\2
+dor = (22)* (ez e-enl2y—|cx e-ierey|2}22 (148,22)
+mot e * yy
+where <...> denotes averaging with respect to the normal state of the atom
+(i.e. taking the diagonal matrix element 00). The mean value (Z e-!*"e) is,
+by definition, the atomic form factor F(q) for the atom in the normal state.
+In the first term in the braces we can write
+ims = Z+ aye.
++ The summation in (148.9) is taken over states with En—Z» > ¢ also, for which (148.12)
+does not hold. However, the effective cross-section for transitions with a large energy transfer
+is relatively small, and these terms in the sum are unimportant. The condition $ € 1 is
+imposed so that the exchange effects need not be taken into account.

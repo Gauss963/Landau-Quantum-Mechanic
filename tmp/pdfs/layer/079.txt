@@ -1,0 +1,42 @@
+62 Schrodinger’s Equation §21
+mined by the second-order equation (21.1), and both of the two independent
+solutions of this equation satisfy the necessary conditions at infinity (whereas,
+for instance, in the previous case one of the solutions became infinite as
+x + —oo, and therefore had to be rejected). The asymptotic form of the
+wave function as x + +00 is
+b = ayer + a,e-thz, (21.8)
+and similarly for x + —0oo. The term e'** corresponds to a particle moving
+to the right, and e~*** corresponds to one moving to the left.
+Let us suppose that the function U(x) is even [U(—x) = U(x)]. Then
+Schrédinger’s equation (21.1) is unchanged when the sign of the co-
+ordinate is reversed. It follows that, if (x) is some solution of this equation,
+then (x) is also a solution, and coincides with (x) apart from a constant
+factor: ¥(—x) = cp(x). Changing the sign of x again, we obtain ¢(x) =
+cp(x), whence c = +1. Thus, for a potential energy which is symmetrical
+(relative to x = 0), the wave functions of the stationary states must be either
+even [Y(—x) = ¢(x)] or odd [Y—(x) = —Y(x)].t In particular, the wave
+function of the ground state is even, since it cannot have a node, while an
+odd function always vanishes for x = 0 [¥(0) = —4(0) = 0].
+To normalize the wave functions of one-dimensional motion (in a continu-
+ous spectrum), there is a simple method of determining the normalization
+coefficient directly from the asymptotic expression for the wave function for
+large values of |x|.
+Let us consider the wave function of a motion infinite in one direction,
+x + o, The normalization integral diverges as x > 00 (as x — 0, the
+function decreases exponentially, so that the integral rapidly converges).
+Hence, to determine the normalization constant, we can replace by its
+asymptotic value (for large positive x), and perform the integration, taking as
+the lower limit any finite value of x, say zero; this amounts to neglecting a
+finite quantity in comparison with an infinite one. We shall show that the
+wave function normalized by the condition
+body de = (Ef) = 2nh (pp), (21.9)
+2nh
+where p is the momentum of the particle at infinity, must have the asymptotic
+form (21.5) witha = 2
+bp © 2 cos (kx+8) = eflke+s) 4 ¢-tke +8), (21.10)
+Since we do not intend to verify the orthogonality of the functions corre-
++ In this discussion it is assumed that the stationary state is not degenerate, i.e. the motion
+is not infinite in both directions. Otherwise, when the sign of x is changed, two wave functions
+belonging to the energy level concerned may be transformed into each other. In this case,
+however, although the wave functions of the stationary states need not be even or odd, they
+can always be made so (by choosing appropriate linear combinations of the original functions).

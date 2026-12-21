@@ -1,0 +1,87 @@
+Formulae (d.14) and (d.16) give the asymptotic expansion of the function 
+F(a, y, *). 
+662 
+Mathematical Appendices 
+§d 
+This formula is obtained by applying Cauchy's formula to the integral derived 
+from (d.8) by the substitution t 
+z — t. 
+The polynomials F(—n, m, z\ 0 < m < n, are (apart from a constant 
+factor) the generalized Laguerre polynomials 
+Ln
+m{z) 
+= ( - 1 ) " 
+J
+*0 2 
+F ( - [ n - m ] ti t i + l t* ) 
+m!(fl—m)! 
+rz! 
+d" 
+= 
+^ 
+(*-**»-·») 
+(n—m)! 
+d s
+w 
+«! 
+d
+n"
+m 
+= ( - l )
+m 
+(*ζ-™ 
+(e-*zn). 
+(d.13) 
+(«—m)\ 
+dzn"m 
+The polynomials L n
+m for m = 0 are denoted by £ n(*) and are called simply 
+Laguerre polynomials; from (d.13) we have 
+d» 
+L„(*) = e* —{e-W). 
+dzn 
+The integral representation (d.8) is convenient for obtaining the asymptotic 
+expansion of the confluent hypergeometric function for large z. We deform 
+the contour into two contours C\ and C% (Fig. 56), which pass round the points 
+/ = 0 and t = ζ respectively; the lower branch of C 2 and the upper branch of 
+Q are supposed to join at infinity. T o obtain an expansion in inverse powers 
+of zy we take (—*)-* outside the parenthesis in the integrand. In the integral 
+along the contour C2, we make the substitution t 
+t+z\ 
+the contour C2 
+is thereby transformed into Cv 
+We thus represent the formula (d.8) as 
+T(y) 
+F ( W ) 
+= 
+—^{-ζΥ*0{*,*-γ+\%-ζ)+ 
+r ( y - a ) 
++ — Ar«-rC(y-«, 1-«,*), 
+(d.14) 
+Γ(α) 
+where 
+Γ(1-0) Γ / 
+ί \ -
+G(a,/3,*) = - ^ τ ^ | 
+^
+t
+d
+i- 
+(d.15) 
+In raising —2 and ζ to powers in the formula (d. 14) we must take the argu­
+ments which have the smallest absolute value. Finally, expanding (1 +*/*)-" 
+in the integrand in powers of tjz and applying formula (d.7), we have for 
+G(a, jS, z) the asymptotic series 
+<φ 
+α(α+1)005+1) 
+β(*9β,ζ) 
+= 1 + — +
+ 
+V
+ 
+; P V
+P 
+' + .... 
+(d.l6> 
+1!* 
+2!*2 

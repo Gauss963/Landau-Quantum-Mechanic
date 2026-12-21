@@ -1,0 +1,32 @@
+§99 
+Two-valued 
+representations 
+of finite point groups 
+397 
+P R O B L E M 
+Determine how the levels of an atom (with given values of the total angular momentum J) 
+are split when it is placed in a field having the cubic symmetry! O. 
+SOLUTION. 
+T h e wave functions of the states of an atom with angular momentum / and 
+various values Mj give a (2J + l)-dimensional reducible representation of the group O, with 
+characters determined by the formula (98.3). Decomposing this representation into irreduc­
+ible parts (one-valued for integral / and two-valued for half-integral / ) , we at once find the 
+required splitting (cf. §96). 
+We shall list the irreducible parts of the representations corres­
+ponding to the first few values of / : 
+7 = 0 
+Ax 
+1/2 
+Ει 
+1 
+Fx 
+3/2 
+G' 
+2 
+E+F, 
+5/2 
+Et'+G' 
+3 
+t For example, an atom in a crystal lattice. The presence or absence of a centre of symmetry in 
+the symmetry group of the external field is immaterial to this problem, since the behaviour of the 
+wave function on inversion (the parity of the level) is unrelated to the angular momentum J. 

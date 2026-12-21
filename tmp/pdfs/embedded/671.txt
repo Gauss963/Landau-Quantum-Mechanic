@@ -1,0 +1,40 @@
+654 
+Mathematical Appendices 
+§b 
+§b. The Airy function 
+T h e equation 
+y'-xy 
+« 0 
+(b.l) 
+is of Laplace's type (see §a). Following the general method, we form the 
+functions 
+P = t \ 
+Q = - 1 , 
+Ζ = - e - ' a/ 3 , 
+V = 
+e*-*l\ 
+so that the solution can be represented in the form 
+y(x) = constant χ j e**-f* dr. 
+(b.2) 
+c 
+The path of integration C must be chosen so that the function V vanishes 
+at both ends of it. These ends must therefore go to infinity in the regions 
+of the complex plane of / in which re r
+3 > 0 (the shaded regions in Fig. 54). 
+c 
+F I G . 
+5 4 
+A solution finite for all χ is obtained by taking the path C as shown in the 
+figure. 
+It can be displaced in any manner provided that the ends of it go to 
+infinity in the same two shaded sectors (I and III in Fig. 54). We notice that, 
+by taking a path which lay in sectors III and II (say), we should obtain a 
+solution which becomes infinite as χ 
+oo. 
+Deforming the path C so that it goes along the imaginary axis, we obtain 
+the function (b.2) in the form (substituting t = 
+iu) 
+00 
+Φ(χ) = — 
+Γ cos(K*+i«3) du. 
+(b.3) 

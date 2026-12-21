@@ -1,0 +1,70 @@
+§42 
+Transitions under the action of a periodic perturbation 
+151 
+T h e required transition probability for one of the two electrons in the /C-shell is, by (41.2), 
+7 
+die - 2| j 
+d/| d* 
+" 
+An* 
+to calculate the integral, we include in the integrand an additional damping factor e~u 
+with 
+A > 0, and then make λ 
+0 in the result. T o calculate the matrix element of Σ = r cos tf, 
+we note that, since the orbital angular momentum in the initial state is / = 0, cos θ has a non­
+zero matrix element only for the transition to a state with / «• 1, and 
+Kcosffeip - 4 
+and 
+leatP-iM
+5. 
+Calculating rot by means of the radial functions Ron and Rtu 
+we find 
+2 » ( 4 - 2 Z ) V 
+dto 
+: 
+: 
+J(klZ)k dA, 
+3Λ*Ζ·(1+ 
+the function / being as in Problem 4. 
+§42. Transitions under the action of a periodic perturbation 
+The results are different for the probability of transitions to the states of 
+the continuous spectrum under the action of a periodic perturbation. 
+Let 
+t If the difference A—2Z 
+is small, it may be necessary to take account of the next (quad-
+rupole) term also. 
+compared with that of the /C-electron, but the time which it takes to leave the nucleus is small 
+in comparison with the time of revolution of the electron (A. B. Migdal 1941, J. S. Levingcr 
+1953). 
+SOLUTION. 
+After the emergence of the α-particle, the perturbation acting on the electron 
+it adiabatic T h e required effect ia therefore determined essentially by the interval of time 
+close to the "instant of application" of the perturbation which destroys the adiabaticity, when 
+the α-particle, leaving the nucleus and moving freely, is still at a distance small compared with 
+the radius of the /C-orbit. T h e perturbation V which causes the ionization of the atom is 
+here represented by the deviation of the combined field of the nucleus and the α-particle 
+from the purely Coulomb field Z\r. 
+T h e dipole moment of two particles with atomic weights 
+4 and 
+4, and charges 2 and Z — 2 , at a distance vt apart (where ν is the relative velocity of 
+the nucleus and the α-particle), is 
+2 ( Λ - 4 ) - ( Ζ - 2 ) 4 
+2(Λ-2Ζ) 
+vt 
+vt. 
+A 
+A 
+Hence the dipole term in the field of the nucleus and the α-particle ist 
+2(Λ-2Ζ) 
+ζ 
+V » 
+VI—, 
+A 
+r* 
+where the *-axis is in the direction of the velocity v. T h e matrix element of this perturbation 
+reduces to that of z: 
+taking the matrix element of the equation of motion of the electron 
+ϊ = — Zz/r3, 
+we obtain 
+Wr*W " 
+(E-E&zotlZ. 

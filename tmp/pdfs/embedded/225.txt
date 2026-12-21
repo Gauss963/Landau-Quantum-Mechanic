@@ -1,0 +1,76 @@
+208 
+Spin 
+§56 
+spinor components φ
+1, φ
+2 (with superscripts), the covariant components (with 
+subscripts), defined by 
+Φι = Φ
+2, 
+Φζ = 
+(56.8) 
+T h e invariant combination (56.4) of the two spinors may also be written as a 
+scalar product 
+Φ
+λΦχ - φ
+ιΦι + φ
+2φι = φΐφ*-φψ\ 
+(56.9) 
+here and below, summation over repeated (dummy) indices is implied, as in 
+tensor algebra. We may note the following rule which has to be borne in 
+mind in spinor algebra. We have 
+Φ
+λφχ — Φ*Φι + Φ
+2Φ%
+ = 
+— Φιφ
+2Φιφ* 
+· 
+T h u s 
+φ
+λΦχ = -ΦΑΦ
+1. 
+(56.10) 
+Hence it is evident that the scalar product of any spinor with itself is zero: 
+φ
+λφ, 
+= 0. 
+(56.11) 
+According to the foregoing discussion, the quantities φι and φζ are 
+transformed as φ
+1* and φ
+2*> i.e. 
+Φ'χ = (0·ψ)λ. 
+(56.12) 
+T h e product Ό*φ may also be written as φΰ*, with the transposed matrix 0*. 
+Since 0 is unitary, we have U* = U~
+l> so that φ'χ = (φΟ~
+ι)χ orf 
+Φχ - (Φ'0)λ. 
+(56.13) 
+Analogously to the transition from vectors to tensors in ordinary tensor 
+algebra, we can introduce the idea of spinors of higher rank. Thus, a quantity 
+φ
+χρ, having four components which are transformed as the products φ
+χφ* 
+of the components of two spinors of rank one, is called a spinor of rank two. 
+Besides the contra variant components φ
+λι* we can consider the covariant 
+components φχ^ and the mixed components φ χ* which are transformed as 
+the products φχφμ and φχφ* respectively. Spinors of any rank are similarly 
+defined. 
+T h e transition from contravariant to covariant spinor components and 
+vice versa may be written 
+Φ χ - ίχμΦ
+μ> 
+Φ
+λ = &
+μ* Φ* 
+(56.14) 
+where 
+(gx,) ' 
+' (°_ι 
+I) 
+(56.15) 
+t T h e notation φΟ (with φ to the left of 0) denotes that the components {φχφ%) as a row 
+are multiplied by the columns of the matrix 0. 

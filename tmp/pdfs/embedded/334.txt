@@ -1,0 +1,56 @@
+§82 
+Vibrational and rotational structures of singlet terms 
+317 
+energy as a function of r, which must appear in the effective potential energy 
+UK(r). 
+T h u s 
+UK(r) 
+= 
+tf(r)+B(r)(K-L)«, 
+(82.2) 
+where the line denotes the average mentioned. 
+Let us carry out the averaging for a state in which the molecule has a 
+definite value of the square of the total angular momentum Κ 2 = ΛΓ(ΑΓ+ 1) 
+(where Κ is integral) and a definite value of the component of the electron 
+angular momentum along the axis of the molecule (the 2-axis) Lz = A. 
+Expanding the parenthesis in (82.2), we have 
+UK(r) = U(r) + B(r)K(K+ l ) - 2 £ ( r ) L. K + B ( r ) P . 
+(82.3) 
+The last term depends only on the electron state and does not contain the 
+quantum number K\ it may be simply included in the energy U(r). 
+We shall 
+show that the same is true of the term preceding it. 
+If the component of the angular momentum along an axis has a definite 
+value, the mean value of the angular momentum vector is also along that axis; 
+see the end of §27. If η denotes a unit vector along the *-axis, we therefore 
+have L = An. In classical mechanics, the angular momentum of rotation of a 
+system of two particles, such as nuclei, is r χ ρ, where r = r n is the radius 
+vector between the two particles and ρ the momentum of their relative 
+motion. 
+This quantity is perpendicular to n. 
+In quantum mechanics, 
+the same will be true of the operator of the angular momentum of rotation 
+of the nuclei: ( K - L ) . n = 0, or K.n = L.n. Since the operators are equal, 
+so of course are their eigenvalues, and, since n.L = Lz = A, we have 
+Κ . η = Λ. 
+(82.4) 
+Thus, in the term before the last in (82.3), L.K = η.ΚΛ = Λ 2, and is 
+independent of K. 
+Redefining the function C/(r), we can finally write the 
+effective potential energy as 
+UK(r) = U(r) + B(r)K(K +1). 
+(82.5) 
+From the equation Kz 
+= Λ it follows that, for a given value of Λ, the 
+quantum number Κ can take only values 
+Κ 
+^ Λ . 
+(82.6) 
+On solving the one-dimensional Schrodinger's equation with the potential 
+energy (82.5), we obtain a series of energy levels. We arbitrarily number these 
+levels (for each given K) 
+in order of increasing energy, using a number 
+ν = 0, 1, 2,... ; ν = 0 corresponds to the lowest level. 
+T h u s the motion 
+of the nuclei causes a splitting of each electron term into a series of levels 
+characterized by the values of the two quantum numbers Κ and i\ 

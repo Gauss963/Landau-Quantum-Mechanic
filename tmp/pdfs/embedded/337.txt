@@ -1,0 +1,87 @@
+320 
+The Diatomic Molecule 
+§82 
+P R O B L E M 
+Determine the accuracy of the approximation 
+which gives the separation of the electron 
+and nuclear motions in a diatomic 
+molecule. 
+SOLUTION. T h e total Hamiltonian of the molecule may be written Ω = iV + i ? e/ , where 
+Tr = p 2/ 2 M is the operator of the kinetic energy of the relative 
+motion of the nuclei 
+(p = —ihd\cr\ 
+r is the radius vector joining the nuclei; Μ is the reduced 
+mass). 
+T h e 
+Hamiltonian Hei 
+includes the operators of the kinetic energy of the electrons, the potential 
+energy of their Coulomb interaction with one another and with the nuclei, and the energy 
+of the Coulomb interaction of the nuclei.f 
+T h e solution of Schrodinger's 
+equation 
+βφ - (Ττ+Β„)φ = Εφ 
+( 1 ) 
+is sought in the form 
+φ-Σ 
+xJLiHJ.1. r). 
+( 2 ) 
+f T h e Hamiltonian A relates to a frame of reference in which the centre of mass of the 
+whole molecule is at rest ( P N + P « = 0 , where P „ is the total m o m e n t u m of the two nuclei, and 
+Pe that of the electrons). 
+Wre do not, however, include in it the term corresponding to the 
+kinetic energy of the motion of the centre of mass P N
+2/ 2 ( M i + M 2) = Ρe*/2(Mi 
++ M 2 ) . This 
+term is certainly small, in the ratio m/ΛΖ, compared with the kinetic energy of the electrons. 
+approximations, we should obtain the levels Ε as an expansion in powers of the 
+quantum numbers Κ and v. 
+We shall calculate here the next approximation after (82.8). To do this, 
+we must continue the expansion of U(r) in powers of ξ up to terms of the 
+fourth order (cf. the problem of an anharmonic oscillator in §38). Similarly, 
+the expansion of the centrifugal energy is extended as far as the terms in ξ
+2. 
+We then obtain 
+UK(r) 
+= 
+VMM^H
+2+{h
+2ilMr
+2)K(K^\)^ 
+^ae^^(h
+2IMre^K(K+\)i+(3h^2Mr^K(K+l)i^ 
+(82.13) 
+Let us now calculate the correction to the eigenvalues (82.8), regarding the 
+last four terms in (82.13) as the perturbation operator. Here it is sufficient, 
+for the terms in ξ
+2 and £
+4, to take the first approximation of perturbation 
+theory, but for those in ξ and ξ
+3 we must calculate the second approximation, 
+since the diagonal matrix elements of ξ and ξ
+3 vanish identically. All the 
+matrix elements needed for the calculation are derived in §23 and in §38, 
+Problem 3. As a result, we obtain an expression which is usually written in 
+the form 
+Ε - £ #
+Ι+ Α ω / ζ ; + ί ) - * # ^ 
+(82.14; 
+where 
+Bv - B4—<t9{v+\) ΞΞ B0-*jt>. 
+(82.15) 
+The constants x€> Be, 
+<xe, De are related to the constants appearing in (82.13) 
+by 
+B. = A»/27, 
+D, = W / Α ' ω Λ 
+. « £ / _ * _ 
+/ _ 2 — \ 
+_ _ L / _ i _ y r i _ ΐ _ _ . ι 
+hut 
+\Μω*Ν 
+MBt 
+J 
+2Ηω.\Μω§/ 
+L2 Μ ω* 
+J 
+(82.16) 
+The terms independent of ν and Κ are included in Etl. 

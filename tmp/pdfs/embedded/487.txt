@@ -1,0 +1,62 @@
+where φ€(0) is the potential of the field at the centre of the atom due to its electron envelope. 
+In the Thomas-Fermi model ^ e(0) = —1 - 8 0 Z 4 / 3m f 3/ / i 2 (see (70.8)), so that 
+H|„ d 
+« 
+-0·60(*2/Λ<:)2Ζ«/3Η 
+- 
+- 3 · 2 χ 1 0 - * Ζ < / 3 Η . 
+§114. Spin in a variable m a g n e t i c 
+field 
+Let us consider an electrically neutral particle having a magnetic moment, 
+and situated in a magnetic field which is uniform but varies with time. 
+We may have in mind either an elementary particle (a neutron) or a complex 
+one (an atom). T h e magnetic field is supposed so weak that the magnetic 
+energy of the particle in the field is small compared with the intervals between 
+its energy levels. Then we can consider the motion of the particle as a whole, 
+its internal state being given. 
+Let s be the operator of the * 'intrinsic*' angular momentum of the particle— 
+the spin of an elementary particle, or the total angular momentum J for an 
+atom. 
+The magnetic moment operator can be represented in the form 
+(111.1). T h e Hamiltonian for the motion of a neutral particle as a whole can 
+be written 
+7? = - O A / * ) I . H ; 
+(114.1) 
+t T h i s expression corresponds to the Larmor precession of the electron envelope of the 
+atom round the direction of the external magnetic field; see Fields, 
+§ 4 5 . 
+470 
+Motion in a Magnetic Field 
+§114 
+(M = Mj), 
+or finally 
+ΛΕ =
+—
+j 
+— 
+[ y ( y +l ) + A'(A"+l)-.S(.S+ 1)1 + 
++ [7(7+ 1)-λ'(λ'+1) + 5 ( 5 + 
+1 ) ] | / / Λ Λ 
+PROBLEM 4 . 
+A diamagnetic atom is in an external magnetic field. Determine the strength 
+of the induced magnetic field at the centre of the atom. 
+S O L U T I O N . 
+For 5 = L = 0 the Hamiltonian contains no perturbation linear in the field, 
+and so the wave function of the atom involves no correction of the first order with respect 
+to the magnetic field. T h e change j ' in the electron current in the atom induced by the 
+external magnetic field is due (again in the first approximation with respect to H) only to the 
+addition of the term (\e\jmc)K to the electron velocity operator. We therefore havef 
+j' = -p(ez;me)A 
+= - p(e* lmc)H χ r, 
+(1) 
+where ρ is the electron density in the atom. T h e magnetic field produced at the centre of the 
+atom by this additional current is 
+H , „ d = - l j - ^ r ; 
+cf. (121.8). Substituting (1) and averaging in the integrand over the directions of r, we obtain 
+H . n d = 
+- r ^ H 
+[-AV 
+3mc2 
+J r 
+= ^ < 0 ) H , 
+(2) 

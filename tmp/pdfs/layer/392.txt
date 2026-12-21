@@ -1,0 +1,38 @@
+§94 Representations of groups 375
+and let the numbers a‘), a’), ... , a‘") indicate how many times the cor-
+responding irreducible representations are contained in it, so that
+Atle =f (94.14)
+where fg are the dimensions of the irreducible representations. Then the
+characters x(G) can be written
+x(G) = Earya(a. (94.15)
+Multiplying this equation by y°(G)* and summing over all G, we have by
+(94.10)
+1
+ao = Bx) (94.16)
+Let us consider a representation of dimension f = g, given by the g
+functions Gy, y% being some general function of the coordinates (so that
+all the g functions Gy obtained from it are linearly independent); such a
+representation is said to be regular. It is clear that none of the matrices of
+this representation will contain any diagonal elements, with the exception of
+the matrix corresponding to the unit element; hence x(G) = 0 for G # E,
+while x(E) = g. Decomposing this representation into irreducible ones, we
+have for the numbers a“), by (94.16), the values a) = (I/g)gf® = f®, i.e.
+each irreducible representation is contained in the reducible one under
+consideration as many times as its dimension. Substituting this in (94.14),
+we find the relation
+AP+fh+ . $f2 = 85 (94.17)
+the sum of the squared dimensions of the irreducible representations of a
+group is equal to its order.t Hence it follows, in particular, that for Abelian
+groups (where r = g) all the irreducible representations are of dimension one
+A=h=.=f= 1).
+We may also remark, without proof, that the dimensions of the irreducible
+representations of a group divide its order.
+In practice, the decomposition of a regular representation into irreducible
+parts is made by means of the formula
+wo =f > GC. (94.18)
+8G
+It is easy to verify that the functions ¥4(i = 1, 2, ..., f,) represented by
+this formula with a given value of & are transformed according to
+Chi? =F Gu WW,
++ It may be mentioned that, for point groups, equation (94.17) for given r and g can in
+practice be satisfied in only one way by a set of integers fy, .... fr-

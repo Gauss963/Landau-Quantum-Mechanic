@@ -1,0 +1,36 @@
+§d The confluent hypergeometric function 661
+Since F(a, y, 0) = 1, it is evident that
+rT
+F(a,y,2) = we J ef(t—2z)-are-7 dt. (4.8)
+c
+The integrand in (d.5) has singular points at t = Oand ¢ = 1. If re(y—a)
+> 0, and y is not a positive integer, the path of integration can be taken as a
+contour C’ starting from the point t = 1, passing round the point t= 0
+in the positive direction, and returning to t = 1 (Fig. 57); for re(y—a) > 0,
+the function V(t) returns to its original value of zero on passing round such a
+contour.t The integral thus defined again has no singularity for z = 0,
+and is related to F(a, y, z) by
+1 P(l—a«)P(y)
+= = 2(—f)e-l(] — a=! n .
+Play,2) = —F— T=) ett(—1)e-1(1—t)r-#-1 de (4.9)
+The following remark should be made concerning the integrals (d.8), (d.9).
+For non-integral « and y, the integrands are not one-valued functions.
+Their values at each point are supposed chosen in accordance with the con-
+dition that the complex quantity which is raised to a power is taken with the
+argument whose absolute value is least.
+We may notice the useful relation
+F(a,y,2) = &#F(y—a,y, -2); (d.10)
+which is obtained at once by substituting ¢ > ¢+z in the integral (d.8).
+We have already remarked that, if « = —n, where n is a positive integer,
+the function F(a, y, 2) reduces to a polynomial. A concise formula can be
+obtained for these polynomials. Making in the integral (d.9) the substitution
+t+ 1—t/z and applying Cauchy’s formula to the resulting integral, we find
+1 ds
+F(=n, y, 2) = ———————2! "et —(e #27481), (d.11)
+(ona) y+). (y-+n=1) dan
+If also y = a positive integer m, we have the formula
+(=1)"-1 dm+n-1
+F(—n,m,z) = (e-t2"), (d.12)
+m(m-+1)...(m-n—1) dam+n-1
++ Ify is a positive integer, C’ can be any contour which passes round both the points ¢ = 0
+andt = 1

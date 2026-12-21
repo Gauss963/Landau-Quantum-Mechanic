@@ -1,0 +1,105 @@
+vi
+§29.
+§30.
+§31,
+§32.
+§33.
+§34.
+§35.
+§36.
+§37.
+§38.
+§39.
+$41.
+$42.
+43.
+§45,
+$47.
+$48.
+49.
+§50.
+§51.
+§52.
+§53.
+§54.
+§55.
+§56.
+§57.
+§58.
+§59.
+§61.
+§62.
+Contents
+Matrix elements of vectors
+Parity of a state
+Addition of angular momenta
+Vv. MOTION IN A CENTRALLY SYMMETRIC FIELD
+Motion in a centrally symmetric field
+Spherical waves
+Resolution of a plane wave
+Fall of a particle to the centre
+Motion in a Coulomb field (spherical polar coordinates)
+Motion in a Coulomb field (parabolic coordinates)
+VI. PERTURBATION THEORY
+Perturbations independent of time
+The secular equation
+Perturbations depending on time
+Transitions under 2 perturbation acting for a finite time
+Transitions under the action of a periodic perturbation
+Transitions in the continuous spectrum
+The uncertainty relation for energy
+Potential energy as a perturbation
+VII. THE QUASI-CLASSICAL CASE
+The wave function in the quasi-classical case
+Boundary conditions in the quasi-classical case
+Bohr and Sommerfeld’s quantization rule
+Quasi-classical motion in a centrally symmetric field
+Penetration through 2 potential barrier
+Calculation of the quasi-classical matrix elements
+The transition probability in the quasi-classical case
+Transitions under the action of adiabatic perturbations
+VIII. SPIN
+Spin
+The spin operator
+Spinors
+The wave functions of particles with arbitrary spin
+The operator of finite rotations
+Partial polarization of particles
+Time reversal and Kramers’ theorem
+IX. IDENTITY OF PARTICLES
+The principle of indistinguishability of similar particles
+Exchange interaction
+92
+96
+99
+102
+105
+112
+114
+17
+129
+133
+138
+142
+146
+151
+154
+157
+159
+164
+167
+170
+175
+179
+185
+191
+195
+199
+203
+206
+210
+215
+221
+223
+227
+230

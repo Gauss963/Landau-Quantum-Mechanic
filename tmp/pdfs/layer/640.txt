@@ -1,0 +1,43 @@
+§147 Behaviour of cross-sections near the reaction threshold 623
+Coulomb attraction forces act between the particles A and B, rRp* is the
+Coulomb wave function which is asymptotically proportional to ef at
+infinity. In a Coulomb repulsion field this function is given by the sum.
+Go+iFo, with Go and Fo as in (138.4) and (138.7). The change to an attractive
+field is effected by simultaneously reversing the signs of k and 7. Making
+this change and calculating the logarithmic derivative (see §138), we have}
+A= tee ~ t {rem si[o(Z)+0(-2)]}. (147.13)
+Here kp is assumed real, so that the formula pertains to the region above the
+threshold. For ky > 0, the tirst term in (147.13) tends to i, and the second
+tends to zero (see the fourth footnote to §138). Thus we have above the thresh-
+old
+Asi (E> E). (147.14)
+‘The passage to the region below the threshold is achieved by replacing & by ix,
+which gives from (147.13) with « > Ol
+A= —cot(m/xe) (E< Ei). (147.15)
+These formulae solve the problem under consideration. The elastic
+scattering cross-section is
+Oe = whg-*| Soa — 1|?.
+Above the threshold we have
+1+98
+= mn A 7,
+Sea= et (E> &) (147.16)
+like the reaction cross-section, the scattering cross-section is constant in this
+region. The condition |Saa| < 1 signifies that im B > 0.
+Below the threshold
+B—tan(n/xo)
+B® —tan(n/xo)
+This expression has an infinite number of resonances whose density increases
+towards the point E = E;. The resonance energies are the roots of the
+expression
+Saa = ei”
+(147.17)
+Saa = —1, i.e. re e*(B—tan (7/xo)] = 0;
++ In what follows we use Coulomb units. The change in sign of k and r corresponds
+formally to a change in sign of the Coulomb unit of length.
+1 To simplify the subsequent formulae, we omit from the expression in the braces the real
+constant —log 2r,—2C, which is independent of ko; this amounts to an unimportant re-
+definition of the complex quantity 8 and the real quantity 7 in (147.12).
+|| The first term in (147.13) gives —4 cot (m/«») + $i, and the expression in the braces tends
+to 47 cot(n/x»)+ him. Here we have used the formula y(x)—¥(—x) = —7 cot mx—ljx,
+which can be obtained by logarithmic differentiation of the well-known relation I(x)I'(—x) =
+—1/x sin mx, and the limiting expression 4(x) © log x—1/2x as x + 00.

@@ -1,0 +1,45 @@
+456 
+Motion in a Magnetic Field 
+§111 
+In non-relativistic quantum mechanics, the magnetic field may be regarded 
+as an external field only. The magnetic interaction between the particles is a 
+relativistic effect, and a consistent relativistic theory is needed to take it into 
+account. 
+In the classical theory, the Hamilton's function of a charged particle in an 
+electromagnetic field is 
+" - έΗ Α) 2 +*· 
+where φ is the scalar and A the vector potential of the field, and ρ the general­
+ized momentum of the particle; see Fields, §16. If the particle has no spin, 
+the transition to quantum mechanics can be made in the usual manner: the 
+generalized momentum must be replaced by the operator ρ = - ihV, 
+and 
+we obtain the Hamiltonianf 
+/? = ^ ( p - ' - a J W 
+(111.3) 
+If, on the other hand, the particle has a spin, this procedure does not suffice. 
+This is because the intrinsic magnetic moment of the particle interacts 
+directly with the magnetic field. In the classical Hamilton's function, this 
+interaction does not appear, since the spin, which is a purely quantum effect, 
+vanishes in the limit of classical mechanics. T h e correct expression for the 
+Hamiltonian is obtained by including in (111.3)an extra term—fi.H corres­
+ponding to the energy of the magnetic moment μ in the field H. Thus the 
+Hamiltonian of a particle having a spin isj 
+# = ^(ρ-'-Α^-μ.Η 
++ βφ. 
+(111.4) 
+In expanding the square (p—e\A/c)
+2, we must bear in mind that p does not 
+in general commute with the vector A, which is a function 
+of 
+the 
+coordinates. Hence we must write 
+8 = ^2/2m-(^/2mi)(A.^-hp.A)+e2A2/2mc2--0i/j)§.H+ U. (111.5) 
+According to the rule (16.4) for the commutation of the momentum operator 
+with any function of the coordinates, we have 
+p . A - A . £ = -iTUivA. 
+(111.6) 
+t The generalized momentum is here denoted by the same letter ρ as the ordinary momen­
+tum (and not by Ρ as in Fields, §16), in order to emphasize that it corresponds to the same 
+operator. 
+X There should be no misunderstanding here caused by the use of the same letter for the 
+field and the Hamiltonian, since the latter always has a circumflex over it. 

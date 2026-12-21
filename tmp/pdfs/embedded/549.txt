@@ -1,0 +1,51 @@
+532 
+Elastic Collisions 
+§129 
+A W 
+1 
+= 
+(_ l ) I +i 
+——{21+ l)PKcos0) 
+(128.17) 
+Im 
+/s-r-|£o| 
+instead of (128.11). 
+§129. T h e dispersion relation 
+In the previous section we have studied the analytical properties of the 
+partial scattering amplitudes with given values of /, and have seen that these 
+properties are complicated by the possible appearance of 
+"redundant" 
+singularities and non-regularity at infinity. T h e total amplitude, regarded as 
+a function of energy for given values of the scattering angle, evidently has 
+similar properties. T h e scattering amplitude for scattering angle zero forms 
+an exception, however: as we shall now show, its analytical properties ar<* 
+considerably simpler. 
+Writing Schrodinger's equation for the wave function of the particle 
+undergoing scattering as 
+Δ<Α+*20 = (2mc///*2)0, 
+(129.1) 
+we may formally regard it as a wave equation with a non-zero right-hand side, 
+i.e. as the equation of retarded potentials well known in electrodynamics. 
+T h e solution of this equation which describes the *'emission" in some 
+direction k' at large distances RQ from the centre has the form (see Fields, 
+§66) 
+1 
+r2mU 
+In the present case this represents the wave function of the scattered particle, 
+and the coefficient of eikR*/Ro gives the scattering amplitude f{9,E). 
+In 
+particular, putting k' = k (where k is the wave vector of the incident particle), 
+we obtain the scattering amplitude for scattering angle zero: 
+f(09E) = - — 
+ί Ctye-'** dV 
+(129.3) 
+2nh2 J 
+(the £-axis being taken in the direction of k). This expression has, of course, 
+only formal significance, since the integrand again involves the unknown wave 
+function. However, it allows certain conclusions to be drawn concerning the 
+analytical properties of the quantity f(0,E) 
+as a function of the energy, f.f 
+T h e function φ in the integrand consists of two parts when r is large, the 
+t It is assumed, of course, that the field U(r) decreases, as Γ·-»·», sufficiently rapidly for 
+/(0,£) to exist (when £ > 0 ) ; see §124. 
+/ χ (2/+l)//Pi(cos Θ) 

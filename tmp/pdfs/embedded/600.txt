@@ -1,0 +1,65 @@
+§140 
+Scattering with spin-orbit interaction 
+583 
+Substituting in (139.4), we obtain 
+4(8+**)' . 
+da « 
+do, 
+( 4 + i » ) 4 
+where q = 2v sin 
+The total cross-section is calculated by putting do « 2» sin θ" d θ" » 
+(2irjv%)q aq and integrating over ς from 0 to 2v\ since ν is assumed large and the integral 
+converges, the upper limit may be replaced by infinity. The result is 
+<y --7ir/3t* 
+The transport cross-section is calculated as 
+Changing the variable of integration by putting u = 4 4 q%, and taking the upper limit as 
+infinity everywhere except in the term duju, we obtain 
+4π 
+° \r 
+= 
+— 
+( l o gf 
++ 
+7
+' j ), 
+in accordance with (139.8). 
+§140. Scattering with s p i n - o r b i t interaction 
+Hitherto we have considered only collisions of particles whose interaction 
+does not depend on their spins. Under these conditions the spins either do 
+not affect the scattering process at all, or have an indirect influence due to 
+exchange effects (§137). 
+Let us now examine the generalization of the theory of scattering given in 
+§123 to the case where the interaction of the particles depends significantly 
+on their spins, as occurs in collisions of nuclear particles. 
+We shall discuss in detail the simplest case, where one of the colliding 
+particles (for definiteness taken to be the particle in the incident beam) has 
+spin 
+and the other (the target particle) has spin zero. 
+For a given (half-integral) angular momentum j of the system, the orbital 
+angular momentum can have only the two values / = j ± 
+corresponding 
+to states of different parities. In this case, therefore, the conservation of the 
+absolute magnitude of the orbital angular momentum follows from that of j 
+and the parity. 
+T h e operator/(§125) now acts not only on the orbital variables but also 
+on the spin variables of the wave function of the system. It must commute 
+P R O B L E M 
+Calculate the cross-section for the elastic scattering of fast electrons by a hydrogen atom 
+in the ground state. 
+SOLUTION. 
+The wave function of the normal state of the hydrogen atom is (in atomic 
+units) φ = n-l/te~r, 
+so that π = e~trln. 
+The integration over angles in (139.3) is effected 
+as in the derivation of formula (126.12); we have 
+αο 
+4π 
+f 
+1 
+F « — 
+n(r) sin or. r dr » 
+. 
+ί 
+0
+J 
+Ο + έ ί * ) 1 

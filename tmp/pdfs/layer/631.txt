@@ -1,0 +1,42 @@
+614 Inelastic Collisions §145
+divide the scattering only into ‘‘elastic’’ and “‘inelastic’’ (in the sense defined
+below).t
+To demonstrate the significance of the averaging processes, we again omit
+the complexities associated with spin, and consider the partial cross-sections
+for scattering with / = 0.
+According to formulae (142.7),
+® ®
+Ge = |S—1]?, of = —(1—|S|*),
+® e (145.19)
+®
+or = 55 -2(1— re),
+the elastic and inelastic scattering cross-sections, and therefore the total
+cross-section, are expressed in terms of the same quantity S (the index (0)
+is omitted for brevity). In averaging over the energy interval, the total cross-
+section, which depends linearly on S, is given in terms of the mean value of
+S by
+& = (m/).2(1— re S); (145.20)
+the factor 1/k?, which varies only slowly, is unaffected by the averaging. The
+averaged ‘‘elastic’”’ cross-section is defined as
+G0 = (n/R)| S—1]2, (145.21)
+which is not in general equal to the mean value 6. In other words, we define
+the elastic scattering by first averaging the amplitude in the outgoing wave
+Setkr/r, With this definition the elastic scattering of a wave packet leaves it
+unchanged in form; we can say that the cross-section (145.21) relates to the
+“coherent” part of the scattering. This means that the part of the elastic
+scattering which occurs through the formation of a compound nucleus is
+excluded: when a long-lived compound nucleus is formed and then dis-
+integrates, the specific features of the incident wave packet are, of course,
+lost. The “‘inelastic’’ scattering in the averaged model is now naturally
+defined as the difference &,°Pt = 6;—&,°Pt, i.e.
+G_0Pt = (n/h)(1—|.S|2). (145.22)
+This includes, therefore, not only the various inelastic processes but also that
+part of the elastic scattering which occurs with the formation of an inter-
+mediate compound nucleus.
+It is easy to see that this interpretation gives a correct account of the limit-
+ing cases, and therefore serves as a reasonable interpolation.
+In the region of low energies, where the resonances are well resolved
+(T° < D), S is given near each level by the formula
+S = ena (i - ea
++ The following method of averaging (for proceeding to what is called the optical model of
+nuclear scattering) was proposed by V. F. Weisskopf, C. E. Porter and H. Feshbach (1954).

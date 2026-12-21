@@ -1,0 +1,46 @@
+320 The Diatomic Molecule §82
+approximations, we should obtain the levels Eas an expansion in powers of the
+quantum numbers K and v.
+We shall calculate here the next approximation after (82.8). To do this,
+we must continue the expansion of U(r) in powers of & up to terms of the
+fourth order (cf. the problem of an anharmonic oscillator in §38). Similarly.
+the expansion of the centrifugal energy is extended as far as the terms in €?.
+We then obtain
+Ux(r) = U,+$Mo2€?+(h?/2Mr2)K(K+1)—
+—af?-+-b6'— (hit/Mr2)K(K-+1)E-+(30/2Mr)K(K+ 1). (82.13)
+Let us now calculate the correction to the eigenvalues (82.8), regarding the
+last four terms in (82.13) as the perturbation operator. Here it is sufficient,
+for the terms in £? and 4, to take the first approximation of perturbation
+theory, but for those in ¢ and £3 we must calculate the second approximation,
+since the diagonal matrix elements of € and £3 vanish identically. All the
+matrix elements needed for the calculation are derived in §23 and in §38,
+Problem 3. Asa result, we obtain an expression which is usually written in
+the form
+E = Eytho(vt})—x,hw,(ot $+ B,K(K+1)—D,KXK+1)%, (82.14)
+where
+B, = B,—«,(v+t) = By—«, (82.15)
+The constants x,, B,, «,, D, are related to the constants appearing in (82.13)
+by
+B, =f/21,  D, = 4B2/htw2,
+6B? / ah 2 3 A \trs) @
+EG) Gt) Ea]
+ho, \Mo?N MB, 2he,\Mo,/ L2 Mo?
+(82.16)
+The terms independent of v and K are included in E,).
+PROBLEM
+Determine the accuracy of the approximation which gives the separation of the electron
+and nuclear motions in a diatomic molecule,
+SoLuTION. The total Hamiltonian of the molecule may be written A = 1,+Ae1, where
+67/2M is the operator of the kinetic energy of the relative motion of the nuclei
+(p = —ihé/ér; r is the radius vector joining the nuclei; M is the reduced mass). The
+Hamiltonian H,y includes the operators of the kinetic energy of the electrons, the potential
+energy of their Coulomb interaction with one another and with the nuclei, and the energy
+of the Coulomb interaction of the nuclei.t The solution of Schrédinger’s equation
+AY = (T,+A,)p = EY a)
+is sought in the form
+$= E xaleibnlasr, @)
++ The Hamiltonian Af relates to a frame of reference in which the centre of mass of the
+whole molecule is at rest (Pa+Pe = 0, where Pp is the total momentum of the two nuclei, and
+P, that of the electrons). We do not, however, include in it the term corresponding to the
+kinetic energy of the motion of the centre of mass Pn?/2(M, +My) = B.?/2(Mi+Mz2). This
+term is certainly small, in the ratio m/M, compared with the kinetic energy of the electrons.

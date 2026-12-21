@@ -1,0 +1,75 @@
+392 
+The Theory of Symmetry 
+§98 
+X
+UV)= 
+±(27+1). 
+(98.4) 
+Finally, the characters corresponding to reflection in a plane σ and rotary 
+reflection through an angle φ are found by writing these symmetry trans­
+formations as 
+σ = / C 2, 
+SW>)= /C(TT + 0). 
+Let us pause to consider also the irreducible representations of the 
+axial symmetry group C e r 
+This problem has, in essence, been solved when 
+we ascertained the classification of the electron terms of a diatomic molecule 
+having this symmetry Coor (i.e. when the two atoms are different). T o the 
+terms 0+ and 0" (with Ω = 0) there correspond 
+two 
+one-dimensional 
+irreducible representations: the unit representation A\ and the representation 
+«42, in which the base function is invariant under all rotations and changes 
+sign under reflections in planes cVi while to the doubly degenerate terms with 
+Ω = 1, 2, ... there correspond two-dimensional representations denoted by 
+2?i, £2, . . . . Under a rotation through an angle φ about the axis, the base 
+functions are multiplied by £±*
+Ω*>, while on reflection in planes σν they change 
+into each other. T h e characters of these representations are 
+Ο»,, 
+Ε 
+2€{φ) 
+οοσ ν 
+Αι 
+1 
+1 
+1 
+Α2 
+1 
+1 
+- 1 
+Ek 
+2 
+2 c o s t y 
+0 
+(98.5) 
+t T o avoid misunderstanding, it should be emphasized that this formula corresponds to a 
+parametrization of the group elements other than that by the Eulerian angles: the trans­
+formation is specified by the direction of the axis of rotation and the angle φ of the rotation 
+about the axis. It can be shown that, with this parametrization, the integration in (98.2), for 
+example, is to be taken over 2(1 —cos φ)άφ do, where do is the element of solid angle for the 
+direction of the axis of rotation. 
+are, as we know, multiplied by e
+iXJ$y 
+where Μ is the component of the angular 
+momentum along this axis. T h e transformation matrix for the functions 
+$JM vvill therefore be diagonal, with character 
+^ 
+e
+\U+\)φ^ 
+c
+-iJ<> 
+x
+u\4>) 
+= y 
+= — - — - — . 
+ort 
+sin(7+£)<£ 
+W4>)= 
+J 
+· 
+(98-3) 
+sin£<£ 
+With respect to inversion 7, all the functions \JJJM with different Μ behave 
+in the same way, being multiplied by + 1 or — 1 according as the state of the 
+atom is even or odd. Hence the character 

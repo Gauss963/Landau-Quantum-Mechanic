@@ -1,0 +1,41 @@
+154 Perturbation Theory §43
+§43. Transitions in the continuous spectrum
+One of the most important applications of perturbation theory is to calculate
+the probability of a transition in the continuous spectrum under the action
+of a constant (time-independent) perturbation. We have already mentioned
+that the states of the continuous spectrum are almost always degenerate.
+Having chosen in some manner the set of unperturbed wave functions cor-
+responding to some given energy level, we can put the problem as follows.
+It is known that, at the initial instant, the system is in one of these states;
+it is required to determine the probability of the transition to another state
+with the same energy. For transitions from the initial state i to states between
+vy and vy+ dvy we have at once from (42.5) (putting w = 0 and changing the
+notation)
+toy, = (2n/h)|Vyl28(By— Ex) dv. (43.1)
+This expression is, as we should expect, zero except for Ey = Ej: under
+the action of a constant perturbation, transitions occur only between states
+with the same energy. It must be noticed that, for transitions from states
+of the continuous spectrum, the quantity dwy; cannot be regarded directly
+as the transition probability; it is not even of the right dimensions (1/time).
+Formula (43.1) represents the number of transitions per unit time, and its
+dimensions depend on the chosen method of normalization of the wave
+functions of the continuous spectrum.t
+Let us calculate the perturbed wave function, which before the action of
+the perturbation is the same as the original unperturbed function y;(,
+Using the method given at the end of §42, we can regard the perturbation as
+being adiabatically applied according to et with A +0. From (42.7),
+putting w = 0 and changing the notation, we have
+exp {(iA)(Ey— Edt+ My
+an = Vin E,—Ey+id
+(43.2)
+The perturbed wave function is
+By, = FO + i} ay OF 0 dys,
+where the integration is extended over the whole of the continuous spectrum. }
+Substitution of (43.2) gives
+= [wo + f Vb a Je( ~;E«). (43.3)
++ The phenomena comprised within the theory here discussed include, for example, various
+types of collision; the system in its initial and final states is a set of free particles and the
+perturbation is the interaction between them. With appropriate normalization of the wave
+functions, (43.1) may then be the collision cross-section (see §126).
+t If there is also a discrete spectrum, then we must add to the integral in this formula (and
+subsequent ones) the appropriate sum over the states of the discrete spectrum.

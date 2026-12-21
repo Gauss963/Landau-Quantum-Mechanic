@@ -1,0 +1,44 @@
+20 The Basic Concepts of Quantum Mechanics §6
+and geometrical optics. In wave optics, the electromagnetic waves are
+described by the electric and magnetic field vectors, which satisfy a definite
+system of linear differential equations, namely Maxwell’s equations. In
+geometrical optics, however, the propagation of light along definite paths, or
+rays, is considered. Such an analogy enables us to see that the passage from
+quantum mechanics to the limit of classical mechanics occurs similarly to the
+passage from wave optics to geometrical optics.
+Let us recall how this latter transition is made mathematically (see Fields,
+§53). Let w be any of the field components in the electromagnetic wave. It
+can be written in the form u = ae‘ (with a and ¢ real), where a is called the
+amplitude and ¢ the phase of the wave (called in geometrical optics the
+eikonal). The limiting case of geometrical optics corresponds to small wave-
+lengths; this is expressed mathematically by saying that ¢ varies by a large
+amount over short distances; this means, in particular, that it can be
+supposed large in absolute value.
+Similarly, we start from the hypothesis that, to the limiting case of classical
+mechanics, there correspond in quantum mechanics wave functions of the
+form Y = ae‘#, where a is a slowly varying function and ¢ takes large values.
+As is well known, the path of a particle can be determined in mechanics by
+means of the variational principle, according to which what is called the
+action S of a mechanical system must take its least possible value (the principle
+of least action). In geometrical optics the path of the rays is determined by
+what is called Fermat's principle, according to which the optical path length
+of the ray, i.e. the difference between its phases at the beginning and end of
+the path, must take its least (or greatest) possible value.
+On the basis of this analogy, we can assert that the phase ¢ of the wave
+function, in the limiting (classical) case, must be proportional to the mech-
+anical action S of the physical system considered, i.e. we must have
+S=constantx ¢. The constant of proportionality is called Planck's con-
+stantt and is denoted by f. It has the dimensions of action (since ¢ is
+dimensionless) and has the value
+A = 1-054 x 10-*? erg sec.
+Thus, the wave function of an ‘“‘almost classical” (or, as we say, quasi-
+classical) physical system has the form
+W = aeS/0, (6.1)
+Planck’s constant A plays a fundamental part in all quantum phenomena.
+Its relative value (compared with other quantities of the same dimensions)
+determines the “extent of quantization” of a given physical system. The
+transition from quantum mechanics to classical mechanics, corresponding to
+large phase, can be formally described as a passage to the limit A + 0 (just
++ It was introduced into physics by M. Planck in 1900. The constant h, which we use
+everywhere in this book, is, strictly speaking, Planck's constant divided by 2w; this is Dirac’s
+notation.

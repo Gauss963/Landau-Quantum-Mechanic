@@ -1,0 +1,49 @@
+t T h e functions F0 and G 0 (and the correspondingly defined functions F t and Gi with 1^0) 
+are called regular and irregular Coulomb functions respectively. 
+§138 
+Resonance scattering of charged particles 
+575 
+which we here denote by Fo, has the form (see (36.27) and (36.28)) 
+F0 = Aef'krFiijk+l, 2, -2ikr), 
+M 
+2W* 
+(138.2) 
+*2*/*_i 
+T h e asymptotic expression for this function at large distances is 
+Fo « sin^Ar—- log2Ar-f Sotcoui^i 
+(138.3) 
+So.coui = argr(l + i/A), 
+and the leading terms of the expansion for small r (kr 4, 1, r <ξ 1) are 
+Fo =Akr(\ + r+ ...). 
+(138.4) 
+Now, however, with the changed boundary condition, the behaviour of the 
+function at the origin becomes unimportant, and we need the general solution 
+of equation (138.1), which is a linear combination of two independent 
+integrals. 
+T h e parameters of the confluent hypergeometric function in (138.2) are 
+such (the value of γ = 2 being integral) that the case described at the end 
+of §d of the Mathematical Appendices occurs. In accordance with the 
+discussion given there, we obtain the second integral of equation (138.1) 
+by replacing the function F in (138.2) by some other linear combination of 
+two terms whose sum is, according to (d.14), the confluent hypergeometric 
+function. Taking the difference of these terms as the combination in question, 
+we find the second independent solution of equation (138.1) (denoted by Go) 
+in the formf 
+Ar^krkr 
+G 0 = 2 i m 
+(-2/Λτ)-ι+</*σ(1-ι/Λ, - ί / * , -2i*r); 
+(138.5) 
+Γ(1 + ι/Α)ν 
+' 
+/ 
+ν 
+/ 
+the function Fo is the real part of the same expression. T h e asymptotic form 
+at large distances is 
+Go « cos^Ar— - Iog2£r+So,coui^» 
+(138.6) 
+and the leading terms of the expansion for small r are 
+Go = i { l + 2 r [ l o g 2 r + 2 C - l + * ( * ) ] + 
+. . . } . 
+(138.7) 
+A 

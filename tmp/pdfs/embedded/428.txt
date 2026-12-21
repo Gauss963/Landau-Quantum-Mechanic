@@ -1,0 +1,71 @@
+§102 
+Stability of symmetrical configurations of the molecule 
+411 
+f The significance of this statement is as follows. Let one representation (dimension/) of the 
+sub-group Η be given by different sets of base functions, and let one set, when all the transfor­
+mations in G are applied to it, give a representation of G with dimension sf, where s is the index 
+of the sub-group Η in the group G. 
+Then we can say that the representation of the group G 
+obtained by the same method from any other such set of functions is either the same as the first 
+or entirely contained in it. A rigorous proof is given by K. Ruch and A. Schonhofer, 
+Theoretica 
+Chimica 
+Acta 3, 291, 1965. 
+Such a unit representation of Η can also be obtained by taking as the basis 
+one of the displacements Qa 
+of the atom a: the displacement along the 
+position vector of the nucleus a from the centre of the molecule. 
+By applying to this displacement all the operations in the group G, we 
+obtain the basis of a representation DQ (in general reducible) of this group. 
+Since every transformation in G that is not in Η changes the displacement 
+Qa 
+into a displacement of one of the other s - l 
+equivalent nuclei a\ a"y 
+... , 
+and the displacements of different nuclei are of course linearly independent, 
+the dimension of DQ is s. T h e displacements QA, QA-, ··· which form the 
+basis of DQ certainly cannot correspond to either pure translation or pure 
+rotation of the molecule as a whole: if there are three or more equivalent 
+nuclei, radial displacements of them cannot be combined to form such 
+displacements of the molecule. 
+In a similar way, we can find a representation Dp of the group G by 
+applying all its transformations to the function ρ = φ2. 
+T h e dimension of 
+Dp may be sy but may also be less, since there is no reason to suppose that all 
+the s functions p, G'py 
+G"p, 
+... are linearly independent. We can, however, 
+say that the representation Dp} if not the same as DQ, will always be entirely 
+contained in DQ.\ 
+Moreover, it is not the unit representation, since φ2 is 
+certainly not invariant with respect to the whole group G\ only the sum of 
+the squares of the base functions of the irreducible representation Dl
+el\ 
+with 
+dimension exceeding unity, is invariant. 
+These properties of the representations DQ and Dp give the required 
+result immediately: DQ is part of the total vibrational representation, and Dp 
+is part of the representation [D<*
+/ ) 2], not containing the unit representation. 
+T h e fact that DQ contains Dp therefore means that [D^
+el)2] 
+contains at least 
+one of the non-unit vibrational representations D a, as was to be proved. 
+In these arguments, however, it has also been assumed that the decom­
+position of D(*!) into irreducible representations of the sub-group//includes 
+a representation of dimension unity. 
+This assumption is correct in the 
+great majority of cases. 
+For example, it is certainly correct if Η = 
+Ci, C s, Co, Cov (since all irreducible representations of these groups have 
+dimension unity). It is certainly correct also if Η = C n, Cnv 
+with η > 2, 
+provided that the dimension of D
+iel) 
+is odd (since the groups Cn and Cnv 
+have 
+only irreducible representations of dimension 1 or 2). An examination of the 
+character tables of the irreducible representations of point groups shows 
+that an exception occurs for the two-dimensional representations of the 
+cubic groups G = O, T d , O h , with respect to the sub-groups Η = C3, C z v. 
+Let us take the particular case of G = Ο and Η = C 3; this affects only 

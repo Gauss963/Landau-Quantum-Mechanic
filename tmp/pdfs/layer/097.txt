@@ -1,0 +1,36 @@
+80 Schrodinger's Equation §25
+where w(£) tends to a constant as § +0 (i.e. as x + 2). For w(¢) we find an equation of
+hypergeometric type:
+(1 feu" + (1 — 2thy'a)(1—€)w'+ (ky? hy?)te 2? = 0,
+which has as its solution the hypergeometric function
+to = Foil, ky
+[hy + hy)/a, — 2iky/a+1, €)
+(we omit a constant factor). As ¢ -+ 0, this function tends to 1, i.e. it satisfies the condition
+imposed.
+‘The asymptotic form of the function ¥ as § + —0 (ie. x > —0) ist
+Bx EMC ( OME C—O MIM] & (IMC Cente,
+where
+P(—2iky/a)P(—2iky/a+1)
+T(2ik,/a)T(—2iky/e+1)
+~ PURPA Ver
+CG
+The required reflection coefficient is R = |C,/C,|*; on calculating it by means of the well
+known formula
+T(2)P(1—2) = w/in xz,
+we have
+Re (cate +
+sinh{m(hy+y)/a) /
+For E = U, (ky = 0), R becomes unity, while for E> © it tends to zero as
+Uy
++ 2m
+Zeevim Baa,
+ey ) E
+In the limiting case of classical mechanics, R becomes zero, as it should.
+Propiem 4. Determine the transmission coefficient for a potential barrier defined by the
+formula
+U(2) = Uyfcoshtax
+(Fig. 8); the energy of the particle is E < Uy.
+jx)
+Fic. 8
++ See formula (¢.6), in each of whose two terms we must take only the first term of the
+expansion, i.e. replace the hypergeometric functions of 1/z by unity.

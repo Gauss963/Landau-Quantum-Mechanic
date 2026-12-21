@@ -1,0 +1,69 @@
+§10 
+Stationary states 
+29 
+energy, the quantity / also has a definite value. Then we can say that the 
+function £ψ does not coincide (apart from a constant factor) with φ\ if it did, 
+this would mean that the quantity g also had a definite value, which is 
+impossible, s i n c e / and g cannot be measured simultaneously. On the other 
+hand, the function §φ is an eigenfunction of the Hamiltonian, corresponding 
+to the same value Ε of the energy as φ: 
+8&) 
+=£#Φ =
+ 
+Ε(έΦ)· 
+T h u s we see that the energy Ε corresponds to more than one eigenfunction, 
+i.e. the energy level is degenerate. 
+It is clear that any linear combination of wave functions corresponding 
+to the same degenerate energy level is also an eigenfunction for that value of 
+the energy. 
+In other words, the choice of eigenfunctions of a degenerate 
+energy level is not unique. Arbitrarily selected eigenfunctions of a degener­
+ate energy level are not, in general, orthogonal. By a proper choice of linear 
+combinations of them, however, we can always obtain a set of orthogonal 
+(and normalized) eigenfunctions (and this can be done in infinitely many 
+ways; for the number of independent coefficients in a linear transformation 
+of η functions is n
+2
+t while the number of normalization and orthogonality 
+conditions for η functions is £ λ ( π + 1), i.e. less than n
+2). 
+These statements concerning the eigenfunctions of a degenerate energy 
+level relate, of course, not only to eigenfunctions of the energy, but also to 
+those of any operator. O/ily those functions are automatically orthogonal 
+which correspond to different 
+eigenvalues of the operator 
+concerned; 
+functions which correspond to the same degenerate eigenvalue are not in 
+general orthogonal. 
+If the Hamiltonian of the system is the sum of two (or more) parts, 
+d = /?i + /?2, one of which contains only the coordinates q\ and the other 
+only the coordinates qz> then the eigenfunctions of the operator J) can be 
+written down as products of the eigenfunctions of the operators Hi and Ho, 
+and the eigenvalues of the energy are equal to the sums of the eigenvalues of 
+these operators. 
+T h e spectrum of eigenvalues of the energy may be either discrete or 
+continuous. 
+A stationary state of a discrete spectrum always corresponds to 
+a finite motion of the system, i.e. one in which neither the system nor any 
+part of it moves off to infinity. 
+For, with eigenfunctions of a discrete spec­
+trum, the integral J | Ψ |
+2 d^, taken over all space, is 
+finite. 
+This certainly 
+means that the squared modulus | Ψ |
+2 decreases quite rapidly, becoming 
+zero at infinity. 
+In other words, the probability of infinite values of the co­
+ordinates is zero; that is, the system executes a finite motion, and is said to 
+be in a bound state. 
+For wave functions of a continuous spectrum, the integral J" | Ψ |
+2< ^ diverges. 
+Here the squared modulus | Ψ |
+2 of the wave function does not directly deter­
+mine the probability of the various values of the coordinates, and must be 
+regarded only as a quantity proportional to this probability. 
+T h e divergence 
+of the integral J | Ψ |
+2 dq is always due to the fact that | Ψ |
+2 does not become 

@@ -1,0 +1,67 @@
+482 
+Nuclear Structure 
+§ 1 1 8 
+SOLUTION. 
+The required operators L/jrare obtained from the general expression (117.1) 
+- ( 1 1 7 . 3 ) , using (116.3) and (117.4): 
+601 =Vi-\V2-VA 
++ 
+\Vb, 
++Ktt+&e)[3(S.n) 2-2], 
++«C/ 3-t/e)[3(S.n)2-2]. 
+PROBLEM 2. 
+Find the conditions for the saturation of nuclear forces, assuming tensor 
+forces absent. T h e radii of action of forces of all other types are supposed equal. 
+SOLUTION. 
+Let us consider some extreme cases (between which lie all other possible 
+cases) for the state of a system of A nucleons, and write down the conditions for the inter­
+action energy of an "average" pair of nucleons in this system to be positive. 
+Let the total spin and the isotopic spin of the nucleus have the greatest possible values: 
+•Snuc ~ ^nuc — iA (when all the particles in the system are protons with their spins parallel). 
+Then for each pair of nucleons we have 5 = Τ = 1, and the condition is 
+υ χι > ο. 
+(i) 
+Next, let Tnuc = %A, 5nuc = 0. T h e n for each pair of nucleons Τ = 1, and the mean value 
+of st for an individual nucleon is zero. T h e latter result means that the nucleon can have 
+it = i and ί* = —-J- with equal probability; under these conditions the probabilities that a 
+pair of nucleons are in states with 5 = 0 or 1 are respectively i and J (being proportional to 
+the number 2 5 + 1 of possible values of St). 
+T h e condition for the mean energy of the pair 
+to be positive is therefore 
+iC/oi + } C / i i > 0 . 
+(2) 
+Similarly, a discussion of the state with Tnuc = 0, 5 n uc = \A gives the condition 
+i c / 1 0+ i c / i i > 0 . 
+(3) 
+In a state with T n uc = 5nuc — 0, the probability for a pair of nucleons to have 
+5 = 7 * 1 
+is } . }, that for Τ = 1, 5 = 0 is \ . i , and so on. Hence we find the condition 
+^ "
++ ^ < ^
++ ^ ο ι ) + ^ ο ο > 0. 
+(4) 
+ΙΌ 
+ΙΟ 
+1 6 
+Finally, let the system consist of \A 
+protons and \A 
+neutrons, with the spins of all the 
+protons in one direction and the spins of all the neutrons in the other direction. An individual 
+nucleon can with equal probability be ρ or n, i.e. have τζ = | or τζ = — t h e 
+probability 
+for a pair of nucleons to have Τ = 0 is i . Here one of the pair of nucleons is p and the other 
+ti, and hence 5« = 0. This value of 5« can occur with equal probability from states with 
+5 = 0 and 5 = 1 . 
+Consequently the probabilities for the pair to be in the states with Τ = 0, 
+5 = 0 and Τ = 0, 5 = 1 are each i . ± = 
+T h e probability of the state with 
+7 = 1 , 
+5 = 0 is the same, and the remaining J relates to the state with Τ = 5 = 1. T h u s we have 
+the condition 
+l(C/oo+C/oi+C/1 0) + i C / n > 0 . 
+(5) 
+T h e inequalities (1)—(5) form the required set of conditions for the saturation of nuclear 
+forces. 
+§ 1 1 8 . The shell m o d e l 
+Many properties of nuclei can be well described by means of the shell 
+model, which is basically similar to the structure of the electron shells of an 

@@ -1,0 +1,45 @@
+§102 Stability of symmetrical configurations of the molecule 409
+vanish. Let Dé¢! be the irreducible representation by which the electron
+wave functions y, are transformed, and D, the same for the quantities V,,;
+as we have already remarked, the representations D, are those by which the
+corresponding normal coordinates Q,; are transformed. According to the
+results of §97, the integrals (102.3) will be non-zero if the product
+(D(e»2] x D, contains the unit representation or, what is the same thing, if
+(D¢»2] contains D,. Otherwise all the integrals vanish.
+Thus a symmetrical configuration is stable if the representation [D(¢2]
+does not contain any (except the unit representation) of the irreducible
+representations D, which characterize the vibrations of the molecule. This
+condition is always satisfied for non-degenerate electron states, since the sym-
+metric product of a one-dimensional representation with itself is the unit
+representation.
+Let us consider, for instance, a molecule of the type CH,, in which one
+atom (C) is at the centre of a tetrahedron, with four atoms (H) at the vertices.
+This configuration has the symmetry Ty. The degenerate electron terms
+correspond to the representations E, F,, F, of this group. The molecule has
+one normal vibration A, (a totally symmetric vibration), one double vibration
+E, and two triple vibrations F, (see §100, Problem 4). The symmetric pro-
+ducts of the representations E, F,, F, with themselves are
+(P)=4,+2, (FY) =(F4] = 4, +E+h,
+We see that each of these contains at least one of the representations E, F,,
+and hence the tetrahedral configuration considered is unstable when there
+are degenerate electron states.
+This result constitutes a general rule, the Jahn-Teller theorem (H. A. Jahn
+and E. Teller 1937): when there is a degenerate electron state, any symmetri-
+cal position of the nuclei (except when they are collinear) is unstable. As a
+result of this instability, the nuclei move in such a way that the symmetry of
+their configuration is destroyed, the degeneracy of the term being completely
+removed. In particular, we can say that the normal electron term of a
+symmetrical (non-linear) molecule can only be non-degenerate.
+As we have just mentioned, the linear molecules alone form an exception.
+This is easily seen, without using group theory. A displacement of a nucleus
+whereby it moves off the axis of the molecule is an ordinary vector with &
+and 7 components (the {-axis being along the axis of the molecule). We
+have seen in §87 that such vectors have matrix elements only for transitions
+in which the angular momentum A about the axis changes by unity. On the
+other hand, to a degenerate term of a linear molecule there correspond states
+with angular momenta A and —A about the axis (A > 1). A transition be-
+tween them changes the angular momentum by at least 2, and therefore the
++ The physical idea of destruction of symmetry in an electron state that is degenerate
+because of the same symmetry is due to L. D. Landau (1934). Jahn and Teller proved the
+theorem by considering all possible types of symmetrical configuration of the nuclei in the
+molecule and examining each one by the method given above.

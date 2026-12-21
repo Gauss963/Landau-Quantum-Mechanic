@@ -1,0 +1,27 @@
+294 The Atom §77
+where 7, nq are integers.t These equations determine implicitly the depen-
+dence of the parameters B, and £, on E. Together with the equation 8, +8,=1,
+they therefore give the energies of the levels when displaced by the electric
+field. The integrals in equations (77.13) can be reduced to elliptic integrals;
+these equations can be solved only numerically.
+cy
+§,
+&h
+Fic, 25
+The Stark effect in strong fields is complicated by another phenomenon,
+the ionization of the atom by the electric field (C. Lanczos 1931). The
+potential energy &z of an electron in the external field takes arbitrarily large
+negative values as z + — 0. Added to the potential energy of the electron
+within the atom, it has the effect that the region of possible motion for the
+electron (whose total energy E is negative) includes, besides the region
+inside the atom, the region of large distances from the nucleus in the direction
+of the anode. ‘These two regions are separated by a potential barrier, whose
+width diminishes as the field increases. However, in quantum mechanics
+there is always a certain non-zero probability that a particle will penetrate a
+potential barrier. In the case we are considering, the emergence of the elec-
+tron from the region within the atom, through the barrier, is simply the
+ionization of the atom. In weak fields the probability of this ionization is
+Fic. 26
++ A detailed investigation shows that a more exact result is obtained by writing m* instead
+of m?—1 in the expressions for U, and Uy. The integers m,, m, are then equal to the parabolic
+quantum numbers.

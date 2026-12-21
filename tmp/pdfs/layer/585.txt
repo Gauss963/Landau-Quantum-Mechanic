@@ -1,0 +1,38 @@
+568 Elastic Collisions §136
+may be expanded. Such a set of functions is, however, not appropriate for
+problems in scattering theory. Here another set is convenient, in which the
+wave functions of the continuous spectrum are described by a particular
+asymptotic behaviour: at infinity there is a plane wave and an outgoing
+spherical wave. In these states the particle has a definite energy, but no
+definite angular momentum magnitude or component.
+According to (123.6) and (123.7), such wave functions, here denoted by
+vt, are given by
+©
+YP = A> ens let) Rei(r)Pi(k . r/hr). (136.1)
+“2k . .
+1-0
+The argument of the Legendre polynomials is written as cos 6 = k. r/kr,
+and the expression therefore does not involve any particular choice of the
+coordinate axes as it did in (123.6) (where the z-axis was the direction of
+propagation of the plane wave). By giving the vector k all possible values,
+we obtain a set of wave functions, which, as we shall now show, are ortho-
+gonal and normalized by the usual rule for the continuous spectrum:
+f YPOYr dV = (2n)3 8(k’ —k). (136.2)
+To prove this,t we note that the product {+ *y{*? is expressed by a double
+sum over / and J of terms containing the products
+Pi(k . r/kr)P(k’ . r/k'r).
+The integration over the directiuns of r is effected by means of the formula
+J Pil. r/kr)Pi(k’. r/k’r)do = 8 Sp Pike. KAR) (136.3)
+cf. (c.12) in the Mathematical Appendices. This leaves
+2 ©
+f UPrYr dV = © D> + 1yets-4189Pi(c08 Po) f Rei(r)Ru(r)r? dr,
+1-0 0
+where y is the angle between k and k’. The-radial functions Ry; are ortho-
+gonal, however, and are normalized by
+©
+J RevRer 7dr = 2n5(h’ — 2).
+3
+t Essentially, only the orthogonality of the ¥‘) needs to be proved separately; the nor-
+malization could be derived directly from the asymptotic form of the functions (cf. §21). In
+this sense, the validity of (136.2) is evident from the fact that, as r +x, the only non-decreasing
+term in these functions is pq) ~eik-r,

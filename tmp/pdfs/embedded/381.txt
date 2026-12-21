@@ -1,0 +1,60 @@
+364 
+The Theory of Symmetry 
+§93 
+symmetry. We shall denote point groups by bold italic Latin letters with 
+appropriate suffixes. 
+I. Cn groups 
+The simplest type of symmetry has a single axis of symmetry of the nth 
+order. The group Cn is the group of rotations about an axis of the nth order. 
+This group is evidently cyclic. Each of its η elements forms a class by itself. 
+The group Cx contains only the identical transformation £, and corresponds 
+to the absence of any symmetry. 
+II· S2n groups 
+The group S2n is the group of rotary reflections about a rotary-reflection 
+axis of even order 2n. It contains 2n elements and is evidently cyclic. In 
+particular, the group S2 contains only two elements, Ε and / ; it is also denoted 
+by C t. We may note also that, if the order of a group is a number of the form 
+2n — 4p+2y inversion is among its elements; it is clear that ( S 4 p+ 2)
+2 p +1 
+= C2 ah = / . Such a group can be written as a direct product S 4
+p
++2 = C2p+l 
+xC{\ it is also denoted by C 2 J ? +
+1 {. 
+Π Ι . Cnh groups 
+These groups are obtained by adding to an axis of symmetry of the nth 
+order a plane of symmetry perpendicular to it. T h e group Cnh 
+contains 
+2n elements: η rotations of the group Cn and η rotary-reflection trans­
+formations Cn
+kah, k = 1, 2, ... , η (including the reflection Cn
+noh 
+= σ Λ). 
+All the elements of the group commute, i.e. it is Abelian; the number of 
+classes is the same as the number of elements. If η is even (n = 2p)y the group 
+contains a centre cf symmetry (since C2p
+poh 
+= C2oh = J). T h e simplest 
+group, Clhy contains only two elements, Ε and σ Λ; it is also denoted by C s. 
+IV. Cnv groups 
+If we add to an axis of symmetry of the nth order a plane of symmetry 
+passing through it, this automatically gives another η — 1 planes intersecting 
+along the axis at angles of π/π, as follows at once from the geometrical 
+theoremf 
+(91.7). T h e group Cnv 
+thus obtained therefore contains 2n 
+elements: η rotations about the axis of the nth order, and η reflections σν in 
+vertical planes. Figure 34 shows, as an example, the systems of axes and 
+planes of symmetry for the groups C 3 t, and C 4 v. 
+T o determine the classes, we notice that, because of the presence of planes 
+of symmetry passing through the axis, the latter is bilateral. T h e actual 
+distribution of the elements among the classes depends on whether η is 
+even or odd. 
+If η is odd (n = 2p + l), successive rotations C 2 p +1 carry each of the 
+planes successively into each of the other 2p planes, so that all the planes of 
+t In a finite group, there cannot be two planes of symmetry intersecting at an angle which 
+is not a rational fraction of 2n. If there were two such planes, it would follow that there were 
+an infinite n u m b e r of other planes of symmetry, intersecting along the same line and obtained 
+by reflecting one plane in the other ad infinitum. 
+In other words, if there are two such planes, 
+there must be complete axial symmetry. 

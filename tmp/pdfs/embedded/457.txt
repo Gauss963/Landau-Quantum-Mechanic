@@ -1,0 +1,124 @@
+P R O B L E M 
+Determine the angle dependence of the wave functions of a particle with spin \ in states 
+with given values of the orbital angular momentum /, the total angular momentum / and 
+component thereof m. 
+SOLUTION. 
+T h e problem is solved by the general formula ( 1 0 6 . 8 ) , in which ^(Dmust 
+be taken as the eigenfunctions of the orbital angular momentum (i.e. the spherical harmonic 
+functions Yimt)t and 
+as the spin wave function χ(σ) (where ο = ± i ) : 
+*fm « ( - l ^ ' M ^ + l ) 7 (
+ 1 *
+ 7 Wm-rXW. 
+' \m — c c — ml 
+σ 
+Substituting the values of the 3;-symbols, we obtain 
+//4-m 
+/j"9" 
+Ψΐ+ΐη,η* « J-y-x(l)Yl,m-ll2 + J ~J~X( ~ D 
+12, 
+ij — m + 1 
+/ j - f w + 1 
+Φΐ-m.m - 
+- 
+/ 
+x(i)V/.m-l/2+ 
+/ 
+, 
+y ( 
+^,ΗΗΙ/Σ· 
+V 
+2 ;+ 
+2 
+V 
+2; + 
+2 
+440 
+Addition of Angular Momenta 
+§106 
+; + 
+L 
+2;(2;+l)(2> + 2)(2; + 3) 
+J 
+;
++* 
+L ( 2 y + l ) ( 2 ; + 2)(2>+3)(2> + 4) J 
+(
+-
+i
+)
+-
+f 
+;
+ 
+2
+) 
+X1B3 
+0 
+Λ · 
+2 [ 3 m ' - ) Q + l ) ] 
+' 
+[ ( 2 > - 1 ) 2 > ( 2 ; · + 1 ) ( 2 > + 2 ) ( 2 > + 3)]>·-
+; 
++
+ 
+1 
+_ 
+r 
+6<; + 
+w
++
+1
+)
+0
+- m
++
+1
+) 
+L 2 , ( 2 ; - r l ) ( 2 y + 2 ) ( 2 ; + 3 ) ( 2 ; + 4)J 
+. , 
+r 6 ( ; ' + »i + 2 ) ( ; ' + m + l ) 0 - m + 2 ) ( ; - w i + l ) T l « 
+7 + 
+L 
+( 2 / + 1 X 2 ; + 2 X 2 / + 3 ) ( 2 ; + 4 ) ( 2 > + 5) 
+J 
+1 ( 2 > - 1 ) 2 > ( 2 ; + 1 ) ( 2 ; + 2 X 2 > + 3 ) J 
+- 2 0
++
+2 „ + 2 ) Γ 
+u
+-
++
+w
+-
+> 
+Ί " 2 
+1 2 > ( 2 ; + 1 X 2 > + 2 X 2 ; + 3 X 2 , + 
+4)J 
+; 
+L ( 2 ; + l ) ( 2 / + 2 ) ( 2 > + 3 ) ( 2 ; + 4)(2>+5) J 
+7 l. 
+Γ6Q - 
+m - 
+ι X; - m)(j+ m +1 
+m + 2 ) -| • Λ 
+} 
+L 
+( 2 ; - l ) 2 ; ( 2 ; + l X 2 ; + 2 X 2 > + 3 ) 
+J 
+. + 
+1 
+, R(; - " - ' X ; - "00- m + 1 ) p + m + 2 ) Γ /» 
+1 
+L 
+2 > ( 2 ; + l X 2 > + 2 X 2 ; + 3 X 2 j + 4) 
+J 
+. + 2 
+R ( / - m - l X > - m X y - m + l X ; - m 
++ 
+2)N'« 
+; 
+L 
+( 2 > + 1 X 2 / + 2 X 2 / + 3 X 2 ; + 4X2; 
++ 5 ) 
+J 

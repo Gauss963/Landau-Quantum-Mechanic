@@ -1,0 +1,42 @@
+224 Spin §60
+For a given set of values of the indices A, 4, ... , the components of covariant
+and contravariant spinors correspond to values of the angular-momentum
+component which differ in sign. In terms of the functions y,,, therefore, time
+reversal corresponds to a change from #5, to #s,_,, as it should, since a change
+in the sign of the time changes the direction of the angular momentum. The
+exact relation is given by (60.1):
+rev
+Ys-0 =
+iso®(— 18-2. (60.2)
+Thus the change se > sa* required by the operation of time reversal
+signifies the changet
+UE, = daet(=1R*. (60.3)
+When this operation is repeated, we have
+so > Ys, -o( —1)8-# + tool - 1)8-e(- 1)8 +¢ = Yse(— 1)".
+Thus a twofold time reversal restores the wave function to its original value
+only if the spin is integral; if the spin is half-integral, the sign of the wave
+function is changed.
+Let us consider an arbitrary system of interacting particles. The orbital and
+spin angular momenta of such a system are not in general separately conserved
+when relativistic interactions are taken into account. Only the total angular
+momentum J is conserved. If there is no external field, each energy level of the
+system has (2/+1)-fold degeneracy. When an external field is applied, the
+degeneracy is removed. The question arises whether the degeneracy can be
+removed completely, i.e. so that the system has only simple levels. This is
+closely related to the symmetry with respect to time reversal.
+In classical electrodynamics the equations are invariant with respect to a
+change in the sign of the time, if the electric field is left unchanged and the sign
+of the magnetic field is reversed.{ This fundamental property of motion must
+be preserved in quantum mechanics. Hence, not only in a closed system but in
+any external electric field (there being no magnetic field), there is symmetry
+with respect to time reversal.
+The wave functions of the system are spinors ¥’*---, whose rank 1 is twice
+the sum of the spins s¢ of all the particles (n = 2 sq); this sum may not be
+equal to the total spin S of the system.
+According to what was said above, we can assert that, in any electric field,
+the wave function and its time reversal must correspond to states with the same
+energy. If a level is non-degenerate, it is necessary that these states should be
+identical, i.e. the corresponding wave functions must be the same apart from a
++ Note that the rule for the complex conjugate of a spherical harmonic function, according
+to (28.9), coincides with the general rule (60.3).
+I See, for example, Fields, §17, and the end of §111 below.

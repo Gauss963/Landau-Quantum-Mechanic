@@ -1,0 +1,40 @@
+84 Angular Momentum §26
+For instance,
+hy—yle = (Ih)(96.— 2h y—y0h.— = )(A/A)
+= —(2/A)(b 9} = tz.
+All the relations (26.3) can be written in tensor form as follows:
+fie) = tease (26.4)
+where ¢,,, is the antisymmetric unit tensor of rank three,t and summation is
+implied over those suffixes which appear twice (called dummy suffixes).
+It is easily seen that a similar commutation rule holds for the angular
+momentum and linear momentum operators:
+hb.) = teapr. (26.5)
+By means of these formulae, it is easy to find the rules for commutation of
+the operators /,, /,, 1, with one another. We have
+ALLL.) = Lzp.—*f.)—(26.—*p le
+= (l2—2.)p.—x(l6.—pale)
+= —iypetixpy = ihl,,
+Thus
+0) =i, hits = ily lel) = il, (26.6)
+or
+hs bd = teal. (26.7)
+Exactly the same relations hold for the operators L,, L,, L, of the total
+angular momentum of the system. For, since the angular momentum oper-
+ators of different individual particles commute, we have, for instance,
+EheyZlos— Ther Eley = E(lovler lesley) = iE lowe
+Thus
+{L,,L} =il,, (0,23 =il,, (L,,L,} = ii (26.8)
+The relations (26.8) show that the three components of the angular momen-
+tum cannot simultaneously have definite values (except in the case where all
+three components simultaneously vanish: see below). In this respect the
+angular momentum is fundamentally different from the linear momentum,
+whose three components are simultaneously measurable.
++ The antisymmetric unit tensor of rank three, ei (also called the unit axial tensor), is
+defined as a tensor antisymmetric in all three suffixes, with ¢,3; = 1. It is evident that, of
+its 27 components, only 6 are not zero, namely those in which the suffixes i, k, / form some
+permutation of 1, 2, 3. Such a component is +1 if the permutation i, k, / is obtained from
+1, 2, 3 by an even number of transpositions of pairs of figures, and is —1 if the number of
+odd. Clearly ecriesem = 251m, ecxieci = 6. The components of the vector
+is the vector product of the two vectors A and B can be written by means
+of the tensor ei: in the form
+Cy = et Bi.

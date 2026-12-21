@@ -1,0 +1,34 @@
+244 Identity of Particles §64
+This means that, when acting on the function ®(Nj, No, ...), it increases the
+number NM; by unity:
+G\Ny, Nay.) Nis > = V(NFI)IN,, Noy cee Nit], >. (64.8)
+In other words, the operator d;* increases by one the number of particles in
+the ith state, and is therefore called a particle creation operator.
+The product of the operators 4;+d;, acting on the wave function, must
+multiply it by a constant simply, leaving unchanged all the variables Ny, No,
+.-.1 the operator 4; diminishes N; by unity, and d;* then restores it to its
+original value. Direct multiplication of the matrices (64.6) and (64.7) shows
+that 4;+d; is represented, as we should expect, by a diagonal matrix whose
+diagonal elements are Nj. We can write
+itd = Ni. (64.9)
+Similarly, we find that
+&a,+ = Nit. (64.10)
+The difference of these equations gives the commutation rule for the
+operators 4; and 4+:
+aydy* — dy +dy = 1. (64.11)
+The operators with i and & different act on different variables (N; and Nr),
+and comiaute:
+Gidy—Gydy = 0, Gedy +— Gy td; = 0 (i # R). (64.12)
+From the above properties of the operators 4,, 4,* it is easy to see that the
+operator
+fo = Radia, (64.13)
+is the same as the operator (64.1). For all the matrix elements calculated from
+(64.6), (64.7) are the same as the elements (64.2), (64.4). This is a very
+important result. In formula (64.13), the quantities fq are simply
+numbers. Thus we have been able to express an ordinary operator, acting on
+functions of the coordinates, in the form of an operator acting on functions
+of new variables, the occupation numbers Ni.
+The result which we have obtained is easily generalized to operators of
+other forms. Let
+fos eagles (64.14)
+where / ®),, is the operator of a physical quantity pertaining to two particles

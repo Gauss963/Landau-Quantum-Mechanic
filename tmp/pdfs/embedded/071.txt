@@ -1,0 +1,72 @@
+5 4 
+Schrodinger's Equation 
+§ 1 8 
+Here there is a fundamental difference from classical mechanics, in which 
+a particle cannot penetrate into a region where U > E. In classical mechanics 
+the impossibility of penetrating into this region is related to the fact that, 
+for Ε < U, the kinetic energy would be negative, that is, the velocity would 
+be imaginary. In quantum mechanics, the eigenvalues of the kinetic energy 
+are likewise positive; nevertheless, we do not reach a contradiction here, 
+since, if by a process of measurement a particle is localized at some definite 
+point of space, the state of the particle is changed, as a result of this process, 
+in such a way that it ceases in general to have any definite kinetic energy. 
+If U(x,y, ζ) > 0 in all space (and U -> 0 at infinity), then, by the inequality 
+( 1 8 . 1 ) , we have En > 0. 
+Since, on the other hand, for Ε > 0 the spectrum 
+must be continuous, we conclude that, in this case, the discrete spectrum 
+is absent altogether, i.e. only an infinite motion of the particle is possible. 
+Let us suppose that, at some point (which we take as origin), U tends to 
+— oo in the manner 
+U « - a r - * 
+(a > 0). 
+(18.2) 
+We consider a wave function finite in some small region (of radius r 0) about 
+the origin, and equal to zero outside this region. 
+The uncertainty in the 
+values of the coordinates of a particle in such a wave packet is of the order 
+of r 0; hence the uncertainty in the value of the momentum is ~ /z/r0. 
+The 
+mean value of the kinetic energy in this state is of the order of A
+2/W 0
+2, and 
+the mean value of the potential energy is ~ — a/r 0
+f. 
+Let us first suppose 
+that s > 2 . Then the sum 
+£
+2/mr 0
+2-a/r 0« 
+takes arbitrarily larpe negative values for sufficiently small r 0. 
+If, however, 
+the mean energy can take such values, this always means that the energy has 
+negative eigenvalues which are arbitrarily large in absolute value. 
+The mo­
+tion of the particle in a very small region of space near the origin corresponds 
+to the energy levels with large \E\. 
+The "normal" state corresponds to a 
+particle at the origin itself, i.e. the particle "falls" to the point r = 0. 
+If, however, s < 2 , the energy cannot take arbitrarily large negative values. 
+The discrete spectrum begins at some finite negative value. 
+In this case the 
+particle does not fall to the centre. It should be mentioned that, in classical 
+mechanics, the fall of a particle to the centre would be possible in principle 
+in any attractive field (i.e. for any positive j). The case s = 2 will be specially 
+considered in § 3 5 . 
+Next, let us investigate how the nature of the energy spectrum depends on 
+the behaviour of the field at large distances. 
+We suppose that, as r -> oo, 
+the potential energy, which is negative, tends to zero according to the power 
+law ( 1 8 . 2 ) (r is now large in this formula), and consider a wave packet "filling" 
+a spherical shell of large radius r 0 and thickness Δ γ <ξ r 0. 
+Then the order 
+of magnitude of the kinetic energy is again fPjm{Ar)
+2
+y and of the potential 
+energy, — α/ro'. 
+We increase ro, at the same time increasing Δ γ , in such a 
+way that Ar increases proportionally to r 0. If s < 2 , then the sum A
+2/m(Ar)
+2 — 
+a/r e
+f becomes negative for sufficiently large r 0. 
+Hence it follows that there 

@@ -1,0 +1,68 @@
+§133 
+Resonance scattering at low energies 
+557 
+Ε = Eo-i. 
+$Γ, where 
+£ o * « , 
+Γ - — — ' ^ ι ι * . 
+(133.16) 
+bh 
+This pole of the scattering amplitude is, however, on the non-physical sheet. 
+T h e small quantity Γ is the width of the quasi-discrete level (see §134). 
+Finally, we may mention an interesting property of the phases hi which is 
+easily derived from the above results. We shall regard the phases hi(E) 
+as 
+continuous functions of the energy, and not restrict them to the range from 
+0 to π (cf. the footnote following (33.20)). We shall show that the equation 
+$ι(0)-δ,(οο) = ηπ 
+(133.17) 
+then holds, where η is the number of discrete levels with angular momentum / 
+in the attractive field U(r) (N. Levinson 1949). 
+T o prove this, we note that, in a field which satisfies the condition 
+1 U\ 4 h2/ma2
+9 the Born approximation is valid at all energies, so that h(E) <^ 1 
+for all Σ, and δι(οο) = 0, since for Ε -> oo the scattering amplitude tends 
+to zero, while δ/(0) = 0 in accordance with the general results of §132. In 
+such a field there are no discrete levels (see §45), and so η = 0. We now 
+consider the variation of the difference δ;(Δ) — δ^( oo), where Δ is some given 
+small quantity, as the potential well U(r) gradually becomes deeper. As this 
+occurs, the first, second etc. levels successively appear at the top of the well, 
+and the phases δ|(Δ) are increased by π each time.f On reaching the given 
+U(r) and then making Δ 
+0, we obtain formula (133.17). 
+P R O B L E M S 
+PROBLEM 1. 
+Express the effective interaction range r 0 in terms of the wave function of the 
+stationary state Ε * € in the "inner" region r~a 
+(Ya. A. Smorodinskii 
+1948). 
+SOLUTION. 
+Let χ 0 be the wave function in the region r~a% 
+normalized by the condition 
+that Xo~*l 
+as 
+T h e n the square of the wave function can be written in all space in the 
+form χ 1 « A0l(e"tKr 
++ X 0 1 — 1); this expression becomes Λ ββ* - , ΚΓ for *r > 1 and Α9*χ9* 
+for 
+KT < 1. It must be normalized by the condition 
+l χ» dr - 4 , * ( - - j" (1 -xo
+l) dr) - 
+1. 
+and a comparison with (133.13) gives 
+00 
+Ό » 
+2 ί ( 1 - χ ο 2) α > . 
+ο 
+From equation (133.1) with U(r)<0, 
+the solution of which is χ0, it follows that χ 0( Γ) < 
+X o ( x) — 1· Hence we always have r„>0. 
+t In formula (133.6) this corresponds to a change of 8 0 from 0 to η when, for a given small 
+value of A, the quantity κ changes from a negative value (— κ > k) to a positive value κ > 
+k. 
+When / # 0 , the same follows from the formula k cot δι » 
+— bE~l{E 
+— c) when, for a given 
+Ε » 
+Δ, c varies from c > 
+Δ to — c >, Δ. 

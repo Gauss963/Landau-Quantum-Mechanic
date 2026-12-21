@@ -1,0 +1,57 @@
+§83 
+Multiplet terms 
+323 
+f T h e notation Κ is, as usual, reserved for the total angular m o m e n t u m of the molecule 
+without allowance for its spin. 
+In case a there is no q u a n t u m n u m b e r Kt since the angular 
+m o m e n t u m Κ is not even approximately conserved. 
+total angular momentum of the molecule, including the orbital ahd spin 
+angular momenta of the electrons and the angular momentum of the rotation 
+of the nuclei.f 
+This number takes all integral values from |Ω| upwards: 
+J > |Q|. 
+(83.2) 
+which is an obvious generalization of ( 8 2 . 6 ) . 
+Let us now derive quantitative formulae to determine the molecular levels 
+in case a. 
+First of all, we consider the fine structure of an electron term. 
+In discussing the fine structure of atomic terms in § 7 2 , we used formula 
+( 7 2 . 4 ) , according to which the mean value of the spin-orbit interaction is 
+proportional to the projection of the total spin of the atom on the orbital 
+angular momentum vector. Similarly, the spin-axis interaction in a diatomic 
+molecule (averaged over electron states for a given distance r between the 
+nuclei) is proportional to the projection Σ of the total spin of the molecule on 
+its axis, so that we can write the split electron term in the form 
+ϋ(τ)+Α(τ)Σ9 
+where U(r) is the energy of the original (unsplit) term, and A(r) is some func­
+tion of r; this function depends on the original term (and in particular on Λ), 
+but not on Σ. 
+Since one usually uses the quantum number Ω and not Σ, 
+it is more convenient to put Α Ω in place of ΑΣ\ these expressions differ by 
+AA> which can be included in U(r). 
+T h u s we have for an electron term the 
+expression 
+U(r)+A(r)Q. 
+(83.3) 
+We may notice that the components of the split term are equidistant from 
+one another: the distance between adjacent components (with values of Ω 
+differing by unity) is A{r\ independent of Ω. 
+It is easy to see from general considerations that the value of A for Σ terms 
+is zero. T o show this, we perform the operation of changing the sign of the 
+time. 
+T h e energy must then remain unchanged, but the state of the mole­
+cule changes in that the direction of the orbital and spin angular momenta 
+about the axis is reversed. In the energy Α(ήΣ9 the sign of Σ is changed, and 
+if the energy remains unchanged A(r) must change sign. 
+If Λ Φ 0, we can 
+draw no conclusions regarding the value of A{r\ since this depends on the 
+orbital angular momentum, which itself changes sign. 
+If Λ = 0, however, 
+we can say that A(r) is certainly unchanged, and consequendy it must vanish 
+identically. Thus, for the Σ terms, the spin-orbit interaction causes no split­
+ting in the first approximation; splitting (proportional to Σ
+2) would occur 
+only on taking account of this interaction in the second approximation or the 
+spin-spin interaction in the first approximation, and would be relatively 
+small. This is the reason for the fact, already mentioned, that case b usually 
+occurs for Σ terms. 

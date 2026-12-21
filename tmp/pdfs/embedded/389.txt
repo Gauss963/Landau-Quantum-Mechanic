@@ -1,0 +1,53 @@
+372 
+The Theory of Symmetry 
+§94 
+Suppose that we perform on the system of functions t/q, . . . , ι/γ the linear 
+unitary transformation 
+Φ\ =^Α». 
+(94.4) 
+This gives a new system of functions φ\,..., φ'/, which are also orthonormal 
+(see §12).f If we now take, as the basis of the representation, the functions 
+φ\, we obtain a new representation of the same dimension. Such representa­
+tions, obtained from one another by a linear transformation of their base 
+functions, are said to be equivalent; it is evident that they are not essentially 
+different. 
+The matrices of equivalent representations can be simply expressed in terms 
+of one another. According to (12.7), the matrix of the operator 0 in the new 
+representation is the matrix of the operator 
+in the old representation. 
+The sum of the diagonal elements (i.e. the trace) of the matrix representing 
+an element G of a group is called its character; 
+we shall denote it by x(G). 
+It is a very important result that the characters of the matrices of equivalent 
+representations are the same (see (12.11)). This circumstance gives par­
+ticular importance to the description of group representations by stating 
+their characters: it enables us to distinguish at once the fundamentally 
+different representations from those which are equivalent. 
+Henceforward 
+we shall regard as different representations only those which are not 
+equivalent. 
+If we take S in (94.5) to be that element of the group which relates the 
+conjugate elements G and G', we have the result that, in any given represen­
+tation of a group, the characters of the matrices representing elements of the 
+same class are the same. 
+T h e identical transformation corresponds to the unit element Ε of the 
+group. Hence the matrix representing the latter is diagonal in every represen­
+tation, and the diagonal elements are unity. T h e character χ(Ε) is con­
+sequently just the dimension of the representation: 
+Let us consider some representation of dimension / . It may happen that, 
+as a result of a suitable linear transformation (94.4), the base functions 
+divide into sets of /χ,/* ... functions ( / i + / a+ — = / ) , in such a way that, 
+when any element of the group acts on them, the functions in each set are 
+transformed only into combinations of themselves, and do not involve 
+functions from other sets. In such a case the representation in question is 
+said to be reducible. 
+If, on the other hand, the number of base functions that are transformed 
+only into combinations of themselves cannot be reduced by any linear trans­
+formation of them, the representation which they give is said to be irreducible. 
+0· 
+=$-*oS 
+(94.5) 
+X(E) =/· 
+(94.6) 
+f From (12.12), the unitarity of the transformations implies that the sum of the squared 
+moduli of the base functions is invariant. 

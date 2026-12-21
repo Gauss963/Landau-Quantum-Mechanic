@@ -1,0 +1,70 @@
+When potential scattering is negligible, the cross-sections σ β, σ Γβ can be 
+§145 
+Brett and Wigners formulae 
+611 
+and the integral cross-sections are 
+π 
+ΓβΓΓα 
+σ Γβ = (2/+1) 
+. 
+(145.11) 
+T h e total cross-section for all possible inelastic processes is 
+IT 
+Γ Γ 
+στ = (2/+1) — 
+— 
+, 
+(145.12) 
+where Γ Γ = Γ - Γβ is the total inelastic width of the level. 
+It is also of interest to know the value of the reaction cross-section inte­
+grated over the range of energy near the resonance value Ε = Eo- Since ar 
+decreases rapidly away from the resonance, the integration with respect to 
+E—Eo can be extended from - oo to + oo, giving 
+Γ 
+2π2 Γ,ΓΓ 
+J o r d £ = ( 2 / + l ) — — . 
+(145.13) 
+In the scattering of slow neutrons (for which the wavelength is large 
+compared with the dimensions of the nucleus), only j-wave scattering is 
+important, and the potential scattering amplitude is a real constant —a. 
+Then (134.14) becomes 
+fe = -
+a 
+. 
+(145.14) 
+J 
+2k(E-E0+iiT) 
+y 
+J 
+T h e total elastic scattering cross-section is 
+π 
+Γβ2 + 4αΑΓ β(£-£ 0) 
+σβ = 4πα
+2 + 
+. 
+(145.15) 
+T h e term 4πα
+2 may be called the potential scattering cross-section. 
+We see 
+that in the resonance region there is interference between the potential 
+scattering and the resonance scattering. T h e amplitude α can be negligible 
+only in the immediate neighbourhood of the level (E-Eo 
+~ Γ) (we recall 
+that I (xk I < ^ 1), and the formula for the slow neutron elastic scattering cross-
+section then becomes 
+σ, = 
+— 
+. 
+(145.16) 
+A2 ( £ - £ 0)
+2+ έ Γ
+2 
+v 
+T h e total cross-section for elastic and inelastic scattering is 
+σ ί = o>+o r = 
+-
+— 
+. 
+(145.17) 
+A2 
+(£ _ £ 0) 2 + i r2 

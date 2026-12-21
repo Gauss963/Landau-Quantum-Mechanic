@@ -1,0 +1,40 @@
+§126 Born's formula 51S
+be determined. In other words, from a scattering cross-section (i.e. | f |?)
+known for all angles we can in principle recover the amplitude. This process
+is, however, not completely unique and determines the amplitude only to
+within the alternative
+48) + —f%(8), (125.18)
+which leaves the equation (125.13) unchanged (and of course does not alter
+the cross-section | f|?; the transformation (125.18) is equivalent to a simul-
+taneous change ot sign of all the phases 5, in (123.11)). This non-uniqueness
+is, however, removed if the scattering amplitude is regarded as a function of
+energy as well as angle. We shall see below (§§128, 129) that the analytical
+properties of the amplitude as a function of energy are not invariant under
+the transformation (125.18).
+§126. Born’s formula
+The scattering cross-section can be calculated in a general form in a very
+important case, namely that where the scattering field may be regarded as a
+perturbation. It has been shown in §45 that this is possible when either of
+the two conditions
+|U| < h?/ma® (126.1)
+and
+|U| <hvja = (h2/ma2)ka (126.2)
+holds, @ being the range of action of the field U(r) and U the order of magni-
+tude of the field in the range where it is significant. When the first condition
+is satisfied, the approximation is valid for all velocities; the second condition
+shows that it is always applicable for sufficiently fast particles.
+In accordance with §45, we seek the wave function in the form 4 =
++49), where y = e%* corresponds to an incident particle having
+wave vector k=p/h. From formula (45.3) we then have
+m loo av’
+Y(x, y,2) = ie f U(x", 2 eer’ +R) z (126.3)
+Taking the origin at the scattering centre, we introduce the radius vector
+R, from the origin to the point where the value of ¥) is required, and
+denote by n’ a unit vector along Ro. Let the radius vector of a volume
+element dV’ be r’; then R = Ry—r’. At large distances from the centre,
+Ro > 1’, so that
+R= |Ro-r'| = Ro-r’.n’.
+Substituting this in (126.3), we have the following asymptotic expression for
++ In the general theory derived in §123 this approximation corresponds to the case where all
+the phases 4 are small; it is also necessary that these phases can be calculated from Schrédin-
+ger’s equation with the potential energy regarded as a perturbation (see Problem 4).

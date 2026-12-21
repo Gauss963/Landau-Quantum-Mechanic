@@ -1,0 +1,53 @@
+444 
+Addition of Angular Momenta 
+§108 
+For reference purposes we may consider the case where the quantities fkq 
+are the spherical harmonic functions Ykq themselves, and give their matrix 
+elements for transitions between the states of one particle with integral orbital 
+angular momenta l\ and / 2, i.e. the integrals 
+< / i « i | y , m| / 2m 2> = ί Yi^YimYi.m.do. 
+(107.13) 
+Besides the selection rule corresponding to the rule of addition of angular 
+momenta (1 +12 = li), there is also a rule for these matrix elements whereby 
+the sum /+/1 + /2 must be even. This is due to the conservation of parity, 
+according to which the product (— l)*»
++,« of the parities of the two states must 
+be the same as the parity ( — 1)' of the physical quantity considered (see §30). 
+The matrix elements (107.13) are a particular case of a more general 
+integral to be calculated in §110 (see the footnote to that section). They are 
+given by 
+< / i m i I y zm I/2m2> 
+χ p2/-hl)(2/i-hl)(2/2-f l ^
+1/
+2. 
+(107.14) 
+In particular, for m\ = m 2 = m = 0 we find the integral of the product of 
+three Legendre polynomials: 
+1 J Ρι{μ)Ρι<,μ)Ρι,{μ) 
+άμ - 2 ^
+ 
+l
+o 
+^ )
+2 . 
+(107.15) 
+- 1 
+§108. 67-symbols 
+In §106 we have defined 37-symbols as the coefficients in the sum (106.4) 
+which represents the wave function of a system of three particles with zero 
+total angular momentum. As regards the transformation properties under 
+rotations, this sum is a scalar. Hence it follows that the set of 37-symbols 
+with given values of 71,72,73 (and all possible mi, m2, m$) may be regarded as 
+a set of quantities which are transformed under rotations according to a law 
+contragredient to that for the products Φί^Φ^,τη,Φί^τη^ so that the sum as a 
+whole is invariant. 
+From this viewpoint we may put the problem of constructing a scalar 
+consisting of 37-symbols only. This scalar must depend only on the numbers 
+7, and not on the numbers m, which are altered by rotations. In other words, 
+it must be expressible in terms of sums over all the numbers m. Each such 
+sum consists of a "contraction" of the product of two 37-symbols according 
+to the formula 
+Σ<-Η1 ::)(-»::> 
+ρ*» 
+m 
+cf. the method of constructing the scalar (106.2). 

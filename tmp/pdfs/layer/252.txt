@@ -1,0 +1,44 @@
+§63 Symmetry with respect to interchange 235
+In a system of N particles, N! different permutations in all are possible. If
+we imagine all the particles to be numbered, each permutation can be
+represented by a definite sequence of the numbers 1, 2, 3 Every such
+sequence can be obtained from the natural sequence 1, 2, 3, ... by successive
+interchanges of pairs of particles. The permutation is called even or odd,
+according as it is brought about by an even or odd number of such inter-
+changes. We denote by P the operators of permutations of N particles, and
+introduce a quantity 8p which is +1 if P is an even permutation and —1
+if it is odd. If¢ is a function symmetrical with respect to all the particles,
+we have
+Pe =,
+while, if ¢ is antisymmetrical with respect to all the particles, then
+Pb = Spd.
+From an arbitrary function ¢(r,, ¥%, ..-, fy), we can form a symmetrical
+function by the operation of symmetrization, which can be written
+$iym = constant x E Pf, (63.1)
+where the summation extends over all possible permutations. The formation
+of an antisymmetrical function (an operation sometimes called alternation)
+can be written as
+Pant = Constant x ¥bpPe. (63.2)
+Let us return to considering the behaviour, with respect to permutations,
+of the wave functions ¢ of a system of identical particles.t The fact that the
+Hamiltonian A of the system is symmetrical with respect to all the particles
+means, mathematically, that 4’ commutes with all the permutation operators
+P. These operators, however, do not commute with one another, and so
+they cannot be simultaneously brought into diagonal form. This means that
+the wave functions ¢ cannot be so chosen that each of them is either symmetri-
+cal or antisymmetrical with respect to all interchanges separately.
+Let us try to determine the possible types of symmetry of the functions
+G(X, Tz, «-. Fy) of N variables (or of sets of several such functions) with
+respect to permutations of the variables. The symmetry must be such that
+it cannot be increased, i.e. such that any additional operation of symmetri-
+zation or alternation, on being applied to these functions, would reduce them
+either to linear combinations of themselves or to zero identically.
+We already know two operations which give functions with the greatest
++ From the mathematical point of view, the problem is to find irreducible representations
+of the permutation group. A detailed account of the mathematical theory of permutation
+(or symmetry) groups is given by H. Weyl, The Theory of Groups and Quantum Mechanics,
+Methuen, London 1931; M. Hamermesh, Group Theory and its Application to Physical
+Problems, Pergamon, London, 1962; I. G. Kaplan, Symmetry of Many-Electron Systems,
+Academic Press, New York, 1974
+1 Except for a system of only two particles, where there 1s a single interchange operator,
+which can be brought into diagonal form simultaneously with the Hamiltonian.

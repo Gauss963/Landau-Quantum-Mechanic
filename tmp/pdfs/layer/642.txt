@@ -1,0 +1,43 @@
+§148 Inelastic collisions between fast electrons and atoms 625
+atom. In deriving the general formulae, we can consider these two cases
+together.
+We start (as in §126) from the general formula for the transition probability
+between states of the continuous spectrum, and apply it to the system
+consisting of the incident electron and the atom. Let p, p’ be the momenta
+of the incident electron before and after the collision, and Eo, E,, the cor-
+responding energies of the atom. For the transition probability, we have
+instead of (126.9) the expression
+3p’
+(2h)?
+dw, = ae p'|UI0, pl? (EGF + Bx Bo) (148.1)
+7m
+where the matrix element is that of the energy of interaction between the
+incident electron and the atom,
+z
+U = Zefr— E el|r—ral;
+aml
+here r is the radius vector of the incident electron, r, those of the atomic
+electrons; the origin is at the nucleus of the atom, and m is the mass of the
+electron.
+The wave functions 4,, 4, of the electron are determined by the previous
+formulae (126.10), (126.11); then dw is the cross-section da for the collision.
+The wave functions of the atom in the initial and final states we denote
+by go, wn. If the final state of the atom belongs to the discrete spectrum,
+then yn (like Yo) is normalized to unity in the usual manner. If, on the other
+hand, the atom enters a state of the continuous spectrum, the wave function
+is normalized by the delta function of the parameters v which determine these
+states (these parameters may be, for instance, the energy of the atom, and the
+momentum components of the electron which leaves the atom in the ioniza-
+tion), The cross-sections thus obtained give the probability of a collision
+in which the atom enters states of the continuous spectrum lying in the range
+of parameters between v and v+dv.
+Integration of (148.1) over the absolute magnitude p’ gives
+don = CE KKnp'|U|Op>|2de’,
+where p’ is determined from the law of conservation of energy:
+(p?—p’?)/2m = En—Eo. (148.2)
+Substituting in the matrix element the wave functions of the electron from
+(126.10), (126.11), we obtain
+m2
+rar)
+don =
+2| i} i} Ue-larnty dra] do, (148.3)

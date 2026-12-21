@@ -1,0 +1,36 @@
+§12 Transformation of matrices 35
+which denotes the matrix elements fam byt
+<n f|m). (11.17)
+This symbol is written so that it may be regarded as “consisting” of the
+quantity f and the symbols |m) and <n| which respectively stand for the
+initial and final states as such (independently of the representation of the
+wave functions of the states). With the same symbols we can construct
+notations for the expansion coefficients of wave functions: if there is a
+complete set of wave functions corresponding to the states |m), |n2), -..
+the coefficients in the expansion in terms of these of the wave function of a
+state |m) are denoted by
+<mlm> = f dnc Ym dg. (11.18)
+§12. Transformation of matrices
+The matrix elements of a given physical quantity can be defined with
+respect to various sets of wave functions, for example the wave functions of
+stationary states described by various sets of physical quantities, or the wave
+functions of stationary states of the same system in various external fields.
+The problem therefore arises of the transformation of matrices from one
+representation to another.
+Let Yn(g) and Yn‘(q) (n = i, 2, ...) be two complete sets of orthonormal
+functions, related by some linear transformation:
+Yn! = E Smniims (12.1)
+which is simply an expansion of the function Yq’ in terms of the complete set
+of functions Yq. This transformation may be conventionally written in the
+operator form
+dn’ = Son. (12.2)
+The operator $ must satisfy a certain condition in order that the functions
+yn’ should be orthonormal if the functions %, are. Substituting (12.2) in
+the condition
+J ¥m’edn’ dq = Bam
+and using the definition of the transposed operator (3.14), we have
+J(Sta)Sedme dq = f me SS pn dq = Bmn-
+If these equations hold for all m and n, we must have S$ = 1, or
+Sez $+ = $1, (12.3)
++ Both notations are used in the present book. The form (11.17) is especially convenient
+when each suffix has to be written as several letters.

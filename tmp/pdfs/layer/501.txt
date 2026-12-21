@@ -1,0 +1,38 @@
+484 Nuclear Structure gis
+the calculation of the magnetic and higher electric multipole moments are
+easily found to be of relative order 1/4.
+In the non-relativistic approximation the interaction of a nucleon with the
+self-consistent field is independent of the spin of the nucleon: such a depend-
+ence can be given only by a term proportional to §.n, where n is a unit
+vector in the direction of the radius vector r of the nucleon, and this product
+is a pseudoscalar, not a true scalar.
+A dependence of the nucleon energy on the spin appears, however, when
+relativistic terms depending on the velocity of the particle are taken into
+account. The largest of these is the term linear in the velocity. From the
+three vectors s, n and v a true scalar n x v.s can be formed. The spin-orbit
+coupling operator of the nucleon in the nucleus is therefore
+Pur = —g(rynx 0.8, (118.3)
+where ¢(r) is some function of r; see also the third footnote to §117. Since
+mp rt xv is the orbital angular momentum Al of the particle, the expression
+(118.3) can also be written as
+Pu=-snis, (118.4)
+where f = hi¢/rmy. It should be emphasized that this interaction is of the
+first order in u/c, whereas the spin-orbit coupling of an electron in an atom
+is a second-order effect (§72). This difference is due to the fact that nuclear
+forces depend on the spin even in the non-relativistic approximetion, whereas
+the non-relativistic interaction of electrons (Coulomb forces) is not spin-
+dependent.
+The energy of the spin-orbit interaction is mainly concentrated near the
+surface of the nucleus, i.e. the function f(r) decreases inside the nucleus.
+This is because, in infinite nuclear matter, there would be no such interaction
+at all, as is clear from the fact that, the system being homogeneous, there is
+no preferred direction in it which could be that of the vector n.
+The interaction (118.4) brings about a splitting of the nucleon level with
+orbital angular momentum / into two levels with angular momenta j = J+ }.
+Since
+Ls = #1 for j =1+4,
+(118.5)
+= -H4+1) forj=1-}4
+(according to formula (31.3)), the amount of this splitting is
+AE = E,-4—Eisy
+= f(i+d). (118.6)

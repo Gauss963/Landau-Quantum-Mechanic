@@ -1,0 +1,61 @@
+§108 
+6j-symbols 
+447 
+angular momenta 72 and jz are added to give 723, and then 723 and 71. to give /. 
+The former scheme corresponds to states in which the quantity 7Ί2 (as well 
+as71,72,73, Λ Μ) has a definite value; their wave functions will be denoted 
+by tyjxxjM (omitting for brevity the repeated suffixes71,7*2,73)· Similarly, the 
+wave functions of the second coupling scheme are denoted by 
+*pjt3jxi. 
+In both cases the values of the "intermediate'' angular momentum (712 or 
+723) are in general not unique, so that (for given J and Μ) we have two different 
+sets of states differing in the values of 7Ί2 or 723. According to the general 
+rules, functions of these two sets are related by a certain unitary transfor­
+mation : 
+4*JUJM = 
+Σ </i2|;23><A>lfJM> 
+(108.5) 
+Jit 
+It is evident from physical considerations that the coefficients in this 
+transformation are independent of the number M : they must be independent 
+of the orientation of the whole system in space. Thus they depend only on 
+the values of the six angular momenta 71,72· 731/121/28· Λ not on their com­
+ponents, i.e. are scalar quantities (in the sense defined above). T h e actual 
+calculation of these coefficients is easily effected as follows. 
+By a repeated application of formula (106.9) we find 
+t]„JM 
+= Σ <Wim23|/M>0jimi0;MmM 
+\1n) 
+= Σ <mim23|7M><m2m3|723W23>0;lml^Jm.0f,mJ, 
+φ} JM = 
+Σ 
+^ζΜχ2^Μ}^ιΤη2\ίχ2^χ2)Φΐχ7ηιΦί,τηίΦίΛτη^ 
+(in) 
+where (m) denotes that the summation is over all numbers τηχ, m<zy ... that 
+appear in the expression. From the orthonormality of the functions 0;m 
+we 
+have 
+</12|/23> 
+Ξ 
+\Ψΐ„™*ΦυΜ 
+^ 
+= Σ <m3mi2|7M><mim23iyM><mim2|7i2Wi2><^2W3l;'23m23>. 
+(m) 
+T h e sum on the right-hand side is taken for a fixed M, but the result is 
+actually independent of Μ (for the reason already mentioned). T h e sum­
+mation can therefore be extended over the values of Μ if the sum is multiplied 
+by a factor 1/(2/+1). 
+Expressing the coefficients <mim2|7>n> in terms of 
+3/-symbols by (106.10), we obtain the following expression: 
+</i2| 723> = ( - 1 )>i+>«
++>«
++V[(27i2+1)(2/23+1)]!
+7'
+ J2
+r 
+; i 2i 
+(108.6) 
+173 J J2Z> 
+T h e relation between the 6/-symbols and the transformation coefficients in 
+(108.5) makes it easy to derive some useful formulae for the sums of products 
+of 6/-symbols. 

@@ -1,0 +1,39 @@
+§1is The current density in a magnetic field 473
+(the integral over an infinitely distant surface vanishing in the usual way).
+The integration by parts is also used in the last term in (115.3), together
+with the well-known formula of vector analysis
+a.curlb = —div(axb)+b. curl a.
+The integral of the div term vanishes, so that we have
+year. curl8AdV = faa. curl(¥*8) dV.
+The final result is
+ich 2
+8A = —— | aa.(¥VY*—¥*V7Y) av+ | a.savye dv—
+me!
+2me.
+(u/s) J 8A. curl(¥*aY) dV.
+Comparing this expression with (115.1), we find the following expression
+for the current density:
+i 2
+j= Bivvy -¥°VP] - SAVY + (y/s)c curl(v*s¥). (115.4)
+mn me
+We emphasize that, though this expression contains the vector potential
+explicitly, it is nevertheless one-valued, as it should be. This is easily seen
+by direct calculation, recalling that the transformation (111.8) of the vector
+potential must be accompanied by the transformation (111.9) of the wave
+function.
+It is also easy to verify that the current (115.4) and the charge density
+p = e|¥|2 satisfy, as they should, the continuity equation
+dplat+divj = 0.
+The last term in (115.4) gives the contribution of the magnetic moment of
+the particle to the current density. It is c curl m, where
+m = (y/s)\¥eaY = Peay (115.5)
+is the spatial density of the magnetic moment.
+The expression (115.4) is the mean value of the current. It may be
+regarded as a diagonal matrix element of the current density operator j.
+This operator is most simply written in the second quantization form, with
+W and ¥® replaced by operators ‘Y and ¥’+ (and, according to the general
+tule, with + on the left of ‘¥ in each term). The non-diagonal matrix
+elements of this operator can be determined also:
+jam = 2A 745°) ¥m— Fun] - LAF nn +
+2m me
++(uls)c curly °8¥m) (115.6)

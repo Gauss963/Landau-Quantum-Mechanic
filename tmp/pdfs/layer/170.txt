@@ -1,0 +1,33 @@
+§42 Transitions under the action of a periodic perturbation 153
+unit time ist
+dwy = (2n/h)| Fy|28(Ey — Ey — hw) doy. (42.5)
+As we should expect, it is zero except for transitions to states with energy
+Ey = E(+hw. If the energy levels of the continuous spectrum are not
+degenerate, so that vy can be taken as the value of the energy alone, then the
+whole “interval” of states dv, reduces toa single state with energy E = E,(0+
++ hw, and the probability of a transition to this state is
+wg: = (2n/h)|Fei|?. (42.6)
+There is another method of deriving formula (42.5) that is methodologically
+instructive, in which the periodic perturbation is assumed not to be applied at
+atime t = 0 but to increase slowly from t = — oo by an exponential law e##
+with a positive constant A which is then made to tend to zero (adiabatic
+switch-on). The initiat condition ay; = 0 is accordingly applied att = — x.
+The matrix element of the perturbation now has the form
+Vy f) = Fyetep-mtrat,
+and (42.2) becomes
+an
+= (42.7)
+Hence
+lanl? = 4 |Fal2 ee
+lanl? = 5 Fal Gpnayea
+The transition probability per unit time is given by the derivative
+djay|2/dt = 2Alays|2.
+There is a formula
+lim A 8(2), (42.8)
+iao w(@e+ Ae)
+valid in the same sense as (42.4); with this we find, taking the limit A + 0,
+$ api? > BUF pl*B(un—a),
+and thus return to (42.5).
+t It is easy to verify that, on taking account of the second term in (40.8), which we have
+omitted, additional expressions are obtained which, on being divided by ¢, tend to zero as
+t++o

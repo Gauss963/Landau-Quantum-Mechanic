@@ -1,0 +1,57 @@
+512 
+Elastic Collisions 
+§125 
+where 
+1 + 2 Λ / 
+(125.4) 
+and / is the integral operator defined by 
+/ F ( n ' ) = iJ/(n,n')F(n)do. 
+(125.5) 
+The operator S is called the scattering operator9 the scattering matrix, or simply 
+the S-matrix; it was first used by W. Heisenberg (1943). 
+T h e first term in (125.3) represents a wave going in to the centre, and the 
+second a wave going out from the centre. T h e conservation of the number of 
+particles in elastic scattering is expressed by the equality of the total fluxes 
+of particles in the ingoing and outgoing waves. In other words, these two 
+waves must have the same normalization. T o achieve this, the scattering 
+operator must be unitary (§12), i.e. we must have 
+SS+ - 1, 
+(125.6) 
+or, substituting (125.4) and carrying out the multiplication, 
+/-/+ = 2ik/f+. 
+(125.7) 
+Finally, using the definition (125.5), we can write the unitarity condition for 
+scattering in the form 
+/(η,η') - Ζ·(η',η) = £ 
+ί/(η,η*)/·(η',η') do'. 
+(125.8) 
+Ζπ J 
+For η = n ' the integral on the right-hand side of the equation is just 
+the total scattering cross-section a = J | / ( n , n " ) |
+2 do*. T h e difference 
+on the left-hand side of the equation reduces in this case to the imaginary 
+part of the amplitude /(η,η). T h u s we obtain the following general relation 
+between the total elastic scattering cross-section and the imaginary part of 
+the amplitude of scattering through an angle zero: 
+im/(n,n) - Ασ/4*. 
+(125.9) 
+This is called the optical theorem for scattering. 
+Another general property of the scattering amplitude can be derived from 
+the requirement of symmetry w
+rith respect to time reversal. In quantum 
+mechanics this symmetry is expressed by the fact that, if a function φ describes 
+any possible state, then the complex conjugate function φ* also corresponds 
+to a possible state (§18). Hence the wave function 
+eikr 
+e-ikr 
+— F # ( _ n' ) 
+$*F*(n'), 
+r 
+r 
+which is the complex conjugate of (125.3), also describes some possible 
+scattering, process. 
+We define 
+a new arbitrary function by putting 
+— .S
+#«F*(n') = Φ( — η'). Using the unitarity of the operator 
+we then have 

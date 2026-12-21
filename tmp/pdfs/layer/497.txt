@@ -1,0 +1,46 @@
+480 Nuclear Structure §117
+of these groups there is an interaction operator of the form A(r) (for S = 0)
+or A(r) + B(r) [($.n)? — $] (for S = 1), to which the general operator (117.3)
+reduces in these cases (see Problem 1).
+For given values of S and T the states of the system are classified with
+respect to the values of the total angular momentum J and the parity. As
+we know, the values T = 0 and T = 1 correspond to the states with sym-
+metrical and antisymmetrical wave functions ¢ respectively. Since, on the
+other hand, the value of S determines the symmetry of the wave function
+with respect to the $pin variables (symmetrical for S = 1 and antisymmetrical
+for S = 0), it is clear that, if the two numbers S and T are specified, the
+symmetry of the wave function with respect to the space variables (i.e. the
+parity of the state) is also determined. Evidently the states of the system with
+isotopic spin T = 0 can only be even triplets (S = 1) or odd singlets (S = 0),
+while those with isotopic spin J = 1 are odd triplets or even singlets.
+Since the spin, as a vector, is not conserved, the orbital angular momentum
+also need not in general be conserved; only the sum J = L+S is conserved.
+Nevertheless, the magnitude L may be conserved simply because specified
+values of J, S and the parity (or J, S and T) may be compatible with only
+one particular value of L (the parity of a system of two particles, it will be
+remembered, is (—1)4). For example, an odd state with S = 1, J = 1 can
+only have L = 1, ie. it is 8P). In other cases two different values of L may
+correspond to given values of J, S and the parity, so that L is not conserved.
+For example, in an odd state with S = 1, J = 2 we can have L = 1 or
+L = 3, ie. it is a superposition 3P2+3F2.
+Thus we arrive at the following possible states of a system of two nucleons
+(the signs + indicating the parity):
+for T= 1: 8Po-,°Py-, (8P2+9F2)-,9Fo-s 5
+1Sot 1Dot 1Gaty 5
+for T = 0: (3S, +9D1)*,Dz*, @Ds+3Gs)*, ... ;
+AP MF 37y a
+Nuclear forces are not in general additive. This means that the interaction
+in a system of more than two nucleons does not reduce to a sum of inter-
+actions between each pair of particles. It seems, however, that ternary and
+higher interactions are relatively unimportant in comparison with binary
+interactions, and so, in discussing the properties of complex nuclei, we can
+to a considerable extent take as basis the properties of binary interactions.
+Experimental results concerning nuclei show that, as the number A of
++ ‘The experimental results concerning the properties of the deuteron show that for T = 0,
+S = 1 the nucleon interaction involves a strong attraction with a deep “potential well” (the
+presence of tensor forces makes it difficult to formulate this fact in terms of properties of the
+functions A(r) and B(r)); in addition, it follows from the sign of the observed quadrupole
+moment of the deuteron that in this state the coefficient B(r) in the tensor forces is negative.
+From nucleon scattering results it follows that for T = 1, S = 0 there is also an attraction,
+but one which is weaker and, in particular, does not lead to the formation of a stable system
+of two particles.

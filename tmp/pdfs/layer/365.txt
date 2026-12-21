@@ -1,0 +1,33 @@
+348 The Diatomic Molecule §90
+these functions in (90.3), we obtain the dimensionless transition probability
+w. It can be regarded as the transition probability for the nuclei to pass
+twice the point r = rq (the point of intersection of the levels). It must be
+borne in mind that the wave function (90.5) corresponds, in a certain sense,
+toa double passage through this point, since it contains both the incident and
+the reflected travelling waves.
+The matrix element of V(r), calculated with respect to the functions
+(90.4), (90.5), contains in the integrand a product of cosines, which can be
+written in terms of the cosines of the sum and difference of the arguments.
+On integrating near the point r = 70, only the second cosine is important,
+so that
+= ql f oof j Pi dr—= ins r et
+The integral rapidly converges as we move away from the point of intersec-
+tion. Hence we can expand the argument of the cosine in powers of £ = r—rg
+and integrate over ¢ from —oo to +00 (replacing the slowly varying coeffi-
+cient of the cosine by its value at r = 79). Bearing in mind that, at the point
+of intersection, p, = p,, we find
+jn ofa dr 2S, (Pee.
+where Sy is the value of the difference of the integrals at the point r = 75.
+The derivative of the momentum can be expressed in terms of the force
+F = —dU/dr: differentiating the equation p,?/2u-+U, = p,*/2u+U, (where
+pis the reduced mass of the nuclei), we have v, dp,/dr—v, dp,/dr = F,—F,.
+Thus
+' ' R-F,
+fa ar-[r dr StF
+where v is the common value of v, and 0, at the point of intersection. The
+integration is effected by means of the well-known formula
+Feoweaey df = Ai cos(e-+42),
+and as a result we have
+8202 Sy
+w= mFAFI cont (S44n). (90.6)
+The quantity S,/A is large and varies rapidly with the energy E. Hence,

@@ -1,0 +1,61 @@
+§40 
+Perturbations depending on time 
+143 
+where 
+Vmk(t) = 
+j T m< o > « f * Y O > dq 
+= Vmke^mk^ 
+W
+m
+k 
+= JH 
+— 1 — , 
+η 
+are the matrix elements of the perturbation, including the time factor (and 
+it must be borne in mind that, when V depends explicitly on time, the quanti­
+ties Vmk 
+also are functions of time). 
+As the unperturbed wave function we take the wave function of the nth 
+stationary state, for which the corresponding values of the coefficients in 
+(40.2) are Λ λ
+(
+0) = 1, ak<0) = 0 for k Φ π. 
+T o find the first approximation, 
+we seek ak in the form ak = ak
+(0)+ak
+a\ 
+substituting ak = ak
+i0) 
+on the 
+right-hand side of equation (40.3), which already contains the small quantities 
+Vmk. 
+This gives 
+* < W » / d l = Vkn(t)- 
+(40.4) 
+In order to show the unperturbed function to which the correction is being 
+calculated, we introduce a second suffix in the coefficients aki 
+writing 
+Accordingly, we write the result of integrating equation (40.4) in the form 
+«.„
+t t) = -(ί/A) / VUt) at = -(i/A) j Vkne^i 
+dt. 
+(40.5) 
+This determines the wave functions in the first approximation. 
+Let us now consider in more detail the important case of a perturbation 
+which is periodic with respect to time, of the form 
+Ϋ - Λ - * * + 
+(40.6) 
+where f and G are operators independent of time. 
+Since Ϋ is Hermitian, 
+we must have 
+whence 0 = F
++ , i.e. 
+Gnm 
+= 
+F m
+n* . 
+(40.7) 
+This relation shows that 
+Vkn(t) = Vkne'o'nt = Ρκη*{ω**-η)' 
++ ΡΛ**Θ*ι»**+*>». 
+(40.8) 

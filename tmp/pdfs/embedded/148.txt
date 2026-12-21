@@ -1,0 +1,58 @@
+§37 
+Motion in a Coulomb 
+field 
+131 
+T h e wave functions in parabolic coordinates, unlike those in spherical 
+polar coordinates, are not symmetrical about the plane ζ = 0. For n\ > n% 
+the probability of finding the particle in the direction ζ > 0 is greater than 
+that for ζ < 0, and vice versa for n\ < no. 
+T o the continuous spectrum (E > 0) there corresponds a continuous spec­
+trum of real values of the parameters βΐ9 β2 in equations (37.8) (connected as 
+before, of course, by the relation (37.9)). We shall not pause to write out here 
+the corresponding wave functions, since it is not usually necessary to employ 
+them. 
+Equations (37.8), regarded as equations for the "eigenvalues" of the 
+quantities βι, /?2, have also (for Ε > 0) a spectrum of complex values. T h e 
+corresponding wave functions are written out in §135, where we shall use 
+them to solve a problem of scattering in a Coulomb field. 
+T h e existence of stationary states \ninomy leads to an additional conser­
+vation law (36.29). In these states, the quantities lz = m and Ag1 
+as well as 
+T h u s each stationary state of the discrete spectrum is determined in para­
+bolic coordinates by three integers: the parabolic quantum numbers n\ and 
+«2, and the magnetic quantum number m. 
+For n, the principal quantum 
+number, we have from (37.9) and (37.12) 
+η = Π
+ι- Μ 2 + Η + 1. 
+(37.13) 
+For the energy levels, of course, we obtain our previous result (36.9). 
+For given n, the number \m\ can take η different values from 0 to Λ — 1 . 
+For fixed η and \m\ the number nx takes n — \m\ values, from 0 to n — \m\ — 1. 
+Taking into account also that for given \m\ we can choose the functions with 
+m 
+= 3 ± | m | , we find that for a given η there are altogether 
+2 * Σ \ η - ι η ) + ( ι ι - 0 ) - n% 
+T N - L 
+different states, in agreement with the result obtained in §36. 
+T h e wave functions φηιη%τη 
+of the discrete spectrum must be normalized 
+by the condition 
+/ I*.,., J * dV = i J j j \φηι%η\\ξ+η) 
+άφάξάη = 1. 
+(37.14) 
+0 0 0 
+T h e normalized functions are 
+V2 
+/ ξ\ 
+/η\ eim+ 
+*·.·. · -^A -OMDvs? 
+<
+3 7·
+, 5> 
+where 
+1 l(p+\m\)\ 
+fvmip) =  r r t 
+-Z-^Fi-P, 
+M + l. 
+(37.16) 

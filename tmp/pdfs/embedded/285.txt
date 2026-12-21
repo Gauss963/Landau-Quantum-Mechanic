@@ -1,0 +1,54 @@
+268 
+The Atom 
+§72 
+YSL 
+« i 4 S J L f 
+(72.4) 
+spin operators of the electrons, and ka are some "orbital" operators, i.e. opera­
+tors acting on functions of the coordinates. 
+In the self-consistent 
+field 
+approximation the operators A a are proportional to the operators l a of the 
+orbital angular momentum of the electrons, and Ysi can then be written in 
+the form 
+ftl= 
+Σ α Λ - δ α . 
+(72.2) 
+The coefficients in the sum are given in terms of the potential energy 
+U(r) 
+of the electron in the self-consistent field by 
+h2 
+dU(ra) 
+2m2c2ra 
+d r ~ ' 
+(72.3) 
+Since I U(r)\ decreases away from the nucleus, all the α α > 0. 
+Regarding the interaction (72.2) as a perturbation, we should, in order to 
+calculate the energy, average it with respect to the unperturbed state. T h e 
+main contribution to the energy is given by distances close to the nucleus, 
+of the order of the Bohr radius (^h2/Zme2) for a nucleus with charge Ze. 
+In this region the field of the nucleus is almost unscreened and the potential 
+energy is 
+\U(r)\~Z*lr~Z*m*lh*, 
+so that 
+~Z*(e2jhc)2me*lh2. 
+T h e mean value of α is obtained by multiplying by tl.c probability w of 
+finding the electron near the nucleus. According to (71.3), w~Z~
+2, 
+so that 
+we have finally that the energy of the spin-orbit interaction of the electron is 
+given by 
+\ he J h2 
+i.e. differs from the fundamental energy of the outer electrons in the atom 
+(~meA/h2) only by the factor (Ze2/hc)2. 
+This factor increases rapidly with 
+the atomic number, and reaches values of the order of unity in heavy atoms. 
+The actual averaging of the operator (72.2) over the unperturbed states 
+of the electron envelope is done in two steps. First of all, we average over 
+electron states of the atom with given values L and 5 of the total orbital 
+angular momentum and spin, but not with given directions of these. After 
+this averaging Ϋδι is still an operator, which, however, we must now express 
+only in terms of operators of quantities characterizing the atom as a whole, 
+not its individual electrons. These are the operators L and S. We denote by 
+YSL the operator of the spin-orbit interaction thus averaged. Being linear 
+in §, it has the form 

@@ -1,0 +1,54 @@
+220 
+Spin 
+§58 
+Using (58.13)—(58.18), we can deduce various symmetry properties of the 
+complete matrix elements Z)(^?m. In particular, the complex 
+conjugate 
+function is given by 
+= 
+(_l)»r-n, D(_y) n. _ m( « , j 8 , y ) . 
+(58.19) 
+Mathematically, the matrices 
+give the unitary irreducible represen­
+tations of the rotation group having dimension 2j + 1 (see §98 below). Hence 
+we have immediately the orthonormality relation 
+J 
+A r) ^
+m , ( « . A y ) ^ 2 = 
+V-Λ»·.-· , 
+(58-20) 
+where άω = sin β da άβ dy. 
+T h e orthogonality of the functions with respect to the suffixes m and m' is 
+ensured by the factor ei{m*^mif); 
+that with respect to the index j arises from 
+the functions d^]mi for which we have 
+J 
+^Jfi*&M 
+· * ™ « dfl - j r ^ U - 
+(58-21) 
+0 
+Lastly, we shall give for reference the expressions for the functions d^.m 
+for various particular values of the parameters. For j = 1, we have 
+m = 
+1 
+0 
+- 1 
+m = 
+1 
+1(1 + cos β) 
+— sin β 
+1(1 - cos j3) 
+= 0 
+- - L sin β 
+cos β 
+- L sin 0 
+(58.22) 
+v 2 
+\ / 2 
+- 1 
+1(1 - c o s β) 
+— L s i n j S 
+1(1+ cos β) 
+V 2 
+For integral; = / and m' = 0, formulae (58.10) and (58.11) give 
+The derivation of this formula is easily seen from the original definition (58.7). 

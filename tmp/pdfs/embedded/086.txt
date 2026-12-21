@@ -1,0 +1,79 @@
+§23 
+The linear oscillator 
+69 
+T h e result (23.5) can also be obtained by solving Schrodinger's equation. 
+For an oscillator, this has the form 
+dV 2m 
+—+-(Ε-Ιηΐω*χ*)ψ 
+= 0. 
+(23.6) 
+Here it is convenient to introduce, instead of the coordinate x, the dimension-
+less variable ξ by the relation 
+ξ = V(mw/h)x. 
+(23.7) 
+Then we have the equation 
+ψ"+[{2ΕΐΗω)-ζ*)φ 
+= 0; 
+(23.8) 
+here the prime denotes differentiation with respect to £. 
+For large £, we can neglect 2Ε\Κω in comparison with ξ
+2] the equation 
+Φ" = ΡΦ has the asymptotic integrals φ = e ( f o r 
+differentiation of this 
+function gives φ" = ξ
+2φ on neglecting terms of order less than that of the 
+term retained). 
+Since the wave function φ must remain finite as ξ - > ± o o , 
+the index must be taken with the minus sign. It is therefore natural to make 
+in equation (23.8) the substitution 
+ψ = 
+β-*2χ{ζ). 
+(
+23.9) 
+For the function χ(ξ) we obtain the equation (with the notation (2Ejhco) —1 = 
+2n\ since we already know that Ε > 0, we have η > — \) 
+χ" - 2 ί ν ' + 2 « ν = 0, 
+(23.10) 
+where the function χ must be finite for all finite £, and for ξ - > ± o o must not 
+tend to infinity more rapidly than every finite power of ξ (in order that the 
+function φ should tend to zero). 
+Such solutions of equation (23.10) exist only for positive integral (and 
+zero) values of η (see §a of the Mathematical Appendices); this gives the 
+eigenvalues (23.5) for the energy, which we know already. T h e solutions of 
+equation (23.10) corresponding to various integral values of η are χ = con­
+stant χΗη(ξ), 
+where Ηη(ξ) 
+are what are called Hermite polynomials; 
+these 
+are polynomials of the nth degree in ξ, defined by the formula 
+Ηη(ζ) = (-l)V>(*-*')/<tf n. 
+(23.11) 
+Determining the constants so that the functions φη satisfy the normalization 
+condition 
+J> n«(*)d*=l ( 
+we obtain (see (a.7)) 
+(
+moj\ 
+1 
+wi") 
+^ ^
+e '
+m
+w
+x
+V
+2
+A
+H
+n
+{
+x
+V
+[
+m "
+I
+H
+]
+) -
+ 
+( 2 3 > 1 2 ) 

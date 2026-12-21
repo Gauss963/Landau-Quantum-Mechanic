@@ -1,0 +1,40 @@
+§25 The transmission coefficient 77
+% > —00; it is a linear combination of the two solutions of the equation of
+free motion, i.e. it has the form
+for x + — 0, y ~ eht4 Bethe, where ky = V/(2mE)/A. (25.2)
+The first term corresponds to a particle incident on the wall (we suppose
+yw normalized so that the coefficient of this term is unity); the second term
+represents a particle reflected from the wall. The probability current
+density in the incident wave is k,, in the reflected wave k,|B|?, and in the
+transmitted wave k,|A|?. We define the transmission coefficient D of the par-
+ticle as the ratio of the probability current density in the transmitted wave
+to that in the incident wave:
+D = (kyJ/h,)|Al?. (25.3)
+Similarly we can define the reflection coefficient R as the ratio of the density
+in the reflected wave to that in the incident wave. Evidently R= 1—D:
+R = [Bi = 1—(ky/h)| Al? (25.4)
+(this relation between A and B is automatically satisfied).
+If the particle moves from left to right with energy E < Ug, then , is
+purely imaginary, and the wave function decreases exponentially as x + +00.
+The reflected current is equal to the incident one, i.e. we have “‘total reflec-
+tion” of the particle from the potential wall. We emphasize, however, that
+in this case the probability of finding the particle in the region where E < U
+is still different from zero, though it diminishes rapidly as x increases.
+In the general case of an arbitrary stationary state (with energy E > Uo),
+the asymptotic form of the wave function is given, both for x -+— o and for
+% > +, by a sum of waves propagated in each direction:
+P= Aethz4 Behe for x + —@,
+\ (25.5)
+yp = Agethiz4 Beets = for =x + +00.
+Since these expressions are asymptotic forms of the same solution of a linear
+differential equation, there must be a linear relation between the coefficients
+A, By and Ae, Bz. Let Az = «41+ Bi, where a, B are constants (in general
+complex) which depend on the specific form of the field U(x). The corres-
+ponding relation for Bz can then be written down from the fact that Schré-
+dinger’s equation is real. This shows that, if y is a solution of a given
+Schrédinger’s equation, the complex conjugate function ¢* is also a solution.
+The asymptotic forms
+pe = Ayeethiz4 Byeetkiz for =x + — 00,
+pe = Anteterz4 Beets = for x + +00
+differ from (25.5) only in the nomenclature of the constant coefficients; we
+therefore have By* = «B,® +BA,* or Bo = x*B,+*A). Thus the coefficients

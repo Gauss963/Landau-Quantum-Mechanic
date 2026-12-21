@@ -1,0 +1,57 @@
+§ 151 
+Scattering of neutrons 
+641 
+if we describe the interaction of the neutron with the nucleus by a "point" 
+potential energy 
+U(r) = -tjf/Hr), 
+(151.1) 
+where Μ is the reduced mass of the neutron and the nucleus; when this 
+expression is substituted in Born's formula (126.4), the delta function makes 
+the integral a constant independent of q. T h e "field" U(r) thus defined is 
+called a pseudo-potential. 
+It should be emphasized that the possibility of 
+defining this is due to the fact that / is constant. In the general case of an 
+arbitrary neutron energy, the scattering amplitude depends on the initial and 
+final momenta ρ and p ' separately, and not only on their difference q, whereas 
+the amplitude given by the Born approximation can depend only on q.f 
+If the scattering nucleus executes a given motion (for example, vibrations 
+in a molecule), and we average over this motion, then the interaction (151.1) 
+is "smeared" over a region of dimensions in general large compared with the 
+scattering amplitude / . 
+For such a "smeared" interaction the condition 
+(126.1) for the Born approximation to be valid is satisfied. 
+T h u s we can describe the neutron-molecule interaction by the pseudo-
+potential 
+U(r) = -lTrh*y 
+-L/ a6(r-R*), 
+(151.2) 
+Ma 
+a 
+where the summation is over all the nuclei in the molecule, Ra are their 
+radius vectors, and r that of the neutron. 
+Substituting this expression in 
+formula (148.3), with Mm 
+in place of my Mm 
+being the reduced mass of the 
+molecule and the neutron, we obtain the following formula for the cross-
+section for scattering of a neutron by a molecule, in the centre-of-mass 
+system: 
+dan = M*£\y-Lfa<n\e-**.\0^do; 
+Ρ ^ 
+Ma 
+i 
+(151.3) 
+the matrix elements are taken with respect to the wave functions of the 
+stationary states of motion of the nuclei with energies EQ and EN, and the 
+momenta p and p' are related by the law of conservation of energy: 
+(jft-p'*)l2Mm 
+= En-Eo. 
+Formula (151.3) describes an inelastic collision with a definite change of 
+f Although the pseudo-potential gives the correct value o f the scattering amplitude when 
+perturbation theory is formally applied, this does not mean that perturbation theory is actually 
+applicable to this n e ld 
+For a potential well of depth 
+( 7„ which tends to infinity in such a way 
+that U0a2 
+— constant (where a ts the radius of the well, tending to zero), the conditions 
+(126.1), (126.2) are certainly not satisfied 

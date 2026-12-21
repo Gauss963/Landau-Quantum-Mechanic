@@ -1,0 +1,43 @@
+544 Elastic Collisions §131
+Substituting in (131.7) and making an obvious change of variable in the integral, we obtain
+for the scattering amplitude at zero angle
+wf
+f(0) = —}ika? f (e-™ =1) duju,
+é
+where again » = Uya/hv. Hence the total cross-section is
+v4
+@ = 2nat [ (1 -cos u) duu.
+a
+For » 1 the integrand is ju and the cross-section @ = }na'v!, in accordance with the
+result of §126, Problem 2 (for ka > 1). For v > 1, we write the integrand as (1 —e~* cos u)/u
+with a small parameter A, which afterwards is made to tend to zero. Integration by parts then
+gives
+tye .
+f (1-cos u) duu ~ log(vvm)- f log usin udu
+= log (vm) +C,
+where C is Euler's constant. Thus
+o = 2nat log (vneC) for v1.
+Prostem 3. Determine the cross-section for small-angle scattering of electrons in a
+magnetic field concentrated in « cylindrical region of radius a (Y. Aharonov and D. Bohm
+1959).
+SoLution. Let the magnetic field be along the y-axis, which is aiso the axis of the cylin-
+drical region, and let the direction of incidence of the electrons be taken as the z-axis. Then
+the scattering is independent of the coordinate y, and we can consider a two-dimensional
+problem in the xz-plane.
+Outside the cylindrical region, the field H = 0, but the vector potenti:
+is not zero:
+A = (0/2n)V¢, qa)
+where ¢ is the polar angle in the xz-plane and ® the magnetic flux; for, integrating over the
+area of a circle (with radius 7 >a) in this plane, we have
+JH dedz = §A.dl = (0$/2n]3" = 0.
+‘The potential (1) changes the phase of the electron wave function (plane wave); according to
+(111.9), we have
+= att exp (iedg/2nhc). (2)
+This expression, however, is inapplicable in a narrow region along the half-axis z>0, since
+the motion of the particles that have passed through the field region is perturbed by the field.
+This explains the apparent non-uniqueness of the function (2) when the angle ¢ increases by
+2m as we pass round the origin. In reality, there is a cut (of finite width) near the half-axis
+> 0, resulting from the invalidity of formula (2); on the two sides of the cut, ¢ has values
+differing by 2m, for example
+For scattering at small angles @ with a small momentum transfer qwk9 (ga < 1, 8 <1),
+transverse distances x~ 1/q > a are important, and the width of the cut may be neglected.

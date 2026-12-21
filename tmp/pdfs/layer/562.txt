@@ -1,0 +1,42 @@
+§132 The scattering of slow particles 545
+Considering the region z > |x|, we can also neglect the dependence of ¥ on x on either side
+of the 2-axis, obtainingt
+Y= AEF (x), Fx) = exp(—ied/2tc), x >0,
+= explied/2he), <0. a
+The “two-dimensional” scattering amplitude is calculated from formula (131.7a).t For
+9#0 we have
+1 fk ieo\( :
+f= 5 lam 1 ae) | “" dx + complex conjugate >.
+>
+‘The integral is calculated by including a factor e~*# and then taking the limit A+0. The
+result is
+i pk
+22
+= ([f|240 = 2 sint 2. aoyor,
+do = |f|? 4 = = sin 40/62. (4)
+Hence the scattering cross-section is
+For e@/he < 1, we obtain
+eo? dé
+do = a
+2mkhtc? 62’
+which corresponds to the case where perturbation theory is applicable.
+Note the periodic dependence of the cross-section (4) on the magnetic field strength, and
+the divergence of the total cross-section when @+0, although the field is concentrated in a
+finite region of space. These are both specifically quantum effects.
+§132.: The scattering of slow particles
+Let us consider the properties of elastic scattering in the limiting case
+where the velocities of the particles undergoing scattering are so small that
+their wavelength is large compared with the radius of action a of the field U(r)
+(ie. ka < 1), and their energy is small compared with the field within that
+radius. The solution of this problem requires an elucidation of the limiting
+form of the dependence of the phases 5; on the wave number k when the
+latter is small.
+For r < a we can neglect only the term in k? in the exact Schrédinger's
+equation (123.7):
+Ry" +2Ry fr—U-E1)Rifr® = 2mU(r)Ry/ Ae. (132.1)
+In the range a <r < 1/k, on the other hand, we can also omit the term in
+U(r), leaving
+Ry’ $2Ry'jr—U(141)Rifr® = 0. (132.2)
++ Formula (3), like (131.4), is not applicable for very large z, when diffraction effects become
+T This formula (for q#0) can, as already mentioned, also be derived without using
+Schrédinger’s equation in the potential field.

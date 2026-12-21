@@ -1,0 +1,64 @@
+§147 
+Behaviour of cross-sections near the reaction threshold 
+619 
+where k is the wave number of the colliding particles. Equating (147.2) and 
+(147.3), we find that just above the reaction threshold the modulus |5n| is 
+given, to within quantities of higher order than A/(E-Et), 
+by 
+W 
+\S0\ = \---AV(E-Et) 
+(E>Et), 
+(147.4) 
+2π 
+where kt = ^/(2mEt)lh, and m is the reduced mass of the particles A and S . 
+Below the threshold we have only elastic scattering, so that 
+| 5 o | - l 
+(E<Et). 
+(147.5) 
+T h e scattering amplitude, and therefore So, must be analytic functions 
+for all values of the energy. T h e function concerned, which takes the values 
+(147.4) and (147.5) above and below the threshold, is given to the same 
+accuracy by the formula 
+So = * * ' · | ΐ - —Ay/(E-Et)l 
+(147.6) 
+where δο is constant; 
+for Ε < Et the root becomes imaginary, and the 
+modulus of the expression in the brackets differs from unity only by a quantity 
+of a higher order of smallness. 
+For all / Φ 0 there is no inelastic scattering, so that 
+St = &h (1*0), 
+(147.7) 
+and in the region near the threshold the phases δ* must be taken equal to 
+their values for Ε = £ V | 
+Substituting the values obtained for Si in (142.2), we find the following 
+expression for the scattering amplitude near the reaction threshold: 
+/(*,£) =/<(*)- -p-AV(E-Et)&': 
+(147.8) 
+4πζ 
+where/i(0) is the scattering amplitude for Ε = Et. T h e differential scattering 
+cross-section is therefore 
+^ = \Me)\* + £-AV(E-Et) 
+im {Md)e-«*.} 
+iovE>Et, 
+do 
+Ζπ 
+= \m\z~Ay/(E-Et)tt 
+\MB)e-*».} 
+iorE<Et. 
+2π 
+Writing the amplitude ft in the form | ft\e
+U(e\ 
+we can finally put this result in 
+the form 
+£ 
+- l/^)l
+2-^l/^)IV(|£-^)xfVm 0"1i<f 
+}(147·9) 
+do 
+'LIT 
+cos (Zoo — <*)> £ < 
+/ 
+t Since the functions 6t(E) are real both for E> 
+E( and for E < E t i they can be expanded as a 
+series of integral powers of the difference 
+E—Et. 

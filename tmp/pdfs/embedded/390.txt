@@ -1,0 +1,50 @@
+§94 
+Representations 
+of groups 
+373 
+Any reducible representation can, as we say, be decomposed into irreducible 
+ones. This means that, by the appropriate linear transformation, the base 
+functions divide into several sets, of which each is transformed by some 
+irreducible representation when the elements of the group act on it. Here 
+it may be found that several different sets transform by the same irreducible 
+representation; in such a case this irreducible representation is said to be 
+contained so many times in the reducible one. 
+Irreducible representations are an important characteristic of a group, and 
+play a fundamental part in all quantum-mechanical applications of group 
+theory. We shall give the chief properties of irreducible representations.f 
+It may be shown that the number of different irreducible representations 
+of a group is equal to the number r of classes in the group. We shall distin­
+guish the characters of the various irreducible representations by indices; 
+the characters of the matrices of the element G in the representations are 
+*«>((?), 
+x
+v(G),..., 
+X
+<"(G). 
+The matrix elements of irreducible representations satisfy a number of ortho­
+gonality relations. First of all, for two different irreducible representations 
+the relations 
+Σ G«ikG*lm* 
+= 0 
+(94.7) 
+hold, where α and β (α Φ β) refer to the two irreducible representations, and the 
+summation is taken over all the elements of the group. For any irreducible 
+representation the relations 
+= f s A m 
+(94.8) 
+/a 
+hold, i.e. only the sums of the squared moduli of the matrix elements are not 
+zero: 
+T h e relations (94.7), (94.8) can be combined in the form 
+Σ G«\kG<film' 
+= j & a A f i k m - 
+(94.9) 
+/at 
+In particular, we can obtain from this an important orthogonality relation 
+for the characters of the representations. Summing both sides of equation 
+(94,9) over equal values of the suffixes i, k and /, m, we have 
+Σχ<*>(Οχ
+(»(φ· =gK0- 
+(94.10) 
+For α = β we have 
+t T h e proof of these properties may be found in any textbook on group theory. 

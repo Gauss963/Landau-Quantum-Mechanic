@@ -1,0 +1,32 @@
+§107 Matrix elements of tensors 443
+is entirely governed by the symmetry properties with respect to the rotation
+group, whereas the dependence on the other quantum numbers is deter-
+mined by the physical nature of the fxg themselves.t
+The operators fxg are related by
+Seqt = (-1)F- Fr, -a- (107.7)
+The equation
+<nij'm'| feglnimy* = (—1)F-@Xnjm| fe, -aln'j'm’) (107.8)
+therefore holds for their matrix elements. Substituting (107.6) and using the
+properties (106.5) and (106.6) of the 3j-symbols, we obtain for the reduced
+matrix elements the “Hermitian” relation}
+<n’ fend = nj! feln'>*. (107.9)
+The matrix elements of the scalar (107.4) are diagonal inj and m. According
+to rule of matrix multiplication
+<njmi(fagu)oolnjm> = E (=F EZ <nljm| fen") x
+x ¢n'j'm''\ex,-glnjm).
+Substituting here the expressions (107.6) and effecting the summation over g
+and m’’ by means of the orthogonality relation for the 3j-symbols, we obtain
+<n'jm\( fegudoolnim> = <1 > Gail fel" ><n""Igelni>.
+2j+1
+7 (107.10)
+Similarly, we easily obtain the following formulae for the sums of the
+squared matrix elements:
+1
+D, loam feinimdl? = sn fainpl®, (107.11)
+Dinirm feaimd| = spiny falnplt. (107.12)
+In the first of these the summation is over g and m’ for a given value of m,
+and in the second it is over m and m’ for a given value of g (in every case,
+m' = m+q).
++ From these results, in particular, there follow at once the selection rules given in §29 for
+the matrix elements of a vector and formulae (29.7)-(29.9) for these
+1 The phase factor in the detinition (107.6) is in fact chosen so as to make this relation valid.

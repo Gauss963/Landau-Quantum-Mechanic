@@ -1,0 +1,50 @@
+§112 
+Motion in a uniform magnetic 
+field 
+459 
+T h e eigenvalues px a n d p z take all values from - oo to + oo. Since Az = 0, 
+the ^-component of the generalized momentum is equal to the ordinary 
+momentum component mvz. T h u s the velocity of the particle in the direction 
+of the field can take any value; we can say that the motion along the field is 
+"not quantized". 
+Substituting (112.4) in (112.3), we obtain the following equation for the 
+function χ(γ): 
+χ" +^^Ε 
++ ^ Η - ^ - ^ ω
+Η ^ - γ
+0 ) ^
+Χ = 0, 
+(112.5) 
+with the notation yo = - cpx\eH and 
+ωΗ = \e\Hlmc. 
+(112.6) 
+Equation (112.5) is formally identical with Schrodinger's equation (23.6) for 
+a linear oscillator, oscillating with frequency OJ//. Hence we can conclude 
+immediately that the expression in round brackets in (112.5), which takes the 
+part of the oscillator energy, can have the values ( Λ + Α)Λα>#, where η = 
+0 , 1 , 2 , . . . . 
+T h u s we obtain the following expression for the energy levels of a particle 
+in a uniform magnetic field: 
+Ε = (n + ^ H+ p 2
+2 / 2 m - / x a / Y / i . 
+(112.7) 
+T h e first term here gives the discrete energy values corresponding to motion 
+in a plane perpendicular to the field; they are called Landau levels. 
+For an 
+electron, μ/s = -\e\hlmc, and formula (112.7) becomes 
+Ε = (π + \ + σ)ΗωΗ + />*
+2/2m. 
+(112.8) 
+T h e eigenfunctions xn(y) corresponding to the energy levels (112.7) are 
+given by (23.12) with the appropriate changes of notation: 
+X n { y ) = 
+1 
+exp [Jl^ZlH.toSV 
+(112.9) 
+where an = vW*n<*>//). 
+In classical mechanics, the motion of particles in a plane perpendicular to 
+the field Η (the xy-plane) takes place in a circle about a fixed centre. T h e 
+quantity yoy which is conserved in the quantum case, corresponds to the 
+classical y coordinate of the centre of the circle. T h e quantity xo = cpyeH + χ 
+is also conserved; it is easy to see that its operator commutes with the 
+Hamiltonian (112.2). This quantity *o corresponds to the classical χ co-

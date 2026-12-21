@@ -1,0 +1,42 @@
+CHAPTER VIII
+SPIN
+§54. Spin
+IN BOTH classical and quantum mechanics, the law of conservation of angular
+momentum is a consequence of the isotropy of space with respect to a closed
+system. This already demonstrates the relation between the angular momen-
+tum and the symmetry properties under rotation. In quantum mechanics,
+however, the relation in question is a particularly far-reaching one, and
+essentially constitutes the basic content of the concept of angular momentum,
+especially as the classical definition of the angular momentum of a particle
+as the product r x p has no direct significance in quantum mechanics, owing
+to the fact that position and momentum cannot be simultaneously measured.
+We have seen in §28 that, if the values of / and m are specified, the angular
+dependence of the wave function of the particle is determined, and therefore
+so are all its symmetry properties under rotation. The most general formula-
+tion of these properties involves specifying the transformation of the wave
+functions when the coordinate system is rotated.
+The wave function yz31 of a system of particles (with specified values of
+the angular momentum L and its component M) remains unchanged only
+in a rotation of the coordinate system about the z-axis. Any rotation that
+alters the direction of this axis has the result that the z-component of the
+angular momentum does not have a definite value. This means that, in the
+new coordinates, the wave function in general becomes a superposition (a
+linear combination) of 2L+1 functions corresponding to the different
+possible values of M for the given L. We can say that the 2L +1 functions
+im are transformed into linear combinations of one another when the
+coordinate system is rotated.{ The law governing this transformation (i.e. the
+coefficients in the superposition as functions of the angles of rotation of the
+coordinate axes) is entirely determined by specifying the value of L. Thus
+the angular momentum acquires the significance of a quantum number
+which classifies the states of the system according to their transformation
+properties under rotation of the coordinate system. This aspect of the
+concept of angular momentum in quantum mechanics is particularly
+important because it is not directly related to the explicit angular dependence
+of the wave functions; the law of mutual transformation of these functions
+can be stated without reference to that dependence.
++ Apart from an unimportant phase factor.
+1 In mathematical terms, these functions are the irreducible representations of the rotation
+group. The number of functions which are transformed into linear combinations of one
+another 1s called the dimension of the representation; it is assumed that this number cannot
+be made smaller by taking any other linear combinations of these functions.
+199

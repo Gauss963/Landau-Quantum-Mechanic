@@ -1,0 +1,54 @@
+172 
+The Quasi-Classical Case 
+§48 
+α 
+Γ 
+Γ dx 
+J 
+J ί(χ) 
+= nC2/2mw 
+= 1, 
+where ω = 2π/Τ is the frequency of the classical periodic motion. 
+T h u s 
+the normalized quasi-classical function is 
+2 
+φ = ^ c o s [ I J / > d x - i ^ . 
+(48.3) 
+b 
+It must be recalled that the frequency ω is in general different for different 
+levels, being a function of energy. 
+The relation (48.2) can also be interpreted in another manner. 
+T h e 
+integral | p dx is the area enclosed by the closed classical phase trajectory 
+of the particle (i.e. the curve in the />x-plane, which is the phase space of the 
+particle). 
+Dividing this area into cells, each of area 2πΑ, we have η cells 
+altogether; n, however, is the number of states with energies not exceeding 
+the given value (corresponding to the phase trajectory considered). 
+T h u s 
+we can say that, in the quasi-classical case, there corresponds to each quantum 
+state a cell in phase space of area 2nh. 
+In other words, the number of states 
+belonging to the volume element Δ/>Δ* of phase space is 
+ApAx/2nh. 
+(48.4) 
+If we introduce, instead of the momentum, the wave number k = p\h, this 
+number can be written 
+Δ*Δ*/2ττ. 
+It is, as we should expect, the same as the familiar expression for the number 
+of characteristic vibrations of a wave field (see Fields, §52). 
+t In some cases the exact expression for the energy levels E(n) (as a function of the quantum 
+number n), obtained from the exact Schrodinger's equation, is such that it retains its form as 
+η 
+oo; examples are the energy levels in a Coulomb field, and those of a harmonic oscillator. 
+In these cases, of course, the quantization rule (48.2), although really applicable only for large 
+n, gives for the function E(n) an expression which is the exact one. 
+to η in (48.2) is nevertheless legitimate: to take account of the subsequent 
+correction terms in the phase of the wave functions would give only terms 
+r^XjL on the right of (48.2), which are small in comparison with unity; see 
+the remark at the end of §46.t 
+In normalizing these wave functions, the integration of \φ\2 can be re­
+stricted to the range b ^ χ ^ a, since outside this range φ decreases exponen­
+tially. Since the argument of the cosine in (48.1) is a rapidly varying function, 
+we can with sufficient accuracy replace the squared cosine by its mean value J. 
+This gives 

@@ -1,0 +1,55 @@
+§15 
+Momentum 
+41 
+where fnm 
+are the matrix elements of the quantity / . This expression is 
+similar to formula ( l l . l ) . f 
+T h e quantities amn 
+must satisfy certain inequalities. 
+T h e 
+"diagonal 
+elements" p(x9 x) of the density matrix, which determine the probability 
+distribution for the coordinates, must obviously be positive quantities. 
+It 
+therefore follows from the expression (14.6) (with x' = x) that the quadratic 
+form 
+η τη 
+constructed with the coefficients amn 
+(where the ξη are arbitrary complex 
+quantities) must be positive. 
+This places certain conditions, known from the 
+theory of quadratic forms, on the quantities anm. 
+In particular, all the 
+"diagonal" quantities must clearly be positive: 
+* » n > 0 , 
+(14.9) 
+and any three quantities anni 
+amm 
+and amn 
+must satisfy the inequality 
+« ^ . » > l * « J e - 
+(14.10) 
+T o the " p u r e " case, where the density matrix reduces to a product of 
+functions, there evidently corresponds a matrix amn 
+of the form 
+We shall indicate a simple criterion which enables us to decide, from the 
+form of the matrix amn, whether we are concerned with a " p u r e " or a 
+"mixed" state. 
+In the pure case we have 
+= ξ 
+ak*aman*ak 
+(14-12) 
+i.e. the density matrix is equal to its own square. 
+§15. M o m e n t u m 
+Let us consider a closed system of particles not in an external field. Since 
+all positions in space of such a system as a whole are equivalent, we can say, 
+in particular, that the Hamiltonian of the system does not vary when the 
+system undergoes a parallel displacement over any distance. It is sufficient 
+that this condition should be fulfilled for an arbitrary small displacement. 
+An infinitely small parallel displacement over a distance Sr signifies-a trans­
+formation under which the radius vectors ra of all the particles (a being the 
+number of the particle) receive the same increment Sr : r e 
+ra + Sr. An 
+t T h e quantities am„ form the density matrix in the energy representation. The description 
+of the states of a system bv means of this matrix was introduced independently by L. Landau 
+and F. Bloch in 1927. 

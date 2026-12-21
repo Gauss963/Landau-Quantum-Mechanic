@@ -1,0 +1,38 @@
+viii Contents
+Page
+§97. Selection rules for matrix elements 385
+§98. Continuous groups 389
+§99. Two-valued representations of finite point groups 393
+XIII. POLYATOMIC MOLECULES
+§100. The classification of molecular vibrations 398
+§101. Vibrational energy levels 405
+§102. Stability of symmetrical configurations of the molecule 407
+§103. Quantization of the rotation of a top 412
+§104. The interaction between the vibrations and the rotation of the molecule 421
+§105. The classification of molecular terms 425
+XIV. ADDITION OF ANGULAR MOMENTA
+§106. 3j-symbols 433
+§107. Matrix elements of tensors 441
+§108. 6j-symbols 444
+§109. Matrix elements for addition of angular momenta 450
+§110. Matrix elements for axially symmetric systems 452
+XV. MOTION IN A MAGNETIC FIELD
+§111. Schrédinger’s equation in a magnetic field 455
+§112. Motion in a uniform magnetic field 458
+§113. An atom in a magnetic field 463
+§114. Spin in a variable magnetic field 470
+§115. The current density in a magnetic field 472
+XVI. NUCLEAR STRUCTURE
+§116. Isotopic invariance 474
+§117. Nuclear forces 478
+§118. The shell model 482
+§119. Non-spherical nuclei 491
+§120. Isotopic shift 496
+§121. Hyperfine structure of atomic levels 498
+§122. Hyperfine structure of molecular levels 501
+XVII. ELASTIC COLLISIONS
+§123. The general theory of scattering 504
+§124. An investigation of the general formula 508
+§125. The unitarity condition for scattering Su
+§126. Born’s formula 515
+§127. The quasi-classical case 521

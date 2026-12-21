@@ -1,0 +1,42 @@
+662 Mathematical Appendices §d
+This formula is obtained by applying Cauchy’s formula to the integral derived
+from (d.8) by the substitution t + z—t.
+The polynomials F(—n, m, z), 0<m <n, are (apart from a constant
+factor) the generalized Laguerre polynomials
+(nl?
+Ly™(z) = (goat em m+1,z)
+nl dn
+= ———_# —(e-#2n-m)
+(n—m)! dz
+nl dn-m
+wae qanlt (4.13)
+=(-1)".
+The polynomials L,,™ for m = 0 are denoted by L,(z) and are called simply
+Laguerre polynomials; from (d.13) we have
+Lal2) = Ye
+n(2) = Gare an).
+The integral representation (d.8) is convenient for obtaining the asymptotic
+expansion of the confluent hypergeometric function for large z. We deform
+the contour into two contours C; and C2 (Fig. 56), which pass round the points
+t = 0 andt = z respectively; the lower branch of C, and the upper branch of
+C, are supposed to join at infinity. To obtain an expansion in inverse powers
+of z, we take (—z)~* outside the parenthesis in the integrand. In the integral
+along the contour C,, we make the substitution t + t+z; the contour Cz
+is thereby transformed into C,. We thus represent the formula (d.8) as
+Flat) = oO (-2)-*6(aa-yt 1, —2)+
+T(y-a)
+42) ss0-76(y—a,1—a,2), (4.14)
+Te)
+where
+P-8) 67.8)
+G(a,B,2) = f (144) “v-retae, (4.15)
+=P (4!
+.
+In raising —z and z to powers in the formula (d.14) we must take the argu-
+ments which have the smallest absolute value. Finally, expanding (1+t/z)-*
+in the integrand in powers of t/z and applying formula (d.7), we have for
+G(a, B, z) the asymptotic series
+G(asB,2) = 14g EF DAEHD
+llz 2122 (4.16)
+Formulae (d.14) and (d.16) give the asymptotic expansion of the function
+F(a, y, 2).

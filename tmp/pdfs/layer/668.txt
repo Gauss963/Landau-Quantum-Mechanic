@@ -1,0 +1,33 @@
+MATHEMATICAL APPENDICES
+§a. Hermite polynomials
+The equation
+yy —2xy'+2ny = 0 (a.l)
+belongs to a class which can be solved by what is called Laplace's method.t
+This method is applicable to any linear equation of the form
+.
+d™.
+D emtbne) = =0,
+=
+whose coefficients are of degree in x not higher than the first, and consists
+in the following procedure. We form the polynomials
+P(t) = Eantm, Olt) = a bt™,
+and from them the function
+Z(t) = (1/Q)elP/ Mat,
+which is determined to within a constant factor. Then the solution of the
+equation under consideration can be expressed as a complex integral:
+y =f Zgerdr,
+é
+where the path of integration C is taken so that the integral is finite and non-
+zero, and the function
+V =e1QZ
+returns to its original value when ¢ describes the contour C (which may be
+either closed or open).
+In the case of equation (a.1) we have
+1
+P= t?+2n, Q = -2t, Z= —-—e ts, V = —ert-114,
+Qynrt ”
+so that its solution is
+ye fenen d¢/t+t, (a.2)
++ See, for instance, E. Goursat, Cours d'Analyse Mathématique, Vol. 11, Gauthier-Villars,
+Paris; V. !. Smirnov, Course of Higher Mathematics, Vol. 111, Part 2, Pergamon, Oxford, 1964.
+651

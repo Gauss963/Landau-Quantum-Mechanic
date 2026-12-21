@@ -1,0 +1,67 @@
+578 
+Elastic Collisions 
+§138 
+contains a coefficient of "normal" magnitude, i.e. in (138.12) -κ 
+must be 
+replaced by — *o + £
+ro*
+2-t 
+The existence of resonance may, as stated in §133, be due to either a true 
+or a virtual discrete bound state of the system. It can be shownf that the sign 
+of the constant κ is again the criterion which determines whether the level is 
+true or virtual. 
+T h e total phase shifts of the wave functions are, according to (138.10), the 
+sums S / ) C o ui + Sj. T h e scattering cross-section is therefore 
+00 
+/ ( 0 ) = -Ly 
+( 2 / + l ) [ ^ ' < « / , c o u i - < / ) - l ] P , ( c o s Θ). 
+(138.13) 
+2ikT?o 
+T h e difference in the brackets may be written 
+* 2« * i , C o u I + ' i > - 1 = 
+[£?2*Jl,Coul--l] 
++ [ β « « * ι . ο « ι ΐ ( ^ « « ι - 1 ) ] . 
+(138.14) 
+T h e Coulomb phases 8JCou] 
+contribute equally, in order of magnitude, to the 
+scattering amplitude for all /. T h e phases δ/ relating to the short-range 
+forces are small for / # 0 at low energies. Hence, in substituting (138.14) in 
+(138.13), we retain the first bracket in every term of the sum; the sum of 
+these terms is the Coulomb scattering amplitude (135.9) 
+/cou.(0) = 
+* 
+2
+1.
+e
+xp f - ^ - ' ° g
+ 
+s
+i
+n ϊ * + 2 ί δ ο . < * Λ 
+(138.15) 
+2ack2 sin
+2 A0 
+\ kac 
+J 
+T h e second bracket in (138.14) is retained only in the term with / = 0. T h u s 
+the total scattering amplitude is 
+/(*) 
+= faJM 
++ Tii*"*-iy2"°.cou.. 
+(138.16) 
+The second term in this expression may be called the nuclear scattering 
+amplitude. 
+It should be emphasized, however, that the division is arbitrary: 
+in view of the definition of δο in (138.11), the presence of the Coulomb inter­
+action has a considerable effect on this term also, which is quite different 
+from the corresponding term with the same short-range forces for uncharged 
+particles. In particular, when kac -^Ο the phase δο, and therefore the whole of 
+t The values of the constants α = 1/κ0 and r 0 for proton-proton scattering are a = —7-8 χ 
+1 0 ~ 1S cm, r 0 = 2-8 χ 1 0 " " cm (Coulomb unit of length 2hxlmpe* 
+= 57-6 X 1 0 " 1S cm). These 
+values relate to a pair of protons with antiparallel spins; when the spins are parallel a system of 
+two protons cannot be in the s state, by Pauli's principle. 
+J See L. Landau and Ya. A. Smorodinskii, Zhumal iksperimentaVnoi 
+i Uorttichlskoi 
+fiziki 14, 
+269, 1944. 

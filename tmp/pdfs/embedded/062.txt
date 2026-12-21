@@ -1,0 +1,42 @@
+§16 
+Uncertainty relations 
+45 
+Substituting φ(τ) in the form (15.9) we have (integrating by parts) 
+τφ(τ) « (2jtA)-» j rafpW*** d*p 
+- (2rrA)"3 j ihe*l*»*[da(p)ldp) a*p. 
+Using this expression and (15.10), we find 
+f = (2irA)-3 jJ^·(r)ίA[^α(p)/^p]ί<
+</»»·
+, d*pdV 
+§16. Uncertainty relations 
+Let us derive the rules for commutation between momentum and co­
+ordinate operators. 
+Since the result of successively differentiating with 
+respect to one of the variables *, y, ζ and multiplying by another of them 
+does not depend on the order of these operations, we have 
+P*y-yp* = o, P**-*f>. = o, 
+(i6.i) 
+and similarly for pyi 
+f>r 
+= [ iha'WdaWdp]-^. 
+J 
+(Z^rA)
+3 
+Comparing with (15.11), we see that the radius vector operator in the 
+momentum representation is 
+t = iHdldp. 
+(15.12) 
+The momentum operator in this representation reduces simply to multipli­
+cation by p. 
+Finally, we shall express in terms of ffc the operator of a parallel displace­
+ment in space over any finite (not only infinitesimal) distance a. By the 
+definition of this operator (ΤΛ) we must have 
+Expanding the function ψ(τ + a) in a Taylor series, we have 
+#r+a) = #r)+a . 3ψ(τ)/Βτ+ ..., 
+or, introducing the operator ρ « — iAV, 
+*(r+a) = [l+U -P+\fe 
+·*)•+ 
+-
+The expression in brackets is the operator 
+(15.13) 
+This is the required operator of the finite displacement. 

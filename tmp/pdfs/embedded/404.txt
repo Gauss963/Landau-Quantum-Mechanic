@@ -1,0 +1,64 @@
+§97 
+Selection rules for matrix elements 
+387 
+Let us consider a state described by a wave function of the form φ = 
+Σ ^φ^*\ 
+The mean value of / in this state is given by the sum 
+/ = 
+Σ ί * · * < « Α | / | « > . 
+In the state with the complex conjugate wave function φ* = 
+Σci
+mφχ^\ 
+we have 
+f^ftctct* 
+<*k\f\ai} 
+= 
+υ ί C i C k
+* <«Ί/Ι«*>. 
+If / is invariant under time reversal, the two states not only belong to the 
+same energy level but must also have the same value of / . 
+Since the co­
+efficients Ci are arbitrary, this means that 
+< « A | / | « > = < « | / | a A > . 
+Hence, in order to find the selection rules, we must consider not the direct 
+product D<
+a> χ 
+as a whole, but only its symmetric part [ D
+( j ) 2] ; there are 
+non-zero matrix elements if [Ζ)<
+β>
+2] contains D/.f 
+If, however, / changes sign under time reversal, the change from φ to φ* 
+has to be accompanied by a change in the sign of / . 
+Hence we find by the 
+same method that 
+<αΑ|/|αί> = 
+- < « ' | / | a A > . 
+In this case, therefore, the selection rules are determined by the decom­
+position of the antisymmetric part of the direct product, {£><
+e ) 2}. 
+P R O B L E M S 
+PROBLEM 1. 
+Find the selection rules for the matrix elements of the electric and magnetic 
+dipole moments d and μ when symmetry Ο is present 
+SOLUTION 
+The group Ο includes no reflections; the polar vector d and the axial vector μ 
+are therefore transformed by the same irreducible representation, F\. 
+The decompositions of 
+the direct products of F\ with the other representations of the group Ο are 
+F,xAx=FXi 
+F M - f i . 
+FxxE 
+= F^Ftt 
+) 
+( j
+) 
+Hence the non-zero non-diagonal (with respect to energy) matrix elements are those for the 
+transitions 
+Alt 
+£, Flt Fz- 
+F,<-» Att E, Flt 
+Ft 
+t The product [ D ( a ) 2
+] always contains the unit representation, so that the diagonal elements 
+(and non-diagonal elements between states of the same type) are non-zero for a scalar quantity. 

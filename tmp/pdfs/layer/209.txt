@@ -1,0 +1,35 @@
+192 The Quasi-Classical Case §52
+coefficient may then be calculated more precisely, including the coefficient
+of the exponential.
+We must again (as in §50) establish the relation between the wave functions
+far to the right of the barrier (the transmitted wave) and far to the left (the
+incident and reflected waves). This is easily done by a method similar to
+that used in §§47 and 50, regarding y as a function of the complex variable x.
+We write the transmitted wave in the form
+zr
+1 i
+ps = — ex} Gf ds),
+? PLA}
+zy
+where x; is any point on the real axis, and follow its variation on passing along
+a path C in the upper half-plane which encloses (at a sufficient distance) the
+turning point xo (Fig. 19); the whole of the latter part of this path must
+lie so far to the left that the error in the approximate (quasi-classical) wave
+function of the incident wave is less than the required small quantity y_.
+Passage round the point xo causes a change in the sign of the root 1/[E— U(x)],
+and after the return to the real axis the function ys therefore becomes
+y_, a wave propagated to the left (i.e. the reflected wave).t Since the ampli-
+tudes of the incident and transmitted waves may be regarded as equal, the
+co
+1
+Fic. 19
+required reflection coefficient R is simply the ratio of the squared moduli
+of p_ and py:
+R= 7 0(- 5 fee): (52.2)
+Having derived this formula, we can deform the path of integration in the
+exponent in any manner; if we convert it into the path C’ shown in Fig. 19,
+the integral reduces to twice the integral from x, to xo, giving
+x,
+R = exp (—40(x1, x0)/A), o(1, 0) = im f p(x) dx; (52.3)
++ A passage along a path below the point x» (simply going along the real axis, for example)
+converts the function ¥_ into the incident wave.

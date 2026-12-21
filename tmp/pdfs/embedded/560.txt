@@ -1,0 +1,55 @@
+§131 
+Scattering at high energies 
+543 
+If, however, rn has to be taken as a root of equation (131.12), the form of the 
+exponent depends on the particular properties of the field. For example, 
+with the function 
+U = [/0f-<r/a>» 
+(which has no singularity at a finite distance) we obtain from the equation 
+U/E = l - p 2/ r 2 » sin^e 
+the result 
+r0 = iaV log([£/£/0] sin***). 
+(131.17) 
+Owing to the very slight dependence on 0, ro may be regarded as constant in 
+the integration in (131.13), and we find for the scattering amplitude the 
+formula (131.16) with ro given by (131.17). 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the total scattering cross-section for a spherical square potential 
+well of radius a and depth £70 with the condition (131.1): U0 < 
+toW/m. 
+SOLUTION. 
+We have 
+00 
+J Uaz - 
+-2U0V(a2-p2). 
+-00 
+According to (131.7), the forward-scattering amplitude (q = 0) is 
+α 
+/(Ο) « ~ | [ β χ ρ ( ^ ? 
+V ( - F- P a) ) - l ] . 2 i r p d p 
+« -ίΑβ* J ( * « * * - l ) * d x 
+0 
+where ν = U^a/hv is the "Born parameter". 
+By means of the optical theorem (125.9), we 
+hence find the total cross-section: 
+„ 
+„Γ, 
+1 
+sin 2v 
+cos 2v~| 
+In the limiting (Born) case ν < 1, this gives σ = 2παχν%, in agreement with §126, Problem 1. 
+In the opposite limiting case ν > 1, we have simply a = 2na*t 
+i.e. twice the geometrical 
+cross-section. T h e latter result has a simple significance. For ν > 1, all particles with impact 
+parameter ρ < a are scattered, i.e. are removed from the incident beam. In this sense the well 
+behaves as an "absorbing" sphere; and, according to Babinet's principle (see Fields, end of 
+§61), the total cross-section is twice the "absorption" cross-section. 
+PROBLEM 2. 
+T h e same as Problem 1, but for a field U = U0 
+exp(—τ*/α*). 
+SOLUTION. 
+In this case 
+00 
+J ί / d e - 
+flv/*^oexp(-p2/e2). 

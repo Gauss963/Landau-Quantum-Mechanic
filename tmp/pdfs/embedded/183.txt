@@ -1,0 +1,54 @@
+166 
+The Quasi-Classical Case 
+§46 
+subsequent expansion terms in the solution of this equation, and this need 
+not be ensured by the smallness of the term omitted. 
+For example, if the 
+solution for σ(χ) contains a term which increases almost linearly with the 
+coordinate JC, the smallness of the second derivative in the equation will not 
+prevent this term from becoming large at sufficiently great distances. Such a 
+situation occurs, in general, when the field extends to distances large in 
+comparison with the characteristic length L over which it varies by an 
+appreciable amount; see the discussion of (46.11) below. T h e quasi-classical 
+approximation is then invalid for investigating the behaviour of the wave 
+function at large distances. 
+Let us now calculate the next term in the expansion (46.3). T h e 
+first-order 
+terms in A in equation (46.4) give 
+• o ' " i ' + W - 0. 
+whence 
+σ/ = - σ 0" / 2 σ 0' = 
+-ρ'βρ. 
+Integrating, we find 
+σι = -*log/>, 
+(46.8) 
+omitting the constant of integration. 
+Substituting this expression in (46.1) and (46.3), we find the wave function 
+in the form 
+φ = dp-vWWP 
+te+Ctp-Me-iWlP*", 
+(46.9) 
+T h e factor 1/v/> in this function has a simple interpretation. T h e proba­
+bility of finding the particle at a point with coordinate between χ and * + djc 
+is given by the square \φ\
+2> i.e. is essentially proportional to 1/p. This is 
+exactly what we should expect for a "quasi-classical" particle, since, in 
+classical motion, the time spent by a particle in the segment dx is inversely 
+proportional to the velocity (or momentum) of the particle. 
+In the "classically inaccessible*' parts of space, where Ε < £/(*), the func­
+tion p(x) is purely imaginary, so that the exponents are real. T h e general form 
+of the solution of the wave equation in these regions is 
+φ = Sl-e-aih) 
+\\p\άχ 
++ SL·e{W)\\v\axt 
+(46.10) 
+V\p\ 
+V\p\ 
+It must, however, be borne in mind that the accuracy of the quasi-classical 
+approximation is not such as to allow the retention in the wave function of 
+exponentially small terms superimposed on exponentially large ones, and in 
+this sense it is usually not permissible to retain both terms in (46.10). 
+Although there is, as a rule, no need to use the higher-order terms in the 
+wave function, we shall derive the next term in the expansion (46.3), with a 
+view to noting some aspects of the accuracy of the quasi-classical approxi­
+mation. 

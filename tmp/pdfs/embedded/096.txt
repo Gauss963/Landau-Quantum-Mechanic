@@ -1,0 +1,65 @@
+§25 
+The transmisnon coefficient 
+* 
+PROBLEM 2. Determine the transmission coefficient for a rectangular potential barrier (Fig. 7). 
+c/U> 
+α 
+FIG. 
+7 
+SOLUTION. 
+Let Ε be greater than U0, and suppose that the incident particle is moving from 
+left to right. 
+Then we have for the wave function in the different regions expressions of the 
+form 
+for χ < 0, 
+φ - e'M-M*-'*'*, 
+for 0 < χ < α, φ - Be'M+B'*-1*.*, 
+for χ > α, 
+φ » CVM 
+(on the side χ > a there can be only the transmitted wave, propagated in the positive direc­
+tion of x). 
+T h e constants A, B, B' and C are determined from the conditions of continuity 
+of φ and άφ/άχ 
+at the points * =» 0 and a. T h e transmission coefficient is determined as 
+D 
+^ilCIV*! « | C | 8. 
+On calculating this, we obtain 
+D 
+Ϊ!Ϊί 
+. 
+(V- V)* sin«iiA,+4Al»V 
+For £ < C/0, *s is a purely imaginary quantity; 
+the corresponding expression for D is 
+obtained by replacing 
+by iV„ where h*% = 
+V [ 2 m ( l / e— £ ) ] · ' 
+z) 
+ZL5 
+. 
+(V+««
+8)* sinh*flK3+4V«s
+2 
+PROBLEM 3. 
+Determine the reflection coefficient for a potential wall defined by the formula 
+U(x) - 
+ί / β / ( 1 ( F i g . 
+5); the energy of the particle is Ε > 
+C/t. 
+SOLUTION. Schrodinger's equation is 
+dV 
+2m/ 
+ΙΌ 
+\ 
+—+-( 
+Ε 
+— )φ « 0 . 
+We have to find a solution which, as χ 
++ oo, has the form 
+φ « constant χ eik*x 
+We introduce a new variable 
+(which takes values from — oo to 0), and seek a solution of the form 
+φ « f-'V-wtf). 
+the de Broglie wavelength of the particle λ ^ Λ / ρ is small in comparison with the characteristic 
+dimensions of the problem, i.e. the distances over which the field U(x) changes noticeably. 
+In the schematic example considered, however, this distance is zero (at the point χ « 0), so 
+that the passage to the limit cannot be effected. 

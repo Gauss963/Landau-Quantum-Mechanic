@@ -1,0 +1,50 @@
+§55 
+The spin operator 
+203 
+P R O B L E M 
+A particle with spin £ is in a state with a definite value st = i. Determine the probabilities 
+of the possible values of the component of the spin along an axis ζ at an angle θ to the ar-axis. 
+SOLUTION. 
+T h e mean spin vector i is evidently along the z-axis and has magnitude J. 
+Taking the component along the *'-axis, we find that the mean value of the spin in that 
+direction is ΤΓ- = i cos Θ. We also have J7' = 
+— w h e r e 
+w± are the probabilities 
+of the values st- = ± J. Since «/++«;- = 1, we find w+ = cos 2$0, w- = sin 2i0. 
+§55. T h e s p i n o p e r a t o r 
+In the rest of this chapter we shall not be interested in the dependence of 
+the wave functions on the coordinates. For example, in speaking of the 
+behaviour of the functions φ{χ, y, z\ σ) when the system of coordinates is 
+rotated, we can suppose that the particle is at the origin, so that its coordinates 
+remain unchanged by such a rotation, and the results obtained will charac­
+terize the behaviour of the function φ with regard to the spin variable σ. 
+T h e variable σ differs from the ordinary variables (the coordinates) by 
+being discrete. T h e most general form of a linear operator acting on functions 
+of a discrete variable σ is 
+(/Φ)Π 
+= Σ / „ ^ ( σ ' ) , 
+(55.1) 
+where the/ σ σ> are constants. We put /φ in parentheses in order to emphasize 
+that the spin argument following it is not that of the original function φ but 
+that of the function resulting from it under the action of the operator/. It is 
+easy to see that the quantities fea. 
+are the same as the matrix elements of the 
+operator, defined by the usual rule (11.5).f 
+T h e integration over the coordinates in (11.5) is here replaced by summa­
+tion over the discrete variable, so that the definition of the matrix element is 
+/,,,, = Σ φ.·(σ)[/ψβι(σ)]. 
+(55.2) 
+Here ψβχ(σ) and ψβ%(σ) are the eigenfunctions of the operator sz corresponding 
+to the eigenvalues sz = σ\ and σ·2; each such function corresponds to a state 
+in which the particle has a definite value of sg, i.e. in which only one com­
+ponent of the wave function is non-zero :J 
+φβι(σ) 
+= δ,.,, φβι(σ) = δ,.,. 
+(55.3) 
+t Note that the suffixes in the matrix elements on the right of (55.1) are written in an 
+order which is, in a sense, the reverse of the usual order in (11.11). 
+J More precisely, we should write 
+Ψ*, (σ) β 4>(x>y> 2)**y> 
+in (55.3) the coordinate factors are omitted, being unimportant in this connection. 
+We must once again emphasize the distinction between the specified eigenvalue ot or ot of 
+sx and the independent variable a. 

@@ -1,0 +1,51 @@
+CHAPTER XII 
+T H E 
+T H E O R Y 
+O F 
+S Y M M E T R Y 
+§91. S y m m e t r y 
+transformations 
+THE classification of terms in the polyatomic molecule is fundamentally 
+related to its symmetry, as in the diatomic molecule. Hence we shall begin 
+by examining the types of symmetry which a molecule can have. 
+The symmetry of a body is determined by the assembly of all those re­
+arrangements after which the body is unaltered; these rearrangements are 
+called symmetry transformations. 
+Any possible symmetry transformation can 
+be represented as a combination of one or more of the three fundamental 
+types of transformation. 
+These three essentially different types are: the 
+rotation of the body through a definite angle about some axis, the reflection 
+of it in some plane, and the parallel displacement of the body over some 
+distance. Of these, the last evidently is applicable only to an infinite medium 
+(a crystal lattice). A body of finite dimensions (in particular, a molecule) 
+can be symmetrical only with respect to rotations and reflections. 
+If the body is unaltered on rotation through an angle 2-n\n about some 
+axis, then that axis is said to be an axis of symmetry of the nth order. The 
+number η can take any integral value: η = 2, 3, ... . The value η = 1 
+corresponds to a rotation through an angle of 2π or, what is the same thing, 
+of 0, i.e. it corresponds to an identical transformation. We shall symbolically 
+denote by Cn the operation of rotation through an angle 2π/η about a given 
+axis. 
+Repeating this operation two, three, ... times, we obtain rotations 
+through angles 2(2π/π), 3(2π/π), ... , which also leave the body unaltered; 
+these rotations may be denoted by C n
+2, C n
+3, .... It is obvious that, if p 
+divides ny 
+CN" = C N / P. 
+( 9 1 . 1 ) 
+In particular, performing the rotation η times, we return to the initial position, 
+i.e. we effect an identical transformation. T h e latter is customarily denoted 
+by £, so that we can write 
+Cn* « £ . 
+(91.2) 
+If the body is left unaltered by a reflection in some plane, this plane is said 
+to be a plane of symmetry. 
+We shall denote by the symbol σ the operation 
+of reflection in a plane. It is evident that a double reflection in the same 
+plane is the identical transformation: 
+σ
+2 = £ . 
+(91.3) 
+356 

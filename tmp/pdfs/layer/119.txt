@@ -1,0 +1,33 @@
+CHAPTER V
+MOTION INA
+CENTRALLY SYMMETRIC FIELD
+§32. Motion in a centrally symmetric field
+‘THE problem of the motion of two interacting particles can be reduced in
+quantum mechanics to that of one particle, as can be done in classical mech-
+anics. The Hamiltonian of the two particles (of masses mm, mz) interacting in
+accordance with the law U(r) (where r is the distance between the particles)
+is of the form
+2 2
+A= ly Nera We U(r), (32.1)
+2m, 2m,
+where Aj and Ag are the Laplacian operators with respect to the coordinates
+of the particles. Instead of the radius vectors r, and r, of the particles, we
+introduce new variables R and r:
+Fanon, R= (mr-tmat)/(m-+tm); (32.2)
+ris the vector of the distance between the particles, and R the radius vector
+of their centre of mass. A simple calculation gives
+ht i
+Team) tet U(r), (32.3)
+where A, and A are the Laplacian operators with respect to the components
+of the vectors R and r respectively, m+, is thetotal mass of the system, and
+m = mymo|(m,+ me) is the reduced mass. Thus the Hamiltonian falls into
+the sum of two independent parts. Hence we can look for (11, rz) in the
+form of a product ¢(R)y(r), where the function $(R) describes the motion
+of the centre of mass (as a free particle of mass m+ mz), and ¥(r) describes
+the relative motion of the particles (as a particle of mass m moving in the cen-
+trally symmetric field U(r)).
+Schrédinger’s equation for the motion of a particle in a centrally sym-
+metric field is
+Ag-+(2m/RE—U(p) Wp = 0. (32.4)
+Using the familiar expression for the Laplacian operator in spherical polar
+102

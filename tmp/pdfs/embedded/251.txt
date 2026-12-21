@@ -1,0 +1,49 @@
+234 
+Identity of Particles 
+§63 
+where the summation is over pairs of particles 12, 13 and 23. T h e matrix elements of the 
+operators s a . St> between states with different values of the pair of numbers σ 0, at are given 
+by formulae (55.6) as 
+<!. IISFL.SFTIJ. i> = i. <i.- iise.SFTIJ,- j>= - j, <i,-iis e.e f t;-5, \ ) = L 
+We first determine the energy corresponding to the greatest possible value of the total-spin 
+component Ms = σι+σ2 + <~3, viz. Ms = 3/2. T h i s gives the energy of the state with total 
+spin 5 = 3,2. On calculating the corresponding diagonal matrix element of the operator 
+(1), we find 
+A£3/2 = - ( Ά 2 + Λ3 + Λ3)· 
+Next we take states with Ms = i- T h i s value can occur in three ways, depending on which 
+of the numbers σι, σζ, στ is — J (the other two being J). T h u s for these states we should 
+have a secular equation of the third degree. T h e calculation can, however, be simplified 
+immediately by noting that one of the roots of this equation must correspond to the energy 
+already found for the state with £ = 3/2, and the secular equation must therefore have the 
+factor Δ.Ξ —Δ£3/2· In this way the calculation of the free term in the cubic equation can 
+be avoided.f 
+T h e leading terms of the equation are found to be 
+( Δ Ε Ρ + ( / i 2 + 7 I 3 + /23)(Δ£·) 2 -τ [/L2/L3 +JllJ23 + ^13^23-
+- ( / ΐ 2 2+ / ΐ 3 2^ / 2 3 2) ] Δ £ - Γ 
+... = 0 . 
+Dividing by ΔΕ + Jn + J13 + Jzz, we find the two energy levels corresponding to states with 
+spins .S = 4 · 
+ΔΕΙ/2 = ±[W + Jli* + Jto2)-Jl2Jli-Jl2J23-JiyJ23]l:2. 
+T h u s there are three energy levels, in accordance with the calculation in §63, Problem 1 
+PROBLEM 3. In which states can the 'Be nucleus decay into two α-particles ? 
+SOLUTION. . Since the α-particle has no spin, a system of two α-particles can only have an 
+even orbital angular m o m e n t u m (equal to the total angular m o m e n t u m ) , and its states are 
+even.* T h e decay in question is therefore possible only from even states of the "Be nucleus 
+with even total angular m o m e n t u m . 
+§63. Symmetry with respect to interchange 
+By considering a system composed of only two particles, we have been able 
+to show that its coordinate wave functions φ(τ\> Τ2) for the stationary states 
+must be either symmetrical or antisymmetrical. In the general case of a sys­
+tem of an arbitrary number of particles, the solutions of Schrodinger's 
+equation (the coordinate wave functions) need not necessarily be'either sym­
+metrical or antisymmetrical with respect to the interchange of any pair of 
+particles, as the complete wave functions (which include the spin factor) 
+must be. This is because an interchange of only the coordinates of two par­
+ticles does not correspond to a physical interchange of them. The physical 
+identity of the particles here leads only to the fact that the Hamiltonian of the 
+system is invariant with respect to the interchange of the particles, and hence, 
+if some function is a solution of Schrodinger's equation, the functions ob­
+tained from it by various interchanges of the variables will also be solutions. 
+Let us first of all make some remarks regarding interchanges in general. 
+t T h i s device is particularly useful in similar calculations for systems with a larger n u m b e r 
+of particles. 

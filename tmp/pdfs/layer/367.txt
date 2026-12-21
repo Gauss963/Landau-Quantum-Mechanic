@@ -1,0 +1,35 @@
+350 The Diatomic Molecule 490
+where all quantities are functions of 7; the function U(r) (with the upper
+sign in the formula) corresponds to the upper continuous curve (1’—2) in
+Fig. 31, and U(r) to the lower one (2’—1). The matrix elements 7; and
+V22 may be included in the definition of the functions Uy, and Uy2 respec-
+tively; Vy2 will be denoted by V(r) simply. Then the above formula becomes
+Uoalr) = $(Usn + Use) + $V (Un — Use)? +42). (90.9)
+The interval between the two levels is now
+AU = v((Un - Use)? + 4%). (90.10)
+Thus, if there are transitions between the two states (lV # 0), the intersection
+of the levels disappears. The minimum distance between the curves occurs
+atr = ro, where Uy; = Ugo:
+(AU) min = 2|V(r0)}- (90.11)
+Near this point, we can expand the difference Uy; — Use in powers of the
+small difference = r—ro, putting
+Un - Us, = U- U2 = &F2-Fi),
+where F = —(dV/dr),,. Then
+AU = V((Fo—Fi)? 2 +4V%r0)). (90.12)
+For the validity of formulae (90.11) and (90.12), which have been derived
+by consideration of only two states, it is necessary that (AU),,i, Should be
+small in comparison with the distance of the other terms. For the validity
+of (90.7) as the transition probability we must satisfy the condition (90.19)
+below, which in general is a more stringent one. If the latter condition is not
+satisfied, it is still permissible to consider only two terms, but ordinary
+perturbation theory is not available for the calculation of the transition
+probability. In that case, a more general treatment is needed.
+If we consider only the neighbourhood of the point of intersection and
+treat the motion of the nuclei quasi-classically, we can replace the velocity
+operator of the nuclei in the Hamiltonian of the system by a constant v, and
+the coordinate r by a function of time satisfying the classical equation dr/d¢ =
+v, ie. € = r—r9 = vt. The problem of calculating the transition probability
+then reduces to that of solving the wave equation for the electron wave
+functions with a Hamiltonian explicitly dependent on the time:
+thO¥ [dt = [Ao(t) + P(t). (90.13)
+Let aq and yp be the wave functions of the electron states corresponding to

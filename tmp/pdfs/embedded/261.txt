@@ -1,0 +1,65 @@
+244 
+Identity of Particles 
+§64 
+This means that, when acting on the function Φ(Λ
+Γι, ΛΤ2, ...). rt increases the 
+number Ni by unity: 
+di\Nu 
+N 2, 
+Nh 
+> = V ( t y + l ) | N i , /V2, 
+N,+ l, ...>. 
+(64.8) 
+In other words, the operator ά{ + increases by one the number of particles in 
+the tth state, and is therefore called a particle creation operator. 
+T h e product of the operators d^du 
+acting on the wave function, must 
+multiply it by a constant simply, leaving unchanged all the variables Νχ9 N2, 
+the operator at diminishes Ni by unity, and d^ 
+then restores it to its 
+original value. Direct multiplication of the matrices (64.6) and (64.7) shows 
+that άχ+di is represented, as we should expect, by a diagonal matrix whose 
+diagonal elements are Ni. 
+We can write 
+at+dt = N{. 
+(64.9) 
+Similarly, we find that 
+atai+ 
+= ty + l. 
+(64.10) 
+T h e difference of these equations gives the commutation rule for the 
+operators ai and di+: 
+aidi + -di+di 
+= 1. 
+(64.11) 
+The operators with ι and k different act on different variables (Ni and Λ
+7*), 
+and com.nute: 
+a V * - < M t = 0, didk + -dk+di 
+- 0 
+(64.12) 
+From the above properties of the operators ai9 df 
+it is easy to see that the 
+operator 
+- 
+fifUrffdt 
+(64.13) 
+is the same as the operator (64.1). For all the matrix elements calculated from 
+(64.6), (64.7) are the same as the elements (64.2), (64.4). This is a very 
+important result. 
+In formula (64.13), the quantities / <
+χ><* are simply 
+numbers. Thus we have been able to express an ordinary operator, acting on 
+functions of the coordinates, in the form of an operator acting on functions 
+of new variables, the occupation numbers Ni. 
+The result which we have obtained is easily generalized to operators of 
+other forms. 
+Let 
+^
+( 2> = 
+Σ/*>β>, 
+(64.14) 
+where /
+ 
+i 2 )
+a b is the operator of a physical quantity pertaining to two particles 

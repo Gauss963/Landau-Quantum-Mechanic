@@ -1,0 +1,58 @@
+f See Edmonds's book already quoted. 
+T A B L E 9 
+Formulae for 3j-symbols 
+\
+m 
+- w - i }/ 
+L(2; + 1)(2; + 2)J 
+v . . 
+— m — m3 ,,13/ 
+\ « 3 
+0 
+2m 
+3 
+[2j(2>+l)(2y+2)]'.2 
++ 1 
+r 2 ( ; + m+l)Q-m+l)Y ^ 
+L(2;+l)(2; + 2)(2>+3) J 
+F
+" 
+0-w)Q+m+in' ••= 
+2;(2;+lK2; + 2) J 
+; + 
+L(2>+l)(2y+2)(2,' + 3)J 
+\m — m — r«3 «3/ 
+\ » ^ 
+i 
+> + i 
+- ( > + 3 m + J ) 
+- 
+: 
+L2;(2; + 1)(2;>2)(2> + 3)J 
+' + J 
+L (2)4-1)(2/+2)(2> + 3)(2>+4) J 
+§106 
+Zj-symbols 
+439 
+Γ 
+(2/Ι)'( - Λ +>2 +;3)!(ji +;t+W 3)!( j 3 - W3)! 
+-II/t 
+L 0Ί +>2 +>3 + 1 )!(JI -;
+-2 +;
+-3)!0'I +;'s ->3)!( -;Ί +>2 - M 3)!(; 3+M 3)! J 
+are obtained directly from (106.14). T h e derivation of the formula 
+l o O O / 
+L 
+(2p+l)! 
+J 
+χ 
+- 
+, 
+(106.18) 
+(p-h)KP-h)Kp-hY. 
+where 2p = ji+jz+j* is even, requires a number of additional calculations;f 
+when 2p is odd, this 3/-symbol is zero owing to the symmetry property 
+(106.6). 
+Table 9 gives for reference the values of the 3;-symbols for jz = £, 1, }, 2. 
+For each jz the minimum number of 3/-symbols are shown from which 
+the remainder may be obtained by means of the relations (106.5), (106.6). 

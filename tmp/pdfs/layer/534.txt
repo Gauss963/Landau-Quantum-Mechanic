@@ -1,0 +1,35 @@
+§126 Born's formula 517
+between states of the continuous spectrum is given by the expression
+dws, = (2x/h)| Us|? 6(Ey— Ey)dvy.
+In the case under consideration, we have to apply this formula to a transition
+from the state of the incident particle with momentum p to the state of the
+particle, with momentum p’, scattered into the element of solid angle do’.
+As the interval of states dvy we can take d3p‘/(27h)3. Substituting for the
+difference of the final and initial energies
+E,- Ey = (p'?—p*)/2m,
+we obtain
+dw, = (47m/h)| U,-gl?8(p'? — p?) d8p'/(27h)8. (126.9)
+The wave functions of the incident and scattered particles are plane waves.
+Since we have taken as the interval of states dvy an element of p/27h space, the
+final wave function must be normalized by the delta function of p/27h:
+dpe = atime’, (126.10)
+We norm-iize the initial wave function to unit current density:
+tp = V(mip)et/mes, (126.11)
+Then (126.9) will have the dimensions of area, and is the differential scattering
+cross-section.
+The presence of the delta function in formula (126.9) means that p’ = p,
+i.e. the absolute magnitude of the momentum is unchanged, as it should
+be in elastic scattering. We can remove the delta function by changing to
+spherical coordinates in momentum space (i.e. by replacing d3p’ by p’*dp’
+do’ = }p’d(p’2)dd)) and integrating over p’?. The integration amounts to
+replacing p’ by p in the integrand, and we obtain
+do = (mp/4n2h)| [¥p*U ppd Pde’.
+Substituting the functions (126.10), (126.11), we reach once more. the final
+expression (126.7).
+In the form (126.7), this formula is applicable to scattering in a field
+U(x, y, 2) which is any function of the coordinates, and not only a function of
+r. In the case of a central field U(r), however, this formula can be further
+transformed. In the integral
+f Une a
+we use spherical space coordinates r, 9, ¢, with the polar axis in the direction
+of the vector q, denoting the polar angle by $ to distinguish it from the

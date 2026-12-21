@@ -1,0 +1,39 @@
+§136 The system of wave functions of the continuous spectrum 567
+spherical wave given by the second term in (135.8). These differences from
+the usual asymptotic form of the wave function (123.3) are unimportant,
+however, since they give a correction to the current density which tends
+to zeroasr > 0.
+Thus we obtain for the scattering cross-section do = | f (8)|? do the
+formula
+do = do/4k! sin4}8,
+or, in ordinary units,
+do = (a/2mv*)? do/sin*}9, (135.10)
+where the velocity v of the particle = kA/m. This is the familiar Rutherford’s
+formula given by classical mechanics. Thus, for scattering in a Coulomb field,
+quantum and classical mechanics give the same result (N. Mott, and W.
+Gordon, 1928). Born’s formula (126.12) naturally leads to the same
+expression (135.10) also.
+We shall give for reference the expression for the scattering amplitude
+(135.9), written as a sum of spherical harmonics. This is obtained by
+substituting in (124.5) the phases from (36.28), i.e.t
+exp(2i51, cou) = F'(/-+-1+i/h)/T(I+1--i/h). (135.11)
+Thus we find
+1 T(l+1+i/k)
+10) => 2 may Pico (135.12)
+The signs in the scattering amplitude (135.9) correspond to a repulsive
+field. In an attractive Coulomb field, formula (135.9) is replaced by the
+complex conjugate expression. f(9) then becomes infinite at the poles of the
+function I'(1 —1/k), i.e. at points where the argument of the gamma function
+is a negative integer or zero (when im k> 0 and the function ry decreases at
+infinity). The corresponding energy values are $2 = —1/2n?(n = 1, 2, 3,
+...), and coincide with the discrete energy levels in the Coulomb field
+(cf. §128).
+§136. The system of wave functions of the continuous spectrum
+In the analysis of motion in a centrally symmetric field (Chapter V) we
+have considered stationary states in which the particle has definite values of
+the energy, the orbital angular momentum /, and the component m of this
+angular momentum. The wave functions of such states of the discrete
+spectrum (nim) and the continuous spectrum (im, energy h2k2/2m)
+together form a complete set in terms of which the wave function of any state
++ The value of :,cow in this formula differs from the true (divergent) Coulomb phase by a
+quantity which is the same for all /.

@@ -1,0 +1,55 @@
+72 
+Schrodinger's Equation 
+T h e mean energy of the oscillator in a coherent state is 
+Ε - 
+£l+',,παΛΪ* 
+2m 
+ζ-* 
+2m 
+the quantity ή is the mean 
+4'number" of quanta liu> in the state. We see that the coherent 
+state is completely specified by the function x\t) 
+satisfying the classical equation (2). 
+T h e 
+general form of this, function may be given as 
+§23 
+(4) 
+mu>x + ip 
+t
+ , 
+. 
+10 
+( 5 ) 
+T h e function (3) can be expanded in wave functions of the stationary states of the oscillator: 
+a 
+r 
+- 
+Σ 
+αηΨη, 
+Vu(x, ή « φη(χ) exp { - i'(n + 
+i)wt). 
+T h e coefficients in this expansion are (cf. §41, Problem 1) 
+β . - | ψ . · Ψ 4 τ . 
+(6) 
+- «Ο 
+T h e probability for the oscillator to be in the nth state is therefore 
+wu 
+« 
+| f l J2 - «-S«"/n!, 
+(7) 
+the Poisson distribution. 
+Fic. 3 
+PROBLEM 4. Determine the energy levels for a particle moving in a field of potential energy 
+(Fig. 3) 
+U(x) - 
+A(r-**-2i-*) 
+( P . M. Morse). 
+SOLUTION. 
+T h e spectrum of positive eigenvalues of the energy is continuous (and the levels 
+are not degenerate), while the spectrum of negative eigenvalues is discrete. 
+Schrodinger's equation reads 
+dV/dx*+(2m/A»)(£- Ar**+ 
+2Α*—)ψ - 0. 
+We introduce a new variable 
+2γ(2ΜΑ) 
+f — ^ Γ " 

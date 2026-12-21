@@ -1,0 +1,63 @@
+402 
+Polyatomic Molecules 
+§100 
+FIG. 
+41 
+SOLUTION. 
+The point symmetry group of the molecule is C A„ . Rotations about an axis 
+of the third order leave only one atom (N) fixed, while reflections in planes each leave two 
+atoms fixed ( N and one H). 
+From formulae (100.4), (100.6) we find the characters of the 
+total vibrational representation: 
+Ε 
+2C 8 
+3σ„ 
+6 
+0 
+2~* 
+Decomposing this representation into irreducible parts, we find that it contains the repre­
+sentations Ax and Ε twice each. 
+Thus there arc two simple frequencies corresponding to 
+vibrations of the type AXt 
+which conserve the complete symmetry of the molecule (what are 
+called totally 
+symmetric 
+vibrations), and two double frequencies with corresponding normal 
+coordinates which are transformed into combinations of each other by the representation E. 
+PROBLEM 2. 
+The same as Problem 1, but for the molecule H , 0 (Fig. 42). 
+SOLUTION. 
+The symmetry group is C99. 
+T h e transformation C% leaves the Ο atom 
+fixed; 
+the transformation o9 (a reflection in the plane of the molecule) leaves all three atoms 
+fixed; 
+f If the molecule is symmetrical about its centre, a further characteristic of the vibrations 
+appears; see Problem 10 at the end of this section. 
+1 Using the notation for the irreducible representations of the group 
+(see §98), we can say 
+that there are A T- 1 vibrations of the type Αχ, and Ν-2 
+of the type E\. 
+Having thus determined the characters χ of the total vibrational representa­
+tion, we have only to decompose it into irreducible representations, which is 
+done by formula (94.16) and the character tables given in §95 (see the Prob­
+lems at the end of the present section). 
+T o classify the vibrations of a linear molecule there is no need to have 
+recourse to group theory. The total number of vibrational degrees of freedom 
+is 3TV—5. Among the vibrations, we must distinguish those in which the 
+atoms remain in a straight line, and those where this does not happen,*)* T h e 
+number of degrees of freedom in the motion of TV particles in a straight line 
+is TV; of these, one corresponds to the translational motion of the molecule 
+as a whole. 
+Hence the number of normal coordinates of the vibrations 
+which leave the atoms in a straight line is TV— 1; in general, TV— 1 different 
+eigenfrequencies correspond to them. 
+T h e remaining (37V—5)—(TV— 1) 
+= 2 Λ
+: - 4 normal coordinates relate to vibrations which destroy the col-
+linearity of the molecule; to these, there correspond TV-2 different double 
+frequencies (two normal coordinates, corresponding to the same vibrations 
+in two mutually perpendicular planes, belong to each frequency).J 
+P R O B L E M S 
+PROBLEM 1. Classify the normal vibrations of the molecule N H j (an equilateral triangular 
+pyramid, with the Ν atom at the vertex and the Η atoms at the corners of the base; Fig. 41). 

@@ -1,0 +1,57 @@
+§45 
+Potential energy as a perturbation 
+159 
+§45. Potential energy a s a perturbation 
+T h e case where the total potential energy of the particle in an external 
+field can be regarded as a perturbation merits special consideration. T h e 
+unperturbed Schrodinger's equation is then the equation of free motion of 
+the particle: 
+A0«»+Ay<» = 0 , 
+k = ^(2mElffl) = p\h% 
+(45.1) 
+and has solutions which represent plane waves. 
+T h e energy spectrum of 
+free motion is continuous, so that we are concerned with an unusual case of 
+perturbation theory in a continuous spectrum. 
+T h e solution of the problem 
+is here more conveniently obtained directly, without having recourse to 
+general formulae. 
+T h e equation for the correction φ{ι) to the wave function in the first ap­
+proximation is 
+Δ^
+α>4·*ν
+α) - (2mUlNW*9 
+(45.2) 
+t T h e relation (44.5) and the elucidation of the physical -significance of the uncertainty 
+relation for energy are due to N. Bohr (1928). 
+momentum of the electron (with a given degree of accuracy ΔΡ) necessarily 
+involves a change in its velocity (i.e. in the momentum itself). 
+This change 
+becomes greater as the duration of the measuring process becomes shorter. 
+T h e change in velocity can be made arbitrarily small only as Δ* -> oo, but 
+measurements of momentum occupying a long time can be significant only 
+for a free particle. T h e non-repeatability of a measurement of momentum 
+after short intervals of time, and the "two-faced" nature of measurement in 
+quantum mechanics—the necessity of a distinction between the measured 
+value of a quantity and the value resulting from the process of measurement— 
+are here exhibited with particular clarity.f 
+The conclusion reached at the beginning of this section, which was based 
+on perturbation theory, can also be derived from another standpoint by con­
+sidering the decay of a system under the action of some perturbation. Let 
+E0 be some energy level of the system, calculated without any allowance for 
+the possibility of its decay. 
+We denote by τ the lifetime of this state of the 
+system, i.e. the reciprocal of the probability of decay per unit time. 
+Then 
+we find by the same method that 
+| £ 0- £ - C | ~ A / T , 
+(44.6) 
+where E, € are the energies of the two parts into which the system decays. 
+T h e sum E+€, however, gives us an estimate of the energy of the system 
+before it decays. Hence the above relation shows that the energy of a system, 
+in some "quasi-stationary" state, which is free to decay can be determined 
+only to within a quantity of the order of Α/τ. This quantity is usually called 
+the width Γ of the level. 
+T h u s 
+r~h/r. 
+(44.7) 

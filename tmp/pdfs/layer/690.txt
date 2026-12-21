@@ -1,0 +1,114 @@
+Hermite polynomials 69, 651-3
+Hermitian
+conjugate operator If
+matrix 32
+operator 11
+Heteropolar binding 312
+High energies
+elastic scattering at 538 - 45, 579 - 83
+inelastic scattering at 624-33, 644 - 50
+Hole 254, 279
+Homogeneous field, motion in 74-6
+Homopolar binding 313
+Hund’s rule 253
+Hydrogen atom 256 - 7, 289-99, 462-3,
+583, 631-3
+Hydrogen-like energy levels 256-7
+Hyperfine structure
+of atomic levels 498 - 501
+of molecular levels 501-3
+Hypergeometric functions 659 - 69
+Identical particles (IX) 227 ff.
+collisions of 571-4
+Index of sub-group 361
+Indistinguishability of similar particles 227
+Inelastic collisions (XVIII) 595 ff.
+Inert gases 275
+Intermediate groups 274, 275 - 6, 313-14
+Intermediate states 156
+Intersection of electron terms 302-5
+Invariant, adiabatic 171
+Invariant integration 390
+Invariant sub-group 362
+Inverse operator 14
+Inversion transformation 97 - 9
+Ionization of atoms
+in@ decay 150-1
+in B decay 150
+by electric field 294
+by electrons 624, 632-3
+by heavy particles 639
+near threshold 624 n.
+Irreducible tensor 214
+Isobaric invariance 474
+Isospin 475
+Isotopic
+invariance 474-8
+shift’ 496-8
+spin 475
+Jacobi polynomials 219, 665
+Jahn-Teller theorem 225
+BH coupling 271, 485
+Kernel of operator 10
+Kramers’ theorem 225
+Kronecker product 376
+Index 673
+Laboratory system of coordinates 504
+Laguerre polynomials 662
+generalized 120, 662
+Lambda (A)-doubling 338 - 41
+Landau levels 459
+Landé g-factor 465
+Landé's interval rule 269
+"s formula 466
+stances, atoms at 341-4
+Legendre polynomials 656-9
+associated 90-1, 657-9
+Linear operator 10 n
+Linear oscillator 67 - 74
+anharmonic 136
+Line of nodes 216
+Logarithmic accuracy 462
+Low energies
+elastic scattering at 545 - 59
+inelastic scattering at 601-5
+LS coupling 270
+Luminescence 526 n.
+Magic numbers 487
+Magnetic field, motion in (XV) 455 ff.
+Magnetic quantum number 104, 130
+Magnetons 455
+Mass of particle 50
+reduced 102
+Matrix 30 ff.
+density 38-41
+diagonal form of 33
+elements 31
+for addition of angular momenta
+450-2
+of angular momentum 88 - 9
+for axially symmetric systems 452 - 4
+in classical limit 173-4
+of derivative 31
+diagonal 32
+for diatomic molecule 334-8
+quasi-classical 185 - 91
+reduced 94, 442
+selection rules for 385-9
+of tensors 441-4
+of vectors 92-6
+finite-rotation 217
+Hermitian 32
+ication of 32
+204
+trace of 36
+Mean value 10
+Measurements 3-5, 21-4, 157-9
+predictable 5
+Mirror nuclei 474 n.
+Mixed states 39 n.
+Molecular terms
+and atomic terms 305-9
+classification of 425 - 32
+Molecule, se Diatomic molecule; Polyatomic
+molecules

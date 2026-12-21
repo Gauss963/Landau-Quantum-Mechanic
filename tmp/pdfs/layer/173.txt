@@ -1,0 +1,38 @@
+156 Perturbation Theory §43
+of transitions, by direct analogy with (43.1):
+deo = 22 V4 ( Vel ay75(B,— By) dy. (43.6)
+h E;-E,+10
+It may happen that the matrix element I’; for the transition considered
+vanishes. The effect is then zero in the first approximation, and (43.6)
+becomes
+dw, = 22 ties a ° 5( Ey — Ey) dvy. (43.7)
+7 E,-
+In applications of this formula, the point E, = E; is not usually a pole of the
+integrand; the manner of integrating with respect to E, is then unimportant,
+and the integral can be taken along the real axis.
+The states » for which Vy, and V,; are not zero are usually called inter-
+mediate states for the transition ¢ + f. Intuitively, we may say that this
+transition takes place as if in two steps? + v and v - f(but such a description
+must not be taken literally, of course). It may happen that the transition
+1 > f can take place not through one but only through several successive
+intermediate states. Formula (43.7) can be at once generalized to such cases.
+For example, if two intermediate states are needed, we have
+| VeVi 2
+d dy dv’ 8(Ey— Ey) dvy. F
+ty = Bf pee do dv "HEB doy (3.8)
+Lastly, to clarify the mathematical significance of the integrals taken along
+a path of the form (43.4), we shall prove the formula
+= = > [feats +inf (a), (43.9)
+x-a-i0
+where the integration is along a segment of the real axis including the point
+x = a. If we pass round the pole x = a along a semicircle of radius p, we find
+that the whole integral is equal to the sum of the integrals along the real axis
+from the lower limit to a— p and from a+ p to the upper limit, together with
+im times the residue of the integrand at the pole. In the limit p > 0, the
+integrals along the real axis make the integral along the complete segment,
+taken as a principal value (denoted by P), and the result is (43.9), which may
+also be symbolically written
+1 1, ;
+777757 Pt ine — a): (43.10)
+P here denotes the taking of the principal value when integrating the function
+Ff (x)I(x-a).

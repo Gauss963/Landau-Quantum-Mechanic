@@ -1,0 +1,51 @@
+where η must be * non-negative integer. We consequently find as the energy levels the infinite 
+set of equidistant values 
+Eu - Ην(ΒβΜ)[4η+2+ 
+ν-{(2/+1)·+8ι«Λ/Λ*}), n - 0,1,2,.... 
+§37. Motion in a Coulomb field (parabolic coordinates) 
+The separation of the variables in Schrodinger's equation written in 
+spherical polar coordinates is always possible for motion in any centrally 
+symmetric field. In the case of a Coulomb field, the separation of the variables 
+is also possible in what are called parabolic coordinates. 
+The solution of the 
+problem of motion in a Coulomb field in terms of parabolic coordinates is 
+useful in investigating a number of problems where a certain direction in 
+space is distinctive; for example, for an atom in an external electric field 
+(see §77). 
+The parabolic coordinates £, η, φ are defined by the formulae 
+* = V(fn)cos<£, 
+y = V(6?)sin<k 
+ζ = $(£-*?)» 
+r = v(*
+a+;y
+a+*
+a) = i(£+n), 
+or conversely 
+ξ = r+z, 
+η = r - * , 
+φ - tan-
+1^/*); 
+(37.2) 
+} 
+(37.1) 
+ξ and η take values from 0 to oo, and φ from 0 to 2π. 
+The surfaces ξ = 
+constant and η = constant are paraboloids of revolution about the *-axis, 
+with focus at the origin. 
+This system of coordinates is orthogonal. 
+The 
+element of length is given by the expression 
+(di)* - ^άξγ+^(άη)
+2+ξη(άφ)\ 
+(37.3) 
+and the element of volume is 
+dV - i(f+*?)<*iaW 
+(37.4) 
+From (37.3) we have the Laplacian operator 
+Schrodinger's equation for a particle in an attractive Coulomb field with 
+U = - 1 / r = -2Ι(ξ+η) is 
+§37 
+Motion in a Coulomb 
+field 
+129 
+whence 

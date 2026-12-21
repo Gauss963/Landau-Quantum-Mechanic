@@ -1,0 +1,82 @@
+138 
+Perturbation Theory 
+§39 
+and in the second term integrated by parts. With Yi0 in the form (28.11), we find the deriva­
+tive of +numRnilr)YUB94) 
+to be 
+d . 
+( 
+a
+ c 
+sin θ c \ , 
+τ-Φηΐο » ( cos V- 
+— 0„/u 
+cz 
+\ 
+cr 
+r cB/ 
++ [ϊ^ΓΓρ(
+Λ"''
++τ
+ΐ Λ"')
+ν'"
+1·
+0· 
+T h e radial integrals are calculated by means of the formulae 
+CO 
+oc 
+J RnlRnl' 
+far = - \ \ Rn? 
+d
+f
+| 
+ο 
+ο 
+00 
+00 
+1 Rnl'*r* dr « ψεη1™ 
+- / ( / + 1) J 
+dr, 
+0 
+0 
+which are derived by integrating by parts and using the radial Schrodinger's equation (33.3) 
+2 
+Z ( / + l ) p 
+_ 
+2M 
+r 
+r 2 
+Λ2 
+The terms containing integrals of Rni* cancel, and the final result is 
+Δ £ η
+(
+η
+, 
+4 β 
+γ _ » ι _ . rift,,* 
+P( 2 / - l ) ( 2 / + 3)L/(/+l) 
+3_| "' 
+Note that 
+m • -1 
+i.e. the "centre of gravity" of the multiplet is not shifted. 
+§39. T h e s e c u l a r e q u a t i o n 
+Let us now turn to the case where the unperturbed operator / ? 0 has de­
+generate eigenvalues. We denote by φη{Ό\ 
+^ Λ'
+( 0 )» — ^
+e eigenfunctions be­
+longing to the same eigenvalue £ n
+( 0) of the energy. T h e choice of these func­
+tions is, as we know, not unique; instead of them we can choose any s (where 
+s is the degree of degeneracy of the level £ n
+( 0 )) independent linear combina­
+tions of these functions. 
+T h e choice ceases to be arbitrary, however, if we 
+subject the wave functions to the requirement that the change in them under 
+the action of the small applied perturbation should be small. 
+At present we shall understand by ^ Λ
+( 0 ), ^ Λ
+< 0 >» ··· some arbitrarily selected 
+unperturbed eigenfunctions. T h e correct functions in the zeroth approxima­
+tion are linear combinations of the form 
+C » ( 0^ « ( 0> + C » - ( 0^ » - < 0> + . . . . 

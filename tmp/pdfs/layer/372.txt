@@ -1,0 +1,21 @@
+§90 Pre-dissociation 355
+at the first nucleus to a state ¥, near the second nucleus. These are not stationary states, even.
+when the nuclei are at rest. The stationary states are
+You = Side ga)
+Their energies are Up,u(R) a8 functions of the distance R between the nuclei. When the
+nuclei are in a given slow motion (which we regard as classical), these energies are slowly
+varying functions of the time, and the time dependence of the wave functions is given by the
+factors “‘quasi-classical with respect to time”
+exp (1 f Upalt) de);
+cf. §53. The superposition of the two states that is equal to #, when f = —o is
+¥ waka exp ( : [ U, a) +uexp (- ‘f Us a]
+When t 00, this function is a linear combination, of the form ¢,4, +¢2¥x, and the probability
+of charge exchange is w = |¢|*. A simple calculation gives
+we=sintn n= $ J (Ua- Uy) de.
+In a collision with ‘large impact parameters p (which are important at a sufficiently low
+velocity the motion of the nuclei may be assumed to take place in a straight line, with R =
+Ve +v?"). The difference U,-U, for R>1 is given by formula (4) in §81, Problem. Then
+4 Reet
+Te) VR
+For p>1, the important range of values of R in the integral is that near the lower limit;
+putting R = p(1+x), we obtain

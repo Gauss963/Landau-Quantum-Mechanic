@@ -1,0 +1,62 @@
+222 
+Spin 
+§59 
+For a pure (i.e. completely polarized) spin state of the electron the spinor 
+ρ*μ reduces to a product of components of the wave function φ*>: 
+P \ 
+= φ
+ι(φ*)·. 
+(59.3) 
+T h e diagonal components of the density matrix determine the probabilities 
+of the values + 1 and — 1 of the ^-component of the electron spin. The mean 
+value of this component is therefore 
+or, using (59.1), 
+Pli = £ + *7, 
+ph = 
+\-s~z 
+In a pure state the mean value of the quantities s± 
+sZ = 
+ψ
+λ·ί-ψ
+λ. 
+Since, according to (55.6) and (55.7), the operators s± are given by the 
+matrices 
+'-Gi> 
+f-Co> 
+we find that 
+Γ+ = ψ
+ι*φ
+2, 
+sZ = 
+φ
+2*φ
+ι. 
+Accordingly we have in a mixed state 
+Ph = f=, 
+ph = i". 
+(59.5) 
+Using the Pauli matrices, formulae (59.4) and (59.5) can be combined as 
+P \ = ^ 
++ 2* VI). 
+(59.6) 
+T h u s all the components of the polarization density matrix of the electron 
+are expressed in terms of the mean values of components of its spin vector. In 
+other words, the real vector s entirely determines the polarization properties of 
+a particle with spin \. In the limit of complete polarization one of the com­
+ponents of this vector (with an appropriate choice of the directions of the 
+axes) is \ and the other two are zero. In the opposite case of an unpolarized 
+state all three components are zero. In the general case of an arbitrary partial 
+polarization and any choice of the coordinate system we have 0 ^ ρ ^ 1, 
+where 
+p - 
+2 ( ί ? 
++
+ 
+ί
+- 2 +
+ 
+Γ ζ
+2 ) 1 / 2 
+(59.4) 
+= sz ± isy is calculated as 
+is a quantity which may be called the degree of polarization of the electron. 

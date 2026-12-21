@@ -1,0 +1,69 @@
+86 
+Angular Momentum 
+§27 
+§27. Eigenvalues of the angular m o m e n t u m 
+In order to determine the eigenvalues of the component, in some direction, 
+of the angular momentum of a particle, it is convenient to use the expression 
+for its operator in spherical polar coordinates, taking the direction in question 
+as the polar axis. According to formula (26.14), the equation ίζψ = Ιζφ can 
+be written in the form 
+-ιδφ/δφ - Ι,φ. 
+(27.1) 
+Its solution is 
+Φ =/Μ)Λ*, 
+where/(r, Θ) is an arbitrary function of r and θ. If the function φ is to be single-
+valued, it must be periodic in φ, with period 2π. Hence we findf 
+lt = m, 
+where m = 0, ± 1 , ± 2,.... 
+(27.2) 
+T h u s the eigenvalues lg are the positive and negative integers, including 
+zero. T h e factor depending on φ, which characterizes the eigenfunctions of 
+the operator lti is denoted by 
+Φη(φ) 
+= (2ττ)-ι/2^. 
+(27.3) 
+These functions are normalized so that 
+ι* 
+$Φη·(φ)Φη.(φ)άφ 
+= S m r a. . 
+(27.4) 
+0 
+T h e eigenvalues of the ^-component of the total angular momentum of the 
+system are evidently also equal to the positive and negative integers: 
+Lt = M, 
+where Μ = 0 , ± 1 , ± 2 , . . . 
+(27.5) 
+(this follows at once from the fact that the operator Lt is equal to the sum of 
+the commuting operators lz for the individual particles). 
+Since the direction of the s-axis is in no way distinctive, it is clear that the 
+same result is obtained for LXt 
+Lv and in general for the component of the 
+angular momentum in any direction: they can all take integral values only. 
+At first sight this result may appear paradoxical, particularly if we apply 
+it to two directions infinitely close to each other. In fact, however, it must 
+t The customary notation for the eigenvalues of the angular momentum component is m, 
+which also denotes the mass of a particle, but this should not lead to any confusion. 
+Substitution in (26.13) gives the squared angular momentum operator of the 
+particle: 
+* 
+Γ 
+1 
+& 
+1 
+d
+ 
+f 
+d
+\ l 
+l
+2 = - 
++ 
+(sin0 — ) . 
+(26.16) 
+Lsin
+20d^
+2 
+s i n 0 d 0 \ 
+00/J 
+It should be noticed that this is, apart from a factor, the angular part of the 
+Laplacian operator. 

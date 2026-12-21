@@ -1,0 +1,36 @@
+§22 The potential well 65
+The condition » = 0 for x = 0 gives § = 0, and then the same condition for
+x =a gives sinka = 0, whence ka = nz, n being a positive integer,t or
+E,, = (w?h*/2ma*)n*, n= 1,2,3,.... (22.7)
+This determines the energy levels of a particle in a potential well. The
+normalized wave functions of the stationary states are
+Yn = V(2/a) sin(rnsa). (22.8)
+From these results we can immediately write down the energy levels for a
+particle in a rectangular “‘potential box”’, i.e. for three-dimensional motion
+in a field whose potential energy U = 0 for0 <x <a,0<y<b,0<2<c
+and U = © outside this region. In fact, these levels are given by the sums
+AY ny? ong
+Ennn = Te (e+e) rm = 12,3. .), (22.9)
+and the corresponding wave functions by the products
+Painn, = he sins sin—y sinm—s, (22.10)
+It may be noted that the energy Eo of the ground state is, by (22.7) or
+(22. 9), of the order of h2/ml?, where / is the linear dimension of the region
+in which the particle moves. This result is in accordance with the uncertainty
+relation; ‘vhen the uncertainty in the coordinate is ~/, the uncertainty in
+the momentum, and therefore the order of magnitude of the momentum
+itself, is ~A/l. The corresponding energy is ~(A/l)?/m.
+PROBLEMS
+Prosuem 1. Determine the probability distribution for various values of the momentum
+for the normal state of a particle in an infinitely deep square potential well.
+SoLution. The coefficients a(p) in the expansion of the function 4, (22.8) in terms of the
+eigenfunctions of the momentum are
+a(p) = J det dx = va fee (=) “wimps de,
+3
+ing the integral and squaring its modulus, we obtain the required probability distri-
+2 dp fri ga
+ta(p)|? Ieh ” (plata whe cos’ a?
+Prosuem 2. Determine the energy levels for the potential well shown in Fig. 2 (p. 66).
+Souution. The spectrum of energy values E < Uj, which we shall consider, is discrete.
+In the region x < 0 the wave function is
+o = qe, where x, = v{(2m/At)(U,-E)],
++ For = 0 we should have ¢ = 0 identically

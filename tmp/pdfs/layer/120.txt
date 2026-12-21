@@ -1,0 +1,38 @@
+§32 Motion in a centrally symmetric field 103
+coordinates, we can write this _ in the form
+Pad 1 ay
+"s)t a Lesa 2 ne + ante ag +E Ui) = 0.
+(32.5)
+If we introduce here the operator (26.16) of the squared angular momentum
+we obtaint
+Mr 127. F ]+ U0 = Be (32.6)
+—| -- (r= r)p = Ep. i
+2mL~ 7 ar an) 7
+The angular momentum is conserved during motion in a centrally sym-
+metric field. We shall consider stationary states in which the angular
+momentum / and the component m have definite values. These values
+determine the angular dependence of the wave functions. We thus seek
+solutions of equation (32.6) in the form
+o = Rr) ¥im(9, 6), (32.7)
+where the Yim(0, ¢) are spherical harmonic functions.
+Since 1?Y,,, = U1+1)Y tm, we obtain for the radial function R(r) the equa-
+tion
+1d Kl+1)
+a See a U(r))R =0. (32.8)
+This equation does not contain the value of /, = mat all, in accordance with
+the (2/+ 1)-fold degeneracy of the levels with respect to the directions of the
+angular momentum, with which we are already familiar.
+Let us investigate the radial part of the wave functions. By the substitu-
+tion
+R(r) = x(r)/r (32.9)
+equation (32.8) is brought to the form
++ [fe yi oo: =0. (32.10)
+If the potential energy U(r) is everywhere finite, the wave function ¢ must
+also be finite in all space, including the origin, and consequently so must its
++ If we introduce the operator of the radial component pr of the linear momentum, in the
+form
+int a h a.
+by = —it ery) = - (E424,
+the Hamiltonian can be written in the form
+Am (2m) p24 0b) + Ur),
+which is the same in form as the classical Hamilton's function in spherical polar coordinat

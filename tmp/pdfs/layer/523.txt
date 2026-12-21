@@ -1,0 +1,34 @@
+506 Elastic Collisions §123
+where the 8; are the phase shifts of the functions Ry;. This will also solve
+the problem of expressing the scattering amplitude in terms of these phases.
+The asymptotic form of the function Ry, is given by (33.20):
+Ru = 2 sin (kr — Hn +81)
+-
+= Fal —1)! exp[i(kr + 8:)] — 7" exp[ —i(kr + 81)).
+Substituting this and (123.8) in (123.6), we obtain the asymptotic expression
+for the wave function in the form
+pr Sale 1)Pi(cos 6)[(—1)!+4e-tr + Syet*r}, (123.9)
+ihr 16
+with the notation
+S1 = exp(2i8:). (123.10)
+The expansion of the plane wave (34.2), with the same transformation, is
+etkz w iS (21+ 1)Pi(cos 8)[(— 1)! 2e-ter + etr),
+2ikr 7%
+We see that, in the difference ys — et*#, all terms containing the factors e-**r
+disappear, as they should. For the coefficient of e‘#r/r in this difference, i.e.
+the scattering amplitude, we obtain
+1(8) = x 2 (214 1)[Si—1]Pi(cos 6). (123.11)
+The formula solves the problem of expressing the scattering amplitude in
+terms of the 5; (H. Faxén and J. Holtsmark 1927).
+If we integrate do over all angles, we obtain the total scattering cross-
+section o, which is the ratio of the total probability (per unit time) that
+the particle will be scattered to the probability current density in the incident
++ The problem of recovering the form of the scattering potential from the phases 6
+(assumed known) is of fundamental interest. This has been solved by I. M. Gel’fand, B. M.
+Levitan and V. A. Marchenko. It is found that, to determine U(r), it is in principle sufficient
+to know 8,(k) as a function of the wave number throughout the range from k = 0 tok = ©,
+together with the coefficients aq in the asymptotic expressions (for r +00) Rno®(an/r)e-*n?
+(xn = V(2m|Eq|)/h) of the wave functions of states corresponding to the discrete (negative)
+energy levels Ex (if any). The determination of U(r) from these data requires the solution of a
+certain linear integral equation. This topic is fully discussed by V. de Alfaro and T. Regge,
+Potential Scattering, North-Holland, Amsterdam, 1965.

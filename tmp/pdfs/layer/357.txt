@@ -1,0 +1,43 @@
+340 The Diatomic Molecule §88
+degeneracy can here be removed not only by the effect, considered above, of
+the interaction between the orbital angular momentum and the rotation of
+the molecule, but also by the effect of the spin-orbit interaction. The con-
+servation of the projection Q of the total angular momentum on the axis of
+the molecule is (if the nuclei are fixed) an exact conservation law, and so
+cannot be destroyed by the spin-orbit interaction; the latter can, however,
+change A and © (i.e. there are matrix elements for the corresponding transi-
+tions) in such a way that 2 remains unchanged. This effect, alone or in
+combination with the orbit-rotation interaction (which alters A but not £),
+may cause A-doubling.
+Let us first consider the *II terms. For the ?II,,. term (A=1, [=—4,
+Q = }), the splitting is obtained on taking into account simultaneously the
+spin-orbit and orbit-rotation interactions, each in the first approximation.
+For the former gives the transition A= 1, 5 = —4+>A=0, D = }, and
+then the latter converts the state A = 0, 5 = }intoA = —1, © = }, which
+differs from the initial state by the signs of A and Q being reversed. The mat-
+rix elements of the spin-orbit interaction are independent of the rotational
+quantum number J, while the dependence of those for the orbit-rotation
+interaction is determined by formula (88.1), in which (under the radical)
+we must replace K and A by J and Q. Thus we have for the A-doubling
+of a *IT,,2 term the expression
+AE, _ = constant x(J+4), (88.3)
+where the constant is of the order of AB/e. For a *II3/. term, on the other
+hand, the splitting can be found only in higher approximations, so that in
+practice AE3/. = 0.
+Finally, let us consider *I] terms. For a *I], term (A = 1, £ = —1), the
+splitting is obtained on taking into account the spin-orbit interaction in the
+second approximation (because of the transitions A = 1, 5 = —1 +A=0,
+x=0+A=-—1, Z=1). Accordingly, the A-doubling in this case is
+entirely independent of J:
+AE, = constant ~ A¥/e. (88.4
+For a 3II; term, Z = 0, and so the spin has no effect on the splitting; hence
+we again have a formula like (88.2), but with K replaced by J:
+AE, = constant xJ(1-+1). (88.5)
+For a SII, term, higher approximations are needed, sc that we can suppose
+AE, = 0.
+One of the levels of the doublet resulting from A-doubling is always posi-
+tive, and the other negative; we have already discussed this in §86. An
+investigation of the wave functions of the molecule enables us to establish
+the regularities of the alternation of positive and negative levels. Here we
+shall give only the results of the investigation.t It is found that if, for some
++ This may be found in E. Wigner and E. Witmer, Zeitschrift fiir Physik 51, 859, 1928.

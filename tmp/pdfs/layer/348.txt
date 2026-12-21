@@ -1,0 +1,46 @@
+§86 Symmetry of molecular terms 331
+Thus it may happen that the same molecular term corresponds to different
+pairs of atomic fine-structure states. A similar situation may occur for terms
+with Q = 0 which, on the approach of the nuclei, become a molecular term
+with A # 0 (and therefore £ = —A). Such levels are doubly degenerate,
+since in case a the same energy corresponds to the terms 0+ and 0-
+(which may arise from different pairs of atomic states).+
+§86. Symmetry of molecular terms
+In §78 we have already examined some symmetry properties of the terms
+of a diatomic molecule. These properties characterized the behaviour of the
+wave functions in transformations which leave the coordinates of the nuclei
+unaltered. Thus the symmetry of the molecule with respect to reflection in
+a plane passing through its axis brings about the difference between Z+ and
+=- terms; the symmetry with respect to a change in sign of the coordinates}
+of all the electrons (for molecules composed of like atoms) gives rise to the
+classification of terms into even and odd. These symmetry properties char-
+acterize the electron terms, and are the same for all rotational levels belonging
+to the same electron term.
+The states of the molecule, like those of any system of particles (see §30),
+are characterized by their behaviour with respect to inversion, i.e. a simul-
+taneous change in sign of the coordinates of all the electrons and the nuclei.
+For this reason, all the terms for the molecule can be divided into positive
+(whose wave functions are unaltered when the sign of the coordinates of the
+electrons and nuclei is reversed) and negative (whose wave functions change
+sign on inversion). |
+For A # 0, each term is doubly degenerate, on account of the two possible
+directions of the angular momentum about the axis of the molecule. As a
+result of inversion, the angular momentum itself does not change sign, but
+the direction of the axis of the molecule is reversed (since the atoms change
+places), and hence the direction of the angular momentum A relative to the
+molecule is reversed. Hence two wave functions belonging to the same
+energy level are transformed into each other, and from them we can always
+form a linear combination that is invariant with respect to inversion and one
+that changes sign under this transformation. Thus we obtain for each term
+two states, of which one is positive and the other negative. In practice,
+every term with .\ 4 0 is split, however (see §88), and so these two states
+correspond to different values of the energy.
+The ¥ terms require special consideration to determine their sign. First
++ We here neglect what 1s called A-doubling (see §88).
+} The origin is supposed to be taken on the axis of the molecule, and half-way between the
+two nuclei
+We retain the customary terminology. It 1s unfortunate, however, since in the case of
+an atom the behaviour of the terms with respect to the operation of inversion is referred to as
+parity and not sign.
+‘The sign of which we are here speaking must not be confused with the + and — which are
+added as indices to E terms

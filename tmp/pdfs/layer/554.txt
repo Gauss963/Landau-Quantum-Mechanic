@@ -1,0 +1,38 @@
+§130 The scattering amplitude in the momentum representation 537
+since it establishes the manner of passage round the pole gq’? = k? (cf. §43).
+We shall show that this manner of passage in fact corresponds to the required
+asymptotic form of the function
+2m [_F(k, qe" d3g
+= oe 130.10)
+xu(F) ro f qe—kt—10 (2n)8 (130.10)
+To do so, we write d3g = 9? dg do, and first integrate over dog, i.e. over
+the directions of the vector q relative to r. An integration of this type has
+already been effected in transforming the first term in (125.2); in the region
+of large r, the result is
+©
+(r) = _ 2m 2mi [ F(k, gn')eler — F(k, —gn')e-ter g dg
+Xe Ror rar) (2m)s"
+a
+where n’ = r/r, or
+©
+xr) = — im Fk, qn'deler g 39,
+2n?h2r g?—k?-i0
+The integrand has poles at the points ¢ = k+i0andg = —k—10; the path
+of integration in the complex q-plane passes respectively below and above
+these (Fig. 48a). The path can be moved slightly into the upper half-plane
+——s = 3
+fa) (bd)
+Fic. 48
+and replaced by a straight line parallel to the real axis together with a closed
+loop round the pole g = k (Fig. 48b). The integral along the straight line
+tends to zero as 7 -> co (because the integrand contains the factor e~"'™¢), and
+the integral round the loop is given by 2mi times the residue of the integrand
+at the pole g = k. The final result is
+m etkr ,
+x(t) = 55 Flan, bn’), (130.11)
+r
+where n is a unit vector in the direction of k. We have derived the required
+asymptotic form of the wave function; and the scattering amplitude is
+f(n, n’) = = F(kn, kn’). (130.12)
+Thus the scattering amplitude is determined by the value at g = & of the
+function F(k, q) which satisfies the integral equation (130.9).

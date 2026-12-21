@@ -1,0 +1,43 @@
+§62 Exchange interaction 233
+symmetrical (antisymmetrical) coordinate wave functions can occur for any
+even (odd) value of S.
+Let us calculate how many different states of the system there are with even
+and odd S. The quantity S takes 2s+1 values: 2s, 2s—1,...,0. For any
+given S there are 2S+1 states differing in the value of the z-component of the
+spin ((2s+ 1)? different states altogether). Lets be ‘ntegral. Then, among
+the 2s+1 values of S,s+1 are even and s odd. Te total number of states
+with even S is equal to the sum
+E,_,(2S+1) = (246403
+s
+the remaining s(2s+1) states have odd S. Similarly, we find that, when s is
+half-integral, there are s(2s +1) states with even values of S and (s+1)(2s+1)
+with odd values.
+PROBLEMS
+Prostem 1, Determine the exchange splitting of the energy levels of a system of two
+electrons, regarding the interaction of the electro perturbation.
+SotuTion. Let the particles be (when their interaction is neglected) in states with orbital
+wave functions $1(r) and ¢2(r). The states of the system with total spin S = 0 and S = 1
+correspond to symmetrized and antisymmetrized products respectively:
+$= Syaiente 2 hielo
+‘The mean value of the operator of the interaction U(r1—1) of the particles in these states
+is At J, where
+Am J J Ulsiceniide(es) dV a¥2,
+J= J { Corlerrsie(redbeleedbar(en) dV dV 2,
+the latter being called the exchange integral. Omitting the additive constant A, which is not
+an exchange term, we therefore find the level shifts AZo = J, SE, = —J (where the suffix
+indicates the value of S). These quantities can be represented as the eigenvalues of the spin
+exchange operatort
+Doren = —4/(1+481 th); a)
+the eigenvalues of the product 1 . #2 are derived in §55, Problem 2.
+If the electrons belong to different atoms, for example, the exchange integral decreases
+exponentially with increasing distance R between the atoms. It is clear from the form of the
+integrand that this integral is determined by the “overlap” of the wave functions of the states
+:(F,) and $,(r,); using the asymptotic law of decrease of the wave functions of states of a
+discrete spectrum (cf. (21.6)), we find that
+J~e x (2m EA, xe = V(2m| Ear,
+where E; and E2 are the energy levels of the electron in the two atoms.
+Proste 2, The same as Problem 1, but for a system of three electrons.
+SoLuTton. Using formula (1), Problem 1, we can write the operator of pairwise exchange
+interaction in a systerh of three electrons as,
+Deren = — E Jaolt+ 2s -te), a)
++ First used by Dirac.

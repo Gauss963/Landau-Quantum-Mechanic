@@ -1,0 +1,38 @@
+§16 Uncertainty relations 47
+siderably different from zero only for values of p such that (1/4)(ppz—Pz)Axs
+1, etc. Since |a(p)|? determines the probability of the various values of the
+momentum, the ranges of values of p;, P,P, in which a(p) differs from zero
+are just those in which the components of the momentum of the particle may
+be found, in the state considered. Denoting these ranges by Ap,, Ap,, Ap,,
+we thus have
+ApAr~h, ApAy~h, ApAz ~ A. (16.6)
+These relations, known as the uncertainty relations, were obtained by
+Heisenberg in 1927.
+We see that, the greater the accuracy with which the coordinate of the
+particle is known (i.e. the less Ax), the greater the uncertainty Ap, in the
+component of the momentum along the same axis, and vice versa. In parti-
+cular, if the particle is at some completely definite point in space (Ax =
+Ay = Az = 0), then Ap, = Ap, = Ap, = co. This means that all values
+of the momentum are equally probable. Conversely, if the particle has a
+completely definite momentum p, then all positions of it in space are equally
+probable (this is seen directly from the wave function (15.8), whose squared
+modulus is quite independent of the coordinates).
+If the uncertainties of the coordinates and momenta are specified by the
+standard deviations
+8x = V{(e— 3], 8p: = vi(p2—Ps)),
+we can specify exactly the least possible value of their product (H. Weyl). Let
+us consider the one-dimensional case of a wave packet with wave function
+(x) depending on only one coordinate, and assume for simplicity that the
+mean values of x and pz in this state are zero. We consider the obvious
+inequality
+* ayy?
+flue dx >0,
+J dx
+where a is an arbitrary real constant. On calculating this integral, noticing
+that
+J sit ax = (3x9,
+i} (ott dx = fee dl ae fisiras =-1,
+aye dy . . = 1405p.)
+nei hae = jy | ba ae = line
+we obtain
+a2(Sx)? — a +(1/h2)(5pz)2 > 0.

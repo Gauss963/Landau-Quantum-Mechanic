@@ -1,0 +1,17 @@
+432 Polyatomic Molecules §105
+group T,,; it is obtained from the latter by replacing all planes of symmetry by axes of the
+second order perpendicular to them. The characters in this representation are given by
+formula (98.3).” Thus for example, for J = 3 we obtain a representation with characters
+E 8Cy 6C, 6c, 3Ce
+7 ’ -1 -1 -1
+This contains the following irreducible representations of the group O: A,, F,, F;. Again
+considering the rotational structure of the normal electron and vibrational term, we therefore
+conclude that, for J = 3, the states with a symmetry Az of the total wave function can only
+be positive, while those of type F, can be either positive or negative. For the first few values
+of J we thus obtain the following states (which we write together with their statistical weights):
++ -
+J=-0 - SA,
+ye1 3h, —
+jo2 1E 1E, 3F;
+J=3 SA, 3F; 3h,
+y=4 1E, 37; Sy 1E, 3F;

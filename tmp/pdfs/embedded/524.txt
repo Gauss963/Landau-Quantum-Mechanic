@@ -1,0 +1,61 @@
+§12;) 
+The general theory of scattering 
+507 
+wave. Substituting (123.11) in the integral 
+rr 
+σ =2rr j 
+sin θ άθ, 
+0 
+and recalling that the Legendre polynomials with different / are orthogonal, 
+while 
+π 
+j Pftco* Θ) sin θ άθ - 2/(2/+1), 
+ο 
+we have for the total cross-section 
+σ = —2(2/+1)sin2Sl' 
+(123.12) 
+{-0 
+Each of the terms in this sum is a partial cross-section σι for the scattering 
+of particles with given orbital angular momentum /. It may be noted that the 
+maximum possible value of this cross-section is 
+ai em«-(4ir/**)(2/+l). 
+(123.13) 
+Comparing this with formula (34.5), we see that the number of particles 
+scattered with angular momentum / may be four times the number of such 
+particles in the incident flux. This is a purely quantum effect due to inter­
+ference between the scattered and unscattered particles. 
+It will be useful later to employ also the partial scattering 
+amplitudes 
+fu which we define as the coefficients in the expansion 
+/ ( * ) = I(2/+l)/,P,(cos0). 
+(123.14) 
+According to (123.11) these are related to the phases οι by 
+f l 
+= 
+=
+ ' 2 ^
+ί 2"
+, "
+1 )·
+ 
+(
+1
+2
+3
+·
+1
+5) 
+and the partial cross-sections are 
+σι-4π(2/+1)|>1|«. 
+(123.16) 
+P R O B L E M 
+Express the scattering amplitude in terms of the phase shifts in the two-dimensional case. The field 
+U = U{p), ρ = yj'{χ'
+2 + z'
+2). The particle flux is in the £-direction. 
+SOLUTION. 
+In the two-dimensional case, the wave function far from the scatterer is a super­
+position of a plane wave and an outgoing cylindrical wave: 
+Ψ 
++/(</> )e,knj(-ip). 
+(1) 

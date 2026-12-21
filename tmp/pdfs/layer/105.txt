@@ -1,0 +1,41 @@
+88 Angular Momentum §27
+If we put M = L in the first of these equations, we must have identically
+Lift = 0, (27.8)
+since there is by definition no state with M7 > L. Applying the operator L-
+to this equation and using the relation (26.13), we obtain
+L_Lir = (L2-L2-L, 1 = 0.
+Since, however, the yy, are common eigenfunctions of the operators L? and
+L,, we have
+Lpz = Lid, Ltde = Led, Lae = Ly,
+so that the equation found above gives
+Lt = L(L+1). (27.9)
+Formula (27.9) determines the required eigenvalues of the square of the
+angular momentum; the number L takes all positive integral values, including
+zero. Fora given value of L, the component L, = M of the angular momen-
+tum can take the values
+M =L,L-1,...,-L, (27.10)
+ie. 2L41 different values in all. The energy level corresponding to the
+angular momentum L thus has (2L +1)-fold degeneracy; this is usually
+called degeneracy with respect to the direction of the angular momentum.
+A state with angular momentum L = 0 (when all three components are also
+zero) is not degenerate. The wave function of such a state is spherically
+symmetric, as is evident from the fact that the change in it und-r any in-
+finitesimal rotation, given by Ly, is in this case zero.
+We shall often, for the sake of brevity, and in accordance with custom,
+speak of the ‘‘angular momentum”’ L of a system, understanding by this an
+angular momentum whose square is L(L + 1); the z-component of the angular
+momentum is usually called just the ‘‘angular momentum component”.
+The angular momentum of a single particle is denoted by the small letter
+1, for which formula (27.9) becomes
+P = U(+1). (27.11)
+Let us calculate the matrix elements of the quantities Lz and Ly in a
+representation in which L, and L?, as well as the energy, are diagonal
+(M. Born, W. Heisenberg and P. Jordan 1926). First of all, we note that,
+since the operators £, and Ly commute with the Hamiltonian, their matrices
+are diagonal with respect to the energy, i.e. all matrix elements for transitions
+between states of different energy (and different angular momentum L)
+are zero. Thus it is sufficient to consider the matrix elements for transitions
+within a group of states with different values of M, corresponding to a single
+degenerate energy level.
+It is seen from formulae (27.7) that, in the matrices of the operators
+L, and L_, only those elements are different from zero which correspond

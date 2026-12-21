@@ -1,0 +1,53 @@
+42 
+Energy and Momentum 
+§15 
+ρ ψ = - i V z ^ T V S = T V S , 
+arbitrary function ψ(τ\, Γ2, ...) of the coordinates of the particles, under 
+such a transformation, becomes the function 
+^(r 1+8r,r 1+5r,...) = 
+^ ( Γ , , Γ , , , . Ο + δ Γ . Σ ναψ 
+= ( 1 + δ Γ . Σ Va¥(ri,r 2,...) 
+(V edenotes the operator of differentiation with respect to r a) . T h e expression 
+l + 8 r . Σ V . 
+a 
+is the operator of an infinitely small displacement, which converts the 
+function φ(τ\, Γ2, ...) into the function 
+^ ( Γ χ+ δ Γ , Γ 2+ δ Γ , . . . ) . 
+T h e statement that some transformation does not change the Hamiltonian 
+means that, if we make this transformation on the function βψ, the result is 
+the same as if we make it only on the function φ and then apply the operator 
+Mathematically, this can be written as follows. Let 0 be the operator which 
+effects the transformation in question. Then we have 0{ίϊφ) = η(όφ), 
+whence 
+Oti-flO 
+= 0, 
+i.e. the Hamiltonian must commute with the operator (3. 
+In the case considered, the operator ό is the operator of an infinitely 
+small displacement. 
+Since the unit operator (the operator of multiplying 
+by unity) commutes, of course, with any operator, and the constant factor δΓ 
+can be taken in front of 
+the condition όίϊ - ίϊΟ = 0 reduces here to 
+(Σ V a ) # - # ( S Va) = 0. 
+(15.1) 
+a 
+a 
+As we know, the commutability of an operator (not containing the time 
+explicitly) with B means that the physical quantity corresponding to that 
+operator is conserved. T h e quantity whose conservation for a closed system 
+follows from the homogeneity of space is the momentum of the system (cf. 
+Mechanics, §7). T h u s the relation (15.1) expresses the law of conservation 
+of momentum in quantum mechanics; the operator Σ V a must correspond, 
+apart from a constant factor, to the total momentum of the system, and 
+each term V a of the sum to the momentum of an individual particle. 
+T h e coefficient of proportionality between the operator p of the momentum 
+of a particle and the operator V can be determined by means of the passage 
+to the limit of classical mechanics, and is - ih: 
+ρ = - f c V . 
+(15.2) 
+or, in components, 
+Pm = -ihd/dx, 
+pw = -iAd/3y, 
+= 
+-ihd/dz. 
+Using the limiting expression (6.1) for the wave function, we have 

@@ -1,0 +1,34 @@
+§97 Selection rules for matrix elements 387
+Let us consider a state described by a wave function of the form y =
+= cys), The mean value of f in this state is given by the sum
+Ff = Zewtes (ak| f lai).
+In the state with the complex conjugate wave function y* = DT c*y;),
+we have
+f Rewee* <ak| f laid
+= Beice® <ail flak).
+If f is invariant under time reversal, the two states not only belong to the
+same energy level but must also have the same value of /. Since the co-
+efficients cj are arbitrary, this means that
+ak f lai) = <ail flak).
+Hence, in order to find the selection rules, we must consider not the direct
+product D*) x D) as a whole, but only its symmetric part [D‘)2]; there are
+non-zero matrix elements if [D‘)2] contains Dy.t
+If, however, f changes sign under time reversal, the change from ¢ to ¥*
+has to be accompanied by a change in the sign of f. Hence we find by the
+same method that
+<ak| f\ai> = — Cail f lak).
+In this case, therefore, the selection rules are determined by the decom-
+position of the antisymmetric part of the direct product, {D2},
+PROBLEMS
+Prosuem 1. Find the selection rules for the matrix elements of the electric and magnetic
+dipole moments d and w when symmetry O is present
+Souution. The group O includes no reflections; the polar vector d and the axial vector «
+are therefore transformed by the same irreducible representation, Fy. ‘The decompositions of
+the direct products of F; with the other representations of the group O are
+FYXA =F, Fyxdy = Fy FXE = Ft Fy
+F\xF, =A FE+F, +P, FyxXFy = ArtEt hth
+Hence the non-zero non-diagonal (with respect to energy) matrix elements are those for the
+transitions
+FA EF. Py Fy dyEFu Fi
++ The product [D‘#)*] always contains the unit representation, so that the diagonal elements
+(and non-diagonal elements between states of the same type) are non-zero for a scalar quantity.

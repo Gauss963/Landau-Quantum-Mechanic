@@ -1,0 +1,73 @@
+214 
+Spin 
+§57 
+vector by the formulae 
+i 
+i 
+i 
+Φ12 = —a t, 
+φη = - —(α χ+ια ν), 
+0 2 2 = —r(az-i<ty)t 
+(57.8) 
+\ / 2 
+^2 
+Le,, ^11 =  ±4ax-ia„), 
+= - -^-(ax + ia„). 
+(57.9) 
+ν 
+2 
+ν 
+2 
+Conversely 
+az = iV20W 
+* z =  _L(^22.^ii) f 
+fly 
+β
+ _L(^ i 
++  ^ 2 2 ) . 
+(57.10) 
+It is easily verified that with these definitions we have 
+φλμφλ'= 
+a.b, 
+(57.11) 
+where a and b are vectors corresponding to the symmetrical spinors φχν and 
+φλ*. 
+It is also not difficult to see that there is a correspondence between the 
+spinor and the vectorf 
+ΦΐΦ
+μν + Φμφλν and V 2 a x b . 
+(57.12) 
+Formulae (57.10) may be compactly written by means of the Pauli matrices: 
+Λ = Τιλ*ν" K'-^i*'**1' 
+(57'13) 
+the matrix indices of Β are written as superscript and subscript in corres­
+pondence with the position of the spinor indices in φμλ. 
+T h e origin of this 
+formula is easily understood by considering the particular case where the 
+spinor of rank two φμλ reduces to a product of a spinor of rank one φ* and its 
+complex conjugate </r
+A#. Then the quantity Ιφλ*σλ
+μφν 
+is the mean value of the 
+spin (for a particle with wave function φ*) and it is therefore evidently a 
+vector. 
+T h e relations (57.8) or (57.9) are a particular case of a general rule: any 
+symmetrical spinor of even rank 2j\ where j is integral, can be correlated with a 
+symmetrical tensor of half the rank (j) which gives zero on contraction with 
+respect to any pair of indices; we call this an irreducible tensor. 
+This follows from the fact that the numbers of independent components 
+of the spinor and of the tensor are the same (2/+ 1), as may easily be seen.J 
+The relation between the components of the spinor and of the tensor can be 
+found by means of formulae (57.8)—(57.10), if we consider a spinor of the rank 
+concerned as the product of several spinors of rank two, and the tensor as a 
+product of vectors. 
+t T h e mixed components of a symmetrical spinor may be written in the form ψλ
+μ, without 
+distinction between φλ
+μ 
+and 
+φμ
+λ. 
+Ί W e can say that the 2; 4-1 components of an irreducible tensor of rank / (an integer), 
+the 2; + l spherical harmonics Y)m> and the 2 / + 1 components of a symmetrical spinor of 
+rank 2; give the same irreducible representation of the rotation group. 

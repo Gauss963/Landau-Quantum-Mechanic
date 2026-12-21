@@ -1,0 +1,41 @@
+316 The Diatomic Molecule §82
+is —9/4R4, and when this is taken into account we have
+UpsalR)—Eo = 3 2ReR- 2 6)
+ealR)~ By = FRR 5
+‘The second term becomes comparable with the first when R = 10-8. It may also be noted
+that the term Uy has aminimum of —5-8 x 10-§ atomic unit (—1-6 x 10-3 eV) when R = 12-6.¢
+§82. Vibrational and rotational structures of singlet terms in the
+diatomic molecule
+As has been pointed out at the beginning of this chapter, the great differ-
+ence in the masses of the nuclei and the electrons makes it possible to divide
+the problem of determining the energy levels of a molecule into two parts.
+We first determine the energy levels of the system of electrons, for nuclei at
+rest, as functions of the distance between the nuclei (the electron terms).
+We can then consider the motion of the nuclei for a given electron state; this
+amounts to regarding the nuclei as particles interacting with one another in
+accordance with the law U,(r), where Up is the corresponding electron term.
+The motion of the molecule is composed of its translational displacement as a
+whole, together with the motion of the nuclei about their centre of mass. The
+translational motion is, of course, without interest, and we can regard the
+centre of mass as fixed.
+For convenience of discussion, let us first consider the electron terms in
+which the total spin S of the molecule is zero (the singlet terms). The
+problem of the relative motion of two particles (the nuclei) which interact
+according to the law U(r) reduces to that of the motion of a single particle
+of mass M (the reduced mass of the two particles) in a centrally symmetric
+field U(r). By U(r) we mean the energy of the electron term considered.
+The problem of motion in a centrally symmetric field U(r), however,
+reduces in turn to that of a one-dimensional motion in a field where the
+effective energy is equal to the sum of U(r) and the centrifugal energy.
+We denote by K the total angular momentum of the molecule, composed
+of the orbital angular momentum L of the electrons and the angular momen-
+tum of the rotation of the nuclei. Then the operator of the centrifugal energy
+of the nuclei is
+BOy(R-L),
+where we have introduced the notation
+Bi) = WY/2Me (82.1)
+which is customary in the theory of diatomic molecules. Averaging this
+quantity over the electron state (for a given r), we obtain the centrifugal
++ This minimum, which is due to van der Waals forces, is very shallow compared with
+that of the term U,(R) which corresponds to the normal state of the stable ion H,*: the
+latter minimum is —0-60 atomic unit (—16°3 eV), at R = 2:0.

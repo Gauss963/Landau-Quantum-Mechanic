@@ -1,0 +1,41 @@
+§107 Matrix elements of tensors 441
+§107. Matrix elements of tensors
+In §29 formulae have been obtained which give the matrix elements of a
+vector physical quantity in terms of the value of the angular momentum
+component. These formulae are really a particular case of the corresponding
+general formulae for an irreducible (see §57) tensor of any rank.t .
+The set of 2k+1 components of an irreducible tensor of rank & (an integer)
+are equivalent, as regards their transformation properties, to a set of 2k+1
+spherical harmonic functions Yxg, g = —h, ..., k (see the last footnote to
+§57). This means that, by means of appropriate linear combinations of the
+components of the tensor, we can obtain a set of quantities which are trans-
+formed under rotations as the functions Yxg. A set of such quantities, which
+will be denoted here by fig, is called a spherical tensor of rank k.
+For example, k = 1 for a vector, and the quantities fig are related to the
+components of the vector by the formulae
+fio = ta, fiat = + leet (107.1)
+cf. (57.7). The corresponding formulae for a tensor of rank two are
+fo=—-View, fei = +(dsetiays),
+fa,22 = —4HArz—Ayy t 2iazy),
+\ (107.2)
+with azz+@yy+azz = 0.
+The construction of tensor products from two (or more) spherical tensors
+Seay fea, i8 effected in accordance with the rules for addition of angular
+momenta, with kj, ke formally representing the “angular momenta” corres-
+ponding to these tensors. Thus from two spherical tensors of ranks k, and
+he, one can form spherical tensors of ranks K = hi +he, ..., |ki—ke| by means
+of the formulae
+(frge,)Ke = > <91921KQ > fera8eaes
+Ques
+ky ko Ko
+= (=1)Br0/(2K +1) > ( ” -0
+age
+) feats (107.3)
+cf. (106.9). The scalar product of two spherical tensors of the same rank k is,
+however, usually defined as
+(fege)o0 = E (1)! Yfeate.-« (107.4)
+which differs from the definition according to (107.3) with K = Q = 0 by
++ The analysis of the problems discussed in §§107-109, and most of the results given, are
+due to G. Racah (1942-1943).
+{It is assumed that the quantities fe are complex only because of the use of spherical
+components, i.e. that the original Cartesian components of the tensor are real.

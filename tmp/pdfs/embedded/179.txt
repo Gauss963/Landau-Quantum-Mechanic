@@ -1,0 +1,55 @@
+162 
+Perturbation Theory 
+§45 
+Thus, for large energies of the particle, a Coulomb field can be regarded as a 
+perturbation.f 
+Finally, we shall derive a formula which approximately determines the 
+wave function of a particle whose energy Ε everywhere considerably exceeds 
+the potential energy U (no other conditions being imposed). In the first 
+approximation, the wave function depends on the coordinates in the same 
+way as for free motion (whose direction is taken as the jc-axis). Accordingly, 
+let us look for φ in the form φ = eikxF9 
+where F is a function of the co­
+ordinates which varies slow
+rly in comparison with the factor eikx (but we 
+cannot in general say that it is close to unity). Substituting in Schrodinger's 
+equation, we obtain for F the equation 
+2t* dF/dx = (2m/*«) 
+(45.8) 
+whence 
+φ = eikxF = constant x*<*V-«/MJIM* 
+(45.9) 
+This is the required expression. It should, however, be borne in mind that 
+this formula is not valid at large distances. In equation (45.8) a term 
+AF 
+has been omitted which contains second derivatives of F. T h e derivative 
+d2F/dx2
+y together with the first derivative dF/dx, tends to zero at large 
+distances, but the derivatives with respect to the transverse coordinates y 
+and ζ do not tend to zero, and can be neglected only if χ <ξ ka2. 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the energy level in a one-dimensional potential well whose depth 
+is small. 
+It is assumed that the condition (45.4) is satisfied. 
+SOLUTION. 
+W e make the hypothesis, which will be confirmed by the result, that the 
+energy level \E\ < \U\. 
+Then, on the right-hand side of Schrodinger's equation 
+we can neglect Ε in the region of the well, and regard φ as a constant, which without loss of 
+generality can be taken as unity: 
+dV/d*« - ZmUlh*. 
+We integrate this equation with respect to * between two points ± * x auch that α < * x < 
+1/*, 
+where a is the width of the well and κ *» \Z(2m|£|/ft*). Since the integral of U(x) converges, 
+the integration on the right can be extended to the whole range from — co to + oo: 
+At large distances from the well, the wave function is of the form φ — e±«*. 
+Substituting 
+this in (1), we find 
+- 2 k 
+« ( 2 m / * « ) j 
+Udx 
+t It must be borne in mind that the integral (45.5) with a field U = α/r diverges (logarith­
+mically) when x/Viyi 
++ z*) is large. Hence the wave function in a Coulomb field, obtained 
+by means of perturbation theory, is inapplicable within a narrow cone about the x-axis. 

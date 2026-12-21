@@ -1,0 +1,43 @@
+52 Schrédinger's Equation §17
+In this equation there are purely real and purely imaginary terms (we recall
+that S and a are real); equating each separately to zero, we obtain two
+equations
+4 as
+ie
+Sat 54U-5 De = =0,
+at” 2m
+a Aste VS.Va=0.
+atin “=
+Neglecting the term containing 4? in the first of these equations, we obtain
+as 3 (VS)?+U = 0, (17.10)
+a tim 7 .
+that is, the classical Hamilton-Jacobi equation for the action S of a particle,
+as it should be. We see, incidentally, that, as A > 0, classical mechanics is
+valid as far as quantities of the first (and not only the zero) order in f inclusive.
+The second equation obtained above, on multiplication by 2a, can be re-
+written in the form
+aat Ss
+S+en(oS =0. (17.11)
+This equation has an obvious physical meaning: a? is the probability density
+for finding the particle at some point in space (||? = a2); VS/m = p/m
+is the classical velocity v of the particle. Hence equation (17.11) is simply
+the equation of continuity, which shows that the probability density “‘moves””
+according to the laws of classical mechanics with the classical velocity v at
+every point.
+PROBLEM
+Find the transformation law for the wave function in a Galilean transformation.
+SoLUTION. Let us apply the transformation to the wave function for free motion of a
+particle (a plane wave). Since any function Y can be expanded in plane waves, this will also
+give the transformation law for any wave function.
+The plane waves in the frames of reference K and K’ (K’ moving with velocity V relative
+to K) are
+Y¥ (r,t) = constant x ettmimr-E0,
+Y°(e 1) = constant x en's’ -E'0,
+where r = r’+Vt; the particle momenta and energies in the two frames are related by
+p= p'+mV, E = E'+Vip'+imV?
+(see Mechanics, §8). Substitution of these expressions in Y gives
+¥(e, 1) = (r,t) exp li (mV.r' + ing]
+= ¥(e-Vt, t) exp iF (mV.r- inv] a)
+This formula does not contain the parameters of the free motion of the particle, and gives the
+required general transformation law for the wave function of any state of the particle. For a
+system of particles, the exponent in (1) contains a summation over the particles.

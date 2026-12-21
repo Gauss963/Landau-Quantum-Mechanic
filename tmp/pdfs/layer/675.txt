@@ -1,0 +1,30 @@
+658 Mathematical Appendices §c
+The calculation of the normalization integral for the associated Legendre
+polynomials is easily effected by a similar method. We write [P/"(u)]? as a
+product of the expressions (c.3) and (c.4), and integrate /~ m times by parts;
+the result is
+| cero de = i Geet (8)
+ost
+It is also easily seen that the functions P?" with different /(and the same m) are
+orthogonal:
+1
+f Pri)Pry) du = 0, Ler. (c.9)
+a
+The calculation of the integrals of products of three Legendre polynomials is
+discussed in §107.
+The following addition theorem holds for Legendre polynomials. Let y be
+the angle between two directions defined by the spherical angles 6, $ and
+4’, $': cos y = cos 6 cos 6’ +sin @ sin 6’ cos ($—¢’). Then
+Pi(cos y) = Pi(cos @)P;(cos 6’)
++> a fs - <Pr(cos 8)Pr(cos 6") cos m($—¢’). (c.10)
+m1
+This theorem can also be written in terms of the spherical harmonic functions
+defined by (28.7):
+Pian’) = FD Van’) ¥n(a). (c.11)
+Here n and n’ are two unit vectors, and Yim(n) denotes the spherical har-
+monic function of the polar angle and azimuth of the direction of n relative to
+a fixed system of coordinates.
+If equation (c. 10) is multiplied by P,(cos 6) and integrated over do =
+sin 6 d@ dg, the integration with respect to ¢ gives zero for all terms on
+the right that contain factors cos m(¢ — ¢’); using (c.6) and (c.7), we obtain
+J Paces Y)P1(cos 8)do = bust Pr(cos 6’).

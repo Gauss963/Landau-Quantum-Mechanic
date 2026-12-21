@@ -1,0 +1,54 @@
+§57 
+The wave functions of particles with arbitrary spin 
+211 
+f In other words, the symmetrical spinors form what are called irreducible representations 
+of the rotation group (see §98). 
+choice of linear combinations of them), then we can assert that their law of 
+transformation is equivalent to that of the components of a symmetrical spinor 
+of rank 2s. Any set of any number of functions which are transformed linearly 
+into one another when the coordinate system is rotated can be reduced (by 
+an appropriate linear transformation) to one or more symmetrical spinors.f 
+T h u s an arbitrary spinor φχμν... of rank η can be reduced to symmetrical 
+spinors of ranks η, n—2, n—4, ... . In practice, such a reduction can be made 
+as follows. By symmetrizing the spinor φχμν... with respect to all its indices, 
+we form a symmetrical spinor of the same rank n. 
+Next, by contracting the 
+original spinor φχμν 
+with respect to various pairs of indices, we obtain 
+spinors of rank n — 2, of the form φλχν...1 which, in turn, we symmetrize, so 
+that symmetrical spinors of rank η — 2 are obtained. By symmetrizing the 
+spinors obtained by contracting φχμ^ 
+with respect to two pairs of indices, 
+we obtain symmetrical spinors of rank 
+4, and so on. 
+We have still to establish the relation between the components of a sym­
+metrical spinor of rank 2s and the 2s + l functions φ(σ), where σ = s, s — 1, ... , 
+—s. T h e component 
+. 1 1 . . . 1 22...2 
+s+σ 
+s-σ ' 
+in whose indices 1 occurs s + σ times and 2 i — σ times, corresponds to a value 
+σ of the projection of the spin on the sr-axis. For, if we again consider a system 
+of η = 2s particles with spin 
+instead of one particle with spin $, the product 
+φιφι... 
+χ2ρ2... 
+corresponds to the above component; this product belongs to a 
+Jrff 
+S - σ 
+state in which s + σ particles have a projection of the spin equal to i, and 
+5 — <7 a projection of — i, so that the total projection is l(s + c) — l(s — a) = σ. 
+Finally, tKe proportionality coefficient between the above component of 
+the spinor and φ(σ) is chosen so that the equation 
+Σ,\φ(σ)\* = 
+Σ 
+|**-|» 
+(S7.1) 
+holds; this sum is a scalar, as it should be, since it determines the probability 
+of finding the particle at a given point in space. In the sum on the right-hand 
+side, the components with (s + σ) indices 1 occur 
+(2s)< 
+(*+*)! (χ-σ)! 
+times. 
+Hence it is clear that the relation between the functions φ(σ) and the 
+components of the spinor is given by the formula 

@@ -1,0 +1,35 @@
+§25 The transmission coefficient 79
+Propteo 2. Determine the transmission coefficient forarectangular potential barrier(Fig. 7).
+u(x)
+@
+Fic. 7
+Sotution. Let E be greater than Us, and suppose that the incident particle is moving from
+left to right. Then we have for the wave function in the different regions expressions of the
+form
+for x <0, bm htt deol
+for0 <x <a, 4 = Bett Bierihe,
+forx>a, p= Celket
+(on the side x > a there can be only the transmitted wave, propagated in the positive direc-
+tion of x). The constants A, B, B’ and C are determined from the conditions of continuity
+of # and dy/dx at the points x = 0 and a. The transmission coefficient is determined ss
+D = kICI"/k, = |Cl*, On calculating this, we obtain
+thoke
+(hth)? sintuky+ 4k the
+D=
+For E < Us, hy is « purely imaginary quantity; the corresponding expression for D is
+obtained by replacing hy by ix, where xy = V[2m(U,—E)]:
+hides?
+Ota) sinhtan Fakta
+Prostem 3. Determine the reflection coefficient for a potential wall defined by the formula
+U(x) = U,/(1+e7*#) (Fig. 5); the energy of the particle is E > Uy.
+Souution. Schrédinger’s equation is
+We have to find a solution which, as x -> +00, has the form
+= constant x et
+We introduce a new variable
+fase
+(which takes values from — © to 0), and seek a solution of the form
+ym Ethel €),
+the de Broglie wavelength of the particle A~/i/p is small in comparison with the characteristic
+dimensions of the problem, i.e. the distances over which the field U(x) changes noticeably.
+In the schematic example considered, however, this distance is zero (at the point x = 0), 80
+that the passage to the limit cannot be effected.

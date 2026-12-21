@@ -1,0 +1,75 @@
+<div data-bbox="132 63 159 81" data-label="Page-Header">§5</div>
+<div data-bbox="387 63 615 81" data-label="Page-Header">The continuous spectrum</div>
+<div data-bbox="835 63 864 80" data-label="Page-Header">17</div>
+<div data-bbox="131 85 863 123" data-label="Text">
+<p>The manner in which the function <math>\delta(f' - f)</math> becomes infinite for <math>f' - f = 0</math> is determined by the fact that we must have</p>
+</div>
+<div data-bbox="405 131 606 157" data-label="Equation-Block">
+<math display="block">\int \delta(f' - f) a_f df' = a_f.</math>
+</div>
+<div data-bbox="132 165 582 184" data-label="Text">
+<p>It is clear that, for this to be so, we must have</p>
+</div>
+<div data-bbox="425 193 596 220" data-label="Equation-Block">
+<math display="block">\int \delta(f' - f) df' = 1.</math>
+</div>
+<div data-bbox="131 225 863 279" data-label="Text">
+<p>The function thus defined is called a <i>delta function</i>, and was first used in theoretical physics by P. A. M. Dirac. We shall write out once more the formulae which define it. They are</p>
+</div>
+<div data-bbox="131 287 863 318" data-label="Equation-Block">
+<math display="block">\delta(x) = 0 \text{ for } x \neq 0, \quad \delta(0) = \infty, \quad (5.5)</math>
+</div>
+<div data-bbox="132 303 189 318" data-label="Text">
+<p>while</p>
+</div>
+<div data-bbox="425 319 863 357" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \delta(x) dx = 1. \quad (5.6)</math>
+</div>
+<div data-bbox="132 362 863 399" data-label="Text">
+<p>We can take as limits of integration any numbers such that <math>x = 0</math> lies between them. If <math>f(x)</math> is some function continuous at <math>x = 0</math>, then</p>
+</div>
+<div data-bbox="395 407 863 444" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \delta(x)f(x) dx = f(0). \quad (5.7)</math>
+</div>
+<div data-bbox="132 451 667 470" data-label="Text">
+<p>This formula can be written in the more general form</p>
+</div>
+<div data-bbox="395 478 863 505" data-label="Equation-Block">
+<math display="block">\int \delta(x-a)f(x) dx = f(a), \quad (5.8)</math>
+</div>
+<div data-bbox="131 511 863 547" data-label="Text">
+<p>where the range of integration includes the point <math>x = a</math>, and <math>f(x)</math> is continuous at <math>x = a</math>. It is also evident that</p>
+</div>
+<div data-bbox="428 556 863 574" data-label="Equation-Block">
+<math display="block">\delta(-x) = \delta(x), \quad (5.9)</math>
+</div>
+<div data-bbox="132 582 581 600" data-label="Text">
+<p>i.e. the delta function is even. Finally, writing</p>
+</div>
+<div data-bbox="341 605 617 646" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \delta(\alpha x) dx = \int_{-\infty}^{\infty} \delta(y) \frac{dy}{|\alpha|} = \frac{1}{|\alpha|},</math>
+</div>
+<div data-bbox="132 648 328 665" data-label="Text">
+<p>we can deduce that</p>
+</div>
+<div data-bbox="407 663 863 681" data-label="Equation-Block">
+<math display="block">\delta(\alpha x) = (1/|\alpha|) \delta(x), \quad (5.10)</math>
+</div>
+<div data-bbox="132 678 368 695" data-label="Text">
+<p>where <math>\alpha</math> is any constant.</p>
+</div>
+<div data-bbox="132 694 864 783" data-label="Text">
+<p>The formula (5.4) gives the normalization rule for the eigenfunctions of a continuous spectrum; it replaces the condition (3.6) for a discrete spectrum. We see that the functions <math>\Psi_f</math> and <math>\Psi_{f'}</math> with <math>f \neq f'</math> are, as before, orthogonal. However, the integrals of the squared moduli <math>|\Psi_f|^2</math> of the functions diverge for a continuous spectrum.</p>
+</div>
+<div data-bbox="132 781 864 818" data-label="Text">
+<p>The functions <math>\Psi_f(q)</math> satisfy still another relation similar to (5.4). To derive this, we substitute (5.3) in (5.1), which gives</p>
+</div>
+<div data-bbox="333 821 674 849" data-label="Equation-Block">
+<math display="block">\Psi(q) = \int \Psi(q') (\int \Psi_f^*(q') \Psi_f(q) df) dq',</math>
+</div>
+<div data-bbox="132 852 618 869" data-label="Text">
+<p>whence we can at once deduce that we must have</p>
+</div>
+<div data-bbox="357 874 864 901" data-label="Equation-Block">
+<math display="block">\int \Psi_f^*(q') \Psi_f(q) df = \delta(q' - q). \quad (5.11)</math>
+</div>

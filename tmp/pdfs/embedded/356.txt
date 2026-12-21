@@ -1,0 +1,68 @@
+§88 
+Α-doubling 
+339 
+The calculation of the matrix elements of R . L is conveniently effected 
+by means of the general formula (29.12), in which we must put A = K, 
+Β = L; the parts of L and Μ are taken by Κ and MK, 
+while in place of η we 
+must put n, A, where η denotes the assembly of quantum numbers (other 
+than A) which determine the electron term. 
+Since the matrix of the vector 
+K, which is conserved, is diagonal with respect to n, A, while that of the 
+vector L contains non-diagonal elements only for transitions in which A 
+changes by unity (cf. what was said in §87 concerning an arbitrary vector A), 
+we find, using formulae (87.3), 
+(n'AKMK\K . L|n, A - 1, KMK> 
+= $<π'Λ|£< + ι Χ > , Λ - 1 > V[(tf + A ) ( A : + 1 - A ) ] . 
+(88.1) 
+There are no non-zero matrix elements corresponding to any greater change 
+in A. 
+The perturbing effect of the matrix elements with Λ ->A —1 can cause 
+the appearance of an energy difference between states with ± A only in the 
+2Ath approximation of perturbation theory. 
+Accordingly, the effect is pro­
+portional to β
+2 Λ, i.e. to ( m / M )
+2 A, where Μ is the mass of the nuclei and m 
+that of the electron. 
+For A > 1, this quantity is so small that it is of no 
+interest. 
+Thus the Λ-doubling effect is of importance only for Π terms 
+(A = 1), which are considered below. 
+For A = 1 we must go to the second approximation. 
+The corrections to 
+the eigenvalues of the energy can be determined from the general formula 
+(38.10). In the denominators of the terms in the sum occurring in this equa­
+tion we have energy differences, of the form EnAK—EnA_lK. 
+In 
+these 
+differences, the terms containing Κ cancel, since, for a given distance r be­
+tween the nuclei, the rotational energy is the same quantity, 
+B(r)K(K+l), 
+for all the terms. 
+Hence the dependence on Κ of the required splitting ΔΕ 
+is entirely determined by the squared matrix elements in the numerators. 
+Among these are the squared elements for transitions in which A changes 
+from 1 to 0 and from 0 to — 1; these both give, by (88.1), the same depen­
+dence on Ky and we find that the splitting of the *Π term is of the form 
+AE = constant χ K(K+1), 
+(88.2) 
+where the constant is of the order of magnitude of B
+2j 
+€ being the order of 
+magnitude of the differences between neighbouring electron terms. 
+Let us pass now to terms with non-zero spin (
+2Π and
+ 
+3Π terms; higher 
+values of S are not found in practice). 
+If the term belongs to case ό, the 
+multiplet splitting has no effect on the Λ-doubling of the rotational levels, 
+which is determined as before by formula (88.2). 
+In case a, however, the effect of the spin is important. 
+Here each electron 
+term is characterized by the number Ω as well as A. If we simply replace 
+A by —A, then Ω = Λ 4- Σ is changed, so that we obtain an entirely different 
+term. 
+The states with Α, Ω and — A, — Ω are mutually degenerate. 
+This 

@@ -1,0 +1,42 @@
+564 Elastic Collisions §135
+factor E—¢o+ty+/E, continued into the lower half-plane of the non-physical
+sheet; we therefore have for the determination of Ey and I’ the equation
+Eo—4iT —cot+iyy/(Eo-4:T) = 0 (134.16)
+(the constants €9 and y must be positive in order that Eo and T' should be
+positive). For example, a level with width I < Ep corresponds to the rela-
+tion «9 > y? between these constants, and from (134.16) we have Eo = €0,
+T = 2yv/eo.
+The expression (134.15) replaces in this case formula (134.6); the subse-
+quent formulae must be correspondingly modified (everywhere replacing Eo
+by eo and I" by 2y,/E). Hence we obtain for the scattering amplitude, instead
+of (134.14), the expression
+ty 134.17
+= .
+1° * Tem(B- arn 6) as4a7)
+(where we have put k = 4/(2mE)/h, m being the reduced mass of the particle
+and the scattering system). For E +0 this amplitude tends to a constant
+limit, as it should, thus confirming the form of the expansion (134.15).
+It may be noted that the expression (134.17) also covers the case of a true
+discrete level of the compound system close to zero, which is given by an
+appropriate relation between the constants €p and y. If |eo| < y?, the first
+term E may be neglected in the denominator of the resonance term for
+energies E < 2,
+Neglecting also the potential scattering amplitude «, we obtain the formula
+1
+th=-/(2m)eo) iy’
+which is the same as formula (133.7) (with « = — +/(2m)eo/hy). This corres-
+ponds to resonance at the level E = eo2/y2, which is a true or virtual discrete
+level according as the constant « is positive or negative.
+f=-
+§135. Rutherford’s formula
+Scattering in a Coulomb field is of interest from the point of view of
+physical applications. It is also of interest in that, for this case, the quantum-
+mechanical collision problem can be solved exactly.
+When there is a direction (in this case, the direction of incidence of the
+particle) which can be distinguished from the remainder, Schrédinger’s
+equation in the Coulomb field is conveniently solved in parabolic coordi-
+nates £, n, ¢ (§37). The problem of the scattering of a particle in a central
+field is axially symmetric. Hence the wave function y is independent of the
+angle ¢. We write the particular solution of Schrédinger’s equation (37.6)
+in the form
+o =AOfeln); (135.1)

@@ -1,0 +1,74 @@
+420 
+Polyatomic Molecules 
+§103 
+PROBLEM 3. 
+Determine the energy levels for an asymmetrical top with 7 = 1 . 
+SOLUTION. 
+T h e secular equation, of the third degree, falls into three linear equations. 
+One of these gives 
+Ei = <() + jtf|0+ > = },h*{a + b) 
+(3) 
+From this we can at once write down the other two energy levels, since it is obvious that the 
+three parameters a, b, c enter the problem in a symmetrical manner. 
+Hence 
+E2 = \h*(a + cl 
+Ez = \h%b + c). 
+( 4 ) 
+T h e levels £ , , E2, E3 belong! to the symmetry types B l t B2» B 3 respectively. T h e wave 
+functions of these states are </», = ψ+0, φζ = 0π, φ3 = Φΐχ. 
+PROBLEM4. 
+T h e same as Problem 2, but f o r / = 2 
+SOLUTION, 
+T h e secular equation, of the fifth degree, falls into three linear equations and 
+one quadratic. One of the linear equations gives 
+Ex = < 2 - | / / | 2 - > = 2//2c+ .}//2(U + 6), 
+(5) 
+a level of the type Bx. 
+Hence we at once conclude that there must be two other levels, of the 
+types Bt and Bt: 
+E2 = Vf-b + \h*{a + 0 . 
+£3 = 
++ ΑΛ2(Λ + r) 
+These three levels have the wave functions φχ = 021» Φ2 = Φΰ> Φζ — Φη-
+T h e equation of the second degree is 
+,<0 + j//|0+>-E 
+<2 + | / / | 0 + > 
+, = 
+( 
+'<2 + | / / | 0 + > 
+<2 + | / / ; 2 + > - £ I 
+(6) 
+Solving this, we obtain 
+E4b = hHa + b + c)±h*[(a + b + c)
+2^l(ah + bc + ac)yri. 
+(7) 
+These levels belong to the type A. T h e corresponding wave functions are linear combinations 
+of 02"o and Φ&. 
+PROBLEM 5. 
+T h e same as Problem 2, but for J = 3. 
+SOLUTION. 
+T h e secular equation, of the seventh degree, falls into one linear equation and 
+three quadratic. T h e linear equation gives 
+Ei = < 2 - | / / | 2 - > = 2Λ2(β + δ + 0 , 
+(8) 
+a level of the type A. 
+One of the quadratic equations is equation (6) of Problem 3, with a 
+different value of / . 
+Its roots are 
+S//2 
+£23 
+= ^-Lia + ^ + hZcthZl+ia-bjZ 
++ ci + ab-ac-bcy'2, 
+(9) 
+levels of the type Bx. T h e remaining levels are obtained from these by permuting at b and c. 
+PROBLEM 6. 
+Determine the splitting of the levels of a system having a quadrupole 
+moment, in an arbitrary external electric field. 
+SOLUTION. 
+Taking as coordinate axes the principal axes of the tensor d 2^/dxidx* (see 
+§76, Problem 3), we bring the quadrupole part of the Hamiltonian of the system to the form 
+fl-A]x* + B]f + C]t\ A + B + C = 0. 
+t This follows at once from considerations of symmetry. T h e energy 
+for instance, is 
+symmetrical with respect to the parameters a and b, and this property belongs to the energy of 
+a state whose symmetry about the ξ and η axes is the same, i.e. a state of the type Bx. 

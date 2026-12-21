@@ -1,0 +1,50 @@
+336 
+The Diatomic Molecule 
+§87 
+elements are diagonal in all suffixes except K, and if only this suffix is written 
+we have 
+<K\\n\\K> = Λ y ^ — y y < K - 1 | M I * > = 
+(87.4) 
+(H. Honl and F. London 1925). For Λ = 0, these formulae give 
+<KMK> = 0. <K-l\\n\\K} = iVK, 
+which agree, as we should expect, with the matrix elements for a unit vector 
+in motion in a centrally symmetric field; see (29.14). 
+Let us now see how the formulae we have obtained should be modified 
+for transitions between states with non-zero spin. Here it is important to 
+know whether the states belong to case a or to case b. 
+If both states belong to case a, the formulae are changed essentially only 
+as regards notation. T h e quantum numbers Κ and Μκ 
+do not exist, and 
+instead we have the total angular momentum J and its projection Mj on the 
+2-axis. There are also the additional numbers 5 and Ω = Λ + Σ, so that 
+the reduced matrix elements are 
+< η 7
+,5
+,Ω
+,Λ ' | | ^ | | η / 5 Ω Λ > . 
+Let A be any orbital vector (i.e. one which does not depend on the spin). 
+Its operator commutes with the spin operator S, so that its matrix is diagonal 
+with respect to the quantum numbers S and S c = Σ ; the quantum number 
+Ω = Λ + Σ 
+therefore 
+changes 
+together 
+with Λ (i.e. Ω' —Ω = Λ'—Λ). 
+Formulae (87.2)-(87.4) are changed only in that the matrix elements have 
+further suffixes, and in the other factors Κ and Λ are to be replaced by / and 
+Ω. For example, the first formula (87.2) becomes 
+< η 7 Ω Λ Μ Ϊ « 7 Ω Λ > = Ω Jjj^ 
+<η'ΩΛ|Λ {|»ΩΛ> 
+(the diagonal suffix 5 being omitted). 
+Now, let A = S. 
+Since the spin operator commutes with the orbital 
+angular momentum, and also with the Hamiltonian, its matrix is diagonal 
+with respect to η and Λ, but not with respect to .S
+1 i n d Σ (or Ω). T h e matrix 
+elements of the components Αζ9 
+Av 
+Αζ for transitions 5, Σ 
+S', Σ' are 
+given by formulae (27.13), with S and Σ in place of L and M. 
+T h e change 
+to the coordinates *, jy, ζ is then made by means of formulae (87.2) and (87.3), 

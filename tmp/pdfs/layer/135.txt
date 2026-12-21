@@ -1,0 +1,40 @@
+8 Motion in a Centrally Symmetric Field §36
+All the remaining units are derived from these; thus the unit of energy is
+ma3/h*.
+From now on, in this section and the following one, we shall always (unless
+explicitly stated otherwise) use these units.
+Equation (36.1) in the new units is
+@R 2dR K(l+1)
+1
+————R+2 E+- )R = 0. 36.2
+ata *2(F:) 42)
+DISCRETE SPECTRUM
+Instead of the parameter E and the variable r, we introduce the new
+quantities
+n = 1/¥(—2E), p = 2r/n. (36.3)
+For negative energies, n is a real positive number. The equation (36.2), on
+making the substitutions (36.3), becomes
+2 n (+1)
+R'+-R’. —}+--—. R=0 36.4)
+* +[ ar | (36.4)
+(the primes denote differentiation with respect to p).
+For small p, the solution which satisfies the necessary conditions of finite-
+ness is proportional to p! (see (32.15)). To calculate the asymptotic be-
+haviour of R for large p, we omit from (36.4) the terms in 1/p and 1/p? and
+obtain the equation
+R” =3R,
+whence R = e+#. The solution in which we are interested, which vanishes
+at infinity, consequently behaves 1. e~#” for large p.
+It is therefore natural to make the substitution
+R = ple-o/2w(p), (36.5)
+when equation (36.4) becomes
+po’ +(21-+2—p)w'+(n—I—1)w = 0. (36.6)
++ If m = 9-11 x10-* g :s the mass of the electron, and a = e* (where ¢ is the charge on
+the electron), the Coulomb units are the same as what are called atomic units. The atomic
+unit of length is
+A3/me* = 0-529 x 10-# cm
+(what is called the Bohr radius). The atomic unit of energy is
+met/f? = 4-36 x10-" erg = 27-21 electron-volts.
+A quantity equal to one half of this unit is called a ry-dberg. The atomic unit of charge is
+e¢ = 480 10-'® esu. We formally obtain the formulae :1 atomic units by putting e = m =
+A= 1. For x = Ze* the Coulomb and atomic units are nc* the same.

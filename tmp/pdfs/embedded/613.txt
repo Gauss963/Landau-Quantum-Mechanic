@@ -1,0 +1,59 @@
+5 % 
+Inelastic Collisions 
+§142 
+amplitude is given in terms of these quantities by formula (123.11): 
+1 
+0
+0 
+Μ = 2£ Σ
+( 2 / + Wi-WA**')' 
+(142· 2) 
+(-0 
+For the total elastic scattering cross-section ae we have, instead of (123.12), 
+the formula 
+00 
+^=^2
+( 2 i + 1 ) | 1"
+s , | 2 . 
+(
+142·
+3) 
+J-0 
+T h e total inelastic scattering cross-section or reaction cross-section σΓ for all 
+possible channels can also be expressed in terms of the Si. 
+T o do so, we 
+need only note that for each value of / the intensity of the outgoing wave is 
+reduced in the ratio \Si\2 in comparison with that of the ingoing wave. 
+This 
+reduction must be ascribed entirely to inelastic scattering. It is therefore 
+clear that 
+σΓ==^Σ
+(2/+1)(1~
+|5,|2)> 
+<
+142·
+4> 
+and the total cross-section is 
+σ ι - o>+ σ Γ « _J-V(27+1)(1 - re Si). 
+(142.5) 
+J-0 
+T h e partial amplitude for elastic scattering with angular momentum /, 
+determined from (123.15), is 
+/ i - ( S i - l ) / 2 t * f 
+(142.6) 
+and each of the terms in the sum in (142.3) and (142.4) is the partial cross-
+section for elastic or inelastic scattering of particles with angular momen­
+tum /: 
+« ί η - 
+1)|1 - « | « , 
+ν 
+* rM W * 2) ( 2 / + l ) ( l H S i | 2) , 
+(142.7) 
+σ(/> - (2π/*2)(2/+1)(1 - re 5|). 
+J 
+T h e value Si = 1 corresponds to the complete absence of scattering (with 
+a given /). T h e case Si = 0 corresponds to total "absorption 0 of particles 
+with angular momentum / (there is no outgoing partial wave with this / in 
+(142.1)); the cross-sections for elastic and inelastic scattering are then equal: 
+(142.8) 
+^ - ^ - ( i r / W Z + l ) . 

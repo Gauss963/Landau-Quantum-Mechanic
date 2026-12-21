@@ -1,0 +1,36 @@
+§64 Second quantization. The case of Bose statistics 245
+at once, and hence acts on functions of £, and £,. Similar calculations show
+that this operator can be expressed in terms of the operators 4;, d;* by
+Fm AE sg iA S Oller ds be “tind, (64.15)
+where
+ikl f Mllm>= ff ¥eCErddn* Efi (E ml Es) dra,
+The generalization of these formulae to operators of any other form sym-
+metrical with respect to all the particles (of the form FS) = Ef qo, etc.) is
+obvious.
+These formulae can be used to express, in terms of the operators 4; and d,*,
+the Hamiltonian of the physical system of N identical interacting particles
+that is being considered. The Hamiltonian of such a system is, of course,
+symmetrical with respect to all the particles. In the non-relativistic approxi-
+mation,t it is independent of the spins of the particles, and can be represented
+in a general form as follows:
+A= EAM%+ E U%(an)t EZ UM(rattdt. (64.16)
+Here A), is the part of the Hamiltonian which depends on the coordinates
+of the ath particle only:
+AM, = —(ht/2m)A + U%(r,), (64.17)
+where U(r,) is the potential energy of a single particle in the external field.
+The remaining terms in (64.16) correspond to the mutual interaction energy
+of the particles; the terms depending on the coordinates of two, three, etc.
+particles have been separated.
+This representation of the Hamiltonian enables us to apply formulae
+(64.13), (64.15) and their analogues directly. Thus
+B= HM heath E Gik|U@|lm)ydy*de dnd + .... (64.18)
+This gives the required expression for the Hamiltonian in the form of an
+operator acting on functions of the occupation numbers.
+For a system of non-interacting particles, only the first term in the expres-
+sion (64.18) remains:
+He= Ze addy. (64.19)
+If the functions y; are taken to be the eigenfunctions of the Hamiltonian
+A of an individual particle, the matrix H,, is diagonal, and its diagonal
+elements are the eigenvalues «, of the energy of the particle. Thus
+B= Fada
+t In the absence of a magnetic field.

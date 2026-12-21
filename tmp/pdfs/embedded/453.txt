@@ -1,0 +1,61 @@
+436 
+Addition of Angular Momenta 
+§106 
+momentum J3 of particle 3 gives a total angular momentum of zero, we must 
+h a v e ; = jz, m = — mz- According to (106.2) we can then Write 
+Φο = ^.^Τ(-1)^ΦίηΦ
+α)ί^ 
+(106.7) 
+771 
+This formula is to be compared with (106.4) (in which we replace 73, m$ by 
+7, — m). Here, however, we must first take into account the fact that the 
+rule for constructing the sum in (106.7) according to (106.3) does not corres­
+pond to the rule for constructing the sum (106.4): to bring (106.7) to the 
+form (106.4) we must, as is easily seen, interchange pairs of upper and lower 
+indices corresponding to particles 1 and 3. This leads to an additional factor 
+T h e result isf 
+Φ,Μ = ( - l ) ^
++ - V ( 2 ; + l) Ύ (
+)l 
+32 
+'WW^W 0
+0 6·
+8) 
+7711, 7711 
+where the summation over m\ and m 2 is subject to the condition mi + m2 = m. 
+Formula (106.8) gives the required expression for obtaining the wave 
+function of a system from those of its two particles, which have definite 
+angular momenta j\ and 72· It can be written in the form 
+φ]τη = Σ < ^ 1 ^ 2 | ; ^ > ψ ( 1 )
+;· 1 ? η ι
+^ 2 )/ 2τ η 2 
+(m 2 = m - m i ) . 
+(106.9) 
+ττίι, m t 
+T h e coefficients 
+<mim 2|;m>= ( - l ) ^ - ^ V ( 2 ; 4 - l ) ( ; i 
+n
+ 
+J) 
+(106.10) 
+\τπι mo —ml 
+form the matrix of the transformation from the complete orthonormal set of 
+(2/Ί + l)(2/2+ 1) wave functions of states \m\ m^) to the similar set of wave 
+functions of states \jm} (for given values of j\, jz). They are called vector 
+addition coefficients or Clebsch-Gordan coefficients. 
+T h e notation (m\m2\jmy 
+corresponds to the general notation for the coefficients in the expansion of 
+one set of functions in terms of another (11.18). T o simplify, we have 
+omitted the quantum numbers j\ and J2, which are the same in both sets of 
+functions. 
+When necessary, these are included, in the form 
+<7ι^ι;2^2| 
+;vV
+m>4 
+f Under time reversal, the wave functions change in accordance with (60.2): 
+4>im 
+-Η-ΐν—Φί.-*· 
+It is easily verified that the function φ},η on the left of (106.8) is transformed in this way if the 
+functions φjχm} and φ}„τη. on the right are. 
+X T h e Clebsch-Gordan coefficients are also denoted in the literature by 
+CJ~m or O" • . 

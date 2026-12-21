@@ -1,0 +1,72 @@
+§41 
+Transitions under a perturbation acting for a finite time 
+149 
+P R O B L E M S 
+PROBLEM 1. 
+A uniform electric field is suddenly applied to a charged oscillator in the 
+ground state. Determine the probabilities of transitions of the oscillator to excited states 
+under the action of this perturbation. 
+SOLUTION. 
+T h e potential energy of the oscillator in the uniform field (which exerts a 
+force F on it) is 
+L'(x) « Α//ΐΩ-Λ- — Fx 
+= Ι ΜCU3(.V - Ν,,)- + CONSTANT 
+(where JCO = F'm-o2), i.e. has still the pure oscillator form but with the equilibrium position 
+shifted. 
+Hence the wave functions of the stationary states of the perturbed oscillator are 
+0*(x—xo), where *jtk(x) are the oscillator functions (23.12); the initial wave function is 
+φο(χ) (23.13). Using these functions and the expression (23.11) for the Hermite polynomials, 
+we find 
+f 
+(-1)* 
+f 
+d * 
+0 O « O » 0 4. d . V - 
+f . V 2 
+c-ii. 
+d f , 
+J 
+\ (2*IRA!) 
+_J df*" 
+with the notation fo = xoV(m"> Λ). On integrating k times by parts, the integral on the 
+right becomes 
+X 
+ft* 
+J 
+f
+d
+f 
+= 
+*"*·»••». 
+-x 
+T h u s the transition probability (41.6) is 
+tt,0* = 
+- ifo 2 - F*l2mh<J>. 
+As a function of the number k it represents a Poisson distribution for which the mean value 
+of k is £. 
+Perturbation theory is applicable when F is small, so that k <^ 1. T h e n the excitation 
+probabilities are small, and decrease rapidly with increasing k. T h e largest is tv 10 as k. 
+In the opposite case of large F (k ^> 1), excitation of the oscillator occurs with very high 
+probability: the probability that the oscillator will remain in the normal state is woo = e~*. 
+PROBLEM 2. 
+T h e nucleus of an atom in the normal state receives an impulse which gives 
+it a velocity v\ the duration r of the impulse is assumed short in comparison both with the 
+electron periods and with α,'ν, where a is the dimension of the atom. Determine the probability 
+of excitation of the atom under the influence of such a "jolt" (A. B. Migdal 1939). 
+SOLUTION. 
+W e use a frame of reference K' moving with the nucleus after the impact. 
+By virtue of the condition r <^a/vt the nucleus may be regarded as practically stationary 
+during the impact, so that the coordinates of the electrons in K' and in the original frame Κ 
+immediately after the perturbation are the same. T h e initial wave function in K' is 
+</»<)' * 
+0 o e x p ( - / q . Σ re), 
+q =* wiv/A, 
+where φο is the wave function of the normal state with the nucleus at rest, and the summation 
+in the exponent is over all Ζ electrons in the atom. T h e required probability of transition 
+to the *th excited state is now given, according to (41.6), by 
+• w - 
+K * l e x p ( - i q . I r e) | 0 > | 2 . 
+In particular, if qa <^ 1, then by expanding the exponential factor in the integrand and noting 
+that the integral of φ^Φο is zero because the functions φο and ΦΜ are orthogonal, we obtain 
+- |<A|(q. Σ 
+r . ) | 0 > | * . 

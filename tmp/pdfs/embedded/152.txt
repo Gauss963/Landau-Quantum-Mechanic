@@ -1,0 +1,74 @@
+§38 
+Perturbations independent of time 
+135 
+must hold, i.e. the matrix elements of the perturbation must be small com­
+pared with the corresponding differences between the unperturbed energy 
+levels. 
+Next, let us determine the correction to the eigenvalue £ Λ
+( 0) in the second 
+approximation. 
+T o do this, we substitute in (38.4) Ε = 
+En
+i0)+En
+a)+En
+(2\ 
+ck = ck
+{0)+ck
+{l)+ck
+i2\ 
+and examine the terms of the second order of small-
+ness. 
+T h e equation with h = η gives 
+(38.10) 
+(we have substituted cm^l> from (38.7), and used the fact that, since the 
+operator Ϋ is Hermitian, Vmn = Vnm*). 
+We notice that the correction in the second approximation to the energy 
+of the normal state is always negative; for, since £ ' Λ
+( 0) then corresponds to 
+the lowest value of the energy, all the terms in the sum (38.10) are negative. 
+T h e further approximations can be calculated in a similar manner. 
+T h e results obtained can be generalized at once to the case where the 
+operator i ? 0 has also a continuous spectrum (but the perturbation is applied, 
+as before, to a state of the discrete spectrum). 
+T o do so, we need only add to 
+the sums over the discrete spectrum the corresponding integrals over the 
+continuous spectrum. 
+We shall distinguish the various states of the continu­
+ous spectrum by the suffix v, which takes a continuous range of values; by ν 
+we conventionally understand an assembly of values of quantities sufficient 
+for a complete description of the state (if the states of the continuous spec­
+trum are degenerate, which is almost always the case, the value of the energy 
+alone does not suffice to determine the state).f Then, for instance, we must 
+write instead of (38.8) 
+φ ω = y 
+— 0 m( o ) + Γ —Ϊ!?—φΜ oV, 
+(38.11) 
+and similarly for the other formulae. 
+It is useful to note also the formula for the perturbed value of the matrix 
+element of a physical quantity / , calculated as far as terms of the first order 
+by using the functions φη 
+= ψη^ 
+4- φη
+{1), 
+with φηΜ 
+given by (38.8). T h e 
+t Here the wave functions ψν
+{0) 
+must be normalized by delta functions of the quantities v. 
+Formula (38.8) determines the correction to the wave functions in the first 
+approximation. 
+Incidentally, we see from this formula the condition for the 
+applicability of the above method. This condition is that the inequality 
+\Vmn\ <\EJ»-EJ»\ 
+(38.9) 
+Γ 
+( 2 )c (0) _ 
+V ' 
+y 
+c
+ 
+(1) 
+τη 
+whence 
+4 
+EJ»-EJ» 

@@ -1,0 +1,114 @@
+§73 
+The Mendeleev periodic system 
+275 
+s 
+s* 
+s'p* 
+s'P1 
+η - 
+2 
+3L1 
+4B e 
+sB 
+ec 
+7N 
+eO 
+sF 
+ioNe 
+3 
+n N a 
+1 2 M g 
+13AI 
+u S i 
+isP 
+10S 
+17CI 
+is A Γ 
+2s* 2p* 
+4 
+19K 
+2oCa 
+3i« 3/>· 
+4 
+2gCu 
+aoZn 
+3iGa 
+33AS 
+34Se 
+35ΒΓ 
+3eKr 
+3d10 
+5 
+37Rb 
+3eSr 
+4J« 4ρ· 
+5 
+47Ag 
+4aCd 
+49ln 
+5oSn 
+5lSb 
+5 2T e 
+S31 
+6 
+5SCS 
+seBa 
+5ί» 5ρ· 
+6 
+79AU 
+soHg 
+eiTl 
+eaPb 
+ssBi 
+84P0 
+esAt 
+seRn 
+4/ 1* 
+Sdi0 
+7 
+87Fr 
+ssRa 
+6s* 6p* 
+9S l /t 
+^ 0 
+lS0 
+T h e atoms of the inert gases (He, Ne, Ar, Kr, Xe, Rn) occupy a special 
+position in the table: the filling up of one of the groups of states listed in 
+(73.1) is completed in each of them. 
+Their electron configurations have 
+unusual stability (their ionization potentials are the greatest in their respective 
+series). This causes the chemical inertness of these elements. 
+We see that the occupation of different states occurs very regularly in the 
+series of elements of the principal groups: first the s states and then the p 
+states are occupied for each principal quantum number n. 
+T h e electron 
+configurations of the ions of these elements are also regular (until electrons 
+from the d and / shells are removed in the ionization): each ion has the con­
+figuration 
+corresponding to the preceding atom. 
+Thus, the Mg+ ion has 
+the configuration of the sodium atom, and the Mg++ ion that of neon. 
+Let us now turn to the elements of the intermediate groups. 
+T h e filling 
+up of the 3d, 4d, and 5d shells takes place in groups of elements called 
+respectively the iron group, the palladium 
+group and the platinum 
+group. 
+Table 4 gives those electron configurations and terms of the atoms in these 
+groups that are known from experimental spectroscopic data. As is seen from 
+this table, the d shells are filled up with considerably less regularity than the 
+s and p shells in the atoms of elements of the principal groups. 
+Here a 
+characteristic feature is the "competition" between the s and d states. It is 
+seen in the fact that, instead of a regular sequence of configurations of the 
+type d* s2 with increasing />, configurations of the type dP+ls or d?*2 are often 
+found. Thus, in the iroa group, the chromium atom has the configuration 
+3d* 4i, and not 3d4 45 2; after nickel with 8 d electrons, there follows at once 
+the copper atom with a completely filled d shell (and hence we place this 
+torn. Thus, the aluminium atom has the electron configuration b 2 2sz 2p* 3s2 
+3p *P1/t. 
+T h e values of L and S in the normal state of the atom can be determined 
+(the electron configuration being known) by means of Hund's rule (§67), and 
+the value of / is determined by the rule given in §72. 
+T A B L B 3 
+Electron configurations of the atoms of elements in the principal groups 

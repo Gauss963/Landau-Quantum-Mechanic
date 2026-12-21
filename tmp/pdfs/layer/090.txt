@@ -1,0 +1,35 @@
+§23 The linear oscillator 23
+(taking values from 0 to 00) and the notation (we consider the discrete spectrum, so that
+E<0)
+f= V(—2mB)ah, 2 = V(2mA)/ah—(1+}). a)
+Schrédinger’s equation then takes the form
+vepe(-e aaa! -z)e= 0.
+As {> ©, the function ¥ behaves asymptotically as «+, while as { -» O itis proportional to
+1, From considerations of finiteness we must choose the solution which behaves as ¢-if
+as {> @ and as {as € +0. We make the substitution
+om tere)
+and obtain for w the equation
+fo" + (2+ 1—€)u' +m =O, (2)
+which has to be solved with the conditions that w is finite as { -+ 0, while ag § —> 00, w tends
+to infinity not more rapidly than every finite power of {. Equation (2) is the equation for a
+confluent hypergeometric function (see §d of the Mathematical Appendices):
+wo = F(—n, +1, ).
+A solution satisfying the required conditions is obtained for non-negative integral n (when
+the function F reduces to « polynomial). According to the definitions (1), we thus obtain
+for the energy levels the values
+.
+ali-y eal n+] ’
+where n takes positive integral values from zero to the greatest value for which ¥(2nA);ah >
+n-4-} (so that the parameter s is positive in accordance with its definition). Thus the discrete
+spectrum contains only a limited number of levels. If /(2mA)/ah < 4, there is no discrete
+spectrum at all.
+lutx)
+Fic. 4
+Prostem 5. The same as Problem 4, but with U = —U,/cosh* ax (Fig. 4).
+SoLUTION. The spectrum of positive eigenvalues of the energy is continuous, while that of
+negative values is discrete; we shall consider the latter. Schrddinger's equation is
+u
+oY 2m( 5 -
++ + Santas) °
+dxt AY
+ay 2m (

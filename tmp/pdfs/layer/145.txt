@@ -1,0 +1,30 @@
+128 Motion in a Centrally Symmetric Field §37
+which is formally identical with (36.4). Hence we can at once conclude that the solution
+satisfying the necessary conditions is
+R = pleF(—nts4l, 242, 9),
+where n—s—1 = p must be a positive integer (or zero), and s must be taken as the positive
+root of equation (2). From the definition (3) we consequently obtain the energy levels
+2B'm
+HE, = (2p 41+ vi(2l+ 1+ Bm)
+Prosiem 4. The same as Problem 3, but with U = A/r?+Br* (Fig. 12).
+Sotution. There 1s only a discrete spectrum. Schrédinger’s equation is
+GR 2dR Ime MEI) A
+ate tale alle ~ar']R =o
+drt rdr Mt mr?
+Introducing the variable
+€ = v(2mB)rih
+utr)
+Fic. 12
+and the notation
+[141 +2mA/R¥ = 2525-41),
+V(2m/B)E[N = 4(n4+3)+3,
+we obtain the equation
+3
+ERR tnt AH H4 DEIR = 0.
+The solution required behaves asymptotically as eH when {+ 00, while for small ¢ it is
+proportional to ¢#, where s must be taken as the positive quantity
+Fm Ha1+ v{(2+1)'+8mA/A})
+Hence we seek a solution in the form
+R mete,
+obtaining for w the equation
+fo" (245-6)e tne =o,

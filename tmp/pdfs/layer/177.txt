@@ -1,0 +1,40 @@
+160 Perturbation Theory §45
+where U is the potential energy. The solution of this equation, as we know
+from electrodynamics, can be written in the form of retarded potentials, i.e.
+in the formt
+Y%x, y, 2) = —(m/2nh?) J POUL", y', 2')eter dV'/r, (45.3)
+where
+dV’ = dx'dy'd2’, 1? = (x—x')?+(y—y')?+(z—2')*.
+Let us find what conditions must be satisfied by the field U in order that
+it may be regarded as a perturbation. The condition of applicability of per-
+turbation theory is contained in the requirement that y® <y, Let a be
+the order of magnitude of the dimensions of the region of space in which the
+field is noticeably different from zero. We shall first suppose that the energy
+of the particle is so small that ka is at most of the order of unity. Then the
+factor et*r in the integrand of (45.3) is unimportant in an order-of-magnitude
+estimate, and the integral is of the order of ¥|U|a?, so that
+yf) ~ m|Ularyoyht,
+and we have the condition
+|U] < ht/ma® (fur ka & 1). (45.4)
+We notice that the expression on the right has a simple physical meaning;
+it is the order of magnitude of the kinetic energy which the particle would
+have if enclosed in a volume of linear dimensions a (since, by the uncertainty
+relation, its momentum would be of the order of /i/a).
+Let us consider, in particular, a potential well so shallow that the condition
+(45.4) holds for it. It is easy to see that in such a well there are no negative
+energy levels (R. Peierls 1929); this has been shown, for the particular case
+of a spherically symmetric well, in §33, Problem. For, when E = 0, the
+unperturbed wave function reduces to a constant, which can be arbitrarily
+taken as unity: ¥) = 1. Since y@) < y°, it is clear that the wave function
+y% =1+y for motion in the well nowhere vanishes; the eigenfunction,
+being without nodes, belongs to the normal state, so that E = 0 remains the
+least possible value of the energy of the particle. Thus, if the well is suffi-
+ciently shallow, only an infinite motion of the particle is possible: the particle
+cannot be “captured” by the well. Note that this result is peculiar to quantum
+theory; in classical mechanics a particle can execute a finite motion in any
+potential well.
+It must be emphasized that all that has been said refers only to a three-
+dimensional well. In a one- or two-dimensional well (i.e. one in which the
+field is a function of only one or two coordinates), there are always negative
++ This is a particular integral of equation (45.2), to which we may add any solution of the
+same equation with zero on the right-hand side, i.e. the unperturbed equation (45.1).

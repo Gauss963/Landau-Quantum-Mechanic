@@ -1,0 +1,41 @@
+§81 Valency 309
+tum L and parity P, we can obtain, on moving the constituent atoms apart,
+molecular terms with spin S and angular momentum about the axis A =
+0, 1,..., Z, with one term for each of these values of A. The parity of the
+molecular term is the same as the parity P of the atomic term (g for P = +1
+and u for P = —1). The molecular term with \ = 0 is a E+ term if
+(-1)4P = +1, anda Z- term if(-1)4P = -1.
+PROBLEMS
+PropLem 1. Determine the possible terms for the molecules Hy, Ny, 03, Cly which can
+be obtained by combining atoms in the normal state.
+Sotution. According to the rules given above, we find the following possible terms:
+H, molecule (atoms in the *S state):
+IDs, FE:
+N, molecule (atoms in the 4S state):
+LE, FE, Et, TE
+Cl, molecule (atoms in the *P state):
+22+, 'E, My My, Ay PEN, Ey, My My Aas
+O, molecule (atoms in the *P state):
+DE, tEy, My Me My, PE, 2D, Mh, My, Ay,
+2Es,, EM, My
+‘The figures in front of the symbols indicate the number of terms of the type concemed, if
+this number exceeds unity.
+Prostem 2. The same as Problem 1, but for the molecules HCI, CO.
+Sotution. When unlike atoms are combined, the parity of their states is important
+also. From formula (31.6) we find that the normal states of the H. O and C atoms are even,
+while that of the Cl atom is odd (see Table 3 for the electron configurations of these atoms).
+From the rules given above, we have
+HCI molecule (atoms in the *Sy and *Py states):
+wags, m1;
+CO molecule (both atoms in the 2Py state):
+Dasye, 13sy-, 2s, 185g,
+§81. Valency
+The property of atoms of combining with one another to form molecules
+is described by means of the concept of valency. To each atom we ascribe
+a definite valency, and when atoms combine their valencies must be mutually
+satisfied, i.e. to each valency bond of an atom there must correspond a
+valency bond of another atom. For example, in the methane molecule
+CHa, the four valency bonds of the quadrivalent carbon atom are satisfied
+by the four univalent hydrogen atoms. In going on to give a physical inter-
+pretation of valency, we shall begin with the simplest example, the com-
+bination of two hydrogen atoms to form the molecule H;.

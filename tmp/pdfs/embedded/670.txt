@@ -1,0 +1,55 @@
+§a 
+Hermite polynomials 
+653 
+For positive integral η (including zero), on the other hand, the integrals 
+along the straight parts of the path of integration cancel, and the two integrals 
+(a.3), along 
+and C 2\ reduce to an integral along a closed path round the 
+point u = x. T h u s we have the solution 
+y(x) 
+8 ex% j e~u% du/(u—x) n + 1, 
+which satisfies the conditions stated. 
+According to Cauchy's well-known 
+formula for the derivatives of an analytic function, 
+«I 
+Γ 
+/(Ο 
+>>(*) is, apart from a constant factor, an Hermitepolynomial: 
+«,(*) = (-1)»** — e - * \ 
+(a.4) 
+d** 
+The polynomial Hn, 
+expanded in decreasing powers of *, has the open 
+form 
+n ( n - l ) 
+Π ( Λ - 1 ) ( Λ - 2 ) ( Λ - 3 ) 
+//„(*) = (2*)* 
+^ 
+(2*)*-2+-ϊ 
+i L — i 
+i(2x)*-*- .... 
+(a.5) 
+It contains only powers of χ which are of the same parity as n. We may write 
+out here the first few Hermite polynomials: 
+H0 = 1, Hx = 2*, 
+Hz = 4*2-2, 
+Hz = 8**-12*, 
+HA = 16*4-48*2+12. 
+(a.6) 
+T o calculate the normalization integral, we replace e~x' Hn by its expres­
+sion in (a.4) and integrate η times by parts: 
+j* e-'Hn\x) d* = j* (-\)*Ηη(χ}£*-*% dx 
+-OO 
+-00 
+Γ 
+. d n 
+= 
+e-'—Hndx. 
+J 
+d*» 
+-00 
+But dnHJdxn 
+is a constant, 2*n!. 
+T h u s 
+J* «-*'//„*(*) d* = 2»n!Vw. 
+(a.7) 

@@ -1,0 +1,40 @@
+§49 Quasi-classical motion in a centrally symmetric field 177
+which has as solution the Bessel function of zero order:
+P,(cos6) = Jof(/+4)6], 9< 1. (49.6)
+The constant factor is put equal to unity, since we must have P, = 1 for
+6=0. The approximate expression (49.6) for P, is valid for all angles
+6 <1. In particular, it can be applied for angles in the range 1/1 <8 <1,
+where it must agree with the expression (49.5), which holds for all @> 1/l.
+For 61 > 1 the Bessel function can be replaced by its asymptotic expression
+for large values of the argument, and we obtain
+(2 sin{(/+4)0+37]
+al Ve
+(we can neglect } in the coefficient compared with /). On comparison with
+(49.5), we find that A = \/(2/nl),a = }n. Thus we obtain finally the
+following expression for P,(cos @), applicable in the quasi-classical case:t
+Pi(cos 4) = /7eaiee
+al vsind (49.7)
+The normalized spherical harmonic function Yio is obtained from this as
+(cf. (28.8))
+j! sin((/+4)@-
+Yio x r sink DOF te] (49.8)
+7 vsind
+Let us now turn to the radial part of the wave function. It has been
+shown in §32 that the function x(r) = rR(r) satisfies an equation identical
+with the one-dimensional Schrédinger’s equation, with the potential energy
+UL
+Ur) = U+— iat
+2m rt
+Hence we can apply the results obtained in the previous sections, if the
+potential energy is understood to be the function U(r).
+The case / = 0 is the simplest. The centrifugal energy vanishes and, if
+the field U(r) satisfies the necessary condition (46.6), the radial wave
+function will be.quasi-classical in all space. For r = 0 we must have x = 0,
+and hence the quasi-classical function y(r) is determined by formulae (47.6).
+If 1 # 0, the centrifugal energy also must satisfy the condition (46.6). In
+the region of small r, where the centrifugal energy is of the same order as
+the total energy, the wavelength A = 2mh/p ~7/I, and the condition (46.6)
+gives! > 1. Thus, if /is small, the quasi-classical condition is violated by the
++ Note that, as a result of replacing +1) by (/+4)%, we have obtained an expression
+which is multiplied by (—1)! when is replaced by *—9; this is as it should be for the function
+Pi(cos 8)

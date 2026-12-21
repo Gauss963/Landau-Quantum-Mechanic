@@ -1,0 +1,43 @@
+468 Motion in a Magnetic Field §113
+By definition,
+gnyMy = <nJMy|Lz+2S.\nJMy>.
+The quantities gszyMy, where gszy is the Landé factor (113.7) corresponding
+to LS coupling, are the diagonal matrix elements
+estyMy = (SLJMj|\Lz+2S.|SLJMy)>,
+calculated with a different complete set of wave functions. The functions in
+each set are obtained from the other set by a linear unitary transformation.
+But this transformation leaves unchanged the sum of the diagonal matrix
+elements (§12). Hence we conclude that
+LensMy = & esrsMs,
+or, since gay and gszy do not depend on M,
+Lens = Lesy. (113.16)
+* SL
+The summation is taken over all states with the given value of J which are
+possible for the given electron configuration. This is the required relation.
+PROBLEMS
+Prope 1. Determine the splitting of a term with S = 4 by the Paschen-Back effect.
+SoLution. The magnetic field and the spin-orbit interaction have to be taken into
+account simultaneously by perturbation theory, i.e. the perturbation operator ist
+P= ALS + pu(Li+2S.)H.
+As the initial wave functions for the zero-order approximation, we take functions correspond-
+ing to states with definite values of L, S = }, Mz, Ms(L given; Mz = —L,...,L;Ms = +}).
+In the perturbed states, only the sum M= My = Mz+ Mg is conserved (V commutes with J;),
+so that we can ascribe definite values of Mf to the components of the split term.
+The values M = +(L+4) can occur in only one way each: with |MzMs> = |L}> and
+|-L, —}). Hence the corrections to the energy of the states with these M are simply equal
+to the diagonal matrix elements <MiMs|V|MiMs> with the indicated values of |MzMs).
+The remaining values of M can occur in two ways each: |M—4, }> and |M+4, —}. Here
+two different values of the energy correspond to each M; they are determined from the secular
+equation formed from the matrix elements for transitions between these two states. The
+matrix elements of L.S are calculated by directly multiplying the matrices <Mz|L|M’t>
+and (Ms{S|M’s), and are
+(MUMsIL. S!MiMs) = Mi Ms,
+(M44, -HIL. S|M= 4.4) = C=!
+IL. SM +!
+1
+»>
+= V[KL+ M+ )(L- M44)
++ We do not include in P the term proportional to (L . §)* (the spin-spin interaction). It
+must be borne in mind, however, that, for a spin S = 4, the expression (L. §)* reduces by
+virtue of the properties of the Pauli matrices (see §55) to L.§, and is therefore included in
+the formula as written here.

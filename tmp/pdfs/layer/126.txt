@@ -1,0 +1,42 @@
+§33 Spherical waves 109
+The asymptotic expression for these functions is
+Ry* % Aesilerte/2)/y, (33.17)
+Near the origin, it has the form
+@i-m
+#
+Ryt = A
+(33.18)
+We normalize these functions so that they carrespond to the emission (or
+absorption) of one particle per unit time. To do so, we notice that, at large
+distances, the spherical wave can be regarded as plane in any small interval,
+and the current density in it isj = vpy*, where v = kh/mis the velocity of a
+particle. The normalization is determined by the condition $j df = 1,
+where the integration is carried out over a spherical surface of large radius r,
+i.e. J jr? do = 1, where do is an element of solid angle. If the angular func-
+tions are normalized as before, the coefficient A in the radial function must
+be put equal to
+A =1/ vu = v(m/ki). (33.19)
+An asymptotic expression similar to (33.12) holds, not only for the radial
+part of the wave function of free motion, but also for motion (with positive
+energy) in any field which falls off sufficiently rapidly with distance.t At
+large distances we can neglect both the field and the centrifugal energy in
+Schrédinger’s equation, and there remains the approximate equation
+1d4rRu)
+yr drt
++HR, = 0.
+The general solution of this equation is
+_, 2 sin(kr — blr +81)
+eam,
+Ru (33.20)
+where 8, is a constant, called the phase shift, and the common factor is chosen
+in accordance with the normalization of the wave function on the “k/27
+scale’’.{ The constant phase shift 5, is determined by the boundary con-
+dition (Rx: is finite as r + 0); to do this, the exact Schrédinger’s equation
+must be solved, and 6; cannot be calculated in a general form. The phase
+shifts 5; are, of course, functions of both / and k, and are an important
+property of the eigenfunctions of the continuous spectrum.
++ As we shall show in §124, the field must decrease more rapidly than 1/r.
+I The term —}/m in the argument of the sine is added so that 8: = 0 when the field is
+absent. Since the sign of the wave function as a whole is not significant, the phase shifts 5:
+are determined to within nm (not 2nm). Their values may therefore always be chosen in the
+range between 0 and ».

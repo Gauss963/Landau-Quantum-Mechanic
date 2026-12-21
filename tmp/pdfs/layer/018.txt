@@ -1,0 +1,40 @@
+CHAPTER I
+THE BASIC CONCEPTS OF
+QUANTUM MECHANICS
+§1. The uncertainty principle
+WHEN we attempt to apply classical mechanics and electrodynamics to explain
+atomic phenomena, they lead to results which are in obvious conflict with
+experiment. This is very clearly seen from the contradiction obtained on
+applying ordinary electrodynamics to a model of an atom in which the elec-
+trons move round the nucleus in classical orbits. During such motion, as in
+any accelerated motion of charges, the electrons would have to emit electro-
+magnetic waves continually. By this emission, the electrons would lose their
+energy, and this would eventually cause them to fall into the nucleus. Thus,
+according to classical electrodynamics, the atom would be unstable, which
+does not at all agree with reality.
+This marked contradiction between theory and experiment indicates that
+the construction of a theory applicable to atomic phenomena—that is, pheno-
+mena “curring in particles of very small mass at very small distances—
+demands a fundamental modification of the basic physical concepts and laws.
+As a starting-point for an investigation of these modifications, it is conveni-
+ent to take the experimentally observed phenomenon known as electron
+diffraction.t It is found that, when a homogeneous beam of electrons passes
+through a crystal, the emergent beam exhibits a pattern of alternate maxima
+and minima of intensity, wholly similar to the diffraction pattern observed
+in the diffraction of electromagnetic waves. Thus, under certain conditions,
+the behaviour of material particles—in this case, the electrons—displays
+features belonging to wave processes.
+How markedly this phenomenon contradicts the usual ideas of motion is
+best seen from the following imaginary experiment, an idealization of the
+experiment of electron diffraction by a crystal. Let us imagine a screen
+impermeable to electrons, in which two slits are cut. On observing the
+passage of a beam of electrons} through one of the slits, the other being
+covered, we obtain, on a continuous screen placed behind the slit, some pat-
+tern of intensity distribution; in the same way, by uncovering the second
++ The phenomenon of electron diffraction was in fact discovered after quantum mechanics
+was invented. In our discussion, however, we shall not adhere to the historical sequence of
+development of the theory, but shall endeavour to construct it in such a way that the con-
+nection between the basic principles of quantum mechanics and the experimentally observed
+phenomena is most clearly shown.
+] The beam is supposed so rarefied that the interaction of the particles in it plays no part.
+1

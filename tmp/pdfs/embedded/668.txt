@@ -1,0 +1,57 @@
+c 
+where the path of integration C is taken so that the integral is finite and non­
+zero, and the function 
+V = e**QZ 
+returns to its original value when t describes the contour C (which may be 
+either closed or open). 
+In the case of equation (a.l) we have 
+1 
+1 
+Ρ = f
+2+2n, 
+O = - 2 r , 
+Ζ = 
+<r«
+f/4 
+V = —«*«-··/4, 
+so that its solution is 
+y = f e*t-*/A 
+dr/r^i. 
+(a.2) 
+t See, for instance, E. Goursat, Cours a"Analyse Mathematique, 
+Vol. II, Gauthier-Villars, 
+Paris; V. I. Smirnov, Course of Higher Mathematics, 
+Vol. I l l , Part 2, Pergamon, Oxford, 1964. 
+651 
+M A T H E M A T I C A L 
+A P P E N D I C E S 
+§a. H e r m i t e polynomials 
+T h e equation 
+y
+-
+l
+x
+y
+'
++
+Z
+n
+y 
+= 
+ο 
+(a.l) 
+belongs to a class which can be solved by what is called Laplace's method.\ 
+This method is applicable to any linear equation of the form 
+(am+bmx) —- = 0, 
+dxm 
+m-0 
+whose coefficients are of degree in χ not higher than the first, and consists 
+in the following procedure. We form the polynomials 
+P(t) = Σ amtm> 
+Q(t) = Σ bmV»t 
+m-0 
+m-0 
+and from them the function 
+2{t) -(l/C?)^/**. 
+which is determined to within a constant factor. T h e n the solution of the 
+equation under consideration can be expressed as a complex integral: 

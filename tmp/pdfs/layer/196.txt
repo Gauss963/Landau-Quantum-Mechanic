@@ -1,0 +1,40 @@
+§50 Penetration through a potential barrier 179
+Sotution. For sufficiently small 7, the wavelength 4 ~ A/y/(m|U|) ~ fr'/2;4/(ma),
+80 that dA/dr ~ Art/2-1/4/(mx) €1; thus the quasi-classical condition is satisfied: In an
+attractive field U; + —o when r+ 0. The region near the origin is in this case classically
+accessible, and the radial wave function x ~ 1'./p, whence
+ewe,
+In a repulsive field, the region of small r is classically inaccessible. In this case the wave
+function tends exponentially to zero as r+ 0. Omitting the coefficient of the exponential
+function, we have
+ie 2ma:
+v~en[—j fear]. or ¢~exp{— wv Te ans .
+§50. Penetration through a potential barrier
+Let us consider the motion of a particle in a field of the type shown in
+Fig. 13, characterized by the presence of a potential barrier, i.e. a region in
+which the potential energy U(x) exceeds the total energy E of the particle.
+In classical mechanics, a potential barrier is “impenetrable” to a particle;
+in quantum mechanics, however, a particle can pass ‘“‘through the barrier”:
+jute)
+1
+1
+1
+1
+>
+a
+Fic. 13
+the probability of this is not zero. The phenomenon is also called the tunnel
+effect.t If the field U(x) satisfies the quasi-classical conditions, the trans-
+mission coefficient for the barrier can be calculated in a general form. We
+may remark that, in particular, these conditions give the result that the barrier
+must be “wide”, and hence the transmission coefficient is small in the quasi-
+classical case.
+In order not to interrupt the subsequent calculations, we shall first solve
+the following problem. Let the quasi-classical wave function in the region
+to the right of the turning point x = 6 (where U(x) < E) have the form of a
+travelling wave:
+®
+b= <eol; [ par+tir] (50.1)
+= — exp} - xt fin |. .
+ve :
++Examples of this type have already occurred in §25, Problems 2 and 4

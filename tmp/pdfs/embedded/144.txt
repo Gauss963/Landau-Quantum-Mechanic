@@ -1,0 +1,64 @@
+§36 
+Motion in a Coulomb 
+field 
+127 
+Flo. 11 
+PROBLEM 3. 
+Determine the energy levels of a particle moving in a centrally symmetric 
+field with potential energy U 
+A\r
+x—B\r (Fig. 11). 
+SOLUTION. 
+T h e spectrum of positive energy levels is continuous, while that of negative 
+levels is discrete; we shall consider the latter. Schrodinger's equation for the radial function is 
+d*R 2dR 2m/ 
+Λ» 
+1 
+A 
+B\ 
+_ + - _ + _ ( * — / < / + 1 ) - - - + - ) / ? - 0. 
+(1) 
+DR* r DR 
+A A\ 
+2m 
+R* 
+R* 
+R / 
+We introduce the new variable 
+and the notation 
+ρ « 2y/(—2mE)r/h, 
+2ι»Λ/Α·+/(/+1) - ι ( ι + 1 ) , 
+(2) 
+B\'{m!-2E)!h - n. 
+(3) 
+T h e n equation (1) takes the form 
+2 
+/ 
+1 η 
+i ( * + l ) \ 
+ρ 
+\ 
+4 ρ 
+ρ* 
+/ 
+*
+(P) ' (77^ ' 
+and the probability density in p-space is \α(ρ)\*Ι(2η)*. 
+PROBLEM 2. 
+Determine the mean potential of the field created by the nucleus and the 
+electron in the ground state of the hydrogen atom. 
+SOLUTION. 
+T h e mean potential ^« created by an "electron cloud" at an arbitrary point r 
+is most simply found as the spherically symmetric solution of Poisson's equation with charge 
+density ρ « —10|
+2: 
+1 D-
+r DR-
+Integrating this equation, and choosing the constants so that 4>e(0) is finite and 4>e(co) = 0, 
+and adding the potential of the field of the nucleus, we obtain 
+^ . I + ^ ( R ) - (;+l)<"
+2r-
+For r < 1 we have φ ^ 1/r (the field of the nucleus), and for r > 1 the potential φ & 
+e~ir 
+(the nucleus is screened by the electron). 
+Uir) 

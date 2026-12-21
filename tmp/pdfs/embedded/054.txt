@@ -1,0 +1,52 @@
+§13 
+The Heisenberg representation of operators 
+37 
+since the rule of matrix multiplication gives 
+tr(/£) = Σ Σ /
+η ^
+η = Σ $gknfnk = tr {gf). 
+Similarly we can easily see that, for a product of several matrices, the trace 
+is unaffected by a cyclic permutation of the factors; for example, 
+tr (fgh) - tr (hfg) = tr (ghf). 
+(12.10) 
+An important property of the trace is that it does not depend on the choice 
+of the set of functions with respect to which the-matrix elements are defined, 
+since 
+( t r / ) ' = tr (5-i/S) = tr (SS^f) « t r / 
+(12.11) 
+A unitary transformation leaves unchanged the sum of the squared 
+moduli of the functions that are transformed: from (12.6) we have 
+Σ \φϊ\* - 
+fcS S«**SMVI
+# - 
+ϊ 
+φ*φξ·ίΜ 
+= Σ | ^ | 2 . 
+(12.12) 
+Any unitary operator may be written-as 
+$ = 
+(12.13) 
+where k is an Hermitian operator: since k + = Λ, we have 
+5 + = 
+= e-iR . 5-1. 
+T h e expansion 
+/ ' = 5-1/5 
+= /+ {/, ik } + *{{ / ik }, ik) + ... 
+(12.14) 
+is easily verified by a direct expansion of the factors exp ( ± ik) in powers of 
+k. 
+This expansion may be useful when k is proportional to a small para­
+meter, so that (12.14) becomes an expansion in powers of the parameter. 
+§13. T h e Heisenberg representation of operators 
+In the mathematical formalism of quantum mechanics described here, the 
+operators corresponding to various physical quantities act on functions of the 
+coordinates and do not usually depend explicitly on time. T h e time depen­
+dence of the mean values of physical quantities is due only to the time 
+dependence of the wave function of the state, according to the formula 
+/(<) = jV*(q,t)f<¥(q$t)dq. 
+(13.1) 
+T h e quantum-mechanical treatment can, however, be formulated also in a 
+somewhat different but equivalent form, in which the time dependence is 
+transferred from the wave functions to the operators. Although we shall not 
+use this Heisenberg representation (as opposed to the Schrodinger represen­
+tation) of operators in the present volume, a statement of it is given here with 

@@ -1,0 +1,48 @@
+620 
+Inelastic Collisions 
+§147 
+Depending on whether the angle 2δη--α is in the first, second, third or 
+fourth quadrant, the energy dependence of the cross-section described by 
+this formula has the forms shown in Fig. 50a, b, c, d. In every case there are 
+two branches lying on either side of a common vertical tangent. 
+do-
+dr 
+df 
+d<r 
+ύ£ 
+ύσ 
+ύ£ 
+I 
+A 
+(ο) 
+(b) 
+I 
+I 
+(c) 
+I d ) 
+F I G . 5 0 
+In the integration of the expressions (147.9) with respect to o, the integrals 
+of the second terms contain a non-zero contribution only from the isotropic 
+part of the amplitude fad), 
+the ί-wave partial elastic scattering amplitude 
+(e2i&
+0- 
+\ )j2ikt. We thus obtain for the total elastic scattering cross-section 
+near the threshold 
+o-ot-2Ay/{\E-Et\)*un*** 
+.
+ 
+{
+(°
+ri>EJ' 
+} 
+(147.10) 
+sin on cos on 
+for E> ET. 
+) 
+This has the form (a) or (b) in Fig. 50, for positive and negative sin S 0 cos δο 
+respectively. 
+Thus the existence of a reaction threshold leads to a characteristic singu­
+larity in the energy dependence of the elastic scattering cross-section. 
+If 
+the particles have spin, of course, the formulae are quantitatively different, 

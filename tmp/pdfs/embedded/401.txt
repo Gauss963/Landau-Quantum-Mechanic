@@ -1,0 +1,65 @@
+384 
+The Theory of Symmetry 
+§96 
+and hence complex conjugate representations correspond to different energy 
+levels.)! 
+Let us suppose that a physical system is subjected to the action of some 
+perturbation (i.e. the system is placed in an external field). The question 
+arises to what extent the perturbation can result in a splitting of the degener­
+ate levels. The external field has itself a certain symmetry.\ If this symmetry 
+is the same as or higher || than that of the unperturbed system, the symmetry 
+of the perturbed Hamiltonian ίϊ = β0+Ϋ 
+is the same as the symmetry 
+of the unperturbed operator # 0 . 
+It is clear that, in this case, no splitting 
+of the degenerate levels occurs. If, however, the symmetry of the pertur­
+bation is lower than that of the unperturbed system, then the symmetry of 
+the Hamiltonian H is the same as that of the perturbation Ϋ, 
+The wave 
+functions which gave an irreducible representation of the symmetry group 
+of the operator fi0 will also give a representation of the symmetry group 
+of the perturbed operator i?, but this representation may be reducible, and 
+this means that the degenerate level is split. 
+We shall show by means of an example how the mathematical techniques 
+of group theory enable us to solve the problem of the splitting of any given 
+level. 
+Let the unperturbed system have symmetry Tdy and let us consider a 
+triply degenerate level corresponding to the irreducible representation F2 
+of this group. The characters of this representation are 
+Ε 
+8C3 
+3C2 
+6od 
+61S4 
+3 
+0 
+~l 
+ϊ 
+~ 
+Let us assume that the system is subjected to the action of a perturbation 
+with symmetry Czv (with the third-order axis coinciding with one of those of 
+the group Td)- 
+The three wave functions of the degenerate level give a 
+representation of the group C$v (which is a sub-group of the group Td)* and 
+the characters of this representation are equal to those of the same elements 
+in the original representation of the group TV, i.e. 
+Ε 
+2C 3 
+3σ ν 
+3 
+0 
+Γ 
+This representation, however, is reducible. Knowing the characters of the 
+t Strictly speaking, the fact that the characters are real (i.e. that the complex conjugate 
+representations are equivalent) is not a sufficient condition for the possibility of choosing real 
+base functions of the representation of the group. For irreducible representations of point 
+groups, however, it is sufficient (though not for the " d o u b l e " point groups; see §99). 
+1 For example, in the case of the energy levels of the d and / shells of ions in a crystal lattice 
+which interact slightly with the surrounding atoms, the perturbation (the external field) is the 
+field acting on an ion due to the other atoms. 
+II If a symmetry group Η is a sub-group of the group G, we say that Η corresponds to a lower 
+symmetry 
+and G to a higher symmetry. 
+It is evident that the symmetry of the sum of two ex­
+pressions, one of which has the symmetry of G and the other that of H, is the lower symmetry, 
+that of H. 

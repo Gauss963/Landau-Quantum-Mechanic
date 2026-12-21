@@ -1,0 +1,46 @@
+534 
+Elastic Collisions 
+§ 129 
+F I G . 46 
+real axis. T h e integral along the circle is zero, since /(0, oo) — fs 
+= 0. 
+T h e 
+integration along the two sides of the cut gives 
+TTJ 
+E'-E 
+0 
+here we have used the fact that, according to the definition adopted in §128, 
+the physical scattering amplitude for real positive values of Ε is given on 
+the upper side of the cut, and has the complex conjugate value on the lower 
+side. 
+According to Cauchy's theorem, the integral (129.4) is equal to the sum of 
+/(0,2?) — fs 
+and the residues Rn of the integrand at all the poles E' = En of 
+the function /(0,2?')/(£" — E)> where En are the discrete energy levels. These 
+residues ?: J determined by formula (128.17), and are 
+Rn = — — . 
+dn 
+= 
+- ( - 1 W 2 4 . + 1 ) — — . 
+(129.5) 
+Ln—h 
+Lm 
+where ln is the angular momentum of the state with energy En. T h u s we find 
+1 °f im/(0,£') 
+^ 
+dn 
+/M'h+;)-ThriE'+I-iPZ- 
+(12,· 6) 
+0 
+η 
+This dispersion relation determines f(0,E) at any point on the physical sheet 
+from the values of its imaginary part for Ε > 0 (D. Y. Wong 1957, N. Khuri 
+1957). 
+When the point Ε tends to the upper side of the cut, the integral along the 
+real axis in (129.6) must be taken by passing below the pole E' = E; if this is 
+done along an infinitesimal semicircle (Fig. 47), the corresponding part of the 
+Θ 
+£ 
+Fio. 47 
+integral gives i im /(0,£) on the right-hand side of (129.6), while the remain-
+OM 3 - m 

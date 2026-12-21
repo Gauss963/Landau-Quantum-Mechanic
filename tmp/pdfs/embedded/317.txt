@@ -1,0 +1,51 @@
+CHAPTER XI 
+T H E 
+D I A T O M I C 
+M O L E C U L E 
+§78. Electron t e r m s in the d i a t o m i c 
+m o l e c u l e 
+IN the theory of molecules an important part is played by the fact that the 
+masses of atomic nuclei are very large compared with those of the electrons. 
+Because of this difference in mass, the rates of motion of the nuclei in the 
+molecule are small in comparison with the velocities of the electrons. 
+This 
+makes it possible to regard the motion of the electrons as being about fixed 
+nuclei placed at given distances from one another. 
+On determining the 
+energy levels Un for such a system, we find what are called the electron terms 
+for the molecule. 
+Unlike those for atoms, where the energy levels were 
+certain numbers, the electron terms here are not numbers but functions of 
+parameters, the distances between the nuclei in the molecule. 
+The energy 
+Un includes also the electrostatic energy of the mutual interaction of the nu­
+clei, so that Un is essentially the total energy of the molecule for a given 
+arrangement of the fixed nuclei. 
+We shall begin the study of molecules by taking the simplest type, the 
+diatomic molecules, which permit the most complete theoretical investigation. 
+The electron terms of the diatomic molecule are tunctions of only one 
+parameter, the distance r between the nuclei. 
+One of the chief principles in the classification of the atomic terms was 
+the classification according to the values of the total orbital angular momen­
+tum L. 
+In molecules, however, there is no law of conservation of the total 
+orbital angular momentum of the electrons, since the electric field of several 
+nuclei is not centrally symmetric. 
+In diatomic molecules, however, the field has axial symmetry about an 
+axis passing through the two nuclei. 
+Hence the projection of the orbital 
+angular momentum on this axis is here conserved, and we can classify the 
+electron terms of the molecules according to the values of this projection. 
+The absolute value of the projected orbital angular momentum along the 
+axis of the molecule is customarily denoted by the letter Λ; it takes the values 
+0, 1, 2, ... . The terms with different values of Λ are denoted by the capital 
+Greek letters corresponding to the Latin letters for the atomic terms with 
+various L. Thus, for Λ = 0, 1, 2 we speak of Σ, Π and Δ terms respectively; 
+higher values of Λ usually need not be considered. 
+Next, each electron state of the molecule is characterized by the total spin 
+5 of all the electrons in the molecule. 
+If S is not zero, there is degeneracy 
+of degree 2S + 1 with respect to the directions of the total spin.f 
+The number 
+t W e here neglect the fine structure due to relativistic interactions (see §§83 and 84 below). 
+300 

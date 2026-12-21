@@ -1,0 +1,41 @@
+§3 Operators ll
+(so that all the a, except one are zero), then, when the operator / acts on it,
+this function is simply multiplied by the corresponding eigenvalue f,:
+f¥n = film (3.12)
+(In what follows we shall always omit the parentheses in the expression
+(f'¥), where this cannot cause any misunderstanding; the operator is taken
+to act on the expression which follows it.) Thus we can say that the eigen-
+functions of the given physical quantity f are the solutions of the equation
+f¥ =f,
+where f is a constant, and the eigenvalues are the values of this constant for
+which the above equation has solutions satisfying the required conditions.
+As we shall see below, the form of the operators for various physical
+quantities can be determined from direct physical considerations, and then
+the above property of the operators enables us to find the eigenfunctions
+and eigenvalues by solving the equations f¥ = f¥.
+Both the eigenvalues of a real physical quantity and its mean value in
+every state are real. This imposes a restriction on the corresponding
+operators. Equating the expression (3.8) to its complex conjugate, we
+obtain the relation
+J¥ed¥) de = f¥Uo¥*) da, (3.13)
+where /* denotes the operator which is the complex conjugate of f+ This
+relation does not hold in general for an arbitrary linear operator, so that it is
+a restriction on the form of the operator f. For an arbitrary operator f we
+can find what is called the transposed operator f, defined in such a way that
+[ OF) dg = f ¥(FO) dg, (3.14)
+where ¥ and © are two different functions. If we take, as the function ®,
+the function ‘¥* which is the complex conjugate of ¥’, then a comparison with
+(3.13) shows that we must have
+f=fe. (3.15)
+Operators satisfying this condition are said to be Hermitian.} Thus the
+Operators corresponding, in the mathematical formalism of quantum
+mechanics, to real physical quantities must be Hermitian.
+We can formally consider complex physical quantities also, i.e. those
+whose eigenvalues are complex. Let f be such a quantity. Then we can
+introduce its complex conjugate quantity f*, whose eigenvalues are the com-
+plex conjugates of those of f. We denote by /+ the operator corresponding
+to the quantity f*. It is called the Hermitian conjugate of the operator f and,
++ By definition, if for the operator f we have fy = ¢, then the complex conjugate operator
+* is that for which we have f*¥* = ¢°
+t For a linear integral operator of the form (3.10), the Hermitian condition means that
+the kernel of the operator must be such that K(q, q’) =K*%(q’, 9).

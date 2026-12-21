@@ -1,0 +1,27 @@
+§f 
+Calculation of integrals containing confluent hypergeometric functions 669 
+The general formula for Jy*
+p(a, 
+a') can be derived, but it is so complex that 
+it cannot be used conveniently. It is more convenient to use recurrence 
+formulae, which enable us to reduce the integrals / /
+p( a , a') to the integral 
+with s = p = 0. The formula 
+J ' « ' ) 
+=
+ Y-
+I^{Jy-i
+s»-
+1(*,*)-Jy-i'»'
+l{*-1.*')} 
+(fl5) 
+k 
+enables us to reduce / r
+e* ( a , a') to the integral with ρ = 0. The formula 
++ * ( y - 1 + ί- 2 α ' ) 7 / -
+ι· ° ( α , α' )+2*'sJf-U>(*9 
+α'+1)} 
+(f.16) 
+then makes possible the final reduction to the integral with s = p = O.f 
+t See W. Gordon, Armalen der Physik 
+[5] 2, 1031, 1929. 

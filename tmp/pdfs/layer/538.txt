@@ -1,0 +1,43 @@
+§127 The quasi-classical case 521
+‘The phases 5; with large / are calculated from (124.1):
+3 = -2% ee
+nw ) (2+ atyRe—Prepe
+ie
+By the substitution r+a" = (a*+/?/k*)/é, the integral is brought to the familiar Euler form,
+and the result is
+mak" ~2 rQ)Pun-})
+5 = -——
+" Dhe(arh? + 12-7 T(4n)
+(2)
+‘The integral (1) is determined by the range /~ ak} 1, and this justifies the assumption made.
+A calculation of the integral gives the result
+2 2
+y ( ma ) @)
+oe TPPUn
+n—2L P(jm) | \kiPam
+According to (126.2), the condition for the Born approximation to be valid in this case is
+ma/h*ka-'€1, Note the dependence o~k-', which is in accordance with the general
+statement made above.
+ProsLem 6. Determine in the Born approximation the scattering amplitude in the two-
+dimensional case of a field U = U(x, z) with the particle flux incident along the z-axis.
+SOLUTION. Using the second footnote to §45 and the kno: “asymptotic expression of the
+Hankel function
+Es
+we find for the correction to the wave function at large distances Ry from the field axis (the
+y-axis) the expression
+4B,
+where the scattering amplitude is
+m
+Se) = “ian foresee,
+with p = (x,z) the two-dimensional radius vector, dp = dxdz, and @ the scattering angle in the
+xz-plane. In the two-dimensional case, the scattering amplitude has the dimensions of square root
+of length, and the scattering cross-section do =|/|?d¢ those of length.
+§127. The quasi-classical case
+Let us investigate the manner in which the passage occurs from the
+quantum-mechanical theory of scattering to the limit of the classical theory.
+Omitting from consideration a scattering angle @ of zero, we can write
+the scattering amplitude given by the exact theory in the form (124.4):
+f= (1/2ihy (2-+1} Pi(cos 6)e%t. (127.1)
+We know that the quasi-classical wave functions are characterized by having
+large phases. It is therefore natural to suppose that large phases 6;
+correspond to the passage to the limit of the classical theory of scattering.

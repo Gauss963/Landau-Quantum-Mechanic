@@ -1,0 +1,24 @@
+§100 The classification of molecular vibrations 403
+Fic. 42
+the reflection o’y leaves only the O atom fixed. The characters of the total vibrational repre-
+sentation are
+‘This representation divides into the irreducible representations 24,, 1B, i.e. there are two
+totally symmetric vibrations and one with the symmetry given by the representation By; all
+the frequencies are simple. Fig. 42 shows the corresponding normal vibrations.
+PRopLem 3. The same as Problem 1, but for the molecule CHCl, (Fig. 438).
+Souution. ‘The symmetry group of the molecule is Cy,. By the same method we find
+that there are three totally symmetric vibrations A, and three double vibrations of the type E.
+Prostem 4. The same as Problem 1, but for the molecule CH, (the C atom is at the centre
+of a tetrahedron with the H atoms at the vertices; Fig. 43b).
+Sowution. The symmetry of the moletule is T,. The vibrations are 14, 1£, 2Fy.
+Prosizm 5. The same as Problem 1, but for the molecule C,H, (Fig. 43c).
+Sotution. The symmetry of the molecule is Dy. The vibrations are 2Ayg, 1Ayg, Lae,
+1Bye, 1Bye, 1Byg, 3Bys, 1E is, 3Eiw, 4E a9, 2Ewe-
+Prostzm 6. The same as Problem 1, but for the molecule OsF, (the Os atom is at the
+centre of a cube with the F atoms at the vertices; Fig. 43d).
+Sotution. The symmetry of the molecule is Oy, The vibrations are 1414, 14s, 1E¢,
+1E 6, 2Fis, 2F rg, 1F yw.
+Prosiz 7. ‘The same as Problem 1, but for the molecule UF, (the U atom is at the centre
+of an octahedron with the F atoms at the vertices; Fig. 43e).
+SoLuTION. The symmetry of the molecule is Oy. The vibrations are 14,y, 1B, 2Fis,
+Fy, 1F ys.

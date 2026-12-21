@@ -1,0 +1,50 @@
+598 Continuous groups 391
+rotation group. Thus, from the group-theory point of view, the numbers j
+number the irreducible representations of the rotation group, and one
+(2j+ 1)-dimensional representation corresponds to each j. The number j
+takes integral and half-integral values. so that the dimension 2j+1 of the
+representations takes all the integral values 1, 2, 3, ..
+The base functions of these representations have been, in essence,
+investigated in §§56 and 57, and the matrices of the representations have
+been found in §58. The basis of a representation of given j is formed by
+the 2/+ 1 independent components of a symmetrical spinor of rank 2; (which
+are equivalent to the set of 2)+1 functions 4m).
+The irreducible representations of the rotation group which correspond
+to half-integral values of j are distinguished by an important property.
+Under a rotation through 27, the base functions of the representations
+change sign (being components of a spinor of odd rank). Since, however,
+a rotation through 2m is the same as the unit element of the group, we
+reach the result that representations with half-integral j are, as we say,
+two-valued; to each element of the group (a rotation through an angle
+¢, 0 < $ < 2m, about some axis) there correspond in such a representation
+not one but two matrices, with characters differing in sign.t
+An isolated atom has, as we have already remarked, the symmetry Ky
+= KxC,. Hence, from the group-theory point of view, there corresponds
+to each term of the atom some irreducible representation of the rotation
+group K (determining the value of the total angular momentum J of the atom)
+and an irreducible representation of the group C; (determining the parity
+of the state).
+When the atom is placed in an external electric field, its energy levels are
+split. The number of different levels resulting and the symmetry of the
+corresponding states can be determined by the method described in §96.
+It is necessary to decompose the (2/+1)-dimensional representation of the
+symmetry group of the external field (given by the functions yyss) into
+irreducible representations of this group. This requires a knowledge of the
+characters of the representation given by the functions yy.
+Since the characters of the irreducible representations of elements of one
+class are the same, it is sufficient to consider rotations about the z-axis.
+By a rotation through an angle ¢ about this axis the wave functions yyy
++ It must be mentioned that two-valued representations of a group are not representations
+in the true sense of the word, since they are not given by one-valued base functions; see
+also §99.
+1 Moreover, the Hamiltonian of the atom is invariant with respect to interchanges of the
+electrons In the non-relativistic approximation, the coordinate and spin wave functions are
+separable, and we can speak of representations of the permutation group that are given by the
+coordinate functions. If the irreducible representation of the permutation group is given, the
+total spin S of the atom is determined ($63). When the relativistic interactions are taken into
+account, however, the separation of the wave functions into coordinate and spin parts is not
+possible. The symmetry with respect to simultaneous interchange of the coordinates and
+spins of the particles does not characterize the term, since Pauli's principle admits only those
+total wave functions which are antisymmetric with respect to all the electrons. This is in
+accordance with the fact that, when the relativistic interactions are taken into account, the
+spin is not, strictly speaking, conserved; only the total angular momentum J is conserved.

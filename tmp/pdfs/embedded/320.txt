@@ -1,0 +1,55 @@
+§79 
+The intersection of electron terms 
+303 
+determine the values of the terms Ux(r), U2(r) at the point r0+Br by means of 
+perturbation theory, Ϋ being regarded as a perturbation to the operator 
+T h e ordinary method of perturbation theory is here inapplicable, however, 
+since the eigenvalues E11 E2 of the energy in the unperturbed problem are very 
+close to each other, and their difference is in general not large compared with 
+the magnitude of the perturbation; the condition (38.9) is not fulfilled. Since, 
+in the limit as the difference E2—E1 tends to zero, we have the case of degener­
+ate eigenvalues, it is natural to attempt to apply to the case of close eigenvalues 
+a method similar to that developed in §39. 
+Let φν 
+φ2 be the eigenfunctions of the unperturbed operator ff0 which 
+correspond to the energies El9 E2. 
+As an initial zero-order approximation we 
+take, instead of φι and φ2 themselves, linear combinations of them of the form 
+Φ - c A + c A . 
+(79.1) 
+Substituting this expression in the perturbed equation 
+{ίϊ,+ Ϋ)φ=Εφ% 
+(79.2) 
+we obtain 
+Multiplying this equation on the left by φτ* and 02* in turn, and integrating, 
+we have two algebraic equations: 
+cl(El+Vn-E)+ciVli=0, 
+j 
+CiVn+ct(Et 
++ VM-E) 
+= 0, 
+) 
+Since the operator V is Hermitian, the matrix elements V\\ and VM are 
+real, while Vn = V21* 
+T h e compatibility condition for these equations is 
+I E1+Vu-E 
+Vn 
+1
+=
+o 
+whence 
+Ε = 
+Vu+ Vn)± V[m-Et+ Va- V^+lVul*}. 
+(79.4) 
+This formula gives the required eigenvalues of the energy in the first approxi­
+mation. 
+If the energy values of the two terms become equal at the point r 0 + Sr 
+(i.e. the terms intersect), this means that the two values of Ε given by formula 
+(79.4) are the same. 
+For this to happen, the expression under the radical in 
+(79.4) must vanish. 
+Since it is the sum of two squares, we obtain, as the 
+condition for there to be points of intersection of the terms, the equations 
+S i - ^ + F u - F e - O , 
+F u - 0 . 
+(79.5) 

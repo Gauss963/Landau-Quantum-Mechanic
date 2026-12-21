@@ -1,0 +1,43 @@
+252 The Atom §67
+functions of the initial degenerate level with the given L and S. In this
+approximation we can therefore, as before, regard the absolute values of the
+orbital angular momentum and spin (but not their directions) as being
+zonserved, and characterize the levels by the values of L and S also.
+Thus, as a result of the relativistic effects, a level with given values of L
+and Sis split into a number of levels with different values of J. This splitting
+is called the fine structure (or the multiplet splitting) of the level. As we know,
+J takes values from L+S to |L—S|; hence a level with given L and S is split
+into 2S+1 (if L > S) or 2L+1 (if L < S) distinct levels. Each of these is
+still degenerate with respect to the directions of the vector J; the degree of
+this degeneracy is 27 +1. It is easily verified that the sum of the numbers
+2] +1 for all possible values of J is equal to (2L+1)(2S +1), as it should be.
+There is a generally accepted notation to denote the atomic energy levels
+(or, as they are called, the spectral terms of the atoms), similar to that used
+for the states of individual particles with definite values of the angular
+momentum (§32): states with different values of the total orbital angular
+momentum L are denoted by capital Latin letters, as follows:
+L=012345 6789 10
+SPDFGHIKLMN
+Above and to the left of this letter is placed the number 2S+1, called the
+multiplicity of the term (though it must be borne in mind that this num-
+ber is the number of fine-structure components of the level only when
+L > S).t Below and to the right of the letter is placed the value of the total
+angular momentum J. Thus the symbols ?P,,., *P3/. denote levels with
+L=1,S=},J = }and i.
+§67. Electron states in the atom
+An atom with more than one electron is a complex system of mutually
+interacting electrons moving in the field of the nucleus. For such a system
+we can, strictly speaking, consider only states of the system as a whole.
+Nevertheless, it is found that we can, with fair accuracy, introduce the idea
+of the states of each individual electron in the atom, as being the stationary
+states of the motion of each electron in some effective centrally symmetric
+field due to the nucleus and to all the other electrons. These fields are in
+general different for different electrons in the atom, and they must all be
+defined simultaneously, since each of them depends on the states of all the
+other electrons. Such a field is said to be self-consistent.
+Since the self-consistent field is centrally symmetric, each state of the elec-
+tron is characterized by a definite value of its orbital angular momentum /.
+The states of an individual electron with a given / are numbered (in order
+of increasing energy) by the principal quantum number n, which takes the
+values n = +1, /+2, ... ; this choice of the order of numbering is made in
++ The levels with 2S+1 = 1, 2,3,... are called singlet, doublet, triplet, etc., levels.

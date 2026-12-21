@@ -1,0 +1,48 @@
+580 
+Elastic Collisions 
+§139 
+so that 
+i.e. 
+J φτ-<*·* dV = (4ir/j«) J pe-*-* dV. 
+(139.1) 
+T h e charge density p(r) 
+consists of the electron charges and the charge 
+on the nucleus: 
+ρ = —en(r)+Zeh(r), 
+where en(r) 
+is the electron charge density in the atom. 
+Multiplying by 
+e~
+<Q-
+r and integrating, we have 
+jpe-<*-*dV = 
+jne-**-*dV+Ze. 
+T h u s we obtain for the integral in question the expression 
+f Ifc-H-'dF - _ [ Z - F ( * ) ] , 
+(139.2) 
+where F(q) is defined by the formula 
+F(q) = jne-i*-*dV 
+(139.3) 
+and is called the atomic form factor. It is a function of the scattering angle and 
+of the velocity of the incident electron. 
+Finally, substituting (139.2) in (126.7), we obtain the following expression 
+for the cross-section for the elastic scattering of fast electrons by an atomf: 
+da = < p f i 4 [ Z - * W do. 
+q = ψ - sin 
+(139.4) 
+Let us consider the limiting case qao <ξ 1, where ao is of the order of 
+magnitude of the dimensions of the atom. Small scattering angles correspond 
+to small q: * <^ vo/v9 where vo^hjmao 
+is of the order of magnitude of the 
+velocities of the atomic electrons. 
+Let us expand F(q) as a series of powers of q. T h e zero-order term is 
+J ndV, 
+which is the total number Ζ of electrons in the atom. 
+T h e first-
+t We are neglecting exchange effects between the fast electron which undergoes scattering 
+and the atomic electrons, i.e. we do not symmetrize the wave function of the system. 
+The 
+legitimacy of this procedure is evident: the interference between the rapidly oscillating wave 
+function of the free particle and the wave function of the atomic electrons in the "exchange 
+integral" has the result that the corresponding contribution to the scattering amplitude is 
+small. 

@@ -1,0 +1,46 @@
+§143 Inelastic scattering of slow particles 601
+= (ia/8)Jy(had),
+as it should be.t
+The total elastic scattering cross-section is
+2800)
+a= vatf 26 d0
+not
+é
+= rat;
+the integration can be extended to infinity because of the rapid convergence. This is the
+result to be expected under the conditions stated (cf. (142.8)), and is the same as the
+absorption cross-section, simply the geometrical cross-section of the sphere. The total cross-
+section o, = 27a,
+§143. Inelastic scattering of slow particles
+The derivation of the limiting law of elastic scattering at low energies given
+in §132 can easily be generalized to the case where inelastic processes are
+involved.
+As before, the scattering with / = 0 is the most important at low energies.
+According to the results of §132, the corresponding element of the S-matrix is
+So = e440 = 1+ 2189 = 1 — 2ika.
+The properties of the wave function described in §132 are changed only in
+that the condition imposed on it at infinity (the asymototic form (142.1)) is
+now complex, instead of the real stationary wave which occurs in the case
+of purely elastic scattering. The constant « = —<¢e/c; is therefore complex
+also. The modulus | So | is no longer equal to unity; the condition |So| < 1
+means that the imaginary part of « = a’ +i«” must be negative («” < 0).
+Substituting So in (142.7), we find the cross-sections for elastic and in-
+elastic scattering:
+6, = 4n (a2, (143.1)
+or = 4n|a"|/k. (143.2)
+Thus the elastic scattering cross-section is again independent of velocity, but
+the inelastic cross-section is inversely proportional to the particle velocity—
+the 1/v law (H. A. Bethe 1935). Consequently, as the velocity diminishes,
+inelastic processes become more and more important in comparison with
+elastic scattering.}
++ A similar discussion can be given for the problem of diffraction scattering of fast charged
+particles by a “‘black” nucleus. The limiting value /, must here be determined from the con-
+dition that the shortest distance between the nucleus and a particle moving along a classical
+path in a Coulomb field is just equal to the radius of the nucleus. For /</, we must again
+put Si = 0, and for />l, Si = e*4,, where & are the Coulomb phases given by (135.11).
+See A. I. Akhiezer and I. Ya. Pomeranchuk, Some Problems of Nuclear Theory (Nekotorye
+voprosy teorii yadra), Gostekhizdat, Moscow 1950, §22; Journal of Physics 9, 471. 1945.
+1 The velocity dependence ot the partial reaction cross-sections for various non-zero orbital
+angular momenta / can be determined similarly. It is given by or? ~ k#-, The elastic
+scattering cross-sections 0,'"’ are, as before, proportional to k'', i.e. they decrease more rapidly
+than o,( with the same Jas k + 0.

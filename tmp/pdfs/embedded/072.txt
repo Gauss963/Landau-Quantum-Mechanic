@@ -1,0 +1,48 @@
+§19 
+The current dennty 
+55 
+§19. The current density 
+In classical mechanics the velocity ν of a particle is related to its momentum 
+by ρ = mv. A similar relation holds between the corresponding operators 
+in quantum mechanics, as we should expect. This is easily shown by cal­
+culating the operator ν = r by the general rule (9.2) for the differentiation 
+of operators with respect to time: 
+Φ = (i/A)(#r-r#). 
+t These assertions are not valid for systems in a magnetic field. 
+t It is assumed that the potential energy U does not depend explicitly on the time: the 
+system is either closed or in a constant (non-magnetic) field. 
+are stationary states of negative energy, in which the particle may be found, 
+with a fair probability, at large distances from the origin. 
+This, however, 
+means that there are levels of arbitrarily small negative energy (it must be 
+recalled that the wave functions rapidly tend to zero in the region of space 
+where U > E). Thus, in this case, the discrete spectrum contains an infinite 
+number of levels, which become denser and denser towards the level Ε = 0. 
+If the field diminishes as — 1/r* at infinity, with $ > 2, then there are not 
+levels of arbitrarily small negative energy. T h e discrete spectrum terminates 
+at a level with a non-zero absolute value, so that the total number of levels is 
+finite. 
+Schrodinger's equation for the wave functions φ of stationary states is real, 
+as are the conditions imposed on its solution. Hence its solutions can always 
+be taken as real.f T h e eigenfunctions of non-degenerate values of the energy 
+are automatically real, apart from the unimportant phase factor. 
+For φ* 
+satisfies the same equation as φ, and therefore must also be an eigenfunction 
+for the same value of the energy; hence, if this value is not degenerate, φ and 
+φ* must be essentially the same, i.e. they can differ only by a constant factor 
+(of modulus unity). T h e wave functions corresponding to the same de­
+generate energy level need not be real, however, but by a suitable choice of 
+linear combinations of them we can always obtain a set of real functions. 
+T h e complete (time-dependent) wave functions Ψ are determined by an 
+equation in whose coefficients i appears. This equation, however, retains the 
+same form if we replace t in it by — t and at the same time take the complex 
+conjugate.! Hence we can always choose the functions Τ in such a way that 
+Ψ and Ψ* differ only by the sign of the time. 
+As is well known, the equations of classical mechanics are unchanged by 
+time reversal, i.e. when the sign of the time is reversed. In quantum mechanics, 
+the symmetry with respect to the two directions of time is expressed, as we 
+see, in the invariance of the wave equation when the sign of t is changed and 
+Ψ is simultaneously replaced by Ψ*. However, it must be recalled that this 
+symmetry here relates only to the equation, and not to the concept of 
+measurement itself, which plays a fundamental part in quantum mechanics 
+(as we have explained in detail in §7). 

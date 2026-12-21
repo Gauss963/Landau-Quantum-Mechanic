@@ -1,0 +1,43 @@
+§113 An atom in a magnetic field 467
+energy levels, in this case the fine-structure intervals of the level, which
+are small quantities. We have remarked in §38 that the correctidn to the
+normal level in the second approximation is always negative. Hence the
+magnetic moment in the normal state is positive, i.e. an atom in the normal
+state with J = 0, L = S # 0 is paramagnetic.
+In strong magnetic fields, where yo H is comparable with or greater than
+the intervals in the fine structure, the splitting of the levels differs from
+that predicted by formulae (113.6), (113.7); this phenomenon is called the
+Paschen-Back effect.
+The calculation of the energy of the splitting is very simple in the case
+where the Zeeman splitting is large in comparison with the intervals in the
+fine structure but still, of course, small compared with the distances between
+the different multiplets (when it may be shown that we can, as before, neglect
+the third term of the Hamiltonian (113.2) in comparison with the second).
+In other words, the energy in the magnetic field considerably exceeds the
+spin-orbit interaction.t Hence we can neglect this interaction in the first
+approximation. The projections M, and Mg of the orbital angular momen-
+tum and spin are then conserved, as well as the projection of the total angular
+momentum, so that the splitting is given by the formula
+AE = ppH(Mz+2Ms). (113.13)
+The multiplet splitting is superposed on the splitting in the magnetic
+field. It is determined by the mean value of the operator AL . § (72.4) with
+respect to the state with the given M,, Mg (we are considering the multi-
+plet splitting due to the spin-orbit interaction). For a given value of one of
+the angular momentum components, the mean values of the other two are
+zero. Hence L.S = M, Mg, so that the energy of the levels is given in
+the next approximation by the formula
+AE = pe(M,+2Ms)+AMLMs. (113.14)
+The calculation of the Zeeman effect in the general case of any type of
+coupling (not LS) is not possible. We can say only that the splitting (in a
+weak field) is linear with respect to the field and proportional to the projection
+My, of the total angular momentum, i.e. it has the form
+AE = prgnsHMy, (113.15)
+where the gay are some coefficients characterizing the term in question; 7
+denotes the assembly of all the quantum numbers, except J, which charac-
+terize the term. Though these coefficients cannot be calculated separately, it
+is possible to obtain a formula, useful in applications, which gives their sum
+taken over all possible states of the atom with the given electron configuration
+and total angular momentum.
++ For intermediate cases, where the effect of the magnetic field is comparable with the spin-
+orbit interaction, the splitting cannot be calculated in a general form; the calculation for S = 4
+is given in Problem 1

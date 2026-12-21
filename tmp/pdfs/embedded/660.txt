@@ -1,0 +1,61 @@
+§151 
+Scattering of neutrons 
+643 
+This gives the following expression for the averaged cross-section: 
+d a n = Λ/**£Γ |ΣΤΝβ«<ΛΙβ",*"*|0>|2 + 
+PL 
+*la 
+^ i 2 ^ ^ a 2| < n | , - « ^ . | 0 > | 2 j d o . 
+PROBLEM 2. 
+Apply formula (151.3) to the scattering of slow neutrons by parahydrogen 
+and orthohydrogen (J. Schwinger and E. Teller 1937). 
+SOLUTION. 
+Before the matrix elements of the spin operators are taken, the expression 
+(151.3) for the scattering by a hydrogen molecule is 
+άση 
+= l$£|a< n|e-i*'/2 + 
+f<v/2|o>] 
++ 
+9 Ρ 
++ 63 . <η|ΐι*-<<·''2 + ί 2 ί<*'/2|0>|2 do, 
+(1) 
+* - έ ( 3 / • + / " ) . 
+b 
+-/+-/-. 
+± r/2 being the radius vectors of the two nuclei in the molecule relative to their centre of mass. 
+T h e rotational and vibrational states of the molecule are defined by the quantum numbers 
+Κ, Μκ, ν (which are together-represented by η in (1)). In the electron ground state of the 
+Ha molecule, even values of Κ are possible only for a total nuclear spin 7 = 0 (parahydrogen), 
+and odd values of Κ only for 7 = 1 (orthohydrogen) (see §86). W e must therefore distin­
+guish two cases: (1) transitions between rotational states with values of Κ of the same parity, 
+which are possible only for unchanged 7 (ortho-ortho and para-para transitions), (2) tran­
+sitions between states with values of Κ of different parity, which are possible only when 7 
+changes (ortho-para and para-ortho transitions). In the first case we have 
+<«|*-<«·'/2|0> = <Λ|«<*··'2|0> = <n|cos J q . r|0>; 
+it should be remembered that the rotational wave function is multiplied^by ( — \ ) K when the 
+sign of r is changed. T h e spin operator in (1) then becomes 2 a 4 - 6 s . I, where I = ii + ia. 
+This operator is diagonal with respect to 7, in accordance with the above discussion. T h e 
+square (2a + 6 s . I ) 2 is averaged, as in Problem 1, giving 
+4e* + J62/(/+l). 
+T h e result is 
+d o n = l£L|<n|cos Aq. r | 0 > J * [ ( 3 / ' + / " ) a- h / ( / + 1 
+-)*] do. 
+(2) 
+In the second case 
+<«|e<*r'2|0> = - (n\e"»-r/2|0> 
+= i'<«|sin Jq . r|0>, 
+and the spin operator in (1) becomes s.(ii —12); 
+it has only matrix elements which are non-
+diagonal with respect to I. T h e squared moduli of these elements, summed over all possible 
+values of the component of the total spin Γ in the final state, are calculated as the mean values 
+(diagonal elements) of the square [s.(i, — i 2) ] 2 (see the first footnote to §140): 
+[ s . ( i , - i 2) ] 2- i ' j ( i i - i 2) 2 
+- « 3 - 7 ( 7 + 1 ) ] . 
+T h e result is 
+d a n = (l)(3)i£-|<«!sin J q . r i U > | 2 ( / d o , 
+(3) 
+9/> 
+where the coefficient 1 appears tor ortho-para transitions and the coefficient 3 for para-ortho 
+transitions. 
+If the neutrons are so slow that their wavelength is large even compared with the size of 
+the molecule, then we can put cos(^q.r) = 1, sin(iq.r) = 0 in the matrix elements in (2) 

@@ -1,0 +1,46 @@
+496 Nuclear Structure §120
+PROBLEMS
+PRopLeM 1. Express the quadrupole moment Q of a rotating nucleus in terms of the
+quadrupole moment Q, relative to axes fixed to the nucleus (A. Bohr 1951)
+SoLUTION. The operator of the quadrupole moment tensor of a rotating nucleus is given
+in terms of Qo by
+Qi = AOo(nom — 45a);
+this is a symmetrical tensor with zero trace, formed from the components of the unit vector
+n along the axis of the nucleus, and Qzr = Qo. The averaging with respect to the rotational
+state of the nucleus is effected similarly to the solution in §29, Problem (with the difference
+that mJ; =, not zero), and leads to an expression of the form (75.2) with
+302-J(J+1)
+“QU+3041)
+For the ground state of a nucleus with 2 = J we obtain
+(2J-1)d
+(29+3)041)°
+As J increases, the ratio Q/Qo tends to 1, but only slowly.
+Q= Oo
+PROBLEM 2. Determine the magnetic moment in the ground state of a nucleus with
+Nak
+SoLution. In this case the magnetic moment operator can be written by means of the
+operator @ introduced in the text, in the form
+fi=2u'6+¢K, K =J-a.
+The subsequent calculation is similar to that in the text. If the value J = } corresponds to
+the ground level of the nucleus (and K = J—} = 0), we have u = y’; if in the ground state
+J = 3/2 (and K = J+4 = 2), then wp = (9g¢,—3y')/S.
+ProBLeM 3. Determine the energies of the first few levels of the rotational structure of
+the ground state of an even-even nucleus having ellipsoidal symmetry
+SoLuTION. The ground state of an even-even nucleus corresponds to the most symmetrical
+wave function of the ‘fixed’? nucleus, i.e. the function whose symmetry corresponds to the
+representation A of the group Dz. There are therefore altogether 4/+1 (for even J) or
+(J—1) (for odd J) different levels for a given value of J. For J = 2 they are given by formula
+(7) in §103, Problem 3, and for J = 3 by formula (8) in §103, Problem 4.
+§120. Isotopic shift
+The specific properties of the nucleus (finite mass, dimensions, spin)
+which distinguish it from a fixed point centre of a Coulomb field have a
+certain influence on the electron energy levels of the atom.
+One such effect is called the tsotopic shift of levels, that is, a change in the
+energy of a level from one isotope of an element to another. In practice,
+of course, what is of interest is not the change in energy of one level but the
+change in the distance between two levels observed as a spectral line. For
+this reason we must in practice consider not the energy of the entire electron
+envelope of the atom but only the part due to the electron involved in the
+transition in question.
+In light atoms the isotopic shift is due mainly to the finite mass of the
+nucleus. When the motion of the nucleus is taken into account a term

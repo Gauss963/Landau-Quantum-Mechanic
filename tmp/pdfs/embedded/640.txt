@@ -1,0 +1,54 @@
+§147 
+Behaviour of cross-sections near the reaction threshold 
+623 
+Coulomb attraction forces act between the particles A and B, rR0+ is the 
+Coulomb wave function which is asymptotically proportional to eik*r at 
+infinity. 
+In a Coulomb repulsion field this function is given by the sum 
+Go + iFo, with Go and Fo as in (138.4) and (138.7). T h e change to an attractive 
+field is effected by simultaneously reversing the signs of k and r.f Making 
+this change and calculating the logarithmic derivative (see §138), we havej 
+>-{z^-ThHid+i-rJ}\ 
+<i47U) 
+Here k0 is assumed real, so that the formula pertains to the region above the 
+threshold. For k0-* 0, the first term in (147.13) tends to i, and the second 
+tends to zero (see the fourth footnote to § 138). Thus we have above the thresh­
+old 
+λ = ί (E>Et). 
+(147.14) 
+T h e passage to the region below the threshold is achieved by replacing k by x#c, 
+which gives from (147.13) with κ 
+Oil 
+λ = - cot(ir/*fc) (E < Et). 
+(147.15) 
+These formulae solve the problem under consideration. 
+T h e elastic 
+scattering cross-section is 
+σβ = πΑα-2|5αα-1|2. 
+Above the threshold we have 
+Saa = Y^<?u ( £ > 
+(147.16) 
+like the reaction cross-section, the scattering cross-section is constant in this 
+region. T h e condition \Saa\ < 1 signifies that im β > 0. 
+Below the threshold 
+Saa = 
+I 
+)' 
+\ 
+(147.17) 
+This expression has an infinite number of resonances whose density increases 
+towards the point Ε = Et. T h e resonance energies are the roots of the 
+expression 
+Saa = ~ 1, i.e. re * l'*(j3-tan (ΤΓ/Κ&)] = 0; 
+t In what follows we use Coulomb units. T h e change in sign of k and r corresponds 
+formally to a change in sign of the Coulomb unit of length. 
+X T o simplify the subsequent formulae, we omit from the expression in the braces the real 
+constant —log 2r 0 —2C, which is independent of kt; this amounts to an unimportant re­
+definition of the complex quantity β and the real quantity i? in (147.12). 
+II T h e first term in (147.13) gives — £ cot 
++ £*. and the expression in the braces tends 
+to £ π cot(w/K&) + -£ιπ. 
+Here we have used the formula «/»(*)— 0(— x) = — η cot π χ — 1/x, 
+which can be obtained by logarithmic differentiation of the well-known relation Γ ( χ ) Γ ( — * ) — 
+— nix sin irx, and the limiting expression ψ(χ) ^ log x — \j2x as χ 
+oo. 

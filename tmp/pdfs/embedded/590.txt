@@ -1,0 +1,81 @@
+§137 
+Collmons of like particles 
+573 
+first suppose that the spin s of the particles is half-integral. 
+Then the 
+probability that the system of two colliding particles will have even S is 
+s(2s + 1 )/(2s + 1 )
+2 = sf(2s + 1), while the probability of odd 5 is (s + 1 )/(2s + 1). 
+Hence the cross-section is 
+s 
+s+l 
+da = - — - do,+-—- 
+da«. 
+(137.4) 
+2s+l 
+2s+l 
+v 
+' 
+Substituting here (137.2), (137.3), we obtain 
+do 
+= { | / ( * ) | 2 + | / (
+π^ 
+do. 
+Similarly, we find for integral s 
+da = 
+{ | / ( * ) |
+2 + | / ( π - * ) | Η ^ 
+(137.6) 
+As an example, we shall write out the formulae for the collision of two 
+electrons interacting by Coulomb's law (U = e2/r). Substitution of the 
+expression (135.9) in the formula (137.5) with s = £ gives (in ordinary units), 
+after a simple calculation, 
+da = Λ—^ 
+Γ—— 
+Η 
+cost— logtanH^l do, 
+W >
+2 / 
+LsinH0 
+cos*tf 
+sin
+2i0cos
+2i0 
+\Hv
+ 
+6 
+/ J 
+(137.7) 
+where we have introduced the mass m 0 of the electron in place of the reduced 
+mass m = £m 0. This formula is considerably simplified if the velocity is 
+so large that e2 ^ vh; we notice that this is just the condition for perturba­
+tion theory to be applicable to a Coulomb field. T h e n the cosine in the third 
+term can be replaced by unity, and we have 
+/ 
+2 *
+2\
+24 - 3 s i n
+20 
+da « ( 
+) 
+do. 
+(137.8) 
+\moW 
+sin<0
+ 
+v
+ 
+' 
+T h e opposite limiting case, e2pvh, 
+corresponds to the passage to the limit 
+of classical mechanics (see the end of §127). In formula (137.7) this transition 
+occurs in a very curious way. For e2 > vh, the cosine in the third term in the 
+square brackets is a rapidly oscillating function. 
+For any given 0, formula 
+(137.7) gives for the scattering cross-section a value which in general differs 
+considerably from the Rutherford value. 
+However, on averaging over even 
+a small range of values of 0, the oscillating term in (137.7) vanishes, and we 
+obtain the classical formula. 
+All the above formulae for the cross-section refer to a system of co­
+ordinates in which the centre of mass is at rest. T h e transition to a system 

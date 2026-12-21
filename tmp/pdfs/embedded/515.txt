@@ -1,0 +1,49 @@
+498 
+Nuclear Structure 
+§121 
+is the proton mean square radius of the nucleus; for a uniform distribution 
+of protons in the nucleus, r 2 = 3/?2/5, where R is the geometrical radius of 
+the nucleus. The isotopic shift of the level is given by the difference of the 
+expressions (120.3) for the two isotopes. 
+In §71 an estimate has been given of 0(0), and it was shown to depend on 
+the atomic number (assumed large) as \/Z. 
+Hence the splitting (120.3) is 
+proportional to R2Z2. 
+§121. Hyperfine structure of atomic levels 
+Another effect in atoms due to the properties of the nucleus is the splitting 
+of atomic energy levels as a result of the interaction of electrons with the 
+spin of the nucleus. This is called the hyperfine structure of the levels. On 
+account of the weakness of this interaction the intervals in the hyperfine 
+structure are very small, even in comparison with those in the fine structure. 
+Hence the hyperfine structure must be considered separately for each com­
+ponent of the fine structure. 
+The spin of the nucleus will be denoted in this section (in accordance with 
+the notation usual in atomic spectroscopy) by i, the notation J being retained 
+for the total angular momentum of the electron envelope of the atom. The 
+total angular momentum of the atom (including the nucleus) is denoted 
+by F = J-+i. 
+Each component of the hyperfine structure is described by a 
+definite value of this angular momentum. According to the general rules for 
+addition of angular momenta, the quantum number F takes the values 
+F = 7 + i , 7 + i - l l . . . , | 7 - f | > 
+(121.1) 
+so that each level with given / is split into 2i + 1 components if i < / , or 
+27+1 i f « > y. 
+Since the mean distances r between the electrons in the atom are large 
+compared with the radius R of the nucleus, an important part in the hyperfine 
+splitting is played by the interaction of the electrons with the lowest-order 
+multipole moments of the nucleus. These are the magnetic dipole and electric 
+quadrupole moments; the mean dipole moment is zero (see §75). 
+The magnetic moment of the nucleus is of the order of ^ u c 
+~eRvnuc/c, 
+where vnuc 
+are the velocities of the nucleons in the nucleus. The energy of 
+integral over an infinitely remote surface is zero. But Λ 0 / 0 = — 4πδ(Γ), 
+and r28(r) = 0 for all r. 
+According to the electrostatic Poisson's equation, 
+/\φ = — 4?7p, and in this case ρ is the density of the electric charge distribu­
+tion in the nucleus. The final result is 
+Δ£ = § 7 ^ 2 ( 0 ) 2 ^ 
+(120.3) 
+where 
+r2 = ( l / Z e ) J p r 2 d F 

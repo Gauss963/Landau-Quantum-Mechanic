@@ -1,0 +1,60 @@
+256 
+The Atom 
+§68 
+and so 
+L+φ = ν'2(α-ό)ψοη 
+= 0. 
+Hence a — b = 0, and using also the normalization condition, we have a = b = £· 
+T h e wave functions of states with ML < L are obtained from those found above by apply-
+§68. Hydrogen-like e n e r g y levels 
+The only atom for which Schrodinger's equation can be exactly solved 
+is the simplest of all atoms, that of hydrogen. The energy levels of the hydro­
+gen atom, and of the ions H e
++, Li++, ... which each have only one electron, 
+are given by Bohr's formula (36.10) 
+Here Ze is the charge on the nucleus, Μ its mass, and m the mass of the elec­
+tron. We notice that the dependence on the mass of the nucleus is only very 
+slight. 
+T h e formula (68.1) does not take account of any relativistic effects. 
+In 
+this approximation there is an additional (accidental) degeneracy, peculiar 
+to the hydrogen atom, of which we have already spoken in §36; for a given 
+principal quantum number n, the energy is independent of the orbital angular 
+momentum /. 
+Other atoms have states whose properties recall those of hydrogen. 
+We 
+refer to highly excited states, in which one of the electrons has a large principal 
+quantum number, *nd so is mostly at large distances from the nucleus. 
+The 
+motion of such an electron can be regarded, to a certain approximation, as 
+motion in the Coulomb field of the rest of the atom, whose effective charge is 
+unity. 
+T h e values of the energy levels thus obtained are, however, too in­
+exact; it is necessary to apply to them a correction to take account of the devia­
+tion of the field from the pure Coulomb field at small distances. T h e nature 
+of this correction is easily ascertained from the following considerations. 
+Since the states with large quantum numbers are quasi-classical, the energy 
+levels can be determined from Bohr and Sommerfeld's quantization rule 
+(48.6). The deviation from the Coulomb field at distances from the nucleus 
+small compared with the "orbit radius" can be formally allowed for by an 
+alteration in the boundary condition imposed on the wave function at 
+r = 0. This brings about a change in the constant γ in the quantization 
+condition for radial motion. Since this condition is otherwise unchanged, 
+we can conclude that we obtain for the energy levels an expression which 
+differs from that for hydrogen in that the radial, that is, the principal, quantum 
+number η is replaced by η + Δ;, where Δ/ is some constant (known as 
+Rydberg's correction): 
+ing to them the operator 
+(68.1) 
+(68.2) 
+mZ2e* 
+1 
+Ε = 
+.—. 
+2h\\ + mlM) 
+ir 
+me* 
+1 
+= 
+~ 2 # ( π + Δ , )
+2' 

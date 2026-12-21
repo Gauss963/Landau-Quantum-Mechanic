@@ -1,0 +1,43 @@
+§93 
+Point groups 
+365 
+<7 
+F I G . 34 
+If, on the other hand, η is even (n = 2p), only every alternate plane can 
+be interchanged by successive rotations C2p; two adjacent planes cannot be 
+carried into each other. T h u s there are two sets of ρ equivalent planes, and 
+accordingly two classes of p elements (reflections) each. Of the rotations 
+about the axis, C2p2p = Ε and C2pp = C2 each form a class by themselves, 
+while the remaining 2p —2 rotations are conjugate in pairs and give another 
+— 1 classes, each of two elements. 
+T h e group C2p 
+v thus nas p + 3 classes 
+altogether. 
+V. Dn groups 
+If we add to an axis of symmetry of the nth order an axis of the second 
+order perpendicular to it, this involves the appearance of a further η —1 
+such axes, so that there are altogether η horizontal axes of the second order, 
+intersecting at angles π/π. T h e resulting group Dn contains In elements: 
+η rotations about an axis of the nth order, and η rotations through an angle 
+π about horizontal axes (we shall denote the latter by £/2, reserving the notation 
+Ct for a rotation through an angle π about a vertical axis). Fig. 34 shows, as 
+an example, the systems of axes for the groups D 3 and D 4. 
+In an exactly similar manner to case IV, we may verify that the axis of the 
+nth order is bilateral, while the horizontal axes of the second order are all 
+equivalent if η is odd, or form two non-equivalent sets if η is even. 
+Con­
+sequently, the group D2p has the followingp + 3 classes: E} 2 classes each of 
+ρ rotations U2, the rotation C 2, a n d p —1 classes each of two rotations about 
+the vertical axis. T h e group Dfcp+i, on the other hand, has p+2 
+classes: 
+E9 2p + l rotations £/a, and p classes each of two rotations about the vertical 
+axis. 
+An important particular case is the group D 2. 
+Its system of axes is 
+composed of three mutually perpendicular axes of the second order. This 
+group is also denoted by V. 
+symmetry are equivalent, and the reflections in them belong to a single class. 
+Among rotations about the axis there are 2p operations apart from the identity, 
+and these are conjugate in pairs, forming p classes each of two elements 
+(t?*p+i* and C 2 p+i~*, k = 1, 2, ... ,/>); moreover, Ε forms an extra class. 
+Thus there a r e / ) + 2 classes altogether. 

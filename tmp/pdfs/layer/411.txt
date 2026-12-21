@@ -1,0 +1,47 @@
+394 The Theory of Symmetry 999
+result we obtain a set of elements forming some fictitious point symmetry
+group, whose order is twice that of the original group; such groups we shall
+call double point groups. The two-valued representations of the actual point
+group will clearly be one-valued (i.e. true) representations of the correspond-
+ing double group, so that they can be found by the usual methods.
+The number of classes in the double group is greater than in the original
+group (but not, in general, twice as great). The element Q commutes with all
+the other elements of the group,t and hence always forms a class by itself. If
+the axis of symmetry is bilateral, the elements C,,* and C,2"-* = OC,"-* are
+conjugate in the double group. Hence, when axes of the second order are
+present, the distribution of the elements among classes depends also on
+whether these axes are bilateral (in ordinary point groups this is unimportant,
+since C, is the same as the opposite rotation C,~).
+Thus, for instance, in the group T the axes of the second order are equiva-
+lent, and each of them is bilateral, while the axes of the third order are equiva-
+lent but not bilateral. Hence the 24 elements of the double group} T” are
+distributed in seven classes: E, Q, the class of three rotations C, and three
+C,Q, and the classes 4C;, 4C;?, 4C,Q, 4C,°0.
+The irreducible representations of a double point group include, firstly,
+representations which are the same as the one-valued representations of the
+simple group (a unit matrix corresponding to both Q and E); secondly,
+the two-valued representations of the simple group, a negative unit matrix
+corresponding to Q. It is these latter representations in which we are now
+interested.
+The double groups C,’ (n = 1, 2, 3, 4, 6) and S,’, like the corresponding
+simple groups, are cyclic.|| All their irreducible representations are one-
+dimensional, and can be found without difficulty as shown in §95.
+The irreducible representations of the groups D,’ (or C,,', which are
+isomorphous with them) can be found by the same method as for the cor-
+responding simple groups. These representations are given by functions
+of the form e***#, where ¢ is the angle of rotation about an axis of the nth
+order, and is given half-integral values (the integral values correspond to
+the ordinary one-valued representations). Rotations about horizontal axes
+of the second order change these functions into one another, while the rota-
+tion C,, multiplies them by e*?**#/*,
+It is a little less easy to find the representations of the double cubic groups.
+The 24 elements of the group T” are. divided among seven classes. Hence
+there are altogether seven irreducible representations, of which four are
+the same as those of the simple group T. The sum of the squared dimensions
+of the remaining three representations must be 12, and hence we find that
+they are all two-dimensional. Since the elements C, and C,Q belong to the
++ This is obvious for rotations and inversion; for a reflection in a plane, it follows since the
+reflection can be represented as the product of an inversion and a rotation.
+t We distinguish the double groups by primes to the symbols for the ordinary groups.
+‘The groups Sy’ = Cy’, Se’ = Cay’, however, which contain the inversion J, are Abelian
+but not cyclic

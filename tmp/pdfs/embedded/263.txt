@@ -1,0 +1,61 @@
+246 
+Identity 
+of Particles 
+§64 
+replacing the operator άχ+άχ by its eigenvalues (64.9), we have for the energy 
+levels of the system the expression 
+Ε = Σ £,ΛΓ„ 
+i 
+a trivial result which could have been foreseen. 
+The formalism which we have developed can be put in a more compact 
+form by introducing the φ-operators-f 
+φ(ξ) = Σφ((ξ)ά0 
+^ ( ί ) = ? ^ · ( ί ) ά > 
+(64.20) 
+where the variables ξ are regarded as parameters. 
+By what has been said 
+above concerning the operators du dt
++
+y 
+it is clear that the operator φ de­
+creases the total number of particles in the system by one, while φ~ increases 
+it by one. 
+It is easy to see that the operator ψ+(ξο) creates a particle at the point £o-
+For the result of the action of the operator df is to create a particle in a state 
+with wave function φχ{ξ). 
+Hence it follows that the result of the action of 
+the operator ψ+(ξο) 
+is to create a particle in a state with wave function 
+Σ φχ*(ξ)Φι(ξο) 
+= δ(£-£ο),
+ 
+wh i c h corresponds to a particle with definite 
+values of the coordinates (and spin). Here we have used formula (5.12). J 
+The commutati η rules for the φ operators are obtained at once from those 
+for the operators au 
+kokn-knki) 
+=  o, 
+(64.21) 
+knt-in-Hnki) 
+= ? Φ ^ Φ ^ Π 
+= δ ( ί - η · 
+(64.22) 
+The second-quantized operator 
+can be written by means of the 
+φ operators in the form 
+= J Πξ)/
+α>Φ(ξ)άξ 
+(64.23) 
+where it is understood that the operator / Μ acts on functions of the para­
+meters ξ in ψ(ξ). 
+For, substituting φ and ψ+ in the form (64.20) and using 
+the definition (64.3), we return to (64.13). Similarly, (64.15) becomes 
+/*2> = \ JJ φ-(ξ)^(η/
+(2)Φ(ΠΦ(ξ) di df. 
+(64.24) 
+t Note the analogy between (64.20) and the expansion 
+φ = Σαίφί 
+of any wave function in terms of a complete set of functions. Here it is "re-quantized", and 
+this is the reason for the term second quantization 
+method, 
+t δ(ξ — ξο) conventionally denotes the product 

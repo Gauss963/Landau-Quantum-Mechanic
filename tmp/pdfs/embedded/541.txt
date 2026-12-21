@@ -1,0 +1,49 @@
+524 
+Elastic Collisions 
+§127 
+f The relation between θ and ρ given by (127.S) may not be one-to-one; more than one 
+value of ρ may correspond to the same value of Θ. In such a case, the amplitude f (Θ) is given 
+by the sum of (127.6) with the appropriate values of /0. At extrema of θ(ρ) the derivative 
+άρΙάθ and therefore the classical differential cross-section dc/do become infinite; near such 
+an angle, the classical approximation is of course invalid (see Problem 2). 
+d a = 2πρ dp. 
+T h u s the conditions for classical scattering through a given angle 0 are 
+that the value of / for which (127.3) holds should be large, and that δ; should 
+also be large for this value of /.f This latter condition has a simple inter­
+pretation. If we can speak of classical scattering through an angle 0 when 
+the particle is incident at an impact parameter p, it is necessary that the 
+quantum-mechanical indeterminacies of these two quantities should be 
+relatively small: Δρ <ξ ρ, Δ0 < 0. T h e indeterminacy in the scattering 
+angle is of the order of magnitude Δ0 ~ Δρ//>, where p is the momentum of 
+the particle and Δ/> is the indeterminacy in its transverse component. Since 
+Δ/> ~ Α/Δρ > Λ/ρ, we have Δ0 > hjpp, and thus 
+0 > hlpmv. 
+(127.8) 
+Replacing the angular momentum mpv 
+by hi, we obtain ΘΙ > 1, which is 
+the same as &i > 1 (since Si ~ /0, as we see from (127.3)). 
+T h e classical angle of deviation of the particle can be estimated as the 
+ratio of the transverse momentum increment Δ/> during the * 'collision time" 
+τ ~ p/v and the original momentum mv. 
+T h e force acting on the particle at a 
+distance ρ is F = - d t / ( p ) / d p ; hence Δρ ~ Fp/vt so that 0 ~ Fp/mv2. This 
+estimate is strictly valid only if 0 ^ 1, but it can be applied to give an order 
+of magnitude even if 0 ~ 1. Substitution in (127.8) gives the condition for 
+quasi-classical scattering in the form 
+| F | p 2 > hv. 
+(127.9) 
+This inequality must hold for all values of ρ such that \ U(p)\ £ E. 
+If the field U(r) decreases more rapidly than 1/r, the condition (127.9) 
+always ceases to be satisfied for sufficiently large p. 
+Small 0, however, 
+correspond to large p; thus scattering through sufficiently small angles is 
+never classical. If, on the other hand, the field decreases less rapidly than 
+1 /r, the scattering through small angles is classical; whether the scattering 
+through large angles is classical in this case depends on the behaviour of the 
+field at small distances. 
+For a Coulomb field, U = α/r, the condition (127.9) is satisfied if α > 
+hv. 
+This is the opposite condition to that for which the Coulomb field can be 
+regarded as a perturbation. We shall see, however, that the quantum theory of 
+scattering in a Coulomb field leads to a result which, as it happens, is always 
+in agreement with the classical result. 

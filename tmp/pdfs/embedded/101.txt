@@ -1,0 +1,67 @@
+84 
+Angular Momentum 
+§26 
+For instance, 
+Uy-yU 
+= ( i / A ) 0 # . - * / , ) y - j < ) - / . - ^ , ) ( i / * ) 
+All the relations (26.3) can be written in tensor form as follows: 
+{/<,**} = **iki*h 
+(26.4) 
+where 
+is the antisymmetric unit tensor of rank three,f and summation is 
+implied over those suffixes which appear twice (called dummy 
+suffixes). 
+It is easily seen that a similar commutation rule holds for the angular 
+momentum and linear momentum operators: 
+{Lfa} = "ihih 
+(26.5) 
+By means of these formulae, it is easy to find the rules for commutation of 
+the operators lx, /y, lt with one another. We have 
+h(tjv-tjx) 
+= Z,(^.-^,)-(^.-*?.)/« 
+= -iypz+ixpv 
+= 
+T h u s 
+{/„/.} - 
+{/«/.} = «Λ. (Uv) = 4, 
+(26.6) 
+or 
+{U*} 
+= » U 
+(26.7) 
+Exactly the same relations hold for the operators L x
+yL y
+jL t of the total 
+angular momentum of the system. 
+For, since the angular momentum oper­
+ators of different individual particles commute, we have, for instance, 
+?4ν?4*~~?4ι?^αν
+ = ^(taJag—!aJay) 
+= ιΣ / α χ. 
+β 
+α 
+α 
+β 
+α 
+α 
+T h u s 
+{ L v
+tL t } = i L x t 
+{L„Lx}=iLv1 
+{ L x , l v } = i l t . 
+( 2 6 . 8 ) 
+T h e relations (26.8) show that the three components of the angular momen­
+tum cannot simultaneously have definite values (except in the case where all 
+three components simultaneously vanish: see below). In this respect the 
+angular momentum is fundamentally different from the linear momentum, 
+whose three components are simultaneously measurable. 
+t T h e antisymmetrtc 
+unit tensor of rank three, etki (also called the unit axial 
+tensor), is 
+defined as a tensor antisymmetric in all three suffixes, with e i u = 1. It is evident that, of 
+its 27 components, only 6 are not zero, namely those in which the suffixes i, k, I form some 
+permutation of 1, 2, 3. Such a component is -Hi if the permutation i, A, / is obtained from 
+1, 2, 3 by an even number of transpositions of pairs of figures, and is —1 if the number of 
+transpositions is odd. Clearly eacieuem =* 2Bim, eucieuei = 6. T h e components of the vector 
+C « A Χ Β which is the vector product of the two vectors A and Β can be written by means 
+of the tensor etti in the form 

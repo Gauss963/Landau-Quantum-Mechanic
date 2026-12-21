@@ -1,0 +1,59 @@
+106 
+Motion in a Centrally Symmetric Field 
+§33 
+energy, it is convenient to introduce the wave number 
+k=pjh = V(2mE)lh. 
+(33.1) 
+T h e wave function of a state with angular momentum / and projection 
+thereof m has the form 
+**** - * „ ( r ) y l m( M ) . 
+(33.2) 
+where the radial function is determined by the equation 
+2 
+Γ 
+/(/+1)Ί 
+* « " + - * « ' + [ * * — ^ J * « 
+β
+ 
+0 
+(33.3) 
+(equation (32.8) with U(r) 
+= 0). T h e wave functions φ/dm for the continuous 
+(with respect to k) spectrum satisfy the conditions of normalization and 
+orthogonality: 
+j Φΐοΐ'Μ*Φ)οΐτηάν 
+= Sz/-Smm.δ2—~)" 
+T h e orthogonality for different /, /' and m, m' is ensured by the angular func­
+tions. T h e radial functions must be normalized by the condition 
+Jr*Rk.tRu 
+dr = δ ( ^ ) 
+= 2πδ(Α'-Α). 
+(33.4) 
+If we normalize the wave functions, not on the "Ηβπ scale", but on the 
+"energy scale", i.e. by the condition 
+j T * R B . , R B , d r 
+= S ( F - E ) , 
+ο 
+then, by the general formula (5.14), we have 
+RBI 
+= J W ( l / 2 * ) V ( d A / d £ ) = {\IH)V(ml2nk)RKL. 
+(33.5) 
+For / ·= 0, equation (33.3) can be written 
+its solution finite for r = 0 and normalized by the condition (33.4) is (cf. 
+(21.9)) 
+R
+k0 = l™±. 
+(33.6) 
+r 
+T o solve equation (33.3) with / Φ 0, we make the substitution 
+*w - 
+* * χ » 
+(33.7) 
+For x k| we have the equation 
+-
+^
++
+^
+« 
+= 0; 
+dr* 

@@ -1,0 +1,116 @@
+vi 
+Contents 
+§29. 
+Matrix elements of vectors 
+92 
+§30. 
+Parity of a state 
+96 
+§31. 
+Addition of angular momenta 
+99 
+V. 
+M O T I O N IN A CENTRALLY SYMMETRIC FIELD 
+§32. 
+Motion in a centrally symmetric field 
+102 
+§33. 
+Spherical waves 
+105 
+§34. 
+Resolution of a plane wave 
+112 
+§35. 
+Fall of a particle to the centre 
+114 
+§36. 
+Motion in a Coulomb field (spherical polar coordinates) 
+117 
+§37. 
+Motion in a Coulomb field (parabolic coordinates) 
+129 
+VI. 
+PERTURBATION THEORY 
+§38. 
+Perturbations independent of time 
+133 
+§39. 
+The secular equation 
+138 
+§40. 
+Perturbations depending on time 
+142 
+§41. 
+Transitions under ζ perturbation acting for a finite time 
+146 
+§42. 
+Transitions under the action of a periodic perturbation 
+151 
+§43. 
+Transitions in the continuous spectrum 
+154 
+§44. 
+The uncertainty relation for energy 
+157 
+§45. 
+Potential energy as a perturbation 
+159 
+VII. 
+T H E QUASI-CLASSICAL CASE 
+§.o. 
+The wave function in the quasi-classical case 
+164 
+§47. 
+Boundary conditions in the quasi-classical case 
+167 
+§48. 
+Bohr and Sommerfeld's quantization rule 
+170 
+§49. 
+Quasi-classical motion in a centrally symmetric 
+field 
+175 
+§50. 
+Penetration through a potential barrier 
+179 
+§51. 
+Calculation of the quasi-classical matrix elements 
+185 
+§52. 
+The transition probability in the quasi-classical case 
+191 
+§53. 
+Transitions under the action of adiabatic perturbations 
+195 
+VIII. 
+SPIN 
+§54. 
+Spin 
+199 
+§55. 
+The spin operator 
+203 
+§56. 
+Spinors 
+206 
+§57. 
+The wave functions of particles with arbitrary spin 
+210 
+§58. 
+The operator of finite rotations 
+215 
+§59. 
+Partial polarization of particles 
+221 
+§60. 
+Time reversal and Kramers' theorem 
+223 
+IX. 
+I D E N T I T Y OF PARTICLES 
+§61. 
+The principle of indistinguishability of similar particles 
+227 
+§62. 
+Exchange interaction 
+230 
+Page 

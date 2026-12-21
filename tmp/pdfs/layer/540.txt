@@ -1,0 +1,37 @@
+§127 The quasi-classical case $23
+[ et ___ nz) 127.5
+= in). .
+J Yam E=)= (rep 77)
+In a repulsive field this equation has a root (for p) only for a minus sign in
+front of 8 on the right-hand side, and in an attractive field only for a plus
+sign.
+Equation (127.5) is exactly the same as the classical equation which deter-
+mines the scattering angle from the impact parameter (see Mechanics, §18).
+It is easy to see that the classical expression for the cross-section is in fact
+obtained.
+To prove this, we expand the exponent in (127.2) in powers of l’ = /—/o(8},
+where (8) is determined by equations (127.3)-(127.5). We shall take in
+particular the first term in (127.2), and accordingly the lower sign in (127.3)
+(repulsion). According to (127.3),
+[d?5,/dl2}:21, = 4d8/dlo,
+and so
+528; — (1+ 4)8 — 4] ~i[282, —(lo-+ $)8 — 47] + 4i(d8/dlo)I”2.
+The summation over / in (127.2) is now replaced by integration over /’ near
+the point /’ = 0. Regarding /’ as a complex variable, we take the path of
+integration near this point in the direction of steepest decrease of the ex-
+ponent, i.e. at an angle of $7 or — 47 to the real axis, according to the sign of
+d6/dlo. In other words, we put /’ = € exp( + }im) and integrate over real
+values of £; owing to the rapid convergence of the integral, it can be extended
+from — © to 0:
+©
+f exp( — $£2|d8/dlo|)dé = (2m|dlo/d4|)}/2.
+The result is
+1 Ip \dlo
+6) = 1 (—o_jeto)
+FO) i (am 6| dé
+12
+) exp {i[28:,-(lo+4)@—t7]}. (127.6)
+Hence.
+do =| f|?.2msin 6d
+= 2n(lo/k2)|dlo/d6|d8, (127.7)
+and with the impact parameter p = /o/k we arrive at the classical formula

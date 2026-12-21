@@ -1,0 +1,60 @@
+§117 
+Nuclear forces 
+481 
+particles increases, the system of nucleons begins to behave like a macro­
+scopic "nuclear matter", whose volume and energy increase in proportion to 
+A (apart from effects due to the Coulomb interaction of protons and the 
+existence of a free surface of the nucleus). T h e property of nuclear forces 
+which gives rise to this phenomenon is called saturation. 
+T h e existence of this property imposes certain restrictions on the functions 
+J7i,... ,f/e which determine the binary interactions of nucleons. 
+Let us 
+suppose that all the particles are concentrated in a volume whose dimensions 
+are of the order of the radius of action of nuclear forces. T h e n every pair of 
+particles interact. 
+If there is a configuration of certain nucleons (and an 
+orientation of their spins) for which attractive forces act between every 
+pair, then the potential energy of such a system is negative and proportional 
+to A2; 
+the kinetic energy is positive and proportional to A*/z, 
+a smaller 
+power of A.'f 
+It is clear that under such conditions a sufficiently large 
+number of nucleons will in fact be concentrated in a small volume independ­
+ent of A, i.e. will not form nuclear matter. T h e condition for saturation of 
+nuclear forces must therefore be expressed as the conditions for the absence 
+of configurations leading to a negative interaction energy proportional to 
+A2 (see Problem 2). 
+T h e proportionality between the volume of nuclear matter and the number 
+of particles is expressed by a relation of the form 
+which connects the radius R of the nucleus and the number A of particles 
+in it. Experimental results (on the scattering of electrons by nuclei) lead to 
+the value ro = 1 1 χ 1 0 ~
+13 cm. 
+We may determine the limiting momentum of nucleons in nuclear matter 
+(cf. §70). T h e volume of phase space corresponding to particles in unit 
+volume of physical space and with momenta p^po 
+is ^rrpyz. Dividing by 
+(2nh)z, we obtain the number of "cells" in each of which two protons and 
+two neutrons can be simultaneously. Putting the number of protons equal 
+to the number of neutrons, we obtain 4(4π/3)(/>ο/2πΛ)
+3 = A/Vt where V is 
+the volume of the nucleus. Substitution of (117.5) gives 
+T h e corresponding energy p\j2mVi 
+where mv is the nucleon mass, is ^ 40 
+MeV, and the velocity po/mp % \c. 
+PROBLEM 1. 
+Find the operators of the interaction of two nucleons in states with definite 
+values of 5 and T. 
+R = roAW, 
+(117.5) 
+po = (3n2AI2V)V*h = 
+(9ΤΤ)Ι/3£/2Γ 0 
+= 1*4 χ Ι Ο
+- 14 g.cm/sec. 
+P R O B L E M S 
+t The density η at which the particles are concentrated in a given volume is proportional 
+to their number A, and the kinetic energy of each particle is proportional to nt/9 
+(cf. (70.1)). 
+The total kinetic energy is therefore ~ 
+A.A2/*. 

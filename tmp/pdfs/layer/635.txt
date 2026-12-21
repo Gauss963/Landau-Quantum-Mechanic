@@ -1,0 +1,42 @@
+618 Inelastic Collisions §147
+The angular distribution relative to the solid angle element do = 276 d@ has
+a maximum at @ ~ 4/(| € |/Eo).
+§147. Behaviour of cross-sections near the reaction threshold
+If the sum of the internal energies of the reaction products exceeds the
+corresponding sum for the original particles, the reaction has a threshold:
+it can occur only when the kinetic energy E of the colliding particles (in
+the centre-of-mass system) is greater than a certain “‘threshold’’ value E;.
+Let us examine the nature of the energy dependence of the reaction cross-
+section near the threshold. We shall assume that the reaction produces only
+two particles (type A+B = A’+B’).
+Near the threshold, the relative velocity v' of the particles formed is small.
+Such a reaction is the opposite of one in which the velocity of the colliding
+particles is small. The dependence of its cross-section on v’ is therefore
+easily found by means of the principle of detailed balancing (144.13) and
+the known energy dependence of the reaction where v’ is the velocity in the
+input channel (§143). Ina wide class of reactions where there is no Coulomb
+interaction between the particles A’ and B’ (such as nuclear reactions in
+which a slow neutron is formed), we therefore find that the reaction cross-
+section is proportional to v’? (1/v’), i.e.F
+or ~ 0, (147.1)
+Similarly we find the dependence of the cross-section on the energy of the
+colliding particles: the velocity v’, and therefore the reaction cross-section,
+are proportional to thc square root of the difference E—E;:
+o = Ay(E-E)). (147.2)
+The scattering amplitudes in different channels are related by the unitarity
+conditions. The opening of a new channel therefore leads to the appearance
+of certain singularities in the energy dependence of the cross-sections for
+other processes also, including the elastic scattering cross-section (E. P.
+Wigner 1948; A. I. Baz’ 1957; G. Breit 1957). To elucidate the origin and
+nature of this phenomenon, let us consider the simple case where only elastic
+scattering is possible below the reaction threshold.
+Near the threshold, the particles A’ and B’ arc formed in a state with
+orbital angular momentum / = 0 (corresponding to (147.2)). If the reacting
+particles have no spin, the orbital angular momentum is conserved, and the
+system of particles A+B is also in the s-state. According to (142.7), the
+partial reaction cross-section for / = 0 is related to the S-matrix element
+for elastic scattering by
+7
+0710) = pt! —|Sol?), (147.3)
++ This result corresponds to the constant limit of the amplitude fy as py +0 derived at the
+end of §144. The cross-section (144.4) is proportional to py.

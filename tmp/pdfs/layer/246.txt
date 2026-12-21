@@ -1,0 +1,35 @@
+§61 The principle of indistinguishability of similar particles 229
+Let us consider a system composed of N identical particles, whose mutual
+interaction can be neglected. Let yy, #2, ... be the wave functions of the vari-
+ous stationary states which each of the particles separately may occupy.
+The state of the system as a whole can be defined by giving the numbers of
+the states which the individual particles occupy. The question arises how
+the wave function ~% of the whole system should be constructed from the
+functions yy, pa, ... .
+Let p;, Pe, ..- , pw be the numbers of the states occupied by the individual
+particles (some of these numbers may be the same). For a system of bosons,
+the wave function (£1, £2, ..., €v) is given by a sum of products of the form
+by, (Erle (E2) --- Ho, (Ew), (61.1)
+with all possible permutations of the different suffixes p,, p,,... ; this-sum
+clearly possesses the required symmetry property. For example, for a
+system of two particles in different states (p: # p2),
+HE Fa) = We (Erbe, (Fa) +H, (Fa)bs, (6x)]/V2. (61.2)
+The factor 1/+/2 is introduced for normalization purposes; all the functions
+1, Y2, ... are orthogonal and are supposed normalized.
+In the general case of a system containing an arbitrary number N of
+particles, the normalized wave function is
+_ (SiMe
+2
+Yun, = (AEE ) E dp (Ero,(E2) --- Yow(éw), (61.3)
+where the sum is taken over all permutations of the different suffixes
+Piy P2, ---, pw and the numbers N; show how many of these suffixes have the
+same value i (with © NV; = N). In the integration of |p|? over £1, €2, ..., &y,
+all terms vanish except the squared modulus of each term of the sum;t
+since the total number of terms in the sum (61.3) is evidently N!/Ni!Ne! ...,
+the normalization factor in (61.3) is obtained.
+For a system of fermions, the wave function ¥ is an antisymmetrical
+combination of the products (61.1). For a system of two particles we have
+WH Er, 2) = [Wp,(E1)p,( £2) — bp, F2)4p,(61)]/ V2. (61.4)
+For the general case of .V particles, the wave function can be written in the
+t The integration over £ 1s conventionally understood in §§63-65 as including integration
+over the coordinates and summation over ¢.

@@ -1,0 +1,60 @@
+§126 
+Born s formula 
+515 
+be determined. 
+In other words, from a scattering cross-section (i.e.* | / |
+2) 
+known for all angles we can in principle recover the amplitude. This process 
+is, however, not completely unique and determines the amplitude only to 
+within the alternative 
+Μ 
+-+ -/*(*)> 
+(125.18) 
+which leaves the equation (125.13) unchanged (and of course does not alter 
+the cross-section J / Ί
+2; the transformation (125.18) is equivalent to a simul­
+taneous change ot sign of all the phases δ/ in (123.11)). This non-uniqueness 
+is, however, removed if the scattering amplitude is regarded as a function of 
+energy as well as angle. We shall see below (§§128, 129) that the analytical 
+properties of the amplitude as a function of energy are not invariant under 
+the transformation (125.18). 
+§126. Born's formula 
+T h e scattering cross-section can be calculated in a general form in a very 
+important case, namely that where the scattering field may be regarded as a 
+perturbation.f 
+It has been shown in §45 that this is possible when either of 
+the two conditions 
+| i / | < * 2 / m * 2 
+(126.1) 
+and 
+I U\ < hvja = (h*lma*)ka 
+(126.2) 
+holds, ά being the range of action of the field U(r) and U the order of magni­
+tude of the field in the range where it is significant. When the first condition 
+is satisfied, the approximation is valid for all velocities; the second condition 
+shows that it is always applicable for sufficiently fast particles. 
+In accordance with §45, we seek the wave function in the form φ = 
+^<ο)+0(υ 
+wh e r e φ(0) 
+= *
+Λ·
+Γ corresponds to an incident particle 
+having 
+wave vector k = p/£. From formula (45.3) we then have 
+>PK*,y. *) - -
+~ 
+J" U(x',y,*ν*·"+*» 
+(126.3) 
+Taking the origin at the scattering centre, we introduce the rcdius vector 
+R 0 from the origin to the point where the value of φ{1) 
+is required, and 
+denote by η' a unit vector along R 0. 
+Let the radius vector of a volume 
+element dV be r'; then R = R 0—r'. At large distances from the centre, 
+R0 p r\ so that 
+R = | R o - r
+, | « Λ Ο - Γ ' . η'. 
+Substituting this in (126.3), we have the following asymptotic expression for 
+t In the general theory derived in §123 this approximation corresponds to the case where all 
+the phases δι are small; it is also necessary that these phases can be calculated from Schrodin­
+ger's equation with the potential energy regarded as a perturbation (see Problem 4 ) . 

@@ -1,0 +1,37 @@
+138 Perturbation Theory 439
+and in the second term integrated by parts. With Yig in the form (28.11), we find the deriva-
+tive of Yate= Rni(r) Yie(6, 4) to be
+o ino = (co 08 ~ ind
+oor
+=) oa
+_ +1) a) .
+pti (Ret ~SRat) ¥1-1.0 +
+a lel .
++ aman (Ret + Sta) Yio
+The radial integrals are calculated by means of the formulae
+J RuRni’r dr = - 3 f
+:
+fav 22 dy 2 Ea Kl+ 1) [ Rat ar,
+i
+which are derived by integrating by parts and using the radial Schrédinger’s equation (33.3)
+r r ne
+The terms containing integrals of Rxi* cancel, and the final result is
+. +1) mt
+SEnm = Bo are Lien) ~ 3 Jo
+Note that
+Enim = Eni,
+TA > im ont
+i.e. the “centre of gravity” of the multiplet is not shifted.
+§39. The secular equation
+Let us now turn to the case where the unperturbed operator A, has de-
+generate eigenvalues. We denote by ¥q', Yq., ... the eigenfunctions be-
+longing to the same eigenvalue E,,°) of the energy. The choice of these func-
+tions is, as we know, not unique; instead of them we can choose any s (where
+s is the degree of degeneracy of the level E,‘°) independent linear combina-
+tions of these functions. The choice ceases to be arbitrary, however, if we
+subject the wave functions to the requirement that the change in them under
+the action of the small applied perturbation should be small.
+At present we shall understand by #1," ¥,.(°, ... some arbitrarily selected
+unperturbed eigenfunctions. The correct functions i in the zeroth approxima-
+tion are linear combinations of the form
+Cn pin) + Cy Opin) + 0.

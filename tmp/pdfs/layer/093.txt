@@ -1,0 +1,30 @@
+76 Schrédinger’s Equation §25
+PROBLEM
+Determine the wave functions in the momentum representation for a particle in a homo-
+geneous field.
+SoLUTION. The Hamiltonian in the momentum representation is
+H = p: Im-ihF d dp,
+so that Schrédinger’s equation for the wave function a(p) has the form
+Solving this equation, we find the required functions
+ae(p) = (2nAF)-1/240 RF HED-P' om)
+These functions are normalized by the condition
+e*(p)ae(p) dp = (E—E)
+§25. The transmission coefficient
+Let us consider the motion of particles in a field of the type shown in
+Fig. 5: U(x) increases monotonically from one constant limit (U = 0 as
+x + —0) to another (U = U, as x + +00). According to classical mech-
+anics, a particle of energy E < Uy moving in such a field from left to right,
+on reaching such a “‘potential wall”, is reflected from it, and begins to move
+in the opposite direction; if, however, E > Ug, the particle continues to
+move in its original direction, though with diminished velocity. In quantum
+mechanics, a new phenomenon appears: even for E > Us, the particle may
+be reflected from the potential wall. The probability of reflection must in
+principle be calculated as follows.
+Fie. 5
+Let the particle be moving from left to right. For large positive values of
+x, the wave function must describe a particle which has passed ‘“‘above the
+wall” and is moving in the positive direction of x, i.e. it must have the asymp-
+totic form
+for x > 0, = Aeth#, where hy = (1/h)/[2m(E—U,)] (25.1)
+and A is a constant. To find the solution of Schrédinger’s equation which
+satisfies this boundary condition, we calculate the asymptotic expression for

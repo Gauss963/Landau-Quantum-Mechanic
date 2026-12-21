@@ -1,0 +1,60 @@
+5 1 0 
+Elastic Collisions 
+§ 124 
+O M 3 - Q* 
+of the even function 8(x) is taken to be 
+0 
+transverse component of momentum, i.e. an indeterminacy ^h/mv^p 
+in 
+the angle. 
+In view of the important part played by small-angle scattering when 
+U(r) 
+decreases only slowly, the question naturally arises whether the scattering 
+amplitude /(Θ) diverges for θ = 0, even when U(r) decreases more rapidly 
+t h a n l / r
+2. Putting θ = 0 in (123.11), we obtain for the high terms in the sum 
+an expression proportional t o ^ / S j . 
+Arguing as in the previous case, our 
+search for the criterion of the convergence of the sum leads us to the integral 
+00 
+Ji/(ro)r02drc, 
+which diverges for U(r) ~ l/rn 
+with η < 3. Thus the scattering amplitude 
+becomes infinite at θ = 0 for fields which decrease not more rapidly than 
+Finally, let us consider the case where the phase δ t itself is infinite, as hap­
+pens when U(r) ~ l/r n with η ^ 1. It is evident from the results obtained 
+above that, when the field decreases so slowly, both the total cross-section 
+and the scattering amplitude for θ = 0 will be infinite. 
+There remains, 
+however, the problem of calculating/(0) for θ Φ 0. First of all, we notice 
+that the formulat 
+00 
+2 
+(2/+ l)Pi{cosd) 
+= 4S(l-cos0) 
+(124.3) 
+1-0 
+holds. 
+In other words, the sum vanishes for all θ Φ 0. 
+Hence, in 
+the 
+expression (123.11) for the scattering amplitude, we can omit unity in the 
+square brackets in each term of the sum when θ Φ 0, leaving 
+ι 
+0
+0 
+f{B) = — 2 
+(2/+l)ft(coeff)«*"I. 
+(124.4) 
+If we multiply the right-hand side of the equation by the constant factor 
+£~ 2 £ 4·, the cross-section will be unchanged, since it is determined by the 
+squared modulus | / ( # ) | 2, while the phase of the complex function f (Θ) 
+is changed only by an unimportant constant. On the other hand, the diver­
+gent integral of U(r) cancels in the difference δ, — δ 0 of expressions such as 
+t This formula is the expansion of the delta function in Legendre polynomials, and can be 
+immediately verified by multiplying both sides by sin θ Pi{cos 
+Θ) and integrating over Θ. 
+Here the integral 
+00 
+j'S(x) dx 
+ο 

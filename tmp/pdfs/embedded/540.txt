@@ -1,0 +1,54 @@
+§127 
+The quan-classical case 
+523 
+00 
+Γ 
+mvp dr 
+=ΐ/ηψ$). 
+(127.5) 
+J r*y/[2m{E-U)-(mvplr)*] 
+^ 
+' 
+V 
+' 
+In a repulsive field this equation has a root (for p) only for a minus sign in 
+front of θ on the right-hand side, and in an attractive field only for a plus 
+sign. 
+Equation (127.5) is exactly the same as the classical equation which deter­
+mines the scattering angle from the impact parameter (see Mechanics, §18). 
+It is easy to see that the classical expression for the cross-section is in fact 
+obtained. 
+T o prove this, we expand the exponent in (127.2) in powers oil 
+= /-/o(0)» 
+where Ιο(θ) is determined by equations (127.3)—(127.5). We shall take in 
+particular the first term in (127.2), and accordingly the lower sign in (127.3) 
+(repulsion). According to (127.3), 
+[d*8,/d/*]i.i e = id0/d/o, 
+and so 
+ί[2δι - (/ + J)* - J*] *i[2δι. - (/ο + \)θ - Η + Hdfl/d/o)/' 2. 
+T h e summation over / in (127.2) is now replaced by integration over /' near 
+the point /' = 0. Regarding /' as a complex variable, we take the path of 
+integration near this point in the direction of steepest decrease of the ex­
+ponent, i.e. at an angle of £π or - \ττ to the real axis, according to the sign of 
+dfl/d/o. In other words, we put /' = ξ exp( ± \in) and integrate over real 
+values of ξ; owing to the rapid convergence of the integral, it can be extended 
+from — oo to oo: 
+00 
+J"exp(-i£«|<W/d7o|)d£ = (2»|d/ o/d0|)i/2. 
+- 00 
+T h e result is 
+/ ( * ) - [ ( ^ | ^ | )
+1
+/
+2
+e
+x
+P 
+{'"[28ι.-(/ο + « β - έ » ] } . 
+(127.6) 
+Hence 
+da 
+= | / | 2 · 2 7 r s i n θ άθ 
+= 2π{ΙοΙ&)\ά10Ιάθ\άθ, 
+(127.7) 
+and with the impact parameter ρ = lojk we arrive at the classical formula 

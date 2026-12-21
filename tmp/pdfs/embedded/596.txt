@@ -1,0 +1,60 @@
+§139. Elastic collisions b e t w e e n fast electrons and atoms 
+Elastic collisions between fast electrons and atoms can be treated by means 
+of the Born approximation if the velocity of the incident electron is large 
+compared with those of the atomic electrons. 
+Owing to the large difference in mass between the electron and the atom, 
+the latter may be regarded as at rest during the collision, and the system of 
+coordinates in which the centre of mass is fixed is the same as that in which 
+the atom is fixed. Then ρ and p ' in formula (126.7) denote the momenta of 
+the electron before and after the collision, m the mass of the electron, and 
+the angle θ is the same as the angle of deviation $ of the electron. T h e poten­
+tial energy U(r) in formula (126.7) must be defined appropriately. 
+In §126 we have calculated the matrix element Upp 
+of the interaction 
+energy with respect to the wave functions of a free particle before and after 
+the collision. In a collision with an atom it is necessary to take into account 
+also the wave functions describing the internal state of the atom. In an elastic 
+collision, the state of the atom is left unchanged. Hence C/ p, p must be deter­
+mined as the matrix element with respect to the wave functions φρ and φρ> of 
+the electron; it is diagonal with respect to the wave function of the atom. 
+In other words, U(r) in formula (126.7) must be taken to be the potential 
+energy of the interaction of the electron with the atom, averaged with respect 
+to the wave function of the latter. It is e<f>(r)y where <f>(r) is the potential of 
+the field at the point r due to the mean distribution of charges in the atom. 
+Denoting the density of the charge distribution in the atom by p(r), we 
+have, for the potential^, Poisson's equation: 
+ΑΦ 
+= 
+- 4 Τ Τ / > ( Γ ) . 
+T h e required matrix element Upp 
+is essentially the Fourier component of U 
+(i.e. of φ) corresponding to the wave vector q = k ' - k . Applying Poisson's 
+equation to each Fourier component separately, we have 
+§139 
+Elastic collisions between fast electrons and atoms 
+579 
+the second term in (138.16), tend exponentially to zero as e--*t
+kact 
+j e 
+th e 
+nuclear scattering is entirely masked by the Coulomb repulsion. 
+In the scattering cross-section the two parts of the amplitude interfere: 
+da 
+/ZiZ2e2\2r 
+1 
+do
+ 
+1 1 
+\ 2mv* J LsinH* 
+- - ^ Τ >
+η δ< > 
+cosf—logsin^4-SoV
+4(^)
+2sin28 0L.(138.17) 
+s m H 0 
+\kae 
+J 
+J 
+Here it is assumed that the colliding particles are different; for like particles, 
+the scattering amplitude must be symmetrized before being squared (cf. 
+§137). 

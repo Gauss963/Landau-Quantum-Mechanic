@@ -1,0 +1,43 @@
+§82 Vibrational and rotational structures of singlet terms 319
+Thus, in the approximation considered, the energy levels are composed of
+three independent parts:
+E=E,+E,+E,. (82.9)
+The first term, E,; = Ue, is the electron energy (including the energy of the
+Coulomb interaction of the nuclei for r = re); the second term is
+E, = BK(K+1) (82.10)
+the rotational energy from the rotation of the molecule,t and the third term
+E, = ho,(v+4) (82.11)
+is the energy of the vibrations of the nuclei within the molecule. The number
+v denumerates, by definition, the levels with a given K in order of increasing
+energy; it is called the vibrational quantum number.
+For a given form of the potential energy curve U(r), the frequency w, is
+inversely proportional to ~M. Hence the intervals AE, between the
+vibrational levels are proportional to 1/1/M. The intervals AE, between
+the rotational levels contain in the denominator the moment of inertia J, and
+are therefore proportional to 1/M. The intervals AE,, between the electron
+levels, however, are independent of M, like the levels themselves. Since m/M
+(m being the electron mass) is a small parameter in the theory of diatomic
+molecules, we see that
+OE, > AE, > AE,. (82.12)
+This shows the rather unusual distribution of the energy levels of the mole-
+cule. The vibrational motion of the nuclei splits the electron terms into
+levels lying comparatively close together. These levels, in turn, exhibit a fine
+splitting due to the rotational motion of the molecule.{
+In subsequent approximations, the separation of the energy into indepen-
+dent vibrational and rotational parts is impossible; rotational-vibrational
+terms appear, which contain both K and v. On calculating the successive
++ The wave function describing the rotation of a diatomic molecule (without spin) is
+essentially the same as that of a symmetrical top (§103). Unlike the top, the molecule has a
+rotation described by only two angles (x = ¢, B = 8), which define the direction of its
+axis. The rotational wave function differs from (103.8) by the absence of the factor et*”/ /(2n)
+and in the notation for the quantum numbers. Since, by (82.4), the number A is equal to the
+component of the total angular momentum K along the axis of the molecule (the {-axis in
+$103), we must replace J, Wand k by K, Mand A (here M = K,). Thus
+Yools 0) = i at :
+Das'($, 8, 0).
+1 As an example, we give the values of Us, Nwe and Be (in electrea-volts) for a few
+molecules:
+H, N, oO,
+-Uu 47 75 3-2
+fwe 054 0:29 0-20
+10? Be 76 0-25 © 0-18

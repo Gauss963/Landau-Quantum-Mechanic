@@ -1,0 +1,75 @@
+630 
+Inelastic Collisions 
+§ 148 
+T o do so, we note that, for any quantity /, we have by the multiplication rule 
+for matrices 
+Σ I/itnl* = Σ/οη/οη* = Σ/ θ Λ(/
++)ηΟ = (//
++)θΟ· 
+η 
+η 
+η 
+The summation here is over all n, including η = 0. Hence 
+β Σ I/el* = Σ 1/ο.Ρ-Ι/οοΙ» = (//
++)oo-|/ooP. 
+(148.21) 
+Applying this relation for / = Σ * ~ <
+q
+r
+o , we have 
+Ά
+ΣΤ 
+=
+ 
+(
+S
+)
+2 
+{
+<
+l
+? 
+e" " * , el 2 >- l < ? 
+e- " - ,
+e> l 2 ^ 
+( 1
+4
+8· 2
+2) 
+where <...> denotes averaging with respect to the normal state of the atom 
+(i.e. taking the diagonal matrix element 00). T h e mean value <Σ f - i
+q
+,
+p
+o > is, 
+by definition, the atomic form factor F(q) for the atom in the normal state. 
+In the first term in the braces we can write 
+t The summation in (148.9) is taken over states with Εη—£<> > c0 also, for which (148.12) 
+does not hold. However, the effective cross-section for transitions with a large energy transfer 
+is relatively small, and these terms in the sum are unimportant. 
+The condition θ <^ 1 is 
+imposed so that the exchange effects need not be taken into account. 
+can be obtained, and we can deduce only that ση is inversely proportional to 
+the square of the velocity: 
+an = constant/^. 
+(148.19) 
+This follows at once from the general formula (148.9), according to which 
+d a n is proportional to 1 jv2 for q ~ 1 /a0. 
+Let us determine the cross-section dor 
+for inelastic scattering into a 
+given element of solid angle regardless of the state entered by the atom. 
+To do this, we have to sum the expression (148.9) for all η Φ 0, i.e. over all 
+the states of the atom (of both the discrete and the continuous spectrum) 
+except the normal state. We omit from consideration the ranges of large 
+and small angles, and suppose that 1 ρ θ > {vo/v)2. Then, by (148.12), 
+q is independent of the amount of energy transferred.! 
+The latter circumstance makes it easy to calculate the total inelastic collision 
+cross-section, i.e. the sum 
+- ( ^ ) " Σ ι < " ΐ ϊ · ^ ι
+0 > ΐ " ρ · 
+( '
+4 8·
+2° ) 
+j 
+α - l 
+apb 

@@ -1,0 +1,59 @@
+§58 
+The operator of finite rotations 
+215 
+P R O B L E M S 
+PROBLEM 1. 
+Rewrite the definition ( 5 7 . 4 ) of the operator of spin J in terms of the spinor 
+components of the vector s. 
+SOLUTION. 
+Βχ means of formulae ( 5 7 . 9 ) , which give the relation between the vector s 
+and the spinor sAu, 
+the definition (57.4) can be written as 
+i 
+PROBLEM 2. 
+Derive formulae which determine the effect of the spin operator on a vector 
+wave function of a particle with spin 1. 
+SOLUTION. 
+T h e relation between the components of the vector function ψ and the com­
+ponents of the spinor φ λμ 
+is given by formulae ( 5 7 . 9 ) , and from ( 5 7 . 5 ) we have 
+= -^+, 
+$ζφ. = φ-, 
+ΙΧφΧ - 0 
+(where φ± 
+= φχ±ίφν) 
+or 
+5ιΦζ - 
+ΰφν 
+« ϊφχ, 
+$,φχ » 0. 
+T h e remaining formulae are derived from these by cyclic permutation of the suffixes x, v, z. 
+They can be written together as 
+ί<0* - 
+—Ϊ*ΜΦΙ> 
+T h e complex vector ψ 
+can be put in the form ψ 
+= *,e(u 
++ iv), 
+where u and ν are real 
+vectors, which can be taken to be mutually perpendicular if the common phase α is suitably 
+chosen. T h e two vectors u and ν determine a plane which has the property that the spin 
+component perpendicular to it can take only the values ± 1. 
+§58. T h e o p e r a t o r of finite r o t a t i o n s 
+Let us now return to the transformation of spinors, and show how the 
+coefficients of this transformation can in fact be expressed in terms of the 
+angles of rotation of the coordinate axes. 
+By the definition of the angular momentum operator (in this case, the spin 
+operator), 1 +ιδφ 
+. η . δ is the operator of a rotation through an angle δ^ 
+about a direction specified by the unit vector n ; for application to thi wave 
+function of a particle with spin A, i.e. a spinor of rank one, we must take 
+s = Ασ in this operator. T h e operator of a rotation through a finite angle φ 
+about the same direction will be correspondingly given by 
+Un = e x p ( } f > n . d ) ; 
+(58.1) 
+cf. (15.13). Like any function of the Pauli matrices (see §55, Problem 1), this 
+expression reduces to one that is linear in these matrices: 
+Un 
+= cos \φ + i n . i sin \φ. 
+(58.2) 

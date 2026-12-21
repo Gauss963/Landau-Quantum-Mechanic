@@ -1,0 +1,40 @@
+86 Angular Momentum §27
+Substitution in (26.13) gives the squared angular momentum operator of the
+particle:
+1 a 1
+fe = —}|] —-—_4 sind — 5) (26.16)
+sin? ag? sind 00 28,
+It should be noticed that this is, apart from a factor, the angular part of the
+Laplacian operator.
+§27. Eigenvalues of the angular momentum
+In order to determine the eigenvalues of the component, in some direction,
+of the angular momentum of a particle, it is convenient to use the expression
+for its operator in spherical polar coordinates, taking the direction in question
+as the polar axis. According to formula (26.14), the equation ff = Ja can
+be written in the form
+=i Bp/ap = ly. (27.1)
+Its solution is
+o = f(r, det,
+where f(r, @) is an arbitrary function of r and 6. If the function ¢ is to be single-
+valued, it must he periodic in $, with period 27. Hence we findt
+1, =m, where m = 0,41,42,.... (27.2)
+Thus the eigenvalues /, are the positive and negative integers, including
+zero. The factor depending on ¢, which characterizes the eigenfunctions of
+the operator /,, is denoted by
+OD n(h) = (2n)-V/Pefm, (27.3)
+These functions are normalized so that
+an
+J On%(G)n(8) db = Bm’ (27.4)
+4
+The eigenvalues of the z-component of the total angular momentum of the
+system are evidently also equal to the positive and negative integers:
+L, =M, where M =0,+1, +2,... (27.5)
+(this follows at once from the fact that the operator L, is equal to the sum of
+the commuting operators /, for the individual particles).
+Since the direction of the z-axis is in no way distinctive, it is clear that the
+same result is obtained for Lz, Ly and in general for the component of the
+angular momentum in any direction: they can all take integral values only.
+At first sight this result may appear paradoxical, particularly if we apply
+it to two directions infinitely close to each other. In fact, however, it must
++ The customary notation for the eigenvalues of the angular momentum component is m,
+which also denotes the mass of a particle, but this should not lead to any confusion.

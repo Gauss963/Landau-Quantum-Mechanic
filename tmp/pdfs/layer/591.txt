@@ -1,0 +1,39 @@
+574 Elastic Collisions §138
+in which one of the particles is at rest before the collision is effected (according
+to (123.2)) simply by replacing @ by 29. Thus, for a collision of electrons
+we have from (137.7)
+2e\2r 1 1 1 ee
+de = (4 — +e on(E log tanto) | cos 9 do,
+mov sintS cos*$ sin?d cos?> fu
+(137.9)
+where do is the element of solid angle in the new system of coordinates.
+In replacing @ by 29, the element of solid angle do must be replaced by
+4 cos 9 do, since sin @ déd¢ = 4 cos $ sin $ddd¢.
+PROBLEM
+Determine the scattering cross-section for two identical particles of spin 4, with given mean
+spin values 8, and §.
+SoLution. The dependence of the cross-section on the polarizations of the particles must
+be expressed by a term proportional to the scalar 8.83. We look for de in the form a+ 68,.83.
+For unpolarized particles (5, = 8; = 0), the second term is absent, and according to (137.4)
+do = a = }(do,+3doa). If both particles are completely polarized in the same direction
+(3,5, = }), the system is certainly in a state with S = 1; in this case, therefore,do = a+b =
+doz. With a and 6 determined from these two equations, we have
+do = }(do,+ 3doa) + (doa ~ doy)ai « 82.
+§138. Resonance scattering of charged particles
+In the scattering of charged nuclear particles (e.g. of protons by protons),
+as well as the short-range nuclear forces there is the Coulomb interaction,
+which decreases only slowly. The theory of resonance scattering in this case
+is developed by the same method as that described in §133. The only differ-
+ence is that the wave function in the region outside the range of action of the
+nuclear forces (r > a) must be, instead of the solution of the equation of free
+motion (133.2), the exact general solution of Schrédinger’s equation in a
+Coulomb field. Here the velocity of the particles is again assumed only so
+small that ka < 1; the relation between 1/k and the Coulomb unit of length
+a, = h®/mZ,Zze? (where m is the reduced mass of the colliding particles) is
+left arbitrary.t
+For motion with / = 0 in a repulsive Coulomb field, Schrédinger’s
+equation for the radial function x = rRo is
+x+ (#- “x =0; (138.1)
+here we use Coulomb units. In §36 the solution of this equation has been
+found, subject to the requirement that x/r is finite at r = 0. This solution,
++ The theory given below is due to L. D. Landau and Ya. A. Smorodinskii (1944).

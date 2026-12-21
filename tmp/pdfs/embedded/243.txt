@@ -1,0 +1,10 @@
+2 2 6 
+Spin 
+§60 
+real vector can correspond to a symmetrical spinor of rank two if the condition 
+(60.4) is satisfied with C = 1: 
+Φλμ* 
+= Φκμ 
+(as is easily seen by means of (57.8) and (57.9)). The condition (60.4) with 
+C = 1 is in fact the condition for a svmmetrical spinor of anv even rank to be 
+"real". 

@@ -1,0 +1,59 @@
+§1 
+The uncertainty principle 
+3 
+its interaction with the electron is spoken of as measurement. However, it 
+must be emphasized that we are here not discussing a process of measurement 
+in which the physicist-observer takes part. By measurement, in quantum 
+mechanics, we understand any process of interaction between classical and 
+quantum objects, occurring apart from and independently of any observer. 
+T h e importance of the concept of measurement in quantum mechanics was 
+elucidated by N. Bohr. 
+We have defined "apparatus" as a physical object which is governed, with 
+sufficient accuracy, by classical mechanics. 
+Such, for instance, is a body 
+of large enough mass. 
+However, it must not be supposed that apparatus is 
+necessarily macroscopic. Under certain conditions, the part of apparatus may 
+also be taken by an object which is microscopic, since the idea of "with 
+sufficient accuracy" depends on the actual problem proposed. 
+Thus, the 
+motion of an electron in a Wilson chamber is observed by means of the 
+cloudy track which it leaves, and the thickness of this is large compared with 
+atomic dimensions; when the path is determined with such low accuracy, 
+the electron is an entirely classical object. 
+T h u s quantum mechanics occupies a very unusual place among physical 
+theories: it contains classical mechanics as a limiting case, yet at the same 
+time it requires this limiting case for its own formulation. 
+We may now formulate the problem of quantum mechanics. 
+A typical 
+problem consists in predicting the result of a subsequent measurement from 
+the known results of previous measurements. 
+Moreover, we shall see later 
+that, in comparison with classical mechanics, quantum mechanics, generally 
+speaking, restricts the range of values which can be taken by various physical 
+quantities (for example, energy): that is, the values which can be obtained 
+as a result of measuring the quantity concerned. 
+T h e methods of quantum 
+mechanics must enable us to determine these admissible values. 
+T h e measuring process has in quantum mechanics a very important pro-
+perty: it always affects the electron subjected to it, and it is in principle 
+impossible to make its effect arbitrarily small, for a given accuracy of measure-
+ment. 
+T h e more exact the measurement, the stronger the effect exerted by 
+it, and only in measurements of very low accuracy can the effect on the mea-
+sured object be small. 
+This property of measurements is logically related 
+to the fact that the dynamical characteristics of the electron appear only as a 
+result of the measurement itself. It is clear that, if the effect of the measuring 
+process on the object of it could be made arbitrarily small, this would mean 
+that the measured quantity has in itself a definite value independent of the 
+measurement. 
+Among the various kinds of measurement, the measurement of the co-
+ordinates of the electron plays a fundamental part. 
+Within the limits of 
+applicability of quantum mechanics, a measurement of the coordinates of an 
+electron can always be performed! with any desired accuracy. 
+t Once again we emphasize that, in speaking of "performing a measurement", we refer to 
+the interaction of an electron with a classical 
+"apparatus", which in no way presupposes 
+the presence of an external observer. 

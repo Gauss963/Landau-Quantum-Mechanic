@@ -1,0 +1,37 @@
+§131 Scattering at high energies 539
+for this to be applicable, the energy need only satisfy the condition |U| < E.
+In §45 it has been noted that this expression is valid only for z < ka?, and soit
+cannot be immediately extended to distances where the asymptotic expression
+(123.3) holds. This is not necessary, however; to calculate the scattering
+amplitude, it is sufficient to know the wave function at distances z such that
+a <2z < ka®, and the integral in the exponent of F(r) can be extended to
+infinity:
+py = etkzS(p), (131.5)
+with the notation
+S(p) = expl2i8(e)}, 80) = — sh J Ude, (131.6)
+p being the radius vector in the xy-plane.
+The scattering of fast particles takes place mainly through small angles,
+and these will be considered here. The change in the momentum fq is
+relatively small (g < k), and hence the vector q may be regarded as being
+perpendicular to the wave vector k of the incident particle, i.e. as lying in the
+xy-plane. The scattered wave is obtained by subtracting from (131.5) the
+incident wave et*z (the function (131.4) for z = — «). The amplitude for
+scattering with wave vector k’ = k+q is proportional to the corresponding
+Fourier component of the scattered wave:
+f~ J [S(e)— ten" dp
+(d?p = dx dy). The proportionality coefficient in this expression can then
+be derived by comparison with the limiting case of the Born approximation
+(see below).
+The calculation can also be made by a different method, which leads
+directly to a completely definite expression. For this, we use (129.2) and
+substitute y from (131.4). Since, according to (45.8),
+(2m|h®)UF = 2ik6F/dz,
+we obtain for the scattering amplitude (the coefficient of e!*®,/Ro)
+k [OF a,
+— | —e-'4" dx dy d.
+faa) ee EO
+- af Fe = w)-Flz = — w)je-ie dx dy.
+wi
++ This method of determining the scattering amplitude is analogous to the one used in the
+discussion of Fraunhofer diffraction (Fields, §61). Diffraction effects make formula (131.4)
+inapplicable for z 2 ka.

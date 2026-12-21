@@ -1,0 +1,39 @@
+60 Schrédinger’s Equation §21
+The integral of divg ( Vay) over all space is transformed into an integral
+over an infinitely distant closed surface, and since the wave functions of the
+states of a discrete spectrum tend to zero sufficiently rapidly at infinity, this
+integral vanishes. Thus
+J vty dg = [ [2 (A2/2me)(Vap)?+ UY] dg. (20.5)
+§21. General properties of motion in one dimension
+If the potential energy of a particle depends on only one coordinate (x),
+then the wave function can be sought as the product of a function of y and z
+and a function of x only. The former of these is determined by Schrédinger’s
+equation for free motion, and the second by the one-dimensional Schrédin-
+ger’s equation
+oy 2m nu 0
+zat pe (=) = 0. (21.1)
+Similar one-dimensional equations are evidently obtained for the problem of
+motion in a field whose potential energy is U(x, y, z) = Ui(x) + Uo(y) + Us(z),
+i.e. can be written as a sum of functions each of which depends on only one
+of the coordinates. In §§22-24 we shall discuss a number of actual examples
+of such “one-dimensional” motion. Here we shall obtain some general
+properties of the motion.
+We shall show first of all that, in a one-dimensional problem, none of the
+energy levels of a discrete spectrum is degenerate. To prove this, suppose
+the contrary to be true, and let y, and y, be two different eigenfunctions
+corresponding to the same value of the energy. Since both of these satisfy
+the same equation (21.1), we have
+"Ibs = (2m/h?)(U-E) = "Mas
+or Y1""o—Yiye’” = 0 (the prime denotes differentiation with respect to x).
+Integrating this relation, we find
+ty't2—das’ = constant. (21.2)
+Since ¥, = Y, = 0 at infinity, the constant must be zero, and so
+tr'ta— data’ = 0,
+or y,'/y; = ¥s'/Y. Integrating again, we obtain ¥4, = constant x ys, i.e. the
+two functions are essentially identical.
+The following theorem (called the oscillation theorem) may be stated for the
+wave functions y/,(x) of a discrete spectrum. The function y,(x) correspond-
+ing to the (n+1)th eigenvalue E,, (the eigenvalues being arranged in order of
+magnitude), vanishes n times (for finitet values of x).
+t If the particle can be found only on a limited segment of the x-axis, we must consider
+the zeros of ¥a(x) within that segment.

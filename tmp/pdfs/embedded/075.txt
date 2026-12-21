@@ -1,0 +1,50 @@
+58 
+Schrodinger's Equation 
+§20 
+If we now integrate both sides of this equation over all space, the right-hand 
+side, on transformation by Gauss's theorem, reduces to zero, and we obtain 
+(En-Ejjtp^SdV^O, 
+whence, by the hypothesis Em 
+Φ Eni there follows the required orthogonality 
+relation 
+\φη*Φη* dV = 0. 
+§20. The variational principle 
+Schrodinger's equation, in the general form ΐίφ 
+= Εφ, can be obtained 
+from, the variational principle 
+δ JV(#-£)</rd? = 0. 
+(20.1) 
+Since φ is complex, we can vary φ and φ* independently. 
+Varying φ*, we 
+have 
+j Βφ*(β-Ε)φ dq = 0, 
+whence, because δ ^
+# is arbitrary, we obtain the required equation ίΐφ = 
+Εφ. 
+The variation of φ gives nothing different. 
+For, varying φ and using the 
+fact that the operator ίϊ is Hermitian, we have 
+j φ*(β-Ε)Βφ dq = j Βφ(β*-Ε)φ* dq = 0, 
+from which we obtain the complex conjugate equation Ϊ2*φ* = 
+Εφ*. 
+The variational principle (20.1) requires an unconditional extremum of 
+the integral. 
+It can be stated in a different form by regarding Ε as a Lagran-
+gian multiplier in a problem with the conditional extremum requirement 
+δ j φ*βφ dq = 0, 
+(20.2) 
+the condition being 
+J # * d ? = 1. 
+(20.3) 
+The least value of the integral in (20.2) (with the condition (20.3)) is the first 
+eigenvalue of the energy, i.e. the energy E0 of the normal state. T h e func­
+tion φ which gives this minimum is accordingly the wave function 
+of the 
+normal state.f The wave functions φη (η > 0) of the other stationary states 
+correspond only to an extremum, and not to a true minimum of the integral. 
+In order to obtain, from the condition that the integral in (20.2) is a mini­
+mum, the wave function φι and the energy E\ of the state next to the normal 
+one, we must restrict our choice to those functions φ which satisfy not only the 
+t In the rest of this section we shall suppose the wave functions φ to be real; they can 
+always be so chosen (if there is no magnetic 
+field). 

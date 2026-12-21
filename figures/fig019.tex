@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-3.1,0)--(4.24,0);
+\draw[track,motion=.69] (3.48,0) .. controls (2.74,4.26) and (-2.7,3.72) .. (-2.7,0);
+\node[above right,BodyBlue] at (2.43,2.05) {$C$};
+\fill[ForceRed] (0,1.05) circle(1.65pt) node[above right=10pt] {$x_0$};
+\draw[FieldTeal,thick,motion=.13] (.2,0)--(.2,{1.05-.2*sqrt(3)}) arc(-60:240:.4);
+\draw[FieldTeal,thick,motion=.62] (-.2,{1.05-.2*sqrt(3)})--(-.2,0);
+\node[FieldTeal,left] at (-.27,.55) {$C'$};
+\node[below] at (0,0) {$x_1$};
+\end{tikzpicture}%

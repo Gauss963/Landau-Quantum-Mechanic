@@ -1,0 +1,62 @@
+§3 
+Operators 
+11 
+f By definition, if for the operator / we have /φ=φ, 
+then the complex conjugate operator 
+/ · is that for which we have f* ψ* = φ*. 
+X For a linear integral operator of the form (3.10), the Hermitian condition means that 
+the kernel of the operator must be such that K(qt q') =K*(q't 
+q). 
+(so that all the an except one are zero), then, when the operator / acts on it, 
+this function is simply multiplied by the corresponding eigenvalue fn: 
+f*n 
+(3.121 
+(In what follows we shall always omit the parentheses in the expression 
+(/Ψ), where this cannot cause any misunderstanding; the operator is taken 
+to act on the expression which follows it.) Thus we can say that the eigen­
+functions of the given physical quantity / are the solutions of the equation 
+where / is a constant, and the eigenvalues are the values of this constant for 
+which the above equation has solutions satisfying the required conditions. 
+As we shall see below, the form of the operators for various physical 
+quantities can be determined from direct physical considerations, and then 
+the above property of the operators enables us to find the eigenfunctions 
+and eigenvalues by solving the equations /Ψ = /Ψ. 
+Both the eigenvalues of a real physical quantity and its mean value in 
+every state are real. 
+This imposes a restriction on the corresponding 
+operators. 
+Equating the expression (3.8) to its complex conjugate, we 
+obtain the relation 
+] > * ( / ψ ) dq = JV(/
+# XF*) dq, 
+(3.13) 
+where / * denotes the operator which is the complex conjugate of / . f This 
+relation does not hold in general for an arbitrary linear operator, so that it is 
+a restriction on the form of the operator / . 
+For an arbitrary operator / we 
+can find what is called the transposed operator / 
+defined in such a way that 
+J'<J>(/T)d 9 = / Ψ ( / Φ ) ^ , 
+(3.14) 
+where Ψ and Φ are two different functions. 
+If we take, as the function Φ, 
+the function Ψ* which is the complex conjugate of Ψ, then a comparison with 
+(3.13) shows that we must have 
+/ = / · . 
+(3.15) 
+Operators satisfying this condition are said to be Hermitian.\ 
+T h u s the 
+operators corresponding, in the mathematical 
+formalism 
+of 
+quantum 
+mechanics, to real physical quantities must be Hermitian. 
+We can formally consider complex physical quantities also, i.e. those 
+whose eigenvalues are complex. 
+Let / be such a quantity. 
+Then we can 
+introduce its complex conjugate quantity / * , whose eigenvalues are the com­
+plex conjugates of those of / . 
+We denote by / + the operator corresponding 
+to the quantity /*. 
+It is called the Hermitian conjugate of the operator / and, 

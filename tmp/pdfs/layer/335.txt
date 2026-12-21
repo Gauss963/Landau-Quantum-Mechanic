@@ -1,0 +1,42 @@
+318 The Diatomie Molecule §52
+The number of these levels (for a given electron term) may be either finite
+or infinite. If the electron state is such that, as r > 00, the molecule becomes
+two isolated neutral atoms, then as r — oo the potential energy U(r) (and
+therefore Ux(r)) tends to a constant limiting value U(oc) (the sum of the
+energies of the two isolated atoms) more rapidly than 1/r tends to zero (see
+§89). The number of levels in such a field is finite (see §18), though in actual
+molecules it is very large. The levels are so distributed that, for any given
+value of K, there is a definite number of levels (with different values of v),
+while the number of levels with the same K diminishes as K increases, until
+a value of K is reached for which there are no levels at all.
+If, on the other hand, as r + oc the molecule disintegrates into two ions,
+at large distances U(r)—U(co) becomes the energy of the attraction of the
+ions according to Coulomb's law (~ 1/r). In such a field there is an infinite
+number of levels, which become closer and closer as we approach the limiting
+value U(co). We may remark that, for the majority of molecules, the previous
+case is found in the normal state; only a comparatively small number of mole-
+cules become pairs of ions when their nuclei are moved apart.
+The dependence of the energy levels on the quantum numbers cannot be
+completely calculated in a general form. Such a calculation is possible only
+for low excited levels which lie not too far above the ground level.t Small
+values of the quantum numbers K and v correspond to these levels. It is
+with such levels that we are in fact usually concerned in the study uf molecular
+spectra, and hence they are of particular interest.
+The motion of the nuclei in slightly excited states can be regarded as small
+vibrations about the equilibrium position. Accordingly we can expand U(r)
+in a series of powers of £ = r—r,, where r, is the value o. r for which U(r)
+has a minimum. Since U'(r,) = 0, we have as far as terms of the second
+order
+U(r) = U+4Mo2e,
+where LU, = L(r¢), and we is the frequency of the vibrations.
+In the second term in (82.5)—the centrifugal energy—it is sufficient to
+put r = r,, since it already contains the small quantity K(K+1). Thus we
+have
+Un(r) = U,+B,K(K+1)+}Mu¢, (82.7)
+where B, = h?/2Mr? = h?/2I is what is called the rotational constant
+(J = Mr? is the moment of inertia of the molecule).
+The first two terms in (82.7) are constants, while the third corresponds
+to a one-dimensional harmonic oscillator. Hence we can at once write down
+the required energy levels:
+E = U,+B,K(K+1)+ho,(v+4). (82.8)
++ We refer always to levels belonging to the same electron term.

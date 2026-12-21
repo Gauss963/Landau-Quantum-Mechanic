@@ -1,0 +1,42 @@
+§34 Resolution of a plane wave 113
+P, (cos 6) contains only lower powers of cos 8. The term in cos! @ in P, (cos @)
+has the coefficient (2/)!/2!(/!)2 (see formula (c.1)). Using also formula
+(33.13), we find the desired term of the expansion of the right-hand side of
+the equation to be
+(21)! (kr cosy!
+(“DCs (2+
+On the left-hand side of the equation the corresponding term (in the expansion
+of ett £088) ig
+(ikr cos 6)'/I!.
+Equating these two quantities, we find C, = (—i)'(2/+1). Thus we finally
+obtain the required expansion:
+"sin kr
+< ni7ld
+efkt = —i)(21+1)P, ay{(-)(-— . 34.1
+2! aK +nr0eo (7) F3 ir (341)
+At large distances this relation takes the asymptotic form
+ot a > i#(21+-1)P,(cos 6) sin(kr—}/) (34.2)
+hr ‘ .
+1=0
+In (34.1) the z-axis is in the direction of the wave vector k of the plane
+wave. This expansion can also be written in a more general form which does
+not presur ose a particular choice of the coordinate axes. For this purpose
+we must use the addition theorem for spherical harmonics (see (c.11)) to
+express the polynomials P; (cos 9) in terms of spherical harmonic functions
+of the directions of k and r (the angle between which is 8). The result is
+ter de EE. is(hr)Yim*(k/R) Vim(t/r). (34.3)
+Ino many
+The functions j;(kr) (defined by (33.11)) depend only on the product kr, and
+this makes evident the symmetry of the formula with respect to the vectors k
+and r; it does not matter which of the two spherical harmonics is labelled as
+the complex conjugate.
+We normalize the wave function e‘* to give a probability current density
+of unity, i.e. so that it corresponds to a flux of particles (parallel to the z-axis)
+with one particle passing through unit area in unit time. This function is
+Y su-Weetke = y(m/khyette, (34.4)
+where v is the velocity of the particles; see (19.7). Multiplying both sides of
+equation (34.1) by V(m/kA) and introducing on the right-hand side the
+normalized functions Yxim* = Rei*(r) Yim(9, $), we obtain
+o -> Ven(2l4+ WAY pai")
+= pl Pat aio").
+150

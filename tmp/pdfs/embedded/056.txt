@@ -1,0 +1,54 @@
+§14 
+The density matrix 
+39 
+f In order that Ψ(ς, χ) should (at a given instant) fall into such a product, the measurement 
+as a result of which this state was brought about must completely describe the system con­
+sidered and the remainder of the closed system separately. 
+In order that Ψ{ς, χ) should 
+continue to have this form at subsequent instants, it is necessary in addition that these parts of 
+the closed system should not interact (see §2). Neither of these conditions is now assumed. 
+t States having a wave function are called "pure" states, as distinct from "mixed" states, 
+which are described by a density matrix. 
+not fall into a product of functions of χ and of q alone, so that the system 
+does not have its own wave function.f 
+Let / be some physical quantity pertaining to the system considered. 
+Its 
+operator therefore acts only on the coordinates x, and not on q. T h e mean 
+value of this quantity in the state considered is 
+/ = jj 
+*)Μϊ. 
+*) d i d * 
+(14.1) 
+We introduce the function p(x, x') defined by 
+p(x,x') 
+= j*V{q,xyr*(q,x')du, 
+(14.2) 
+where the integration is extended only over the coordinates q\ this function 
+is called the density matrix of the system. 
+From the definition (14.2) it is 
+evident that the function is "Hermitian": 
+,*(*,*') - p(x\x). 
+(14.3) 
+T h e "diagonal elements" of the density matrix 
+p(x9x) 
+= 
+fmq9x)\%dq 
+determine the probability distribution for the coordinates of the system. 
+Using the density matrix, we can write the mean value / in the form 
+/ - J[//K*. *')]*-* dx 
+(14-4) 
+H e r e / acts only on the variables χ in the function p(x, x')\ after calculating 
+the result of its action, we put x' = x. We see that, if we know the density 
+matrix, we can calculate the mean value of any quantity characterizing the 
+system. It follows from this that, by means of p(x, *'), we can also determine 
+the probabilities of various values of the physical quantities in the system. 
+T h u s the state of a system which does not have a wave function can be 
+described by means of a density matrix. This does not contain the co­
+ordinates q which do not belong to the system concerned, though, of course, 
+it depends essentially on the state of the closed system as a whole. 
+T h e description by means of the density matrix is the most general form 
+of quantum-mechanical description of the system. T h e description by means 
+of the wave function, on the other hand, is a particular case of this, cor­
+responding to a density matrix of the form p(x, χ') = Ψ(*)Ψ*(#'). T h e 
+following important difference exists between this particular case and the 
+general one.J For a state having a wave function there is always a complete 

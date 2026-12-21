@@ -1,0 +1,58 @@
+70 
+Schrodinger's Equation 
+§23 
+T h u s the wave function of the normal state is 
+ΦΜ 
+= (*ω/πΑ)
+1/4*-»»"*·/2Λ. 
+(23.13) 
+It has no zeros for finite JC, which is as it should be. 
+By calculating the integrals / φηφΜξ άξ, we can determine the matrix ele­
+ments of the coordinate; this calculation leads, of course, to the same values 
+(23.4). 
+Finally, we shall show how the wave functions ψη may be calculated by the 
+matrix method. 
+We notice that, in the matrices of the operators £±icoxt 
+the only elements different from zero are 
+(*-i<*x)^ltn = -(x+itox)^! 
+= -iV(2cu*ii/m). 
+(23.14) 
+Using the general formula (11.11), and taking into account the fact that 
+</>-i = 0, we conclude that 
+(*-ίο/χ)φ0 = 0. 
+After substituting the expression χ = -z(A/m)d/d;c, we obtain the equation 
+άφο/dx = — (τηωΙΚ)χφ$, 
+whose normalized solution is (23.13). And, since 
+(χ+1ωχ)φη-χ 
+= (χ+ίωχ)η,η-ΐφη 
+= 
+ί\/(2ωΗη/ηΐ)φη$ 
+we obtain the recurrence formula 
+Φη = y/(ml2u>hn)[-(hlm) 
+άΙάχ + ωχ]φη-χ 
+when this is applied η times to the function (23.13), we obtain the expression 
+(23.12) for the normalized functions 
+φη. 
+P R O B L E M S 
+PROBLEM 1. Determine the probability distribution of the various values of the momentum 
+for an oscillator. 
+" 
+SOLUTION. 
+Instead of expanding the wave function of the stationary state in terms of the 
+eigenfunctions of momentum, it is simpler in the case of the oscillator to start directly from 
+Schrodinger's equation in the momentum representation. Substituting in (23.1) the coordi­
+nate operator χ — thai dp (15.12), we obtain the Hamiltonian in the ρ representation, 
+R « ,i/>2/m-imcu2A2d2/d/)2-
+The corresponding Schrodinger's equation fta(p) = Ea(p) for the wave function a(p) in the 
+momentum representation is 
+ό*α(ρ) 
+If 
+p*\ 
+— 
+( 
+)a(p) - 0. 
+dp* 
+mwW\ 
+1m) 
+KP) 
+This equation is of exactly the same form as (23.6); hence its solutions can be written down 

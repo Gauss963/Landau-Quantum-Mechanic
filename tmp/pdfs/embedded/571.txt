@@ -1,0 +1,51 @@
+T h u s the scattering is again isotropic, but the cross-section depends on the 
+energy, and in the resonance region (Ε ~ |€|) is large compared with the 
+squared range of action of the field a2 (since ka < 1). T h e form of (133.8) is 
+not affected by the details of the interaction of the particles at small distances, 
+and depends only on the value of the resonance level.f 
+T h e above formula is somewhat more general than the assumption made 
+in its derivation. Let the function U(r) be slightly modified; this alters also 
+the value of the constant κ in the boundary condition (133.3). By an appro­
+priate change in £/(r), κ can be made to vanish, and then to become small and 
+negative. This gives the same formulae (133.7) for the scattering amplitude 
+and (133.8) for the cross-section. 
+In the latter, however, the quantity 
+|c| = h2K2/2m is now simply a constant characteristic of the field £/(r), and 
+not an energy level in that field. In such cases the field is said to have a 
+virtual level, since, although there is no actual level close to zero, a slight 
+change in,the field would be sufficient to cause one to appear. 
+In the analytical continuation of the function (133.7) in the complex plane 
+of Et ik becomes - \ / ( ~ 2mE)/h on the left half of the real axis (see §128), and 
+we see that the scattering amplitude has a pole at Ε = — |c|, in accordance 
+with the general results of §128. On the other hand, the virtual level corres­
+ponds, as we should expect, to no singularity of the scattering amplitude on 
+the physical sheet. (The scattering amplitude has a pole at Ε = — |e| on the 
+non-physical sheet; see the first footnote to §128.) 
+Formally, the expression (133.7) corresponds to the case where in the 
+expression (125.15), 
+1 
+the first term in the expansion of the function go(k) is negative and anomalously 
+small. T o refine the formula, we can take account of the second term in the 
+expansion: 
+t Formula (133.8) was first derived by E. Wigner (1933); the idea of the derivation given 
+here is due to H. A. Bethe and R. E. Peierls (1935). 
+554 
+Elastic Collinons 
+§133 
+the ί-wave scattering amplitude 
+1 
+- 1/A(cot8o-0> 
+Substituting (133.6) we obtain 
+/ = -1/(«+ιΑ) 
+(133.7) 
+and for the total scattering cross-section 
+4rr 
+2nh* 1 
+σ = 
+= 
+—. 
+(133.8) 
+K 2 +
+k 2 
+m 
+£ + c 

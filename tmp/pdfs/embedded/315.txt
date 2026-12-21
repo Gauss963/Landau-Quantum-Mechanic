@@ -1,0 +1,78 @@
+298 
+The Atom 
+§77 
+At β A = 
+— ( ί < ? ο ω) 
+sm 
+ω Ι
+· 
+Then the Hamiltonian of the electron in the region outside the 
+well is 
+/ / » — [ - » / / _ - + j _ l j ? SIN wt) 
+; 
+2 w \ 
+RE 
+w 
+} 
+see (111.3). It does not contain z. 
+With the dimensionless variables and parameters 
+2m 
+' 
+AK2 
+\E\ 
+A-V 
+we can write Schrodinger's equation in the form 
+The boundary condition is that the solution Ψ(η, 
+τ) with 7 7 0 should be the same as the 
+electron wave function in the well (with energy Ε = — | £ | ) , unperturbed by the wave: 
+Ψ -+eu 
+as 
+0. 
+(7) 
+Since the problem is quasi-classical, we seek the solution (with exponential accuracy) in 
+the form Ψ = exp(iS), where 5(η, τ) is the classical action. 
+Since the Hamiltonian is in­
+dependent of the coordinate η, the generalized momentum ρη = ρ is conserved along the 
+classical path, so that 
+5 - 
+- J H(p% τ') dr' + ηρ + A< 
+//(/>, r) = 4^/> + ^ sin Ωτ^2, 
+(8) 
+where A and r 0 are constants. 
+From the significance of the action as a function of the 
+coordinates (see Mechanics, 
+§43), we must take p as the value which brings the path to the 
+specified point η at time τ, i.e. regard ρ as a function of η and τ determined by the equation of 
+motion dS/dp 
+= constant: 
+J * 
+(9) 
+the constant is chosen so that η = 0 for τ = τ 0. Formulae (8) and (9) give the action as a 
+function of the two constants τ 0 and A. 
+In order to obtain a solution satisfying the condition 
+(1) we must (as in finding the general integral of the Hamilton-Jacobi equation; see the 
+footnote in Mechanics, 
+§47) regard A as a function of τ 0, and τ 0 as a function of coordinate and 
+time defined by 
+dSldro - 0. 
+(10) 
+It is evident that Α(τ0) 
+= τ 0; then, for η — 0 and τ = τ 0, we have 5 = τ 0, i.e. 5 = τ in 
+accordance with the condition (7). Equation (10) then becomes 
+/ / ( A T 0) + 1 
+= 0. 
+(11) 
+Equations (9) and (11) together determine the functions τ0(η, τ) and ρ(η, τ), and hence (after 
+substitution in (8)) the wave function Ψ(η, τ). 
+The required probability w is proportional to the current density along the z-axis. 
+In 
+the classically accessible region, this is frlTI*. The coordinate value at which this region 
+begins is given by the point where im 5 ceases to increase. At that point (d im S/drfx 
+= 0, 
+and since cS/οη 
+β ρ, im ρ = 0; from (9) and (11) it then follows that re ρ = 0 also. 
+From 
+this condition we find the value of τ 0, and substituting p = 0 in (11) gives 
+— 
+Sin^iiro - 
+- 1 , 

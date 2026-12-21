@@ -1,0 +1,101 @@
+§126 
+Bom's formula 
+519 
+axis) the path of integration may be moved into the complex plane until it 
+meets the nearest complex singularity. Then, for large qy the integral will 
+decrease exponentially. It should be borne in mind, however, that the Born 
+approximation is in general inadequate to calculate this exponentially small 
+quantity (see also §131). 
+Although the value of the differential scattering cross-section within the 
+cone Δθ ~ 1 /ka does not depend greatly on the velocity, the total scattering 
+cross-section (assuming that the integral J d a does converge) decreases at high 
+energies owing to the decreasing angle of the cone, in proportion to the solid 
+angle of the cone, i.e. as (Δ0)
+2 ~ l/k2a2, or inversely as the energy. 
+In many physical applications of collision theory the quantity which 
+describes the scattering is the integral 
+atr - J * ( l - c o s 0 ) d a , 
+(126.15) 
+often called the transport cross-section. 
+Arguments similar to those given above 
+show that at high velocities this quantity is inversely proportional to the square 
+of the energy. 
+P R O B L E M S 
+PROBLEM 1. 
+Determine, 
+in the Born approximation, 
+the scattering cross-section 
+for a 
+spherical potential well: U = 
+— UQ for r < a, U = 0 for r > 
+a. 
+SOLUTION. 
+The calculation of the integral in (126.12) gives 
+(
+m Una1 \ 2 (sin qa — qa cos qa)2 
+J 
+do. 
+Λ2 
+/ 
+(qa)* 
+T h e 
+integration 
+over all angles (which 
+is conveniently 
+effected 
+by using 
+the 
+variable 
+q = 2k sin £0 and replacing do by 2nq dqlk*) 
+gives the total scattering 
+cross-section 
+2n/mUoo2\2 
+Γ 
+1 
+sin4&i 
+sin22&q 
+k*\ 
+*2 
+) 
+L ~ ( 2 / w ) 2 
++ 
+(2ΛΑ)3 ~ (2*Λ)* J 
+In the limiting cases this formula gives 
+σ = 
+[ 
+— ) 
+for 
+ka 4, 1, 
+9 
+\ 
+A2 
+/ 
+A2 \ 
+Λ2 
+/ 
+PROBLEM 2. 
+T h e same as Problem 1, but in a field U = 
+ί / o * ~ r , / β
+^ 
+SOLUTION. 
+The calculation 
+is conveniently 
+effected 
+from formula 
+(126.7), taking 
+the 
+direction of q along one of the coordinate axes. 
+The result is 
+/mUoa
+2\
+2 
+da = ±na
+2^——J 
+e-W^do, 
+and the total cross-section is 
+π 2 
+/mUoa2\2 
+2A2 \ 
+h2 
+/ 
+' 

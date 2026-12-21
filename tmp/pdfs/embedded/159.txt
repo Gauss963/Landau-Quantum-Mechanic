@@ -1,0 +1,55 @@
+142 
+Perturbation Theory 
+§40 
+§40. Perturbations depending o n t i m e 
+Let us now go on to study perturbations depending explicitly on time. We 
+cannot speak in this case of corrections to the eigenvalues, since, when the 
+Hamiltonian is time-dependent (as will be the perturbed operator β = ϊ)0 + 
++ Jty))>
+ 
+t^
+e energy is not conserved, so that there are no stationary states. 
+The problem here consists in approximately calculating the wave functions 
+from those of the stationary states of the unperturbed system. 
+T o do this, we shall apply a method analogous to the well-known method 
+of varying the constants to solve linear differential equations (P. A. M. Dirac 
+1926). Let Ψ**
+0* be the wave functions (including the time factor) of the 
+stationary states of the unperturbed system. Then an arbitrary solution of the 
+unperturbed wave equation can be written in the form of a sum Ψ = Σ ^ Ψ ^
+0* . 
+We shall now seek the solution of the perturbed equation 
+ihdYldt = ( # 0 + Ρ ) Ψ 
+(40.1) 
+in the form of a sum 
+Ψ = Σ * * ( 0 Ψ Λ 
+(40.2) 
+where the expansion coefficients are functions of time. 
+Substituting (40.2) 
+in (40.1), and recalling that the functions Ψ Λ
+( 0) satisfy the equation 
+ih dW^jdt = # 0 ^ Λ 
+we obtain 
+, ν ίΣ
+ψ*
+( 0 )ΐ7
+=Σ
+β*
+Γ ψ*
+( 0 >· 
+Multiplying both sides of this equation on the left by Ψ , η
+( 0 )# and integrating, 
+we have 
+at 
+Τ 
+(at time t — 0^ Ψ, — ^,). 
+Finally, again expressing φ, φ' in terms of φι, φ%, we obtain *F, 
+as a linear combination of 0, and φ%, with coefficients depending on time. T h e squared modu­
+lus of the coefficient of φχ determines the required transition probability to t t. 
+Calculation 
+with (1) and (2) from Problem 1 gives 
+We see that the probability varies periodically with time, with frequency to<l>. 
+For times t which are small compared with the period in question, the expression in the 
+braces, and therefore wll% is proportional to tl: u>21 = | Vlt\ltxlhl. 
+This formula can be very 
+simply obtained by the method given in the next section (using equation (40.4)). 

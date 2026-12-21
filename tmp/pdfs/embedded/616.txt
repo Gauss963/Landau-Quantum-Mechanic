@@ -1,0 +1,41 @@
+which is obtained by averaging the effective fields of all Ν particles in the 
+medium over its volume V. This becomes evident if we first consider 
+scattering by a region of the medium which contains many scattering centres 
+but for which the scattering effect is still small; the possibility of selecting 
+such regions is ensured by the condition (142.16). T h e attenuation of the 
+beam on passing through such a region is determined by the amplitude of 
+scattering through angle zero, which in turn is determined, in the Born 
+approximation, by the integral of the scattering field over the volume of the 
+scattering region. This means that the scattering properties of interest here 
+are entirely determined by the field (142.17) averaged over the volume of the 
+medium. 
+T h u s the beam of particles passing through the medium can be described 
+by a plane wave ~ eikz with wave number 
+k = [v[2>n(E-U7n)l 
+h 
+In terms of the wave number ko = \/(2mE)/h of the incident particles, we 
+can write k in the form nko, where the quantity 
+f(0,E)) 
+(142.18) 
+plays the part of a "refractive index" of the medium with respect to the 
+beam of particles passing through it. It is in general complex (the amplitude 
+/ being complex) and its imaginary part gives the attenuation of the beam 
+intensity. If E> \ Ut{{\, then (142.18) gives, as it should, 
+i m * - — — 
+im/(0,£) 
+_ 
+N1L 
+~~V2k' 
+§142 
+Elastic scattering in the presence of inelastic processes 
+599 
+with I / 1 < a. 
+It is easy to see that the attenuation of the scattered beam can 
+then be described as the propagation of a plane wave in a homogeneous 
+medium in which the particle has a constant potential energy given by 
+U.u - - J UtadV 
+JV2JTA2 
+= - - 
+/ M . 
+(142.17) 
+V m 

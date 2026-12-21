@@ -1,0 +1,63 @@
+322 
+The Diatomic Molecule 
+§83 
+The nature and classification of molecular levels depend markedly on the 
+relative parts played by the interaction of the spin with the orbital motion, 
+on the one hand, and the rotation of the molecule, on the other. 
+The part 
+played by the latter is characterized by the distances between adjacent rota­
+tional levels. Accordingly, we have to consider two limiting cases. In one, 
+the energy of the spin-axis interaction is large compared with the energy 
+differences between the rotational levels, while in the other it is small 
+The 
+first case is usually called case (or coupling type) a, and the second is called 
+caseb(¥. 
+Hund 1933). 
+Case a is the one most often found. 
+An exception is formed by the Σ 
+terms, where case b chiefly occurs, since the effect of the spin -axis interaction 
+is very small for these terms*)- (see below). For other terms, case b is some­
+times found in the lightest molecules, since the spin-axis interaction is here 
+comparatively weak, while the distances between the rotational levels are 
+large (the moment of inertia being small). 
+Of course, cases intermediate between a and b are also possible. 
+It must 
+also be borne in mind that the same electron state may pass continuously 
+from case a to case b as the rotational quantum number changes. This is due 
+to the fact that the distances between adjacent rotational levels increase with 
+the rptational quantum number, and hence, when this is large, the distances 
+may become large compared with the energy of the spin-axis coupling (case 
+b)t even if case a is found for the lower rotational levels. 
+In case A, the classification of the levels is in principle little different from 
+that of the terms with zero spin. 
+We first consider the electron terms for 
+nuclei at rest, i.e. we neglect rotation entirely; besides the projection Λ of the 
+orbital angular momentum of the electrons, we must now take into account the 
+projection of the total spin on the axis of the molecule. 
+This projection is 
+denoted byj Σ ; it takes the values 5, 5 — 1 , 
+— 5 . We arbitrarily regard 
+Σ as positive when the projection of the spin is in the same direction as 
+that of the orbital angular momentum about the axis (we recall that Λ denotes 
+the absolute value of the latter). 
+The quantities Λ and Σ combine to give 
+the total angular momentum of the electrons about the axis of the molecule: 
+Ω = Λ + Σ ; 
+(83.1) 
+this takes the values A+S> Λ + S — 1 , . . . , Λ —S. 
+Thus the electron term 
+with orbital angular momentum Λ is split into 2 5 + 1 terms with different 
+values of Ω; this splitting, as with atomic terms, is called the fine structure 
+or multiplet splitting of the electron levels. T h e value of Ω is usually indicated 
+as a suffix to the symbol for the term: thus, for Λ = 1, 5 = \ we obtain the 
+terms
+ 2Π ΐ / 2 ,
+ 
+aI I a / a. 
+When the motion of the nuclei is taken into account, vibrational and rota­
+tional structures appear in each of these terms. The various rotational levels 
+are characterized by the values of the quantum number J, which gives the 
+t A special case is the normal electron term of the molecule 0 2 (the term 
+3Σ). For this we 
+have a type of coupling intermediate between a and b (see §84, Problem 3). 
+X Not to be confused with the symbol for terms with Λ = 0. 

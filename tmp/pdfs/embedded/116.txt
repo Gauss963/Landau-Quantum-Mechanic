@@ -1,0 +1,67 @@
+§31 
+Addition of angular momenta 
+99 
+t Together with such other quantities as form a complete set when combined with these 
+four. These other quantities play no part in the subsequent discussion, and for brevity we 
+shall ignore them entirely, and conventionally call the above four quantities a complete set. 
+function is multiplied by ( - 1)* (independent of m, in agreement with what 
+was said above), i.e. the parity of a state with a given value of / is 
+Ρ = ( - 
+1)'. 
+(30.7) 
+We see that all^states with even / are even, and all those with odd / are odd. 
+A vector physical quantity relating to an individual particle can have non­
+zero matrix elements only for transitions with / 
+/ or / ± 1 (§29). 
+Remem­
+bering this, and comparing formula (30.7) with what was said above regarding 
+the change of parity in the matrix elements of vectors, we reach the result 
+that the matrix elements of vectors relating to an individual particle are zero 
+except for the transitions: 
+polar vectors 
+/ 
+/ ± 1; 
+I 
+axial vectors 
+/ 
+/. 
+J 
+§31. Addition of a n g u l a r 
+m o m e n t a 
+Let us consider a system composed of two parts whose interaction is weak. 
+If the interaction is entirely neglected, then for each part the law of conserva­
+tion of angular momentum holds. T h e angular momentum L of the whole 
+system can be regarded as the sum of the angular momenta Li and L2 of its 
+parts. In the next approximation, when the weak interaction is taken into 
+account, Li and L2 are not exactly conserved, but the numbers L\ and Lz 
+which determine their squares remain "good" quantum numbers suitable for 
+an approximate description of the state of the system. Regarding the angular 
+momenta in a classical manner, we can say that in this approximation Li and 
+L2 rotate round the direction of L while remaining unchanged in magnitude. 
+For such systems the question arises regarding the "law of addition" of 
+angular momenta: what are the possible values of L for given values of L\ 
+and 1,2? T h e law of addition for the components of angular momentum is 
+evident: since Lz 
+= Liz + Loz, it follows that 
+Μ = iVA + Mg. 
+(31.1) 
+There is no such simple relation for the operators of the squared angular 
+momenta, however, and to derive their "law of addition" we reason as 
+follows. 
+If we take the quantities I^
+2, L 2
+2, L ^ , Ll9 
+as a complete set of physi­
+cal quantities,! every state will be determined by the values of the numbers 
+Lx, L2, Ml9 M 2. 
+For given Lx and L 2, the numbers Mx and M2 take (21^+1) 
+and ( 2 L j + l ) different values respectively, so that there are altogether 
+( 2 L 1+ 1 ) ( 2 L 2+ 1 ) different states with the same L^ and L 2. 
+We denote the 
+wave functions of the states for this representation by 4>LXUMXM%* 
+Instead of the above four quantities, we can take the four quantities 
+L i
+2, L2
+2, L
+2, L Z as a complete set. 
+T h e n every state is characterized by 

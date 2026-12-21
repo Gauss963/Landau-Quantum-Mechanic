@@ -1,0 +1,73 @@
+§113 
+An atom in a magnetic field 
+can be brought, by the substitution χ = ζφ(ζ), 
+to the form 
+463 
+-£i=(-2)-*-* 
+which is the same as the equation for the radial wave functions of s states in the three-
+dimensional Coulomb problem. The required levels are therefore given by (36.10): 
+<„ . 
+- m ^ ' 2 A 2* 2, 
+(10) 
+with η = 1, 2, 3, .... This expression too has only logarithmic accuracy; the next correction 
+term would be small in comparison with the principal term, but only in the ratio 1/log 
+(ae/fl//). 
+Equation (9) gives the wave function only for ζ > 0. 
+It can be continued into the region 
+z<0 
+as χ( — ζ) = χ(ζ) or as χ(— ζ) = 
+— χ(ζ). 
+Accordingly, in this approximation the levels 
+(10) are doubly degenerate. 
+This degeneracy is, however, removed in higher approximations 
+with respect to 
+QHIQB-
+§113. 
+An a t o m in a m a g n e t i c 
+field 
+Let us consider an atom in a uniform magnetic field H. Its Hamiltonian 
+is 
+* - ^-ΣΓΡ- + ^Α(Γ 0)Ί 2
++ί/ + 1^Η. 
+ft, 
+(113.1) 
+£m 
+β 
+L
+ 
+c
+ 
+J
+ 
+m
+c 
+where the summation is taken over all the electrons (the electron charge being 
+written as —1*|); U is the energy of interaction of the electrons with the 
+nucleus and with one another, and S = Σ 5 α is the operator of the total 
+(electron) spin of the atom. 
+If the vector potential of the field is taken in the form (111.7), then, as 
+already noted, the operator ρ commutes with A. Expanding the bracket in 
+(113.1) and denoting by IJQ the Hamiltonian of the atom in the absence of 
+the field, we find 
+Β = /?0 + i£L£ Α α . Ρα + -^Σ 
+A a ' + ^ H . ft. 
+mc 
+a 
+2mcl ^ 
+m
+c 
+Substituting A from (111.7), we obtain 
+2mc 
+4 
+Smcz ~ 
+mc 
+T h e vector r a χ p a, however, is the operator of the orbital angular momentum 
+of the electron, and the summation over all the electrons gives the operator 
+hh of the total orbital angular momentum of the atom. Thus 
+ft 
+= ^ 0 + /xB(L + 2 S ) . H + (^/8mc2) Σ ( H x r a) 2 , 
+(113.2) 
+where μβ is the Bohr magneton. T h e operator 
+ft„ = 
+- , x B( L + 2§) 
+(113.3) 

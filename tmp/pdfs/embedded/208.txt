@@ -1,0 +1,53 @@
+§52 
+The transition probability in the quasi-classical case 
+191 
+Since large values of χ are important in the solution, the result is valid if/(x) does not increase too 
+rapidly at infinity. I f / ( x ) is a polynomial, its degree must be much less than n2 -
+§52. The transition probability in the quasi-classical case 
+Penetration through a potential barrier is an example of a process which 
+is entirely impossible in classical mechanics. In the quasi-classical case the 
+probability of such processes is exponentially small. T h e relevant exponent 
+can be determined as follows. 
+Considering a transition of any system from one state to another, we 
+solve the corresponding classical equations of motion and find the "path" of 
+the transition; this, however, is complex, in accordance with the fact that the 
+process cannot occur in classical mechanics. In particular, it is found that, 
+in general, the "transition point" qo at which the formal transition of the 
+system from one state to the other occurs is complex; the position of this 
+point is determined by the classical conservation laws. We next calculate 
+the action S\(qu qo) + S2(?o, ?
+2) ^
+o r ^
+e 
+m
+o
+t
+*
+o n °f the system in the first 
+state from some initial position q\ to the "transition point" qo, and then in the 
+second state from qo to the final position q<i. T h e required probability of the 
+process is then given by the formula 
+w ~ exp | - y im [Si (ji.jo) + S2 (?o.?2)]J. 
+(52.1) 
+If the position of the "transition point" is not unique, it must be chosen 
+so that the exponent in (52.1) has the smallest absolute value (which must yet, 
+of course, be sufficiently large for formula (52.1) to be valid).f 
+Formula (52.1) is in accordance with the rule derived in §51 for calculating 
+the quasi-classical matrix elements. It should be emphasized, however, that 
+it would not be correct to use the square of the matrix element in calculating 
+the coefficient before the exponential in the probability of such transitions. 
+T h e method of complex classical paths based on (52.1) is a general one, 
+applicable to transitions in systems with any number of degrees of freedom 
+(L. D. Landau 1932). If the transition point is real, but lies in the classically 
+inaccessible region, then (in the simple case of one-dimensional motion) 
+formula (52.1) is the same as (50.5) for the probability of penetration through 
+the potential barrier. 
+REFLECTION ABOVE THE BARRIER 
+Let us apply (52.1) to the one-dimensional problem of reflection above the 
+barrier, i.e. reflection of a particle whose energy exceeds the height of the 
+barrier. In this case, 
+is to be taken as the complex coordinate *o of the 
+"turning point" at which the particle reverses its direction of motion, i.e. 
+the complex root of the equation U(x) = E. We shall show how the reflection 
+t If the potential energy of the system has itself singular points, these also must be con­
+sidered as possible values of q9. 

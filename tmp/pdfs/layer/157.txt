@@ -1,0 +1,36 @@
+140 Perturbation Theory $39
+The equations (38.4) withk = m # n,n’, .... give as far as the first-order terms
+(Ex ~Em Jen ® = > Vnnen,
+<n
+whence
+Substitution in (39.3) gives
+EV, = 0) "
+Cn 2 ( (Yom + 250-6 Eo Eo
+These equations replace (39.1); the condition for them to be compatible
+again leads to the secular equation, which differs from (39.2) by the change
+VamVinn-
+Van > Van + 250-65 Eo (39.4)
+PROBLEMS
+Prosiem 1. Determine the corrections to the eigenvalue in the first approximation and
+the correct functions in the zeroth approximation, for a doubly degenerate level.
+Sotution. Equation (39.2) here has the form
+| %u-E? My
+1 My My Ee
+‘the suffixes 1 and 2 correspond to two arbitrarily chosen unperturbed eigenfunctions ¥,{*
+and ¥4(° of the degenerate level in question). Solving, we find
+EQ) = 4[(Vir+ Vex) + hw), (1)
+with the notation
+Ae) mV {(Vir — Ven)* + 4|Vi2l?}
+for the difference between the two values of the correction E’. Solving also equations (39.1)
+with these values of E“), we obtain for the coefficients in the correct normalized function in
+the zeroth approximation, y( = ¢,( p,( +c,( ¥4(, the values
+on) Yt fy Ya=¥e) Mn
+ae aval L) * Ao Sf
+Yo fy 5 Hashes
+ong (Yay 5 Man vn
+ant larval + pot
+Prostem 2. Derive the formulae for the correction to the eigenfunctions in the first
+approximation and to the eigenvalues in the second approximation.
+SOLUTION. We shall suppose that the correct functions in the zeroth approximation are
+chosen as the functions ¥.'°. The matrix Vq. defined with respect to these is clearly diagonal
+(2)

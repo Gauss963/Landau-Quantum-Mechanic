@@ -1,0 +1,60 @@
+174 
+The Quasi-Classical Case 
+§48 
+T h e matrix elements fnm 
+calculated by means of the quasi-classical wave 
+functions decrease rapidly in magnitude as the difference m—η increases, 
+though at the same time they vary only slowly with η itself (m—η being fixed). 
+Hence we can write approximately 
+/ - Σ Σ an*anf/"« 
+= Σ \an\* Σ / / " * , 
+where we have introduced the notation f9 
+= 
+ή being some mean value 
+of the quantum number in the range Δη. 
+But Σ | α Λ|
+2 = 1; hence 
+/ = Σ / / · * . 
+T h e sum obtained is in the form of an ordinary Fourier series. 
+Since / 
+must, in the limit, coincide with the classical quantity /(*), we arrive at the 
+result that the matrix elements fmn 
+in the limit become the components / m_ n 
+in the expansion of the classical function f(t) 
+as a Fourier series. 
+Similarly, the matrix elements for transitions between states of the con­
+tinuous spectrum become the components in the expansion off(t) 
+as a Fourier 
+integral. Here the wave functions of the stationary states must be normalized 
+by (1/A) times the delta function of energy. 
+All the above results can be generalized immediately to systems with 
+several degrees of. freedom, executing a finite motion for which the problem 
+in classical mechanics allows a complete separation of the variables in the 
+Hamilton-Jacobi 
+method 
+(called 
+a conditionally 
+periodic 
+motion; 
+see 
+Mechanics, §52). After separation of the variables for each degree of freedom, 
+the problem reduces to a one-dimensional problem, and the corresponding 
+quantization conditions are 
+jpidqt 
+= 2nk{ni + Yi), 
+(48.6) 
+where the integral is taken over the period of variation of the generalized 
+coordinate qu and yt is a number of the order of unity which depends on 
+the nature of the boundary conditions for the degree of freedom considered.! 
+In the general case of an arbitrary (not conditionally periodic) motion in 
+several dimensions the formulation of the quasi-classical conditions of 
+quantization calls for more far-reaching considerations. X The concept of 
+t For example, in motion in a centrally symmetric field we have 
+jpr dr - 2irA(nf+|), 
+jp, 
+d$ - 2irA(/-m+i), 
+jp+άφ 
+- 2nhmt 
+where nr = n—/ — 1 is the radial quantum number. The last of the three equations simply 
+expresses the fact that ρφ is the ^-component of the angular momentum, equal to htn. 
+I See J. B. Keller, Annals of Physics 4, 180. 1958. 

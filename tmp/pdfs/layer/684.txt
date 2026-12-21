@@ -1,0 +1,36 @@
+§f Calculation of integrals containing confluent hypergeometric functions 667
+where n is an integer and re v > 0. To calculate this, we begin with a more
+general integral having e~™* instead of e~** in the integrand. We write one
+of the functions F(—1, y, kz) as a contour integral (d.9), and then integrate
+over z, using formula (f.3):
+To ascoe 1 TU+n)F(y)
+J. Mert[F(—mysha)P de = > x
+x9 (—t)-8-1( 1-2) le -kte gr -1 F(— 2, y, kz) didz
+oc
+1 Da +n)F%y)P()
+=-sC1
+mi T(y-n)
+xf (A—Rt—k)7#9-(—t) 9-11 — orn aah) he dt.
+The nth derivative with respect to A can evidently be replaced by a derivative
+of the same order with respect to t; we then put A = &, and thereby return
+to the integral J,:
+1 Pat lPorry)
+ds
+Je ene * f (corre orees oot
+By integrating 7 times by parts, we transfer the operator d”/d¢* to the expres-
+sion (—2)’-"-! (1—2)"+*-1, and then expand the derivative by Leibniz’
+formula. As a result, we obtain a sum of integrals, each of which reduces
+to Euler’s well-known integral. We finally have the following expression
+for the integral required:
+Jeet i=
+keytl)...(y-+n—1)
+ava
+n(n=1) ... (n—s'y—v—s—Ily—v—3) «- (y—¥ +9)
+{i 2 e+ Dy FN) +8) } an
+It is easy to see that the integrals J, are related by
+—p—1)(y—p)...(y+p—1
+Tyo = (y—-2- Dy e (y+p—1) yan (£8)
+where p is any integer.
+We similarly calculate the integral
+J= i} e-Mzr-1F(a, y, ka)F(a’,y,k’2) da. (£9)
+3

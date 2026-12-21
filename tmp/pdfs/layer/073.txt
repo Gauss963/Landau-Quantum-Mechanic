@@ -1,0 +1,36 @@
+56 Schrédinger's Equation §19
+Using the expression (17.5) for A and formula (16.5), we obtain
+% = p/m. (19.1)
+Similar relations will clearly hold between the eigenvalues of the velocity
+and momentum, and between their mean values in any state.
+The velocity, like the momentum of a particle, cannot have a definite value
+simultaneously with the coordinates. But the velocity multiplied by an
+infinitely short time interval d¢ gives the displacement of the particle in the
+time dt. Hence the fact that the velocity cannot exist at the same time as
+the coordinates means that, if the particle is at a definite point in space at
+some instant, it has no definite position at’ an infinitely close subsequent
+instant.
+We may notice a useful formula for the operator f of the derivative, with
+respect to time, of some quantity f(r) which is a function of the radius vector
+of the particle. Béaring in mind that f commutes with U(r), we find
+J = (i/h)(AY—$A) = (i/2mhy pY—78).
+Using (16.4), we can write
+BY =B . (/P-ih VS).
+SB? = (B/+iAVf).-B
+Thus we obtain the required expression:
+f= (12m p . VF+ VF -B). (19.2)
+Next, let us find the acceleration operator. We have
+¥ = (/h)(AY — 9A) = (i/mh)( A — BA) = (i/mh)(UB — BU)
+Using formula (16.4), we find
+mv
+-vu. (19.3)
+This operator equation is exactly the same in form as the equation of motion
+(Newton’s equation) in classical mechanics.
+The integral f |'¥|? dV, taken over some finite volume V, is the probability
+of finding the particle in this volume. Let us calculate the derivative of this
+probability with respect to time. We have
+; f j¥Pdv = f (Sie v= : f (YAS! PAY) dV.
+Substituting here
+A= He = —(#/2m)A+U(z,,2)
+and using the identity
+WAYe—Y* AY = div ¥V¥"—P9VY),

@@ -1,0 +1,38 @@
+238 Identity of Particles §63
+and spin functions must be in dual relation, i.e. obtained from-each other by
+interchanging rows and columns (as in the two diagrams shown in Fig. 21)
+Let us consider in more detaii the important case of particles with spin 4
+(electrons, for instance). Each of the spin variables oj, op, ... here takes only
+the two values +4. Since a function antisymmetrical with respect to any
+two variables vanishes when these variables take the same value, it is clear
+that the function x can be alternated only with respect to pairs of variables;
+if we alternate with respect to even three variables, two of them must always
+take the same value, so that we have zero identically.
+Thus, for a system of electrons, the Young diagrams for the spin functions
+can contain columns of only one or two cells (i.e. only one or two rows); in
+the Young diagrams for the coordinate functions, the same is true of the
+number of columns. The number of possible types of permutational sym-
+metry for a system of N electrons is therefore equal to the number of possible
+partitions of the number N into a sum of ones and twos. When N is even,
+this number is }N+1 (partitions with 0, 1, ..., 4 twos), while if N is odd
+it is 4(N+1) (partitions with 0, 1, ..., }(N--1) twos). Thus, for instance,
+Fig. 22 shows the possible Young diagrams (coordinate and spin) for N = 4.
+S=2 Sl S=0
+Fic. 22
+It is easy to see that each of these types of symmetry (i.e. each of the
+Young diagrams) corresponds to a definite total spin S of the system of
+electrons. We shall consider the spin functions in spinor form, i.e. as spinors
+x’#--+ of rank N, whose indices (each of which corresponds to the spin of
+an individual particle) will be the variables that are arranged in the cells of
+the Young diagrams. Let us examine the Young diagram consisting of two
+rows with N, and N, cells (N,+N, = N, and N, > N,). In each of the first
+N, columns there are two cells, and the spinor must be antisymmetrical with
+respect to the corresponding pairs of indices. With respect to the indices in
+the last n = Ny —N¢ cells in the first row, however, it must be symmetrical.
+As we know, such a spinor of rank N reduces to a symmetrical spinor of rank
+n, to which there corresponds a total spin S = $n. Returning to the Young
+diagrams for the coordinate functions, we can say that the diagram with
+rows each of one cell corresponds to a total spin S = jn. For even N, the
+total spin can take integral values from 0 to 4N, while for odd N it can take
+half-integral values from } to }N, as it should.
+We emphasize that this one-to-one correspondence between the Young

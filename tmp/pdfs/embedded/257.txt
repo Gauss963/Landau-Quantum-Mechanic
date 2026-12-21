@@ -1,0 +1,58 @@
+240 
+Identity of Particles 
+§63 
+ways, with i.Y + M s particles taken to have σ = J and the remainder σ = — J. T o each 
+energy level with a given S, there correspond 2S + 1 states with Ms = S, 5 — 1, 
+— 5 . 
+Hence it is easy to see that the number of different energy levels with a given value of 5 is 
+n(S) = / ( S ) - / ( S + 1 ) = Λ Ί ( 2 5 + 1 ) / ( | Λ τ+ 5 + 1 ) ! ( | Ν - 5 ) ! . 
+The total number of different energy levels is 
+η = Σ Β( 5 ) = / ( 0 ) = Λ'!/[(1.ν)!ρ 
+for even N, and 
+• -/(» -
+for odd N. 
+PROBLEM 2. Find the values of the total spin 5 that occur for various types of symmetry 
+of the spin functions of a system of two, three or four particles with spin 1. 
+SOLUTION. For two particles, the correspondence is established by the fact that the factor 
+by which the spin function is multiplied when the particles are interchanged must be (— \ ) u ~ s 
+(see the end of §62). For particles with spin s = 1 this gives 
+( α ) 
+( b ) 
+Β 
+(1) 
+5 : 0 or 2 
+The Young diagrams for a system of three particles are obtained by adding to the diagrams 
+(1) one cell in every possible way. T h e result may be written as the symbolic equations 
+m 
+* • 
+0,2 
+I 
+(o ) 
+XT 
+( b ) 
+EP 
+Β 
+• 
+( b ) 
+EP 
+( c ) 
+Π 
+• 
+' 
+ν 
+0 , 1 , 2 
+The values of S are shown beneath each diagram, and the values of the total spin of the 
+system of three particles (the diagrams on the right) are found from the spins of the two-
+particle and one-particle systems (the diagrams on the left) by the rule of addition of angular 
+momenta.! T h e distribution of the resulting values of S among the diagrams on the right is 
+established by noting that diagram (c) (a column of three cells) corresponds to S = 0, and 
+(b) therefore to the remaining values 1 and 2 in the second equation, while (a) belongs to the 
+t The repetition of 1 beneath the right-hand diagrams occurs because this value of the 
+angular momentum comes firstly from adding the angular momenta 0 and 1, and secondly 
+from adding 2 and 1. 
+SOLUTION. A given value of the projection of the total spin of the system, Ms = Σ ο , can 
+be obtained in 
+f(Ms) 
+- S\l(kS 
++ 
+Ms)\{lN-Ms)\ 

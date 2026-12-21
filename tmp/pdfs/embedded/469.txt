@@ -1,0 +1,64 @@
+452 
+Addition of Angular Momenta 
+§110 
+sub-system is diagonal with respect to the quantum numbers of the other 
+sub-system. Substituting (109.3) and (109.4) and using the summation 
+formula (108.8), we obtain the desired formula expressing the matrix elements 
+of the scalar product in terms of the reduced matrix elements of each tensor 
+with respect to the wave functions of the corresponding sub-systems: 
+<«i
+,n 27i
+/;27M|(/ A(i)/ J T(2))o 0|« 1« 2; 1; 27M> 
+= ( - l ) i . . . . . + i . . . M- K / ( J ;' 2 
+Λ ]<ni'>i'ji A
+a>!!«i>i><n2'>2'H Λ < 2 >|!»272>. 
+(109.5) 
+§110. Matrix elements for axially s y m m e t r i c s y s t e m s 
+T h e basis for calculating the matrix elements of quantities pertaining to 
+systems of the symmetrical-top type is the expression for the integral of the 
+product of three D functions. 
+T o derive this, we return to the expansion (106.11): 
+0;>,0^, = Σ </ml
+mi
+M2>0;™> 
+m = mx + m2> 
+and transform both sides by a finite rotation of the coordinates. Each of the 
+functions φ is transformed according to (58.7), so that we have 
+Σ ^ 3 & Α » ν ^ . * . · 
+- Σ Σ <H*i«2>z?iiUim-. 
+Now, expressing the functions φ)7η. on the right by means of the expansion 
+(106.9) and comparing the coefficients of the respective products ^ m ^ m . i 
+we find the relations 
+Dl>i>mi(w)D%„t(u>) 
+= χ <M1'M8'|;j«'>X)iaI(.«)<IFIIM,|;M>, 
+(110.1) 
+> 
+where m = m\ + m 2, m' = m\ + m 2', and ω denotes the set of three Eulerian 
+angles a, jS, y. Expressed in terms of 3y-symbols, this formula becomes 
+= Σ ( 2 / + 1 ) (
+; \
+ 
+h 
+j 
+h 
+j Vi>;,_ mH; 
+(110.2) 
+j 
+\m\ mi — m/\m\ mi —mj 
+here we have also used the property (58.19) of the D functions. 
+Multiplying both sides of equation (110.2) by D
+(I
+;
+m S_ w(oj) and integrating 
+with respect to ω by means of the orthogonality relation (58.20), we have 
+\ D X U - M ^ D ^ A ^ - 
+H
+. 
+H) (
+I L H 
+H); 
+(Π0.3) 
+J 
+8 π
+2 \m\ mi mz J\mi mi mz/ 
+here the indices have been renamed in an obvious manner, in order to make 

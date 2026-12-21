@@ -1,0 +1,42 @@
+112 Motion in a Centrally Symmetric Field §34
+The wave functions of the stationary states are
+Yana, = constant xe-*''/2H, (ax)Hy(ay)Hn(az), ny
+where a = /(mu/h) and m is the mass of the part
+is changed, the polynomial Ha is multiplied by (—1)". The parity of the function (1) is
+therefore (—1)"*"*": = (—1)". Taking linear combinations of these functions with a
+given sum mtns+n3 = n, we can form the functions
+Pate = constant x er] +ey8 +... +n 7") Vim(9, 6)F(—9n+Hl, [+ 4,0%?), (2)
+. When the sign of the coordinate
+where |m| = 0, 1, ..., and J takes the values 0, 2, ..., for even m and 1, 3, ..., » for odd n;
+Fis the confluent hypergeometric function. This is evident from a comparison of the parities
+(=1)* of the functions (1) and (—1)! of the functions (2), which must be the same. This
+determines the possible values of the orbital angular momentum corresponding to the energy
+levels considered.
+The order of levels of the three-dimensional oscillator is, therefore, with the same notation
+as in Problems 2 and 3,
+(1s), (1p), (14, 2s), (If, 2p), (1g, 2d, 38), 5
+where the parentheses enclose sets of degenerate states.t
+§34. Resolution of a plane wave
+Let us consider a free particle moving with a given momentum p = kh
+in the positive direction of the z-axis. The wave function of such a particle
+is of the form
+= constant xettz,
+Let us expand this function in terms of the wave functions #, jm of free motion
+with various angular momenta. Since, in the state considered, the energy
+has the definite value k*/?/2m, it is clear that only functions with this k will
+appear in the required expansion. Moreover, since the function e“* has
+axial symmetry about the z-axis, its expansion can contain only functions
+independent of the angle 4, i.e. functions with m = 0. Thus we must have
+° 2
+eftt = EX arfpeio = © aR Yio,
+Iso Ino
+where the a; are constants. Substituting the expressions (28.8) and (33.9)
+for the functions Yio and Ry, we obtain
+tt > cryemay(Z) (2S jake (x =r cos6),
+wnere the C, are other constants. These constants are conveniently deter-
+mined by comparing the coefficients of (r cos 6)" in the expansions of the two
+sides of the equation in powers of r. On the right-hand side of the equation
+this term occurs only in the nth summand; for / > n, the expansion of the
+radial function begins at a higher power of r, while for / < n the polynomial
+t Note that levels with different angular momenta / are mutually degenerate; see the
+footnote at the end of §36.

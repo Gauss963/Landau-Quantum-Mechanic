@@ -1,0 +1,55 @@
+§56 
+Spinors 
+where φ and φ are two spinors. A simple calculation gives 
+207 
+ψΐ'φν-φβ'φΐ' 
+« 
+(αά-^)(φΐφ*-φ*φΐ), 
+i.e. (56.4) is transformed into itself when the coordinate system is rotated. 
+If, however, there is only one function which is transformed into itself, it can 
+be regarded as corresponding to zero spin, and therefore must be a scalar, 
+i.e. must remain unchanged when the coordinate system is rotated in any 
+manner. Hence we have 
+ad-be 
+= 1: 
+(56.5) 
+the determinant of the transformation matrix is unity.f 
+Further relations follow from the requirement that the expression 
+φΐφΐ* + φ2φζ; 
+(56.6) 
+which determines the probability of finding the particle at a given point in 
+space, should be a scalar. A transformation which leaves unchanged the sum 
+of the squared moduli of the quantities is a unitary transformation, i.e. we 
+must have U+ = U~
+l 
+(see §12). With the condition (56.5) the inverse 
+matrix is 
+Equating this to the Hermitian conjugate matrix 
+\b* d*J 
+we find 
+a = d*, 
+A = -c*. 
+(56.7) 
+By virtue of the relations (56.5) and (56.7), the four complex quantities 
+α, bt c, d actually contain only three independent real parameters, corres­
+ponding to the three angles which define a rotation of a three-dimensional 
+system of coordinates. 
+Comparison of the expressions for the scalars (56.4) and (56.6) shows that 
+φ
+1* and φ
+2* must be transformed as φ
+2 and — φ
+1 respectively. It is easy to 
+verify that this is in fact so, using (56.5) and (56.7). J 
+It is possible to put the algebra of spinors in a form analogous to that of 
+tensor algebra. This is done by introducing, in addition to contravariant 
+f Such a transformation of two quantities is called a binary 
+transformation. 
+X This property is closely associated with symmetry under time reversal. 
+The latter 
+(see $18) involves the replacement of the wave function by its complex conjugate. 
+Under 
+time reversal, the angular momentum components also change sign. Hence the functions that 
+are the complex conjugates of the components ψ1 m φϋ) and φ1 a 0( —i) must have proper­
+ties equivalent to those of the components corresponding to spin projections — i and J 
+respectively. 

@@ -1,0 +1,39 @@
+510 Elastic Collisions §124
+transverse component of momentum, i.e. an indeterminacy ~ h/mvAp in
+the angle.
+In view of the important part played by small-angle scattering when U(r)
+decreases only slowly, the question naturally arises whether the scattering
+amplitude f(9) diverges for @ = 0, even when U(r) decreases more rapidly
+than 1/r?, Putting @ = 0 in (123.11), we obtain for the high terms in the sum
+an expression proportional to, E15 + Arguing as in the previous case, our
+search for the criterion of the convergence of the sum leads us to the integral
+J U(ro)ro? dre,
+which diverges for U(r) ~ 1/r* with 2 < 3. Thus the scattering amplitude
+becomes infinite at 8 = 0 for fields which decrease not more rapidly than
+1/r.
+Finally, let us consider the case where the phase §, itself is infinite, as hap-
+pens when U(r) ~ 1/r" with n < 1. It is evident from the results obtained
+above that, when the field decreases so slowly, both the total cross-section
+and the scattering amplitude for 8 = 0 will be infinite. There remains,
+however, the problem of calculating f (4) for 8 # 0. First of all, we notice
+that the formulat
+> (2-+1)Pi(cos 8) = 48(1—cosé) (124.3)
+1-0
+holds. In other words, the sum vanishes for all 6 # 0. Hence, in the
+expression (123.11) for the scattering amplitude, we can omit unity in the
+square brackets in each term of the sum when 6 # 0, leaving
+12
+10) == > (21+1)Pi(cos 8)e2*1, (124.4)
+de
+If we multiply the right-hand side of the equation by the constant factor
+e-2i4,, the cross-section will be unchanged, since it is determined by the
+squared modulus | f(4)|?, while the phase of the complex function f (6)
+is changed only by an unimportant constant. On the other hand, the diver-
+gent integral of U(r) cancels in the difference 5,—5, of expressions such as
++ This formula is the expansion of the delta function in Legendre polynomials, and can be
+immediately verified by multiplying both sides by sin 8 Pi(cos 8) and integrating over &
+Here the integral
+f B(x) dx
+3
+of the even function (x) is taken to be }.
+oma. oF

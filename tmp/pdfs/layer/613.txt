@@ -1,0 +1,34 @@
+596 Inelastic Collisions §142
+amplitude is given in terms of these quantities by formula (123.11):
+{0)= a Der 1)(S;—1)P;(cos 6). (142.2)
+For the total elastic scattering cross-section o¢ we have, instead of (123.12),
+the formula
+a= Del 11 Si. (142.3)
+1-0
+The total inelastic scattering cross-section or reaction cross-section oy for all
+possible channels can also be expressed in terms of the S;. To do so, we
+need only note that for each value of / the intensity of the outgoing wave is
+reduced in the ratio |S;|? in comparison with that of the ingoing wave. This
+reduction must be ascribed entirely to inelastic scattering. It is therefore
+clear that
+2
+or= poel+ 1)(1=|Si2), (142.4)
+0
+and the total cross-section is
+dn
+o1= Get or = Frael+ 1)(1-reS). (142.5)
+1-0
+The partial amplitude for elastic scattering with angular momentum /,
+determined from (123.15), is
+fr = (Si—1)/2ik, (142.6)
+and each of the terms in the sum in (142.3) and (142.4) is the partial cross-
+section for elastic or inelastic scattering of particles with angular momen-
+tum /:
+of = (w/R2\ 214 1)11- SIP,
+of? = (2/k®)(21+ 1)(1—|S)[?), (142.7)
+of! = (2n/k2)(2/-+ 1)(1— re S}).
+The value S; = 1 corresponds to the complete absence of scattering (with
+a given /). The case S; = 0 corresponds to total “absorption” of particles
+with angular momentum / (there is no outgoing partial wave with this / in
+(142.1)); the cross-sections for elastic and inelastic scattering are then equal:
+ol) we ol!) om (mr/h2)(21+1), (142.8)

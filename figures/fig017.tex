@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(5.34,0) node[right] {$x$};
+\draw[axisline] (0,0)--(0,4.82) node[above] {$U(x)$};
+\draw[profile,domain=.38:4.91,samples=80] plot (\x,{4.87*exp(-.34*\x)});
+\foreach \a/\n in {1.25/2,2.02/1}{
+ \pgfmathsetmacro{\ea}{4.87*exp(-.34*\a)}
+ \draw[guide] (\a,0) node[below] {$a_\n$}--(\a,\ea);
+ \draw[ForceRed,dashed] (0,\ea)--(4.7,\ea) node[right] {$E_\n$};}
+\end{tikzpicture}%

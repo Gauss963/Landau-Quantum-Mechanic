@@ -1,0 +1,32 @@
+188 The Quasi-Classical Case §51
+of the field U(x). Thus, if the function U(x) has only one singular point
+x = xq in the upper half-plane, the integration can be effected along the type
+of path shown in Fig. 18. The immediate neighbourhood of the singular
+point plays the important part in the integral, so that the matrix element
+fiz = 2 re fio* required is practically proportional to an exponentially small
+expression of the form
+fia ~ exo{ - zim [ veme- U)|de— j V{2m(E\— Uy} ax} (51.6)
+(L. D. Landau 1932).+
+x
+Fic. 18
+The lower limits of the integrals may be any points in the classically
+accessible regions; their particular values evidently do not affect the imaginary
+parts of the integrals. If the function U(x) has several singular points in the
+upper half-plane, xo in (51.6) must be taken as that for which the exponent is
+smallest in absolute value.t
+Formula (51.6) becomes simpler when the energies E, and E, are
+almost the same, so that the matrix element reduces, according to the
+results in §48, to the Fourier time component of the classical quantity
+S (x (0)]. Putting EZ), = £ +$hw,, and expanding in powers of hw,,, we
+find
+fa~ ex0( ~es im | aetiay as) = enon imt). (51.6a)
+The quantity
++ In deriving formulae (51.5) and (51.6), we have replaced the wave functions by their
+asymptotic expressions, since, in the integral taken along the contour shown in Fig. 18 (p. 188),
+the order of magnitude of the integral is determined by that of the integrand; hence a relatively
+small change in the latter does not have any great effect on the value of the integral.
+J We assume that the quantity f(x) itself has no singular points.
+‘The estimate (51.6) for the matrix element presupposes a “normal” order of magnitude for the
+coefficient of the exponential. There can of course be cases where the nature of the problem makes
+this coefficient unusually small. The simplest example is when f(x) = constant. ‘The matrix clement
+is then zero because the wave functions are orthogonal; this is not shown by (51.6).

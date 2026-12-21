@@ -1,0 +1,47 @@
+476 Nuclear Structure §116
+It is therefore clear that there is a strict conservation of the quantity T;,
+which simply expresses the conservation of charge.
+The absolute magnitude T of the isotopic spin of the system determines
+the symmetry of the “charge part” w of the wave function of the system, just
+as the total spin S determines the symmetry of the spin wave function. It
+therefore determines also the symmetry of the coordinate-spin (i.e. the
+ordinary) wave function yw, since the total wave function of a system 6f
+nucleons (i.e. the product yw) must have a definite symmetry; as for all
+fermions, it must be antisymmetrical with respect to simultaneous inter-
+change of the coordinates, spins and “‘charge variables” 7, of the particles.
+The existence of a definite symmetry of the wave functions y of any system of
+nucleons is therefore expressed, in this treatment, by the conservation of the
+quantity 7.
+We can say, in other words, that isotopic invariance signifies the invariance
+of the properties of the system with respect to rotations in isotopic space.
+States differing only in the value of T; (with T and the remaining quantum
+numbers having given values) have identical properties. In particular, charge
+symmetry—the invariance of the properties of the system with respect to the
+replacement of neutrons by protons and vice versa, being a particular case
+of isotopic invariance, is described as invariance with respect to a simultan-
+eous change of sign of all the 7;, i.e. with respect to rotation in isotopic
+space through an angle of 180° about an axis lying in the £y-plane.
+It may be noted that the obvious violation of isotopic invariance by the
+Coulomb interaction is also formally evident from this treatment. The
+Coulomb interaction depends on the charge, i.e. on the {-components of
+the isotopic spin, which are not invariant with respect to rotavions in nf-
+space.
+Let us consider, for example, a system of two nucleons. Its total isotopic
+spin can take the values T = 1 and T = 0. For T = 1, the possible values
+of the component 7, are 1,0, —1. According to (116.1), the corresponding
+charge values are 2, 1, 0, i.e. a system with T = 1 may be pp, pn or nn. The
+charge part w of the wave function with T = 1 is symmetrical (just as a
+symmetrical spin function corresponds to a spin S = 1; cf. §62). Hence
+states with antisymmetrical ordinary wave functions y correspond to the
+value T = 1. For T = 0 we can only have T; = 0, and the corresponding
+function w is antisymmetrical; this therefore relates to states of the pn
+system with symmetrical wave functions y.
+The isotopic spin corresponds to an operator which acts on the charge
+variable 7, in the wave function, just as the spin operator 8 acts on the spin
+variable o. By virtue of the complete formal analogy between the two,
+the operators f,, #,, #, are given by the same Pauli matrices (55.7) as the oper-
+ators Sz, Sy, &.
+Here we may note some combinations of these operators which have a
+simple and evident meaning. The sum
+. 0 1
+t+ S tetit, -(, 0)

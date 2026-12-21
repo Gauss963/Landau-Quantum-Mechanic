@@ -1,0 +1,32 @@
+§40 Perturbations depending on time 143
+where
+Vine(t) = f Ym PY, dg
+© _~E,0
+=Vmngeiontt, — came = PROT ERO
+h
+are the matrix elements of the perturbation, including the time factor (and
+it must be borne in mind that, when V depends explicitly on time, the quanti-
+ties V,,, also are functions of time).
+As the unperturbed wave function we take the wave function of the nth
+stationary state, for which the corresponding values of the coefficients in
+(40.2) are a, = 1, a, = 0 for k # n. To find the first approximation,
+we seek a, in the form a, = a,+a,), substituting @, =a, on the
+right-hand side of equation (40.3), which already contains the small quantities
+Vinx» This gives
+iA da/dt = Viq(t). (40.4)
+In order to show the unperturbed function to which the correction is being
+calculated, we introduce a second suffix in the coefficients a,, writing
+Yn = Baen(t¥,®.
+Accordingly, we write the result of integrating equation (40.4) in the form
+4,0 = —(i/h) J Vip(t) dt = =i) f Vynetent dt, (40.5)
+This determines the wave functions in the first approximation.
+Let us now consider in more detail the important case of a perturbation
+which is periodic with respect to time, of the form
+O = Fe-iot + Geiot, (40.6)
+where F and G are operators independent of time. Since V is Hermitian,
+we must have
+Fe-tot4 Getot = Pretuty Gre-tot,
+whence G = F+, i.e.
+Gum = Finn®. (40.7)
+This relation shows that
+Vin(t) = Vinelornt = Fynetlorn-o)t + Fyytellon tot, (40.8)

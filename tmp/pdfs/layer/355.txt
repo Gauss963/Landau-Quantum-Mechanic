@@ -1,0 +1,43 @@
+338 The Diatomic Molecule §88
+Determining the diegonal matrix elements of nz in accordance with the formulae derived
+above, we find that in case a the splitting of the levels is given by the formulat
+ME = -édMjQ/J(J+1).
+Prose 2. The same as Problem 1, but for the case where the term belongs to case 6
+(and A # 0)
+Sotution. By the same method we have
+AE =< - J(J +1) = S(S +1) + K(K +1)
+AE 6dMyN SRK +l) 1) .
+Prostem 3. The same as Problem 2, but for a 'Z term.
+SoLution. For A = 0 the linear effect is absent, and we must go to the second approxi-
+mation of perturbation theory. In the summation in the general formula (38.10), it is sufficient
+to retain only those terms which correspond to transitions between rotational components of
+the electron term concerned; for other terms the energy differences in the denominators are
+large. Thus we find
+ee seo band Mud? , ((KMuinsiK +1, ere}
+Ex-Exa Ex-Exn
+where Ex = BK(K+1). A simple calculation gives
+ag a C8 K(K+1)-3Mx?
+“ "B 2K(K+ 12K —1\(2K +3).
+§88. A-doubling
+The double degeneracy of the terms with A # 0 (§78) is in fact only
+approximate. It occurs only so long as we neglect the effect of the rotation
+of the molecule on the electron state (and also the higher approximations with
+respect to the spin-orbit interaction), as we have done throughout the above
+theory. When the interaction between the electron state and the rotation is
+taken into account, a term with A # 0 is split into two levels close together.
+This phenomenon is called A-doubling (E. Hill and J. H. van Vleck, and
+R. de L. Kronig, 1928).
+To consider this effect quantitatively, we again begin with the singlet
+terms (S = 0). We have calculated (in §82) the energy of the rotational
+levels in the first approximation of perturbation theory, determining the
+diagonal matrix elements (i.e. the mean value) of the operator
+Bir) (R—L).
+To calculate the subsequent approximations, we must consider the elements
+of this operator that are not diagonal with respect to. A. The operators R®
+and L? are diagonal with respect to A, so that we need consider only the oper-
+ator 2BK .L,
++ It may seem that there is here a contradiction of the general assertion that there is no
+linear Stark effect (§76). In fact, of course, there is no contradiction, since the presence of a
+linear Stark effect is here due to the double degeneracy of the levels with 2 # 0; the formula
+obtained is therefore applicable provided that the energy of the Stark splitting is large com-
+pared with that of what is called the A-doubling (§88).

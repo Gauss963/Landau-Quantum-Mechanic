@@ -1,0 +1,56 @@
+140 
+Perturbation Theory 
+§39 
+T h e equations (38.4) with k = m φ «, ri,.... give as far as the first-order terms 
+(EnM-Em^CmM 
+= £ 
+Vmn,Cn,(°), 
+n' 
+whence 
+cm(D = y 
+YsSL 
+ο,.ίΟ). 
+η 
+Substitution in (39.3) gives 
+£<i)Cn«» = y 
+C n
+. ( 0 ) / γλλ. + y 
+/rvznA 
+These equations replace (39.1); the condition for them to be compatible 
+again leads to the secular equation, which differs from (39.2) by the change 
+771 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the corrections to the eigenvalue in the first approximation and 
+the correct functions in the zeroth approximation, for a doubly degenerate level. 
+SOLUTION. 
+Equation (39.2) here has the form 
+I Vn-E<» 
+Vlt 
+• 
+[the suffixes 1 and 2 correspond to two arbitrarily chosen unperturbed eigenfunctions 
+φ^ 
+and 0,<O) of the degenerate level in question). Solving, we find 
+- l[{Vn+Vn) 
+± Λω"»], 
+(1) 
+with the notation 
+AcuW « V{lVn-Vn)* 
++ 4\Vim\*) 
+for the difference between the two values of the correction EllK 
+Solving also equations (39.1) 
+with these values of £ a> , we obtain for the coefficients in the correct normalized function in 
+the zeroth approximation, 0( O) 
+= c 1
+( O )0 l
+( O) + c,<°> φ%{0), the values 
+l2|Ku| L 
+Λ - α» 
+J) 
+PROBLEM 2. 
+Derive the formulae for the correction to the eigenfunctions in the first 
+approximation and to the eigenvalues in the second approximation. 
+SOLUTION. 
+We shall suppose that the correct functions in the zeroth approximation are 
+chosen as the functions φ*}0). 
+T h e matrix V%%. defined with respect to these is clearly diagonal 

@@ -1,0 +1,43 @@
+§126 Born's formula 519
+axis) the path of integration may be moved into the complex plane until it
+meets the nearest complex singularity. Then, for large q, the integral will
+decrease exponentially. It should be borne in mind, however, that the Born
+approximation is in general inadequate to calculate this exponentially small
+quantity (see also §131).
+Although the value of the differential scattering cross-section within the
+cone A@ ~ 1/ka does not depend greatly on the velocity, the total scattering
+cross-section (assuming that the integral f do does converge) decreases at high
+energies owing to the decreasing angle of the cone, in proportion to the solid
+angle of the cone, i.e. as (A@)? ~ 1/k?a?, or inversely as the energy.
+In many physical applications of collision theory the quantity which
+describes the scattering is the integral
+ctr = [ (1-cos8) do, (126.15)
+often called the transport cross-section. Arguments similar to those given above
+show that at high velocities this quantity is inversely proportional to the square
+of the energy.
+PROBLEMS
+PRoBLem 1. Determine, in the Born approximation, the scattering cross-section for a
+spherical potential well: U'= —U, forr < a,U = Oforr > a
+SotvTion. The calculation of the integral in (126.12) gives
+2,2 (sin ga— 2
+ao oa ( U8 ) (singa—ge conga)? 5
+” (ga)*
+‘The integration over all angles (which is conveniently effected by using the variable
+q = 2ksin $0 and replacing do by 2nq dg/k*) gives the total scattering cross-section
+2m / mUoa? 1 sinha sin? 2h
+o= zl R ) [- apt (hay aa
+In the limiting cases this formula gives
+\6ma? ;mUpat \?
+c= eo) for ka <1,
+nj mga? \?
+on n(—5) for ka > 1.
+ra
+PROBLEM 2. The same as Problem 1, but in a field U = Uoe-"*/e”.
+Sotution. The calculation is conveniently effected from formula (126.7), taking the
+direction of q along one of the coordinate axes. The result is
+a:
+do = tra
+and the total cross-section is
+2 mUa?
+o- (72 Va-emey,
+2k? ne

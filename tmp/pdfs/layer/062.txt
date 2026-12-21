@@ -1,0 +1,31 @@
+§16 Uncertainty relations 45
+Substituting ¥(r) in the form (15.9) we have (integrating by parts)
+Fyfr) = (2mh)-3 f ra(p)etmo= d3p
+= (2nh)-8{ hes m~*[0(p)/ap) ap.
+Using this expression and (15.10), we find
+F = (2nh)-9 ff yo(s)ih[da(p)/op]eme* d?pay
+- J meroneamranlrts
+Comparing with (15.11), we see that the radius vector operator in the
+momentum representation is
+£ = ihdjap. (15.12)
+The momentum operator in this representation reduces simply to multipli-
+cation by p.
+Finally, we shall express in terms of the operator of a parallel displace-
+ment in space over any finite (not only infinitesimal) distance a. By the
+definition of this operator (7',) we must have
+Tae) = Weta).
+Expanding the function Y(r+ a) in a Taylor series, we have
+Hr+a) = Ye) +a. Y(r)/Ort ...,
+or, introducing the operator p = —ihV,
+: ‘i
+Meta) = [+5 -B+5(8 . 6) os eo.
+The expression in brackets is the operator
+Ta = tne, (15.13)
+This is the required operator of the finite displacement.
+§16. Uncertainty relations
+Let us derive the rules for commutation between momentum and co-
+ordinate operators. Since the result of successively differentiating with
+respect to one of the variables x, y, z and multiplying by another of them
+does not depend on the order of these operations, we have
+bay-yp2 = 9, fat—2h. = 0, (16.1)
+and similarly for p,, 6,

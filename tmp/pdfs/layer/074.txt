@@ -1,0 +1,36 @@
+§19 The current density 57
+we obtain d
+= fia = - fai dV,
+where j denotes the vectort
+j= GAmyYTE*—YeTY), (19.4)
+= Lp yep).
+2m
+The integral of div j can be transformed by Gauss’s theorem into an integral
+over the closed surface which bounds the volume V:
+d
+= fia = ~ fiat (19.5)
+It is seen from this that the vector j may be called the probability current density
+vector, or simply the current density. The integral of this vector over a surface
+is the probability that the particle. will cross the surface during unit time.
+The vector j and the probability density |‘¥| satisfy the equation
+a|¥|2/at + div j = 0, (19.6)
+which is analogous to the classical equation of continuity.
+The wave function of free motion (the plane wave (17.9)) can be normalized
+so as to describe a flow of particles with unit current density (in which, on
+average, one particle crosses a unit cross-section of the flow per unit time).
+This function is then
+Y= + e-(i/M (Ete) (19.7)
+ve ,
+where v is the velocity of the particle, since substitution of this in (19.4) gives
+j = p/mz, i.e. a unit vector in the direction of the motion.
+It is useful to show how the orthogonality of the wave functions of
+states with different energies follows immediately from Schrédinger’s
+equation. Let ¥,, and , be two such functions; they satisfy the equations
+—(F8[2m) Dom Um = Emtims
+—(H[2m)Apn°+ Usin® = Ente?
+We multiply the first of these by y,® and the second by ¥, and subtract
+corresponding terms; this gives
+(Em—En mtn” = (h2/2m)(mAyn®— Yn? Adm)
+= (BP [2m) div (mV pn? —Yn® Vyim)-
+t If y is written as |¥lei2, then
+j= (Alm) yP2V2. (19.4a)

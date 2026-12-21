@@ -1,0 +1,38 @@
+§65 Second quantization. The case of Fermi statistics 247
+In particular, the Hamiltonian of the system, expressed in terms of the
+¥ operators, is
+Ae J{ HRP ader+ d-oumemso} as
+m
++ ASSEr(E (EDU ANE, EVE EME) dg de +... . (64.25)
+The operator ¥+(€)$(£), constructed from the ¢ operators by analogy
+with the product %*y which determines the probability density for a particle
+in a state with wave function y, is called the particle density operator. The
+integral
+N= prpaé (64.26)
+represents in the second-quantization formalism the operator of the total
+number of particles in the system. For, substituting the ¥ operators in the
+form (64.20) and using the normalization and the orthogonality of the wave
+functions, we have
+N =D Gta.
+Each term in this sum is the operator of the number of particles in the ith
+state; according to (6+.9), its eigenvalues are equal to the occupation numbers.
+Nj, and the sum of all these numbers is the total number of particles in the
+system.t
+Lastly, if the system consists of bosons of various kinds, operators d and d*
+for each kind of particle must be defined in the second quantization method.
+It is evident that operators pertaining to particles of different kinds commute.
+§65. Second quantization. The case of Fermi statistics
+‘The basic theory of the method of second quantization remains wholly
+unchanged for systems of identical fermions, but the actual formulae for the
+matrix elements of quantities and for the operators 4; are naturally different.
+The wave function Ww,v, ... now has the form (61.5). Because of the
+antisymmetry of this function, the question of its sign arises first of all.
+This question did not arise in the case of Bose statistics, since, because of
+the symmetry of the wave function, its sign, once chosen, was preserved
+under all permutations of the particles. In order to make definite the sign
+of the function (61.5), we shall agree to choose it as follows. We number
+successively, once and for all, all the states yy. We then complete the rows
++ For systems containing a specified number of particles these statements are trivial, as
+are the properties of the Hamiltonian (64.19) of a system of free particles. Their generalization
+in the relativistic theory, however, yields new results that are by no means trivial (cf. ROT,
+$11).

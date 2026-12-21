@@ -1,0 +1,47 @@
+§93 Point groups 363
+applied to the same axis Oa carries it to the position Ob. We shall show that
+the element B = GAG-' then corresponds to a rotation about the axis Ob
+through the same angle as that of the rotation about Oa to which the element
+A corresponds. For, let us consider the effect of the transformation GAG-!
+on the axis Ob itself. The transformation G-! inverse to G carries the axis
+Ob to the position Oa, so that the subsequent rotation A leaves it in this
+position; finally, G carries it back to its initial position. Thus the axis Ob
+remains fixed, so that B is a rotation about this axis. Since A and B belong
+to the same class, their orders are the same; this means that they effect
+rotations through the same angle.
+Thus we reach the result that two rotations through the same angle belong
+to the same class if there is, among the elements of the group, a transformation
+whereby one axis of rotation can be carried into the other. In exactly the same
+way, we can show that two reflections in different planes belong to the same
+class if some transformation in the group carries one plane into the other.
+The axes or planes of symmetry whose directions can be carried into each
+other are said to be equivalent.
+Some additional comments are necessary in the case where both rotations
+are about the same axis. The element inverse to the rotation C,* (k =
+1, 2,...,—1) about an axis of symmetry of the nth order is the element
+C,-* = C,"-*, i.e. a rotation through an angle (n—k)2zm/n in the same
+direction or, what is the same thing, a rotation through an angle 2kn/n in
+the opposite direction. If, among the transformations in the group, there is
+a rotation through an angle z about a perpe.dicular axis (this rotation reverses
+the direction of the axis under consideration), then, by the general rule
+proved above, the rotations C,* and C,-* belong to the same class. A
+reflection ¢, in a plane perpendicular to the axis also reverses its direction;
+however, it must be borne in mind that the reflection also changes the direction
+of rotation. Hence the existence of o, does not render C,* and C,-* conju-
+gate. A reflection o, in a plane passing through the axis, on the other hand,
+does not change the direction of the axis, but changes the direction of rota-
+tion, and therefore C,-* = o,C,*o,, so that C,* and C,-* belong to the same
+class if such a plane of symmetry exists. If rotations about an axis through the
+same angle in opposite directions are conjugate, we shall call it bilateral.
+The determination of the classes of a point group is often facilitated by the
+following rule. Let G be some group not containing the inversion J, and C,
+a group consisting of the two elements J and E. Then the direct product
+Gx C, is a group containing twice as many elements as G;; half of them are the
+same as the elements of the group G, while the remainder are obtained by
+multiplying the latter by J. Since J commutes with any other transformation
+of a point group, it is clear that the group Gx C; contains twice as many
+classes as G; to each class A of the group G there correspond the two classes
+A and Al in the group GxC,. In particular, the inversion J always forms
+a class by itself.
+Let us now go on to enumerate all possible point groups. We shall con-
+struct these by starting from the simplest ones and adding new elements of

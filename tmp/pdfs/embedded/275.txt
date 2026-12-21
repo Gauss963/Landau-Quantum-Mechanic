@@ -1,0 +1,66 @@
+258 
+The Atom 
+§69 
+t T h e states of the helium atom with 5 = 0 are usually called parahelium 
+states, and those 
+with S = 1 orthohelium 
+states. 
+X The wave functions 4>lt ψχ, ... of the various states of the electron which are obtained by 
+the self-consistent field method are not in general orthogonal, since they are solutions of 
+different equations, not of the same equation. In (69.2), however, without altering the function 
+φ of the whole atom, we can replace φι by φι = φ2 4- constant χ φι; by an appropriate 
+choice of the constant, we can always ensure that φχ and φ%' are orthogonal. 
+In this section (including the Problems) we use atomic units. 
+product of the two functions, according as we are concerned with states of 
+total spinf S = 0 or S = 1 . We shall consider the second of these. 
+T h e 
+functions φ1 and φ2 can then be regarded as orthogonal .$ 
+Let us try to determine the function of the form (69.2) which is the best 
+approximation to the true wave function of the atom. T o do so, it is natural 
+to start from the variational principle, allowing only functions of the form 
+(69.2) to be considered; this method was proposed by V. A. Fok (1930). 
+As we know, Schrodinger's equation can be obtained from the variational 
+principle 
+jj φ*βφάνίάν2 
+= minimum, 
+with the additional condition 
+Jj \φ\*άντάν% 
+= 1 
+(the integration is extended over the coordinates of both electrons in the 
+helium atom). T h e variation gives the equation 
+j
+j *φ*{8-Ε)φ dVxdV2 = 0, 
+(69.3) 
+and hence, with an arbitrary variation of the wave function 0, we obtain the 
+usual Schrodinger's equation. 
+In the self-consistent 
+field 
+method, the 
+expression (69.2) for φ is substituted in (69.3), and the variation is effected 
+with respect to the functions φχ and φ2 separately. 
+In other words, we seek 
+an extremum of the integral with respect to functions φ of the form (69.2); 
+as a result we obtain, of course, an inexact eigenvalue of the energy and an 
+inexact wave function, but the best of the functions that can be represented 
+in this form. 
+T h e Hamiltonian for the helium atom is of the form|| 
+# 
+l/r l tf 
+tix 
+= - * A i - 2 / r l f 
+(69.4) 
+where r 12 is the distance between the electrons. 
+Substituting (69.2) in (69.3), 
+carrying out the variation, and equating to zero the coefficients of 8φλ and δ^ 2 
+in the integrand, we easily obtain the following equations: 
+= 0 , 
+\ 
+[ έ Δ + 2 / Γ + £ ^ / / 1 1« σ 1 1( Γ ) μ 2( Γ ) + [ / / 1 2+ 
+Γ 
+where 
+r 
+GM 
+= 
+$Φ^2)Φ^2)*ν2Ιτ12, 
+- j Φα[-ΪΔ~2Ιτ]φ> dV (a, b = 1, 2). 
+(69.6) 

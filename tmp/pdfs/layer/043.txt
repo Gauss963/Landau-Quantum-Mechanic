@@ -1,0 +1,40 @@
+26 Energy and Momentum §9
+- éS/ét is the physical quantity into which the Hermitian operator H
+passes.
+The derivative -¢S/ét is just Hamilton's function H for a mechanical
+system. Thus the operator H is what corresponds in quantum mechanics
+to Hamilton’s function; this operator is called the Hamiltonian operator or,
+more briefly, the Hamiltonian of the system. If the form of the Hamiltonian
+is known, equation (8.1) determines the wave functions of the physical
+system concerned. This fundamental equation of quantum mechanics is
+called the wave equation
+§9. The differentiation of operators with respect to time
+The concept of the derivative of a physical quantity with respect to time
+cannot be defined in quantum mechanics in the same way as in classical mech-
+anics. For the definition of the derivative in classical mechanics involves
+the consideration of the values of the quantity at two neighbouring but
+distinct instants of time. In quantum mechanics, however, a quantity which
+at some instant has a definite value does not in general have definite values at
+subsequent instants; this was discussed in detail in §1.
+Hence the idea of the derivative with respect to time must be differently
+defined in quantum mechanics. It is natural to define the derivative f of a
+quantity f as the quantity whose mean value is equal to the derivative, with
+respect to time, of the mean value /. Thus we have the definition
+f=}. (9.1)
+Starting from this definition, it is easy to obtain an expression for the
+quantum-mechanical operator f corresponding to the quantity f:
+d af are ar
+=f=—|{VeYdg= | YP di —f[¥d ye/— dg.
+f= as 1¥ dg J at a [ZS nal TF, t
+Here @f/at is the operator obtained by differentiating the operator f with
+respect to time; f may depend on the time as a parameter. Substituting for
+OY/at, OY*/at their expressions according to (8.1), we obtain
+A, i . . i
+f- i} wey dete J (Bev) da f Vf AY) dg.
+Since the operator Fl is Hermitian, we have
+[ov dq = [¥°ASY de:
+thus
+ff ig, t
+Fm fee Gt gtfft)
+; Since, on the other hand, we must have, by the definition of mean values,
+f=JS¥*F¥ dg, it is seen that the expression in parentheses in the inte-

@@ -1,0 +1,104 @@
+Acceleration, in quantum mechanics 56
+Accidental degeneracy 119, 125, 256
+Action 20, 165 n.
+Adiabatic invariant 171
+Adiabatic perturbations 148, 195-8
+Airy function 75, 654-6
+Alternation of functions 235
+Angular momentum (IV) 82 ff.
+addition of 99-101, (XIV) 433 ff.
+commutation relations 83-5, 93, 97
+eigenfunctions 89 - 92
+eigenvalues 86-9
+orbital 200
+total 202
+spin 200
+vibrational 422
+Annihilation operator 243
+Anticommuting operators 98
+Anti-Hermitian operator 15
+Antisymmetric term 332
+Antisymmetric unit tensor 84
+Apparatus 2-3, 21-4
+Atom (X) 251 ff.
+in magnetic field 463 - 70
+interaction at large distances 341-4
+Atomic ene 251-2
+Atomic units 118 n.
+Auger effect 280-1
+Axial vector 98
+Azimuthal quantum number 104
+Barrier, potential 79-81
+in quasi-classical case 179 - 85, 191-5
+Bilateral axis 363
+Binary transformations 207 n.
+Bohr and Sommerfeld's quantization rule
+ra
+Bohr magneton 455
+Bohr radius 118 n.
+Born approximation 516 ~ 19
+Bose (~ Einstein) statistics 228
+second quantization 242-7
+Bosons 228
+Bound state
+Breit and Wii
+Centrally symmetric field, motion in (V)
+102
+quasi-classical 175-9
+Centrifugal energy 104
+Channel of reaction 595
+input 595
+widths 610-11
+INDEX
+Charge symmetry 474
+Class of group 361
+Classically inaccessible 166
+Clebsch - Gordan coefficients 436
+Closed set of functions 8
+Closed shell 253
+Coherent states 71 n.
+Collision of the second kind 345, 353
+Collisions, see Elastic collisions; Inelastic
+collisions
+Commutation relations 43, 46, 83-5, 93,
+97, 200, 413, 457
+Commutative operators 14
+Commutator of operators 15
+Commuting operators 14
+Complete description 4, 5
+Complete set
+of functions 8
+of quantities 5
+Complex compounds 314
+Complex time 189
+Compound nucleus 608
+Compound system 562
+Configuration space 6
+Conservation of
+angular momentum 82
+energy 27
+momentum 42
+parity 98
+Conserved quantity 27
+in Coulomb field 124
+Continuous spectrum 8, 15-19, 567-71
+Contravariant spinor components 207
+Coordinate representation 44
+Coriolis interaction 424
+Coset 361
+Coulomb degeneracy 119, 124-6
+Coulomb field, motion in 117 ff.
+scattering in 564-7
+Coulomb functions 575 n.
+Coulomb units 117
+Covariant spinor components 208
+Creation operator 244
+Cross-section
+partial 507
+reaction 596
+scattering 505, 611
+transport 519, 581
+Current density 57
+in magnetic field 472-3
+De Broglie wavelength 51
+671

@@ -1,0 +1,69 @@
+§20 
+The variational principle 
+59 
+normalization condition (20.3) but also the condition of orthogonality with 
+the wave function φ0 of the normal state: J ψφ0 dq = 0. 
+In general, if the 
+wave functions φ0, ψ1} ... , φη_λ 
+of the first η states (arranged in order of in­
+creasing energy) are known, the wave function of the next state gives a mini­
+mum of the integral in (20.2) with the additional conditions 
+We shall give here some general theorems which can be proved from the 
+variational principle.! 
+The wave function φ0 of the normal state does not become zero (or, as we 
+say, has no nodes) for any finite values of the coordinates.]; In other words, 
+it has the same sign in all space. 
+Hence, it follows that the wave functions 
+φη (η > 0) of the other stationary states, being orthogonal to </r0, must have 
+nodes (if φη is also of constant sign, the integral J φ0φη dq cannot vanish). 
+Next, from the fact that φ0 has no nodes, it follows that the normal energy 
+level cannot be degenerate. 
+For, suppose the contrary to be true, and let 
+Φο> Φο be two different eigenfunctions corresponding to the level E0. 
+Any 
+linear combination cφ0+c'φ0' 
+will also be an eigenfunction; but by choosing 
+the appropriate constants c, c\ we can always make this function vanish at 
+any given point in space, i.e. we can obtain an eigenfunction with nodes. 
+If the motion takes place in a bounded region of space, we must have 
+φ = 0 at the boundary of this region (see §18). 
+T o determine the energy 
+levels, it is necessary to find, from the variational principle, the minimum 
+value of the integral in (20.2) with this boundary condition. The theorem that 
+the wave function of the normal state has no nodes means in this case that 
+φ0 does not vanish anywhere inside this region. 
+We notice that, as the dimensions of the region containing the motion 
+increase, all the energy levels En decrease; this follows immediately from 
+the fact that an extension of the region increases the range of functions which 
+can make the integral a minimum, and consequently the least value of the 
+integral can only diminish. 
+The expression 
+for the states of the discrete spectrum of a particle system may be transformed 
+into another expression which is more convenient in practice. In the first 
+term of the integrand we write 
+t The proof of theorems concerning the zeros of eigenfunctions (see also §21) is given by 
+M. A. Lavrent'ev and L. A. Lyusternik, 
+The Calculus 
+of Variations 
+(Kurs 
+variatsionnogo 
+ischislemya), 
+2nd edition, chapter IX, Moscow, 1950; R. Courant and D. Hubert, Methods 
+of 
+Mathematical 
+Physics, 
+volume I, chapter VI, Interscience, New York, 1953. 
+X This theorem and its consequences are not in general valid for the wave functions of 
+systems consisting of several identical particles (see the end of §63). 
+(20.4) 
+ψΑαΨ = div a(^Va^)-(Va<«
+2. 
+J > d ? = l, 
+Ιψψηάς 
+= 0 
+(m = 0,l,2 
+n - 1 ) . 
+\ψβφάς 
+= Ι[- 
+Σ (^Ι2ηια)φΑαΦ+ 
+ϋφ*} dq 

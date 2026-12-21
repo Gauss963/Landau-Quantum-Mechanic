@@ -1,0 +1,32 @@
+§47 Boundary conditions in the quasi-classical case 167
+The terms of order A? in equation (46.4) give
+oy’, +40,7+40," = 0,
+whence (substituting (46.5) and (46.8) for oo and a)
+oy’ = p"/4p*—3p'7/8p9.
+Integrating (by parts in the first term) and introducing the force F = pp'/m,
+we obtain
+oy = bmF|p*+4mt [ (Fp) dx.
+The wave function in this approximation is of the form
+b= dtm = dh/M”,4,(1 iho)
+or
+constant
+ge
+Ubi pdm? (Fiips) dxJe/™ifo de, (46,11)
+The occurrence of imaginary correction terms in the coefficient of the
+exponential is equivalent to the presence of a similar correction in the phase of
+the wave function, i.e. of an addition to the integral (1/A) J p dx in its exponent.
+This correction is proportional to A, i.e. is of order A/L.
+The second and third terms in the brackets in (46.11) must be small in
+comparison with unity. For the second term, this condition is the same as
+(46.7); for the third term, an estimate of the integral gives (46.7) only if F?
+tends to zero sufficiently rapidly at distances ~ L.
+§47. Boundary conditions in the quasi-classical case
+Let x = a be a turning point, so that U(a) = E, and let U > E for all
+x > a, so that the region to the right of the turning point is classically
+inaccessible. The wave function must be damped in this region. Sufficiently
+far from the turning point, it has the form
+b= soe -0(-;| jos) for =>a, (47.1)
+corresponding to the first term in (46.10). To the left of the turning point,
+the wave function must be represented by a real combination (46.9) of two
+quasi-classical solutions of Schrédinger’s equation:
+yo Si aro(i nas) + Sxo(-1 f ras) for x<a. (47.2)

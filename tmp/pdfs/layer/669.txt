@@ -1,0 +1,28 @@
+652 Mathematical Appendices §a
+For physical applications we need only consider values n > —}. For
+these values the contour of integration can be taken as C; or Cz (Fig. 52);
+these satisfy the required conditionsf, since the function V vanishes at their
+ends (t = + ort = — 0).
+:
+t
+:
+Fic, 52
+Let us find the values of the parameter n for which equation (a.1) has
+solutions finite for all finite x, which tend to infinity, as x + + 00, not more
+rapidly than every finite power of x. First, we consider non-integral values
+of n, The integrals (a.2) along C, and C; then give two independent solutions
+of equation (a.1). We transform the integral along C, by introducing the
+variable u such that t = 2(x—u). Omitting a constant factor, we find
+y met" few dul(u—aym, (a.3)
+ev
+where the integration ‘3 taken over the contour C,’ in the complex plane of
+u, as shown in Fig. 53.
+—w
+As x + +00, the whole path of integration C,’ moves to infinity, and
+the integral in (a.3) tends to zero as e~*", As x + —co, however, the path
+of integration extends along the whole of the real axis, and the integral in
+(a.3) does not tend exponentially to zero, so that the function (x) becomes
+infinite essentially as e='. Similarly, it is easy to see that the integral (a.2)
+along the contour C2 diverges exponentially as x + +00.
+t These paths will not serve for negative integral n, since the integral (2.2) along them then
+vanishes identically.

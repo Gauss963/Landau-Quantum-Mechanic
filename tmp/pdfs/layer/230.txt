@@ -1,0 +1,40 @@
+§57 The wave functions of particles with arbitrary spin 213
+In establishing this relation we must, however, make a clear distinction
+between two aspects of the dependence of the wave functions on the component
+m (for a given value of j). The wave function may be regarded as the probability
+amplitude for various values of m, or may be considered for a given value of m.
+These two aspects have already been discussed at the beginning of §55,
+where we dealt with the eigenfunction 5,¢, of the operator sz which corres -
+ponds to sz = ao. The mathematical difference between them is especially
+clear for a particle of spin s = }. In this case the spin function is, with respect
+to the variable c, a contravariant spinor of rank 1, i.e. must be written in spinor
+notation as 8’, . With respect to op it is therefore a covariant spinor.
+This is evidently a general result: the eigenfunctions Yym can be put in
+correspondence with the components of a covariant symmetrical spinor of
+rank 2j by means of formulae analogous to (57.2):¢
+(2j)!
+(j+m)(j—m)!
+du... 22... (57.6)
+i+m j-m
+dim =
+The eigenfunctions of integral angular momentum j are spherical har-
+monics Yjm. The casej = 1 is of particular importance. The three spherical
+harmonics Yim are
+y, . [3 a ‘Je
+ne =i [cos rile
+3 3
+Yaa = Fi [= sind ot = Fi | “asking,
+where n is a unit vector along the radius vector. It is seen that these three
+functions are equivalent, as regards their transformation properties, to the
+components of a vector a, with the relations
+dao = iar, fu = —Sfastiay, tact = Seem iay. (57.7)
+Comparing with (57.6), we see that the components of a symmetrical spinor
+of rank two can be brought into correspondence with the components of the
++ This result can also be regarded somewhat differently. If the wave function ¥ of a particle
+in a state with angular momentum j is expanded in terms of the eignfunctions $m:
+% = Lamyym,
+then the coefficients am are the probability amplitudes for various values of m. In this sense
+they correspond to the “components” 4(m) of a spin wave function, and this gives their law
+of transformation. On the other hand, the value of ¢ at a given point in space cannot depend
+on the choice of the coordinate system, i.e. the sum E amgjm must be a scalar. Comparing
+with the scalar (57.3), we see that am must transform as (—1)/-™ Yj, -m

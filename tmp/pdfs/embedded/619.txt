@@ -1,0 +1,54 @@
+602 
+Inelastic Collinons 
+§143 
+f The formula (143.3), which takes into account the next term in the expansion in powers of 
+k, requires that U should decrease more rapidly than r - 4. 
+The limiting laws (143.1) and (143.2) are, of course, only the first terms 
+of expansions of the cross-sections in powers of k. It is interesting to note that 
+the next term in the expansion for each cross-section contains no constants 
+other than those which appear in (143.1) and (143.2) (F. L. Shapiro 1958). 
+This result is due to the fact that the functiongo{k2), in the expression (142.13) 
+/ o ( * ) - 
+* 
+g0(k2)-tk 
+for the partial scattering amplitude (/ = 0), is even. For small k this function 
+can therefore be expanded in even powers of A, and the term following 
+go ^ — 1/a is ~k2. 
+If we neglect this term, we can still write two terms of 
+the expansion in fo(k): 
+/ o ( A ) * - o < l - t f t a ) . 
+Correspondingly we can retain the next terms of the expansions in the cross-
+sections, for which the following expressions are easily obtained: 
+σ« = 4π|α|2(1-2*|αΊ), 
+(143.3) 
+Cr = 4π|«Ί(1 -2Λ|»Ί)/*. 
+(143.4) 
+These results assume a sufficiently rapid decrease of the interaction at 
+large distances. We have seen in §132 that the elastic scattering amplitude 
+tends to a constant limit as k -> 0 if the field U(r) decreases more rapidly 
+than r~
+3. This is a necessary condition also for the validity of the analogous 
+result (143.1) when inelastic channels are present.*)* 
+T h e l/v law for the reaction cross-section is subject to a weaker condition: 
+the field must decrease more rapidly than r"
+2, as is clear from the following 
+intuitive derivation of the \/v law. 
+T h e probability that a reaction will occur in a collision is proportional to 
+the squared modulus of the wave function of the incident particle in the 
+"reaction zone" (in the region r ~ a). Physically, this statement expresses 
+the fact that, for example, a slow neutron colliding with a nucleus can bring 
+about a reaction only if it "penetrates" into the nucleus. If the interaction 
+decreases more rapidly than r~
+2, it does not change the order of magnitude 
+of the wave function between large r and r ~ a; in other words, the ratio 
+I φ(α)/φ(αο) I
+2 tends to a finite limit as k -+ 0 (this is seen from the fact that 
+the term ίΐφ in Schrodinger's equation is small compared with Δφ). 
+T h e 
+reaction cross-section is obtained by dividing \φ\2 by the current density. 
+If φ is taken as a plane wave normalized to unit current density, we have 
+\φ\2^1/ζ\ the required result. 
+In collisions of charged nuclear particles, there is a slowly decreasing 
+Coulomb field in addition to the short-range nuclear forces. T h e Coulomb 
+field may considerably alter the magnitude of the incident wave in the 
+reaction zone. T h e reaction cross-section is found by multiplying l/v by 

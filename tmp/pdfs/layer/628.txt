@@ -1,0 +1,41 @@
+§145 Breit and Wigner’s formulae 611
+and the integral cross-sections are
+ate 145
+Sra = ——————_,
+‘= i E-Bea CHsy
+The total cross-section for all possible inelastic processes is
+7 nly
+Oy = (2+1) — (145.12)
+2 (E—Eo?+40?'
+where I, = ['—T- is the total inelastic width of the level.
+It is also of interest to know the value of the reaction cross-section inte-
+grated over the range of energy near the resonance value E = Eo. Since or
+decreases rapidly away from the resonance, the integration with respect to
+E-Ep can be extended from — to +o, giving
+(aE = (2141) Ee 145.13
+[ose~ cure. Gis.18)
+In the scattering of slow neutrons (for which the wavelength is large
+compared with the dimensions of the nucleus), only s-wave scattering is
+important, and the potential scattering amplitude is a real constant —a.
+Then (134.14) becomes
+Tl
+= -a- —__*+__.. 145.14
+fo 9 Fe BHT) (145.14)
+The total elastic scattering cross-section is
+T2+4oaP(E- Ei
+Ge = 4a? (B= Bo) (145.15)
++e (EBs?
+The term 47a? may be called the potential scattering cross-section. We see
+that in the resonance region there is interference between the potential
+scattering and the resonance scattering. The amplitude « can be negligible
+only in the immediate neighbourhood of the level (E—Eo ~ I’) (we recall
+that | ak | < 1), and the formula for the slow neutron elastic scattering cross-
+section then becomes
+7 qT?
+=. (145.16)
+i (E— Eo) +40?
+The total cross-section for elastic and inelastic scattering is
+7 re
+= =_—_——————. 145.17,
+Of = Get Or i @-B)440? ( )
+When potential scattering is negligible, the cross-sections o¢, ora can be

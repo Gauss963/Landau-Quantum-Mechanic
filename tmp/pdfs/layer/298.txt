@@ -1,0 +1,44 @@
+§75 Multipole moments 281
+tion electron is also hydrogen-like in the region within the atom which is of importance in the
+integral M). If we carry out the calculations and all quantities are expressed in Coulomb
+units (with the constant « = Ze?; see §36), then the only quantity in the integral M which
+depends on Z is V = 1/Zriz, so that M ~ 1/Z. The transition probability, and therefore the
+Auger width AE of the level, are proportional to 1/Z?. On returning to ordinary units (the
+Coulomb unit of energy being Z?met/h2), we find that AE is independent of Z.
+§75. Multipole moments
+In classical theory, the electrical properties of a system of particles are
+described by its multipole moments of various orders, expressed in terms of
+the charges and coordinates of the particles. In the quantum theory, the
+definitions of these quantities are the same in form, but they must now be
+regarded as operators.
+The first multipole moment is the dipole moment, defined as the vector
+d= er,
+where the summation is over all the particles, and the suffix which numbers
+the particles is omitted for brevity. The matrix of this operator, like that of
+any polar vector (see §30), has non-zero elements only for transitions between
+states of different parity. The diagonal elements are therefore always zero.
+In other words, the mean values of the dipole moment of any system of par-
+ticles (e.g. an atom) in stationary states are zero.f
+The same is evidently true of all 2!-pole moments with odd /. The com-
+ponents of such a moment are polynomials of odd degree / in the coordinates,
+which, like the components of a polar vector, change sign on inversion of
+the coordinates. The same parity selection rule therefore applies.
+The quadrupole moment of a system is defined as the symmetrical tensor
+Our = Le(3xixe Seer), (75.1)
+the sum of whose diagonal terms is zero. The determination of the values of
+these quantities in a particular state of a system (an atom, say) requires an
+averaging of the operator (75.1) over the corresponding wave function. This
+averaging is conveniently carried out in two stages (cf. §72).
+Let Qi denote the quadrupole moment operator averaged over the electron
+states with a given value of the total angular momentum J (but not of its com-
+ponent Mj).
+The operator thus averaged must be expressible in terms of operators of
+quantities describing the state of the atom as a whole. The only such vector
++ To avoid misunderstanding it should be emphasized that this refers to a closed system
+of particles or to a system of particles in a centrally symmetric external electric field. For
+example, if the nuclei are regarded as “fixed”, the above statement is valid for the electrons
+in an atom, but not for those in a molecule.
+It is also assumed that there is no additional (‘‘accidental”) degeneracy of the energy level
+other than that with respect to directions of the total angular momentum. If this is not so,
+wave functions of stationary states can be constructed which do not have any definite parity,
+and the corresponding diagonal elements of the dipole moment need not vanish.

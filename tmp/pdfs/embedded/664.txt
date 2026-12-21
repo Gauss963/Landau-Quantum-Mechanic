@@ -1,0 +1,67 @@
+§ 152 
+Inelastic scattering at high energies 
+647 
+scattered particle, and only its transverse components appear in (152.8). T h e 
+functions δ α determine the amplitudes for elastic scattering of the particle 
+by the individual free nucleons: 
+f
+w 
+= hi \
+{
+e
+x
+p
+[
+2
+i
+8
+a
+{
+p
+)
+] -
+1 } 
+e~*''
+d2p-
+ 
+( 1 5 2
+·
+1 0) 
+When i = / , (152.7) and (152.8) give the amplitude for elastic scattering by 
+the nucleus: 
+Μη',η) 
+= A j[S(p)-l]e-^d*p, 
+(152.11) 
+where the bar denotes averaging with respect to the internal state of the 
+nucleus: 
+S(p) 
+= / S(p, 
+R L R 2, ...)|<D,(R L( R 2, . . . ) | » dr. 
+(152.12) 
+This formula generalizes the previous formula (131.7). 
+Putting in (152.11) n' = η and using the optical theorem (142.10), we 
+obtain the total scattering cross-section: 
+at » 2 j ( l - r e S ) d V 
+(152.13) 
+The integrated elastic scattering cross-section ae is obtained by integrating 
+I fa 12 over the directions of n \ For small scattering angles 0, we have q % kd 
+and the solid-angle element do ^ d2g/A2. 
+Hence 
+°< = J | / « l 2 d 2 ? / R 
+Writingffjiu 
+w i t h / « from (152.11), as a double integral over d
+2pd
+2>', we 
+can carry out the integration with respect to d 2? by means of the formula 
+j 
+d2? = (2τΓ) 2δ(ρ-ρ'), 
+and the delta function is then eliminated by integration over d2p\ 
+T h e 
+result is 
+at 
+= J | 5 - l | 2 d 2 p . 
+(152.14) 
+T h e total reaction cross-section is 
+ar = ot-o. 
+= J(l-|5|2)dV 
+(152.15) 

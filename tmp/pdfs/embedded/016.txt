@@ -1,0 +1,27 @@
+N O T A T I O N 
+Operators are denoted Ly a circumflex:/ 
+dV volume element in coordinate space 
+dq element in configuration space 
+d
+3/> element in momentum space 
+fnm 
+= f* = <fl|/|m> matrix elements of the quantity / (see definition in §11) 
+o> nm = (En — Em)lh transition frequency 
+{fg} = fg—gf commutator of two operators 
+β 
+Hamiltonian 
+Si phase shifts of wave functions 
+Atomic and Coulomb units (see beginning of §36) 
+Vector and tensor indices are denoted by Latin letters i, k, / 
+eiki antisymmetric unit tensor (see §26) 
+References to other volumes in the Course of Theoretical 
+Phyncs: 
+Mechanics = Vol. 1 (Mechanics, third English edition, 1976). 
+Fields = Vol. 2 (The Classical Theory of Fields, fourth English edition, 
+1975). 
+RQΤ or Relativistic Quantum Theory = Vol. 4 (Relativistic Quantum Theory, 
+first English edition, Part 1, 1971; Part 2,1974); the second English edition 
+appeared in one volume as Quantum Electrodynamics, 
+1982. 
+All are published by Pergamon Press. 
+XV 

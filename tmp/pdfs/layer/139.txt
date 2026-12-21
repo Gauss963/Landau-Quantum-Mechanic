@@ -1,0 +1,36 @@
+122 Motion in a Centrally Symmetric Field §36
+Fie. 10
+(= key
+Rei Core — G AHA PH de, (36.20)
+7
+the path of integration passes in the positive direction round the points
+t = +4. It is seen at once from this representation that the functions R,,
+are real.
+The asymptotic expansion (d.14) of the confluent hypergeometric function
+enables us to obtain immediately a similar expansion for the wave functions
+R,,. The two terms in (d.14) give two complex conjugate expressions in the
+function Ry), and as a result we obtain
+enti g=stker-ma1 2441) Joe ter)
+Te;
+kr (| P(l-41—a/hk)
+Ru=Cr (14 1+i)h, ifk—1, —2ite)|.
+(36.21)
+If we normalize the wave functions on the ‘‘k/27 scale” (i.e. by the condition
+(33.4)), the normalization coefficient is
+Cyr = 2ker/2*|P(1-+ 1 —i/h)). (36.22)
+For the asymptotic expression for R,, when r is large (the first term of the
+expansion (36.21)) is then of the form
+Rut = 2 sin (# + i log 2hr— Hin +81),
+r
+(36.23)
+8, = arg P(/+1~-i/k),
+in agreement with the general form (33.20) of the normalized wave functions
+of the continuous spectrum in a centrally symmetric field. The expression
+(36.23) differs from (33.20) by the presence of a logarithmic term in the argu-
+ment of the sine; however, since log r increases only slowly compared with r
+itself, the presence of this term is immaterial in calculating a normalization
+integral which diverges at infinity.
+The modulus of the gamma function which appears in the expression
+(36.22) for the normalization factor can be expressed in terms of elementary
+functions. Using the familiar properties of gamma functions:
+TP(z+1) = 202), M2)P(1—2) = a/sinnz,

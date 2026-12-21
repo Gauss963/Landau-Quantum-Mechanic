@@ -1,0 +1,60 @@
+§121 
+Hyper fine structure of atomic levels 
+499 
+its interaction with the magnetic moment of the electron (μ βι ~ ehjmc) is of 
+the order of 
+MnucMel 
+^ n u c 
+^ 
+^ 
+r 
+mc2 
+r3 
+T h e quadrupole moment Ο ~ eR2\ 
+the energy of interaction of the field 
+which it produces with the charge on the electron is of the order of 
+eQlr3~e2R°-lr*. 
+(121.3) 
+Comparison of (121.2) and (121.3) shows that the magnetic interaction (and 
+therefore the resulting splitting of the levels) is (vnuclc) 
+(h/mcR) ~ 15 times 
+greater than the quadrupole 
+interaction; 
+although 
+the ratio vnuc/c 
+is 
+relatively small, the ratio hjmcR is large. 
+T h e operator of the magnetic interaction of the electrons with the nucleus 
+is of the form 
+Y u - A . ] 
+(121.4) 
+(similarly to the spin-orbit interaction of the electrons (72.4)). T h e depend­
+ence of the resulting splitting of the levels on F is therefore given by 
+iaF(F+l); 
+(121.5) 
+cf. (72.5). 
+T h e operator of the quadrupole interaction of the electrons with the nucleus 
+is constructed from the operator Que of the quadrupole moment tensor of 
+the nucleus and the components of the angular momentum vector J of the 
+electrons. It is proportional to the scalar QutJtJjc formed from these operators, 
+i.e. has the form 
+b[Uik + ikU - |ί(ί + \)hik]jijk; 
+(121.6) 
+here we have used the fact that Que is given in terms of the nuclear spin 
+operator by a formula of the type (75.2). On calculating the eigenvalues of 
+the operator (121.6) (in a manner entirely similar to the calculations in §84, 
+Problem 1), we find that the dependence of the quadrupole hyperfine splitting 
+of the levels on the quantum number F is given by the expression 
+\bF2{F+ 
+1)2 + J4F(F+1)[1 -27(74- l)-2t(i+1)]. 
+(121.7) 
+T h e magnetic hyperfine splitting effect is especially noticeable for levels 
+due to an outer electron in the s state, owing to the comparatively high 
+probability that such an electron will be near the nucleus. 
+Let us calculate the hyperfine splitting for an atom containing one outer s 
+electron (E. Fermi 1930). 
+This electron is described by the spherically 
+symmetric wave function </r(r) of its motion in the self-consistent field of the 
+other electrons and the nucleus.f 
+f T h e following calculation assumes that the condition Zex\hc<^ 1 is satisfied (cf. the second 
+footnote to § 1 2 0 ) . 

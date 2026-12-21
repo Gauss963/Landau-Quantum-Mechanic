@@ -1,0 +1,41 @@
+512 Elastic Collisions §125
+h
+were S = 142ik/f (125.4)
+and f is the integral operator defined by
+1
+SF’) = = f f(ayn')F(n) do. (125.5)
+The operator S is called the scattering operator, the scattering matrix, or simply
+the S-matrix; it was first used by W. Heisenberg (1943).
+The first term in (125.3) represents a wave going in to the centre, and the
+second a wave going out from the centre. The conservation of the number of
+particles in elastic scattering is expressed by the equality of the total fluxes
+of particles in the ingoing and outgoing waves. In other words, these two
+waves must have the same normalization. To achieve this, the scattering
+operator must be unitary (§12), ie. we must have
+SS+ = 1, (125.6)
+or, substituting (125.4) and carrying out the multiplication,
+f—f+ = rikf ft. (125.7)
+Finally, using the definition (125.5), we can write the unitarity condition for
+scattering in the form
+tk
+fan’) ~ f*(a'sn) = = J Aeon do". (125.8)
+For n = n’ the integral on the right-hand side of the equation is just
+the total scattering cross-section o = f | f(n,n")|? do’. The difference
+on the left-hand side of the equation reduces in this case to the imaginary
+part of the amplitude f(n,n). Thus we obtain the following general relation
+between the total elastic scattering cross-section and the imaginary part of
+the amplitude of scattering through an angle zero:
+imf(n,n) = ka/4n. (125.9)
+This is called the optical theorem for scattering.
+Another general property of the scattering amplitude can be derived from
+the requirement of symmetry with respect to time reversal. In quantum
+mechanics this symmetry is expressed by the fact that, if a function y describes
+any possible state, then the complex conjugate function ¢* also corresponds
+to a possible state (§18). Hence the wave function
+e-tkr.
+eer
+—F*(—n’')— —S*F*(n’),
+r r
+which is the complex conjugate of (125.3), also describes some possible
+scattering. process. We define a new arbitrary function by putting
+—S*F*(n’) = 0(—n’). Using the unitarity of the operator S, we then have

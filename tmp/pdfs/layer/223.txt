@@ -1,0 +1,39 @@
+206 Spin §56
+a+b. 8 are a+b, and the corresponding eigenvalues of the operator f(a +b .@) are f(a +5)
+Hence we find 4 = #{fla+5)+f(a—6)}, B = (b/2b) [f(a+b)—fla—2)].
+PROBLEM 2. Determine the values of the scalar product 8: . 2 of spins (}) of two particles
+in states in which the total spin of the system, S = 81 +82, has definite values (0 or 1).
+SoLution. From the general formula (31.3), which is valid for the addition of any two
+angular momenta, we find 81.2 = } for S = 1, 1.82 = —} for S = 0!
+Prostem 3. Which powers of the operator @ of an arbitrary spin s are independent?
+Sotution, The operator
+(f:-5)(§2—s +1) ... (S+5),
+formed from the differences between §; and all possible eigenvalues se, gives zero when itis
+applied to any wave function, and is therefore itself zero. Hence it follows that (S,)##*1 is
+expressed in terms of lower powers of the operator §;, so that only its powers from 1 to 2s are
+independent.
+§56. Spinors
+When the spin is zero, the wave function has only one component, ¥4(0).
+The effect of the spin operator is to reduce it to zero: &/ = 0. The relation
+between § and the operator of an infinitesimal rotation implies that the wave
+function of a particle with zero spin is invariant under rotation of the co-
+ordinate system, i.e. it is a scalar.
+The wave function of a particle with spin $ has two components, ¥(}) and
+¥(—4). For convenience in later generalizations, we shall distinguish these
+components by the superscripts 1 and 2 respectively. The two-component
+quantity
+ve (js) = ( 44) ) (56.1)
+Us 4-4),
+is called a spinor.
+In any rotation of the coordinate system, the components of the spinor
+undergo a linear transformation:
+PY = apl+by2,  Y = cpl+ dy? (56.2)
+This may be written
+= (Oy, O= ( a) (56.3)
+where 0 is the transformation matrix.t Its elements are in general complex
+functions of the angles of rotation of the coordinate axes. They are con-
+nected by relations which follow directly from the physical conditions
+imposed on the spinor as the wave function of a particle.
+Let us consider the bilinear form
+pig? — p2g!, (56.4)
++ The notation Oy implies that the rows of the matrix 0 are multiplied by the column ¥.

@@ -1,0 +1,56 @@
+36 
+Entrgy and Momentum 
+§12 
+i.e. the inverse operator is equal to the Hermitian conjugate 
+operator. 
+Operators having this property are said to be unitary. Owing to this property, 
+the transformation φη = $~tyn inverse to (12.1) is given by 
+φη = Σ Snm^m. 
+(12.4) 
+τη 
+Writing the equations S+S = 1 and $S+ = 1 in matrix form, we obtain 
+the following forms of the unitarity condition: 
+ZSim*Sln 
+= Smn, 
+(12.5) 
+Σ Smi*Snl 
+= S m„. 
+(12.6) 
+Let us now consider some physical quantity / and write down its matrix 
+elements in the " n e w " representation, i.e. with respect to the functions 
+φη'. 
+These are given by the integrals 
+j Φτη'*/Φη dq=j 
+(3*Φπι*)(/$Φη) 
+dq 
+= $φτη*$*βψη 
+dq 
+= / Φτη*§-ιβφη 
+dq. 
+Hence we see that the matrix of the operator / in the new representation is 
+equal to the matrix of the operator 
+/' = S-ifS 
+(12.7) 
+in the old representation.! 
+T h e sum of the diagonal elements of a matrix is called the trace or spur\ 
+of the matrix and denoted by tr / : 
+t r / = Σ/ηη. 
+(12.8) 
+η 
+It may be noted first of aft that the trace of a product of two matrices is 
+independent of the order of multiplication: 
+tr(/£) = tr (gf), 
+(12.9) 
+t If {ftg } = — the is the commutation rule for two operators / a n d gt the transformation 
+(12.7) gives {/', g'} β —ihc\ 
+i.e. the rule is unchanged. W e have shown in the footnote 
+in §9 th?.t c is the quantum analogue of the classical Poisson bracket [f,g]. 
+In classical 
+mechanics, however, the Poisson brackets are invariant under canonical transformations of 
+the variables (generalized coordinates and momenta); see Mechanics, 
+§45. In this sense we 
+can say that unitary transformations in quantum mechanics play a role analogous to that of 
+canonical transformations in classical mechanics. 
+I From the German word Spur. 
+T h e notation s p / is also used. The trace can be defined, 
+of course, only if the sum over π is convergent. 

@@ -1,0 +1,59 @@
+§51 
+Calculation of the quasi-classical matrix elements 
+185 
+§51. Calculation of the quasi-classical matrix 
+e l e m e n t s 
+A direct calculation of the matrix elements of any physical q u a n t i t y / w i t h 
+respect to the quasi-classical wave functions presents great difficulty. We may 
+suppose that the energies of the states between which the matrix element is 
+calculated are not close to each other, so that the element does not reduce to 
+the Fourier component of the quantity / (§48). T h e difficulties arise because, 
+owing to the fact that the wave functions are exponential (with a large imagin­
+ary exponent), the integrand oscillates rapidly. 
+We shall consider a one-dimensional case (motion in a field £/(*)), and sup­
+pose for simplicity that the operator of the physical quantity is merely a func­
+tion f(x) 
+of the coordinate. Let φι and φζ be the wave functions correspond­
+ing to some values E1 and E2 of the energy of the particle (with E2 > 
+Ely 
+Fig. 17); we shall suppose that ψχ and φ2 are taken real. We have to calculate 
+the integral 
+t The passage through the lower half-plane to determine A would be unsuitable, since 
+on the part of the path (—π < φ < — in) that adjoins its left-hand end (where φ is given 
+by (2)), the term in e**9'1 is exponentially small in comparison with €~**1 /*. 
+In the expression (2), the first term represents the incident wave, and the second the reflected 
+wave (the direction of propagation of a wave is that in which its phase increases). 
+T h e 
+relation between A and Β can be found by using the fact that in this case the asymptotic 
+expression for φ is valid in the whole of a sufficiently distant region of the plane of the complex 
+variable £. 
+Let us follow the variation of the function (1) as we go round a semicircle of large 
+radius ρ in the upper half-planei of ξ: 
+ξ - ρ^',ιξ2 
+= / > 2( - s i n 2 ^ + ι cos 2^), 
+with φ varying from 0 to it. As a result of traversing this semicircle, the function (1) becomes 
+the second term in (2), with coefficient 
+A= B(e<*p~v* « -ifl—«; 
+(3) 
+in the part of the path (Jtr < φ < n) where the modulus \etft,t\ 
+is exponentially large, the 
+exponentially small quantity which should give the first term in (2) is lost.f 
+With the normalization of the incident wave chosen in (2), the condition of conservation of 
+number of particles is 
+|Λ| 2 + | £ | * « 1 . 
+(4) 
+From (3) and (4) we find the required transmission coefficient: 
+D 
+- 
+\B\2 
+* 
+1 / ( 1 + « - « • " ) . 
+This formula holds for any E. 
+If the energy is large and negative, it gives D ^ 
+e ~ , e t , e
+i 
+in accordance with formula (50.5). For Ε > 0, the quantity 
+R « 
+1 - D - 
+1/(1 
+is the coefficient of reflection above the barrier. 

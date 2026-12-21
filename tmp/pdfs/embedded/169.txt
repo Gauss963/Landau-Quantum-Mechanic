@@ -1,0 +1,74 @@
+152 
+Perturbation Theory 
+§42 
+T h u s the function on the left-hand side of equation (42.4) in fact satisfies all 
+the conditions which define the delta function. 
+Accordingly, we can write 
+for large t 
+|0/v|* = 
+{\lh^Ffi\^th{\u>fi-\«>), 
+or, substituting 
+= Ef-E^ 
+and using the fact that B(ax) = (1/β)δ(χ), 
+|β/<|* = 
+(2nlh)\Ffi\
+28(Ef-£<(0)-hw)t. 
+T h e expression \afi\2 dv/ is the probability of a transition from the original 
+state to one in the interval avf. 
+We see that, for large /, it is proportional to the 
+time interval elapsed since t = 0. T h e probability dwfi of the transition per 
+us suppose that, at some initial instant / = 0, the system is in the tth station­
+ary state of the discrete spectrum. 
+We shall assume that the frequency ω of 
+the periodic perturbation is such that 
+hw > E m i„-£<<°>, 
+(42.1) 
+where £ m in is the value of the energy where the continuous spectrum begins. 
+It is evident from the results of §40 that the chief part will be played by 
+states of the continuous spectrum with energies Ej very close to the resonance 
+energy 
+-f Aou, i.e. those for which the difference ω/i — ω is small. For this 
+reason it is sufficient to consider, in the matrix elements (40.8) of the pertur­
+bation, only the first term (with the frequency ω fx—ω close to zero). Sub­
+stituting this term in (40.5) and integrating, we obtain 
+t 
+' / i - 
+- j 
+Vfi(t) 
+dt = -Fftt-11 
+J . 
+(42.2) 
+ο 
+T h e lower limit of integration is chosen so that α β = 0 for / = 0, in accord­
+ance with the initial condition imposed. 
+Hence we find for the squared modulus of a/i 
+\*fi\
+2 
+- \Ffi\
+2 
+. 4 δίη2[*(ω/ί-ω)ί]/Λ2(ω/<-ω)2. 
+(
+42.3) 
+It is easy to see that, for large *, this function can be regarded as propor­
+tional to t. 
+T o show this, we notice that 
+sin*<x* 
+lim 
+= δ(α). 
+(42.4) 
+/-•σο π/α 2 
+For when α Φ 0 this limit is zero, while for α = 0 we have (sin
+2a/)/fa
+2 « *, 
+so that the limit is infinite; finally, integrating over α from — oo to + o o , 
+we have (with the substitution αί = ξ) 
+1 f sin
+2oci 
+1 rsin
+2£ 
+. 
+da = - 
+-d( = 1. 
+π J 
+/α 2 
+π J ξ* 

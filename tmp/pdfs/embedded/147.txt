@@ -1,0 +1,73 @@
+130 
+Motion in a Centrally 
+Symmetric 
+Field 
+§37 
+where the separation parameters 
+β\, βζ are related by 
+βι+β, - I- 
+(37.9) 
+Let us consider the discrete energy spectrum (E < 0). We introduce in 
+place of £, 
+η the quantities 
+n = 1 M - 2 E ) . 
+P
+L = 
+= 
+* = TJ/K, 
+(37.10) 
+whereupon we obtain the equation for f\ 
+d
+2/ 1 
++ 
+i d / l + r 
+\
+ 
+m
+2
+l j _
+0 
+(
+3
+7
+1
+1
+) 
+d/>i
+2 Pi dPl 
+L * Ρ χ \ 2 
+V 
+4p!* J
+ 
+1 
+and a similar equation for / i , with the notation 
+»i - - M H + l)+tfi . 
+« 2 - - i ( M + l ) + t f i . 
+(37.12) 
+Similarly to the calculation for equation (36.4), we find that / x behaves as 
+f"^
+1 for large p x and as p^
+m 
+for small p x. Accordingly, we seek a solution 
+of equation (37.11) in the form 
+/iG>i) » '-'>/ 2Pi, m , / 2
+«>i(Pi), 
+and similarly for / 2 , obtaining for w\ the equation 
+/ 5i « ;i " + ( l ml + 
+1
+— P l ^ l ' + W l ^ i 
+= 0 . 
+This is again the equation for a confluent hypergeometric function. 
+T h e 
+solution satisfying the conditions of finiteness is 
+wi =F(-nlt 
+\m\ + ltPl)t 
+where «i must be a non-negative integer. 
+Let us seek the eigenfunctions φ in the form 
+Φ -/ΛΟΛΟϊ)·*"*. 
+(37.7) 
+where m is the magnetic quantum number. 
+Substituting this expression in 
+equation (37.6) multiplied by 1{ζ + η), and separating the variables ξ and η, 
+we obtain for f\ and fa the equations 
+(37.8) 

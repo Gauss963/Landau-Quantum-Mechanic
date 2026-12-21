@@ -1,0 +1,41 @@
+466 Motion in a Magnetic Field §113
+value My of the projection of the angular momentum on some direction =
+has a mean magnetic moment in that direction
+fie = —pagMy. (113.9)
+If the atom has neither spin nor orbital angular momentum (S = L = 0),
+the second term in (113.2) gives no displacement of the level, either in the
+first approximation or in any higher one (since the matrix elements of L
+and S vanish). Hence, in this case, the whole effect arises from the third
+term in (113.2), and in the first approximation of perturbation theory the
+displacement of the level is equal to the mean value
+e
+AE = > xray’. (113.10)
+8me? 5
+Putting (H x rq)? = H?rq?sin26, where @ is the angle between rq and H,
+and averaging with respect to the directions of r,, we have sin?® = 1—cos*@
+= 2/3 (the wave function of a state with L = S = 0 is spherically sym-
+metrical, and so the averaging over directions is independent of that over
+distances rq). Thus
+e >
+AE = aH Dr. (113.11)
+The magnetic moment calculated from (113.8) is then proportional to the
+magnitude of the field (an atom with L = S = 0 has, of course, no magnetic
+moment in the absence of a field). Writing it in the form yH, we can regard
+the coefficient y as the magnetic susceptibility of the atom, given by Langevin's
+formula (P. Langevin 1905):
+2
+x= Det. (113.12)
+6me? F
+It is negative, i.e. the atom is diamagnetic.t
+IfJ = 0, but S = L # U, the displacement linear with respect to the field
+again vanishes, but the quadratic effect from the perturbation —y,,-H
+in the second approximation exceeds the effect (113.11).t This is because,
+according to the general formula (38.10), the correction to the eigenvalue
+of the energy in the second approximation is given by a sum of expressions
+whose denominators contain the differences between the unperturbed
++ The Thomas-Fermi model cannot be used to calculate the mean square distance of the
+electrons from the nucleus. Although the integral { nr? dr with the Thomas-Fermi density
+n(r) converges, it does so too slowly, and therefore the results are quite different from those
+given by experiment
+1 For S = L # 0, the non-diagonal matrix elements of Lz, S: for the transitions S, L, J +S,
+L, J +1 are not in general zero.

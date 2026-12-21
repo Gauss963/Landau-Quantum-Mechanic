@@ -1,0 +1,40 @@
+436 Addition of Angular Momenta §106
+momentum jg of particle 3 gives a total angular momentum of zero, we must
+have j = j3, m = —m3. According to (106.2) we can then write
+do = vel YD m6 5m. (106.7)
+This formula is to be compared with (106.4) (in which we replace jg, m3 by
+J, —m). Here, however, we must first take into account the fact that the
+tule for constructing the sum in (106.7) according to (106.3) does not corres-
+pond to the rule for constructing the sum (106.4): to bring (106.7) to the
+form (106.4) we must, as is easily seen, interchange pairs of upper and lower
+indices corresponding to particles 1 and 3. This leads to an additional factor
+(-1)4-4+h, The result ist
+Age jj
+‘m, mz —m
+dim = (—yrmemy(Qit) > (
+miyms
+$m 8 Mam (106.8)
+where the summation over m) and mz is subject to the condition m, +m: = m.
+Formula (106.8) gives the required expression for obtaining the wave
+function of a system from those of its two particles, which have definite
+angular momenta j; and j. It can be written in the form
+dim = 3, Smimalim> 4 ssm8%jumq (m2 = m—m). (106.5)
+The coefficients
+dmmalimy= (—tymtemyaien( 7) 106.10
+m, m2 —m,
+form the matrix of the transformation from the complete orthonormal set of
+(2j1 + 1)(2j2+ 1) wave functions of states |m mz) to the similar set of wave
+functions of states | jm) (for given values of j1, j2). They are called vector
+addition coefficients or Clebsch-Gordan coefficients. The notation <mmo| jm)
+corresponds to the general notation for the coefficients in the expansion of
+one set of functions in terms of another (11.18). To simplify, we have
+omitted the quantum numbers j; and j2, which are the same in both sets of
+functions. When necessary, these are included, in the form <jimijome|
+Jrjejm).t
++ Under time reversal, the wave functions change in accordance with (60.2):
+Fim >= 1-4,
+It is easily verified that the function Yym on the left of (106.8) is transformed in this way if the
+functions $4m, and jm, on the right are.
+1 The Clebsch~Gordan coefficients are also denoted in the literature by
+Com, OF C1,
+‘eno

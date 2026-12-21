@@ -1,0 +1,52 @@
+CHAPTER XV 
+M O T I O N 
+I N 
+A 
+M A G N E T I C 
+F I E L D 
+§111. Schrodinger's equation in a m a g n e t i c 
+field 
+A PARTICLE that has a spin also has a certain "intrinsic" magnetic moment μ. 
+T h e corresponding quantum-mechanical operator is proportional to the spin 
+operator s, and can therefore be written as 
+β = μΙ/*. 
+( Π 1 . 1 ) 
+where s is the magnitude of the particle spin and μ a constant characterizing 
+the particle. 
+T h e eigenvalues of the magnetic moment component are 
+μζ 
+= μσ/s. 
+Hence we see that the coefficient μ (which is usually called just 
+the magnitude of the magnetic moment) is the maximum possible value of 
+μΖί 
+reached when the spin component σ = s. 
+T h e ratio μ/hs gives the ratio of the intrinsic magnetic moment and the 
+intrinsic angular momentum of the particle (when both are along the s-axis). 
+For the ordinary (orbital) angular momentum, this ratio is ejlmc (see Fields, 
+§44). 
+T h e coefficient of proportionality between the intrinsic magnetic 
+moment and the spin of the particle is not the same. For an electron it is 
+-\e\lmc, i.e. twice the usual value, as is found theoretically from Dirac's 
+relativistic wave equation (see RQT, 
+§33). T h e intrinsic magnetic moment 
+of the electron (spin A) is consequently -μB^ where 
+μΒ 
+= \e\h\2mc = 0-927 χ 10-20 erg/gauss. 
+(1Π.2) 
+This quantity is called the Bohr magneton. 
+T h e magnetic moment of heavy particles is customarily measured in 
+nuclear magnetons, defined as eh\2mvc, with mv the mass of the proton. T h e 
+intrinsic magnetic moment of the proton is found by experiment to be 2-79 
+nuclear magnetons, the moment being parallel to the spin. T h e magnetic 
+moment of the neutron is opposite to the spin, and is 1-91 nuclear magneton. 
+It should be noted that the quantities μ and s on the two sides of (111.1) 
+are the same type of vector, as they should be: both are axial vectors. 
+A similar equation for the electric dipole moment d ( = constant χ s) would 
+contradict the symmetry under inversion of the coordinates: the relative sign 
+of the two sides would be changed by inversion.! 
+t Such an equation (and therefore the existence of an electric moment of an elementary 
+particle) would also contradict the symmetry under time reversal: a change in the sign of the 
+time does not alter d, but does change the sign of the spin (as is evident, for example, from 
+the definitions of these quantities in orbital motion, that of d involving only the coordinates, 
+whereas that of the angular m o m e n t u m also involves the velocity of the particle). 
+455 

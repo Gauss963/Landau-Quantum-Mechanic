@@ -1,0 +1,36 @@
+CHAPTER III
+SCHRODINGER’S EQUATION
+§17. Schrodinger’s equation
+TuE form of the wave equation of a physical system is determined by its
+Hamiltonian, which is therefore of fundamental significance in the whole
+mathematical formalism of quantum mechanics.
+The form of the Hamiltonian for a free particle is established by the
+general requirements imposed by the homogeneity and isotropy of space and
+by Galileo’s relativity principle. In classical mechanics, these requirements
+lead to a quadratic dependence of the energy of the particle on its momentum:
+E = p?/2m, where the constant m is called the mass of the particle (see
+Mechanics, §4). In quantum mechanics, the same requirements lead to a
+corresponding relation for the energy and momentum eigenvalues, these
+quantities being conserved and simultaneously measurable (for a free
+particle).
+If the relation E = p?/2m holds for every eigenvalue of the energy and
+momentum, the same relation must hold for their operators also:
+A= (1/2m)\be+pe+he).° (17.1)
+Substituting here from (15.2), we obtain the Hamiltonian of a freely moving
+particle in the form
+A= —(#/2m)d, (17.2)
+where A = 0?/dx?+4 6?/dy? 4 02/02? is the Laplacian operator.
+The Hamiltonian of a system of non-interacting particles is equal to the
+sum of the Hamiltonians of the separate particles:
+A=- E(1m)Oe (17.3)
+(the suffix a is the number of the particle; A, is the Laplacian operator in
+which the differentiation is with respect to the coordinates of the ath particle).
+In classical (non-relativistic) mechanics, the interaction of particles is
+described by an additive term in the Hamiltonian, the potential energy of the
+interaction U(r, re, ...), which is a function of the coordinates of the particles.
+By adding a similar function to the Hamiltonian of the system, the interaction
+of particles can be represented in quantum mechanics :+
+A= -PP DA mt Uy te): (174)
++ This statement is, of course, not a logical consequence of the basic principles of quantum
+mechanics, and is to be regarded as a deduction from experiment.
+50

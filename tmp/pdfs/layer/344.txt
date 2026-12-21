@@ -1,0 +1,41 @@
+§84 Multiplet terms 327
+where a(r) is again some function of the distance r, characterizing the given
+electron state. Symmetry allows also a term proportional to §*, but this is
+immaterial since the absolute value of the spin is just a constant. We shall
+not pause here to derive the lengthy general formula for the splitting due to
+the operator (84.7); in Problem 1 of this section we give the derivation of the
+formula for triplet Z terms.
+The doublet Z terms form a special case. According to Kramers’ theorem
+(§60), the double degeneracy in a system of particles with total spin S = }
+certainly persists, even when the internal relativistic interactions in the system
+are fully allowed for. Hence the *Z terms remain unsplit, even when we
+take account of both the spin-orbit and the spin-spin interaction, and in any
+approximation.
+The splitting is obtained here only by taking into account the relativistic
+interaction of the spin with the rotation of the molecule; this effect is very
+small. The averaged operator of this interaction must evidently be of the
+form yK .§, and its eigenvalues are determined by the formula (84.4), in
+which we must put S = 3, J = K+}. As a result, we obtain for the 72
+terms the formula
+E = U,+ho,(v+4)+B,K(K+1)t4(K+}); (84.8)
+a constant —}y is included in U,.
+PROBLEMS
+ProsteM 1. Determine the multiplet splitting of a °£ term in case 6 (HI. A. Kramers 1929).
+SoLUTION. The required splitting is determined by the operator (84.7), which must be
+averaged with respect to the rotation of the molecule. We write it in the form aenmeSiSe,
+where a, = a(ro). Since the vector S is conserved, only the products mz need be averaged.
+According to the formula derived in §29, Problem, we have
+wee RRR AR
+we ~ OK-1QK+3)
+here we have not written out the terms proportional to 8 whose contribution to the energy
+is independent of J and therefore does not cause any splitting of the type under consideration.
+‘Thus the splitting is given by the operator
+% 2 eR,
+- aRrpaR yee +KR)).
+Since § commutes with K,
+SiSKiKe = SiKiScKe = (SK).
+where the eigenvalue S . K is given by (84.4). We also have
+SKK, = SSK Ret 1S SeeeuKs
+= (S.K)2-H(SiSc— SeSiews Ri
+= (S.K)P+SeuseumSmAr
+= (S.K)+S.K

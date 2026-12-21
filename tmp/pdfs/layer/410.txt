@@ -1,0 +1,41 @@
+§99 Two-valued representations of finite point groups 393
+The irreducible representations of the group D,, = C,,,xC, are ob-
+tained at once from those of the group C,,, (and correspond to the classifi-
+cation of the terms of a diatomic molecule composed of like nuclei).
+If we take half-integral values for ©, the functions e*'9¢ give two-valued
+irreducible representations of the group C,,,, corresponding to the terms of
+the molecule having half-integral spin.+
+§99. Two-valued representations of finite point groups
+To the states of a system with half-integral spin (and therefore half-
+integral total angular momentum) there correspond two-valued represen-
+tations of the point symmetry group of the system. This is a general property
+of spinors, and therefore holds for both continuous and finite point groups.
+The necessity thus arises of finding the two-valued irreducible representa-
+tions of finite point groups.
+As we have already remarked, the two-valued representations are not
+really true representations of a group. In particular, the relations discussed
+in §94 do not apply to them, and where all irreducible representations were
+considered in these relations (for example, in the relation (94.17) for the sum
+of the squared dimensions of the irreducible representations), only the true
+one-valued representations were meant.
+To find the two-valued representations, it 1s convenient to employ the
+following artifice (H. A. Bethe 1929). We introduce, in a purely formal
+manner, the concept of a new element of the group (denoted by Q); this is a
+rotation through an angle of 27 about an arbitrary axis, and is not the unit
+element, but gives the latter when applied twice: Q? = E. Accordingly,
+rotations C,, about the axes of symmetry of the nth order will give identical
+transformations only after being applied 2n times (and not n times):
+Cc. =0, C,28 = E. (99.1)
+The inversion J, being an element which commutes with all rotations,
+must give E as before on being applied twice. A twofold reflection in a plane,
+however, gives Q, not E:
+e=Q, (99.2)
+this follows, since the reflection can be written in the form o, = IC,. Asa
++ Contrary to the result for the three-dimensional rotation group, it would here be possible,
+by a suitable choice of fractional values of ©, to obtain not only one-valued and two-valued
+representations, but also those of three or more values. However, the physically possible
+eigenvalues of the angular momentum, which is the operator of an infinitely small rotation,
+are determined by the representations of the aforementioned three-dimensional rotation
+group. Hence the three (or more)-valued representations of the two-dimensional fotation
+§.oup (and of any finite symmetry group), though mathematically determinate, are without
+physical significance.

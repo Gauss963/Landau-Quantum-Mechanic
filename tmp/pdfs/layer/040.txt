@@ -1,0 +1,41 @@
+§7 The wave function and measurements 23
+where the ¢n are definite functions, which we suppose normalized, and only
+the constants an depend on ‘¥(q). In the integral relation (7.4)this corresponds
+to a kernel Kn(q, 9’) which is a product of a function of g and a function of g’:
+Knlq, 9’) = }n(q)'Pn9(9'); (7.6)
+then the linear relation between the constants ap and the function ‘Y(q) is
+a, = f ¥@)¥a%(@) 40, (7.7)
+where the ¥’,(g) are certain functions depending on the process of measure-
+ment.
+The functions ¢n(g) are the normalized wave functions of the electron after
+measurement. Thus we see how the mathematical formalism of the theory
+reflects the possibility of finding by measurement a state of the electron
+described by a definite wave function.
+If the measurement is made on an electron with a given wave function
+‘Y(q), the constants a, have a simple physical meaning: in accordance with
+the usual rules, |a,|? is the probability that the measurement will give the
+nth result. The sum of the probabilities of all results is equal to unity:
+Ela
+1 (7.8)
+In order that equations (7.7) and (7.8) should hold for an arbitrary nor-
+malized function ¥(q), it is necessary (cf. §3) that an arbitrary function ¥(q)
+can be expanded in terms of the functions ¥'(q). This means that the
+functions ¥',(q) form a complete set of normalized and orthogonal functions.
+If the initial wave function of the electron coincides with one of the func-
+tions ¥’,(g), then the corresponding constant a, is evidently equal to unity,
+while all the others are zero. In other words, a measurement made on an
+electron in the state ¥',(¢) gives with certainty the nth result.
+All these properties of the functions ‘¥,(g) show that they are the eigen-
+functions of some physical quantity (denoted by f ) which characterizes the
+electron, and the measurement concerned can be spoken of as a measurement
+of this quantity.
+It is very important to notice that the functions ¥,(¢) do not, in general,
+coincide with the functions ¢,(g); the latter are in general not even mutually
+orthogonal, and do not form a set of eigenfunctions of any operator. This
+expresses the fact that the results of measurements in quantum mechanics
+cannot be reproduced. If the electron was in a state Y,(g), then a measure-
+ment of the quantity f carried out on it leads with certainty to the value f,.
+After the measurement, however, the electron is in a state ¢,(g) different
+from its initial one, and in this state the quantity f does not in general take
+any definite value. Hence, on carrying out a second measurement on the
+electron immediately after the first, we should obtain for fa value which did

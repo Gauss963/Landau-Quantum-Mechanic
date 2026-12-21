@@ -1,0 +1,47 @@
+§62 Exchange interaction 231
+of the system on its total spin, arising ultimately from the principle of
+indistinguishability of similar particles.
+Let us consider a system consisting of only two identical particles. By
+solving Schrédinger’s equation we find a series of energy levels, to each of
+which there corresponds a definite symmetrical or antisymmetrical co-
+ordinate wave function ¢(r1, rz). For, by virtue of the identity of the particles,
+the Hamiltonian (and therefore the Schrédinger’s equation) of the system
+is invariant with respect to interchange of the particles. If the energy levels
+are not degenerate, the function $(ri, rz) can. change only by a constant
+factor when the coordinates r,; and rz are interchanged; repeating this
+interchange, we see that this factor can only bet + 1.
+Let us first suppose that the particles have zero spin. The spin factor for
+such particles is absent altogether, and the wave function reduces to the
+coordinate function (rj, rz), which must be symmetrical (since particles with
+zero spin obey Bose statistics). Thus not all the energy levels obtained by a
+formal solution of Schrédinger’s equation can actually exist; those to which
+antisymmetrical functions ¢ correspond are not possible for the system under
+consideration.
+The interchange of two similar particles is equivalent to the operation of
+inversion of the coordinate system (the origin being taken to bisect the line
+joining the two particles). On the other hand, the result of inversion is to
+multiply the wave function ¢ by (—1)', where / is the orbital angular momen-
+tum of the relative motion of the two particles (see §30). By comparing
+these considerations with those given above, we cunclude that a system of two
+identical particles with zero spin can have only an even orbital angular mo-
+mentum.
+Next, let the system consist of two particles with spin 4 (say, electrons).
+Then the complete wave function of the system (i.e. the product of the
+function ¢(rj, r2) and the spin function x(o1, o2)) must certainly be anti-
+symmetrical with respect to an interchange of the two particles. Hence, if
+the coordinate function is symmetrical, the spin function must be anti-
+symmetrical, and vice versa. We shall write the spin function in spinor form,
+i.e. as a spinor x4 of rank two, each of whose indices corresponds to the
+spin of one of the electrons. A symmetrical spinor (x4 = y#4) corresponds
+to a function symmetrical with respect to the spins of the two particles,
+and an antisymmetrical spinor (x*# = — x#4) to an antisymmetrical func-
+tion. We know, however, that a symmetrical spinor of rank two describes a
+system with total spin unity, while an antisymmetrical spinor reduces to a
+scalar, corresponding to zero spin.
+Thus we reach the following conclusion. The energy levels to which there
+correspond symmetrical solutions ¢(ri, r2) of Schrédinger’s equation can
+actually occur when the total spin of the system is zero, i.e. when the spins
+of the two electrons are “‘antiparallel”, giving a sum of zero. The values of
+the energy belonging to antisymmetrical functions ¢(r,, rz), on the other hand,
++ When there is degeneracy we can always choose linear combinations of the functions
+belonging to a given level, such that this condition is again satisfied.

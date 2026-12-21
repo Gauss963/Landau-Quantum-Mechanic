@@ -1,0 +1,61 @@
+248 
+Identity 
+of Particles 
+of the determinant (61.5) so that always 
+§65 
+Pi<Pi<Pz< 
+··· < Ρ Λ ' . 
+(65.1) 
+whilst in the successive columns we have functions of the different variables 
+in the order ξν £2,... , ξΝ. 
+No two of the numbers pvp2, 
+··· can be equal, 
+since otherwise the determinant would vanish. 
+In other words, the occupa­
+tion numbers 
+can take only the values 0 and 1. 
+Let us again consider an operator of the form (64.1), 
+= Σ /
+( 1 )
+Λ. 
+As 
+in §64, its matrix elements will be non-zero only for transitions where all the 
+occupation numbers remain unchanged and for those where one occupation 
+number (N{) is diminished by unity (becoming zero instead of one) and an­
+other (Nk) 
+is increased by unity (becoming one instead of zero). 
+We easily 
+find that, for i < ky 
+Ou 0*|F<i>|0,, 1 * > · « / < ^ ( - 1 ) *
+ί + ι· * - » 
+(65.2) 
+where by Of, 1* we signify Λ
+Γι = 0, iV* = 1 and the symbol Σ(Α, /) denotes 
+the sum of the occupation numbers of all states from the kth to the /th:f 
+Σ (*,/) = 
+Σ Nn. 
+η» AT 
+For the diagonal elements we obtain our previous formula (64.4): 
+FQ = ?/<VVi. 
+(65.3) 
+In order to represent the operator F{1) 
+in the form (64.13), the operators 
+dt must be defined as matrices whose elements are 
+<0i\ai\U> = <1 <|β <+|0<>-(-1)Σ«.Ί-Υ 
+(65.4) 
+On multiplying these matrices, we find, for k > t, 
+Ou 0 * | Λ < +Λ * | 0 , , 1*> = <1<, 0k\oi+\0u 0*><0i, 0*|**|0(, 1*> 
+— (— ΐ)ΣΗ, Ί-ΐ)(«. ΐ)Σ(ΐ,<-ΐ)+Σ<<+ι, 
+or 
+<l<f 0k\at+ak\0u 
+1*> « 
+(65.5) 
+If i = k} the matrix of d^¥di is diagonal, and its elements are unity for Ni = 
+1, 
+and zero for N{ = 0; this can be written 
+Ufa 
+= Nt. 
+(65.6) 
+t For ι > k the exponent in (65.2) becomes Σ (k+\, 
+t — 1). The sum must be taken as 
+zero when ι = k ± 1, 

@@ -1,0 +1,38 @@
+§106 3j-symbols 437
+The matrix of the transformation (106.9) is unitary (see §12). The co-
+efficients of the inverse transformation
+4, +4,
+PD 5m PO jm, = > <j, my + ma|mym2>$)m, +m, (106.11)
+f21hH Hl
+are therefore the complex conjugates of those in the transformation (106.9).
+We shall see later that these coefficients are real, so that we have simply
+<mym2| jm) = <jm|mym2).
+According to the general rules of quantum mechanics, the squares of the
+coefficients in the expansion (106.11) give the probability for the system to
+have any particular values of j and m (for given j1, m, and j2, mo).
+The unitarity of the transformation (106.9) means that its coefficients
+satisfy certain orthogonality conditions. According to formulae (12.5) and
+(12.6)
+> <mums)jm><mime|j'm'>
+mum
+= +0 > (On) ns me —m)
+= 85mm’, (106.12)
+D> <mrma|jm><omy'my'|jm)
+d
+. Ade G\fh ok i
+= +1
+De (r, me male my’ _n)
+=68 5 . (106.13)
+mum,’ mama’
+The explicit general form of the 3j-symbols is quite lengthy. It can be
+written ast
+(a je ) - [a AT
+my me ms, (iatietist1)!
++ The coefficients in (106.9) were first calculated by E. P. Wigner (1931). Their symmetry
+properties and the symmetrical expression (106.14) were first derived by G. Racah (1942).
+‘The most direct method of calculation is probably to go immediately from the spinor repre-
+sentation of ¢y (appropriately normalized) to the representation in the form of the sum (106.4)
+by means of the correspondence formula (57.6); it may be noted that, since the coefficient in
+this formula is real, so also must be the 3/-symbols. Another derivation is given by A. R.
+Edmonds, Angular Momentum in Quantum Mechanics, Princeton, 1957. The table of 3)-
+symbols given below is also taken from Edmonds's book.

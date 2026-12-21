@@ -1,0 +1,68 @@
+§2 
+The principle of superpontion 
+7 
+This equation is what is called the normalization condition for wave functions. 
+If the integral of | Ψ |
+2 converges, then by choosing an appropriate constant 
+coefficient the function Ψ can always be, as we say, normalized. However, we 
+shall see later that the integral of | Ψ |
+2 may diverge, and then Ψ cannot be 
+normalized by the condition (2.2). In such cases \Ψ[
+2 does not, of course, 
+determine the absolute values of the probability of the coordinates, but the 
+ratio of the values of | Ψ |
+2 at two different points of configuration space deter­
+mines the relative probability of the corresponding values of the coordinates. 
+Since all quantities calculated by means of the wave function, and having a 
+direct physical meaning, are of the form (2.1), in which Ψ appears multiplied 
+by Ψ*, it is clear that the normalized wave function is determined only to 
+within a constant phase factor of the form e
+ix (where α is any real number). 
+This indeterminacy is in principle irremovable; it is, however, unimportant, 
+since it has no effect upon any physical results. 
+T h e positive content of quantum mechanics is founded on a series of 
+propositions concerning the properties of the wave function. 
+These are as 
+follows. 
+Suppose that, in a state with wave function Ψχ(ς)9 some measurement leads 
+with certainty to a definite result (result 1), while in a state with Ψ%(ς) it 
+leads to result 2. Then it is assumed that every linear combination of Ψχ 
+and Ψ2> i.e. every function of the form O^i+^V^a (
+w^
+e
+re 
+ci
+ 
+anc* 
+ct are con­
+stants), gives a state in which that measurement leads to either result 1 or 
+result 2. Moreover, we can assert that, if we know the time dependence of 
+the states, which for the one case is given by the function Ύχ{ς91), 
+and for the 
+other by Ψ2(?> 0»
+ t^
+i en a nY Hneax combination also gives a possible dependence 
+of a state on time. These propositions constitute what is called the principle 
+of superposition of states, the chief positive principle of quantum mechanics. 
+In particular, it follows from this principle that all equations satisfied by 
+wave functions must be linear in Ψ. 
+Let us consider a system composed of two parts, and suppose that the state 
+of this system is given in such a way that each of its parts is completely 
+described.f 
+Then we can say that the probabilities of the coordinates 
+of 
+the first part are independent of the probabilities of the coordinates q<i of the 
+second part, and therefore the probability distribution for the whole system 
+should be equal to the product of the probabilities of its parts. 
+This means 
+that the wave function Ψι 2(?ι, ft) °f the system can be represented in the form 
+of a product of the wave functions Ψι(?ι) and Ψ2(92) °f *
+t s parts* 
+If the two parts do not interact, then this relation between the wave function 
+of the system and those of its parts will be maintained at future instants also, 
+f This, of course, means that the state of the whole system is completely described also. 
+However, we emphasize that the converse statement is by no means true: a complete descrip­
+tion of the state of the whole system does not in general completely determine the states of 
+its individual parts (see also §14). 
+Ψ 12 ( ? 1 , ? 2 ) = Ψ 1( ? ΐ ) Χί ' 2( ? 2) . 
+(2.3) 

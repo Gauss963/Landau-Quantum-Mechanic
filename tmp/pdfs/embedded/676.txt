@@ -1,0 +1,51 @@
+§d 
+The confluent hypergeometric function 
+659 
+This result may be written in the symmetrical form 
+J Pt(ni. n2)/V(m . n 3)do! = ^.JZ-Pfat. 
+n 3), 
+(c.12) 
+where ni, Π 2 , n 3 are three unit vectors and the integration is with respect to 
+the direction of ni. 
+Finally, we give the first few normalized spherical harmonics K / m: 
+Koo = 1/V(4ir); 
+Yio = iV(3/4ir)cos0, 
+Υι,±ι = + iV(3/8ir)sin 0 . 
+V 2o= V(5/167r)(l-3cos2r5), 
+^2,±i = ± V(15/87r) cos0 sin0 . e**+% 
+Yz.±2 = - \/(15/32π) sin20 . e±*<*; 
+y 3 0 = -iV(7/16w) cos0(5 cos20-3), 
+*3,±i = ±iV(21/64^)sin0(5cos
+20-l)*±<*, 
+Ή.±2 = -iV(105/32w) cosfl sin20 . e±**t 
+Υζ,±ζ = ± ί\/(35/64π) sin
+30 . 
+§d. The confluent hypergeometric function 
+T h e confluent hypergeometric function is defined by the series 
+α ζ 
+α(α+1) ζ
+2 
+F ( « , r , , ) , 1 + ; _ + _ _ + . . . . 
+,„.,) 
+which converges for all finite z\ the parameter α is arbitrary, while the 
+parameter y is supposed not zero or a negative integer. If α is a negative 
+integer (or zero), F(a, y, z) reduces to a polynomial of degree |a|. 
+The function F(a, y, z) satisfies the differential equation 
+zu"+{y-z)u'-*u 
+= 0, 
+(d.2) 
+as is easily seen by direct verification.! By the substitution u = zl"yuv 
+this equation is transformed into another of the same form, 
+« i l' ' + ( 2 - y - * ) n i
+, - ( a - y + 
+= 0. 
+(d.3) 
+Hence we see that, for non-integral y, equation (d.2) has also the particular 
+integral ζ
+ι~
+Ύ F(a— y-f 1, 2 — y, z), which is linearly independent of (d.l), 
+so that the general solution of equation (d.2) is of the form 
+u = ciF(x,Y9z)+c2zi-7F(*-Y+l,2-Y,x). 
+(d.4) 
+f T h e equation (d.2) with a negative integral γ does not require special discussion, since it 
+can be reduced to a case of positive integral y by the transformation which gives equation (d.3). 

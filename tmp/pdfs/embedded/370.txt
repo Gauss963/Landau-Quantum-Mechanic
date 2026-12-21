@@ -1,0 +1,67 @@
+§90 
+Pre-dissociation 
+353 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the total cross-section for collisions of the second kind, as a 
+function of the kinetic energy Ε of the colliding atoms, for transitions pertaining to the s p i n -
+orbit interaction ( L . D . Landau 1932). 
+S O L U T I O N . 
+O n account of the quasi-classical motion of the nuclei, we can introduce the 
+concept of the impact parameter 
+ρ (the distance at which the nuclei would pass if there were 
+no interaction between them) and define the cross-section d a as the product of the "target 
+area" 2πρ dp and the transition probability w(p) per collision (cf. Mechanics, 
+§18). T h e total 
+cross-section a is obtained by integrating with respect to p. 
+For spin-orbit interaction, the matrix element V(r) is independent of the angular m o m e n ­
+t u m Μ of the colliding atoms. 
+W e write the velocity ν at the point r = r 0, where the curves 
+intersect, in the form 
+υ = y/[{2M{E-U-M*IW)] 
+= 
+V[{2M(E-U-p*Elrf)]. 
+formula (79.4) of perturbation theory, we have for the displaced levels the 
+expression 
+i{E1+Et)±V[i(E1-EtY+\VltiaJ*), 
+(90.20) 
+where Vionuc 
+*
+s 
+t r i
+e matrix element of the perturbation for the transi­
+tion between the molecular states 1 and 2; the matrix elements Vllnuc and 
+^ 2 2 , n u c rnust, of course, be included in Ex and Ev From this formula we see 
+that the two levels are moved apart, being displaced in opposite directions 
+(the higher level is raised and the other lowered). T h e amount of the dis­
+placement is the greater, the smaller the difference \EX —£2|. 
+The matrix element Vl2 n uc is calculated in exactly the same way as for 
+determining the probability of a collision of the second kind. 
+T h e only 
+difference is that the wave functions x n uc t and * n u C t
+2 belong to the discrete 
+spectrum, and hence must be normalized to unity. According to (48.3) we 
+have 
+a. 
+and similarly for x n u C t 2- 
+A comparison with formulae 
+(90.3) to (90.5) 
+shows that the matrix element 
+Vi2,nxic 
+here considered is related to the 
+transition probability w for a twofold passage through the point of inter­
+section by 
+I ^ i 2 . n u c l 2 = ^Λω1/2π)(/ζω2/2π). 
+(90.21) 
+Here U is the common value of Ux and Ux at the point of intersection, μ is the reduced mass 
+of the atoms, and the angular momentum Μ 
+μρναο, where t»oo is the relative velocity of the 
+atoms at infinity. 
+T h e zero of energy is chosen so that the interaction energy of the atoms in 
+the initial state is zero at infinity; then Ε — kpVtxf- 
+Substituting this expression in (90.7), 
+we find 
+da — 2 t r p d p . f i ? = 
+. 
+A I F . - F J 
+V[2{E-Ur-p*Elr0*)M 

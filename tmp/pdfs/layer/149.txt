@@ -1,0 +1,25 @@
+132 Motion in a Centrally Symmetric Field §37
+the energy, have definite values. Calculating the diagonal matrix elements of
+the operator A,, we find that
+Az = (m—m)|n. (37.17)
+Here uz = m,—ng, and the components of the “angular momenta” j; and je
+are
+jiz = ¥(m+n—m) = wn,
+} (37.18)
+Jaz = 4(m—m +2) = pe.
+These properties of the states |mynom) (or, equivalently, |mu32)>) make it
+easy to establish the relation between their wave functions and those of the
+states |nlm). Since 1 = ji +je, the change from one of these descriptions to
+the other is essentially the construction of wave functions with addition of
+two angular momenta, discussed in §106. In terms of the “angular momenta”
+ji and je, the states |n/m) and |nyn2m) are described as | jijo/m) and | jajouipe),
+where, from (36.35) and (37.13),
+j= je = Mn—1) = Hmtne+|m)). (37.19)
+According to the general formulae (106.9)-(106.11),
+dam =D Cmluw2>¥n.00
+ata
+(37.20)
+ava
+Ynus, = > KL, pit Heleipe>Ynim
+Iso
+(D. Park 1960).

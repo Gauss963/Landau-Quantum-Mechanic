@@ -1,0 +1,35 @@
+§58 The operator of finite rotations 219
+are called Jacobi polynomials.t We may note that
+Ppl (—cos B) = (—1)"Pp'% (cos B). (58.12)
+The functions d¥), possess a number of symmetry properties which
+might be derived from the expressions (58.11) and (58.12), but it is simpler
+to obtain them directly from the definition as coefficients in the rotational
+transformation.
+The matrix D‘ is unitary, being the matrix of a rotational transformation.
+Since the transformation inverse to the rotation (a, B, y) is the rotation
+(-y, -—B, —«), we have for the real matrix d\) the relations
+a (—B) = a,,(B). (58.13)
+The following equations are also valid:
+a? (8) =a, _(B), (58.14)
+Om (®) = (— 18m, ms
+a2 (—7) = (=1)-™8in, ms (58.15)
+dP,,(0) = 8mm.
+When j = } these are evident from (58.8); the generalization to arbitrary j is
+evident from the manner of construction of the transformation matrix,
+described above.
+A rotation through an angle 7-8 can be carried out as two successive
+rotations through 7 and — 8:
+a? (mB) = Ed? (n)d'2. ( —B)
+= (1 a, (=A
+or, using (58.13),
+a2) (m—B) = (—1)'-™'a_,,. (8). (58.16)
+The result of two rotations about the same axis is independent of the
+sequence in which they occur. We must therefore arrive at the same result
+by carrying out the rotations through —8 and 7 in the opposite order.
+Comparison of the result with (58.16) gives the relation
+di g(B) = (—1Y MEP, (B): (58.17)
+=m’, -m
+From (58.17), (58.14) and (58.13), it follows that
+ait m@(B) = (— 1)" math, (B) = (—1)m-mdid (—B). (58.18)
++ See Se of the Mathematical Appendices, formula (e.11), for the relation between these
+polynomials and the hypergeometric series.

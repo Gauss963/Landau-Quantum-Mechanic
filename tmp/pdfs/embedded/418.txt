@@ -1,0 +1,59 @@
+§100 
+The classification of molecular vibrations 
+401 
+by the vector δΩ of the angle of rotation.f T h e vector δΩ is axial, but with 
+respect to rotations of the coordinate system an axial vector behaves like 
+a polar vector. Hence a character of 1 + 2 cos φ also corresponds to the vector 
+δΩ. 
+Altogether, 
+therefore, 
+we must subtract from (100.3) a quantity 
+2 ( 1 + 2 cos φ). 
+Thus we finally have the character \(C) of the rotation 
+0(φ) 
+in the total vibrational representation : 
+X(C) = (iV c-2)(l + 2 cos<£). 
+(100.4) 
+T h e character of the unit element is evidently just the total number of 
+vibrational degrees of freedom: χ(Ε) = 3N-6 
+(as is obtained from (100.4) 
+when Nc 
+= Ν, φ = 0). 
+In a similar manner, we calculate the character of the rotary-reflection 
+transformation S(<£) (a rotation through an angle φ about the *-axis and a 
+reflection in the xy-plane). Here a vector is transformed according to the 
+formulae 
+u'x = ux c o s ( £ + i / v sin<£, 
+u'v = — ux sinφ+uy cos<£, 
+u\ = - K „ 
+to which there corresponds a character — 1 + 2 cos φ. Hence the character 
+of the representation given by all the 3iV displacements ux- is 
+ATs(-l + 2cos<£), 
+(100.5) 
+where Ns is the number of nuclei left unmoved by the operation S(<£); this 
+number is evidently either none or one. T o the vector U of the displacement 
+of the centre of mass there corresponds a character — 1 + 2 cos φ. T h e vector 
+δ Ω being an axial vector, is unchanged by an inversion of the coordinate 
+system; on the other hand, the rotary-reflection transformation S(<£) can be 
+represented in the form 
+= 0(φ)σΗ = CMCJ - 0(π+φ)Ι, 
+i.e. as a rotation through an angle π+φ, 
+followed by an inversion. 
+Hence 
+the character of the transformation 5(^) applied to the vector δ Ω is equal 
+to the character'of the transformation C(n+<f>) applied to an ordinary vector, 
+i.e. it is 1+2COS(TT+^)= l - 2 c o s < £ . T h e sum ( - 1 + 2 cos φ) + ( 1 - 2 cos φ) 
+= 0, so that we reach the conclusion that the expression (100.5) is equal to 
+the required character x(S) 
+of the rotary-reflection transformation S(<£) in 
+the total vibrational representation: 
+x( 5 ) = i V 5( - l + 2 cos^). 
+(100.6) 
+In particular, the character of reflection in a plane (φ = 0) is χ(σ) 
+= 
+Νσ9 
+while that of an inversion (φ == π) is χ(Ι) 
+= — 3Nj. 
+I As is well known, the angle of a small rotation can be regarded as a vector δΩ, whose modulus 
+is equal to the angle of rotation and which is directed along the axis of rotation in the direction 
+determined by the corkscrew rule. T h e vector 8Ω so defined is clearly axial. 

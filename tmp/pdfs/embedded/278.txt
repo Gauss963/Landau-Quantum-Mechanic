@@ -1,0 +1,66 @@
+§70 
+The Thomas-Fermi equation 
+261 
+§70. T h e T h o m a s - F e r m i e q u a t i o n 
+Numerical calculations of the charge distribution and field in the atom by 
+the self-consistent field method are extremely cumbersome, especially for 
+complex atoms. 
+For these, however, there is another approximate method, 
+whose value lies in its simplicity; its results are admittedly much less accurate 
+than those of the self-consistent field method. 
+T h e basis of this method (E. Fermi, and L. Thomas, 1927) is the fact that, 
+in complex atome with a large number of electrons, the majority of the elec­
+trons have comparatively large principal quantum numbers. 
+In these condi­
+tions the quasi-classical approximation is applicable. 
+Hence we can apply 
+the concept of "cells in phase space" (§48) to the states of the individual 
+electrons. 
+T h e volume of phase space corresponding to electrons which have momenta 
+less than ρ and are in the volume element dV of physical space is | π £
+3 dV. 
+T h e number of cells, i.e. possible states, corresponding to this volume isf 
+4np* dF/3(27r)
+3, and in these states there cannot at any one time be more than 
+4TT/>
+3 
+i>
+3 
+2——dV = —dV 
+3(2π)
+3 
+3TT
+2 
+electrons (two electrons, with opposite spins, in each cell). In the normal 
+state of the atom, the electrons in each volume element dV must occupy (in 
+phase space) the cells corresponding to momenta from zero up to some maxi­
+mum value p 0. Then the kinetic energy of the electrons will have its smallest 
+possible value at every point. 
+If we write the number of electrons in the 
+volume dV as ndV (where η is the number density of electrons), we can say 
+that the maximum value po of the momenta of the electrons at every point 
+is related to η by 
+/>ο
+3/3π
+2 = η. 
+T h e greatest value of the kinetic energy of an electron at a point where the 
+electron density is η is therefore 
+W 
+= \{Wn?i\ 
+(70.1) 
+Next, let φ{τ) be the electrostatic potential, which we suppose zero at 
+infinity. 
+T h e total energy of the electron is }£
+2— φ. 
+It is evident that the 
+total energy of each electron must be negative, since otherwise the electron 
+moves off to infinity. 
+We denote the maximum value of the total energy of 
+the electron at each point by — φ0, where φ0 is a positive constant; if this quan­
+tity were not constant, the electrons would move from points with smaller 
+φ0 to those with greater φ0. 
+T h u s we can write 
+W 
+- Φ-Φ* 
+(70.2) 
+f In this section we use atomic units. 

@@ -1,0 +1,67 @@
+§6* 
+Second quantization. The case of Bose statistics 
+245 
+at once, and hence acts on functions of ξα and 
+Similar calculations show 
+that this operator can be expressed in terms of the operators ait 
+by 
+= J Σ 
+(iklf^lmyai+at+amat, 
+(64.15) 
+where 
+<Λ| / <
+2>|/m> = jj Φ^)ΦΛξζ)ί^ι)ΦΛ^ 
+d&df,. 
+T h e generalization of these formulae to operators of any other form sym­
+metrical with respect to all the particles (of the form /<
+3> = Σ / 
+( 3 )
+e&c> etc.) is 
+obvious. 
+These formulae can be used to express, in terms of the operators ά\ and Λ< +, 
+the Hamiltonian of the physical system of Ν identical interacting particles 
+that is being considered. T h e Hamiltonian of such a system is, of course, 
+symmetrical with respect to all the particles. In the non-relativistic approxi­
+mation,! it is independent of the spins of the particles, and can be represented 
+in a general form as follows: 
+# = Σ # ν * . Σ 
+ϋ » ( Γ Β
+Α
+) + 
+Σ 
+l/»(r.,r„r e)+.... 
+(64.16) 
+β 
+a>b 
+a>b>c 
+Here / ?
+( 1 )
+α is the part of the Hamiltonian which depends on the coordinates 
+of the tfth particle only: 
+/ K 
+= -(A*/2m)A e+ 
+(64.17) 
+where £7
+( 1 )(r a) is the potential energy of a single particle in the external field. 
+T h e remaining terms in (64.16) correspond to the mutual interaction energy 
+of the particles; the terms depending on the coordinates of two, three, etc. 
+particles have been separated. 
+This representation of the Hamiltonian enables us to apply formulae 
+(64.13), (64.15) and their analogues directly. T h u s 
+ΪΪ- 
+£ f l w « * V ^ 
+··· 
+(64.18) 
+This gives the required expression for the Hamiltonian in the form of an 
+operator acting on functions of the occupation numbers. 
+For a system of non-interacting particles, only the first term in the expres­
+sion (64.18) remains: 
+Ι ί - Σ Α » ^ * . 
+(64.19) 
+If the functions φί are taken to be the eigenfunctions of the Hamiltonian 
+of an individual particle, the matrix Ha)
+ik 
+is diagonal, and its diagonal 
+elements are the eigenvalues * i of the energy of the particle. 
+T h u s 
+t In the absence of a magnetic field. 

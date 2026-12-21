@@ -1,0 +1,65 @@
+264 
+The Atom 
+§70 
+t This model does not, of course, show the periodic dependence of the dimensions and 
+ionization potential of the atom on Z, which appears in the periodic system of the elements. 
+Moreover, experimental data indicate the existence of a slight but steady increase in dimen­
+sions and decrease in the ionization potential as Ζ increases. 
+at very large distances from the nucleus. Its range of applicability for small r 
+is restricted by the inequality (49.12); at smaller distances the quasi-classical 
+approximation becomes invalid in the Coulomb field of the nucleus. 
+Putting 
+in (49.12) α = Z, we find 1/Z as the lower limit of distance. 
+T h e quasi-
+classical approximation becomes invalid for large r also in a complex atom. 
+In fact, it is easy to see that, for r ~ 1, the de Broglie wavelength of the elec­
+tron becomes of the same order of magnitude as the distance itself, so that the 
+quasi-classical condition is undoubtedly violated. 
+This can be seen by esti­
+mating the values of the terms in equations (70.2) and (70.4); indeed, the 
+result is obvious without calculation, since equation (70.4) does not involve 
+Z. Thus the applicability of the Thomas-Fermi equation is limited to dis­
+tances large compared with 1 \Z and small compared with unity. In complex 
+atoms, however, the majority of the electrons in fact lie in this region. 
+This means that the "outer boundary" of the atom in the Thomas-Fermi 
+model is at r ~~ 1, i.e. the dimensions of the atom do not depend on Z. T h e 
+energy of the outer electrons, i.e. the ionization potential of the atom, is 
+likewise independent of Z.\ 
+By means of the Thomas-Fermi method we can calculate the total ioniza­
+tion energy 2s, i.e. the energy needed to remove all the electrons from the 
+neutral atom. T o do this, we must calculate the electrostatic energy of the 
+Thomas-Fermi distribution for the charges in the atom; the required total 
+energy is half this electrostatic energy, since the mean kinetic energy in a 
+system of particles interacting in accordance with Coulomb's law is (by the virial 
+theorem; see Mechanics, §10) minus half the mean potential energy. T h e 
+dependence of £ on Ζ can be determined a priori from simple considerations: 
+the electrostatic -\iergy of Ζ electrons at a mean distance Z
+-
+1/
+3 from a 
+nucleus of cha
+rge Z, and moving in its field, is proportional to ZZIZ1^ 
+= 
+Z
+7 / 3. 
+A numerical calculation gives the result Ε = 20-8Ζ
+7/
+3 eV. T h e 
+dependence on Ζ is in good agreement with the experimental data, though 
+the empirical value of the coefficient is close to 16. 
+We have already mentioned that positive (non-zero) values of the constant 
+φο correspond to ionized atoms. If we define the function χ by φ- φο = Ζχ/r, 
+we obtain the same equation (70.7) for χ as previously. We must now, how­
+ever, consider only solutions which vanish not at infinity as for the neutral 
+atom, but for finite values x0 of JC. 
+Such solutions exist for any x0. 
+At the 
+point x = JC0, the charge density vanishes together with χ, but the potential 
+remains finite. T h e value of xo is related to the degree of ionization in the 
+following manner. T h e total charge inside a sphere of radius r is, by Gauss's 
+theorem, — r
+23<£/dr = Ζ[χ(χ)—χχ'(χ)]. 
+T h e total charge ζ on the ion is 
+obtained by putting χ = x0 in this; since χ(χ0) = 0, we have 
+ζ = -Ζχ,χ\χ0). 
+(70.10) 

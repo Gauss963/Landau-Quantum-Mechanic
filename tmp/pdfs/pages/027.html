@@ -1,0 +1,60 @@
+<div data-bbox="133 63 160 80" data-label="Page-Header">10</div>
+<div data-bbox="289 63 693 82" data-label="Page-Header">The Basic Concepts of Quantum Mechanics</div>
+<div data-bbox="833 64 860 82" data-label="Page-Header">§3</div>
+<div data-bbox="130 87 863 159" data-label="Text">
+<p>where <math>\delta_{nm} = 1</math> for <math>n = m</math> and <math>\delta_{nm} = 0</math> for <math>n \neq m</math>. The fact that the integrals of the products <math>\Psi_m \Psi_n^*</math> with <math>m \neq n</math> vanish is called the <i>orthogonality</i> of the functions <math>\Psi_n</math>. Thus the set of eigenfunctions <math>\Psi_n</math> forms a complete set of normalized and orthogonal (or, for brevity, <i>orthonormal</i>) functions.</p>
+</div>
+<div data-bbox="130 158 863 230" data-label="Text">
+<p>We shall now introduce the concept of the <i>mean value</i> <math>f</math> of the quantity <math>f</math> in the given state. In accordance with the usual definition of mean values, we define <math>f</math> as the sum of all the eigenvalues <math>f_n</math> of the given quantity, each multiplied by the corresponding probability <math>|a_n|^2</math>. Thus</p>
+</div>
+<div data-bbox="423 237 862 260" data-label="Equation-Block">
+<math display="block">f = \sum_n f_n |a_n|^2. \quad (3.7)</math>
+</div>
+<div data-bbox="130 267 863 410" data-label="Text">
+<p>We shall write <math>f</math> in the form of an expression which does not contain the coefficients <math>a_n</math> in the expansion of the function <math>\Psi</math>, but this function itself. Since the products <math>a_n a_n^*</math> appear in (3.7), it is clear that the required expression must be bilinear in <math>\Psi</math> and <math>\Psi^*</math>. We introduce a mathematical operator, which we denote <math>\dagger</math> by <math>f</math> and define as follows. Let <math>(f\Psi)</math> denote the result of the operator <math>f</math> acting on the function <math>\Psi</math>. We define <math>f</math> in such a way that the integral of the product of <math>(f\Psi)</math> and the complex conjugate function <math>\Psi^*</math> is equal to the mean value <math>f</math>:</p>
+</div>
+<div data-bbox="410 418 862 445" data-label="Equation-Block">
+<math display="block">f = \int \Psi^*(f\Psi) dq. \quad (3.8)</math>
+</div>
+<div data-bbox="132 452 862 507" data-label="Text">
+<p>It is easily seen that, in the general case, the operator <math>f</math> is a linear <math>\dagger</math> integral operator. For, using the expression (3.5) for <math>a_n</math>, we can rewrite the definition (3.7) of the mean value in the form</p>
+</div>
+<div data-bbox="330 516 673 543" data-label="Equation-Block">
+<math display="block">f = \sum_n f_n a_n a_n^* = \int \Psi^*(\sum_n a_n f_n \Psi_n) dq.</math>
+</div>
+<div data-bbox="133 550 862 585" data-label="Text">
+<p>Comparing this with (3.8), we see that the result of the operator <math>f</math> acting on the function <math>\Psi</math> has the form</p>
+</div>
+<div data-bbox="418 594 862 617" data-label="Equation-Block">
+<math display="block">(f\Psi) = \sum_n a_n f_n \Psi_n. \quad (3.9)</math>
+</div>
+<div data-bbox="133 624 863 661" data-label="Text">
+<p>If we substitute here the expression (3.5) for <math>a_n</math>, we find that <math>f</math> is an integral operator of the form</p>
+</div>
+<div data-bbox="372 667 864 693" data-label="Equation-Block">
+<math display="block">(f\Psi) = \int K(q, q') \Psi(q') dq', \quad (3.10)</math>
+</div>
+<div data-bbox="133 700 738 720" data-label="Text">
+<p>where the function <math>K(q, q')</math> (called the <i>kernel</i> of the operator) is</p>
+</div>
+<div data-bbox="359 727 864 750" data-label="Equation-Block">
+<math display="block">K(q, q') = \sum_n f_n \Psi_n^*(q') \Psi_n(q). \quad (3.11)</math>
+</div>
+<div data-bbox="135 762 863 797" data-label="Text">
+<p>Thus, for every physical quantity in quantum mechanics, there is a definite corresponding linear operator.</p>
+</div>
+<div data-bbox="157 797 863 815" data-label="Text">
+<p>It is seen from (3.9) that, if the function <math>\Psi</math> is one of the eigenfunctions <math>\Psi_n</math></p>
+</div>
+<div data-bbox="153 834 782 851" data-label="Footnote">
+<p><math>\dagger</math> By convention, we shall always denote operators by letters with circumflexes.</p>
+</div>
+<div data-bbox="153 849 600 864" data-label="Footnote">
+<p><math>\dagger</math> An operator is said to be <i>linear</i> if it has the properties</p>
+</div>
+<div data-bbox="334 869 637 886" data-label="Equation-Block">
+<math display="block">f(\Psi_1 + \Psi_2) = f\Psi_1 + f\Psi_2 \text{ and } f(a\Psi) = af\Psi,</math>
+</div>
+<div data-bbox="135 891 702 907" data-label="Footnote">
+<p>where <math>\Psi_1</math> and <math>\Psi_2</math> are arbitrary functions and <math>a</math> is an arbitrary constant.</p>
+</div>

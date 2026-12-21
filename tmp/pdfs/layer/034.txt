@@ -1,0 +1,35 @@
+§5 The continuous spectrum 17
+The manner in which the function 8(f’—f) becomes infinite for f’—f = 0
+is determined by the fact that we must have
+[8-9 araf = ay.
+It is clear that, for this to be so, we must have
+fer—nef’=1.
+The function thus defined is called a delta function, and was first used in
+theoretical physics by P. A. M. Dirac. We shall write out once more the
+formulae which define it. They are
+while &(x) =O for x #0, 8(0) = a, (5.5)
+foe dz = 1. (5.6)
+We can take as limits of integration any numbers such that x = 0 lies between
+them. If f(x) is some function continuous at x = 0, then
+_J MaMa) de = 100). (5.7)
+This formula can be written in the more general form
+J =—a)f(z) de = fla), (5.8)
+where the range of integration includes the point x = a, and f(x) is continuous
+at x = a. It is also evident that
+8(—2) = 8(), (5.9)
+ice. the delta function is even. Finally, writing
+: <a
+fie = Prone =
+we can deduce that
+. 3(ax) = (1/lal) 3(=), (5.10)
+where a is any constant.
+The formula (5.4) gives the normalization rule for the eigenfunctions of a
+continuous spectrum; it replaces the condition (3.6) for a discrete spectrum.
+We see that the functions ‘Y’y and ‘Yy with f # f’ are, as before, orthogonal.
+However, the integrals of the squared moduli |‘¥y|* of the functions diverge
+for a continuous spectrum.
+The functions ¥’/(q) satisfy still another relation similar to (5.4). To derive
+this, we substitute (5.3) in (5.1), which gives
+¥@ = f YOU FP@FAD Af ae’,
+whence we can at once deduce that we must have
+J¥P@ AO) af = 8g’). (5.11)

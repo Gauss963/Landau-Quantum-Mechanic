@@ -1,0 +1,41 @@
+§122 
+Hyperfine structure of molecular levels 
+503 
+are zero.f 
+T h e mean values of the squares J2 etc. are found, in principle, 
+from the wave functions of the corresponding rotational states of the top. 
+In particular, for a symmetrical top we have simply 
+If the spins of the nuclei are 
+the quadrupole interaction is absent. 
+In 
+this case one of the main sources of hyperfine splitting is the direct magnetic 
+interaction between the nuclear magnetic moments. T h e operator of the 
+interaction of two magnetic moments μι = μιΐι/h, μ2 = P2i2/h 
+is given by 
+μχμ2 
+—pi.i 2-3(ii.n)(t 2.n)]. 
+iit2r* 
+T o calculate the splitting energy, this must be averaged with respect to the 
+state of the molecule, as described above. 
+When the molecule contains heavy atoms, comparable contributions to the 
+hyperfine splitting are given by the direct interaction and by the indirect 
+interaction of the nuclear moments through the electron envelope. Formally, 
+this interaction is an effect in the second approximation of perturbation 
+theory with respect to the interaction of the nuclear spin with the electrons. 
+By means of the results of §121 we easily find that the ratio of this effect to 
+the direct interaction of the nuclear moments is of the order (Ze2/hc)2, and is 
+comparable with unity for large Z. 
+Finally, some contribution to the hyperfine splitting of molecular levels 
+comes from the interaction of the nuclear magnetic moment with the rotation 
+of the molecule. T h e rotating molecule, being a moving system of charges, 
+creates a certain magnetic field, which may be calculated, using the formulae 
+of electrodynamics, from the given current density j = pSl χ r, where ρ is 
+the charge density (of electrons and nuclei) in the molecule at rest, and Ω its 
+angular velocity of rotation. T h e magnitude of the level splitting is found as 
+the energy of the magnetic moment of the nucleus in this field; the com­
+ponents of the angular velocity of the molecule must be expressed in terms 
+of those of its angular momentum (cf. §103). 
+f For in a representation where the matrix of one component of Κ / ς , say) is diagonal, the 
+matrices of the products 7ς/ζ,7η7ζ Have non-zero elements only when the quantum number k 
+changes by 1, whereas the wave functions of stationary states of an asymmetrical top include 
+functions 0y* with values of k differing by an even number (see §103). 

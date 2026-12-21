@@ -1,0 +1,41 @@
+170 The Quasi-Classical Case §48
+Let us once again emphasize what is obvious from the proof, namely that
+this rule is associated with a particular boundary condition imposed on one
+side of the turning-point, and in this sense it can be applied only ina particular
+direction. The rule (47.5) is derived with the boundary condition that y +0
+into the classically inaccessible region, and must be applied to a passage from
+the latter to the classically allowed region, as is shown by the arrow.t
+If the classically accessible region is bounded (at x = a) by an infinitely
+high ‘‘potential wall”, the boundary condition for the wave function at x = a
+is p = 0 (see §18). The quasi-classical approximation is then valid up to
+the wall itself, and the wave function is
+fre for x <a,
+Cs
+“Ve. (47.6)
+0
+for x> a.
+v=
+§48. Bohr and Sommerfeld’s quantization rule
+States that belong to the discrete energy spectrum are quasi-classical for
+high values of the quantum number 2, the ordinal number of the state,
+since this gives the number of nodes of the eigenfunction (see §21), and the
+distance between adjacent nodes is equal in order of magnitude to the de
+Broglie wavelength. For large n this distance is small, and the wavelength is
+therefore small in comparison with the dimensions of the region of the
+motion.
+Let us derive the condition which determines the quantum energy levels
+in the quasi-classical case. To do this we consider a finite one-dimensional
+motion of a particle in a potential well; the classically accessible region
+b < x < ais bounded by two turning points.{
+According to the rule (47.5), the boundary condition at x = b gives (in the
+region right of this point) the wave function
+c 1f
+v= cos [i]? dei], (48.1)
++ A passage in the opposite direction is meaningless in that even a small change of the wave
+function on the right in (47.5) may give rise to an exponentially increasing term in the function
+on the left.
+1 In classical mechanics, a particle in such a field would execute a periodic motion with
+period (time taken in moving from x = b to x = a and back)
+7 m2 f aso =2m{ cep,
+> >
+where v is the velocity of the particle.

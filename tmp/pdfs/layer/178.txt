@@ -1,0 +1,43 @@
+§45 Potential energy as a perturbation 161
+energy levels (see the Problems at the end of this section). This is related to
+the fact that, in the one- and two-dimensional cases, the perturbation theory
+under consideration is inapplicable for an energy E which is zero (or very
+small).
+For large energies, when ka > 1, the factor e” in the integrand plays an
+important part, and markedly reduces the value of the integral. The solution
+(45.3) in this case can be transformed; the alternative form, however, is more
+conveniently derived by returning to equation (45.2). We take as x-axis the
+direction of the unperturbed motion; the unperturbed wave function then
+has the form y‘°) = e'** (the constant factor is arbitrarily taken as unity).
+Let us seek a solution of the equation
+Ag+ RYO = (2m/h2)Uel*
+in the form Y®) = e*#f; in view of the assumed large value of &, it is suffi-
+cient to retain in Ay) only those terms in which the factor e'*? is differen-
+tiated one or more times. We then obtain for f the equation
+2ik 6f|ex = 2mU/h?,
+whence
+gr = ethty = —(imphPhet¥#f U dx. (45.5)
+An estimation of this integral gives |p| ~ m|U|a/h?k, so that the con-
+dition of applicability of perturbation theory in this case is
+|U| < (A?/ma?)ka =hvja (ka > 1), (45.6)
+where v = kfi/m is the velocity of the particle. It is to be observed that this
+condition is weaker than (45.4). Hence, if the field can be regarded as a
+perturbation at small energies of the particle, it can always be so regarded at
+large energies, whereas the converse is not necessarily true.{
+The applicability of the perturbation theory developed here to a Coulomb
+field requires special consideration. Ina field where U = a/r, it is impossible
+to separate a finite region of space outside which U is considerably less than
+inside it. The required condition can be obtained by writing in (45.6) a
+variable distance 7 instead of the parameter a; this leads to the inequality
+alhv < 1. (45.7)
++ In the two-dimensional case yi") is expressed (as is known from the theory of the two-
+dimensional wave equation) as an integral similar to (45.3), in which, instead of e'*" dx’dy'de’/r
+we have inHy('(kr) dx’dy’, where H(" is the Hankel function and r? = (x—x’)*+(y—y’)!,
+As k +0, the Hankel function, and therefore the whole integral, tend logarithmically to
+infinity.
+Similarly, in the one-dimensional case, we have, in the integrand, 2mie!** dx’/k, where
+7 = Ix—x'|, and as k +0 4 tends to infinity as Lik
+t In the one-dimensional case the condition for perturbation theory to be applicable is
+given by the inequality (45.6) for all ka. The derivation of the condition (45.4) given above
+for the three-dimensional case is not valid in the one-dimensional case, owing to the divergence
+of the resulting function #"") (see the preceding footnote)

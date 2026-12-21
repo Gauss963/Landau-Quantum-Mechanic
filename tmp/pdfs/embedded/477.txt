@@ -1,0 +1,61 @@
+460 
+Motion in a Magnetic Field 
+§112 
+ordinate of the centre of the circle.f T h e operators in and jpo> however, do 
+not commute. In other words, the coordinates .to and yo cannot take definite 
+values simultaneously. 
+Since (112.7) does not contain the quantity px, which assumes a continuous 
+sequence of values, the energy levels are continuously degenerate. However, 
+the degree of degeneracy becomes finite if the motion in the xy-plane is 
+restricted to a large, but finite, area 5 = LxLy. 
+The number of (now 
+discrete) possible values of px in an interval Apx is (Lx/2nh)Apx. All values 
+of px are admissible for which the orbit centre is inside S (we neglect the 
+radius of the orbit in comparison with the large quantity Ly). 
+From the con­
+dition 0 < vo < Ly we have Δρχ = eHLy\c. Hence the number of states 
+(for given n,pz) is eHS/lnhc. 
+If the region of motion is bounded in the 
+^-direction also (dimension L 2), the number of possible values of pz 
+in 
+an interval Δρζ is (Lz/2nh)Apz and the number of states in this interval is 
+^ A ^ 
+=
+ £^£i. 
+(Π2.10) 
+2nnc 2un 
+4n2h2c 
+For an electron there is an additional degeneracy: the levels (112.8) with 
+π, σ = \ and η + 1, σ = - \ are the same. 
+P R O B L E M S 
+PROBLEM 1. 
+Find the wave functions of an electron in a uniform magnetic field in states 
+in which it has definite values of the momentum and angular momentum in the direction of 
+the field. 
+SOLUTION. 
+In cylindrical polar coordinates pt φ, ζ with the s-axr .n the direction of the 
+field, 
+the vector potential has components Α φ = 
+A
+z = A
+0 = 0, and Schrodinger's 
+equation isj 
+We seek a solution in the form 
+1 
+φ = 
+R(f>)ei™*eivt*i*y 
+obtaining for the radial function the equation 
+t For, in classical motion in a circle of radius cmvtjeH 
+(where vt is the projection of the 
+velocity on the jry-plane; see Fields, § 2 1 ) , we have 
+>>o — —cpxjeH 
+= 
+—cmvzleH+y. 
+It is evident from this that y0 is the y coordinate of the centre of the circle. The other co­
+ordinate is 
+x0 = cmvyleH + x « cpyjeH 
++ x. 
+X T h e electron charge is written as e = 
+— |e|, and the electron mass is denoted by Μ to 
+distinguish it from the angular momentum m. The spin term is unimportant in this problem, 
+and is omitted. 

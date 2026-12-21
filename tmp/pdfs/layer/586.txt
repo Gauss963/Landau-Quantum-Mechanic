@@ -1,0 +1,29 @@
+§136 The system of wave functions of the continuous spectrum 569
+Hence we can put k = R’ in the coefficients in front of the integrals; using
+also the relation (124.3), we have
+J wPryr dV = PoE a(R’ 8) > (21+ 1)Pi(c0s ”)
+Tso
+8n2.
+= Fy Olk — #)8(1 ~c08 7).
+The expression on the right is zero for k # k’; on being multiplied by
+2k? sin y dk dy/(27)3 and integrated over all k-space it gives 1, and this
+proves formula (136.2).
+Together with the system of functions ¥{*?, we can also introduce a system
+corresponding to states in which there are at infinity a plane wave and an
+ingoing spherical wave. These functions, which we denote by ¥{~, are
+obtained directly from the ¢{*):
+WO = os, (136.4)
+since the complex conjugate of e‘*r/r (outgoing wave) is e~‘*"/r (ingoing
+wave), and the plane wave becomes e-**, so that, in order to retain the
+previous definition of k (plane wave e™*), we must replace k by —k, as in
+(136.4). Noticing that P;(—cos 8) = (—1)!P;(cos 8), we obtain from (136.1)
+(= x #214-1)e4Res(r)Pi(k-#/kr) (136.5)
+d=0
+The case of a Coulomb field is of great importance. Here the functions
+yi? (and y{~) can be written in a closed form, which is obtained directly
+from formula (135.7). We express the parabolic coordinates by
+H(g—n) = hs kes, ky = R(r—s) = hr—kr,
+Thus we obtain for a repulsive Coulomb fieldt
+YL) = eM RT (14 i/h)ete-F(—ifk, 1, tkr—ik.r), (136.6)
+UO = eM ET (1 —i/h)et-tF(i/k, 1, ikr—ikk 2). (136.7)
++ Using Coulomb units.

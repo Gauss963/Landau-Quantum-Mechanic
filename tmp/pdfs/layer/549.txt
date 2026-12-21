@@ -1,0 +1,38 @@
+532 Elastic Collisions §129
+f = (21+1)fiPi(cos 4)
+RRAg?
+= (=D ot 1)Pi(cos 8) (128.17)
+E+|Eo|
+instead of (128.11).
+§129. The dispersion relation
+In the previous section we have studied the analytical properties of the
+partial scattering amplitudes with given values of /, and have seen that these
+properties are complicated by the possible appearance of ‘‘redundant’”’
+singularities and non-regularity at infinity. The total amplitude, regarded as
+a function of energy for given values of the scattering angle, evidently has
+similar properties. The scattering amplitude for scattering angle zero forms
+an exception, however: as we shall now show, its analytical properties are
+considerably simpler.
+Writing Schrédinger’s equation for the wave function of the particle
+undergoing scattering as
+Abt heb = (2mU/ A), (129.1)
+we may formally regard it as a wave equation with a non-zero right-hand side,
+i.e. as the equation of retarded potentials well known in electrodynamics.
+The solution of this equation which describes the “emission”? in some
+direction k’ at large distances Ro from the centre has the form (see Fields,
+§66)
+1 efkRe 7 2mU .
+[epee av (129.2)
+4a Ro
+In the present case this represents the wave function of the scattered particle,
+and the coefficient of e'*®e/Ry gives the scattering amplitude f(8,E). In
+particular, putting k’ = k (where k is the wave vector of the incident particle),
+we obtain the scattering amplitude for scattering angle zero:
+{(0,E) = -<a/ Upe-## dv (129.3)
+(the z-axis being taken in the direction of k). This expression has, of course,
+only formal significance, since the integrand again involvcs the unknown wave
+function. However, it allows certain conclusions to be drawn concerning the
+analytical properties of the quantity (0,£) as a function of the energy. E.t
+The function y in the integrand consists of two parts when rz is large, the
+t It is assumed, of course, that the field U(r) decreases, as r +7, sufficiently rapidly for
+1 (0,£) to exist (when E>0); see §124

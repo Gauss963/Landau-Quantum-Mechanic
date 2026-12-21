@@ -1,0 +1,28 @@
+§95
+Irreducible representations of point groups 379
+sentations by which the coordinates themselves are transformed. The z-axis
+is always taken along the principal axis of symmetry. The letters « and w
+denote
+€ = etat/3,
+w—-w = -1,
+w = etat/6 = wh;
+The simplest problem is to determine the irreducible representations for
+Taste 7
+Characters of irreducible representations of point groups
+Cu
+om EG, Ce
+Ayz i re
+toe @
+Ey xtiy
+1 ee
+E 2C, 30,
+Ds E 2, 3
+A 11 1
+Aye 1 10 =1
+EG, Cr G CC
+E;xtiy
+Eyyxsiy
+1-1 1 -1 1 -1
+1 ow —w» 1 wt —w
+1-w of 1 -o ot
+tow of <1 —y —at

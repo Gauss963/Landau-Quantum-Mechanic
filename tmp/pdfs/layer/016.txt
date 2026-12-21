@@ -1,0 +1,22 @@
+NOTATION
+Operators are denoted Ly a circumflex: f
+dV volume element in coordinate space
+dg element in configuration space
+d3p element in momentum space
+Sam = fh = (n| f |m) matrix elements of the quantity f (see definition in §11)
+wnm = (En—Em)/h transition frequency
+(f, 8} = #@—&f commutator of two operators
+A Hamiltonian
+5; phase shifts of wave functions
+Atomic and Coulomb units (see beginning of §36)
+Vector and tensor indices are denoted by Latin letters i, k, /
+txt antisymmetric unit tensor (see §26)
+References to other volumes in the Course of Theoretical Physics:
+Mechanics = Vol. 1 (Mechanics, third English edition, 1976).
+Fields = Vol. 2 (The Classical Theory of Fields, fourth English edition,
+1975).
+ROQT or Relativistic Quantum Theory = Vol. 4 (Relativistic Quantum Theory,
+first English edition, Part 1, 1971; Part 2, 1974); the second English edition
+appeared in one volume as Quantum Electrodynamics, 1982.
+All are published by Pergamon Press.
+xv

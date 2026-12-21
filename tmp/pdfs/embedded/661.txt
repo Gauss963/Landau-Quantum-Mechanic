@@ -1,0 +1,75 @@
+6 4 4 
+Inelastic Collisions 
+§152 
+J 
+f
+-<e.*/2i-«»*V2 e-«»xV2// J L I( F L U C
+) <J X 
+§152. Inelastic scattering at h i g h e n e r g i e s 
+The eikonal approximation used in §131 for the problem of mutual 
+scattering of two particles can be generalized to cover also processes (including 
+inelastic ones) in the collision of a fast particle with a system of particles, or 
+"target" (R. J. Glauber 1958). 
+In this generalization, the principal assumptions made are as before. T h e 
+energy Ε of the incident particle is assumed so large that Ε > | C / | a n d f o i > 1, 
+where U is the energy of interaction between this particle and the target 
+particles, and a the range of this interaction. We consider scattering with a 
+relatively small momentum transfer: the change hq in the momentum of the 
+incident particle is small in comparison with its original value hk (q <| k). 
+This condition, however, now implies not only that the angle of scattering is 
+small but also that the energy transferred is relatively small. 
+and (3), so that they are all zero except the diagonal element 00; in these conditions, of 
+course, only elastic scattering is possible. T h e elastic scattering cross-secdon in this case is 
+do, = 1[(3/- +/-)* + / ( / + l X / * - / - ) S ] d o . 
+PROBLEM 3. 
+Determine the cross-section for the scattering of neutrons b> a bound 
+proton, regarded as an isotropic three-dimensional oscillator of frequency ω (Ε. Fermi 1936). 
+S O L U T I O N . 
+Considering the proton as oscillating about a point fixed in space, we must 
+put in formula (151.3), from its derivation, MM 
+= Μ and MA = \M (M being the mass of the 
+proton). 
+T h e n 
+P' σο 
+α*σ„ = 
+I | f e - ^ o o o ( r ) 0 l l ln in a( r ) d ^ | 2 d o l 
+Ρ 
+w 
+where σο = 4 π | / | 2 is the cross-section for scattering by a free proton, and φηϊηιη3 are the 
+eigenfunctions of the three-dimensional oscillator corresponding to the energy levels En 
+= 
+hw(n + 3/2); the summation is over all values of ni, m and nz whose sum has a given value n. 
+The functions 0N,mn 3 are products of the wave functions of three linear oscillators (see §33, 
+Problem 4). The required integral therefore falls into the product of three integrals of the 
+form 
+(α = \/(Μω/Λ)). which are found by substituting Hni(x) 
+in the form (a.4) and integrating 
+m times by parts. T h e result is 
+1 ν 
+σο ^Qx
+2niQv
+2ntQz
+2ni 
+dan = 
+Ύ- 
+* y 
+* 
+e-*l"**do. 
+η ν 2 Λα 2η 
+η\\ηι\ηζ\ 
+T h e summation is effected by the binomial theorem, and the final result is 
+σο 
+/ £ ' / q2 
+\ n 
+da» = 
+/ — [ — ) 
+β-β·/2.·<|0. 
+πη\ V Ε \ 2<χ2 / 
+In particular, the elastic scattering cross-section (η = 0, Ε = Ε') is 
+σο 
+hut 
+dae = —«-«»/ia«d0, 
+oe = σ ο — ( 1 -«-«*/*«); 
+π 
+Ε 
+as £/Λω - • Ο , σβ - * 4 σ ο . 

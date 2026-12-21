@@ -1,0 +1,44 @@
+§106 3j-symbols 435
+The wave function of the system under consideration is the sum
+Jo = > (: 2 2) jm am (106.4)
+m, mz ms,
+ms,m1,m3
+taken over the values of each m; from —j;toj;. The coefficients in this formula
+are termed Wigner 3j-symbols. By definition they are non-zero only if
+my +m2+m3 = 0.
+When the suffixes 1, 2, 3 are permuted, the wave function (106.4) can
+change only by an unimportant phase factor. The 3j-symbols can in fact be
+defined as purely real quantities (see below), and then the indeterminacy of
+yo can consist only in its sign as a whole being indefinite (as is true of the
+function (106.2) also). This means that interchanging the columns of a
+3j-symbol can either leave it unchanged or change its sign.
+The most symmetrical way of defining the coefficients in the sum (106.4),
+which is the definition generally used for the 3j-symbols, is as follows. In
+spinor notation, yo is a scalar formed by contracting the product of the three
+spinors pas, Aa, Ye with respect to all pairs of indices belonging
+to two different spinors. In each pair belonging to particles 1 and 2 the spinor
+index will be written superior with Y® and inferior with Y® ; in a pair belong-
+ing to particles 2 and 3, superior with 4) and inferior with y® ; and ina pair
+belonging to particles 3 and 1, superior with ¥® and inferior with Y@. It
+is easily seen that the total number of pairs of each kind is j1 +je—js, j2+J3—Jis
+jitjs—jz respectively. This rule determines uniquely the sign of po.
+It is evident that, with this definition, cyclic interchange of the indices
+1, 2 and 3 leaves Yo unchanged. This means that the 3j-symbol is unchanged
+when its columns are cyclically permuted. Interchange of any two indices
+is easily seen to require the raising of the lower indices and lowering of the
+upper indices in all j;+j2+J3 pairs. This means that yo is multiplied by
+(=1)i+h*i; in other words, the 3j-symbols have the property
+(* na *) = (a ayenen (72 Je *\ ete., (106.5)
+m2 my, m3 my mg m3,
+ive. they change sign when two columns are interchanged if j1 +j2+Js is odd.
+Finally, we easily see that
+( nope BY 2 ayer ( Je *). (106.6)
+—m, —mz —ms3, m, m2 m3,
+a change in the sign of the z-component of each angular momentum can
+be regarded as the result of a rotation through an angle m about the y-axis,
+and this is equivalent to raising all the lower spinor indices and lowering all
+the upper ones (see (58.5)).
+From (106.4) we can derive an important formula which gives the wave
+function jm of a system consisting of two particles and having given values
+ofj and m. To do so, we consider the particles 1 and 2 together as one system.
+Since the angular momentum j of this system together with the angular

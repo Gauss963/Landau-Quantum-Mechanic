@@ -1,0 +1,57 @@
+188 
+The Quasi-Classical 
+Case 
+§51 
+of the field U(x). 
+Thus, if the function U(x) has only one singular point 
+χ a s JC0 in the upper half-plane, the integration can be effected along the type 
+of path shown in Fig. 18. 
+T h e immediate neighbourhood of the singular 
+point plays the important part in the integral, so that the matrix element 
+/12 = 2 r e / i 2
++ required is practically proportional to an exponentially small 
+expression of the form 
+ΧΒ 
+X, 
+hi - e x p j - - im£ j V[2m(£ 2- U)] d * - j vW^i- 
+U)] djcJJ (51.6) 
+(L. D. Landau 1932).f 
+F I G . 
+1 8 
+The lower limits of the integrals may be any points in the classically 
+accessible regions; their particular values evidently do not affect the imaginary 
+parts of the integrals. If the function U(x) has several singular points in the 
+upper half-plane, xo in (51.6) must be taken as that for which the exponent is 
+smallest in absolute value.} 
+Formula (51.6) becomes simpler when the energies E{ and E2 
+are 
+almost the same, so that the matrix element reduces, according to the 
+results in §48, to the Fourier time component of the classical quantity 
+/ [ * ( / ) ] . Putting E2 ι = Ε + \Ηω2\ and expanding in powers of Λω2ι, we 
+find 
+f In deriving formulae (51.5) and (51.6), we have replaced the wave functions by their 
+asymptotic expressions, since, in the integral taken along the contour shown in Fig. 18 (p. 188), 
+the order of magnitude of the integral is determined by that of the integrand; hence a relatively 
+small change in the latter does not have any great effect on the value of the integral. 
+J We assume that the quantity/(JC) itself has no singular points. 
+The estimate (51.6) for the matrix element presupposes a "normal" order of magnitude for the 
+coefficient of the exponential. There can of course be cases where the nature of the problem makes 
+this coefficient unusually small. The simplest example is whcn/(;r) = constant. The matrix element 
+is then zero because the wave functions arc orthogonal; this is not shown by (51.6). 
+/ i 2~ e x p ^ - c o 2 l
+ 
+im jy^f^TT)
+ d
+x)
+ 
+=
+ 
+e
+xP ( ~
+W
+2>
+i
+m
+T) * 
+(51-6a) 
+The quantity 

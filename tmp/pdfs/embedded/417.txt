@@ -1,0 +1,52 @@
+400 
+Polyatomic Molecules 
+§100 
+properties of the corresponding vibrations. Here it may happen that the 
+same irreducible representation appears several times in the total represen­
+tation; this means that there are several different frequencies of the same 
+multiplicity and with vibrations of the same symmetry. 
+To find the total vibrational representation, we start from the fact that the 
+characters of a representation are invariant with respect to a linear transforma­
+tion of the base functions. Hence they can be calculated by using as base 
+functions not the normal coordinates, but simply the components ut of the 
+vectors of the displacements of the nuclei from their equilibrium positions. 
+First of all, it is evident that, to calculate the character of some element 
+G of a point group, we need consider only those nuclei which (or, more exactly, 
+whose equilibrium positions) remain fixed under the given symmetry trans­
+formation. For if, under the rotation or reflection G in question, nucleus 1 
+is moved to a new position, previously occupied by a similar nucleus 2, 
+this means that under the operation G a displacement of nucleus* 1 is trans­
+formed into a displacement of nucleus 2. In other words, there will be no 
+diagonal elements in the rows of the matrix Gik 
+which correspond to this 
+nucleus (i.e. to its displacement u{). 
+The components of the displacement 
+vector of a nucleus whose equilibrium position is not affected by the operation 
+G, on the other hand, are evidently transformed into combinations of them­
+selves, so that they may be considered independently of the displacement 
+vectors of the remaining nuclei. 
+Let us first consider a rotation C(<f>) through an angle φ about some sym­
+metry axis. Let ux, 
+uy, 
+ut be the components of the displacement vector 
+of some nucleus, whose equilibrium position is on the axis, and hence is 
+unaffected by the 
+rotation. 
+Under the rotation these components are 
+transformed, like those of any ordinary (polar) vector, according to the for­
+mulae (the z-axis being the axis of symmetry) 
+The character, i.e. the sum of the diagonal terms of the transformation matrix, 
+is 1 + 2 cos φ. 
+If altogether Nc 
+nuclei lie on the axis in question, the total 
+character is 
+However, this character corresponds to the transformation of all the 3N 
+displacements u{\ hence it is necessary to separate the part corresponding to 
+the transformations of translation and (small) rotation of the molecule as a 
+whole. T h e translation is determined by the displacement vector U of the 
+centre of mass of the molecule; the corresponding part of the character is 
+therefore 1 + 2 cos φ. The rotation of the molecule as a whole is determined 
+u'm « ux cos φ+ην sin<£, 
+u\ = — u9 sin^+tt|, cos^, 
+J V c( l + 2 c o s $ . 
+(100.3) 

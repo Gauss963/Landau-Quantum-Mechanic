@@ -1,0 +1,84 @@
+282 
+The Atom 
+§75 
+is the ''vector** J. 
+T h u s the operator 
+must have the form 
+Qa = 2 j ^ T )
+(
+J
+i
+J
+k 
++
+J
+k
+J
+i ~ &
+8
+i
+k
+)'
+ 
+( ? 5
+-
+2 ) 
+where the expression in parentheses is constructed so as to be symmetrical 
+in the suffixes i and k and to vanish on contraction with respect to them; the 
+significance of the coefficient Q will be explained later. The operators ji 
+must here Le understood as the familiar (§§27 and 54) matrices with respect 
+to states having different values of Mj. 
+T h e operator J
+2 can, of course, be 
+simply replaced by its eigenvalue 7 ( 7 + 1). 
+Since the three components of the angular momentum J cannot simul­
+taneously have definite values, the same is true of the components of the 
+tensor Qa. For the component QZZf we have 
+In a state with given values of J
+2 = 7 ( 7 + 1)
+ a n c* Jz = Mjy 
+Qzz 
+also has a 
+definite value: 
+Q "
+= 
+β ^ ϊ )
+[
+Μ
+/~
+υ
+υ
++
+1
+)
+]
+·
+ 
+(
+7
+5
+·
+3 ) 
+For Mj 
+= 7 (when the angular momentum is "entirely" in the ^-direction), 
+we have Qzz 
+= Q\ this quantity is usually called simply the quadrupole 
+moment. 
+For 7 = 0» all the elements of the angular-momentum matrix are zero, 
+and the operators (75.2) therefore also vanish. They likewise vanish identi­
+cally when 7 = i- This is easily seen by direct multiplication of the Pauli 
+matrices (55.7), which are the matrices of the components of any angular 
+momentum equal to \. 
+This is no accident, but is a particular case of the general rule that the 
+tensor of a 2*-pole moment (with even /) is non-zero only for states of the 
+system with total angular momentum 
+J > \l. 
+(75.4) 
+The tensor of a 2
+,-pole moment is an irreducible tensor of rank / (see Fields, 
+§41), and the condition (75.4) follows from the general angular-momentum 
+selection rules for the matrix elements of such tensors —the condition for 
+the diagonal matrix elements to be non-zero (§107). As already mentioned, 
+the parity selection rules then require that / should be even. 
+It should also be noted that the electric multipole moments are purely 
+"orbital" quantities; their operators do not involve the spin operators. 

@@ -1,0 +1,34 @@
+§e The hypergeometric function 665
+This formula expresses F(a, 8, y, z) as a series which converges for |z|"> 1,
+ie. it is the analytical continuation of the original series (e.1).
+The formula
+_ FO y-«—-8)
+F(a,B, 7,2) = Porat ora oPeteti-n 1—2)+
+Ty) P(a+8—y)
+Tear OTE Foe Biy tla 8, 1-2)
+(e.7)
+relates hypergeometric functions of z and | — z; again, the proof will not
+be given here. Combining (e.7) with (e.6), we obtain the relations
+Ty) (8—
+Fla. Biy.2) = FES a2) *Flesy Bat, Mll=2)4
+TOT eA).
+*Tero-a 4F(B,y—2, B-+1—2, 1/(1—2)), (e.8)
+POT -«—8) | z-1
+Fein) = Tomaigaayt f (met inet ition )+
+Ty)P(@+b—-7)
+T(@)P(A)
+Each of the terms in the sums on the right of equations (e.6)-(e.9) is itself
+a solution of the hypergeometric equation.
+If « (or B) is a negative integer or zero, a = —n, the hypergeometric
+function reduces to a polynomial of the nth degree, and can be represented
+in the form
+(1-2y-etatoF (1 By -Bytina-B—)) (9)
+F(—1,8,y,2) = aiid a AA TE (e.10)
+ES Kee Vol enal) da
+These polynomials are the same, apart from a constant factor, as the Jacobi
+polynomials, defined by
+Pyterd(a) = GF IEH2 OtMe ng, atb4nel, atl, $d)
+= Maya 42)? Sayer tayron), (et)
+Zn! a
+For a = 6 = 0, the Jacobi polynomials are the Legendre polynomials. For
+n = 0,Po(@.d) = 1,

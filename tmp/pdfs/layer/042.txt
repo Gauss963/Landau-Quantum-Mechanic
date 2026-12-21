@@ -1,0 +1,33 @@
+CHAPTER II
+ENERGY AND MOMENTUM
+§8. The Hamiltonian operator
+THE wave function ‘¥ completely determines the state of a physical system
+in quantum mechanics. This means that, if this function is given at some
+instant, not only are all the properties of the system at that instant described,
+but its behaviour at all subsequent instants is determined (only, of course, to
+the degree of completeness which is generally admissible in quantum mech-
+anics). The mathematical expression of this fact is that the value of the deri-
+vative '¥/dt of the wave function with respect to time at any given instant
+must be determined by the value of the function itself at that instant, and,
+by the principle of superposition, the relation between them must be linear.
+In the most general form we can write
+ih é¥/ét = AY, (8.1)
+where #7 is some linear operator; the factor ih is introduced here for a reason
+that will become apparent.
+Since the integral j‘¥'*¥ dg is a constant independent of time, we have
+sf rs [Miva [ete 0.
+a w= Jae a?
+Substituting here (8.1) and using in the first integral the definition of the
+transpose of an operator, we can write (omitting the common factor 1;h)
+JvHore dg - [PAY dg = [weBew dg - [PAY dg
+= [¥*(H*- A) dg = 0.
+Since this equation must hold for an arbitrary function ¥’, it follows that we
+must have identically H- = H; the operator H is therefore Hermitian. Let
+us find the physical quantity to which it corresponds. To do this, we use
+the limiting expression (6.1) for the wave function and write
+oy =: 0S.
+a hot
+the slowly varying amplitude a need not be differentiated. Comparing this
+equation with the definition (8.1), we see that, in the limiting case, the
+operator H reduces to simply multiplying by —@S ¢t. This means that
+25

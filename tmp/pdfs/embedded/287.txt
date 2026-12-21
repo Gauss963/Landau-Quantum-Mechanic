@@ -1,0 +1,60 @@
+270 
+The Atom 
+§72 
+tract in (72.2) the same sum taken over the unoccupied places or holes in 
+the incomplete shell. Since, for a completely filled shell, we should have 
+V6i = 0, the operator Ϋ$ι is thereby represented as a sum 
+taken only over the holes, the total spin and orbital angular momentum 
+of the atom being S = - Σ s f l, L = - Σ l f l. By the same method as pre­
+viously we therefore find A = — a/25, i.e. A < 0. 
+From the above we have a simple rule which gives the value of J in the 
+normal state of an atom with one incompletely filled shell. 
+If this shell 
+contains not more than half the greatest possible number of electrons for 
+that shell, then / = | L- 
+S |; if the shell is more than half full, / = L + S. 
+As already mentioned, the spin-spin interaction, unlike the spin-orbit 
+interaction, is essentially independent of Z. This is evident from the fact 
+that it is a direct interaction between electrons and does not involve the field 
+of the nucleus. 
+For the averaged spin-spin interaction operator we should obtain, analog­
+ously to formula (72.4), an expression quadratic in §. 
+T h e expressions §
+2 
+and ( § X ) 2 are quadratic in §. 
+The former has eigenvalues independent 
+of y , and therefore does not give any splitting of the term. 
+Hence it can be 
+omitted, and we can write 
+where β is a constant. 
+T h e eigenvalues of this operator contain terms inde­
+pendent of 
+terms proportional to 7 ( 7 + 1 ) , and finally a term proportional 
+t 07
+2( 7 + 1 )
+2· The first of these do not give any splitting and hence are without 
+interest; the second can be included in the expression (72.5), which simply 
+means a change in the constant A. 
+Finally, the last term gives an energy 
+T h e scheme for the construction of the atomic, levels discussed in §§66-67 
+is based on the supposition that the orbital angular momenta of the electrons 
+combine to give the total orbital angular momentum L of the atom, and their 
+spins to give the total spin 5 . 
+As has already been mentioned, this supposi­
+tion is legitimate only when the relativistic effects are small; more exactly, 
+the intervals in the fine structure must be small compared with the differences 
+between levels with different L and 5 . 
+This approximation is called the 
+Russell-Saunders case (Η. N . Russell and F. A. Saunders 1925), and we 
+speak also of LS coupling. 
+In practice, however, this approximation has a limited range of applica­
+bility. T h e levels of the light atoms are arranged in accordance with the LS 
+model, but as the atomic number increases the relativistic interactions in the 
+Psl = - Σ α α 1 α.§ α, 
+(72.7) 
+(72.8) 
+Yss 
+- S ( § X ) 2, 
+*2*/
+2C/+l)
+2. 

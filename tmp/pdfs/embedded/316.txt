@@ -1,0 +1,49 @@
+§77 
+A hydrogen atom in an electric 
+field 
+299 
+whence 
+12τ0 - ι sinh-iy, 
+γ - — - 
+V
+ 
+' 
+2F 
+M<f0 
+the fact that the "time" R0 is imaginary corresponds to the classical impossibility of the process. 
+Finally 
+w ~ exp J - 2 im £ J" 1~ tin 1 Ωτ' dr' + raj J, 
+and R may be taken to have any real value; the imaginary part of the integral is unaffected. 
+Calculation of the integral gives 
+_ e * p { - M /
+(
+y
+)
+} , 
+/
+(
+y
+)
+. ( 1
++^ ) s
+i
+n
+h
+- l
+y_ V i ^ v ! ) . 
+( I 2
+) 
+T h e limiting forms of the function/(y) are 
+fM 
+* h 
+for 
+γ « 1, 
+35 log 2y - } 
+for 
+γ • 
+1. 
+T h e limiting value of w as y - » 0 corresponds to the probability of removal of the particle 
+from the potential well by a constant field. 
+Formula (12) is applicable if the exponent is large. For this we must in any case have 
+Ηω < 
+\E\. 

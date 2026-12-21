@@ -1,0 +1,63 @@
+184 
+The Quasi-Classical Case 
+§50 
+In well I, the function ^0(~~*) *s vanishingly small in comparison with φ0(χ)\ 
+in well II the 
+opposite is true. The product 0OC*)0O("~*) 
+ls therefore vanishingly small everywhere, and 
+the functions (1) are normalized so that the integrals of their squares over wells I and II 
+are unity. 
+Schrodinger's equations are 
+0o"+(2m/a*)(Ev-LWo 
+« 0, W+itolWEi-Vfa 
+« 0; 
+we multiply the former by φχ and the latter by <Ao. subtract corresponding terms, and integrate 
+over χ from 0 to oo. 
+Bearing in mind that, for * 
+0, φι «• \/Ίφ% 
+and Φι » 0, and that 
+we 
+find 
+· 
+· 
+« 
+- ( / I W , ( 0 W ( 0 ) . 
+Similarly, we find for Et—E9 
+the same expression with the sign changed. 
+T h u s 
+«(W/MjMOHtfO). 
+By means of formula (47.1), with the coefficient C from (48.3), we find that 
+0 
+0 
+where v 0 = V (2(£/ p —E0)/mJ. 
+Thus 
+-A 
+where Λ is the turning point corresponding to the energy E0; see Fig. 16. 
+PROBLEM 4. 
+Determine the exact value of the transmission coefficient D for the passage 
+of a particle through a parabolic potential barrier U(x) = —^kx* (supposing that D is not 
+small) (E. C. Kemble 1935).f 
+SOLUTION. 
+Whatever the values of k and E, the motion is quasi-classical at sufficiently 
+large distances 
+with 
+ρ - y/[2mlE+ikx*)] 
+* 
+xy/(mk)+Ey/(mlk)lxt 
+and the asymptotic form of the solutions of Schrodinger's equation is 
+φ « constant χ*±<ί'/»£±<·-ι/ί, 
+where we have introduced the notation 
+ζ - *(mA/**)i/\ 
+C - (ElHW(mlk). 
+We are interested in the solution which, as χ -*» +oo, 
+contains only a wave which has 
+passed the barrier, i.e. is propagated from left to right. W e put 
+ASX-»OC, 
+φ = £*'<V2£T«-I/2T 
+(1) 
+AS Χ 
+- OO, φ « e -«F/2( - £) T< -1/2 + Λ,**· /2( _ 
+-1/2 
+(2) 
+t The solution of this problem can also be applied to penetration sufficiently near the top 
+of any barrier U(x) whose dependence on χ near the maximum is quadratic. 

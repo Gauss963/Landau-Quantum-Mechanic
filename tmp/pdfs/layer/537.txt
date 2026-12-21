@@ -1,0 +1,45 @@
+520 Elastic Collisions §126
+‘The condition for these formulae to be applicable is given by the inequalities (126.1), (126.2)
+with U, in place of U. The formula for de is also inapplicable if the exponent is large in
+absolute magnitude.t
+Prosem 3. The same as Problem 1, but in a field U = (a/r)e-"/s.
+SoLution. The calculation of the integral in (126.12) gives
+2 do
+dom te) Gane
+z 1
+a = lbrat( =) .
+we / 4hat+1
+The total cross-section is
+The condition for these formulae to be applicable is found from (126.1) and (126.2) with
+a/a instead of U: ama/h? <1 or a/hu <1.
+Prostem 4. Determine the phases 3; for scattering in a centrally symmetric field for the
+case corresponding to the Born approximation.
+Sotution. For the radial wave function x = rR for motion in the field U(r), and for the
+function x‘ for free motion, we have the equations (see (32.10))
++ Pye ED _ 2m
+eal ne -Fujeno
+R
+Multiplying the first equation by x!®), the second by x, and subtracting, followed by integra-
+tion with respect to r (using the boundary condition x = 0 at r = 0), we obtain
+2m fF
+xex)=xd) =f U' .
+F
+Regarding U as a perturbation, we can put xx on the right-hand side. For r-+co the
+asymptotic expressions (33.12), (33.20) can be used on the left-hand side, while in the integral
+we substitute the exact expression (33.10). The result is
+. me ,
+sinds 31 = — = f (yl Jierre(be) rar.
+0
+This formula could also be derived by a direct expansion of the Born scattering amplitude
+(126.4) in Legendre polynomials in accordance with (123.11) (for small 51).
+PropLeM 5. Determine in the Born approximation the total scattering cross-section in a
+field U = aj(r*+a*)""* with n> 2, for fast particles (ka> 1)
+SoLuTION. We shall see that in this case the partial amplitudes with large angular
+momenta / are predominant in this scattering. The cross-section may therefore be calculated
+from formula (123.11), replacing the summation over / by integration; in the Born approxi-
+mation, all 8:€1, so that
+os 2) 216? dl. a)
++ The inapplicability of perturbation theory in this case 1s easily seen by calculating the
+scattering amplitude in the second approximation (see (130.13); although the coefficient of the
+exponential is small in comparison with the coefficient in the first-approximation term, the
+magnitude of the negative exponent is only half as great.

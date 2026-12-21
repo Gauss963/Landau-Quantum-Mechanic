@@ -1,0 +1,65 @@
+§23 
+The linear oscillator 
+67 
+PROBLEM 3. 
+Determine the pressure exerted on the walls of a rectangular "potential 
+b o x " by a particle inside it. 
+SOLUTION. 
+T h e force on the the wall perpendicular to the x-axis is the mean value of the 
+derivative —dHjda 
+of the Hamilton's function of the particle with respect to the length of 
+the box in the direction of the x-axis. T h e pressure is obtained by dividing this force by the 
+area be of the wall. According to the formula (11.16), the required mean value is found by 
+differentiating the eigenvalue (22.9) of the energy. T h e result is 
+pi* 
+= 
+n2h2ni2jma^oc. 
+§23. The linear oscillator 
+Let us consider a particle executing small oscillations in one dimension 
+(what is called a linear oscillator). 
+T h e potential energy of such a particle 
+is £/πω
+2*
+2, where ω is, in classical mechanics, the characteristic (angular) 
+frequency of the oscillations. Accordingly, the Hamiltonian of the oscillator 
+is 
+H=lplm+lmfjfi. 
+(23.1) 
+Since the potential energy becomes infinite for χ = + oo, the particle can 
+have only a finite motion, and the energy eigenvalue spectrum is entirely 
+discrete. 
+Let us determine the energy levels of the oscillator, using the matrix 
+methodf. We shall start from the equations of motion in the form (19.3); 
+in this case they give 
+£+ω°-χ = 0. 
+(23.2) 
+In matrix form, this equation reads 
+(x)mn+co*xmn 
+= 0. 
+For the matrix elements of the acceleration we have, according to (11.8), 
+(*)mn = *<»mn(*)mn = - ^ m
+w
+2 * m
+n. 
+Hence we obtain 
+( a > m n
+2- a >
+2) x mn = 0. 
+Hence it is evident that all the matrix elements xmn 
+vanish except those for 
+which wmn 
+= ω or wmn 
+= — ω. We number all the stationary states so that 
+the frequencies ± ω correspond to transitions η 
+n + 1, i.e. ω Λ,η^ι = 
+± ω. 
+Then the only non-zero matrix elements are χ η,π±ι· 
+We shall suppose that the wave functions φη are taken real. Since χ is a real 
+quantity, all the matrix elements xmn 
+are real. 
+T h e Hermitian condition 
+(11.10) now shows that the matrix xmn 
+is symmetrical: 
+T o calculate the matrix elements of the coordinate which are different 
+t This was done by Heisenberg in 1925, before Schrodinger's discovery of the wave 
+equation. 

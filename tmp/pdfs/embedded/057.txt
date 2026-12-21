@@ -1,0 +1,65 @@
+40 
+Energy and Momentum 
+§14 
+set of measuring processes such that they lead with certainty to definite 
+results (mathematically, this means that Ψ is an eigenfunction of some opera­
+tor). For states having only a density matrix, on the other hand, there is no 
+complete set of measuring processes whose result can be uniquely predicted. 
+Let us now suppose that the system is closed, or became so at some instant. 
+Then we can derive an equation giving the change in the density matrix with 
+time, similar to the wave equation for the Ψ function. 
+The derivation can be 
+simplified by noticing that the required linear differential equation for 
+p(xt x\ t) must be satisfied in the particular case where the system has a wave 
+function, i.e. 
+p(x, *', /) = ψ(χ, ί)Ψ*(χ', t). 
+Differentiating with respect to time and using the wave equation (8.1), we 
+have 
+dp 
+ΒΨ(χ,ή 
+ΒΨ*(χ',ή 
+ot 
+dt 
+dt 
+= Ψ*(χ\ ήβψ(χ, ή-Ψ(χ, 0#'*Ψ
+#(*', 0, 
+where ίϊ 
+is the Hamiltonian of the system, acting on a function of x, 
+and Ά 
+is the same operator acting on a function of χ'. 
+The functions 
+Ψ*(χ\ 
+t) and Ψ(*, t) can obviously be placed behind the respective operators 
+/? and J?', and we thus obtain the required equation: 
+ih dP{x, 
+x\ t)ldt = ( # - # ' * ) p ( * , 
+t). 
+(14.5) 
+Let Ψη{χ> t) be the wave functions of the stationary states of the system, 
+i.e. the eigenfunctions of its Hamiltonian. We expand the density matrix 
+in terms of these functions; the expansion consists of a double series in the 
+form 
+p(xt x\ 0= 
+ΣΣα^Ψ^χ',ήΨ^χ,ή 
+tn ti 
+= ΣΣαηηψΛ·(χ')φ„(χ)/«»Χ*.-ε«». 
+(14.6) 
+1ft tl 
+For the density matrix, this expansion plays a part analogous to that of the 
+expansion (10.3) for wave functions. 
+Instead of the set of coefficients 
+anl 
+we have here the double set of coefficients amn. 
+These clearly have the pro­
+perty of being "Hermitian", like the density matrix itself: 
+anm*=amn. 
+(14.7) 
+For the mean value of some q u a n t i t y / w e have, substituting (14.6) in (14.4), 
+/ , = Σ Σ amn 
+(rn*(x,t)fTm(xtt)dx> 
+or 
+/ = 
+Σ Σ amnfnn(t) 
+= 
+Σ Σ amnfnme«>»*B*-BJt, 
+(14.8) 

@@ -1,0 +1,42 @@
+<div data-bbox="134 63 161 80" data-label="Page-Header">18</div>
+<div data-bbox="289 62 692 81" data-label="Page-Header">The Basic Concepts of Quantum Mechanics</div>
+<div data-bbox="833 62 862 80" data-label="Page-Header">§5</div>
+<div data-bbox="134 85 764 104" data-label="Text">
+<p>There is, of course, an analogous relation for a discrete spectrum:</p>
+</div>
+<div data-bbox="374 111 862 135" data-label="Equation-Block">
+<math display="block">\sum_n \Psi_n^*(q')\Psi_n(q) = \delta(q' - q). \quad (5.12)</math>
+</div>
+<div data-bbox="131 141 863 388" data-label="Text">
+<p>Comparing the pair of formulae (5.1), (5.4) with the pair (5.3), (5.11), we see that, on the one hand, the function <math>\Psi(q)</math> can be expanded in terms of the functions <math>\Psi_f(q)</math> with expansion coefficients <math>a_f</math> and, on the other hand, formula (5.3) represents an entirely analogous expansion of the function <math>a_f \equiv a(f)</math> in terms of the functions <math>\Psi_f^*(q)</math>, while the <math>\Psi(q)</math> play the part of expansion coefficients. The function <math>a(f)</math>, like <math>\Psi(q)</math>, completely determines the state of the system; it is sometimes called a wave function <i>in the f representation</i> (while the function <math>\Psi(q)</math> is called a wave function in the <math>q</math> representation). Just as <math>|\Psi(q)|^2</math> determines the probability for the system to have coordinates lying in a given interval <math>dq</math>, so <math>|a(f)|^2</math> determines the probability for the values of the quantity <math>f</math> to lie in a given interval <math>df</math>. On the one hand, the functions <math>\Psi_f(q)</math> are the eigenfunctions of the quantity <math>f</math> in the <math>q</math> representation; on the other hand, their complex conjugates are the eigenfunctions of the coordinate <math>q</math> in the <math>f</math> representation.</p>
+</div>
+<div data-bbox="131 387 861 476" data-label="Text">
+<p>Let <math>\phi(f)</math> be some function of the quantity <math>f</math>, such that <math>\phi</math> and <math>f</math> are related in a one-to-one manner. Each of the functions <math>\Psi_f(q)</math> can then be regarded as an eigenfunction of the quantity <math>\phi</math>. Here, however, the normalization of these functions must be changed: the eigenfunctions <math>\Psi_\phi(q)</math> of the quantity <math>\phi</math> must be normalized by the condition</p>
+</div>
+<div data-bbox="333 482 640 509" data-label="Equation-Block">
+<math display="block">\int \Psi_{\phi(f)} \Psi_{\phi(f)}^* dq = \delta[\phi(f') - \phi(f)],</math>
+</div>
+<div data-bbox="131 519 859 574" data-label="Text">
+<p>whereas the functions <math>\Psi_f</math> are normalized by the condition (5.4). The argument of the delta function becomes zero only for <math>f' = f</math>. As <math>f'</math> approaches <math>f</math>, we have <math>\phi(f') - \phi(f) = [d\phi(f)/df] \cdot (f' - f)</math>. By (5.10) we can therefore write <math>\dagger</math></p>
+</div>
+<div data-bbox="331 575 860 615" data-label="Equation-Block">
+<math display="block">\delta[\phi(f') - \phi(f)] = \frac{1}{|d\phi(f)/df|} \delta(f' - f). \quad (5.13)</math>
+</div>
+<div data-bbox="131 629 860 666" data-label="Text">
+<p>Comparing this with (5.4), we see that the functions <math>\Psi_\phi</math> and <math>\Psi_f</math> are related by</p>
+</div>
+<div data-bbox="380 664 860 704" data-label="Equation-Block">
+<math display="block">\Psi_{\phi(f)} = \frac{1}{\sqrt{|d\phi(f)/df|}} \Psi_f. \quad (5.14)</math>
+</div>
+<div data-bbox="131 711 859 799" data-label="Text">
+<p>There are also physical quantities which in one range of values have a discrete spectrum, and in another a continuous spectrum. For the eigenfunctions of such a quantity all the relations derived in this and the previous sections are, of course, true. It need only be noted that the complete set of functions is formed by combining the eigenfunctions of both spectra.</p>
+</div>
+<div data-bbox="134 819 864 848" data-label="Footnote">
+<p><math>\dagger</math> In general, if <math>\phi(x)</math> is some one-valued function (the inverse function need not be one-valued), we have</p>
+</div>
+<div data-bbox="392 850 859 882" data-label="Equation-Block">
+<math display="block">\delta[\phi(x)] = \sum_i \frac{1}{|\phi'(a_i)|} \delta(x - a_i), \quad (5.13a)</math>
+</div>
+<div data-bbox="134 885 517 901" data-label="Footnote">
+<p>where <math>a_i</math> are the roots of the equation <math>\phi(x) = 0</math>.</p>
+</div>

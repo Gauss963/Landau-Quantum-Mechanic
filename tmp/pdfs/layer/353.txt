@@ -1,0 +1,38 @@
+336 The Diatomic Molecule §87
+elements are diagonal in all suffixes except K, and if only this suffix is written
+we have
+IK2— Az
+K
+2K+1
+K(K+1)
+<Kn|K> = A (K=1nfKy =i / (87.4)
+(H. Hénl and F. London 1925). For A = 0, these formulae give
+(K\n|K> = 0, (K-I|nK> = iV/K,
+which agree, as we should expect, with the matrix elements for a unit vector
+in motion in a centrally symmetric field; see (29.14).
+Let us now see how the formulae we have obtained should be modified
+for transitions between states with non-zero spin. Here it is important to
+know whether the states belong to case a or to case b.
+If both states belong to case a, the formulae are changed essentially only
+as regards notation. The quantum numbers K and Mx do not exist, and
+instead we have the total angular momentum J and its projection My on the
+z-axis. There are also the additional numbers S and Q = A+¥, so that
+the reduced matrix elements are
+dn'J'S'O'K'|AnJSQAY.
+Let A be any orbital vector (i.e. one which does not depend on the spin).
+Its operator commutes with the spin operator §, so that its matrix is diagonal
+with respect to the quantum numbers S and S,; = 2; the quantum number
+Q =A+Z therefore changes together with A(ie. Q’-Q = A’—A).
+Formulae (87.2)-(87.4) are changed only in that the matrix elements have
+further suffixes, and in the other factors K and A are to be replaced by J and
+Q. For example, the first formula (87.2) becomes
+2J+1
+<n'JQA|A|nJQAY = Q Td
+<n’ QA|A|nQA>
+(the diagonal suffix S being omitted).
+Now, let A = S. Since the spin operator commutes with the orbital
+angular momentum, and also with the Hamiltonian, its matrix is diagonal
+with respect to n and A, but not with respect to S and Z (or Q). The matrix
+elements of the components A,, A,, A, for transitions S, £ + S’, L’ are
+given by formulae (27.13), with S and & in place of L and M. The change
+to the coordinates x, y, 2 is then made by means of formulae (87.2) and (87.3),

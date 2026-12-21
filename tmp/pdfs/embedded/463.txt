@@ -1,0 +1,72 @@
+446 
+Addition of Angular Momenta 
+§108 
+From the definition (108.2), using the symmetry properties of the 3/-
+symbols, we easily see that a 6/-symbol is unchanged by any permutation of 
+its three columns, and in any pair of columns the two numbers can be 
+simultaneously interchanged. 
+Owing to these symmetry properties, the 
+sequence of numbers 71, . . ,;e in the 6/-symbol can be put in 24 equivalent 
+forms.f 
+In addition, the 6/-symbols have another, less evident, symmetry 
+property which states an equality between symbols with different sets of 
+numbers j:% 
+We may mention a useful relation between the 6j- and 3y-symbols which can 
+be derived from the definition (108.2): 
+The expression which is summed on the left-hand side of the equation differs 
+from that in (108.2) by the absence of one 3/-symbol. We can therefore say 
+that the sum in (108.4) is represented by the tetrahedron (Fig. 45) without 
+one of its faces; this determines the difference of the sum from a scalar. 
+In other words, as regards transformation properties it corresponds to one 
+3/-symbol, the one on the right-hand side of equation (108.4), to which it 
+must be proportional. The proportionality coefficient (the 6/-symbol on the 
+right-hand side of the equation) is easily found by multiplying both sides by 
+and summing over the remaining numbers mi, m2, m$. 
+T h e 6/-symbols arise naturally in connection with the following problem 
+concerning the addition of three angular momenta. 
+Let three angular momenta j\, 72, jz be added to give a resultant angular 
+momentum 7. If the value of J (and of its component M) is given, the state 
+of the system is not yet uniquely determined, but depends also on the manner 
+of addition of the angular momenta (or, as we say, on their coupling scheme). 
+For example, let us consider two such coupling schemes: (1) first the 
+angular momenta j \ and ji are added to give a total angular momentum 712, 
+and then 7Ί2 and 73 are added to give the final angular momentum 7; (2) the 
+t If we regard the tetrahedron in Fig. 45 as being regular, the 24 equivalent permutations of 
+the numbers j can be obtained by means of the 24 symmetry transformations (rotations and 
+reflections) of the tetrahedron. 
+X See T. Regge, II nuovo cimento [10] 10, 544, 1958; 11, 116, 1959. 
+fh 
+h h\ 
+_ 
+ih 
+K 7 2 + 7 5 + 7 W 6 ) 
+K i 3 + ; 6 + ; W 5 ) | 
+U JS jJ 
+\JA i(j2 +75 +76 - 7 3 ) i(73 +76 +75 - 7 2 ) / 
+(108.3) 
+2
+( _ l ) i « +* +J . - m . - m . - m . (Jl 
+J
+b 
+J
+* \ x 
+\mi — ms me/ 
+χ/ 7 4 
+72 
+76 W 
+74 
+75 
+73 \ 
+=
+ 
+/Ji 
+72 
+7 3 \ i 7 i 72 73j 
+\m4 m2 — m§l \ — m^ ms tn$l 
+\m\ 
+mi m$) I74 75 76 J 
+(108.4) 
+in h h\ 
+\tnx 
+mi 
+m%) 

@@ -1,0 +1,42 @@
+446 Addition of Angular Momenta §108
+From the definition (108.2), using the symmetry properties of the 3j-
+symbols, we easily see that a 6j-symbol is unchanged by any permutation of
+its three columns, and in any pair of columns the two numbers can be
+simultaneously interchanged. Owing to these symmetry properties, the
+sequence of numbers j}, .. ,j6 in the 6j-symbol can be put in 24 equivalent
+forms.t In addition, the 6j-symbols have another, less evident, symmetry
+property which states an equality between symbols with different sets of
+numbers j:}
+far de "| _ (* Mjotis+so—ie) His+Jo+j2—Js) ' (108.3)
+Vis js iol Ua Mintistio—ia) Histiotis— i
+We may mention a useful relation between the 6j- and 3j-symbols which can
+be derived from the definition (108.2):
+> (= 1)bet fet Se-memmimme ( is *)x
+m, —ms me
+mamume
+x (” je *\( Ja ds *) = (: Je ni a “1, (108.4)
+m4 m2 —me/ \—m4 ms mz, my m2 m3/\jq Js Jo
+The expression which is summed on the left-hand side of the equation differs
+from that in (108.2) by the absence of one 3j-symbol. We can therefore say
+that the sum in (108.4) is represented by the tetrahedron (Fig. 45) without
+one of its faces; this determines the difference of the sum from a scalar.
+In other words, as regards transformation properties it corresponds to one
+3j-symbol, the one on the right-hand side of equation (108.4), to which it
+must be proportional. The proportionality coefficient (the 6j-symbol on the
+right-hand side of the equation) is easily found by multiplying both sides by
+( hi ja js )
+‘m, m2 m3
+and summing over the remaining numbers m, m2, m3.
+The 6j-symbols arise naturally in connection with the following problem
+concerning the addition of three angular momenta.
+Let three angular momenta ji, jz, j3 be added to give a resultant angular
+momentum J. If the value of J (and of its component M) is given, the state
+of the system is not yet uniquely determined, but depends also on the manner
+of addition of the angular momenta (or, as we say, on their coupling scheme).
+For example, let us consider two such coupling schemes: (1) first the
+angular momenta J; and jz are added to give a total angular momentum j12,
+and then jz and jg are added to give the final angular momentum J; (2) the
++ If we regard the tetrahedron in Fig. 45 as being regular, the 24 equivalent permutations of
+the numbers j can be obtained by means of the 24 symmetry transformations (rotations and
+reflections) of the tetrahedron
+1 See T. Regge, I! nuovo cimento [10] 10, 544, 1958; 11, 116, 1959.

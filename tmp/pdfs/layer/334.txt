@@ -1,0 +1,38 @@
+§82 Vibrational and rotational structures of singlet terms 317
+energy as a function of r, which must appear in the effective potential energy
+Ux(r). Thus
+Ux(r) = U(r)+B(r)(K-L)', (82.2)
+where the line denotes the average mentioned.
+Let us carry out the averaging for a state in which the molecule has a
+definite value of the square of the total angular momentum K? = K(K +1)
+(where K is integral) and a definite value of the component of the electron
+angular momentum along the axis of the molecule (the z-axis) Lz = .\.
+Expanding the parenthesis in (82.2), we have
+Ux(r) = U(r) + B(r)K(K + 1) -2B(r) D. K+ B(r)L2. (82.3)
+The last term depends only on the electron state and does not contain the
+quantum number K;; it may be simply included in the energy U(r). We shall
+show that the same is true of the term preceding it.
+If the component of the angular momentum along an axis has a definite
+value, the mean value of the angular momentum vector is also along that axis;
+see the end of §27. If n denotes a unit vector along the z-axis, we therefore
+haveL = An. Inclassical mechanics, the angular momentum of rotation of a
+system of two particles, such as nuclei, is r x p, where r = rn is the radius
+vector between the two particles and p the momentum of their relative
+motion. This quantity is perpendicular to n. In quantum mechanics,
+the same will be true of the operator of the angular momentum of rotation
+of the nuclei: (K- L).n = 0, or K.n = Ln. Since the operators are equal,
+so of course are their eigenvalues, and, sincen.L = L; = A, we have
+K.n=A, (82.4)
+Thus, in the term before the last in (82.3), L.K = n.KA = A2, and is
+independent of K. Redefining the function U(r), we can finally write the
+effective potential energy as
+Ux(r) = U(r) + B(r)K(K +1). (82.5)
+From the equation K, = \ it follows that, for a given value of .\, the
+quantum number K can take only values
+K 3A. (82.6)
+On solving the one-dimensional Schrédinger’s equation with the potential
+energy (82.5), we obtain a series of energy levels. We arbitrarily number these
+levels (for each given K) in order of increasing energy, using a number
+v=0, 1, 2,... ; v =0 corresponds to the lowest level. Thus the motion
+of the nuclei causes a splitting of each electron term into a series of levels
+characterized by the values of the two quantum numbers K and t.

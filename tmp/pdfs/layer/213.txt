@@ -1,0 +1,36 @@
+196 The Quasi-Classical Case §53
+Ex(to) = Eo(to) (53.1)
+and which correspond, as it were, to the “instant of transition” in classical
+mechanics (cf. §52); in reality, of course, such a transition is classically
+impossible, as is shown by the fact that the roots of equation (53.1) are
+complex. It is therefore necessary to examine the properties of the =slutions
+of Schrédinger’s equation for complex values of the parameter f in the
+neighbourhood of the point t = to at which the two eigenvalues of the energy
+become equal.
+As we shall see, the eigenfunctions 4, yz vary rapidly with ¢ near this
+point. To determine this dependence, we first define linear combinations
+1, $2 of yi, Yo which satisfy the conditions
+fotde= foordg=0, — fdidadg =. (53.2)
+This can always be achieved by suitable choice of the complex coefficients
+(which are functions of t). The functions ¢1, ¢2 have no singularity at t = fo.
+We now seek the eigenfunctions as linear combinations
+$ = air tango. (53.3)
+Here it must be borne in mind that, when the “time” t is complex, the operator
+H(t) (of the form (17.4)) is still equal to its transpose (H = A), but is no
+longer Hermitian (A # Ae), since the potential energy U(t) # U*(t).
+We substitute (53.3) in Schrédinger’s equation, multiply on the left by
+¢1 or de, and integrate with respect to g. With the notation
+Hult) = | $Flde dg (53.4)
+and using the fact that His = Hz, owing to the above-mentioned property
+of the Hamiltonian, we obtain the equations
+Ha, + Hy2a2 = Eao,
+Aya, + Ho2a2 = Ea.
+\ (53.5)
+The condition for these equations to have non-zero solutions is (Hjz—E)? =
+H,H22, and the roots of this give the energy eigenvalues
+E = H+ V(AuA2). (53.6)
+Then (53.5) gives
+a2fa, = + V(An/H22). (53.7)
+It is seen from (53.6) that, for a coincidence at the point t = fo of the two
+eigenvalues, either Hj, or Hz must vanish at that point; let Hj; vanish there.
+At a regular point, a function in general vanishes as t— to, and therefore

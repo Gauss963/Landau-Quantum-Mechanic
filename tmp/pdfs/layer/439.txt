@@ -1,0 +1,42 @@
+422 Polyatomic Molecules §104
+written out only the highest term. /, is an integer, which can take the v,+1
+different values ty, ty —2, ta—4, «++ 5 —Uas
+The normal coordinates Q,1, Q,2 of the transverse vibration are two
+mutually perpendicular displacements off the axis of the molecule. Under a
+rotation through an angle ¢ about this axis, the highest term of the poly-
+nomial (and therefore the whole function ¥,.,,) is multiplied by
+iM DgHy) Zot gall? = eile,
+Hence we see that the function (104.1) corresponds to a state with angular
+momentum /, about the axis.
+Thus we reach the result that, in a state where the double frequency w,
+is excited (with quantum number t,), the molecule has an angular momentum
+(about its axis) which takes the values
+ly = Oy M—2, —4y « — Dye (104.2)
+This is called the vibrational angular moment:im of the molecule. If several
+transverse vibrations are excited simultaneously, the total vibrational angular
+momentum is equal to the sum Z/,. On being added to the electror. orbital
+angular momentum, it gives the total angular momentum / of the molecule
+about its axis.
+The total angular momentum J of the molecule cannot be less than the
+angular momentum about the axis (just as in a diatomic molecule), i.e. J
+takes the values
+J=(4, (+1,
+In other words, there are no states with J = 0,1,..., |J|—1.
+For harmonic vibrations, the energy depends only on the numbers v,, and
+not on J,. The degeneracy of the vibrational levels (with respect to the
+values of /,) is removed by the presence of anharmonic vibrations. The
+removal is not complete, however: the levels remain doubly degenerate, the
+same energy belonging to states differing by a simultaneous change of sign of
+all the J, and of /. In the next approximation (after that of harmonic motion),
+a term quadratic in the angular momenta /,, of the form ZS apla!, (the g,,
+being constants), appears in the energy. This remaining double degeneracy
+is removed by an effect similar to the A-doubling in diatomic molecules.
+When we turn to non-linear molecules, we must first of all make the
+following remark, which has a purely mechanical significance. For an arbi-
+trary (non-linear) system of particles, the question arises how we can at all
+separate the vibrational motion from the rotation; in other words, what we are
+to understand by a “‘non-rotating system”. At first sight it might be thought
+that the vanishing of the angular momentum,
+Imrxv =0 (104.3)
+(the summation being over the particles in the system), could serve as a
+criterion of the absence of rotation. However, the expression on the left-

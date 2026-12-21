@@ -1,0 +1,36 @@
+110 Motion in a Centrally Symmetric Field §33
+PROBLEMS
+Prosiem 1, Determine the energy levels for the motion of a particle with angular momen-
+tum | = 0 ina spherical square potential well:
+U(r) = -U, for r <a, Ur) = 0 forr >a.
+SoLuion. For J = 0 the wave functions depend only on r. Inside the well, Schrédinger's
+equation has the form
+1@ 1
+FGA TRY 2 0, = 5 vL2m(Us IED)
+‘The solution finite for r = 0 is
+For r > a, we have the equation
+1d 0 1 2
+5 gan 90, = 2 V(2mIED).
+The solution vanishing at infinity io
+ba Aen.
+‘The condition of the continuity of the logarithmic derivative of ry at r = a gives
+hcot ha = —e = — v{(2mU,/h*)— A), “1
+or
+sinka = + v(A*/2ma*U,)ka. (2)
+This equation determines in implicit form the required energy levels (we must take those
+roots of the equation for which cot ka < 0, as follows from (1)). The first of these levels
+(with [ = 0) is at the same time the deepest of all energy levels whatsoever, i.e. it corresponds
+to the normal state of the particle.
+If the depth U, of the potential well is small enough, there are no levels of negative energy,
+and the particle cannot “‘stay’’ in the well. This is easily seen from equation (2), by means of
+the following graphical construction. The roots of «+ equation of the form tsin x = ax
+are given by the points of-intersection of the line y = ax with the curves y = tsin x, and
+we must take only those points of intersection for which cot x < 0; the corresponding parts
+of the curve y = sin x are shown in Fig. 9 by a continuous line. We see that, if is
+sufficiently large (U, small), there are no such points of intersection. The first such point
+appears when the line y = ax occupies the position shown, i.e. for a = 2/m, and is at x = 4x.
+ax
+Fic. 9
+Putting « = A//(2ma*U,), x = ha, we hence obtain for the
+single negative level
+*h*/Bmat. Q)

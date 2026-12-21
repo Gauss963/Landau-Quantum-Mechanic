@@ -1,0 +1,34 @@
+578 Elastic Collisions §138
+contains a coefficient of “normal” magnitude, i.e. in (138.12) —« must be
+replaced by — xo+ drok?.t
+The existence of resonance may, as stated in §133, be due to either a true
+or a virtual discrete bound state of the system. It can be shown} that the sign
+of the constant x is again the criterion which determines whether the level is
+true or virtual.
+The total phase shifts of the wave functions are, according to (138.10), the
+sums §)coy +51. The scattering cross-section is therefore
+(8) = at 1)fe2iexcout-4”) — 1]P;(cos 8). (138.13)
+The difference in the brackets may be written
+€%(61,Coul +8) — 1 = [e241,coul — 1]
++ [e%#r,coui(e2#4i— 1)). (138.14)
+The Coulomb phases 8,,c5,, contribute equally, in order of magnitude, to the
+scattering amplitude for all /. The phases 8; relating to the short-range
+forces are small for / #0 at low energies. Hence, in substituting (138.14) in
+(138.13), we retain the first bracket in every term of the sum; the sum of
+these terms is the Coulomb scattering amplitude (135.9)
+Seoul) = ~ Zi log sin 18+ 2i8ocoa)- (138.15)
+2ack? sin? 46 kay
+The second bracket in (138.14) is retained only in the term with/ = 0. Thus
+the total scattering amplitude is
+(0) = Fema(8) + 5 (e2. = eto (138.16)
+The second term in this expression may be called the nuclear scattering
+amplitude. It should be emphasized, however, that the division is arbitrary:
+in view of the definition of 59 in (138.11), the presence of the Coulomb inter-
+action has a considerable effect on this term also, which is quite different
+from the corresponding term with the same short-range forces for uncharged
+particles. In particular, when ka; +0 the phase So, and therefore the whole of
++ The values of the constants « = 1/xq and 7» for proton-proton scattering are a = —7-8 x
+10-¥ cm, rp = 28x 10-" cm (Coulomb unit of length 2h*/mpe? = 57-6 x10-" cm). These
+values relate to @ pair of protons with antiparallel spins; when the spins are parallel a system of
+two protons cannot be in the s state, by Pauli's principle.
+26 See. Landau and Ya. A. Smorodinskii, Zhurnal éksperimental’noi i teoretichdskoi fiziki 14,

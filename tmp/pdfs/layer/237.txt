@@ -1,0 +1,28 @@
+220 Spin §58
+Using (58.13)-(58.18), we can deduce various symmetry properties of the
+complete matrix elements DY). In particular, the complex conjugate
+function is given by
+Di (a, B, y) = D?,(—2, B, -7)
+=(-1)" “™D?,. = nl(® B, y)- (58.19)
+Mathematically, the matrices DU) give the unitary irreducible represen-
+tations of the rotation group having dimension 2) + 1 (see §98 below). Hence
+we have immediately the orthonormality relation
+dus 1
+[rence By) DEP ( Br YES = Fai dam Sms (58.20)
+where dw = sin B da dB dy.
+The orthogonality of the functions with respect to the suffixes m and m’ is
+ensured by the factor e/(2~+m'»); that with respect to the index j arises from
+the functions d‘/),, for which we have
+| a) (B)d¥2,(B) .4 sin B dB = aio (58.21)
+Lastly, we shall give for reference the expressions for the functions d‘,,
+for various particular values of the parameters. For j = 1, we have
+m= 1 0 -1
+mn’ =
+1 (1 4c0s g) 4 sinB (1 —cos B)
+d(B)=0 4+ sinB cos B + sin B (58.22)
+-1 H0-cosa) — -5sin B41 +008 8)
+For integral j = / and m’ = 0, formulae (58.10) and (58.11) give
+|(l—m)!
+din(®) = (—1ayi(B) = (= 1)" [EE
+Py™(cos B). (58.23)
+The derivation of this formula is easily seen from the original definition (58.7).

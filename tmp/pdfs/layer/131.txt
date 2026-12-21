@@ -1,0 +1,40 @@
+114 Motion in a Centrally Symmetric Field §35
+The squared modulus of the coefficient of 4:9” (or x 19*) in this expansion
+determines, according to the usual rules, the probability that a particle in a
+current converging to (or diverging from) the centre has an angular momen-
+tum / (about the origin). Since the wave function u-te* corresponds to a
+current of particles of unit density, this ‘‘probability” has the dimensions of
+length squared; it can be conveniently interpreted as the magnitude of the
+“cross-section” (in the xy-plane) on which the particle must fall if its angular
+momentum is J. Denoting this quantity by 0, we have
+oy = n(21+ 1)/R2. (34.5)
+For large values of /, the sum of the cross-sections over a range Al of 1
+(such that 1 < Al <1) is
+dior x S2IA! = 2 DP
+lak secs .
+rv)
+On substituting the classical expression for the angular momentum, Al = pp
+(where p is what is called the impact parameter), this expression becomes
+2npAp,
+in agreement with the classical result. This is no accident; we shall see
+below that, for large values of J, the motion is quasi-classical (see §49).
+PROBLEM
+Expand a plane wave in wave functions of states having definite values of the y-components m
+of the angular momentum and p, of the momentum.
+Sotution. We take cylindrical polar coordinates y, p, @ with the axis in the y-direction.
+The wave functions of the states in question have the form Q.(p)e™*e". If the angle @ is
+measured from the z-axis, the expansion can be written as
+went YF Qa(pent
+(in this case p, = 0), whence
+*
+1
+Qn(P) =F forres do =i" J, (kp),
+°
+where. J,,(x) is a Bessel function. When kp > 1, we have the asymptotic expression
+= [2 si 1 1
+Qn (P) XH zip Snlke —ix(m —2))-
+§35. Fall of a particle to the centre
+To reveal certain properties of quantum-mechanical motion it is useful to
+examine a case which, it is true, has no direct physical meaning: the motion
+of a particle in a field where the potential energy becomes infinite at some
+point (the origin) according to the law U(r) x —/r*, B > 0; the form of the

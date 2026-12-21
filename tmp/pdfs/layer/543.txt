@@ -1,0 +1,43 @@
+526 Elastic Collisions §128
+where 6 = 6—6y, Expressing the integral in terms of the Airy function by means of (b.3),
+we finally have for the scattering cross-sectiont
+do = 70 0-5) 6"
+RoR err)
+The differential cross-section do/d@’ decreases with increasing distance into the classically
+inaccessible region of scattering (8’>0 for x<0, or 8’<0 for 2>0); on the other side of the
+point 6’>0, it oScillates between zero and a gradually decreasing amplitude. Its maximum
+value occurs for 6’a-"'? = 1-02, where ©? = 0-90.
+Prosiem 3. Find the angular distribution of quasi-classical scattering at small angles, if
+the classical angle of deviation @ is zero for some finite value of p = {/k.
+SoLutioN. The assumption of quasi-classical scattering means here that /) > 1 and
+81, <1. Then the values of / close to /, are important in scattering. For small l’ = /—/, we
+have
+5181, + SBl2;
+then, according to (127.3), 8 = 0 for /’ = 0. This expression is to be substituted in (127.1),
+and Pi(cos 6) can be written in the form (49.6). The summation over / is again replaced by
+integration over I’ near the point I’ = 0:t
+Jf = (loth) exp (2181) J Joit0) exp (iB!"?) di”
+‘The integral is determined by the range I’ ~ B-"/*. For angles @ < V/A, we can take the
+function Jo(/#) outside the integral and use its value at / = lg. The remaining integral is
+calculated as shown above. The result for the cross-section is |!
+do = (nly? BR?) Jo*(ly8) do
+A similar result is found for the cross-section for scattering at angles close to m if the clas-
+sical scattering angle tends to » for some finite (non-zero) value of p.
+§128. Analytical properties of the scattering amplitude
+A number of important properties of the scattering amplitude can be
+established by considering it as a function of the energy E of the particle
+undergoing scattering, this energy being formally regarded as a complex
+variable.
+Let us consider the motion of a particle in a field U(r) which vanishes
+sufficiently rapidly at infinity (the necessary degree of rapidity will be specified
+later). To simplify the discussion we shall first suppose that the orbital
+angular momentum / of the particle is zero. We can write down the asymp-
+totic form of the wave function (the solution of Schrédinger’s equation with
+1 = 0 for any given value of E) as
++ This type of scattering occurs in the theory of the rainbow, and it is therefore called
+rainbow scattering.
+T Strictly speaking, the amplitude should include a term representing the contribution to
+small-angle scattering from impact parameters p00. This contribution, however, is in
+general small in comparison with that shown
+This type of scattering 1s called luminescence, from its occurrence in the theory of certain
+meteorological phenomena.

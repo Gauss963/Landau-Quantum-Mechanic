@@ -1,0 +1,46 @@
+310 
+The Diatomic Molecule 
+§81 
+Fic. 29 
+Thus, in the ground state, the total spin of the hydrogen molecule is zero, 
+S = 0. 
+It is found that the molecules of practically all chemically stable 
+compounds of elements of the principal groups have this property. 
+Among 
+inorganic molecules, exceptions are formed by the diatomic molecules 0 2 
+(ground state
+ 
+3Σ ) and N O (ground state
+ 
+2Π ) and the triatomic molecules 
+N 0 2, C10 2 (total spin S = $). Elements of the intermediate groups have 
+special properties which we shall discuss below, after studying the valency 
+properties of the elements of the principal groups. 
+T h e property of atoms of combining with one another is thus related to 
+their spin (W. Heitler and H. London 1927). T h e combination occurs in 
+t Here we ignore the van der Waals attraction forces between the atoms (see §89). T h e 
+existence of these forces causes a m i n i m u m (at a greater distance) on the U(r) curve for the 
+*Σ term also. T h i s minimum, however, is very shallow in comparison with that on the *Σ 
+curve, and would not be perceptible on the scale of Fig. 29. 
+Let us consider two hydrogen atoms in the ground state (
+2S). When they 
+approach, the resulting system may be in the molecular state
+ ΧΣ + , or
+ 
+3Σ
++
+Μ. 
+T h e singlet term corresponds to an antisymmetrical spin wave function, and 
+the triplet term to a symmetrical function. T h e coordinate wave function, 
+on the other hand, is symmetrical for the 1Σ term and antisymmetrical for the 
+3Σ term. 
+It is evident that the ground term of the H 2 molecule can only be 
+the ιΣ term. For an antisymmetrical wave functionφ(τ ν r 2) (where rx and r 2 
+are the radius vectors of the two electrons) always has nodes (since it vanishes 
+for rj = r 2), and hence cannot belong to the lowest state of the system. 
+A numerical calculation shows that the electron term *Σ in fact has a deep 
+minimum corresponding to the formation of a stable H 2 molecule. 
+In the 
+3 Σ state, the energy U(r) decreases monotonically as the distance between 
+the nuclei increases, corresponding to the mutual repulsion of the two hydro­
+gen atomsf (Fig. 29). 

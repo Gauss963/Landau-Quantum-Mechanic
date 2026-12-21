@@ -1,0 +1,38 @@
+§132 The scattering of slow particles 549
+decreases sufficiently rapidly is that f(k) can be expanded in integral powers
+of k, and all the real terms in the expansion are proportional to even powers
+of k. When the integral (132.14) is ‘ntegrated several times by parts (lowering
+the power of ¢ in the denominator), we can separate from it a part containing
+even powers of k and leave an integral convergent as gro -> 0 and proportional
+to k"-3, which. is not in general an even power.t
+PROBLEMS
+Prostem 1. Determine the scattering cross-section for slow particles in a spherical square
+potential well of depth U, and radius a.
+SOLUTION. The wave number of the particle is assumed to satisfy the conditions ka <1
+and k <x, where « = +/(2mUo)/A. We are interested only in the phase 0. Hence we put
+1 = 0 in equation (132.1), and obtain for the function x(r) = rRo(r) the equation
+x" + wy = Oforr <a.
+The solution which vanishes at = 0 (x/r must be finite at r = 0) is
+x Asiner (7 <a).
+For 7 > a, the function x satisfies the equation x” +A? = 0 (i.e. equation (132.4) with
+1 = 0), whence
+x = Bsin(kr+8) — (r > a).
+From the continuity of x’/x at r = a, we obtain the equation
+«cot xa = k cot(ka + 85) © h/(ka + 8y),
+from which we determine bo. As a result, we have for the scattering amplitudet
+For xa €1 (ise. Uo < ht/mat) this formula gives o = (4na"/9)(xa)‘, in accordance with
+the result of the Born approximation (see §126, Problem 1).
+PROBLEM 2. The same as Problem 1, but for scattering by a spherical “potential hump”
+of height Us.
+SoLvTiON. The solution is obtained from that of Problem 1 if we change the sign of Us
+(which means replacing « by ix), and obtain for the scattering amplitude
+tanh xa—xa
+In the limit xa > 1 we have
+f= - 4, 0 = 4a?
++ If mis an odd integer 2p+1, then n—3 = 2p—2 is an even number. In this case also,
+however, the integral (132.14) has an “anomalous” part, which gives a contribution to the
+scattering amplitude proportional to g*?-* log q.
+t This formula becomes inapplicable if the width and depth of the well are such that xa is
+close to an odd multiple of #. For such values of xa the discrete spectrum of negative energy
+levels includes one which is close to zero (see §33, Problem 1), and the scattering is described
+by formulae which we shall derive in the next section.

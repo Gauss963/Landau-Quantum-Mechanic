@@ -1,0 +1,40 @@
+§152 Inelastic scattering at high energies 649
+without the factor ye, corresponds to the expression for the incident wave in the form (131.5)
+(it neglects the curvature of the rays by diffraction), and the factor S therefore hai the same
+significance as in §§131 and 152.
+‘Analogously to (152.13) and (152.14), the total deuteron scattering cross-section o
+(including all inelastic processes) and the elastic scattering cross-section oy are
+a= 2f(1-S)d2p, a = f (5-1) dtp,
+where p = }(on+ pp) and we have used the fact that S is real; the averaging of S is with
+respect to the ground state of the deuteron,
+So) = f Soa? aR.
+For ya, it is sufficient to use the function
+eek
+vem OR
+which 1s valid for distances R beyond the range of the nuclear forces between the neutron and
+the proton (cf. (133.14); « = V/(ml«|)/A, where |¢| is the deuteron binding energy and m the
+nucleon mass). From the definition of S, 1—S is not zero if one or both of the nucleons come
+within the circle of radius R, and are absorbed by the nucleus; hence
+gam = f (1-5) dtp = for )
+is the cross-section for the capture of one or both nucleons. On the other hand, or = ocapt+
+ae+odis, where ogis is the required cross-section for “diffractive” disintegration of the
+deuteron. Hence
+oun = dor oe = f S(1-S) 2p. (2)
+When Ryx > 1, the important distances from the edge of the nucleus are those which are
+small and ~ 1/«; then the integration along the edge gives a factor 2#R,, and the integration
+in the perpendicular direction can be carried out as if the shadow region were bounded by a
+straight line. Taking the latter as the y-axis, and the x-axis outwards from the shadow, we
+have
+Gay = 2nRo { S{x)l1~ 5(2)] de,
+with the integral
+1
+Siay= ff f vet(R) dXAYdZ, R= (X84 84 ZM),
+taken over the region Xn, Xp > 0 for a given x = 4(Xq+Xz) or, what is the same thing,
+over the region |X| = |Xn—Xp| < 2x. The integral is transformed by changing to the
+variables X and R and to the polar angle in the YZ-plane (with d ¥ dZ +2#R dR), becoming
+Six) = 1-0-8 + dcx ae. (3)
+‘The integral (2) with this function S(x) 1s calculated by repeated integ:
+the formula
+ion by parts, using
+F cent ete) 9 2 2.
+J« £19 F = tog2.

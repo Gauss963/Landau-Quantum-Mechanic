@@ -1,0 +1,92 @@
+288 
+The Atom 
+§76 
+V 
+Eo-Eic 
+the dipole moment of the electron is dz — ez> and E0 is the energy of the ground state. We 
+define an auxiliary operator b by 
+_ m db 
+where m is the electron mass. T h e n z0Jt = (imlh2)(E0 — Eie)bok, and 
+lime
+2 V 
+. 
+lime
+2. L 
+α = - ρ - 2 , * ο ΐ τ δ * ο = -j2-(**)oo. 
+(1) 
+T o calculate this quantity, we need only know the result of applying b to the wave function 
+According to (9.2), 
+η at 
+η 
+Denoting the function &φ0 by M r)0o and noticing that φ0 satisfies the equation Άφ0 = Ε0φ0, 
+where Η — —Λ2Δ/2τη + c/(r), we obtain for b(r) the differential equation 
+By substituting 6 = f{r) cos β (where β is the polar angle in spherical polar coordinates and 
+ζ = r cos Θ), this becomes 
+\
+ί
+"
+*
+Γ —
+^
+*
+ψ
+· 
+='>· 
+(2) 
+Its solution must satisfy the condition that/φ 0 is finite as r -+ 0 and as r 
+oc. 
+For the ground state of the hydrogen atom, φο = ( l / V ^ a a 3) exp( —Γ/ΟΒ), where as = h
+2jme
+2 
+is the Bohr radius. 
+T h e solution of equation (2) which satisfies the condition stated is 
+/ =s — iraB{aB+ 
+ir). 
+From formula (1) we now havef 
+α = — (rf cos 2 0)oo = ;r"-(>/)oo =* ^ B 3. 
+JB 
+3AB 
+2 
+PROBLEM 5. Calculate the polarizability of an electron in a bound s state in a potential 
+well with force range a such that α κ <^ 1, with κ = \/(2m|£ 0|)//i and E0 the electron binding 
+energy. 
+SOLUTION. 
+From the condition ακ < 1, in calculating the matrix element (zb)0o
+ w e 
+c an 
+neglect the region within the well, and use in all space the wave function 
+Φο - /- 
+. 
+V 2π 
+r 
+t This result will be derived by a different method in §77. 
+SOLUTION. 
+In a field symmetrical about the 2-axis we have d
+2<f>;'dx
+2 = 8
+2<f>/dy
+2 = a, 
+d
+26/dz
+2 = — 2a, the remaining second derivatives being zero. 
+T h e quadrupole 
+energy 
+operator (76.8) is 
+a 
+Qa 
+* 
+' 
+2 / ( 2 / - 1 ) 
+Replacing the operators by their eigenvalues, we obtain for the displacement of the levels 
+Q 
+^E=a 
+— [ / ( / + 1 ) - 3 Λ / / Π . 
+2 / ( 2 / - 1 ) 
+PROBLEM 4. Calculate the polarizability of the hydrogen atom in the ground state. 
+SOLUTION. Owing to the spherical symmetry of the s state, the polarizability tensor is a 
+scalar (a»* = αδ,*·), for which we have, according to (76.5), 
+-
+y
+I
+M
+-

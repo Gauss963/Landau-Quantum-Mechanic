@@ -1,0 +1,41 @@
+§113 An atom in a magnetic field 463
+can be brought, by the substitution x = z¢(z), to the form
+“6, 9)
+which is the same as the equation for the radial wave functions of s states in the three-
+dimensional Coulomb problem. The required levels are therefore given by (36.10):
+Gy = = mer, (iy
+with n = 1, 2,3, .... This expression too has only logarithmic accuracy; the next correction
+term would be small in comparison with the principal term, but only in the ratio 1/log
+(asian).
+Equation (9) gives the wave function only for 2>0. It can be continued into the region
+2<0 as x(—z) = x(z) or as x(—2) = —x(z). Accordingly, in this approximation the levels
+(10) are doubly degenerate. This degeneracy is, however, removed in higher approximations
+with respect to an/as.
+§113. An atom in a magnetic field
+Let us consider an atom in a uniform magnetic field H. Its Hamiltonian
+is
+- Fm [Bo+ aces [+ 0 +t. 8, (113.1)
+where the summation is taken over all the electrons (the electron charge being
+written as —|e|); U is the energy of interaction of the electrons with the
+nucleus and with one another, and § = Ziq is the operator of the total
+(electron) spin of the atom.
+If the vector potential of the field is taken in the form (111.7), then, as
+already noted, the operator p commutes with A. Expanding the bracket in
+(113.1) and denoting by Ay the Hamiltonian of the atom in the absence of
+the field, we find
+hi
+A= AyD ag. porn > Acts ee. 8.
++> a+ Be eid at ne
+Substituting A from (111.7), we obtain
+e
+8mc2
+lela
+mc
+H.S.
+A= Hos HH. Drax Bar D Hxreji
+The vector rq x fa, however, is the operator of the orbital angular momentum
+of the electron, and the summation over all the electrons gives the operator
+AL of the total orbital angular momentum of the atom. Thus
+A= Ay+pa(l +28) H+ (e2/8me2) E (H xa)’, (113.2)
+where jug is the Bohr magneton. The operator
+Ay, = —na(L +28) (113.3)

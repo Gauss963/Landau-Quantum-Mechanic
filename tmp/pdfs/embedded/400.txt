@@ -1,0 +1,52 @@
+§96 
+Irreducible representations and the classification of terms 
+383 
+system.f It follows at once from this that, on applying the elements of a group 
+to a function satisfying Schrodinger's equation for some value of the energy 
+(an eigenvalue), we must again obtain solutions of the same equation for the 
+same value of the energy. In other words, under a symmetry transformation 
+the wave functions of the stationary states of the system belonging to a given 
+energy level transform into linear combinations of one another, i.e. they give 
+some representation of the group. An important fact is that this representa-
+tion is irreducible. For functions which are invariably transformed into linear 
+combinations of themselves under symmetry transformations must belong 
+to the same energy level; the equality of the eigenvalues of the energy cor-
+responding to several groups of functions (into which the basis of a reducible 
+representation can be divided), which are not transformed into combinations 
+of one another, would be an improbable coincidence. J 
+Thus, to each energy level of the system, there corresponds some irreduc-
+ible representation of its symmetry group. The dimension of this represen-
+tation determines the degree of degeneracy of the level concerned, i.e. the 
+number of different states with the energy in question. The fixing of the 
+irreducible representation determines all the symmetry properties of the 
+given state, i.e. its behaviour with respect to the various symmetry trans-
+formations. 
+Irreducible representations of dimension greater than one are found only 
+in groups containing non-commuting elements; Abelian groups have only 
+one-dimensional irreducible representations. It is apposite to recall here that 
+the relation between degeneracy and the presence of operators which do not 
+commute with one another (but do commute with the Hamiltonian) has 
+already been found above from considerations unrelated to group theory 
+(§10)· 
+The following important reservation should be made regarding all these 
+statements. As has already been pointed out (§18), the symmetry (valid in 
+the absence of a magnetic field) with respect to a change in the sign of the 
+time has, in quantum mechanics, the result that complex conjugate wave 
+functions must belong to the same eigenvalue of the energy. Hence it follows 
+that, if some set of functions and the set of complex conjugate functions give 
+different (non-equivalent) irreducible representations of a group, these two 
+complex conjugate representations must be regarded as forming together a 
+single "physically irreducible" representation of 
+twice the 
+dimension. 
+This will be assumed below. In the preceding section we had examples of 
+such representations. T h u s the group C3 has only one-dimensional repre-
+sentations; however, two of these are complex conjugates, and correspond 
+physically to doubly degenerate energy levels. (In the presence of a magnetic 
+field there is no symmetry with respect to a change in the sign of the time, 
+t T h e methods of group theory were first applied in q u a n t u m mechanics by E. P. Wigner 
+( 1 9 2 6 ) . 
+X Provided that there is no special reason for this. Reference may be made here to the 
+"accidental" degeneracy that arises because the Hamiltonian of a system can have a higher 
+svmmetrv than the purely geometrical symmetry considered in the present chapter (see the 
+end of §36). 

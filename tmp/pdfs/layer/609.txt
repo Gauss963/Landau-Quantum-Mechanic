@@ -1,0 +1,39 @@
+592 Elastic Collisions §141
+The negative values of E for which the functions a(£) take “physical”
+values (i.e. are integers / = 0, 1, 2, ...) correspond to the discrete energy
+levels of the system. Note that this gives rise to a new principle of classification
+of bound states, according to the Regge trajectories on which they lie.
+Asan example, let us consider Regge trajectories for motion in an attractive
+Coulomb field. The scattering matrix elements are then given byt
+_ P+1-i/h)
+- 1.
+1" T+ 14k) (141.10)
+with kin Coulomb units. ‘The poles of this expression are at points where the
+argument of P(/+1—1/k) is a negative integer or zero. For E<0 we have
+k = ix/(-2E), so that
+a(E) = —n,-1+41/y(-2E), E<0, (141.11)
+where n, = 0, 1, 2, ... is the number of the Regge trajectory. Equating a(E)
+to an integer / = 0, 1, 2, ..., we obtain the familiar Bohr formula for discrete
+energy levels in a Coulomb field:
+E= -4(n-+141)-2.
+The number my here coincides with the radial quantum number which
+determines the number of nodes of the radial wave function. Each Regge
+trajectory (i.e. each given value of n,) corresponds to an infinity of levels with
+different values of the orbital angular momentum.
+Let us now consider the properties of the functions (EZ) for E>0. The
+functions A(/, E) and B(/, E) of the complex variable E in (141.1) are defined
+on a plane with a cut along the right half of the real axis (see §128). Corres-
+pondingly, the functions / = «(£), for which B(/, E) = 0, have a similar cut.
+On the upper and lower edges of the cut, a(E) has complex conjugate values,
+with im a>0 on the upper edge. Without pausing to give a formal proof of
+this, we shall present a more physical explanation of the reason.
+When / is complex, so is the centrifugal energy and therefore the effective
+potential energy U; = U+/(/+1)/2mr?. Repeating the derivation in §19,
+we now have instead of (19.6)
+Sivie+divj = 2|¥|2im Us.
+When / = a, and im « > 0, we also have im U; >0. Then the right-hand side
+of the equation is positive, signifying an emission of new particles in the field
+volume. Accordingly, the asymptotic expression for the wave function
+(which, when B = 0, contains only the first term in (141.1)) must represent
++ Cf. (135.11), in which the sign of k must be changed to convert from repulsion to
+attraction.

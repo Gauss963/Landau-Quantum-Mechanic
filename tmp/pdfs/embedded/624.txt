@@ -1,0 +1,57 @@
+the sum is taken over the spin components of all particles, and the factor 
+before the sum and integral is due to the fact that we average, not sum, over 
+quantities pertaining to the initial particles. Writing (144.13) in the form 
+Pi2do/idoi* 
+= 
+Ρ/2άσι·/·άο/ 
+and effecting the integrations and summations, we obtain 
+gipi2°7i 
+= gfpf2°7f- 
+(144.15) 
+Here 
++1X2*21 + 1), 
+gf = ( 2 i i / + l ) ( 2 i 2 /+ l ) ; 
+(144.16) 
+these determine the numbers of possible spin orientations of the initial pair or 
+the final pair of the particles, and are called the statistical weights of the states 
+i and / . 
+Finally, we may note the following property of the amplitudes //*. 
+We 
+have seen in §140 that the cross-section σ/ι varies as l/pi 
+when pi-+Q 
+(if 
+the interaction decreases sufficiently rapidly at large distances). According to 
+formula (144.4), this means that //* -> constant as pi -> 0. Hence it follows 
+from the symmetry property (144.12) that //* tends to a constant limit as 
+/>/-> 0 also. We shall return to this result in §147. 
+§145. Breit a n d W i g n e r ' s 
+f o r m u l a e 
+In §134 we have introduced the concept of quasi-stationary states as being 
+those which have a finite but relatively long lifetime. A wide class of such 
+§145 
+Brett and Wigner's formulae 
+607 
+It has been mentioned in §126 that, if perturbation theory is applicable, 
+then in the first approximation we have not only the reciprocity theorem but 
+also a further relation between the amplitudes of the direct and reverse 
+processes (in the literal sense), z - * / a n d T h i s 
+property, expressed 
+by the equation //* = / ty
+#, holds good for inelastic processes (in the same 
+approximation). The corresponding cross-sections are then related by 
+-*ZlL 
+= ±iL. 
+(144.14) 
+pf^dof 
+ρι2άοι 
+The difference between the transitions i-> f and i* 
+/ * no longer exists 
+if we consider the cross-sections integrated over directions of p/ and summed 
+over directions of the spins sif, s>zf of the resulting particles and averaged over 
+the directions of the momentum p* and spins suf S2i of the initial particles. 
+Let this cross-section be 
+°
+f i 
+= 
+4 π ( 2 ί ι< + 1)(2 ί 2< + 1 ) Σ J
+d < T / i d o < ; 

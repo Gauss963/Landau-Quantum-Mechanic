@@ -1,0 +1,59 @@
+§ 12 7 
+The quasi-classical case 
+525 
+P R O B L E M S 
+PROBLEM 1. 
+Find the total cross-section for quasi-classical scattering in a field which has 
+the form U •» a/r n ( n > 2 ) at sufficiently large distances. 
+SOLUTION. 
+Bearing in mind that the phases 5/ with large / are the most important, we 
+calculate them from (124.1): 
+00 
+mx 
+Γ 
+dr 
+5ί " ~V 
+J r»%/(A2-/2/r2) 
+I/* 
+maA*-2 r a ) r f l t i - t ) 
+2*2/»-i 
+r(J«) ' 
+see §126, Problem 5, for the calculation of the integral. 
+Replacing the summation in (123.12) by an integration, we write 
+0) 
+W e substitute Bi = u and integrate by parts with respect to M, reducing the integral to a 
+gamma function. T h e result is 
+(2) 
+For η « 3, the indeterminacy can be resolved to give σ = 2π*α/Λυ. 
+T h e chief condition for the applicability of this result is that / > 1 for δ/ ~ 1; this gives 
+the inequality 
+,ηαΑη-2/Λ2 > 1. 
+A further condition arises from the requirement that the field U(r) should have the form in 
+question from distances 
+r~//*~(ma/*2A)i/(n-i) 
+outwards (/ being obtained from Bi ^ 1), these distances playing the principal part in the 
+integral (1). If this form is reached only at distances r > a, where a represents the charac­
+teristic dimensions of the field, we have the condition 
+moLJh*kan-lt> 1, 
+which places en upper limit on the permissible velocities. In this case, for sufficiently high 
+velocities (m<xlh*ka«-1 
+< 1), ο ~ k'% 
+(cf. §126, Problem 5). 
+PROBLEM 2. 
+Find the angular distribution of scattering near an extremum of the classical 
+scattering angle 6{p) as a function of the impact parameter μ = //*. 
+SOLUTION. 
+T h e presence of an extremum of θ(1) for some / 
+/ 0 implies, according to 
+(127.3), that the phase Bi near this point has the form 
+2δζ * 2 δ / #+ 0 ο/ ' + $α/'3. 
+where 0* » 6X/0), / ' = * / = / 0; here we again take the particular case of the lower sign in (127.3). 
+T h e constant a is negative and positive respectively for a maximum or minimum of the 
+function B(l). For the scattering amplitude we have instead of (127.6) 
+co 
+00 
+c - — J 2/sin2o>d/. 
+ο 
+r 
+n
+_ 3 - | /,,-3\rr(in~i)n2/<»-i)/a\2/<n-i> 

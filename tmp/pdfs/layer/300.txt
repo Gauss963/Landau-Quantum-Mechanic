@@ -1,0 +1,45 @@
+§75 Multipole moments 283
+Hence, if the spin-orbit interaction is negligible, so that L and S are separately
+conserved, the matrix elements of the multipole moments are subject to
+selection rules with respect to the quantum number L as well as J.
+PROBLEMS
+Prosiem 1. Find the relation between the operators of the quadrupole moment of an
+‘tom in states corresponding to various components of the fine structure of a level (i.e. states
+with different values of J but given values of L and S).
+Sotution. In states with given values of L and S, the operator of the quadrupole moment,
+& purely orbital quantity, depends only on the operator L, and so is given by the same
+formula (75.2) with J replaced by & and with a different constant Q. The operator (75.2)
+is obtained by a further averaging over the state with a given value of J:
+3Qu
+Qu= Topple ede + be]
+3Qu
+- meet ED,-4uL+ 18a). a)
+Itis required to find the relation between the coefficients Qy and Qz. To do so, we multiply
+equation (1) on the left by Ji and on the right by Je, sum over i and k, and take the eigen-
+values of the diagonal operators. We have
+ILiba fe = (IL),
+IL = JJ +1)+UL4+1)-S(S+1).
+where, by (31.4),
+The product ji Le Ls fe can be transformed by means of the formulae
+(Libs) = ieurls, (Joli) = ieumlm,
+as in §29, Problem; the result is
+IdilSe = (JLP-JL.
+Similarly Idd = (PY,
+ISS Ju= PR-1).
+Thus we obtain from (1) the relation
+SJL QJL-1)- 2+ DUL+1)
+Qs Oe Taya) a
+In particular, for S = } this formula gives
+Qs= Qe. for Ja L+i,
+(L-1)(2L+3) boy
+Qs= Qu: Tis) for J = L-}.
+Prostem 2. Express the quadrupole moment of an electron (charge —|e|) with orbital
+angular momentum / in terms of the mean square of its distance from the centre.
+SoLuTion. We have to average the expression
+Qes = —Ielr*(3 cos*9@—1) = —|elr*(3n.*—1)
+over a state with given angular momentum / and component m = 1. The mean value of the
+angle factor is found immediately from the formula derived in §29, Problem (where 1, must be
+replaced by /); the result is
+2
+= ete,
+Or = ler (4)

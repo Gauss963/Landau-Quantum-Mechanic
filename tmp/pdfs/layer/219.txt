@@ -1,0 +1,44 @@
+202 Spin §54
+values in all. Accordingly, the wave function of a particle with spins has 2s + 1
+components.
+Experiment shows that the majority of the elementary particles (electrons,
+positrons, protons, neutrons, »-mesons and all hyperons (A, ©, =)) have a spin
+of 3. ‘There are also elementary particles, the 7-mesons and the K-mesons,
+whose spin is zero.
+The total angular momentum of a particle is composed of its orbital angular
+momentum I and its spin s. Their operators act on functions of different
+variables, and therefore, of course, commute. The eigenvalues of the total
+angular momentum
+j=l+s (54.3)
+are determined by the same ‘‘vector model” rule as the sum of the orbital
+angular momenta of two different particles (§31). That is, for given
+values of / and s, the total angular momentum can take the values /+s,
+1+s—1,..., |l—s|. Thus, for an electron (spin }) with non-zero orbital angular
+momentum J, the total angular momentum can be j = /4}; for / = 0 the
+angular momentum j has, of course, only the one value j = 4.
+The operator of the total angular momentum J of a system of particles is
+equal to the sum of the operators of the angular momentum j of each particle,
+so that its values are again determined by the vector model rules. The angular
+momentum J can be put in the form
+L+S, L=Zl, S=Es, (54.4)
+a a
+where S may be called the total spin and L the total orbital angular momentum
+of the system. We notice that, if the total spin of the system is half-integral
+(or integral), the same is true of the total angular momentum, since the orbital
+angular momentum is always integral. In particular, if the system consists
+of an even number of similar particles, its total spin is always integral, and
+therefore so is the total angular momentum.
+The operators of the total angular momentum j of a particle (or J, of a
+system of particles) satisfy the same commutation rules as the operators of
+the orbital angular momentum or the spin, since these rules are general com-
+mutation rules holding for any angular momentum. The formulae (27.13)
+for the matrix elements of angular momentum, which follow from the com-
+mutation rules, are also valid for any angular momentum, provided that the
+matrix elements are defined with respect to the eigenstates of this angular
+momentum. Formulae (29.7)—(29.10) for the matrix elements of arbitrary
+vector quantities also remain valid (with appropriate change of notation).
++ Since s is fixed for each kind of particle, the spin angular momentum his becomes zero
+in the limit of classical mechanics (h 0). This consideration does not apply to the orbital
+angular momentum, since | can take any value. The transition to classical mechanics is
+represented by fi tending to zero and / simultaneously tending to infinity, in such a way that
+the product Al remains finite.

@@ -1,0 +1,48 @@
+§125 
+The unitarity condition for scattering 
+F*(n') = -(£·)-ΐφ(- η') = -£φ(-η'); 
+513 
+using the operator Ρ of inversion of the coordinates, which changes the sign 
+of the vectors η and η', we can write 
+F*(-n') = PF*(n') = 
+-Ρ§ΡΦ(η'). 
+T h u s we obtain the time-reversed wave function in the form 
+e-ikr 
+e
+ikr 
+_ 
+φ(-η
+/) 
+Α§£φ(η'). 
+r 
+r 
+This must be essentially the same as the original wave function (125.3). 
+Comparison shows that this implies the condition 
+PSP = £ ; 
+(125.10) 
+then the two functions differ only in the notation for the arbitrary function. 
+T h e corresponding relation for the scattering amplitude is found by 
+changing from the operator equation (125.10) to a matrix equation. Trans­
+position interchanges the initial and final vectors η and η', while inversion 
+changes their sign. Hence we have 
+S(n,n') = S(-n', -η), 
+(125.11) 
+or, what is the same thing, 
+/(n,n')=/(-n',-n). 
+(125Π2) 
+This relation (called the reciprocity theorem) expresses the obvious result that 
+the amplitudes are the same for two scattering processes such that each is the 
+time reversal of the other. Time reversal interchanges the initial and final 
+states and reverses the direction of motion of the particles in those states. 
+For scattering in a central field, the general relations obtained above can be 
+simplified. In this case the amplitude /(η,η') depends only on the angle θ 
+between η and η'. T h e equation (125.12) therefore becomes an identity. 
+T h e unitary condition (125.8) becomes 
+im/(0) = A J/(r)/*(y')'do", 
+(125.13) 
+where y, y are the angles between η, η' and some direction n" fixed in space. 
+If we use the expansion (123.14) for / ( 0 ) , the addition theorem (c.10) for 
+spherical harmonics gives from (125.13) the following relation for the partial 
+amplitudes: 
+im/* = *|/,|*. 
+(125.14) 

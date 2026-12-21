@@ -1,0 +1,55 @@
+390 
+The Theory of Symmetry 
+§98 
+t The statements made here about the properties of irreducible representations of con­
+tinuous groups are valid only if the integrals (98.1) and (98.2) converge; in particular, the 
+"volume of the group" J dr<? must be finite. This condition is satisfied for continuous point 
+groups (but not, for instance, for the Lorentz group which occurs in the relativistic theory). 
+t i n mathematical terms, these operators are the generators of the rotation group. 
+classes of this group are rotations through an angle of fixed absolute magnitude 
+\φ\ about any axis. T h e classes of the group Kh are obtained at once from 
+those of the group K. 
+T h e concept of representations, reducible and irreducible, can also be 
+immediately generalized to continuous groups. Each irreducible representa­
+tion contains an infinite sequence of matrices, but the number of base 
+functions transformed into combinations of one another (the dimension of 
+the representation) is finite. These functions may always be chosen so as to 
+make the representation unitary. 
+T h e number of different 
+irreducible 
+representations of a continuous group is infinite, but they form a discrete 
+sequence, i.e. they can be numbered successively. For the matrix elements 
+and characters of these representations there are orthogonality relations which 
+generalize the corresponding ones for finite groups. Instead of (94.9), we 
+now have 
+/ σ«<·>σ,ΛΛ·<1τσ = jBaBaStm 
+/ d r C) 
+(98.1) 
+and instead of (94.10) 
+J X
+{a)(G)x^(G)* 
+d r G = 8 . , j arG. 
+(98.2) 
+T h e integration in these formulae is what is called an invariant integration 
+over the group; the element d r g is expressed in terms of the parameters of 
+the group and their differentials in such a way as to remain an element when 
+subjected to any transformation in the group.f 
+For example, in the rotation 
+group we can take d r c = sin β da άβ dy, where α, β and γ are the Eulerian 
+angles, which define a rotation of the system of coordinates (§58); in this case, 
+§dTQ 
+= 
+8π 2. 
+We have already found, in essence, the irreducible representations of the 
+three-dimensional rotation group (without using the terminology of group 
+theory), when determining the eigenvalues and eigenfunctions of the total 
+angular momentum. For the angular momentum component operators are 
+(apart from a constant factor) the operators of infinitely small rotations,! 
+and the eigenvalues of the angular momentum characterize the behaviour of 
+the wave functions with respect to spatial rotations. T o a value j of the 
+angular momentum there correspond 2 / + 1 different 
+eigenfunctions 
+differing in the values of the component m of the angular momentum and 
+all belonging to one (2/ + l)-fold degenerate energy level. Under rotations 
+of the coordinate system, these functions are transformed into linear combi­
+nations of themselves, and thus give irreducible representations of the 

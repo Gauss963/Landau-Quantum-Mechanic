@@ -1,0 +1,54 @@
+§48 
+Bohr and Sommerfeld's quantization rule 
+173 
+Starting from the quantization rule (48.2), we can ascertain the general 
+nature of the distribution of levels in the energy spectrum. 
+Let Δ Ε be the 
+distance between two neighbouring levels, i.e. levels whose quantum numbers 
+η differ by unity. 
+Since Δ £ is small (for large n) compared with the energy 
+itself of the levels, we can write, from (48.2), 
+AE<j>(dpldE)dx = 2nh. 
+But dEjdp = v% so that 
+j> (dp/dE) dx =j> dx/v = T. 
+Hence we have 
+ΔΕ = 2nh/T = hw. 
+(48.5) 
+T h u s the distance between two neighbouring levels is tm. 
+T h e frequencies 
+ω may be regarded as approximately the same for several adjacent levels (the 
+difference in whose numbers η is small compared with η itself). 
+Hence we 
+reach the conclusion that, in any small range of a quasi-classical part of the 
+spectrum, the levels are equidistant, at intervals of Αω. 
+This result could 
+have been foreseen, since, in the quasi-classical case, the frequencies cor­
+responding to transitions between different energy levels must be integral 
+multiples of the classical frequency ω. 
+It is of interest to investigate what the matrix elements of any physical 
+quantity / become in the limit of classical mechanics. 
+T o do this, we start 
+from the fact that the mean value / in any quantum state must become, in 
+the limit, simply the classical value of the quantity, provided that the state 
+itself gives, in the limit, a motion of the particle in a definite path. 
+A wave 
+packet (see §6) corresponds to such a state; it is obtained by superposition of 
+a number of stationary states with nearly the same energy. 
+T h e wave func­
+tion of such a state is of the form 
+where the coefficients an 
+are noticeably different from zero only in some 
+range Δη of values of the quantum number η such that 1 <^ Δη 4, n\ the 
+numbers η are supposed large, because the stationary states are quasi-classical. 
+T h e mean value of / is, by definition, 
+/ - J 
+dx = Σ Σ 
+am*anfmne«»~.*, 
+or, replacing the summation over η and m by a summation over η and the 
+difference m —n = s, 
+f= 
+Σ Σ ^ α Λ / Λ
++, , Λ ^ · ' , 
+η t 
+where we have put ωΜη 
+= sco in accordance with (48.5). 

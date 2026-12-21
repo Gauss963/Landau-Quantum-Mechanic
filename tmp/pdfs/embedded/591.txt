@@ -1,0 +1,60 @@
+574 
+Elastic Collisions 
+§138 
+§138. Resonance scattering of charged particles 
+In the scattering of charged nuclear particles (e.g. of protons by protons), 
+as well as the short-range nuclear forces there is the Coulomb interaction, 
+which decreases only slowly. T h e theory of resonance scattering in this case 
+is developed by the same method as that described in §133. T h e only differ­
+ence is that the wave function in the region outside the range of action of the 
+nuclear forces (r > a) must be, instead of the solution of the equation of free 
+motion (133.2), the exact general solution of Schrodinger's equation in a 
+Coulomb field. Here the velocity of the particles is again assumed only so 
+small that ka <ξ 1; the relation between l/k and the Coulomb unit of length 
+ae = H2/mZ\Z2e2 
+^where m is the reduced mass of the colliding particles) is 
+left arbitrary.! 
+For motion with / = 0 in a repulsive Coulomb 
+field, 
+Schrodinger*s 
+equation for the radial function χ = rRo is 
+χ ' + ( * ί - ; ) χ = 0; 
+(138.1) 
+here we use Coulomb units. In §36 the solution of this equation has been 
+found, subject to the requirement that χ/r is finite at r =* 0. This solution, 
+t The theory given below is due to L. D . Landau and Ya. A. Smorodinskil (1944). 
+in which one of the particles is at rest before the collision is effected (according 
+to (123.2)) simply by replacing θ by 2£>. Thus, for a collision of electrons 
+we have from (137.7) 
+/ 2 * 2 \ 2 r 
+1
+1 
+1 
+/e2 
+\ η 
+da = ( 
+J 
++ 
+cos( — log tan 2* ) 
+cos θ do, 
+\m0v2J 
+Lsin 4* cos 4* sin 2* cos 2* 
+\hv 
+Jj 
+(137,9) 
+where do is the element of solid angle in the new system of coordinates. 
+In replacing θ by 2*, the element of solid angle do must be replaced by 
+4 cos * do, since sin θ άθάφ = 4 cos * sin *d*d<£. 
+P R O B L E M 
+Determine the scattering cross-section for two identical particles of spin £, with given mean 
+spin values s x and s,. 
+SOLUTION. 
+The dependence of the cross-section on the polarizations of the particles must 
+be expressed by a term proportional to the scalar sV5 t. We look for d a in the form 0 + σ§,.§2. 
+For unpolarized particles ($j = S 2 = 0), the second term is absent, and according to (137.4) 
+da = a — J(da, + 3da e). 
+If both particles are completely polarized in the same direction 
+(s,.SJ = J ) , the system is certainly in a state with 5 = 1; in this case, therefore, do = a + \b = 
+doa. 
+With a and b determined from these two equations, we have 
+da = J(da, + 3da e) + (da e-da,)si . 82. 

@@ -1,0 +1,59 @@
+210 
+Spin 
+§57 
+with respect to one pair of indices, becomes antisymmetrical with respect to 
+the other pair: 
+ΦλνΦμ - 
+-ΦλνΦμν-
+Hence, from what was said above, this spinor must be a scalar multiple of 
+the spinor £ λ μ. 
+Defining the scalar factor so that contraction with respect to 
+the second pair of indices gives the correct result, we find 
+hjV 
+- ~*-ΦροΦ
+ρσ*λμ- 
+(56.18) 
+The components of the spinor 0λμ...
+# which is the fiomplex conjugate of 
+φλμ... are transformed as the components of a contravariant spinor φ**"-, 
+and conversely. The sum of the squared moduli of the components of any 
+spinor is consequently invariant. 
+§57. The w a v e functions of particles with arbitrary spin 
+Having developed a formal algebra for spinors of any rank, we can now 
+turn to our immediate problem, to study the properties of wave functions of 
+particles with arbitrary spin. 
+This subject is conveniently approached by considering an assembly of 
+η particles with spin \. 
+T h e greatest possible value of the ^-component of the 
+total spin is £n, which is obtained when sg = £ for every particle (i.e. all the 
+spins are directed the same way, along the *-axis). 
+In this case we can 
+evidently say that the total spin 5 of the system is also \n. 
+All the components of the wave function φ(σχ, 
+σ2, ..., ση) 
+of the system 
+of particies are then zero, except for φ($, £ , . . . , £). 
+If we write the wave 
+function as a product of η spinors φ^φ* ..., each of which refers to one of the 
+particles, only the component with λ, μ,... = 1 in each spinor is not zero. 
+Thus only the product φλφι... is not zero. 
+T h e set of all these products, 
+however, is a spinor of rank η which is symmetrical with respect to all its 
+indices. If we transform the coordinate system (so that the spins are not 
+directed along the #-axis), we obtain a spinor of rank n, general in form except 
+that it is symmetrical as before. 
+T h e spin properties of wave functions, being essentially their properties 
+with respect to rotations of the coordinate system, are identical for a particle 
+with spin s and for a system of η = Is particles each with spin \ directed so 
+that the total spin of the system is s. Hence we conclude that the wave function 
+of a particle with spin s is a symmetrical spinor of rank η = 2s. 
+It is easy to see that the number of independent components of a sym­
+metrical spinor of rank 2s is equal to 2s + lf as it should be. 
+For all those 
+components are the same whose indices include 2s ones and 0 twos; so are 
+all those with 2J —1 ones and 1 two, and so on up to 0 ones and 2s twos. 
+Mathematically, the symmetrical spinors provide a classification of the 
+possible types of transformation of quantities when the coordinate system 
+is rotated. 
+If there are 2 r + l different quantities which are transformed 
+linearly into one another (and which cannot be reduced in number by any 

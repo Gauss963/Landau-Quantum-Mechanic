@@ -1,0 +1,37 @@
+§15 Momentum 43
+ive. in the classical approximation the effect of the operator f reduces to
+multiplication by VS. The gradient VS of the action is the classical
+momentum p of the particle (see Mechanics, §43).
+It is easy to see that the operator (15.2) is Hermitian, as it should be.
+For, with arbitrary functions (x) and ¢(x) which vanish at infinity, we have
+J ebep acm —in f pean =n f iSeae = f vfsrs a,
+and this is the condition that the operator should be Hermitian.
+Since the result of differentiating functions with respect to two different
+variables is independent of the order of differentiation, it is clear that the
+operators of the three components of momentum commute with one another:
+babr—bubs = 9, bobs bide = 0, bab biby = 0. (15.3)
+This means that all three components of the momentum of a particle can
+simultaneously have definite values.
+Let us find the eigenfunctions and eigenvalues of the momentum operators.
+They are determined by the vector equation
+-ihVyp = po. (15.4)
+The solutions are of the form
+ob = Caine, (15.5)
+where C is a constant. If all three components of the momentum are given
+simultaneously, we see that this completely determines the wave function
+of the particle. In other words, the quantities pz, Py, Pz form one of the poss-
+ible complete sets of physical quantities for a particle. Their eigenvalues
+form a continuous spectrum extending from — 2 to +00.
+According to the rule (5.4) for normalizing the eigenfunctions of a con-
+tinuous spectrum, the integral f ¥*,., dV taken over all space (dV = dx
+dy dz) must be equal to the delta function 6(p’—p).t However, for reasons
+that will become clear from subsequent applications, it is more natural to
+normalize the eigenfunctions of the particle momentum by the delta function
+of the momentum difference divided by 27h:
+[rere av =8 (BF)
+J Upp AV = (2mh)? 8(p' —p) (15.6)
+or, equivalently,
+(since each of the three factors in the three-dimensional delta function
+is 8{(p'2—pz)/27h] = 27h 8(p':— pz), and so on).
++ The three-dimensional function 8(a) of a vector a is defined as a product of delta functions
+of the components of the vector a: &(a) = 8(az)8(ay)8(as).

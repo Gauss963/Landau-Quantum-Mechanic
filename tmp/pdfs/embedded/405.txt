@@ -1,0 +1,118 @@
+388 
+The Theory of Symmetry 
+§97 
+T h e symmetric and antisymmetric products of the irreducible representations of the group Ο are 
+[Αι*\ = [A,2] 
+= Alt 
+4 l 
++ £\ 
+[FJ] 
+= [F**] = Αχ + Ε + F*. 
+) 
+= 
+.42, 
+l^i2} = {F22} = Λ 
+j 
+T h e symmetric products do not contain F\; hence there are no diagonal (with respect to energy) 
+matrix elements of the vector d (which is invariant under time reversal). T h e magnetic moment, 
+which changes sign under time reversal, has diagonal matrix elements for the states F\ and F*. 
+PROBLEM 2. 
+T h e same as Problem 1, but for symmetry 
+DM. 
+SOLUTION. T h e vectors d and μ have different transformation laws in the group DM-
+dj; dy~~Eu, 
+dt^A2u, 
+Mx» H-y^Fg, 
+μζ^Ά2ρ\ 
+here and in the Problems beiow, the symbol ~~ stands for the words "is transformed by the 
+representation". We have 
+EuxAle 
+- EuxA2g 
+= Eu, 
+EuxAlu 
+= EuxA2u 
+» £„ 
+/ 
+EuxEu 
+= Ale+Au+E§t 
+EuxE, 
+= Atu+Atu 
++ Eu. 
+\ 
+Hence the non-diagonal matrix elements of dx, dy are non-zero for the transitions 
+Ev*-*A\g, 
+A2g, Eg \ Eg4-*Aiu> A2ut Eu. 
+In the same way we find the selection rules 
+for dz\ 
+A\g<->Aiu \ Αι9+-+ΑιΗ 
+\ Eg*-+Eu; 
+for μΛ-> μν: 
+Eg+-*Aig, A>g, Eg \ EU*-*A\U, 
+A>v, 
+Eu\ 
+for μΣ'. 
+A\g*-*A2g\ 
+A\u*-*A2u\ 
+Eg+-+Eg \ EU+-*EU-
+T h e symmetric and antisymmetric products of the irreducible representations of the group 
+Dza are 
+[dig2] 
+= [Λι«2] = [At,*] 
+= [AU*] 
+= Alg, 
+j 
+^ 
+[Ε9η 
+= [£„*] = E, + Al9t 
+[Eg*} = { £ u2 } = A2g. 
+j 
+(
+4
+) 
+Hence we see that there are no diagonal (with respect to energy) matrix elements for any of the 
+components d; for the vector μ% there are diagonal matrix elements of μζ for transitions between 
+states belonging to a degenerate level of the type Eg or Eu. 
+PROBLEM 3. 
+Find the selection rules for the matrix elements of the electric quadrupole 
+moment tensor Qik when symmetry Ο is present. 
+SOLUTION. 
+T h e components of the tensor Qu (a symmetrical tensor with the sum Qa equal 
+to zero) with respect to group Ο are transformed by the laws 
+Qxy, Qzu Qyz~F2, 
+Qxx + *Qyy + <2|?«, 
+Qxx + ^Qyy + *Qzz~~E 
+(c - 
+eW). 
+Decomposing the direct products of F* and Ε with all the representations of the group, we find 
+the selection rules for the non-diagonal matrix elements: 
+for Qxy, 
+QIU 
+Qyz\ 
+F^Ao, 
+E, Fu F2\F2~Ai, 
+E, Fh 
+F2\ 
+for Qxx, 
+Qyy, 
+ρ „ : 
+E~AU 
+A2t E\ Fx~Flt 
+F2\F2~F2. 
+T h e diagonal matrix elements exist (as we see from (2)) in the following states: 
+for QXy, Qxt, 
+Qyt\ 
+Flt 
+F2y 
+^Qxx.Qyy.Qzz'. 
+E, Fl% 
+F2. 
+PROBLEM 4. 
+T h e same as Problem 3, but for symmetry 
+D^. 
+SOLUTION. 
+T h e transformation laws of the components Que with respect to the group 
+D34 are 
+QZZ ~Al,\ 
+Q.TX - Qyyt Qry ~Eg \ 
+QXt, 
+Qyz >-Eg. 

@@ -1,0 +1,62 @@
+§3 
+Operators 
+9 
+ing (i.e. the probability of getting the corresponding result on measurement), 
+in a system in a state with wave function Ψ, any given value fn of the quantity 
+/ . 
+For, according to what was said in the previous section, these probabili­
+ties must be determined by some expressions bilinear in Ύ and Ψ*, and 
+therefore must be bilinear in an and an*. 
+Furthermore, these expressions 
+must, of course, be positive. 
+Finally, the probability of the value fn 
+must 
+become unity if the system is in a state with wave function Ύ = Ψ Λ, and 
+must become zero if there is no term containing Ψη in the expansion (3.2) 
+of the wave function Ψ. 
+T h e only essentially positive quantity satisfying 
+these conditions is the square of the modulus of the coefficient an. 
+T h u s we 
+reach the result that the squared modulus \an\
+2 
+of each coefficient in the 
+expansion (3.2) determines the probability of the corresponding value fn of 
+the quantity / in the state with wave function Ψ. T h e sum of the probabi­
+lities of all possible values fn 
+must be equal to unity; in other words, the 
+relation 
+Σ \an\* = 1 
+(3.3) 
+tl 
+must hold. 
+If the function Ψ were not normalized, then the relation (3.3) would not 
+hold either. 
+T h e sum Σ \an\
+2 
+would then be given by some expression 
+bilinear in Ψ and Ψ*, and becoming unity when Ψ was normalized. 
+Only 
+the integral j ψψ* dq is such an expression. 
+T h u s the equation 
+Σαηαη* 
+= )ΨΨ* dq 
+(3.4) 
+must hold. 
+On the other hand, multiplying by Ψ the expansion Ψ * = Σ α Λ
+# χΓ Λ* of 
+the function Ψ * (the complex conjugate of Ύ)> and integrating, we obtain 
+| ψ ψ * dq = Σ * η · ] > Λ* Τ dq. 
+Comparing this with (3.4), we have 
+Σ an
+an* 
+= Σ an* 
+\ΨΛ·Ψά9, 
+from which we derive the following formula determining the coefficients an 
+in the expansion of the function Ψ in terms of the eigenfunctions 
+Ψη: 
+an = jWn*dq. 
+(3.5) 
+If we substitute here from (3.2), we obtain 
+from which it is evident that the eigenfunctions must satisfy the conditions 
+J > m 4 V d ? = S n m, 
+(3.6) 

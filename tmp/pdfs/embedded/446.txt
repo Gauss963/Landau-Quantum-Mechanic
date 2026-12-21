@@ -1,0 +1,52 @@
+§105 
+The classification of molecular terms 
+429 
+previous example, the rotational structure of the normal electron and 
+vibrational state of the N H 3 molecule (i.e. we suppose the electron and vibra­
+tional wave functions to be completely symmetrical). In determining the 
+symmetry of the rotational wave function, we must bear in mind that it is 
+meaningful to speak of its behaviour only with respect to rotations about axes. 
+Hence we replace the planes of symmetry by axes of symmetry of the second 
+order perpendicular to them, a reflection in a plane being equivalent to a 
+rotation about such an axis, followed by an inversion. In the present case, 
+therefore, instead of the group C 3V we have to consider the isomorphous point 
+group D 3. 
+The rotational wave functions with k = 
+are multiplied by e±2iriih'/z 
+respectively under a rotation C 3 about a vertical axis of the third order, 
+while under a rotation U2 about a horizontal axis of the second order they 
+change into each other, thus giving a two-dimensional representation of the 
+group D 3. If \k\ is not a multiple of three, this representation is irreduc­
+ible; it is E. T h e representation of the group Czv corresponding to the total 
+wave function is obtained by multiplying the character x(U2) by 1 or — 1, 
+according as the term is positive or negative. Since, however, in the repre­
+sentation Ε we have x(U2) = 0, we obtain the same representation Ε in 
+either case (but this time as a representation of the group C 3 v, and not D 3). 
+Bearing in mind the results obtained above, we thus conclude that, when \k\ 
+is not a multiple of three, both positive and negative levels are possible, with 
+nuclear statistical weights of 6 (the symmetry of the total coordinate wave 
+function being of the type E). 
+When \k\ is a multiple of three (but not zero), the rotational functions 
+give a representation (of the group D 3) with characters 
+Ε 
+2C 3 3U2 
+~2 
+2 
+6~~ 
+This representation is reducible, and divides into the representations Ait A2. 
+In order that the total wave function should belong to the representation A2 of 
+the group C 3 v, the rotational level Ax must be negative and A2 positive. 
+Thus, when \k\ is a multiple of three and not zero, both positive and negative 
+levels are possible, with nuclear statistical weights of 12 (levels of the type 
+A2). 
+Finally, only one rotational function corresponds to an angular momentum 
+component k = 0; it gives a representation with characters! 
+Ε 
+2C 3 
+3t/ 2 
+If the total wave function has the symmetry A2, its behaviour with respect to 
+inversion must therefore be given by the factor ( — 1 )
+J + 1. Thus, for k = 0, 
+f O n rotation" through an angle n% the eigenfunction of the angular m o m e n t u m 
+with 
+magnitude J and component zero is multiplied by ( — \ ) J. 

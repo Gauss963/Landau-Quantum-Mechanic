@@ -1,0 +1,47 @@
+§149 The effective retardation 633
+(136.9), in which the outgoing part consists (at infinity) only of a plane wave propagated in
+the direction of «. The function yz’ is normalized by the delta function in «/2n-space;
+hence the cross-section calculated from it will relate to d®x/(27)? or to x? de dox/(2n)3, where
+dox is an element of solid angle about the direction of the secondary electron. Thus
+4h’ nt
+= AFC le-t94109]2 dodow de,
+2 = anegil HE MIODIE dodon de,
+where do is an element of solid angle about the direction of the scattered electron, and
+Kalertee]0> = fe tetandy av = TRH),
+. whl
+a vay av’
+In [-3 fear erie 1 i(er+ 2) =).
+We effect the integration in parabolic coordinates, with the z-axis in the direction of « and
+the angle ¢ measured from the (q, ») plane:
+ata
+[15] Jexo(—biet—nbony tiny erin cong RUG 9) —HielE—o)x
+FU Lint) edge],
+ack
+where y is the angle between « and q. The integration over ¢ and 7 is easily performed by sub-
+stituting Vn cos = u, Vn sing = v, which gives
+1 a f [eae ergo xc Phils Mind) 6
+J ft [ex .
+2 IE Pl afi cos y)—A] i(x+q cosy) —AJ 1
+a
+The integral here is found from the formula (f.3) with y = 1, m= 0. The subsequent cal-
+culations, though lengthy, are elementary, and give as a result the following expression for the
+cross-section:
+. 28h’ x(g?-+ 2gx cos y-+(x?-+1) costy]
+hig? + gu cosy + 1+ x2} [9+ x)? + 1N[Q— x)? +11
+Xe /eman= idee! «441 dodo, dx.
+do
+‘The integration overall angles of emission of the secondary electron is elementary, and gives
+the distribution of scattering over directions, for a given energy $x! of the emitted electron:
+200K’ (q2-+ 4(1-+ x2) Je 2 eran Hd Keser
+de =
+Ae (aro G— IIe)
+dx.
+For q > 1, this expression has a sharp maximum at x © q; near the maximum,
+2 dedo
+oe
+Sent (14 QP
+Integrating over 0, with do = 2nq dg/k* = (2mx/k*)d(q—x), we obtain the expression
+8 dx/k*x?; this is the same as the first term in formula (148.17), as it should be.
+§149. The effective retardation
+In applications of collision theory, the calculation of the mean energy
+lost by a colliding particle is of great importance. This energy loss is con-

@@ -1,0 +1,39 @@
+392 The Theory of Symmetry 498
+are, as we know, multiplied by e/"%, where J is the component of the angular
+momentum along this axis. The transformation matrix for the functions
+dum will therefore be diagonal, with character
+J. etd=1)d — eid
+xd) = ae =
+ort
+og = SOU +e 98.3
+xX) sinks (98.3)
+With respect to inversion J, all the functions ¢y4 with different M behave
+in the same way, being multiplied by +1 or —1 according as the state of the
+atom is even or odd. Hence the character
+YD) = + (241). (98.4)
+Finally, the characters corresponding to reflection in a plane o and rotary
+reflection through an angle ¢ are found by writing these symmetry trans-
+formations as
+c=1C2, S(¢) = IC(n +4).
+Let us pause to consider also the irreducible representations of the
+axial symmetry group C,,,. This problem has, in essence, been solved when
+we ascertained the classification of the electron terms of a diatomic molecule
+having this symmetry C,,,. (i.e. when the two atoms are different). To the
+terms 0+ and 0- (with Q = 0) there correspond two one-dimensional
+irreducible representations: the unit representation Aj and the representation
+Ao, in which the base function is invariant under all rotations and changes
+sign under reflections in planes cy, while to the doubly degenerate terms with
+Q = 1, 2,... there correspond two-dimensional representations denoted by
+E,, Eo, ..... Under a rotation through an angle ¢ about the axis, the base
+functions are multiplied by e+, while on reflection in planes oy they change
+into each other. The characters of these representations are
+Cov E  2€($)_— wan
+Ay 1 1 1
+‘Aa 1 1 -1 (98.5)
+Ex 2 2 cos kp 0
++ To avoid misunderstanding, it should be emphasized that this formula corresponds to a
+parametrization of the group elements other than that by the Eulerian angles: the trans-
+formation is specified by the direction of the axis of rotation and the angle ¢ of the rotation
+about the axis. It can be shown that, with this parametrization, the integration in (98.2), for
+example, is to be taken over 2(1—cos $)d¢ do, where do is the element of solid angle for the
+direction of the axis of rotation.

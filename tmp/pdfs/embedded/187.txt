@@ -1,0 +1,63 @@
+170 
+The Quasi-Classical Case 
+§48 
+Let us once again emphasize what is obvious from the proof, namely that 
+this rule is associated with a particular boundary condition imposed on one 
+side of the turning-point, and in this sense it can be applied only in a particular 
+direction. T h e rule (47.5) is derived with the boundary condition that φ -* 0 
+into the classically inaccessible region, and must be applied to a passage from 
+the latter to the classically allowed region, as is shown by the arrow.f 
+If the classically accessible region is bounded (at χ = a) by an infinitely 
+high "potential wall", the boundary condition for the wave function at χ = a 
+is φ =s 0 (see §18). T h e quasi-classical approximation is then valid up to 
+the wall itself, and the wave function is 
+X 
+c . 1 r 
+ι 
+φ = 
+sin - I ρ dx 
+for χ < a, 
+I 
+VP 
+hJ 
+(47.6) 
+α 
+ι 
+0 = 0 
+for χ > a. 
+J 
+§48. Bohr a n d S o m m e r f e l d ' s q u a n t i z a t i o n r u l e 
+States that belong to the discrete energy spectrum are quasi-classical for 
+high values of the quantum number w, the ordinal number of the state, 
+since this gives the number of nodes of the eigenfunction (see §21), and the 
+distance between adjacent nodes is equal in order of magnitude to the de 
+Broglie wavelength. For large η this distance is small, and the wavelength is 
+therefore small in comparison with the dimensions of the region of the 
+motion. 
+Let us derive the condition which determines the quantum energy levels 
+in the quasi-classical case. T o do this we consider a finite one-dimensional 
+motion of a particle in a potential well; the classically accessible region 
+b < χ ^ a is bounded by two turning points.I 
+According to the rule (47.5), the boundary condition at χ = b gives (in the 
+region right of this point) the wave function 
+X 
+*"vh
+ct*\jii
+pdx~
+iw']'
+ 
+( 4 8 - 1
+) 
+b 
+t A passage in the opposite direction is meaningless in that even a small change of the wave 
+function on the right in (47.5) may give rise to an exponentially increasing term in the function 
+on the left. 
+J In classical mechanics, a particle in such a field would execute a periodic motion with 
+period (time taken in moving from χ « b to χ = a and back) 
+a 
+a 
+Τ - 2 J dx/υ « 
+Zmj.dxp, 
+b 
+» 
+where ν is the velocity of the particle. 

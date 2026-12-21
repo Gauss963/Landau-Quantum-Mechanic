@@ -1,0 +1,74 @@
+150 
+Perturbation Theory 
+§41 
+The limiting values of the function / ( « ) are e'A for α 
+1 and a/2tr for a ^> 1. 
+The total probability of ionization of the /C-shell is obtained by integration of aw over all 
+energies of the emergent electron. A numerical evaluation gives w = 0-65Z"2. 
+PROBLEM 5. 
+Determine the probability of emergence of an electron from the /C-shell 
+of an atom with large Ζ in α-decay of the nucleus. T h e velocity of the α-particle is small 
+t In Problems 4 and 5, atomic units are used. 
+I In the calculation it is convenient to use Coulomb units and then return to atomic units 
+in the final result. 
+PROBLEM 3. Determine the total probability of excitation and ionization of an atom of 
+hydrogen which receives a sudden "jolt" (see Problem 2). 
+SOLUTION. 
+T h e required probability can be calculated as the difference 
+1-woo » 1 - | j φο**-*·* dV\*, 
+where u>00 is the probability that the atom will remain in the ground state (0O = 
+(na9)-l/te~r,a 
+being the wave function of the ground state of the hydrogen atom, with a the Hohr radius) 
+Calculation of the integral gives 
+1-woo - 1-1/(1+1$*!*)*. 
+In the limiting case qa <^ 1 this probability tends to zero as q2a2
+% 
+while for qa ^> 1 it tends to 
+unity as 1 —(2/ge) 8. 
+PROBLEM 4. 
+Determine the probability that an electron will leave the 
+she 11 of an atom 
+with large atomic number Ζ when the nucleus undergoes 0-decay. 
+T h e velocity of the 
+)5-particle is assumed large in comparison with that of the /C-electron (A. B. Migdal and 
+E. L. Feinberg 1941). 
+SOLUTION.! 
+In the conditions stated the time taken by the 0-particle to pass through the 
+JC-shell is small compared with the period of revolution of the electron, so that the change in 
+the nuclear charge can be regarded as instantaneous. T h e perturbation is here represented 
+by the change V = 1/r in the field of the nucleus when the change in its charge is small 
+(1 compared with Z). According to (41.5) the transition probability for one of the two /C-shell 
+electrons with energy Eo = 
+— \Z2 
+(here and below we use the fact that the state of the /C-
+electrons is hydrogen-like; 
+see §74) to a state of the continuous spectrum with energy 
+Ε « \k2 in the range 6E = k ak is 
+. 
+„ 4|Γ»»|' 
+j a
+, 
+aw = 2 
+dk. 
+In the range which determines the matrix element Ko*, the important part is that of short 
+distances ( ~ 1 / Z ) from the nucleus, in which the hydrogen-like expression can again be used 
+for the wave function of a state of the continuous spectrum. T h e final state of the electron 
+must have angular momentum / = 0 (the same as that of the initial state). By means of the 
+functions Rio, and Rto (normalized on the Λ/2ττ scale), derived in §36 and formula (f.3) in the 
+Mathematical Appendices we findj 
+/1 \ 
+4 V(2nk) 
+(1 + ikjZY"*( 1 - 
+ikizym* 
+W o * 
+" V(l-.f-2»*'*) 
+l+*2/Z2 
+and, since 
+|(1 + ια)ί/«|2 « exp[-(2/<x) tan"1*], 
+we obtain 
+finally 
+d«- « — _ — / ( A / Z ) A dA, 
+with 
+/ w - 
+i T 7 ^ c x p [- ( 4 / e ) t a n
+" l e l-

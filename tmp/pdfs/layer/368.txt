@@ -1,0 +1,37 @@
+§90 Pre-dissociation 351
+the curves a and b. They are solutions of the equations
+(Bot P)ypa,v = Ua,rlt)pa,o.
+in which ¢ is a parameter. The solution of equation (90.13) is sought in the
+form
+¥ = alta + H(0)do. (90.14)
+If the equation is solved with the boundary condition a = 1, 6 = 0 as
+t + — 0, then |A(:0)|? gives the probability that the molecule enters the
+state yp, representing a transition from curve a to curve 4, as the nuclei
+pass through the point r = ro. Similarly, |a(oo)|? = 1—|b(co)|? is the
+probability that the molecule remains on the curve a. A transition from
+curve a to curve b in a twofold passage through the point ro (as the nuclei
+approach and then recede) can occur in two ways: a +b +6 (with the
+transition | -> 1’ as they approach and the molecule remaining on the curve
+1'2 as they recede), or a + a@ > 5 (with 1 + 2’ as they approach and 2’ + 2
+as they recede). Hence the required probability for such a transition is
+w = 2|b( 20)|?[1 —|6( 0)}*], (90.15)
+where we have used the fact that the transition probability in a passage
+through the point r = 79 is of course independent of the direction of motion.
+The value of 4( 20) can be found by the method described in §53, without
+making direct use of (90.13).t To do so, we note that the curves of Ua(t) and
+U)(t) intersect at the imaginary points
+| ;
+tol) = —— tL = . 90.16)
+0 +h Fe tito ( )
+For large negative t, the coefficient a(t) in (90.14) has a form that is “‘quasi-
+classical with respect to time’’:
+a(t) = exp eal Ua(t) at.
+myo
+Let us now move from the left half of the real axis in the plane of the complex
+variable ¢ to the right half along a contour on which the “‘quasi-classicality”’
++ In §53 the process was assumed to be entirely adiabatic, and accordingly its probability
+was found to be exponentially small. In the present case, however, this condition may be
+violated when the nuclei are in the immediate neighbourhood of the point ro, if their velocity
+vis not sufficiently small. However, it is clear from the analysis in §§52 and 53 that only the
+adiabaticity for large |t|, and the possibility of considering just two levels in the system, are
+important as regards the applicability of the method itself.

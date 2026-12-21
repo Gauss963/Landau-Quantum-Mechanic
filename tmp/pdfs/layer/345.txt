@@ -1,0 +1,48 @@
+328 The Diatomic Molecule §84
+The values J = K, K+1 correspond to the three components Ex of t!e triplet 3£(S = 1).
+For the intervals between these components we find
+K+1 .
+Era Ex = —3q a Exai ~ Ex = 9
+2
+ProBLem 2. Determine the energy of a doublet term (with A#0) for cases intermediate
+between a and 6 (E. Hill and J. H. van Vleck 1928).
+SoLUTION. Since the rotational energy and the energy of the spin-axis interaction are
+supposed of the same order of magnitude, they must be considered together in perturbation
+theory, so that the perturbation operator is of the formt
+= BR +An.§.
+As wave functions in the zero-order approximation it is convenient to use those of states in
+which the angular momenta K and J have definite values (i.e. those of case b). Since S = }
+for a doublet term, the quantum number K, for a given J, can take the values K = J+}.
+To construct the secular equation, we must calculate the matrix elements <nSKJ|V|nSK'J>
+(n denoting the assembly of quantum numbers defining the electron term) where K,K’ take
+the above values. The matrix of the operator R? is diagonal; the diagonal elements are
+K(K+1). The matrix elements of n..S are calculated from the general formula (109.5), in
+which we must put j, = S.J; = K; the reduced matrix elements of m are given by (87.4).
+Calculation gives the secular equa
+in
+| BUFDUFD—AM ENE” ANU HYI-ANI +N
+AMISH AAV QH1) BANU =H +4,A/2) +1) E
+Solving this equation and adding E") to the unperturbed energy, we have
+E = U,tho(e+2)+B I J+) 1B + P-A BANAL);
+a constant 4B, is included in Us. The inequality Ae 5> B,J corresponds to case a, and the
+‘opposite one to case b.
+ProBLeM 3. Determine the intervals between the components of a triplet level *Z in a
+case intermediate between a and b.
+SoLUuTION. As in Problem 2, the rotational energy and the energy of the spin-spin inter-
+action are considered together in the perturbation theory. The perturbation operator is of
+the form
+D = BR +0(n.8).
+As wave functions in the zero-order approximation we use those of case b. The matrix elements
+<Kin . S|K’> (we omit all suffixes with respect to which the matrix is diagonal) are again
+calculated from (109.5) and (87.4), this time with A = 0, S = 1. The non-zero elements are
+of the form
+Jin. SJ=1) = VIT+ 240), Jim. SI +1) = V2 +1))-
+For a given J, the number K can take the values K = J, J+1. For the matrix elements
+<KIVIK’> we find
+IFIP = BJU +1) +00 J-MVIJ~1) = BAJ= MJ tal +12) +1),
+StMVIJH1) = BAS +1 +2)4 eS (2) +1),
+O-MVI +1) = J+ VI =1> = ev + I(2s+))-
++ The averaging with respect to vibrations must be done before that with respect to
+rotation. Hence, restricting ourselves to the first terms of the expansions in ¢, we have
+replaced the functions B(r) and A(r) by the values B, and A,, and the unperturbed energy
+levels are EO) = Upt+hwev+4).

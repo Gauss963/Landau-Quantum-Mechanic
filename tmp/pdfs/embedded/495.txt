@@ -1,0 +1,48 @@
+478 
+Nuclear Structure 
+§ 117 
+This expression can be written in the identical form 
+£ = E ( J + T £) / P+ I ( * - r c) / „ 
+= * Σ ( / ρ+ / η) + Σ(Λ-/ η)ί {, 
+(116.5) 
+where the summation in each term is over all nucleons (both protons and 
+neutrons). The first term in (116.5) is a scalar; the second is the ζ-component 
+of a vector in isotopic space. The same selection rules therefore apply to them, 
+with respect to the isotopic spin, as to scalars and vectors in ordinary space 
+with respect to the orbital angular momentum (see §29): the isotopic scalar 
+allows only transitions without change of T\ the ζ-component of the isotopic 
+vector has matrix elements only for transitions in which Δ Τ = 0 or ± 1, 
+and in addition transitions with Δ Γ = 0 are forbidden between states with 
+Tr = 0, i.e. systems with the same number of neutrons and protons; the 
+latter rule follows from the fact that the matrix element of a transition with 
+Δ Γ = 0 is proportional to Τζ (see (29.7)). 
+For example, for the dipole moment of the nucleus the quantities fv 
+are 
+the products ex, and fn 
+= 0. T h e first term in (116.5) is then 
+ieLr = (e/2m) Στητ, 
+is therefore proportional to the radius vector of the centre of mass, and can 
+be made to vanish by a suitable choice of the origin. T h u s the dipole moment 
+of the nucleus reduces to the ζ-component of the isotopic vector. 
+§117, Nuclear forces 
+The principal characteristic of the specifically nuclear forces which act 
+between nucleons is their short range of action: they decrease exponentially 
+at distances of the order of 1 0 ~
+13 cm. 
+In the non-relativistic limit we can say that nuclear forces are independent 
+of the velocities of the nucleons and have a potential; the velocities of the 
+nucleons in the nucleus are about one-quarter of the velocity of light (see 
+below). T h e potential energy U of the interaction of two nucleons depends 
+not only on the distance r between them but also quite strongly on their spins.f 
+The precise dependence on r could, of course, be established only by a 
+consistent theory of nuclear forces. T h e nature of the spin dependence, 
+however, can be found from simple considerations based on the properties of 
+spin operators. 
+We have at our disposal only three vectors on which the interaction energy 
+U can depend: the unit vector η in the direction of the radius vector between 
+the two nucleons, and their spins Si and S2. According to the general proper­
+ties of an operator of spin \, any function of it reduces to a linear function 
+(§55). It must also be taken into account that the product n.s is not a true 
+scalar but a pseudoscalar (since η is a polar vector and s an axial vector). 
+t In this respect the interaction of nucleons differs considerably from the interaction of 
+electrons, for which the spin-spin interaction is purely relativistic and is small (in atoms). 

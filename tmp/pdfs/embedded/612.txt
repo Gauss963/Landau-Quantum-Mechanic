@@ -1,0 +1,48 @@
+CHAPTER XVIII 
+I N E L A S T I C 
+C O L L I S I O N S 
+§142. Elastic scattering in the presence of inelastic processes 
+COLLISIONS are said to be inelastic when they are accompanied by a change 
+in the internal state of the colliding particles. Here we understand "a change 
+in the internal state" in the widest sense; in particular, the very nature of 
+the particles may be altered. For example, the change may consist in the 
+excitation or ionization of atoms, the excitation or disintegration of nuclei, 
+and so on. Where a collision (e.g. a nuclear reaction) may be accompanied 
+by various physical processes, these are referred to as various channels of the 
+reaction. 
+T h e existence of inelastic channels has a certain effect on the properties 
+of elastic scattering also. 
+In the general case where various reaction channels exist, the asymptotic 
+expression for the wave function of the system of colliding particles is a sum, 
+with one term corresponding to each possible channel. Among these there is, 
+in particular, a term describing the particles in the original unchanged state 
+(the input channel). This is the product of the wave functions of the internal 
+state of the particles and a function describing their relative motion (in a 
+coordinate system where their centre of mass is at rest). T h e latter function 
+is the one of interest here; we shall denote it by φ, and seek its asymptotic 
+form. 
+T h e wave function φ in the input channel consists of an incident plane 
+wave and an outgoing spherical wave corresponding to elastic scattering. It 
+can also be represented as the sum of an ingoing and an outgoing wave, as 
+in §123. T h e difference is that the asymptotic expression for the radial 
+functions Ri(r) 
+cannot be taken in the form of the stationary wave. 
+T h e 
+stationary wave is the sum of ingoing and outgoing waves of equal amplitude. 
+In purely elastic scattering this corresponds to the physical significance of 
+the problem, but when there are inelastic channels the amplitude of the out­
+going wave must be less than that of the ingoing wave. The asymptotic 
+expression for φ will therefore be given by formula (123.9): 
+except that the Si are no longer given by (123.10), but are certain quantities, 
+in general complex, with moduli less than unity. 
+T h e elastic scattering 
+(142.1) 
+595 
+ι 
+0
+0 
+ψ = — 
+V ( 2 / + l)P,(cos 0 ) [ ( - l ) «
++ l* - ' * ' + S£*'*'] f 
+2ikr Zw 
+1-0 

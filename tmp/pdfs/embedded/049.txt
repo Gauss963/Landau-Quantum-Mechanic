@@ -1,0 +1,59 @@
+32 
+Energy and Momentum 
+§11 
+we consequently have 
+fnm=fmn* 
+(11.10) 
+(/mn* stands for ( / m n)
+#) . 
+Such matrices, like the corresponding operators, 
+are said to be Hermitian. 
+Matrix elements with η = m are called diagonal elements. These are 
+independent of time, and (11.10) shows that they are real. T h e element fnn 
+is the mean value of the q u a n t i t y / i n the state ψη. 
+It is not difficult to obtain the 'multiplication rule" for matrices. T o do 
+so, we first observe that the formula 
+ΙΦη = £/ m n0 m 
+(11.11) 
+holds. This is simply the expansion of the function /φη in terms of the func­
+tions <£m, the coefficients being determined in accordance with the general 
+formula (3.5). 
+Remembering this formula, let us write down the result of 
+the product of two operators acting on the function φη: 
+ΙέΦη =/(έΦη) = /Σ^ η0» = ^gknfyk 
+=£gknfmdm. 
+Κ 
+Κ 
+ΚΛΠ 
+Since, on the other hand, we must have 
+/ξΦη = Σ U2?)mn0m, 
+τη 
+we arrive at the result that the matrix elements of the product fg are deter­
+mined by the formula 
+(fg)mn 
+= f/mfcfti- 
+( 1 U 2 ) 
+This rule is the same as that used in mathematics for the multiplication of 
+matrices: the rows of the first matrix in the product are multiplied by the 
+columns of the second matrix. 
+If the matrix is given, then so is the operator itself. In particular, if the 
+matrix is given, it is in principle possible to determine the eigenvalues of the 
+physical quantity concerned and the corresponding eigenfunctions. 
+We shall now consider the values of all quantities at some definite instant, 
+and expand an arbitrary wave function Ψ (at that instant) in terms of the 
+eigenfunctions of the Hamiltonian, i.e. of the wave functions φΜ of the 
+stationary states (these wave functions are independent of time). 
+Ψ = Σ cj,my 
+(11.13) 
+τη 
+where the expansion coefficients are denoted by cm. We substitute this expan­
+sion in the equation /ψ = / Ψ which determines the eigenvalues and eigen­
+functions of the quantity / . We have 
+£ U / 0 m ) = / S ^ m . 
+τη 
+fn 
+We multiply both sides of this equation by φη* and integrate over q. Each 
+of the integrals J φη*}φη dq on the left-hand side of the equation is the cor­
+responding matrix element fnm. 
+On the right-hand side, all the integrals 
+/ Φη*Φτη with m Φ η vanish by virtue of the orthogonality of the functions 

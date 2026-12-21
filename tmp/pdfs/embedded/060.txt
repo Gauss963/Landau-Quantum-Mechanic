@@ -1,0 +1,55 @@
+§15 
+Momentum 
+43 
+i.e. in the classical approximation the effect of the operator β reduces to 
+multiplication by V S . T h e gradient V S of the action is the classical 
+momentum ρ of the particle (see Mechanics, §43). 
+It is easy to see that the operator (15.2) is Hermitian, as it should be. 
+For, with arbitrary functions φ(χ) and φ(χ) which vanish at infinity, we have 
+J ΦΡ dx = - ih j ^ 
+d* = ih J φ^ dx = j φ$> 9·φ dx, 
+and this is the condition that the operator should be Hermitian. 
+Since the result of differentiating functions with respect to two different 
+variables is independent of the order of differentiation, it is clear that the 
+operators of the three components of momentum commute with one another: 
+J A - W . - o , 
+M.-M.-o9 
+M - A k - o . 
+(15.3) 
+This means that all three components of the momentum of a particle can 
+simultaneously have definite values. 
+Let us find the eigenfunctions and eigenvalues of the momentum operators. 
+They are determined by the vector equation 
+-ίΗνψ 
+= ρφ. 
+(15.4) 
+T h e solutions are of the form 
+φ = CJ*****, 
+(15.5) 
+where C is a constant. 
+If all three components of the momentum are given 
+simultaneously, we see that this completely determines the wave function 
+of the particle. In other words, the quantities pXtpy, 
+pz form one of the poss­
+ible complete sets of physical quantities for a particle. Their eigenvalues 
+form a continuous spectrum extending from — oo to + oo. 
+According to the rule (5.4) for normalizing the eigenfunctions of a con­
+tinuous spectrum, the integral J φ*ρφρ 
+dV taken over all space (dV = dx 
+dy dz) must be equal to the delta function δ(ρ' —p).f However, for reasons 
+that will become clear from subsequent applications, it is more natural to 
+normalize the eigenfunctions of the particle momentum by the delta function 
+of the momentum difference divided by 2nh: 
+j ^ „ r : » ( E = E ) . 
+or, equivalently, 
+/ φ9··φρ 
+dV = (2πΑ)3 δ(ρ' - ρ ) 
+(15.6) 
+(since each of the three factors in the three-dimensional delta function 
+is &[(p'x-px)l2nh] 
+= 2nh S{p'x-px), 
+and so on). 
+t T h e three-dimensional function 5(a) of a vector a is defined as a product of delta functions 
+of the components of the vector a: 5(a) 
+= 
+8(ax)8(ay)8(at). 

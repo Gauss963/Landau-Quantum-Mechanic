@@ -1,0 +1,41 @@
+§134 Resonance at a quasi-discrete level 561
+radial part of the wave function in the form (128.1):
+R= ~[ ace yx0(- vow) + B(Eexp(“—"*) 1, (134.3)
+and regard E as a complex variable. For real positive E,
+1
+Ri = ~[A(E e+ Bier], k= V2mEYA, (134.4)
+r
+and A,(E) = B,*(E) (see (128.3), (128.4)); the function B,(£) is here taken
+on the upper edge of a cut along the right half of the real axis.
+The condition which determines the complex eigenvalues of the energy
+consists in the absence of an ingoing wave from the asymptotic expression
+(134.3). This means that for E = Eo—}iI the coefficient B,(E) must vanish:
+Bi(Eo-iT) = 0. (134.5)
+Thus the quasi-discrete energy levels, like the true discrete levels, are zeros
+of the function B,(E). However, unlike the zeros which correspond to true
+levels, they do not lie on the physical sheet: in writing the condition (134.5)
+we have assumed that the required wave function of the quasi-stationary
+state arises from the same term in (134.3), which is an outgoing wave (~eé#r)
+when E > 0 also (in (134.4)). But the point E = Ey—4iT lies below the
+positive real axis. This point can be reached from the upper edge of the cut
+(where the coefficients in (134.4) are defined), without leaving the physical
+sheet, only by passing round the point E = 0. Then »/—E changes sign,
+so that the outgoing wave becomes an ingoing one. Consequently, to pre-
+serve the outgoing wave the point must be reached by going directly down
+through the cut, on to another, non-physical, sheet.
+Let us now consider real positive energy values close to the quasi-discrete
+level (assuming, of course, that I’ is small, since otherwise no such close
+values could exist). Expanding the function B,(E) in powers of the difference
+E-(Eo—}iT) and taking only the first-order term, we have
+BYE) = (E—Eo+tiT yh, (134.6)
+where 6; is a constant. Substituting in (134.4), we obtain the following
+expression for the wave function of a state close to the quasi-stationary state:
+Ry = “{(E—Eo—HTyyPettt + (E— Ep + The, (134.7)
+7
+The phase 8; of this function is given by
+E-Eo-}T
+E—Ey+}iT
+C28 = 6218,"
+T
+= aun(1- =), (134.8)
+E-Eo+47.

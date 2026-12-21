@@ -1,0 +1,53 @@
+§23 
+The linear oscillator 
+73 
+(taking values from 0 to oo) and the notation (we consider the discrete spectrum, so that 
+E<0) 
+ι - V(-2m£)/«A, 
+η - ν(2*Λ)/«Λ-(ι+1). 
+(1) 
+Schrodinger's equation then takes the form 
+A s £ - * oo, the function φ behaves asymptotically as · ± hi, while as f 
+0 it is proportional to 
+£±'. 
+From considerations of fini tenets we must choose the solution which behaves as e~ht 
+as ξ -*· oo and as ( ' a s £ - • ( ) . 
+W e make the substitution 
+φ « 
+V»(0 
+and obtain for w the equation 
+£ w " + ( 2 * + l - f ) w ' + n w «-0, 
+(2) 
+which has to be solved with the conditions that to is finite as £ 
+0, while as £ 
+oo, w tends 
+to infinity not more rapidly than every finite power of f. 
+Equation (2) is the equation for a 
+confluent hypergeometric function (see §d of the Mathematical Appendices): 
+* « £ ( - « , 2H-l.fi. 
+A solution satisfying the required conditions is obtained for non-negative integral η (when 
+the function F reduces to a polynomial). 
+According to the definitions (1), we thus obtain 
+for the energy levels the values 
+r 
+oJi 
+η* 
+where η takes positive integral values from zero to the greatest value for which y/{2mA)i%h 
+> 
+n + i (so that the parameter s is positive in accordance with its definition). 
+T h u s the discrete 
+spectrum contains only a limited number of levels. If V(2mA)/ah 
+< i , there is no discrete 
+spectrum at all. 
+Uix) 
+F I G . 
+4 
+PROBLEM 5. T h e same as Problem 4 , but with U = — {/0/cosh* OLX (Fig. 4 ) . 
+SOLUTION. 
+T h e spectrum of positive eigenvalues of the energy is continuous, while that of 
+negative values is discrete; we shall consider the latter. Schrodinger's equation is 
+dV 2m/ 
+U9 
+\ 
+— + — ( £ + 
+— U = 0. 

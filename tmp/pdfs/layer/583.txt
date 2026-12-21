@@ -1,0 +1,42 @@
+566 Elastic Collisions §135
+which, by introducing the new variable », = tky, can be reduced to the
+equation for a confluent hypergeometric function with parameters « = —i/k,
+y = 1. We have to choose that solution of equation (135.6) which, on being
+multiplied by f,(£), contains only an outgoing (i.e. scattered) and not an
+ingoing spherical wave. This solution is the function
+w = constant x F(—i/k, 1, kn).
+Thus, on assembling the expressions obtained, we find the following exact
+solution of Schrédinger’s equation, describing the scattering:
+pe = em 2RD (1 4-i/h)etkle-0/2F(—i/h, 1, thn). (135.7)
+We have chosen the normalization constant in such that the incident plane
+wave has unit amplitude (see below).
+In order to separate the incident and scattered waves in this function, we
+must consider its form at large distances from the scattering centre. Using
+the first two terms of the asymptotic expansion fformula (d.14)) for the con-
+fluent hypergeometric function, we have for large
+can, 1), enti en
+F(—ijk, 1, thy)
+PU+Ha)\ "ik J” P(—i/k) ihn
+en tk 1 (i[k)er 2 etn
+= 1+ ) elt 1k) logtk n) eit /k) loge 9),
+TU+i/A)\ aR Tih) iky
+Substituting this in (135.7) and changing to spherical polar coordinates
+(€-9 = 22,9 = r—z = r(1—cos 8), we have the following final asymptotic
+expression for the wave function:
+1 S(8)
+= | 1 -}——_—_—____ J et kez +t /&) logtkr -kr cos 6). ——_* phe 4 /k) log(2kr) .
+¥ [+ saree | en eter in ee, (135.8)
+where
+T(1+i/k)
+8) = ————e 424 /) log sing/2 _-__ a)
+IO) =~ aan” Baa (135.9)
+The first term in (135.8) represents the incident wave. We see that, in
+consequence of the slow decrease of the Coulomb field, the plane wave is
+distorted even at large distances from the centre, as is shown by the presence
+of the logarithmic term in the phase and of the 1/r term in the amplitude.t
+The distorting logarithmic term in the phase is found also in the scattered
++The origin of this distortion may be elucidated classically. If we consider a family of
+classical Coulomb hyperbolic paths with the same direction of incidence (parallel to the
+2-axis), the equation of the surface normal to them at large distances from the scattering centre
+(z+— 0) is easily shown to tend to 2+h-? log k(r—2) = constant, not = = constant. This
+is the surface of constant phase of the incident wave in (135.8)

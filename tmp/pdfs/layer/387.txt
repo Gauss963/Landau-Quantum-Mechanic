@@ -1,0 +1,42 @@
+370 The Theory of Symmetry 994
+obtained by adding to the group O a centre of symmetry: O, = OxC;.
+The axes of the third order in the group O are thereby converted into rotary
+reflection axes of the sixth order (the spatial diagonals of the cube); in
+addition, another six planes of symmetry appear, passing through each pair
+of opposite edges, and three planes parallel to the faces of the cube (Fig.
+40). The group contains 48 elements divided among ten classes, which
+Wp,“ 71
+/ '
+!
+!
+t !
+i |
+Y Bes tes
+H /
+Vv 7
+Cy
+Fic. 40
+can be at once obtained from those of the group O; five classes are the same
+as those of the group O, while the remainder are: /, eight rotary-reflection
+transformations Sg and S65, six rotary-reflection transformations Cyan,
+C,?0, about axes of the fourth order, three reflections o, in planes horizontal
+with respect to the axes of the fourth order, and six reflections o, in planes
+vertical with respect to these axes.
+XIII, XIV. The groups Y, Y, (the icosahedron groups)
+These groups occur only exceptionally in Nature as symmetry groups of
+molecules. Hence we shall here only mention that Y is a group of 60 rotations
+about the axes of symmetry of the icosahedron (a regular solid with twenty
+triangular faces) or of the pentagonal dodecahedron (a regular solid with
+twelve pentagonal faces); there are six axes of the fifth order, ten of the
+third and fifteen of the second. The group Yj is obtained by adding a centre
+of symmetry: Y, = ¥ x Cj, and is the complete group of symmetry trans-
+formations of the above-mentioned polyhedra.
+This exhausts all possible types of point group containing a finite number
+of elements. In addition, we must consider-what are called continuous point
+groups, which contain an infinite number of elements. This we shall do in
+§98.
+§94. Representations of groups
+Let us consider any symmetry group, and let ¥, be some one-valued func-
+tion of the coordinates in the configuration space of the physical system
+concerned. Under the transformation of the coordinate system which
+corresponds to an element G of the group, this function is changed into

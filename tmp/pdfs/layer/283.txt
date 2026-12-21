@@ -1,0 +1,31 @@
+266 The Atom ql
+the electrons is therefore
+f= 4 [tend
+=42 [2av—4 foray
+(where ¢ has been expressed in terms of n by means of (70.3)). The energy Uen of the
+interaction between the electrons and the nucleus and their kinetic energy T are therefore
+Un = -2{ "av,
+raf fin ser
+=3 ane fnvaav.
+Comparing these expressions with the previous equation, we find
+Une = —Uen~ AT.
+According to the virial theorem (see Mechanics, §10), for a system of particles interacting
+according to Coulomb's law we have 27 = —U = — Uen—Uee. Thus finally
+Use = = 4U en.
+§71. Wave functions of the outer electrons near the nucleus
+We have seen, on the basis of the Thomas-fermi model, that the outer
+electrons in complex atoms (Z large) are mainly at distances r ~ 1 from the
+nucleus.t A number of properties of atoms, however, depend significantly
+on the electron density near the nucleus; such properties will be considered
+in §§72 and 120. To determine the order of magnitude of this density we
+may examine the variation of the wave function ¢(r) of the electron in the
+atom when r varies from large (r ~ 1) to small distances.
+In the region r ~ 1, the field of the nucleus is screened by the remaining
+electrons, so that the potential energy U(r) ~ 1/r ~ 1. The energy of the
+electron level in this field E ~ 1. At distances of the order of the Bohr
+radius in the field of a charge Z, r ~ 1/Z, the field of the nucleus may be
+regarded as unscreened, and U = — Z/r. In the transitional region, 1/Z < r
+< 1, the potential energy | U | is large compared with the electron energy E,
+and the condition
+3G \~$ ar “ae
+t In this section we use atomic units.

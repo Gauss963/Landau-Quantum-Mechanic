@@ -1,0 +1,90 @@
+582 
+Elastic Collisions 
+§139 
+that, in the Thomas-Fermi model, n(r) has the form 
+»(r) = 
+Z*f(rZit*lb); 
+all quantities in this and the following formulae are measured in atomic units. 
+It is easy to see that the integral (139.3), when calculated with such a function 
+n(r), will contain q only in the combination g Z ~
+1 / 3: 
+F(q) = Z ^ Z - i / 3 ) . 
+(139.9) 
+Table 11 gives, for reference, the valoes of the function 
+which holds 
+for all atoms.f 
+T A B L E 11 
+The atomic form factor on the Thomas-Fermi model 
+X 
+*W ' 
+X 
+*(*) 
+X 
+«*) 
+0 
+1 0 0 0 
+1 0 8 
+0-422 
+2 1 7 
+0-224 
+0 1 5 
+0-922 
+1 24 
+0-378 
+2-32 
+0-205 
+0-31 
+0-796 
+1-39 
+0 3 4 2 
+2-48 
+0 1 8 9 
+0-46 
+0-684 
+1-55 
+0-309 
+2-64 
+0 1 7 5 
+0-62 
+0-589 
+1-70 
+0-284 
+2-79 
+0 1 6 7 
+0 7 7 
+0-522 
+1-86 
+0-264 
+2-94 
+0 1 5 6 
+0-93 
+0-469 
+2 0 2 
+0-240 
+With the atomic form factor (139.9), the cross-section (139.4) will have the 
+form 
+da = (4Z2/?4)[l-oXfyZ-i/3)]2 do = Ζ**Φ(Ζ-ν*Ό s i n ^ ) do, (139.10) 
+where Φ(χ) is a new function holding for all atoms. T h e total cross-section 
+may be obtained by integration. T h e chief part in the integral is played by the 
+range of small θ-. Hence we can write 
+d a « Ζ2/3φ(Ζ-ι/Η;θ/2)27Γθ d&, 
+and extend the integration over $ to infinity: 
+oo 
+oo 
+α = 2πΖ2/3 jφ(Ζ-ι/^θ/2)θ 
+d£ = (8ir/t>*)Z«/3 j χΦ(χ) dx. 
+0 
+0 
+Thus α is of the form 
+α = constant χ Z
+4/
+3/t>
+2. 
+(139.11) 
+Similarly, it is easy to see that the constant γ in formula (139.8) will be 
+proportional to Z ~
+1 / 3. 
+t It must be borne in mind that this formula is not applicable for small q> since the integral 
+of nr* cannot in practice be calculated by the Thomas-Fermi method (see the third note to 
+§113). It should also be mentioned that the Thomas-Fermi model does not represent the 
+individual properties of atoms or their systematic variation with atomic number. 

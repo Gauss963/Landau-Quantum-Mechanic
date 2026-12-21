@@ -1,0 +1,53 @@
+§105 
+The classification of molecular terms 
+425 
+between three mutually degenerate states. In accordance with the number of 
+these states, this operator must have the form ζί, where i is the operator of 
+an angular momentum of unity (for which 2/4-1 « 3) and ζ is a constant 
+characterizing the vibrational level in question. 
+T h e Hamiltonian of the 
+rotational motion of the molecule is 
+i?rot = (A 2/2/)(J-J^))2 
+and, after averaging, becomes the operator 
+. 
+A* 
+A V " 
+A2 
+. 
+f 
+#rot β ^ p J 2" f - — J < v > 2- — ^ J . i - 
+(104.8) 
+T h e eigenvalues of the first term give the ordinary rotational energy (103.4); 
+the second term gives an unimportant constant, which does not depend on the 
+rotational quantum number. T h e last term in (104.8) gives the desired energy 
+of the Coriolis splitting of the vibrational level. T h e eigenvalues of the 
+quantity J . 1 are calculated in the usual way; it has (for a given J) three 
+different values corresponding to the values / + 1 , / — 1 , / 
+of the vector 
+J + l. T h e result is 
+£Cor(^i)= -Λ2ζ//7, 
+£ σ ο^ - 1 > = Λ 2 ζ (/ + 1 ) / / , 
+Ecor{J) 
+=Α2ζ/7. 
+(104.9) 
+§105. T h e classification of m o l e c u l a r t e r m s 
+T h e wave function of a molecule is the product of the electron wave func­
+tion, the wave function of the vibrational motion of the nuclei, and the rota­
+tional wave function. We have already discussed the classification and types 
+of symmetry of these functions separately. 
+It now remains to examine 
+the question of the classification of molecular terms as a whole, i.e. of the 
+possible symmetry of the total wave function. 
+It is clear that, if the symmetry of all three factors with respect to some 
+transformation is given, the symmetry of the product with respect to that 
+transformation is determined. For a complete description of the symmetry of 
+the state, we must also specify the behaviour of the total wave function when 
+the coordinates of all the particles in the molecule (electrons and nuclei) 
+are inverted simultaneously. 
+T h e state is said to be negative or positive, 
+according as the wave function does or does not change sign under this 
+transformation.! 
+It must be remembered, however, that the characterization of the state 
+with respect to inversion is significant only for molecules which do not 
+t We use the same customary, though unfortunate, terminology as for diatomic molecules 
+(§86). 

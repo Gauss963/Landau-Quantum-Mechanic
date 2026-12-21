@@ -1,0 +1,36 @@
+§e The hypergeometric function 663
+For positive integral y, the second term in the general solution (d.4)
+of equation (d.2) is either the same as the first term (if y = 1) or meaningless
+(if y > 1). In this case we can take, as a set of two linearly independent
+solutions, the two terms in formula (d.14), i.e. the integrals (d.8) taken along
+the contours C, and C, (these contours, like C, satisfy the required conditions,
+so that the integrals along them are solutions of equation (d.2)). The asymp-
+totic form of these solutions is given by the formulae already obtained; it
+remains for us to find their expansion in ascending powers of z. To do this,
+we start from equation (d.14) and the analogous equation for the function
+zi-y F(a—y+1, 2—y, 2). From these two equations we express
+G(a,a—y+1, —2) in terms of F(a, y, z) and F(x—y+1, 2—y, 2); we then
+put y=pte (p being a positive integer), and pass to the limit « > 0,
+resolving the indeterminacy by L’Hospital’s rule. A fairly lengthy calcula-
+tion gives the following expansion:
+sinza.T(p—a)
+Ee
+G(a,a—pt1,—-2) = — =h(p)
+Pip IPat eMart) Ket),
+x (logs. F(a,p,2)+ >
+T(a)P(s+p)P(s+1)
+eh OP@—SIT(0)
++Sem rea om
+where y denotes the logarithmic derivative of the gamma function: ¢(«)
+= I'(a)/T(«).
+§e. The hypergeometric function
+The hypergeometric function is defined in the circle |z| < 1 by the series
+1 1) 2%
+Fla,Bys2) = 14.2% 2 set )B(B+1) 2'
+yu yyth way
+and for |2| > 1 it is obtained by analytical continuation of this series (see
+(e.6)). The hypergeometric function is a particular integral of the differential
+equation
+2(1—2)u"-+[y—(@+8-+1)z]0’ —afu = 0. (e.2)
+The parameters « and f are arbitrary, while y # 0, —1, —2,.... The
+function F(a, B, y, z) is evidently symmetrical with respect to the parameters

@@ -1,0 +1,37 @@
+48 Energy and Momentum §16
+If this quadratic (in «) trinomial is positive for all a, its discriminant must be
+negative, which gives the inequality
+3x Spz > 4h. (16.7)
+The least possible value of the product is 44, and occurs for wave packets with
+wave functions of the form
+y=
+1 t x?
+Garr en? (jP" ~ zie) (68)
+where po and 8x are constants. The probabilities of the various values of the
+coordinates in such a state are
+1 x?
+WP? = Tay ae oP (-zes3)
+and thus have a Gaussian distribution about the origin (the mean value ¥ = 0)
+with standard deviation 5x. The wave function in the momentum represen-
+tation is
+©
+a2) = | Harmon de.
+°
+Calculation of the integral gives
+a(pz) = constant x exp [-Gereamee"),
+The distribution of probabilities of values of the momentum, |a(pz)|?, is also
+Gaussian about the mean value pz = po, with standard deviation 6p, =
+h/25x, so that the product 5pz4x is indeed }h.
+Finally, we shall derive another useful relation. Let fand g be two physical
+quantities whose operators obey the commutation rule
+ib-if = ine, (16:9)
+where é is the operator of some physical quantity c. On the right-hand side
+of the equation the factor A is introduced in accordance with the fact that in
+the classical limit (i.e. as A > 0) all operators of physical quantities reduce
+to multiplication by these quantities and commute with one another. Thus,
+in the “‘quasi-classical” case, we can, to a first approximation, regard the right-
+hand side of equation (16.9) as being zero. In the next approximation, the
+operator ¢ can be replaced by the operator of simple multiplication by the
+quantity c. We then have
+Se-&f = —ihe.
+This equation is exactly analogous to the relation fx —xf, = —ih, the only

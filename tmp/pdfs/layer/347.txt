@@ -1,0 +1,47 @@
+330 The Diatomic Molecule §85
+As the distance r between the nuclei increases, the interaction between the
+atoms is diminished, and finally becomes small compared with the spin-orbit
+interaction within the atoms. Hence, if we consider the electron terms for
+fairly large r, we shall have case c. This must be borne in mind when
+ascertaining the relation between the electron terms of the molecule and the
+states of the atoms obtained as r + oc. In §80 we have already discussed this
+relation, neglecting the spin-orbit interaction. When the fine structure of
+the terms is included, there arises also the question of the relation between
+the values J, and /, of the total angular momenta of the isolated atoms and
+the values of the quantum number Q for the molecule. We shall give the
+results here, without reiterating arguments which are entirely similar to those
+of §80.
+If the molecule consists of different atoms, the possible values oft |Q;
+obtained on combining atoms with angular momenta /,, /2 (/, > /s) are
+given by the same table (80.1), in which we must put /,, /2 in place of Ly, Ly,
+and |Q| in place of A. The only difference is that, for half-integral J, +],
+the smallest value of |{2| is not zero as shown in the table, but 3. For integral
+Ji+Jz, on the other hand, there are 2J,+1 terms with Q = 0, for which (as
+for < terms when the fine structure is neglected) we have to decide the
+question of sign. If J, and J, are each half-integral, the number 2/,+1 is
+even, and there are equal numbers of terms, which we shall denote by 0+
+and 0-. If J, and /, are both integral, however, then J,+1 terms are 0+ and
+Jz are O- (if (—1)4'*4*PyP2 = 1) or vice versa (if (—1)*+¥*PyP2, = —1).
+If the molecule consists of similar atoms in different states, the resulting
+molecular states are the same as in the case of different atoms, the only
+difference being that the total number of terms is doubled, with each term
+appearing once as an even and once as an odd term.
+Finally, if the molecule consists of similar atoms in the same state (with
+angular momenta J, = J, = J), the total number of states is the same as in
+the case of different atoms, while their distribution in parity is such that,
+if J is integral and Q is even, Ny = Ny+1;
+if J is integral and Q is odd, N, = Ny;
+if J is half-integral and Q is even, Ny = N,;
+if J is half-integral and Q is odd, Ny = Nj+1.
+All the 0+ terms are even and all the 0- terms odd.
+As the nuclei approach, a coupling of type ¢ usually passes into one of
+type a}. Here the following interesting circumstance may arise. As already
+mentioned, the term with A = 0 belongs to case b, and as regards. the classi-
+fication of case a this means that multiplet levels with different values of Q
+(and the same A = 0) have the same energy; but such levels can occur on
+the approach of atoms which are in different fine-structure states.
++ In adding the two total angular momenta J;, J: of the atoms to form the resultant angular
+momentum 9, the sign of 9 is clearly immaterial.
+1 The correspondence between the classification of terms of types a@ and ¢ cannot be
+derived in a general form. Its derivation necessitates a consideration of the actual potential
+energy carves, taking into account the rule that levels of like symmetry cannot intersect (§79)..

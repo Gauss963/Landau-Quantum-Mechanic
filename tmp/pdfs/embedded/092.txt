@@ -1,0 +1,59 @@
+§24 
+Motion in a homogeneous 
+field 
+75 
+This equation does not contain the energy parameter. 
+Hence, if we obtain a 
+solution of it which satisfies the necessary conditions of finiteness, we at 
+once have the eigenfunction for arbitrary values of the energy. 
+The solution of equation (24.3) which is finite for all χ has the form (see 
+§b of the Mathematical Appendices) 
+φ(ζ) = ΑΦ(-ξ), 
+(24.4) 
+where 
+<D(f)=-i- f cos(K+*£)dM 
+is called the Airy function, while A is a normalization factor which we shall 
+determine below. 
+As ξ 
+— oo, the function φ(ξ) tends exponentially to zero. 
+T h e asymp­
+totic expression which determines φ(ξ) 
+for large negative values of ξ is (see 
+(b.4)) 
+Φ { ξ) ^ ^ i
+e
+M ~
+m
+i
+l
+il 
+( 2 4 , 5
+) 
+For large positive values of ξ} the asymptotic expression for φ(ξ) 
+is (see 
+(b.5))f 
+φ(ξ) = Αξ-ν*Βίη($ξ>ί*+±π). 
+(24.6) 
+Using the general rule (5.4) for the normalization of eigenfunctions of a 
+continuous spectrum, let us reduce the function (24.4) to the form normalized 
+by the delta function of energy, for which 
+\φ{ξ)φ{ξ') dx = HE'-E). 
+(24.7) 
+In §21 we gave a simple method of determining the normalization coefficient 
+by means of the asymptotic expression for the wave functions. 
+Following 
+this method, we represent the function (24.6) as the sum of two travelling 
+waves : 
+φ(ζ) * ΪΑζ-ν*εχ?(ί[$?ΐ*-Ιπ])+ϊΑζ-^ 
+e x p ( - i [ 5 £ * / ' - H ) . 
+T h e current density, calculated from each of these two terms, is 
+ν(ΑΙ2ξνψ = V[2(£ + ttc)M(^/2£i/4)2 = ^2(2AF)i/3/4m2/3, 
+and equating this to 1 /2nh we find 
+(2m)1/3 
+A = 
+. 
+(24.8) 
+Π1 / 2 / Π / β ^ / 3 
+f It may be noted, by way of anticipation, that the asymptotic expressions (24.5) and (24.6) 
+correspond to the quasi-classical expressions for the wave function in the classically inacces­
+sible and accessible regions (§47). 

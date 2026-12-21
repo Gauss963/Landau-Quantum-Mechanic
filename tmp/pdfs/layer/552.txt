@@ -1,0 +1,31 @@
+§130 The scattering amplitude in the momentum representation 535
+ing integral from 0 to oo must be taken as a principal value. The result is
+im f(. 5
+re f(0,£) = povip [ROO . (129.7)
+E-E,
+fy
+which, for E > 0, determines the real part of the scattering amplitude for
+scattering through angle zero from its imaginary part. It may be recalled
+that the latter, according to (125.9), is directly related to the total scattering
+cross-section.
+§130. The scattering amplitude in the momentum representation
+The concept of the scattering amplitude involves only the directions of the
+initial and final momenta of the particle undergoing scattering. It can there-
+fore naturally be approached also by formulating the scattering problem in
+the momentum representation, where there is no question of the spatial
+distribution of the process. We shall now show how this may be done.
+First of all, let us transform to the momentum representation the original
+Schrédinger’s equation
+— awe) +[U(e)— EJs) = 0, (130.1)
+2m
+changing from coordinate to momentum wave functions, i.e. to the Fourier
+components
+= f Wry av. (130.2)
+Conversely,
+Ur) = f alae d8q/(2n)8. (130.3)
+We multiply equation (130.1) by e~** and integrate over dV. In the first
+term, a repeated integration by parts gives
+femauinay = J uae dV = —q?a(q).
+In the second term, substituting (130.3) for Y(r), we obtain
+Jf Um Mrye* av = f J Utrye*ta(q' yes" aV 484" /(2n)8
+= f Ua-a')a(q')4%4'/(27)°,

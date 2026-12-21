@@ -1,0 +1,61 @@
+§36 
+Motion in a Coulomb 
+field 
+121 
+T h e mean values of the various powers of r are calculated from the formula 
+rk . j r*+*Rnl* dr. 
+ο 
+T h e general formula for rk can be obtained by means of formula (f.7). 
+Here 
+we shall give the first few values of 7k (for positive and negative h): 
+CONTINUOUS SPECTRUM 
+T h e spectrum of positive eigenvalues of the energy is continuous and 
+extends from zero to infinity. 
+Each of these eigenvalues is infinitely degener­
+ate; to each value of Ε there corresponds an infinite number of states, with 
+/ taking all integral values from 0 to oo (and with all possible values of m for 
+the given /). 
+T h e number η and the variable p , defined by the formulae (36.3), are now 
+purely imaginary: 
+η = - ι / V(2E) = -i/A, 
+ρ = 2xAr, 
+(36.17) 
+where A = V ( 2 £ ) . t T h e radial eigenfunctions of the continuous spectrum 
+are of the form 
+Rui = ^ ^ 2 * r ) » f - * F ( i / A + / + 1 , 2/+2, 2Λτ), 
+(36.18) 
+where the CKi are normalization factors. 
+They can be represented as a 
+complex integral (see §d): 
+1 
+r 
+f 
+2iAr\-</*-*-1 
+, 
+Rki = CU2kr)ie-<»— 
+j> e*(l 
+—] 
+*--*-» d£, 
+(36.19) 
+which is taken along the contour! shown in Fig. 10. 
+T h e substitution 
+ξ = 2ikr(t + \) converts this integral to the more symmetrical form 
+f It would be possible to define η and ρ by the complex conjugate expressions η β 
+ijk, 
+p * —2ikr, 
+the real functions Ru do not, of course, depend on which definition is used. 
+t Instead of this contour we could use any closed loop passing round the singular points 
+ξ » 0 and ξ = likr 
+in the positive direction. 
+For integral /, the function V(£) 
+« 
+t~m~l(t 
+— 2ikr)n~l 
+(see §d) returns to its initial value on passing round such a contour. 
+F - i [ 3 « * - / ( / + l ) ] , 
+r » - J « « I S i i « + l - 3 / ( / + l ) ] , 
+1 
+^ Γ - 1 / η » , 
+- l/n»(/+J). 
+J 
+(36.16) 

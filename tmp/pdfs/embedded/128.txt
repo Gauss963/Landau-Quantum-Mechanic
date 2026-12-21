@@ -1,0 +1,82 @@
+§3 3 
+Spherical waves 
+1 1 1 
+This quantity increases with decreasing well radius a. 
+T h e position of the first level 
+Ει tt the point where it first appears is determined from ka — JIR and is Ex — 0, as we should 
+expect. As the well depth increases further, the normal level Ex descends. When the difference 
+Δ - (UolU0.min)-\ 
+is small, 
+- ^ - ( ^ / l o J t / o . ^ A * . 
+(4) 
+PROBLEM 2. 
+Determine the order of the energy levels with various values of the angular 
+momentum / in a very deep spherical potential well {U0 
+> tpjma1) 
+(W. Elsasser 1933). 
+SOLUTION. 
+T h e condition at the boundary of the well requires that φ 
+0 as Uq -*· oo 
+(see §22). Writing the radial wave function within the well in the form (33.10), we thus have 
+the equation 
+M/2(ka) 
+= 0, 
+whose roots give the position of the levels above the bottom of the well (U0 — \E\ =* ΛΆ'/2ιπ) 
+for various values of /. T h e order of the levels from the ground state is found to be 
+lx, \p, \d, 2s, 1/, 2p, \g. Id, 1Λ, 3i, 2f, 
+.... 
+T h e numbers preceding the letters give the sequence of levels for each /.f 
+PROBLEM 3. 
+Determine the order of appearance of levels with various / as the depth 
+Uo of the well increases. 
+SOLUTION. 
+When it first appears, each new level has energy Ε » 0. T h e corresponding 
+wave function in the region outside the well, which vanishes as r -*» oo, is 
+Ri » constant χ r-''+ 1) 
+(the solution of equation (33.3) with k =» 0). From the continuity of Ri and Ri' at the boundary 
+of the well it follows, in particular, that the derivative (rMRt)' 
+is continuous, and so we have 
+the following condition for the wave function within the well: 
+(r'+i/?,)' * 0 
+for 
+r = a. 
+This is equivalent! to the condition for the function Ri.x 
+to vanish and, from (33.10), we 
+obtain the equation 
+/i-i/s(*V'(2«cO)/A) = 0; 
+for / = 0 the function /t-1/2 must be replaced by the cosine. T h i s gives the following order 
+of appearance of new levels as Uo increases: 
+\s, l/>, \d, 2s, \f, 2p, \g, 2d, 3s, l/i, 2/, .... 
+It may be noted that differences from the order of levels in a deep well occur only for compar­
+atively high levels. 
+PROBLEM 4. 
+Determine the energy levels of a three-dimensional oscillator (a particle in a 
+field U — i/xtjV), their degrees of degeneracy, and the possible values of the orbital angular 
+momentum in the corresponding stationary states. 
+SOLUTION. 
+Schrodinger's equation for a particle in a field U — ±μωι(χ*+γ* 
++ ζ*) allows 
+separation of the variables, leading to three equations like that of a linear oscillator. 
+T h e 
+energy levels are therefore 
+En * Ηω{ηχ+«2+/»3-|-::) = Λω(,ι+,'). 
+T h e degree of degeneracy of the nth level is equal to the number of ways in which η can be 
+divided into the sum of three positive integral (or zero) numbers ;j| this is 
+*(n+l)(n + 2) 
+t This notation is customary for particle levels in the nucleus (see §118). 
+X According to (33.7) and (33.8) we have (r-'/*/)' = r~
+lRi^. 
+Since the equation (33.3) 
+is unaltered when / is replaced by —/ —1, we also have (r*- ιΛ_ι_!)' = r
+l*
+lR_i. 
+Finally, since 
+the functions R_i and Ri.x 
+satisfy the same equation, we obtain (ri + 
+l/?j)' « r
+l+
+lRi_it 
+the 
+formula used in the text. 
+j! In other words, this is the number of ways in which η similar balls can be distributed 
+among three urns. 

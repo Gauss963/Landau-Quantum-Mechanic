@@ -1,0 +1,87 @@
+90 
+Angular Momentum 
+§28 
+t T h e choice of the phase factor is not, of course, determined by the normalization condi­
+tion. T h e definition (28.5) used in this book is the most natural from the viewpoint of the 
+theory of addition of angular momenta. It differs by a factor V from the one usually adopted. 
+The advantages of this choice will be clear from the footnotes in §§60, 106 and 107. 
+We shall see that the problem of determining the common eigenfunctions 
+of the operators l
+2 and tt admits of separation of the variables θ and φ, and 
+these functions can be sought in the form 
+Yim - Φ Μ( « θ , . ( ί ) , 
+(28.1) 
+where Φη(φ) are the eigenfunctions of the operator t„ which are given by 
+formula (27.3). Since the functions 3>m are already normalized by the condi­
+tion (27.4), the Qim must be normalized by the condition 
+| | 0 l m|
+2s i n e d 0 = 1. 
+(28.2) 
+ο 
+The functions Ylm 
+with different / or m are automatically orthogonal: 
+j J* Y,-m* Yim sin θ άθάφ = Μ - « · , 
+(28.3) 
+ο ο 
+as being the eigenfunctions of angular momentum operators corresponding 
+to different eigenvalues. 
+T h e functions ΦΜ(φ) 
+separately are themselves 
+orthogonal (see (27.4)), as being the eigenfunctions of the operator lz cor­
+responding to different eigenvalues m of this operator. T h e functions 0 / m( 0 ) 
+are not themselves eigenfunctions of any of the angular momentum operators; 
+they are mutually orthogonal for different /, but not for different m. 
+The most direct method of calculating the required functions is by directly 
+solving the problem of finding the eigenfunctions of the operator l
+2 written 
+in spherical polar coordinates (formula (26.16)). T h e equation 12φ = 12φ is 
+ι 
+df 
+3φ\ 
+ι av 
+( s i n 0 - - ) + 
+— + / ( / + 1)φ = 0 . 
+sinfl 3Θ\ 
+3Θ/ 
+ύιΐβδφ* 
+Substituting in this equation the form (28.1) for φ, we obtain for the function 
+0 lm the equation 
+1 
+d / 
+d 0 , m\ 
+m
+2 
+^ ^ (
+s
+i
+n^ " ^ ) " ^
+0 ^
++
+/
+(
+/
++
+1
+)
+0
+^
+ 
+= °-
+ 
+f 2 8
+'
+4 ) 
+sin0 άθ\ 
+άθ J 
+sm
+20 
+This equation is well known* in the theory of spherical harmonics. It has 
+solutions satisfying the conditions of finiteness and single-valuedness for 
+positive integral values of / ^ |m|, in agreement with the eigenvalues of the 
+angular momentum obtained above by the matrix method. T h e correspond­
+ing solutions are what are called associated Legendre polynomials P 7 (
+c os 0) 
+(see §c of the Mathematical Appendices). Using the normalization condition 
+(28.2), we findf 
+0 i m(0) - (-iriV[i(2/+l)(/-m)!/(/+m)!]Pr(cos0). 
+(28.5) 

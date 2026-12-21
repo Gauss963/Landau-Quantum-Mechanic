@@ -1,0 +1,39 @@
+§119 Non-spherical nuclei 495
+Thus we have finally the following expression for the rotational energy of
+the nucleus with Q = }:
+i
+Exot = Jus n+(- Died (119.3)
+(A. Bohr and B. R. Mottelson 1953). Note that, if the constant 6 is positive
+and sufficiently large, the level with J = 3/2 may lie below that with J = },
+i.e. the normal order of rotational levels (where the lowest level corresponds
+to the smallest possible value of J) will be altered.
+The moment of inertia of a non-spherical nucleus cannot be calculated as
+that of a solid of given shape. Such a calculation would be possible only if
+the nucleons moving in the self-consistent field of the nucleus could be
+regarded as not directly interacting. In reality, the pairing effect leads to a
+reduction in the moment of inertia, in comparison with the value for a rigid
+body.
+The magnetic moment p of a non-spherical nucleus consists of the magnetic
+moment of the “‘fixed’’ nucleus and that due to the rotation of the nucleus.
+The former (after averaging over the motion of the nucleons in the nucleus)
+is along the axis of the nucleus; denoting its value by »’, and the unit vector
+along the axis of the nucleus by n, we can write it in the form y’n. The mag-
+netic moment due to the rotation is (after the same averaging) along the
+vector J—On, the total angular momentum of the nucleus minus that of the
+nucleons in the “‘fixed nucleus”.¢ Thus
+p= w'n+g(J—On). (119.4)
+Here gy is the gyromagnetic factor for the rotation of the nucleus. Since the
+contribution to the magnetic moment in rotation comes only from the protons,
+we have
+& = Ip[(Ipt In); (119.5)
+where J, and Jp are the neutron and proton parts of the moment of inertia
+of the nucleus; for a system of protons only, g, = 1 simply. The ratio
+(119.5) is in general not the same as the ratio Z/A of the number of protons
+to the total mass of the nucleus.
+After averaging over the rotation of the nucleus, the magnetic moment
+is in the direction of the conserved vector J:
+B= pJ/J = (u'-Ogn)i+e,).
+As usual, we multiply both sides of this equation by J and take eigenvalues.
+In the ground state of the nucleus Q = J, and so
+B=(n' +er)J/(J+1). (119.6)
++ This formulation can be used only if 24} (see Problem 2).

@@ -1,0 +1,63 @@
+352 
+The Diatomic Molecule 
+§90 
+(C. Zener 1932). We see that the transition probability becomes small in two 
+limiting cases. For V2 ρ hv\F2 — Fi\ it is exponentially small (the adiabatic 
+case), and for 
+V2 « A t ' | F 2- F i | 
+(90.19) 
+formula (90.18) becomes (90.7). From (90.17) we see that τ ~ | V\/\F2 - Fx\v 
+is the '^passage time" for the nuclei through the point of intersection; the 
+corresponding frequency ω τ ^ l/τ. Hence the attainment of the two limiting 
+cases mentioned is determined by the relation between Λωτ and the charac­
+teristic energy | V\ of the problem. 
+Finally, let us consider the phenomenon, akin to pre-dissociation, of what 
+are called perturbations in the spectra of diatomic molecules. 
+If two discrete 
+molecular levels Ex and Ez corresponding to two intersecting electron terms 
+are close together, the possibility of a transition between the two electron 
+states results in a displacement of the levels. 
+According to the general 
+ι». 
+= exp j - jj-im j ΔΙΙ d/|, 
+where /i may be taken to be any point on the real axis, for instance t\ = 0. 
+According to (90.12) we have 
+MJ = ν[(^2-Λ)
+2*
+2*
+2 + 4Κ2], 
+(90.17) 
+and the required integral, with the substitution / = I T , becomes 
+ί f VPVZ-iFt-FJW] 
+dr = f 
+f \ , 
+J 
+^ | F 2 - F i | 
+ο 
+T h u s we have the following final expression for the transition probability: 
+2
+e
+X
+p( " f e | F 2 - F 1 | ) [
+1
+_
+e
+X
+p
+( " ^ | F 2 - F 1 | ) ]
+ 
+(
+9
+° '
+1
+8) 
+condition is always satisfied; since Ua 
+< lh> the path used must be in the 
+upper half-plane, passing round the point t^
+ 
+r) (cf. §53). The function a{t) 
+then becomes b(t), 
+with 
+t r0 
+ti 
+| 6 ( x ) | 2 = exp | | i m £ J Ua(t) d/ + J *V*(/) d/JJ 

@@ -1,0 +1,37 @@
+§135 Rutherford’s formula 565
+this is (37.7) with m= 0. Accordingly, after separating the variables, we
+obtaint equations (37.8) with m = 0:
+d (sh
+3(& +(QHE—Ai) A = 0,
+(135.2)
+d / dfe
+—( >— )+(24*n—Be) fe = 0, Bite = 1.
+dq\"dq
+The energy of the particle scattered is, of course, positive; we have put
+E = $k. The signs in equations (135.2) are for the case of a repulsive field;
+exactly the same final result is obtained for the scattering cross-section in an
+attractive field.
+We have to find that solution of Schrédinger’s equation which, for nega-
+tive z and large r, has the form of a plane wave:
+yw ekt for—o<2z<0, r>o,
+corresponding to a particle incident in the positive direction of the z-axis.
+We shall see from what follows that the condition imposed can be satisfied
+by a single particular integral (135.1); a sum of integrals with various values of
+Bi, Bo is not needed.
+In parabolic coordinates, this condition takes the form
+yp ~ AHE-M2 form — co and all £.
+This can be satisfied only if
+filg) = efte2 (135.3)
+and f,(7) is subject to the condition
+foln) ~ etn? forn > @. (135.4)
+Substituting (135.3) in the first of equations (135.2), we see that this
+function does in fact satisfy the equation, provided that the constant 8, = }ik.
+The second equation (135.2), with Be = 1—h, then takes the form
+SE) sair—14 yh = 0.
+i” i”
+Let us seek its solution in the form
+Soln) = e-**1/*20(n), (135.5)
+where the function (7) tends to a constant as 7 -> oo. For (7) we have
+the equation
+eo” +(1—ikn)w’—w = 0, (135.6)
++ In this section we use Coulomb units (see §36).

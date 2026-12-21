@@ -1,0 +1,42 @@
+152 Perturbation Theory §42
+us suppose that, at some initial instant f = 0, the system is in the :th station-
+ary state of the discrete spectrum. We shall assume that the frequency w of
+the periodic perturbation is such that
+hw > Emin— Ey, (42.1)
+where E,,,, is the value of the energy where the continuous spectrum begins.
+It is evident from the results of §40 that the chief part will be played by
+states of the continuous spectrum with energies Ey very close to the resonance
+energy E;() + hw, i.e. those for which the difference ws, —w is small. For this
+reason it is sufficient to consider, in the matrix elements (40.8) of the pertur-
+bation, only the first term (with the frequency w;—w close to zero). Sub-
+stituting this term in (40.5) and integrating, we obtain
+‘
+an= -} :{ V(t) dt = — Fp
+i(wyy-w)t
+senorita 1 (42.2)
+Rwy
+The lower limit of integration is chosen so that ay; = 0 for t = 0, in accord-
+ance with the initial condition imposed.
+Hence we find for the squared modulus of ay;
+lays? = |Fyl? . 4 sin2[d(wy — wt] /h2(wy — w)?. (42.3)
+It is easy to see that, for large t, this function can be regarded as propor-
+tional to t. To show this, we notice that
+sintat
+lim
+to tat
+= 3a). (42.4)
+For when a ¥ 0 this limit is zero, while for « = 0 we have (sin*at)/ta* = t,
+so that the limit is infinite; finally, integrating over « from —oo to +00,
+we have (with the substitution at = £)
+Pe ant peek
+1 { sintat P sinté
+7
+Thus the function on the left-hand side of equation (42.4) in fact satisfies all
+the conditions which define the delta function. Accordingly, we can write
+for large t
+lag|? = (1/h?)|Fy|?rt8(tuy — du),
+or, substituting hwy = Ey—E;( and using the fact that 5(ax) = (1/a)8(x),
+lagi|? = (2m/h)|Fy|?5(Ey — Ey) — ht.
+The expression |ay|2 dvy is the probability of a transition from the original
+state to one in the interval dvy. We see that, for large t, it is proportional to the
+time interval elapsed since t = 0. The probability dws; of the transition per

@@ -1,0 +1,63 @@
+62 
+Schrodinger's Equation 
+§21 
+mined by the second-order equation (21.1), and both of the two independent 
+solutions of this equation satisfy the necessary conditions at infinity (whereas, 
+for instance, in the previous case one of the solutions became infinite as 
+χ 
+— oo, and therefore had to be rejected). 
+The asymptotic form of the 
+wave function as χ -> + oo is 
+φ = axe
+ikx+a2e'
+ikx
+y 
+(21.8) 
+and similarly for χ 
+— oo. T h e term e
+ikx 
+corresponds to a particle moving 
+to the right, and e~
+ikx 
+corresponds to one moving to the left. 
+Let us suppose that the function U(x) is even [i/(— x) — U(x)]. 
+Then 
+Schrodinger's equation (21.1) is unchanged when the sign of the co­
+ordinate is reversed. 
+It follows that, if ψ(χ) is some solution of this equation, 
+then ψ('—χ) is also a solution, and coincides with φ(χ) apart from a constant 
+factor: φ(—χ) = cφ(x). 
+Changing the sign of χ again, we obtain φ(χ) = 
+ο
+2φ(χ)> whence c = ± 1 . Thus, for a potential energy which is symmetrical 
+(relative to χ = 0), the wave functions of the stationary states must be either 
+even [φ( — χ) = Φ(χ)] or odd [φ — (χ) = — *A(x)].f In particular, the wave 
+function of the ground state is even, since it cannot have a node, while an 
+odd function always vanishes for χ = 0 [^(0) = —φ(0) = 0]. 
+T o normalize the wave functions of one-dimensional motion (in a continu­
+ous spectrum), there is a simple method of determining the normalization 
+coefficient directly from the asymptotic expression for the wave function for 
+large values of \x\. 
+Let us consider the wave function of a motion infinite in one direction, 
+jc —-f- oo. T h e normalization integral diverges as x-> oo (as x-+ - oo, the 
+function decreases exponentially, so that the integral rapidly converges). 
+Hence, to determine the normalization constant, we can replace φ by its 
+asymptotic value (for large positive x), and perform the integration, taking as 
+the lower limit any finite value of x, say zero; this amounts to neglecting a 
+finite quantity in comparison with an infinite one. We shall show that the 
+wave function normalized by the condition 
+' φρ·φ9. 
+dx = 
+= 2nh S(p-p'), 
+(21.9) 
+where/> is the momentum of the particle at infinity, must have the asymptotic 
+form (21.5) with α = 2: 
+φρ « 2 cos (kx + δ) = 
++ 
+(21.10) 
+Since we do not intend to verify the orthogonality of the functions corre-
+t In this discussion it is assumed that the stationary state is not degenerate, i.e. the motion 
+is not infinite in both directions. Otherwise, when the sign of χ is changed, two wave functions 
+belonging to the energy level concerned may be transformed into each other. In this case, 
+however, although the wave functions of the stationary states need not be even or odd, they 
+can always be made so (by choosing appropriate linear combinations of the original functions). 

@@ -1,0 +1,51 @@
+10 
+The Banc Concepts of Quantum Mechanics 
+§3 
+where Snm = 1 for η = m and S n m = 0 for η Φ m. T h e fact that the integrals 
+of the products Ψ ΛΤ Λ· with m Φ η vanish is called the orthogonality of the 
+functions Ψ Λ. Thus the set of eigenfunctions Ψ Λ forms a complete set of 
+normalized and orthogonal (or, for brevity, orthonormal) functions. 
+We shall now introduce the concept of the mean value f of the quantity / 
+in the given state. 
+In accordance with the usual definition of mean values, 
+we define / as the sum of all the eigenvalues fn of the given quantity, each 
+multiplied by the corresponding probability \an\
+2. 
+T h u s 
+/ = Σ/ ηΗ*. 
+(3.7) 
+We shall write / in the form of an expression which does not contain the 
+coefficients an in the expansion of the function Ψ, but this function itself. 
+Since the products anan* appear in (3.7), it is clear that the required expres­
+sion must be bilinear in Ψ and Ψ*. We introduce a mathematical opera­
+tor, which we denotef by / and define as follows. Let (/ψ) denote the result 
+of the operator / acting on the function Ψ. We define / in such a way that 
+the integral of the product of ( / ψ ) and. the complex conjugate function Ψ * 
+is equal to the mean value / : 
+/= 
+JY*tfV)dq. 
+(3.8) 
+It is easily seen that, in the general case, the operator / is a linear^ 
+integral operator. 
+For, using the expression (3.5) for ant we can rewrite the 
+definition (3.7) of the mean value in the form 
+/ = Σ / η β„ β η· = J Ψ · ( Σ α , / Χ ) dq. 
+Comparing this with (3.8), we see that the result of the operator / acting on 
+the function Ψ has the form 
+(/ψ) = Σ * η/ ηΨ η. 
+(3.9) 
+If we substitute here the expression (3.5) for anl we find that / is an integral 
+operator of the form 
+(/Ψ) = JtffoeWW. 
+(3.10) 
+where the function K(q> q') (called the kernel of the operator) is 
+Κ(ς,ς') 
+= Σ/ηΨη*(ς')Ψη(ς)· 
+(3-11) 
+Thus, for every physical quantity in quantum mechanics, there is a definite 
+corresponding linear operator. 
+It is seen from (3.9) that, if the function Ψ is one of the eigenfunctions Ύη 
+t By convention, we shall always denote operators by letters with circumflexes, 
+j An operator is said to be linear if it has the properties 
+/(ψ,+ψ,) - / y . + y y , and /(αΨ) = α/Ψ, 
+where % and Ψ , are arbitrary functions and a is an arbitrary constant. 

@@ -1,0 +1,76 @@
+396 
+The Theory of Symmetry 
+§99 
+t Such representations are found in the group C,,' tor odd w; the characters are x(Cu
+k) = 
+( - n* 
+I In connection with the application of these rules, it may be noted that for two-valued 
+representations the unit representation is in the antisymmetric, not the symmetric, product 
+of the representation with itself. 
+For a two-valued representation with dimension 2, the 
+product {Di<X)1
+} 
+is just the unit representation. 
+same class, x(C2) = x{C2Q) = — x(C2), whence we conclude that x(C s) = 0 
+in all three representations. Next, at least one of the three representations 
+must be real, since complex representations can occur only in conjugate 
+pairs. Let us consider this representation, and suppose that the matrix of 
+the element C 3 is brought to diagonal form, with diagonal elements av 
+flj. 
+Since C 3
+3 = Q, c x
+3 = of = — 1. In order that x(C 3) = a^a^ 
+may be real, 
+we must take ax = e
+w </
+3, a2 = e"
+f f l'/
+3. Hence we find that x(C 3) = 1, x(Cz
+%) 
+= 
+Λ
+ι 2 + α 2 2 
+= 
+Thus one of the required representations is obtained. By 
+comparing its direct products with the two complex conjugate one-dimensional 
+representations of the group Γ, we find the other two representations. 
+By means of similar arguments, which we shall not pause to give here, we 
+may find the representations of the group 0 \ 
+Table 8 gives the characters 
+of the representations of the double groups mentioned above. Only those 
+representations are shown which correspond to two-valued representations 
+of the ordinary groups. T h e isomorphous double groups have the same 
+representations. 
+T h e remaining point groups are isomorphous with those we have con­
+sidered, or else are obtained by direct multiplication of the latter by the group 
+so that their representations do not need to be specially calculated. 
+For the same reasons as for ordinary representations, two complex con­
+jugate two-valued representations must be regarded as one physically 
+irreducible representation of twice the dimension. 
+It is necessary to pair 
+one-dimensional two-valued representations even when they have real 
+characters. 
+For (see §60) in systems with half-integral spin, complex 
+conjugate wave functions are linearly independent. 
+Hence, if we have a 
+two-valued on .-dimensional representation! with 
+real 
+characters (given 
+by some function φ\ then, although the complex conjugate function φ* is 
+transformed by an equivalent representation, we can nevertheless see that φ 
+and φ* are linearly independent. 
+Since, on the other hand, the complex 
+conjugate wave functions must belong to the same energy level, we see that 
+in physical applications this representation must be doubled. 
+T h e whole of the discussion in §97 concerning the method of finding the 
+selection rules for the matrix elements of various physical quantities / 
+remains valid for states of a system with half-integral spin, except as regards 
+the matrix elements diagonal with respect to energy. 
+On repeating the 
+analysis at the end of §97 but with formulae (60.2) and (60.3), we find that, 
+if the quantity / is even or odd under time reversal, we must use, in 
+finding 
+the selection rules, respectively the antisymmetric {D^2} 
+and symmetric 
+[D<«)2] products of the representation Z)<«> with itself; this is the opposite 
+of the rule stated in §97 for systems with integral spin.J 

@@ -1,0 +1,17 @@
+§16 
+Uncertainty relations 
+49 
+t T h e classical quantity c is the Poisson bracket of the quantities / a n d g\ see the footnote 
+in §9. 
+difference being that, instead of the constant A, we havef the quantity he. 
+We can therefore conclude, by analogy with the relation ΔχΔρχ 
+~ A, that 
+in the quasi-classical case there is an uncertainty relation 
+- he 
+(16.10) 
+for the quantities / and g. 
+In particular, if one of these quantities is the energy ( / s / ? ) and the 
+operator (§) of the other does not depend explicitly on the time, then by 
+(9.2) c = s g, and the uncertainty relation in the quasi-classical case is 
+Δ£Δ* - kg. 
+(16.11) 

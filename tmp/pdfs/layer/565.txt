@@ -1,0 +1,42 @@
+548 Elastic Collisions §132
+Let us now consider the situations which occur for various values of n.
+For  < 1 and sufficiently small velocities, the condition
+p|U(p)| > hv (132.11)
+is satisfied for practically all values of the impact parameter p, and so the
+scattering is described by the classical formulae (cf. the condition (127.9)).
+For 1 <  < 2 the inequality (132.11) is satisfied over a considerable
+range of fairly small values of p; accordingly, the scattering is classical for
+angles which are not too small. There is also, however, a range of values of
+p for which
+P|U(p)| < he, (132.12)
+i.e. the condition for perturbation theory to be valid is satisfied (cf. (126.2)).
+For 1 > 2 the inequality
+|U| < A%/mr2 (132.13)
+holds at large distances, and therefore the contribution to the scattering
+which arises from interaction at these distances can be calculated by means of
+perturbation theory (whereas at smaller distances the condition for perturba-
+tion theory to be applicable may not be satisfied).t Let ro be a value of r
+such that for r > 79 the inequality (132.13) holds, while 79 < 1/k. The
+contribution to the scattering amplitude from the region r > ro is, according
+to (126.12), given by the integral
+© 5
+I si 2 i
+— 2B binge sg, 2m ag [Sime ae (132.14)
+nw lm he gn-1
+te are
+For 2 < n < 3 this integral converges at the lower limit, and for low
+velocities (kro < 1) we can replace this limit by zero, so that the integral
+is proportional to g~@-), i.e. a negative power of the velocity. This contri-
+bution to the amplitude is therefore in this case the main one, so that
+fro, 2en<3. (132.15)
+This determines the dependence of the scattering cross-section on the velocity
+of the particles and on the angle of scattering.
+Forn = 3 the integral (132.14) diverges logarithmically at the lower limit.
+It is still the main part of the scattering amplitude, so that
+J ~ log(constant/g), =n = 3. (132.16)
+For n > 3 the contribution from the region r > ro decreases as k +0,
+and the scattering is determined by the constant amplitude (132.9)). However,
+the contribution (132.14), despite its relative smallness, is still of some
+interest through being “anomalous”. The ‘normal’ situation when ur
++ The scattering at low velocities is in this case nowhere quasi-classical, since the inequality
+(132.11) is incompatible with the simultaneous requirement that |U(»)| < E.

@@ -1,0 +1,67 @@
+§148 
+Inelastic collisions between fast electrons and atoms 
+627 
+Formula (148.6) may therefore be written 
+d ° n 
+=
+ 
+8
+7
+Γ
+( £ ) 2 ^ Ι
+<
+η
+| 
+? 
+e" , q" el ° > l 2- 
+( 1
+4
+8
+· 9) 
+T h e vector q plays an important part in the following calculations. 
+Let us examine more closely its relation to the scattering angle θ- and to 
+the energy En—E0 transferred in the collision. We shall see below that the 
+most important collisions are those which cause scattering through small 
+angles (θ <^ 1), with a transfer of energy which is small in comparison with 
+the energy Ε = \mv% of the incident electron: En—E0 <ζ Ε. T h e difference 
+Λ - A ' is in this case also small ( £ - £ ' < k), and 
+En-E0 = h2(k2-k'2)llm 
+*h2k(k-k')lm = hv(k—k'). 
+Since & is small, we have from (148.7) 
+qz 
+~ 
+( A - A ' ) 2 +
+Wf 
+and finally 
+q = V[{(En-Eo)lhv}*+(ten 
+(148.10) 
+T h e minimum value of q is 
+qmin = (En-E0)lhv. 
+(148.11) 
+In the region of small angles we can further distinguish between different 
+regions depending on the relation between the small quantities $ and 
+vo/v, where vo is of the order of the velocity of the atomic electrons. If we 
+consider energy transfers of the order of the energy co of the atomic electrons 
+(En - Eo ~ €o ~ titvl), then for (vo/v)2 < θ < 1 we have 
+q = k$ = (mvlh)$; 
+(148.12) 
+the first term under the radical in (148.10) can be neglected in comparison 
+with the second. In this range of angles, therefore, q is independent of the 
+energy transfer. For θ < 1, q may be either large or small in comparison with 
+l/ao (where ao is a quantity of the order of atomic dimensions). On the same 
+assumption regarding the energy transfer we have 
+qa0~ 1 for & ~ volv. 
+(148.13) 
+Let us now apply the general formula (148.9) for small q (qao 
+<ξ 1, 
+i.e. & < vo/v). In this case we can expand the exponential factors as series of 
+powers of q: 
+r-<a ·
+ Γ· ^ 1 — iq . r a = 1 — iqxa; 
+we choose a coordinate system with the x-axis along the vector q. 
+On 
+substituting this expansion in (148.9), the terms containing 1 give zero, by 
+the orthogonality of the wave functions ψ0 and ψη, 
+and we obtain 
+d<r„ = 8 π ( ΐ - ) 2- ^ | < π μ χ| 0 > | 2 = ( | £ ) 2| < Μ| < / * | 0 > | 2 ^ , 
+(148.14) 

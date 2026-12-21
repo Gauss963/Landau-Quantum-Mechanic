@@ -1,0 +1,44 @@
+128 
+Motion in a Centrally Symmetric Field 
+§37 
+which is formally identical with (36.4). 
+Hence we can at once conclude that the solution 
+satisfying the necessary conditions is 
+R * />'e-" a/ ; ,(-n+j+l,2i+2 l/>), 
+where n—s — 1 = p must be a positive integer (or zero), and s must be taken as the positive 
+root of equation (2). From the definition (3) we consequently obtain the energy levels 
+« -24r42/>+l+ v{(2/+l) 2+8m/l'*}]-'. 
+P R O B L E M 4. T h e same as Problem 3, but with U - 
+Λ / ^ + Β Γ 1 (Fig. 12). 
+S O L U T I O N . There is only a discrete spectrum. Schrodinger's equation is 
+d*R ZdR 
+2m r 
+A»/(/+l) 
+Α 
+η 
+—+ 
++— Ε 
+Br* \R = 0. 
+dr* r dr 
+A*L 
+2mr* 
+r* 
+J 
+Introducing the variable 
+ξ - V{2mB)r*!h 
+U(r) 
+and the notation 
+we obtain the equation 
+Fic. 12 
+/(/+1)+2>πΛ/Λ* «2f(2H-l), 
+V(2mlB)E/h - 4(n+*)+3, 
+V+[n+,+l-ki-'{'+M)R · 0. 
+T h e solution required behaves asymptotically as 
+when i -*· oo, while for small ( it is 
+proportional to 
+where s must be taken as the positive quantity 
+s « H - 1 + V{(2/+l)«-|-8m^}]. 
+H e n c e we seek a solution in the form 
+R - 
+·», 
+obtaining for w the equation 

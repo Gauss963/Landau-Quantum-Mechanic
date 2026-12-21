@@ -1,0 +1,45 @@
+§54 Spin 201
+The quantum-mechanical spin operator, on being applied to the wave
+function, acts on the spin variable o. In other words, it in some way linearly
+transforms the components of the wave function into one another. The form
+of this operator will be established later. However, it is easy to see from very
+general considerations that the operators f;, sy, 4, satisfy the same com-
+mutation conditions as the operators of the orbital angular momentum.
+The angular momentum operator is essentially the same as that of an
+infinitely small rotation. In deriving, in §26, the expression for the orbital
+angular momentum operator, we considered the result of applying the rotation
+operator to a function of the coordinates. In the case of the spin, this
+derivation becomes invalid, since the spin operator acts on the spin variable,
+and not on the coordinates. Hence, to obtain the required commutation
+relations, we must consider the operation of an infinitely small rotation in a
+general form, as a rotation of the system of coordinates. If we successively
+perform infinitely small rotations about the x-axis and the y-axis, and then
+about the same axes in the reverse order, it is easy to see by direct calculation
+that the difference between the results of these two operations is equivalent
+to an infinitely small rotation about the z-axis (through an angle equal to the
+product of the angles of rotation about the x and y-axes). We shall not pause
+here to carry out these simple calculations, as a result of which we again
+obtain the usual commutation relations between the operators of the com-
+ponents of angular momentum; these must therefore hold for the spin oper-
+ators also:
+Spi} =, Gi = 8, Gah} =o, (54.1)
+together with all the physical consequences resulting from them.
+The commutation relations (54.1) enable us to determine the possible
+values of the absolute magnitude and components of the spin. All the results
+derived in §27 (formulae (27.7)-(27.9)) were based only on the commutation
+relations, and hence are fully applicable here also; we need only replace L
+in these formulae by s. It follows from formula (27.7) that the eigen-
+values of the component of the spin form a sequence of numbers differing
+by unity. However, we cannot now assert that these values must be integral,
+as we could for the component L, of the orbital angular momentum (the
+derivation given at the beginning of §27 is invalid here, since it was based
+on the expression (26.14) for the operator /,, which holds only for the orbital
+angular momentum).
+Moreover, we find that the sequence of eigenvalues s, is limited above and
+below by values equal in absolute magnitude and opposite in sign, which we
+denote by +s. The difference 2s between the greatest and least values of s,
+must be an integer or zero. Consequently s can take the values 0, , 1, 3, ....
+Thus the eigenvalues of the square of the spin are
+s* = s(s+1), (54.2)
+where s can be either an integer (including zero) or half an integer. For given
+s, the component s, of the spin can take the values s,s—1,..., —s, i.e. 2541

@@ -1,0 +1,67 @@
+Integrating over o, with do « 2*q 
+dq/k* 
+( 2 η κ / Α ^ ( α - κ ) , 
+we obtain the 
+expression 
+8tr d*/*** 3; this is the same as the first term in formula (148.17), as it should be. 
+§149. T h e effective 
+r e t a r d a t i o n 
+In applications of collision theory, the calculation of the mean energy 
+lost by a colliding particle is of great importance. This energy loss is con-
+§149 
+The effective retardation 
+633 
+(136.9), in which the outgoing part consists (at infinity) only of a plane wave propagated in 
+the direction of *. The function φ^κ* is normalized by the delta function in 
+x/2*-space; 
+hence the cross-section calculated from it will relate to d3*/(27i)3 or to κ2 d* do*/(2^ 3, where 
+do* is an element of solid angle about the direction of the secondary electron. 
+Thus 
+ά σ 
+=
+ 7T^TlK^-i , ,-r!0>|2dodo« die, 
+where do is an element of solid angle about the direction of the scattered electron, and 
+<«|,-<*'|o> ~ jV-> Ν-<«·'0ο dv ~ 
+<-nl2*rv-il«)It 
+I « I 
+^.r-<«'-^F(i7«,l,i(»cr+x.r)) 
+— 
+L 
+dX J 
+r JA.x 
+We effect the integration in parabolic coordinates, with the z-axis in the direction of * and 
+the angle φ measured from the (q, κ) plane: 
+^ ασβοί* 
+0 0 0 
+χΡ(ίΙ«,\Μ)άφά(*η] 
+, 
+JA-I 
+where γ is the angle between χ and q. T h e integration over φ and η is easily performed by sub­
+stituting Vi) cos Φ = a. V17 sin φ =» υ, which gives 
+2ir 
+LdX J 
+C X P
+\ 
+2[i(« + gcosy)-A] 
+j 
+i(* + q c o s y ) - ^ ^ ' 
+0 
+T h e integral here is found from the formula (f.3) with γ = 1, n 3= 0. T h e subsequent cal­
+culations, though lengthy, are elementary, and give as a result the following expression for the 
+cross-section: 
+2*k'K[q2 
++ 2q* c o s y + ( « 2+ l ) cos*y] 
+V c o s y + l + K 2 ] n ( ? H - ^ ) 2+ l ] [ ( ? - < ) 2+ l ] ( l - e - t o^ X 
+x^-(2/*h«t-»(2*/(g»-««+l)J dodo^d*. 
+T h e integration over all angles of emission of the secondary electron is elementary, and gives 
+the distribution of scattering over directions, for a given energy J*4 of the emitted electron: 
+2ιοΑ'κ fo2+ J(l+ή)ι^/*"-««Λ€·-«»+i>i 
+d* 
+=
+ " V 
+K i + . c j H i p K f - ^ + i R i - f - * ' / ' ) 
+° d* ' 
+For q > 1, this expression has a sharp maximum at κ ^ ς; near the maximum, 
+2* 
+d«do 
+" * W [ 1 + ( * - « ) * ] » ' 

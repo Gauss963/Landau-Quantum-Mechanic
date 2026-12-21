@@ -1,0 +1,45 @@
+§92 Transformation groups 361
+which is the inverse of A (since A*-! A = A* = E); and there will obviously
+be a unit element.
+The total number of elements in a group is called its order. It is easy
+to see that the order of a sub-group is a factor of the order of the whole group.
+To show this, let us consider a sub-group H of a group G, and let G, be
+some element of G which does not belong to H. Multiplying all the elements
+of H (on the right, say) by G,, we obtain a set (or complex, as it is called)
+of elements, denoted by HG. All the elements of this complex clearly belong
+to the group G. However, none of them belongs to H; for, if for any two
+elements H,, H, belonging to H we had H,G, = Hy, it would follow that
+G, = H,“H,, i.e. G, would also belong to the sub-group H, which is
+contrary to hypothesis. Similarly we can show that, if G, is an element of G
+not belonging to H or to HG,, none of the elements of the complex HG,
+will belong to H or to HG,. Continuing this process, we finally exhaust
+all the elements contained in the finite group G. Thus all the elements are
+divided among the complexes (called the cosets of H in G)
+H, HG,, HG, ..., HG
+each of which contains h elements, h being the order of the sub-group H.
+Hence it follows that the order g of the group G is g = hm, and this proves
+the theorem. The integer m = g/h is called the index of the sub-group H
+in the group G.
+If the order of a group is a prime number, it follows at once from the
+above that the group has no sub-groups (except itself and E). The converse
+theorem is also valid: a group having no sub-groups is of prime order and in
+addition must be cyclic (since otherwise it would contain elements whose
+period would form a sub-group).
+We shall now introduce the important concept of conjugate elements. Two
+elements A and B are said to be conjugate if
+A =CBC",
+where C is also an element of the group; multiplying this equation on the
+tight by Cand on the left by C-!, we have the converse equation B = C-!AC.
+An important property of conjugate elements is that, if A is conjugate to B,
+and B to C, then A is conjugate to C; for, if B= PAP, C=Q"BO
+(P and Q being elements of the group), it follows that C = (PQ)-!A(PQ).
+For this reason we can speak of sets of conjugate elements of a group.
+Such sets are called classes of conjugate elements, or simply classes, of the
+group. Each class is completely determined by any one element A of it;
+for, given A, we obtain the whole class by forming the products GAG-},
+where G is successively every element of the group (of course, this may
+give each element of the class several times). Thus we can divide the whole
+group into classes; each element of the group can clearly appear in only
+one class. The unit element of the group is a class by itself, since for every
+element of the group GEG-! = E. If the group is Abelian, each of its
+elements is a class by itself; since all the elements, by definition, commute,

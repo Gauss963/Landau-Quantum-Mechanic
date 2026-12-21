@@ -1,0 +1,158 @@
+18 §1. The uncertainty principle
+23 §2. The principle of superposition
+25 §3. Operators
+30 §4. Addition and multiplication of operators
+32 §5. The continuous spectrum
+36 §6. The passage to the limiting case of classical mechanics
+38 §7. The wave function and measurements
+42 §8. The Hamiltonian operator
+43 §9. The differentiation of operators with respect to time
+44 §10. Stationary states
+47 §11. Matrices
+52 §12. Transformation of matrices
+54 §13. The Heisenberg representation of operators
+55 §14. The density matrix
+58 §15. Momentum
+62 §16. Uncertainty relations
+67 §17. Schrödinger's equation
+70 §18. The fundamental properties of Schrödinger's equation
+72 §19. The current density
+75 §20. The variational principle
+77 §21. General properties of motion in one dimension
+80 §22. The potential well
+84 §23. The linear oscillator
+91 §24. Motion in a homogeneous field
+93 §25. The transmission coefficient
+99 §26. Angular momentum
+103 §27. Eigenvalues of the angular momentum
+106 §28. Eigenfunctions of the angular momentum
+109 §29. Matrix elements of vectors
+113 §30. Parity of a state
+116 §31. Addition of angular momenta
+119 §32. Motion in a centrally symmetric field
+122 §33. Spherical waves
+129 §34. Resolution of a plane wave
+131 §35. Fall of a particle to the centre
+134 §36. Motion in a Coulomb field (spherical polar coordinates)
+146 §37. Motion in a Coulomb field (parabolic coordinates)
+150 §38. Perturbations independent of time
+155 §39. The secular equation
+159 §40. Perturbations depending on time
+163 §41. Transitions under a perturbation acting for a finite time
+168 §42. Transitions under the action of a periodic perturbation
+171 §43. Transitions in the continuous spectrum
+174 §44. The uncertainty relation for energy
+176 §45. Potential energy as a perturbation
+181 §46. The wave function in the quasi-classical case
+184 §47. Boundary conditions in the quasi-classical case
+187 §48. Bohr and Sommerfeld's quantization rule
+192 §49. Quasi-classical motion in a centrally symmetric field
+196 §50. Penetration through a potential barrier
+202 §51. Calculation of the quasi-classical matrix elements
+208 §52. The transition probability in the quasi-classical case
+212 §53. Transitions under the action of adiabatic perturbations
+216 §54. Spin
+220 §55. The spin operator
+223 §56. Spinors
+227 §57. The wave functions of particles with arbitrary spin
+232 §58. The operator of finite rotations
+238 §59. Partial polarization of particles
+240 §60. Time reversal and Kramers' theorem
+244 §61. The principle of indistinguishability of similar particles
+247 §62. Exchange interaction
+251 §63. Symmetry with respect to interchange
+258 §64. Second quantization. The case of Bose statistics
+264 §65. Second quantization. The case of Fermi statistics
+268 §66. Atomic energy levels
+269 §67. Electron states in the atom
+273 §68. Hydrogen-like energy levels
+274 §69. The self-consistent field
+278 §70. The Thomas--Fermi equation
+283 §71. Wave functions of the outer electrons near the nucleus
+284 §72. Fine structure of atomic levels
+288 §73. The Mendeleev periodic system
+296 §74. X-ray terms
+298 §75. Multipole moments
+301 §76. An atom in an electric field
+306 §77. A hydrogen atom in an electric field
+317 §78. Electron terms in the diatomic molecule
+319 §79. The intersection of electron terms
+322 §80. The relation between molecular and atomic terms
+326 §81. Valency
+333 §82. Vibrational and rotational structures of singlet terms in the diatomic molecule
+338 §83. Multiplet terms. Case a
+342 §84. Multiplet terms. Case b
+346 §85. Multiplet terms. Cases c and d
+348 §86. Symmetry of molecular terms
+351 §87. Matrix elements for the diatomic molecule
+355 §88. \texorpdfstring{$\Lambda$}{Lambda}-doubling
+358 §89. The interaction of atoms at large distances
+361 §90. Pre-dissociation
+373 §91. Symmetry transformations
+376 §92. Transformation groups
+379 §93. Point groups
+387 §94. Representations of groups
+395 §95. Irreducible representations of point groups
+399 §96. Irreducible representations and the classification of terms
+402 §97. Selection rules for matrix elements
+406 §98. Continuous groups
+410 §99. Two-valued representations of finite point groups
+415 §100. The classification of molecular vibrations
+422 §101. Vibrational energy levels
+424 §102. Stability of symmetrical configurations of the molecule
+429 §103. Quantization of the rotation of a top
+438 §104. The interaction between the vibrations and the rotation of the molecule
+442 §105. The classification of molecular terms
+450 §106. 3j-symbols
+458 §107. Matrix elements of tensors
+461 §108. 6j-symbols
+467 §109. Matrix elements for addition of angular momenta
+469 §110. Matrix elements for axially symmetric systems
+472 §111. Schrödinger's equation in a magnetic field
+475 §112. Motion in a uniform magnetic field
+480 §113. An atom in a magnetic field
+487 §114. Spin in a variable magnetic field
+489 §115. The current density in a magnetic field
+491 §116. Isotopic invariance
+495 §117. Nuclear forces
+499 §118. The shell model
+508 §119. Non-spherical nuclei
+513 §120. Isotopic shift
+515 §121. Hyperfine structure of atomic levels
+518 §122. Hyperfine structure of molecular levels
+521 §123. The general theory of scattering
+525 §124. An investigation of the general formula
+528 §125. The unitarity condition for scattering
+532 §126. Born's formula
+538 §127. The quasi-classical case
+543 §128. Analytical properties of the scattering amplitude
+549 §129. The dispersion relation
+552 §130. The scattering amplitude in the momentum representation
+555 §131. Scattering at high energies
+562 §132. The scattering of slow particles
+569 §133. Resonance scattering at low energies
+576 §134. Resonance at a quasi-discrete level
+581 §135. Rutherford's formula
+584 §136. The system of wave functions of the continuous spectrum
+588 §137. Collisions of like particles
+591 §138. Resonance scattering of charged particles
+596 §139. Elastic collisions between fast electrons and atoms
+600 §140. Scattering with spin-orbit interaction
+606 §141. Regge poles
+612 §142. Elastic scattering in the presence of inelastic processes
+618 §143. Inelastic scattering of slow particles
+620 §144. The scattering matrix in the presence of reactions
+624 §145. Breit and Wigner's formulae
+632 §146. Interaction in the final state in reactions
+635 §147. Behaviour of cross-sections near the reaction threshold
+641 §148. Inelastic collisions between fast electrons and atoms
+650 §149. The effective retardation
+654 §150. Inelastic collisions between heavy particles and atoms
+657 §151. Scattering of neutrons
+661 §152. Inelastic scattering at high energies
+668 §a. Hermite polynomials
+671 §b. The Airy function
+673 §c. Legendre polynomials
+676 §d. The confluent hypergeometric function
+680 §e. The hypergeometric function
+683 §f. The calculation of integrals containing confluent hypergeometric functions

@@ -1,0 +1,46 @@
+§18 The fundamental properties of Schrodinger's equation 53
+§18. The fundamental properties of Schrodinger’s equation
+The conditions which must be satisfied by solutions of Schrédinger's
+equation are very general in character. First of all, the wave function must
+be single-valued and continuous in all space. The requirement of continuity
+is maintained even in cases where the field U(x, y, 2) itself has a surface of
+discontinuity. At such a surface both the wave function and its derivatives
+must remain continuous. The continuity of the derivatives, however, does
+not hold if there is some surface beyond which the potential energy U becomes
+infinite. A particle cannot penetrate at all into a region of space where
+U = o, i.e. we must have ¢ = 0 everywhere in this region. ‘The continuity
+of % means that vanishes at the boundary of this region; the derivatives of
+, however, in general are discontinuous in this case.
+If the field U(x, y, z) nowhere becomes infinite, then the wave function
+also must be finite in all space. The same condition must hold in cases where
+U becomes infinite at some point but does so only as 1/r# with s < 2 (see
+also §35).
+Let Umin be the least value of the function U(x, y, z). Since the Hamil-
+tonian of a particle is the sum of two terms, the operators of the kinetic
+energy (7') and of the potential energy, the mean value £ of the energy in any
+state is equal to the sum 7+U. But all the eigenvalues of the operator 7
+(which is the Hamiltonian of a free particle) are positive; hence the mean
+value T > 0. Recalling also the obvious inequality 0 > U,i,, we find that
+E> Unin Since this inequality holds for any state, it is clear that it is valid
+for all the eigenvalues of the energy:
+En > Unis’ (18.1)
+Let us consider a particle moving in an external field which vanishes at
+infinity; we define the function U(x, y, z), in the usual way, so that it vanishes
+at infinity. It is easy to see that the spectrum of negative eigenvalues of the
+energy will then be discrete, i.e. all states with E < 0 ina field which vanishes
+at infinity are bound states. For, in the stationary states of a continuous
+spectrum, which correspond to infinite motion, the particle reaches infinity
+(see §10); however, at sufficiently large distances the field may be neglected,
+the motion of the particle may be regarded as free, and the energy of a freely
+moving particle can only be positive.
+The positive eigenvalues, on the other hand, form a continuous spectrum
+and correspond to an infinite motion; for E > 0, Schrédinger’s equation
+in general has no solutions (in the field concerned) for which the integral
+J Wl? dV converges.t
+Attention must be drawn to the fact that, in quantum mechanics, a particle
+in a finite motion may be found in those regions of space where E < U;
+the probability |y|? of finding the particle tends rapidly to zero as the distance
+into such a region increases, yet it differs from zero at all finite distances.
++t However, it must be mentioned that, for some particular mathematical forms of the
+function U(s, y, 2) (which have no physical significance), a discrete set of values may be
+absent from the otherwise continuous spectrum.

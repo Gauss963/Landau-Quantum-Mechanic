@@ -1,0 +1,57 @@
+the latter formula gives values of h(k) which are correct to within 4% even for k> 2*5. 
+§ 138 
+Resonance scattering of charged particles 
+577 
+condition [χ'/χ]ν-ο 
+= constant, which replaces the treatment of the wave 
+function in the region where nuclear forces act. Owing to the logarithmic 
+divergence of the logarithmic derivative χ /χ as r -> 0, this condition must 
+be applied at some arbitrarily small but finite value r = p, not at r = 0. 
+Calculating by means of formulae (138.4) and (138.7) the derivative χ'( ρ)/χ( ρ) 
+and equating it to a constant, we obtain the boundary condition in the form 
+kA2 cot S 0 + 2[log2p + 2C + A(£)] = constant. 
+T h e expression on the left-hand side of the equation contains the constants 
+2 log 2p and 4C, which are independent of A; we include these in the constant 
+on the right, and then denote it by — *. T h e final expression for cot δο is, 
+in ordinary units, 
+1 
+cotSo = 
+{e2»t**<-\)[h(kae)+lKae]; 
+(138.11) 
+π 
+in the limit l/a c-*0, i.e. for uncharged particles, formula (138.11) becomes 
+the relation cot So = - κ/k, i.e. (133.6). 
+Figure 49 shows a graph of the function A(x).f 
+Thus, when there is a Coulomb interaction, the "constant" is 
+2π cotSo 
+2 
++ —h(ka€) = 
+(138.12) 
+We have put the word "constant" in quotation marks, since κ is actually the 
+first term in an expansion in powers of the small quantity ka of some function 
+which depends on the properties of the short-range forces. As stated in §133, 
+resonance at low energies corresponds to the case where the value of the con­
+stant κ is anomalously small. Consequently, in order to improve the accuracy, 
+we must take account also of the next term (~fc 2) in the expansion, which 
+f T o calculate the function h(k), we can use the formula 
+which is easily obtained by means of the formula 
+00 
+1 
+^ 
+1 
+Φ(ζ) = 
+— ; 
+ζ 
+^ 
+n(n+z) 
+see Whittaker and Watson, Course of Modern 
+Analysis, 
+Cambridge, 1944, §12.16. 
+The 
+limiting expressions for h(k) are 
+h(k) % **/12 
+for 
+A < 1, 
+h(k) = - C + logA + l-2/Α» 
+for 
+k > 1; 

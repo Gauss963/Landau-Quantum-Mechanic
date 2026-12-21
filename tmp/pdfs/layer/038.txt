@@ -1,0 +1,45 @@
+§7 The wave function and measurements 21
+as the transition from wave optics to geometrical optics corresponds to a
+passage to the limit of zero wavelength, A — 0).
+We have ascertained the limiting form of the wave function, but the
+question still remains how it is related to classical motion in a path. In
+general, the motion described by the wave function does not tend to motion
+in a definite path. Its connection with classical motion is that, if at some
+initial instant the wave function, and with it the probability distribution of
+the coordinates, is given, then at subsequent instants this distribution will
+change according to the laws of classical mechanics (for a more detailed dis-
+cussion of this, see the end of §17).
+In order to obtain motion in a definite path, we must start from a wave
+function of a particular form, which is perceptibly different from zero only
+in a very small region of space (what is called a wave packet); the dimensions
+of this region must tend to zero with fh. Then we can say that, in the quasi-
+classical case, the wave packet will move in space along a classical path of a
+particle.
+Finally, quantum-mechanical operators must reduce, in the limit, simply
+to multiplication by the corresponding physical quantity.
+§7. The wave function and measurements
+Let us again return to the process of measurement, whose properties have
+been qualitatively discussed in §1; we shall show how these properties are
+related to the mathematical formalism of quantum mechanics.
+We consider a system consisting of two parts: a classical apparatus and
+an electron (regarded as a quantum object). The process of measurement
+consists in these two parts’ coming into interaction with each other, as a
+result of which the apparatus passes from its initial state into some other;
+from this change of state we draw conclusions concerning the state of the
+electron. The states of the apparatus are distinguished by the values of some
+physical quantity (or quantities) characterizing it—the “readings of the ap-
+paratus”. We conventionally denote this quantity by g, and its eigenvalues
+by gn; these take in general, in accordance with the classical nature of the
+apparatus, a continuous range of values, but we shall—merely in order to
+simplify the subsequent formulae—suppose the spectrum discrete. The
+states of the apparatus are described by means of quasi-classical wave func-
+tions, which we shall denote by ®,(€), where the suffix n corresponds to the
+“reading” gn of the apparatus, and € denotes the set of its coordinates. The
+classical nature of the apparatus appears in the fact that, at any given instant,
+we can say with certainty that it is in one of the known states ©, with some
+definite value of the quantity g; for a quantum system such an assertion
+would, of course, be unjustified.
+Let ®,(£) be the wave function of the initial state of the apparatus (before
+the measurement), and ‘/(g) some arbitrary normalized initial wave function
+of the electron (q denoting its coordinates). These functions describe the
+state of the apparatus and of the electron independently, and therefore the

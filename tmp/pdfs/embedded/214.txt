@@ -1,0 +1,64 @@
+§53 
+Transitions under the action of adiabatic perturbations 
+E(t)-E(t0)= 
+± constant χ y ('-'<>)> 
+197 
+(53.8) 
+i.e. E(t) has a branch point at t = to. 
+We also have α 2 ~ \/(*"-*o)»
+ 
+a
+nd
+ 
+so 
+there is at the point t = to only one eigenfunction, <f>\. 
+We now see that the problem is formally completely analogous to the 
+problem of reflection above the barrier discussed in §52. We have a wave 
+function Ψ(ί) 
+which is "quasi-classical with respect to time", instead of the 
+function quasi-classical with respect to the coordinate in §52, and wish to 
+find the term of the form C2*p2e~iES/h 
+in the wave function for t -+ + oo, 
+if the wave function Ψ(ή = φιβ~ίΕ^/η as t -> - oo. This is analogous to the 
+problem of determining the reflected wave for χ -> — co from the transmitted 
+wave for χ -> + oc. T h e required transition probability wvi 
+= |ro|
+2. 
+T h e 
+action 5 = — j" E(t) dt is given by the time integral of a function having 
+complex branch points (just as the function p(x) 
+in the integral J p dx had 
+complex branch points). 
+T h e problem under consideration is therefore 
+dealt with by means of a contour in the plane of the complex variable t 
+from large negative to large positive values, just as in §52 for the plane of the 
+variable x, and we shall not repeat the derivation here. 
+We shall suppose that E% > E\ on the real axis. Then the contour must lie 
+in the upper 
+half-plane 
+of the complex variable / (where the 
+ratio 
+e-iExtiii\e-iEtih 
+increases). T h e resulting formula (analogous to (52.2)) is 
+where the integration is along the contour shown in Fig. 19 (from left to 
+right). 
+On the left-hand branch of this .contour Ε = E\% and on the right-hand 
+branch Ε = E2. 
+We can therefore write (53.9) in the form 
+where o>2i = (E% — E\)\h, and t\ is any point on the real axis of t\ to must be 
+taken as that root of equation (53.1) lying in the upper half-plane for which 
+the exponent in (53.10) is smallest in absolute value.f 
+In addition, besides 
+the direct transition from state 1 to state 2, there may be possible paths 
+through various intermediate states; the probabilities of these are given by 
+analogous formulae. 
+For example, for a transition 1 -> 3 
+2 the integral 
+in (53.10) is replaced by a sum of integrals: 
+w-2i = exp^ - i m j E(t) dt^j, 
+c 
+(53.9) 
+wzi = cxp^ - 2 im j ω2ι(ή dt^j, 
+(53.10) 
+t T h e possible values of I . must include any points at which E{t) becomes infinite; for 
+such points the coefficient of the exponential in ( 5 3 . 1 0 ) will not be unity. 

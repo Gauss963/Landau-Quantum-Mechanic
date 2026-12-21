@@ -1,0 +1,46 @@
+266 
+The Atom 
+§71 
+§71. Wave functions of the outer electrons near the nucleus 
+We have seen, on the basis of the Thomas-Fermi model, that the outer 
+electrons in complex atoms ( Z large) are mainly at distances r ~ 1 from the 
+nucleus.f A number of properties of atoms, however, depend significantly 
+on the electron density near the nucleus; such properties will be considered 
+in §§72 and 120. T o determine the order of magnitude of this density we 
+may examine the variation of the wave function </»(r) of the electron in the 
+atom when r varies from large (r ~ 1) to small distances. 
+In the region r ~ 1, the field of the nucleus is screened by the remaining 
+electrons, so that the potential energy U(r) *~ 1/r ~ 1. The energy of the 
+electron level in this field Ε ~ 1. At distances of the order of the Bohr 
+radius in the field of a charge Z, r ~ 1/Z, the field of the nucleus may be 
+regarded as unscreened, and U = - Z/r. In the transitional region, 1/Z < r 
+< 1, the potential energy | U \ is large compared with the electron energy Et 
+and the condition 
+d / 1 \ 
+d 
+1 
+7r\p~)~a~r y/\V\ 
+< l 
+f In this section we use atomic units. 
+the electrons is therefore 
+Γη 
+(3tt2)2'3 
+f 
+(where φ has been expressed in terms of η by means of (70.3)). 
+T h e energy Uen of the 
+interaction between the electrons and the nucleus and their kinetic energy Τ are therefore 
+Uen= 
+-ZJ^-uV, 
+J J 
+( 2 ^ ) 3 
+(3π2)2/3 Γ 
+« 3 - 
+\n**dV. 
+10 
+J 
+Comparing these expressions with the previous equation, we find 
+According to the virial theorem (see Mechanics, 
+§10), for a system of particles interacting 
+according to Coulomb's law we have IT = — U 
+— Uen — Uee. 
+Thus finally 

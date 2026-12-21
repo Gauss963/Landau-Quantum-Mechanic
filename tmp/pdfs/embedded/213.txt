@@ -1,0 +1,58 @@
+196 
+The Quasi-Classical Case 
+Ei(t0) = 
+E2(t0) 
+§53 
+(53.1) 
+and which correspond, as it were, to the "instant of transition" in classical 
+mechanics (cf. §52); in reality, of course, such a transition is classically 
+impossible, as is shown by the fact that the roots of equation (53.1) are 
+complex. It is therefore necessary to examine the properties of the solutions 
+of Schrodinger's equation for complex values of the parameter / in the 
+neighbourhood of the point t = to at which the two eigenvalues of the energy 
+become equal. 
+As we shall see, the eigenfunctions 0ι, φι vary rapidly with t near this 
+point. T o determine this dependence, we first define linear combinations 
+φι, φι of 0i, 02 which satisfy the conditions 
+J Φι
+2 dq = J 0 2
+2 dq = 0, 
+j φλφ2 
+dq = 1. 
+(53.2) 
+This can always be achieved by suitable choice of the complex coefficients 
+(which are functions of r). T h e functions φι, 02 have no singularity at t = fn. 
+We now seek the eigenfunctions as linear combinations 
+Φ = *ι0ι + *202· 
+(53.3) 
+Here it must be borne in mind that, when the "time" / is complex, the operator 
+l)(t) 
+(of the form (17.4)) is still equal to its transpose (Ϊ) = i?), but is no 
+longer Hermitian (i? Φ A*), 
+since the potential energy U(t) # 
+U*(t). 
+We substitute (53.3) in Schrodinger's equation, multiply on the left by 
+Φι or 02, and integrate with respect to q. With the notation 
+Hik(t) 
+= J ^ * d
+i
+f 
+(53.4) 
+and using the fact that H\o> = Ho\ owing to the above-mentioned property 
+of the Hamiltonian, we obtain the equations 
+Hl2al 
++ H2202 ~ 
+Ed\, 
+T h e condition for these equations to have non-zero solutions is (H12 — E)2 
+= 
+# i i # 2 2 > and the roots of this give the energy eigenvalues 
+Ε = H12 ± \ / ( # η # 2 2 ) . 
+(53.6) 
+Then (53.5) gives 
+« 2 / « i - 
+± V ( f f n / f t 2 ) . 
+(53.7) 
+It is seen from (53.6) that, for a coincidence at the point t = to of the two 
+eigenvalues, either H\\ or H22. must vanish at that point; let H\\ vanish there. 
+At a regular point, a function in general vanishes as f — to, and therefore 
+} (53.5) 

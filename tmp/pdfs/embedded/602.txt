@@ -1,0 +1,62 @@
+§140 
+Scattering with spin-orbit interaction 
+585 
+On determining at and bi from (140.2) and substituting in (140.3), we 
+have finally 
+/ = Λ + 2 Β ν . Ι , 
+(140.4) 
+1
+ 
+0
+0 
+A - ΤτΣ 
+[ ( / + l ) ( ^
++- l ) - f / ( ^ " - l ) ] P / ( c o s t f ) , 
+2ιΑ ^ 
+I 
+/-o 
+/ 
+} (140.5) 
+1
+ 00 
+I 
+T h e matrix elements of this operator give the scattering amplitude for 
+definite values of the spin component in the initial (σ) and final (σ') states. 
+Let us consider the cross-section summed over all possible values of a and 
+averaged with respect to the probabilities of various values σ in the initial 
+state (in the incident beam). T h e cross-section is given by 
+d* = ( /
++ / W d o ; 
+(140.6) 
+by taking the diagonal matrix elements of the product / + / we effect the 
+summation over final states, and the bar denotes the averaging with respect 
+to initial states.f 
+If all spin directions are equally probable in the initial 
+state, this averaging reduces to taking the trace of the matrix, divided by the 
+number of possible values of the spin component σ: 
+d<r = * t r ( / + / ) d o . 
+(140.7) 
+On substitution of (140.4) in (140.6) the mean value of the square (v,s)
+2 
+is calculated as $v
+2s
+2 = $s(s+1) = 
+T h e result is 
+da/do = |Λ|*+|5|2+2 κ(ΑΒ*)ν 
+. P, 
+(140.8) 
+where Ρ = 2s is the initial polarization of the beam, defined as the ratio 
+of the mean spin in the initial state to its maximum possible value (J). 
+In the case of spin \ the vector s completely describes the spin state (§59). 
+It may be pointed out that the polarization of the incident beam leads 
+to an azimuthal asymmetry of the scattering: owing to the factor v . Ρ in 
+the last term, the cross-section (140.8) depends not only on the polar angle θ 
+t If the squared modulus | / 0« | 2 of the matrix element of some operator for the transition 
+0 ->Λ is summed over final states n, we have 
+Σ | / ο η 1 2 = Σ / 0 η( / θ η ) · - 
+Σ / 0 η( / * ) η Ο 
+- (// +)oo. 
+T o avoid misunderstanding, it should be emphasized that the sign 
+denoting the con­
+jugate refers in (140.6) and henceforward t o / a s a spin operator; in particular, the transposition 
+of η and n' is not implied. 

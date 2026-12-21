@@ -1,0 +1,56 @@
+148 
+Perturbation Theory 
+§41 
+small. In the limit when the applied perturbation varies arbitrarily slowly, the 
+probability of any transition with change of energy (i.e. with a non-zero 
+frequency ω/χ) tends to zero. Thus, when the applied perturbation changes 
+sufficiently slowly (adiabatically), a system in any non-degenerate stationary 
+state will remain in that state (see also §53). 
+In the opposite limiting case of a very rapid,
+4'instantaneous*' application of 
+the perturbation, the derivatives dV/ddt become infinite at the "instant of 
+application*'. In the integral of (dV/ildt)eiu>fity 
+we can take outside the 
+integral the comparatively slowly varying factor έ
+ίωπ
+ι 
+and use its value at 
+this instant. T h e integral is then found at once, and we obtain 
+to/t = 
+(41-5) 
+The transition probabilities in instantaneous perturbations can also be 
+found in cases where the perturbation is not small. Let the system be in a 
+state described by one of the eigenfunctions 0t
+(O) of the original Hamiltonian 
+Ho- If the change in the Hamiltonian occurs instantaneously (i.e. in a time 
+short compared with the periods Ι/ω/i of transitions from the given state i 
+to other states), then the wave function of the system is "unable" to vary and 
+remains the same as before the perturbation. It will no longer, however, be 
+an eigenfunction of the new Hamiltonian ίϊ of the system, i.e. the state 
+0t<°> will not be a stationary state. T h e probabilities w/t for transitions of 
+the system into the new stationary states are determined, according to the 
+general rules of quantum mechanics, by the coefficients in the expansion of the 
+function 0t
+(O> in terms of the eigenfunctions φ/ of the Hamiltonian / ? : 
+wfi = \ j 0f«»0/* d ?| 2 . 
+(41.6) 
+We shall show how this general formula becomes (41.5) if the change 
+Ϋ = Z?-/?o in the Hamiltonian is small. We multiply the equations 
+# o0i
+( O ) = £<<°>0i<°\ 
+= Ε/φ/* 
+by </>/* and 0(<°) respectively, integrate with respect to q and subtract. 
+Using also the self-conjugacy of the operator /?, we obtain 
+(£/-£i«») J 0/*0t
+(O) dq = j φ/*Ϋφ^) dq. 
+If the perturbation Ϋ is small, in the first approximation we can replace 
+E/ by the adjoining unperturbed level £ /
+( 0 ), and the wave function φ/ (on 
+the right-hand side of the equation) by the corresponding function 0/<
+O). 
+This gives 
+Γ 0/*0i<o) dq = — 
+Γ 0 r( O ) * ^ ( 0 ) cty, 
+J 
+h"fi J 
+and formula (41.6) becomes (41.5). 

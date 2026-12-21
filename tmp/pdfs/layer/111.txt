@@ -1,0 +1,42 @@
+94 Angular Momentum §29
+The matrix elements of all the components of a vector can be different
+from zero only for transitions in which the angular momentum L changes by
+not more than one unit:
+LL or L+1. (29.5)
+There is a further selection rule which forbids transitions between any two
+states with L = 0. This rule is an obvious consequence of the complete
+spherical symmetry of states with angular momentum zero.
+The selection rules for the angular momentum component M are different
+for the different components of a vector: the matrix elements can be different
+from zero for transitions where M changes as follows:
+for Ay=Az+iA, M+M+1,
+for A-=Az-idy M-+M-1, (29.6)
+for Ae, MM.
+Moreover, it is possible to determine a general form for the matrix elements
+of a vector as functions of the number M. These important and frequently
+used formulae are given here, also without proof, since they are actually
+a particular case of more general relations derived in §107 for any tensor
+quantities.
+The non-zero matrix elements of the quantity A, are given by the formulae
+M
+<n’ LM|Ai\nLM) = FEET AGES
+<n'L||Al|nL>,
+2
+L?-M!
+<n'LM|A,\n, L-1, My = Jeary
+Teh <n'L||Al|n, L—-1), } (29.7)
+- 2
+<n’, L-1, M|A,|nLM)y - pte oy 1 A)Al|nL).
+TQL—1(2L +1)
+Here the symbol <n’L’||A||nL) denotes a reduced matrix element, a quantity
+independent of the quantum number M.t These matrix elements are related
+by
+<n'L'||Al|nL) = <nL||Al|n'L')*, (29.8)
+which follows directly from the fact that the operator A, is Hermitian.
+The matrix elements of the quantities A- and A, are also determined by
++ The appearance in formulae (29.7) and (29.9) of denominators which depend on L is in
+accordance with the general notation used in §107. The convenience of these denominators
+is shown, in particular, by the simple form of equation (29.12) for the matrix elements of the
+scalar product of two vectors.
+The symbol for the reduced matrix element is to be taken as a whole, in contrast to the
+matrix element symbol (see the comments following (11.17).

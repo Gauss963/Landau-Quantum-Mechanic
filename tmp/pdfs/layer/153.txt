@@ -1,0 +1,41 @@
+136 Perturbation Theory §38
+following expression is easily obtained:
+Varfem G
+fami > E,0— E,—5,0* 2 EOE," (38.12)
+In the first sum k 4 n, while in the second k # m.
+fam
+PROBLEMS
+Prosiem 1. Determine the correction ¥,'*) in the second approximation to the eigen-
+functions.
+SoLuTiON. The coefficients cx!) (k # n) are calculated from equations (38.4) with k # n,
+written out up to terms of the second order, and the coefficient cq") is chosen so that the
+function Jn = dn‘ + on! + gal” is normalized up to terms of the second order. Asa result
+we find
+Vou Von y Van ms * [Voanl?
+oe bls ae mal
+‘ > Bonwnn 2 Tuna Ye 2 a,
+where we have introduced the frequencies
+= (EP EQ) ih
+Prostem 2. Determine the correction in the third approximation to the eigenvalues of the
+energy
+SoLution. Writing out the terms of the third order of smallness in equation (38.4) with
+hk = n, we obtain
+2
+bm SS eae VamVnaVn gic
+Pumaren .
+Prostem 3. Determine the energy levels of an anharmonic linear oscillator whose Hamil-
+tonian is
+Hi = $p2/m+ Ymx2a? + ax3 + Bet
+SoLution. The matrix elements of x* and x‘ can be obtained directly according to the
+rule of matrix multiplication, using the expression (23.4) for the matrix elements of x. We
+find for the matrix elements of x* that are not zero
+(asin = (Bases = (Nm)? M/[in(n—1)(n—2)},
+(acim = (Pasar = (A/mw)? /(9n0/8)
+The diagonal elements in this matrix vanish, so that the correction in the first approximation
+due to the term ax? in the Hamiltonian (regarded as a perturbation of the harmonic oscillator)
+is zero. The correction in the second approximation due to this term is of the same order as
+that in the first approximation due to the term Ax‘. The diagonal matrix elements of =* are
+(=)an (Al mus)® . 2(2n*+ 2n+ 1).
+Using the general formulae (38.6) and (38.10), we find the following approximate expression
+for the energy levels of the anharmonic oncillator:
+Re paint —E (2) (ments) +3 a( A Yortnti

@@ -1,0 +1,60 @@
+622 
+Inelastic Collisions 
+§147 
+of particles A and Β and the reaction A + B -+A' + B'. 
+Near the reaction 
+threshold, the coefficients αϊ and <X2 depend considerably on the small momen­
+tum k0l while the arbitrarily chosen functions φ\ and Φ2 do not have singu­
+larities at k0 = 0. 
+At large distances, the function φ must represent the sum of two terms 
+corresponding to the motion of pairs of particles in the channels a and b. 
+These terms are the products of the "internal" functions of the particles and 
+the wave function of their relative motion.f In channel a the latter function 
+has the form Ra~ - 5 α αΛ α
++, and in channel b it is - Sa&i?&
++, where R+ and 
+R~ are the outgoing and ingoing waves in the corresponding channels. At 
+distances ro which are large compared with the range of action of the short-
+range forces and small in comparison with 1/&&, these functions (and their 
+derivatives) must join on to the values calculated from the wave function φ in 
+the "reaction zone". These conditions are expressed by equations of the 
+form 
+where βι, βι', b\, b\'y ... are quantities calculated from the functions φι and 
+φ2\ according to the above discussion, they may be regarded as constants 
+independent of k0 near the threshold. Dividing these two pairs of equations, 
+we obtain two linear equations for two unknowns (ocj/a2 and 5 α α) , the coeffi­
+cients in these equations involving only one quantity which depends "critic­
+ally" on kt>> namely the logarithmic derivative of the outgoing wave in channel 
+b. We define this as 
+There is no need to derive the actual solution of these equations; it is suffi­
+cient to note that the quantity Saa 
+of interest here (which determines the 
+elastic scattering amplitude) is a fractional-linear function of λ. Below the 
+threshold the quantity λ is real, since the wave function 
+is real, being the 
+solution of a real Schrodinger's equation with a real condition at infinity 
+(decrease as e~*>
+r
+t where 
+= ^/[Zm^Et — E)]jh). Below the threshold we 
+must have | 5 α α| = 1, whence it follows that the fractional-linear function 
+5αα(λ) must have the form 
+1+0A 
+s—TTrf
+v'
+ 
+( Ι 4 7 ·
+1 2 ) 
+where η is a real constant and β a complex constant. 
+Let us determine the value of λ as a function of the momentum k0. 
+Since 
+t T h e law (147.11) holds not only for the total cross-section but also for the partial cross-
+sections with various values of /; cf. the end of §143. T h e singularity discussed below there­
+fore occurs also for all the partial scattering cross-sections. Its nature is entirely evident from 
+the treatment for the case / = 0 given below. T h e index 0 will be omitted, for simplicity, 
+from the corresponding partial amplitudes. 
+αΐβΐ + α 2β2 = [Ra" - SaaRa+]rt, α^ι + a2^2 = [ - SabRb+ ]r 0, 
+aitf / 4- 7-202 = [Ra" " SaaRa+]'r9* α^ι' + α2ό2' = [ - 5 β Λ
++ ] V.t 
+Λ _ 
+1 Γ (!*»+)'-[ 

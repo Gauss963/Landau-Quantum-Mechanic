@@ -1,0 +1,53 @@
+78 
+Schrodinger's Equation 
+§25 
+in (25.5) are related by equations of the form 
+A2 = αΛι+jSBi, 
+B2 = β·Αχ+&·Βχ. 
+(25.6) 
+T h e condition of constant current along the x-axis leads to the relation 
+Wi|H*il
+2) = AW-W). 
+Expressing A2t B2 in terms of Αχ, Βχ by (25.6), we find 
+M*-|fl* = *!/*,. 
+(25.7) 
+Using the relation (25.6), we can show, in particular, that the reflection 
+coefficients are equal (for a given energy Ε > Uo) for particles moving in the 
+positive and negative directions of the x-axis; the former case corresponds to 
+putting B2 = 0 in (25.5), and the latter case to Αχ = 0. In these two cases, 
+Βχ/Αχ = -β*/a* and A2\B2 = j8/a* respectively. T h e corresponding re­
+flection coefficients are 
+Ri = |*ι/Λι| 2 - 
+|0·/α·|2, 
+* 2 = \A2IB2\* - |0/«·|«, 
+whence it is clear that Rx = R2. 
+It is natural to call Βχ\Αχ = -β*/a* 
+a n d Λ 2/ £ 2 = β/α* the reflection 
+amplitudes for motion in the positive and negative directions respectively. 
+They are equal in modulus but may have different phase factors. 
+P R O B L E M S 
+PROBLEM 1. Determine the reflection coefficient of a particle from a rectangular potential 
+wall (Fig. 6 ) ; the energy of the particle Ε > U9. 
+!(/(*) 
+χ 
+F I G . 6 
+SOLUTION. 
+Throughout the region * > 0, the wave function has the form (25.1), while in 
+the region * < 0 its form is (25.2). 
+T h e constants A and Β are determined from the condi­
+tion that φ and όφ/άχ are continuous at * — 0 : 
+1 + B - Λ , ΑΛ1-Β) - M . 
+whence 
+A « 2 Μ * ι + * Λ 
+B
+ " (*i"*s)/(*i+*s). 
+T h e reflection coefficient! is (25.4) 
+*«f iiiiiY -
+\ *,+*,/ 
+\pi+Pi/ 
+For Ε — C7t (A, — 0), R becomes unity, while for Ε 
+oo it tends to zero as (UJ4E)*. 
+t In the limiting case of classical mechanics, the reflection coefficient must become zero. 
+The expression obtained here, however, does not contain the quantum constant at all. 
+This 
+apparent contradiction is explained as follows. T h e classical limiting case is that in which 

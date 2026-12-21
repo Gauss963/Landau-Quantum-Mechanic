@@ -1,0 +1,55 @@
+604 
+Inelastic Collinons 
+§144 
+particles (which may be the same or different ones) are formed. We number 
+all possible reaction channels (for a given energy), and denote quantities 
+pertaining to them by appropriate suffixes. 
+Let channel i be the input channel. T h e wave function of the relative 
+motion of the colliding particles (in the centre-of-mass system) in this 
+channel is given by the sum already mentioned of the incident plane wave 
+and the elastically scattered outgoing wave: 
+ft = 
+e*f+fuW—· 
+(144.1) 
+r 
+T h e square of the amplitude fa gives the cross-section for elastic scattering 
+in channel i: 
+d a i
+<= | / « | M o . 
+(144.2) 
+In other channels (suffix/) the wave functions of the relative motion of the 
+particles represent outgoing waves. As explained above, these waves are 
+conveniently represented in the formf 
+* / » / / < ( * ) 
+(144.3) 
+V rni 
+r 
+where k/ is the wave vector of the relative motion of the reaction products in 
+channel / , θ the angle between it and the 2-axis, and mu nif the reduced 
+masses of the two initial and two final particles. T h e scattered flux in the 
+solid angle do is obtained by multiplying the square | 
+| 2 by v/r2dof and the 
+cross-section for the corresponding reaction is found by dividing this flux by 
+the incident flux density, which is V{. T h u s 
+*°fi = l / / i | 2 - d o / n 
+(144.4) 
+Pi 
+where the momenta />< = nt{Vu pf = ntfVf. 
+In §125 we have defined the scattering operator S, which converts an in­
+going wave into an outgoing one. When several channels are present, this 
+operator has matrix elements for transitions between different 
+channels. 
+T h e elements which are "diagonal" with respect to the channels correspond 
+to elastic scattering, and the non-diagonal elements correspond to various 
+inelastic processes. All these elements remain operators with respect to the 
+other variables. They are determined as follows. 
+Similarly to the method used in §t25, we define operators fiuf/i 
+related 
+to the amplitudes/«,//<, by 
++ 2 t v W / ) / / < . 
+(144.5) 
+It is easily seen that with this definition we obtain an 5-matrix which must 
+f Here we again denote the initial state of the system by the suffix ί and the final state by /(cf. 
+the first footnote to §41). In the scattering amplitude, the suffix for the final state is written 
+to the left of that for the initial state, in accordance with the placing of the suffixes in the matrix 
+elements. For uniformity, the suffixes in the cross-sections will be put in the same order. 

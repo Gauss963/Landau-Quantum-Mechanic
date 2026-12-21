@@ -1,0 +1,36 @@
+208 Spin §56
+spinor components y}, (with superscripts), the covariant components (with
+subscripts), defined by
+wae, de= -y (56.8)
+The invariant combination (56.4) of the two spinors may also be written as a
+scalar product
+Wb. = di + $2be = plg?— yg); (56.9)
+here and below, summation over repeated (dummy) indices is implied, as in
+tensor algebra. We may note the following rule which has to be borne in
+mind in spinor algebra. We have
+Wb, = Woi+y2b2 = —Y26?— dig.
+Vb. = -d.0. (56.10)
+Hence it is evident that the scalar product of any spinor with itself is zero:
+Thus
+vy, = 0. (56.11)
+According to the foregoing discussion, the quantities y, and 2 are
+transformed as ¥1* and 2%, i.e.
+v', = (O%Y),. (56.12)
+The product 0*y may also hz written as pos, with the transposed matrix oe.
+Since O is unitary, we have Ue = 0-1, so that 2 = (¢O-}), ort
+ta = (¥'0),. (56.13)
+Analogously to the transition from vectors to tensors in ordinary tensor
+algebra, we can introduce the idea of spinors of higher rank. Thus, a quantity
+y™, having four components which are transformed as the products pg
+of the components of two spinors of rank one, is called a spinor of rank two.
+Besides the contravariant components ¥* we can consider the covariant
+components ys), and the mixed components 44 which are transformed as
+the products ¢,¢, and ~,g* respectively. Spinors of any rank are similarly
+defined.
+The transition from contravariant to covariant spinor components and
+vice versa may be written
+Ha = Bul, ot = BH bey (56.14)
+where 0 1
+(eu) = (ge) = ( an ) (56.15)
+t The notation ¥O (with ¢ to the left of 0) denotes that the components (4; 44) as a row
+are multiplied by the columns of the matrix O.

@@ -1,0 +1,32 @@
+294 
+The Atom 
+§77 
+Fic. 25 
+T h e Stark effect in strong fields is complicated by another phenomenon, 
+the ionization of the atom by the electric field (C. Lanczos 1931). 
+The 
+potential energy Sz of an electron in the external field takes arbitrarily large 
+negative values as ζ 
+— oo. Added to the potential energy of the electron 
+within the atom, it has the effect that the region of possible motion for the 
+electron (whose total energy Ε is negative) includes, besides the region 
+inside the atom, the region of large distances from the nucleus in the direction 
+of the anode. These two regions are separated by a potential barrier, whose 
+width diminishes as the field increases. However, in quantum mechanics 
+there is always a certain non-zero probability that a particle will penetrate a 
+potential barrier. 
+In the case we are considering, the emergence of the elec­
+tron from the region within the atom, through the barrier, is simply the 
+ionization of the atom. In weak fields the probability of this ionization is 
+Fic. 26 
+t A detailed investigation shows that a more exact result is obtained by writing mx instead 
+of m 2 — 1 in the expressions for \JX and Ut. 
+The integers n lf n% are then equal to the parabolic 
+quantum numbers. 
+where «χ, n% are integers.\ These equations determine implicitly the depen­
+dence of the parameters βχ and β2 on E. Together with the equation βχ+j82= 
+1, 
+they therefore give the energies of the levels when displaced by the electric 
+field. 
+T h e integrals in equations (77.13) can be reduced to elliptic integrals; 
+these equations can be solved only numerically. 

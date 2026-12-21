@@ -1,0 +1,88 @@
+T h e angular momentum is conserved during motion in a centrally sym­
+metric 
+field. 
+We shall consider stationary states in which the angular 
+momentum / and the component m have definite values. These values 
+determine the angular dependence of the wave functions. 
+We thus seek 
+solutions of equation (32.6) in the form 
+ψ = R(r)Ylm(0,<f>), 
+(32.7) 
+where the Yim(9, Φ) are spherical harmonic functions. 
+Since i2Yim = l(l+l)Ylm, 
+we obtain for the radial function R(r) the equa­
+tion 
+1 d / dR\ 
+1(1+1) 
+2m 
+T
+I
+j
+C
+-
+V
+)
+-
+—
+(
+3
+2
+.
+8
+) 
+This equation does not contain the value of lz = m at all, in accordance with 
+the (21 + l)-fold degeneracy of the levels with respect to the directions of the 
+angular momentum, with which we are already familiar. 
+Let us investigate the radial part of the wave functions. 
+By the substitu­
+tion 
+* ( r ) = x( r ) / r 
+(32.9) 
+equation (32.8) is brought to the form 
+d*v 
+r2m 
+/(/+1)T 
+^+[^- ϋ>-ν·> =°· 
+<32·,0) 
+If the potential energy U(r) is everywhere finite, the wave function φ must 
+also be finite in all space, including the origin, and consequently so must its 
+f If we introduce the operator of the radial component pT of the linear momentum, in the 
+form 
+1 5 
+/ a 
+1\ 
+Ρ
+τφ = -th- 
+~(τφ) = - < / * ( - + - k 
+r Cr 
+\cr rj 
+the Hamiltonian can be written in the form 
+ii »(l/2m)(pr*+^iVr2)+C/(r), 
+which is the same in form as the classical Hamilton's function in spherical polar coordinates. 
+S32 
+Motion in a centrally symmetric 
+field 
+103 
+coordinates, we can write this equation in the form 
+[r*—)+—\ 
+( sin Θ— ) + 
++—[E- U(r)U = 0. 
+r* dr\ drj 
+τ*1*ΐηθ δθ\ 
+Z9J 
+sin
+1 β d<f>*J 
+fi* 
+W
+J 
+(32.5) 
+If we introduce here the operator (26.16) of the squared angular momentum 
+we obtainf 
+A* r 
+Id/ 
+δφ\ 
+i* 
+η 
+d . — ^ W
+1 ™- * 
+<32·6) 

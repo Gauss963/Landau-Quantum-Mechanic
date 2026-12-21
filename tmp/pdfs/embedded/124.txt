@@ -1,0 +1,70 @@
+By the substitution xk{ 
+= ΓΧΛ i
++1 it becomes 
+2(/+2) 
+r 
+which is in fact the equation satisfied by χ*,ι+ι· 
+T h u s the successive func­
+tions xkl are related by 
+X*.m = Xu'lr, 
+(33.8) 
+and hence 
+XM = Cdr)Xw' 
+where xk0 
+= Rko 
+ls determined by formula (33.6) (this expression can, of 
+course, be multiplied by an arbitrary constant). 
+T h u s we finally have the following expression for the radial functions in 
+the free motion of a particle: 
+2r* / I d \ * sinAr 
+(the factor k ~l is introduced for normalization purposes—see below— and 
+the factor (— 1)' for convenience). T h e functions (33.9) can be expressed in 
+terms of Bessel functions of half-integral order, in the form 
+Rki = V(2*klr)Ji+m(kr) 
+= 2*r',(Ar); 
+(33.10) 
+the functions 
+ji{x) - V(W2.T)7.+I/2(*) 
+(33.11) 
+are called spherical Bessel junctions,f 
+T o obtain an asymptotic expression for the radial function (33.9) at large 
+distances, we notice that the term which decreases least rapidly as r 
+oo is 
+obtained by differentiating the sine / times. Since each differentiation — d/dr 
+of the sine adds - \π to its argument, we have the following asymptotic 
+expression: 
+D 
+2 sin (kr - Μπ) 
+io\ 
+Rki * 
+— - 
+(33.12) 
+t The first few of these are 
+sin χ 
+sin x 
+c o s t 
+/ 3 
+1\ . 
+3 cos χ 
+Jo = 
+, Ji = — 
+, 
+72 = 
+- - - sin χ 
+—· 
+Ν 
+Ν- 
+χ 
+VV3 
+xj 
+xz 
+Functions defined as x times these are also sometimes used. 
+§33 
+Spherical waves 
+107 
+If we differentiate this equation with respect to r, we obtain 
+2(/+l) 
+Γ. 
+2('+l)T 
+X « " + - ^ X « " + [ * « — ^ ] x « 
+- 0. 

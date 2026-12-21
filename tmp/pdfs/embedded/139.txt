@@ -1,0 +1,76 @@
+122 
+Motion in a Centrally Symmetric Field 
+§36 
+iz2ikr 
+^
+\ 
+;=o 
+} 
+Fic. 
+10 
+(—2ArW
+_l C 
+Rki = Cki 
+τ— 
+Φ e^(t+iY^-'-\t-i)-<l^ 
+dt; 
+(36.20) 
+2π 
+J 
+the path of integration passes in the positive direction round the points 
+t = ± i- 
+It is seen at once from this representation that the functions 
+Rkl 
+are real. 
+T h e asymptotic expansion (d.14) of the confluent hyper/geometric function 
+enables us to obtain immediately a similar expansion for the wave functions 
+Rkl. 
+The two terms in (d.14) give two complex conjugate expressions in the 
+function Rkh 
+and as a result we obtain 
+e-"/lk 
+| £ - i i f c r - i r ( l + i ) / 2 - K l / J l e ) 
+l o g 2 f c r ] 
+, 
+Rkl = Ck,——rc 
+G(l+ l+i/*, ilk—I, -likr) 
+. 
+kr 
+Γ(/+1—ι k) 
+) 
+K 
+1
+ 
+} 
+(36.21) 
+If we normalize the wave functions on the
+ < </?/2π scale" (i.e. by the condition 
+(33.4)), the normalization coefficient is 
+C w = 2Λ*»/2*|Γ(/+1 - ί / * ) | . 
+(36.22) 
+For the asymptotic expression for Rkt 
+when r is large (the first term of the 
+expansion (36.21)) is then of the form 
+Rkl 
+& - sin (kr 4- - log 2kr — Μπ + δΛ, 
+r 
+\
+ 
+k
+ 
+/ 
+(36.23) 
+Sz = arg Γ ί Ζ + Ι - ί / Α ) , 
+in agreement with the general form (33.20) of the normalized wave functions 
+of the continuous spectrum in a centrally symmetric field. T h e expression 
+(36.23) differs from (33.20) by the presence of a logarithmic term in the argu­
+ment of the sine; however, since log r increases only slowly compared with r 
+itself, the presence of this term is immaterial in calculating a normalization 
+integral which diverges at infinity. 
+T h e modulus of the gamma function which appears in the expression 
+(36.22) for the normalization factor can be expressed in terms of elementary 
+functions. 
+Using the familiar properties of gamma functions: 
+Γ(*+1) = ζΓ(ζ), 
+Γ(*)Γ(1-*) - 
+n/sinnz, 

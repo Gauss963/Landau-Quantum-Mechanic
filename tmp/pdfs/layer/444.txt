@@ -1,0 +1,44 @@
+§105 The classification of molecular terms 427
+symmetry with respect to interchanges of the coordinates of the nuclei, the
+coordinates of the electrons remaining unchanged). These two symmetries
+are directly related, however, since the total wave function must remain
+unchanged or change sign when any pair of nuclei are interchanged, accord-
+ing as they obey Bose statistics or Fermi statistics (in other words, it must be
+multiplied by (— 1)", where ¢ is the spin of the nuclei that are interchanged).
+Introducing the appropriate factor in the characters (105.1), we obtain the
+system of characters y(G) for the representation containing all the irreducible
+representations by which the coordinate wave functions are transformed:
+x(G) = M(2ig+ 1)(= 1)", (105 2)
+where ng is the number of nuclei in each group which change places under the
+transformation in question. Decomposing this representation into irreducible
+parts, we obtain the possible types of symmetry of the coordinate wave
+functions of the molecule, together with the degrees of degeneracy of the
+corresponding energy levels (here and later we mean the degeneracy with
+respect to the different spin states of the system of nuclei).t
+Each type of symmetry of the states is related to definite values of the
+total spins of the groups of equivalent nuclei in the molecule (i.e. groups of
+nuclei which change places under the various symmetry transformations of
+the molecule). This relation is not one-to-one; each type of symmetry of
+states can, in general, be brought about with various values of the spins of
+equivalent groups. The relation can also be established, in any particular
+case, by means of group theory.
+As an example, let us consider a molecule of the asymmetrical-top type, the
+ethylene molecule C12,H}, (Fig. 43g), with the symmetry group D,,. The
+index to the chemical symbol indicates the isotope to which the nucleus
+belongs; this indication is necessary, since the nuclei of different isotopes
+may have different spins. In this case, the spin of the H! nucleus is }, while
+the C12 nucleus has no spin. Hence we need consider only the hydrogen
+atoms.
+We take the system of coordinates shown in Fig. 43g; the z-axis is per-
+pendicular to the plane of the molecule, while the x-axis is along the axis
+of the molecule. A reflection in the xy-plane leaves all the atoms fixed,
+while other reflections and rotations interchange the hydrogen atoms in
+pairs. From formula (105.2) we have the following characters of the represen-
+tation:
+E o(xy) (xz) o(y2) I C,(x) Cry) C2)
+16 16 4 4 4 4 4 4
+Decomposing this representation into irreducible parts, we find that it con-
+tains the following irreducible representations of the group D,,: 7A,, 3By,,
+3By,, 3B3,. The figures show the number of times each irreducible represen-
++ The degree of degeneracy of the level in this respect 1s often called its nuclear statistical
+teeight; see the last footnote to §86

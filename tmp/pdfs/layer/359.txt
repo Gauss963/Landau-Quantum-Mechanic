@@ -1,0 +1,41 @@
+342 The Diatomic Molecule §89
+In the second approximation it is sufficient to restrict ourselves to the dipole
+interaction in the perturbation operator, since this decreases least rapidly
+as r increases, i.e. to the term
+V = [di . dp—3(d) . n)(de . n))/73, (89.1)
+where n is a unit vector in the direction joining the two atoms. Since the
+non-diagonal matrix elements of the dipole moment are in general different
+from zero, we obtain in the second approximation of perturbation theory a
+non-vanishing result which, being quadratic in V, is proportional to 1/r6,
+The correction in the second approximation to the lowest eigenvalue is
+always negative (§38). Hence we obtain for the interaction energy of atoms
+in their normal states an expression of the form
+U(r) = —constant/r®, (89.2)
+where the constant is positivet (F. London 1928).
+Thus two atoms in normal S states, at a great distance apart, attract each
+other with a force (—dU/dr) which is inversely proportional to the seventh
+power of the distance. The attractive forces between atoms at large distances
+are usually called van der Waals forces. These forces cause the appearance
+of minima on the potential energy curves of the electron terms even for
+atoms which do not form a stable molecule. These depressions, however,
+are very shallow (being only tenths or even hundredths of an electron-volt
+in depth) and lie at distances several times greater than the distances between
+atoms in stable molecules.
+If only one of the atoms is in the S state, the same result (89.2) is obtained
+for the interaction energy, since, for the first approximation to vanish, it is
+sufficient for the dipole (etc.) moment of only one atom to be zero. The
+constant in the numerator of (89.2) here depends, not only on the states of
+the two atoms, but also on their mutual orientation, i.e. on the value Q of the
+projection of the angular momentum on the axis joining the atoms.
+If both atoms have non-zero orbital and total angular momenta, however,
+the situation is changed. The mean value of the dipole moment is zero in
+every state of the atom (§75). The mean values of the quadrupole moment in
+states with L # 0, J # 0 or } are not zero, however. Hence the quadrupole-
+quadrupole term in-the perturbation operator gives a non-zero result even
+in the first approximation, and the interaction energy of the atoms diminishes
+as the fifth, not the sixth, power of the distance:
+U(r) = constant/r$ (89.3)
+Here the constant may be either positive or negative, ie. we may have either
+attraction or repulsion. As in the previous case, this constant depends not
+t As examples, the value of the constant (in atomic units) for two atoms of hydrogen is
+6.5, of helium 1.5, of argon 68, of krypton 130.

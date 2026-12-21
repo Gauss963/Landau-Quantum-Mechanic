@@ -1,0 +1,36 @@
+624 Inelastic Collisions §148
+ey
+Fic. 51
+they are somewhat displaced relative to the purely Coulomb levels (the roots
+of tan(7/xp) = 0) owing to the short-range forces. As the energy E approaches
+the threshold, the elastic scattering cross-section oscillates between zero and
+4n/kq?, as shown diagrammatically in Fig. 51. The width of the entire sub-
+threshold region in which the resonance structure occurs is determined by
+the energy of the first Coulomb level.t
+§148. Inelastic collisions between fast electrons and atoms
+Inelastic collisions between fast electrons and atoms can be considered
+by means of the Born approximation in the same way as elastic collisions in
+§139.t The condition for the Born approximation to be applicable is, as
+before, that the velocity of the incident electron should be large compared
+with those of the atomic electrons. The energy loss in the collision may have
+any value. If the electron loses a considerable part of its energy, the atom
+is ionized, the energy being transferred to one of its electrons. However,
+we can always regard as the scattered electron that which has the greater
+velocity after the collision; thus, if the velocity of the incident electron is
+large, that of the scattered electron is large also.
+In a collision between an electron and an atom, the coordinate system in
+which their centre of mass is at rest may, as already remarked, be identified
+with that in which the atom is at rest; this latter system will in fact be used
+below.
+An inelastic collision is accompanied by a change in the internal state of
+the atom. The atom may go from the normal state into an excited state of the
+discrete or continuous spectrum; the latter case signifies an ionization of the
++ Another interesting case of reactions near the threshold is the ionization of an atom by an
+electron whose energy is only slightly greater than the first ionization energy of the atom.
+In these conditions the collision process may be regarded as quasi-classical, but the problem
+is greatly complicated by the presence of three charged particles in the final state. The general
+solution of this difficult problem has been given by G. H. Wannier (Physical Review 90,
+817, 1953). The probability of ionization of a neutral atom is found to be proportional to
+(E=1)%, where @ = 4(/(91/3)—1) = 1-13 and EJ is the amount by which the electron
+energy exceeds the ionization threshold.
+1 Most of the results given in §§148-150 were obtained by H. A. Bethe (1930).

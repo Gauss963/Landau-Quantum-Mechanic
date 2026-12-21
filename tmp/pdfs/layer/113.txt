@@ -1,0 +1,37 @@
+96 Angular Momentum §30
+by finding, for example, the matrix elements of nz = cos 6 for a zero angular-
+momentum component, m = 0;
+I=1, O|n,|l0) = { ©1-+,0° cos 8.Q10 sin dd8,
+3
+with the functions jo given by (28.11). The evaluation of the integralt gives
+<1-1, O|nz|l0> = tl//[(21-1)(2/ + 1)].
+The matrix elements for transitions / + / are zero (as for any polar vector of
+an individual particle; see (30.8) below). Comparison with (29.7) then gives
+= Mfall = -CUllalli-1) = tv,
+29.14)
+{lilly = 0. } @an
+PROBLEM
+Average the tensor nins—45ix (where n is a unit vector along the radius vector of a particle)
+over a state where the magnitude but not the direction of the vector I is given (i.e. [2 is
+indeterminate).
+SOLUTION. The required mean value is an operator which can be expressed in terms of
+the operator f alone. We seek it in the form
+am — Hix = allile + lal — Bull(l+));
+this is the most general symmetrical tens. of rank two with zero trace that can be formed
+from the components of 1. To determine the constant a we multiply this equation on the left
+by [i and on the right by fx (summing over i and k). Since the vector m is perpendicular to
+the vector Al = #xf, we have mf: = 0. The product fildefe = (12)? is replaced by its
+eigenvalue [(/+1)?, and the product [ifelife is transformed by means of the commutation
+relations (26.7) as follows:
+Nheddle = Nilele=ievelle
+m= (1292 pieuali(ile heh)
+= 2)2+ Jeaseumllm
+= (fe
+= 14192-1141)
+(using the fact that eaiems: = 251m). After a simple reduction we obtain the result
+am =1/(21— 1)(2/+3).
+§30. Parity of a state
+Besides the parallel displacements and rotations of the coordinate system,
+the invariance under which represents the homogeneity and isotropy of space
++ By /—1 times integrating by parts with d cos 6; the general formula for integrals of this
+type is (107.14).

@@ -1,0 +1,71 @@
+§136 
+The system of wave functions of the continuous spectrum 
+567 
+spherical wave given by the second term in (135.8). These differences from 
+the usual asymptotic form of the wave function (123.3) are unimportant, 
+however, since they give a correction to the current density which tends 
+to zero as r 
+oo. 
+Thus we obtain for the scattering cross-section da = / / (0)|
+2 do the 
+formula 
+da = do/4*
+4 sin
+4**, 
+or, in ordinary units, 
+d<r = (a/2m^)2 do/sin
+4^, 
+(135.10) 
+where the velocity ν of the particle = kh/m. This is the familiar Rutherford's 
+formula given by classical mechanics. Thus, for scattering in a Coulomb field, 
+quantum and classical mechanics give the same result (N. Mott, and W. 
+Gordon, 
+1928). 
+Born's formula (126.12) naturally leads to the same 
+expression (135.10) also. 
+We shall give for reference the expression for the scattering amplitude 
+(135.9), written as a sum of spherical harmonics. 
+This is obtained by 
+substituting in (124.5) the phases from (36.28), i.e.f 
+e x p ( 2 ^ , Co u i ) = Γ ( / + 1 + / / Λ ) / Γ ( / + 1 - - ^ ) . 
+(135.11) 
+T h u s we find 
+1 _ 
+Γ(/+ΐ4-ι'/*) 
+/
+W
+.
+-
+J
+W
+D
+^
+j
+^
+^
+-
+D
+. 
+(135.12) 
+T h e signs in the scattering amplitude (135.9) correspond to a repulsive 
+field. 
+In an attractive Coulomb field, formula (135.9) is replaced by the 
+complex conjugate expression. /(#) then becomes infinite at the poles of the 
+function Γ(1 -z/A), i.e. at points where the argument of the gamma function 
+is a negative integer or zero (when im k > 0 and the function r\lt decreases at 
+infinity). T h e corresponding energy values are \k2 = - l/2n2 (n = 1, 2, 3, 
+...), and coincide with the discrete energy levels in the Coulomb 
+field 
+(cf. §128). 
+§136. The s y s t e m of w a v e functions of the continuous spectrum 
+In the analysis of motion in a centrally symmetric field (Chapter V) we 
+have considered stationary states in which the particle has definite values of 
+the energy, the orbital angular momentum /, and the component m of this 
+angular momentum. 
+T h e wave functions of such states of the discrete 
+spectrum (ψηΐτη) 
+and the continuous spectrum (ipkim, energy h
+2k2/2m) 
+together form a complete set in terms of which the wave function of any state 
+f The value of S/,Coul m this formula differs from the true (divergent) Coulomb phase by a 
+quantity which is the same for all /. 

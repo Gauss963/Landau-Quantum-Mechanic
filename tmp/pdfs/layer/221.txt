@@ -1,0 +1,38 @@
+204 Spin §55
+According to (55.1),
+(f be No) = Efoere(0')
+= fee
+and on substitution of this and ¥,(c) the equation (55.2) is satisfied iden-
+tically; this completes the proof.
+Thus the operators acting on functions of o can be represented in the form
+of (2s + 1)-rowed matrices. In particular, we have for the operator of the spin
+itself, acting on the wave function, by (55.1),
+(8¥)(0) = E See-4(o"). (55.4)
+According to what has been said at the end of §54, the matrices f,, sy, $, are
+identical with the matrices Lz, Ly, L, obtained in §27, where the letters L and
+M need only be replaced by s and o:
+(eboo-a = (Selene = AV [(s+9)(s—o+1)},
+(eer = —Crere = —H#V[(s+0)(s—o+1)], | (55.5)
+(oo =o
+This determines the spin operator.
+In the important case of a spin of }(s = 4, 0 = +4), these matrices have
+two rows, and are of the form
+8 = he, (55.6)
+These are called Pauli matrices. The matrix, = }6, is diagonal, as it should
+be, since it is defined in terms of the eigenfunctions of the quantity s; itself.t
+The following are some specific properties of the Pauli matrices. Direct
+multiplication of the matrices (55.7) gives the equations
+wheret
+6:2 = G2 = 6,2 = 1,
+} (55.8)
++ In the tabular matrices (55.7) the rows and columns are numbered by the values of 0,
+the row number corresponding to the first and the column number to the second suffix of
+the matrix element. In the present case, these numbers are +} and —$. The action of the
+operator shown by (55.4) multiplies row @ of the matrix by a column matrix containing the
+components of the wave function:
+4)
++= (3)
+A -4)
+1 There should be ro misunderstanding because of the use of the same letter to denote the
+spin component and the Pauli matrices, since the latter always have the circumflex.
+Gyé2 = ibs, 6162 = iby, Gxby = ibe.

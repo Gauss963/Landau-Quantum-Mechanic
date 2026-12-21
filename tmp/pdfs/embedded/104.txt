@@ -1,0 +1,82 @@
+§27 
+Eigenvalues of the angular momentum 
+87 
+be remembered that the only common eigenfunction of the operators 
+LXy 
+Lyt 
+Lz corresponds to the simultaneous values 
+L9 - Lv = Lt - 0; 
+in this case the angular momentum vector is zero, and consequently so is its 
+projection upon any direction. If even one of the eigenvalues Lxi 
+L y, L9 is 
+not zero, the operators Lxi 
+Lyi 
+L
+Z have no common eigenfunctions. 
+In other 
+words, there is no state in which two or three of the angular momentum 
+components in different directions simultaneously have definite values differ­
+ent from zero, so that we can say only that one of them is integral. 
+T h e stationary states of a system which differ only in the value of Μ have 
+the same energy; this follows from general considerations, based on the 
+fact that the direction of the s-axis is in no way distinctive. 
+T h u s the 
+energy levels of a system whose angular momentum is conserved (and is not 
+zero) are always degenerate, f 
+Let us now look for the eigenvalues of the square of the angular momen­
+tum. 
+We shall show how these values may be found, starting from the 
+commutation rules (26.8) only. We denote by ΦΜ the wave functions of the 
+stationary states with the same value of L
+2, belonging to one degenerate 
+energy level, and distinguished by the value of M.J 
+First of all we note that, since the two directions of the ar-axis are physically 
+equivalent, for every possible positive value Μ = | M | there is a correspond­
+ing negative value Μ = — | M | . Let L (a positive integer or zero) denote the 
+greatest possible value of | M | for a given L
+2. T h e existence of this upper 
+limit follows because L
+2 - £ z
+2 = LZ
+2 
++ Ly
+2 
+is the operator of the essentially 
+positive physical quantity Lx
+2 + Ly
+2, 
+and its eigenvalues therefore cannot be 
+negative. 
+Applying the operator LZL± 
+to the eigenfunction ΦΜ of the operator Lz 
+and using the commutation rule {LZt 
+L±} 
+= ±L± 
+(26.12), we obtain 
+l z L j M 
+- (M± 1)LJM. 
+(27.6) 
+Hence we see that the function L ±ΦΜ is (apart from a normalization constant) 
+the eigenfunction corresponding to the value M + 1 of the quantity Lz: 
+ΦΜ+Ι 
+= constant χ Z+^vf» 
+ΦΜ-Ι 
+= constant χ L-ΦΜ. 
+(27.7) 
+f This is a particular case of the general theorem, mentioned in §10, which states that the 
+levels are degenerate when two or more conserved quantities exist whose operators do not 
+commute. 
+Here the components of the angular momentum are such quantities. 
+X Here it is supposed that there is no additional degeneracy leading to the same value of 
+the energy for different values of the squared angular momentum. 
+This is true for a discrete 
+spectrum (except for the case of what is called accidental degeneracy in a Coulomb field; see 
+§36) and in general untrue for the energy levels of a continuous spectrum. 
+However, even 
+when such additional degeneracy is present, we can always choose the eigenfunctions so that 
+they correspond to states with definite values of L J, and then we can choose from these the 
+states with the same values of Ε and L 2. This is mathematically expressed by the fact that the 
+matrices of commuting operators can always be simultaneously brought into diagonal form. 
+In what follows we shall, in such cases, speak, for the sake of brevity, as if there were no 
+additional degeneracy, bearing in mind that the results obtained do not in fact depend on 
+this assumption, by what we have just said. 

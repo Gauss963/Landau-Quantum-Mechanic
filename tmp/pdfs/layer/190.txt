@@ -1,0 +1,37 @@
+48 Bohr and Sommerfeld’s quantization rule 173
+Starting from the quantization rule (48.2), we can ascertain the general
+nature of the distribution of levels in the energy spectrum. Let AE be the
+distance between two neighbouring levels, i.e. levels whose quantum numbers
+n differ by unity. Since AE is small (for large ») compared with the energy
+itself of the levels, we can write, from (48.2),
+AE § (@p/@E) dx = 2nh.
+But dE/ép = »v, so that
+§ (@p/2B) de = f dejo = 7.
+Hence we have
+AE = 2ch/T = hw. (48.5)
+Thus the distance between two neighbouring levels is kw. The frequencies
+w may be regarded as approximately the same for several adjacent levels (the
+difference in whose numbers n is small compared with n itself). Hence we
+reach the conclusion that, in any small range of a quasi-classical part of the
+spectrum, the levels are equidistant, at intervals of Aw. This result could
+have been foreseen, since, in the quasi-classical case, the frequencies cor-
+responding to transitions between different energy levels must be integral
+multiples of the classical frequency w.
+It is of interest to investigate what the matrix elements of any physical
+quantity f become in the limit of classical mechanics. To do this, we start
+from the fact that the mean value / in any quantum state must become, in
+the limit, simply the classical value of the quantity, provided that the state
+itself gives, in the limit, a motion of the particle in a definite path. A wave
+packet (see §6) corresponds to such a state; it is obtained by superposition of
+a number of stationary states with nearly the same energy. The wave func-
+tion of such a state is of the form
+¥ = 2a,¥q,
+where the coefficients a, are noticeably different from zero only in some
+range An of values of the quantum number n such that 1 < An < n; the
+numbers n are supposed large, because the stationary states are quasi-classical.
+The mean value of f is, by definition,
+f= J YOY dx = EE an*dn fant mt,
+or, replacing the summation over and m by a summation over n and the
+difference m —n =s,
+f= EE ans an fate, nliom,
+where we have put Wm, = sw in accordance with (48.5).

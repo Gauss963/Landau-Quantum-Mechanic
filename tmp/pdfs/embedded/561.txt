@@ -1,0 +1,71 @@
+544 
+Elastic Collisions 
+§131 
+Substituting in (131.7) and making an obvious change of variable in the integral, we obtain 
+for the scattering amplitude at zero angle 
+V-
+/ ( 0 ) - 
+-iika* 
+j 
+(e-<*-\)dulu, 
+ο 
+where again ν = U^a/hv. 
+Hence the total cross-section is 
+σ - 2naz 
+j (1 - c o s u) du/u. 
+For ν <t \ the integrand is Ju and the cross-section a « \naxvx
+} 
+in accordance with the 
+result of §126, Problem 2 (for ka > 1). For ν > 1, we write the integrand as (1 — e"Xu 
+cos u)ju 
+with a small parameter Λ, which afterwards is made to tend to zero. Integration by parts then 
+gives 
+»«/» 
+0
+0 
+J (1 - c o s u) du/u % log(v\/n)- 
+j log u sin u du 
+• 
+0 
+- log 
++ C, 
+where C is Euler's constant. 
+Thus 
+ο- - 2τγλ2 log (vy/nec) 
+for v > 1. 
+PROBLEM 3. 
+Determine the cross-section for small-angle scattering of electrons in a 
+magnetic field concentrated in a cylindrical region of radius a (Y. Aharonov and D . Bohm 
+1959). 
+SOLUTION. 
+Let the magnetic field be along the y-axis, which is also the axis of the cylin­
+drical region, and let the direction of incidence of the electrons be taken as the z-axis. T h e n 
+the scattering is independent of the coordinate y, and we can consider a two-dimensional 
+problem in the xz-plane. 
+Outside the cylindrical region, the field Η » 0, but the vector potential is not zero: 
+A - (Φ/2»)Ν* 
+(1) 
+where φ is the polar angle in the xz-plane and Φ the magnetic flux; for, integrating over the 
+area of a circle (with radius r > a) in this plane, we have 
+iHdxdz 
+- 
+fA.dl 
+- [Φφβπ]ί" 
+« φ. 
+T h e potential (1) changes the phase of the electron wave function (plane wave); according to 
+(111.9), we have 
+φ - 
+exp (ΐ€Φφβπη€). 
+(2) 
+This expression, however, is inapplicable in a narrow region along the half-axis ζ > 0, since 
+the motion of the particles that have passed through the field region is perturbed by the field. 
+This explains the apparent non-uniqueness of the function (2) when the angle φ increases by 
+In as we pass round the origin. In reality, there is a cut (of finite width) near the half-axis 
+z>0, 
+resukirg from the invalidity of formula (2); on the two sides of the cut, φ has values 
+differing by 2n, for example + ir. 
+For scattering at small angles θ with a small momentum transfer q**ke 
+(qa 
+1, θ < 1), 
+transverse distances x~\lq 
+> a are important, and the width of the cut may be neglected. 

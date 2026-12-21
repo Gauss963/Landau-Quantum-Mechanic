@@ -1,0 +1,43 @@
+182 
+The Quasi-Classical Case 
+§50 
+P R O B L E M S 
+PROBLEM 1. 
+Determine the transmission coefficient for the potential barrier shown in 
+Fig. 14 (p. 182): U(x) = 0 for JC < 0, U(x) = U0-Fx 
+for JC > 0; only the exponential factor 
+need be calculated. 
+,</(*) 
+Fic. 
+14 
+SOLUTION. 
+A simple calculation gives the result 
+ί 
+4V(2m) 
+I 
+°~Η--1^
+(υ'-
+£Η· 
+PROBLEM 2. 
+Determine the probability that a particle (with zero angular momentum) will 
+emerge from a centrally symmetric potential well with U(r) = — £7© for r < r 0, U(r) « oc/r 
+f o r r > r 0( F i g . 15).f 
+ιί/Cr) 
+Fic. 
+15 
+SOLUTION. 
+T h e centrally symmetric problem reduces to a one-dimensional one, so that 
+the formulae obtained above can be applied. We have 
+t This problem was first discussed by G. Gamow (1928) and by R. W. Gurney and 
+E. U. Condon (1929) in connection with the theory of radioactive α-decay. 
+It has been assumed in the foregoing that the field t/(x) satisfies the quasi-
+classical condition over the whole extent of the barrier (excluding only the 
+immediate neighbourhood of the turning points). 
+In practice, however, we 
+often have to deal with barriers where the potential energy curve on one side 
+drops so steeply that the quasi-classical approximation is inapplicable. T h e 
+exponential factor in D remains the same in this case as in formula (50.5), 
+but the coefficient of the exponential (equal to unity in (50.5)) is different. 
+T o calculate it we must, essentially, calculate the exact wave function in the 
+non-quasi-classical region and determine the quasi-classical wave function 
+inside the barrier in accordance with this. 

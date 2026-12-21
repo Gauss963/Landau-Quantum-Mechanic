@@ -1,0 +1,36 @@
+§123 The general theory of scattering 507
+wave. Substituting (123.11) in the integral
+a = 2m { |f(0)|? sin 8 48,
+o
+and recalling that the Legendre polynomials with different / are orthogonal,
+while
+z
+f Pe(cos 6) sind do = 2/(2+1),
+a
+we have for the total cross-section
+me
+one > 2141) sins. (123.12)
+0
+Each of the terms in this sum is a partial cross-section o; for the scattering
+of particles with given orbital angular momentum /. It may be noted that the
+maximum possible value of this cross-section is
+on,max = (4n/R2)(21+1). (123.13)
+Comparing this with formula (34.5), we see that the number of particles
+scattered with angular momentum / may be four times the number of such
+particles in the incident flux. This is a purely quantum effect due to inter-
+ference between the scattered and unscattered particles.
+It will be useful later to employ also the partial scattering amplitudes
+St, which we define as the coefficients in the expansion
+S(O) = E (21+ 1)fiPr(cos 4). (123.14)
+According to (123.11) these are related to the phases 5; by
+1 1
+= ‘Si-1) = 24811), 123.15
+f ot 1-1) oa ) ( )
+and the partial cross-sections are
+oy = 4n(21+1)| fil? (123.16)
+PROBLEM
+Express the scattering amplitude in terms of the phase shifts in the two-dimensional case. The field
+U =U(p), p = V(x? + 2”). The particle flux is in the z-direction.
+So.vtion. In the two-dimensional case, the wave function far from the scatterer is a super-
+position of a plane wave and an outgoing cylindrical wave:
+Wm e +t s(b)eM/V(-ip). ()

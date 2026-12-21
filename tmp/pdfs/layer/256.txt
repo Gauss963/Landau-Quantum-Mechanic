@@ -1,0 +1,45 @@
+§63 Symmetry with respect to interchange 239
+diagrams and the total spin holds only for systems of particles with spin };
+we have seen this, for a system of two particles, in the previous section. Fora
+system of N particles with spin s, the spin wave function is made up of a
+product of N symmetrical spinors of rank 2s, i.e. is a spinor of rank 2Ns. If
+this spinor is symmetrized according to a particular Young diagram of NV
+cells, we can usually construct from the independent components of the
+symmetrized spinor several sets of linear combinations, each set corres-
+ponding to a different total spin S of the system.
+In the same way as the Young diagram for the spin functions of particles
+with spin } cannot contain columns of more than two cells, so for particles
+with any spin s the columns cannot contain more than 2s + 1 cells.
+If the number N of particles in the system is an integral multiple of 25 +1,
+the possible Young diagrams include a rectangle with 2s+1 cells in each
+column. This corresponds to one definite value of the total spin, S = 0.
+Hence we can conclude that the same value of S corresponds to any two
+(spin) Young diagrams which can be fitted together to form a rectangle of
+height 2s+1.t This is a simple consequence of the fact that the addition
+of two angular momenta can give zero only if they have the same absolute
+magnitude.
+To conclude this section, let us return to the fact already mentioned in the
+footnote at the end of §20 that, for a system of several identical particles, we
+cannot assert that the wave function of the stationary state of lowest energy is
+without nodes. We can now amplify this statement and elucidate its. origin.
+The wave function (that is, the coordinate function), if it has no nodes,
+must certainly be symmetrical with respect to all the particles; for, if it were
+antisymmetrical with respect to the interchange of any pair of particles 1, 2, it
+would vanish for r; = rz. If, however, the system consists of three or more
+electrons, no completely symmetrical coordinate wave function is possible
+(the Young diagram of the coordinate function cannot have rows with more
+than two cells). Thus, although the solution of Schrédinger’s equation
+which corresponds to the lowest eigenvalue is without nodes (by the theorem
+of the variational calculus), this solution may be physically inadmissible;
+the smallest eigenvalue of Schrédinger’s equation will not then correspond
+to the normal state of the system, and the wave function of this state will in
+general have nodes. For particles with a half-integral spin s, this situation
+occurs in systems with more than 2s+1 particles. For systems of bosons, a
+completely symmetrical coordinate wave function is always possible.
+PROBLEMS
+Propiem 1. Determine the number of energy levels with different values of the total
+spin S, for a system of N particles with spin }.
++ For example, the two diagrams (for s = 1)
+I
+j-J-4-4 J-ate w
+The continuous and broken lines show the complementary diagrams.

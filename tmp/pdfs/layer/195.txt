@@ -1,0 +1,39 @@
+178 The Quasi-Classical Case 9
+centrifugal energy in the region of small 7. It is easily seen that we obtain
+the correct value of the phase of the quasi-classical wave function y(r) by
+calculating it from the formulae for one-dimensional motion, replacing the
+coefficient /(/+ 1) in the potential energy U(r) by (/+4)*:t
+he (144)2
+Ujr) = U(r)+ xi ss 3 (49.9)
+The question of the applicability of the quasi-classical approximation to a
+Coulomb field U = +2/r requires special consideration. The most import-
+ant part of the whole region of the motion is that corresponding to distances
+r for which |U| ~ |E|, ie. r ~ @/|E|. The condition for quasi-classical
+motion in this region amounts to the requirement that the wavelength
+A ~Ah/V(2m|E|) is small compared with the dimensions a/|E| of the
+region; this gives
+|E| < matih?, (49.10)
+i.e, the absolute value of the energy must be small compared with the energy
+of the particle in the first Bohr orbit. This condition can also be written in
+the form
+a/he > 1, (49.11)
+where v ~ V(|E|/m) is the velocity of the particle. It should be noticed
+that this condition is the opposite of the condition (45.7) for the applicability
+of perturbation theory to a Coulomb field.
+The region of small distances (|U(r)| > E) is without interest in a repulsive
+Coulomb field, since for U > E the quasi-classical wave functions diminish
+exponentially. In an attractive field, however, when / is small it is possible
+for the particle to penetrate into the region where |U| > E, so that we have
+to consider the limits of applicability of the quasi-classical approximation in
+this case. We use the general condition (46.7), putting there
+F = -dU/dr = -ajr?, p = V(2m|U|) ~ V(malr).
+As a result, we find that the region of applicability of the quasi-classical
+approximation is restricted to distances such that
+1 > ht/ma, (49.12)
+i.e. distances large in comparison with the “‘radius” of the first Bohr orbit.
+PROBLEM
+Determine the behaviour of the wave function near the origin, if the field becomes infinite
+as +a/r*, with s > 2, whenr + 0.
++ For example, in the simple case of free motion (U = 0) the phase of the function calcula-
+ted from formula (48.1) with U1 from (49.9) will be the same as the phase of (33.12) for
+large r, as it should be.

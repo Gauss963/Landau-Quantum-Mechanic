@@ -1,0 +1,37 @@
+C H A P T E R VII 
+T H E 
+Q U A S I - C L A S S I C A L 
+C A S E 
+§46. The w a v e function in the quasi-classical case 
+IF the de Broglie wavelengths of particles are small in comparison with the 
+characteristic dimensions L which determine the conditions of a given 
+problem, then the properties of the system are close to being classical, just as 
+wave optics passes into geometrical optics as the wavelength tends to zero. 
+Let us now investigate more closely the properties of quasi-classical 
+systems. T o do this, we make in Schrodinger's equation 
+the substitution 
+φ - 
+(46.1) 
+For the function σ we obtain the equation 
+Σ^7·"'-?έ;Δ·"-£-ϋ· 
+<46·2) 
+Since the system is supposed almost classical in its properties, we seek σ in 
+the form of a series: 
+σ = o0+Wi)°i+Wi)
+2°i+ 
+, 
+(46.3) 
+expanded in powers of A. 
+We begin by considering the simplest case, that of one-dimensional motion 
+of a single particle. Equation (46.2) then reduces to 
+α'ψτη-&α"βτη 
+= E- U(x)t 
+(46.4) 
+where the prime denotes differentiation with respect to the coordinate x. 
+In the first approximation we write σ = σ 0 and omit from the equation the 
+term containing A: 
+c 0
+, 2/2m = E-U(x). 
+Hence we find 
+σ 0 = ±J V(2m[£-£/(*)]} d*. 
+164 

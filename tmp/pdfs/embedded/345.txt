@@ -1,0 +1,94 @@
+328 
+The Diatomic Molecule 
+§84 
+T h e values J = K, K±\ 
+correspond to the three components Εκ of t1 e triplet 3 Σ (.S = 1). 
+For the intervals between these components we find 
+A*+1 
+Κ 
+Εκ„ 
+- EK 
+= 
+, 
+ΕΛ-, - EK = 
+. 
+PROBLEM 2. 
+Determine the energy of a doublet term (with Λ ^ Ο ) for cases intermediate 
+between a and b (E. Hill and J. H. van Vleck 1928). 
+SOLUTION. 
+Since the rotational energy and the energy of the spin-axis interaction are 
+supposed of the same order of magnitude, they must be considered together in perturbation 
+theory, so that the perturbation operator is of the formj 
+Γ = B ff t 2+ J fn . § 
+As wave functions in the zero-order approximation it is convenient to use those of states in 
+which the angular momenta Κ and J have definite values (i.e. those of case b). 
+Since 
+5 = 1 
+for a doublet term, the quantum number Kt 
+for a given J, can take the values Κ — J 
+±.\. 
+T o construct the secular equation, we must calculate the matrix elements 
+(nSKJ\V\nSK'jy 
+(n denoting the assembly of quantum numbers defining the electron term), where Κ,Κ' 
+take 
+the above values. 
+The matrix of the operator Κ 2 is diagonal; the diagonal elements are 
+K(K+1). 
+The matrix elements of η . S are calculated from the general formula (109.5), in 
+which we must put j \ = S,j2 
+= K\ 
+the reduced matrix elements of η are given by (87.4). 
+Calculation gives the secular equation 
+I B,U+1)U+II)-A/'(2 
+/ + 1 ) - F " 
+AtV[U+l)>-A>]l(2J+l) 
+, 
+I 
+^ V [ ( y + 4 ) 2- A = ] / ( 2 y + l ) 
+B,U + l)U-i)+W{2J 
++ 
+l)-P»\ 
+Solving this equation and adding «E( 1) to the unperturbed energy, we have 
+£ 
+C / e+ * w. ( r + i ) + J B J ( y + l ) ± > W ( 7 + J ) 8- ^ A A + i i 4 . « ] ; 
+a constant \Bt 
+is included in £/«. T h e inequality A* ^> BtJ 
+corresponds to case a, and the 
+opposite one to case b. 
+PROBLEM 3. 
+Determine the intervals between the components of a triplet level *Σ in a 
+case intermediate between α and b. 
+SOLUTION. 
+A S in Problem 2, the rotational energy and the energy of the spin-spin inter­
+action are considered together in the perturbation theory. 
+T h e perturbation operator is of 
+the form 
+P«B.ft*+«.(n.S)«. 
+As wave functions in the zero-order approximation we use those of case b. T h e matrix elements 
+<iC|n. S\K'> 
+(we omit all suffixes with respect to which the matrix is diagonal) are again 
+calculated from (109.5) and (87.4), this time with Λ = 0, 5 = 1. T h e non-zero elements are 
+of the form 
+<;in. s i y - i > = v [ ( y + i ) / ( 2 y + i ) ] , 
+<y|n. s i y + i > « 
+v W y + i ) ] . 
+For a given Jt the number Κ can take the values Κ = Jt J±\. 
+For the matrix elements 
+<K\V\K'> 
+we find 
+<J\*V> 
+- Bej(j+i)+aet 
+< y - i w / - i > 
+« 
+B e( y - i ) y + a e ( y + i ) / ( 2 y + i ) , 
+< / + i i p i / + i > 
+- 
+£ e ( y + i ) ( y + 2 ) + « , y / ( 2 y + i ) , 
+< y - i i n / + i > - < y + i i n / - i > - 
+« « v t / ( y + i ) / ( 2 y + i ) ] . 
+t The averaging with respect to vibrations must be done before that with respect to 
+rotation. 
+Hence, restricting ourselves to the first terms of the expansions in £, we have 
+replaced the functions B{r) and A{r) by the values Bt and Ae, 
+and the unperturbed energy 
+levels are £<°> = Ue + h«>e(v + i). 

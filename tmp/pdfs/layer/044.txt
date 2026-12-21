@@ -1,0 +1,42 @@
+§10 Stationary states 27
+grand is the required operator f:t
+af i
+f= at tlm. (9.2)
+If the operator f is independent of time, f reduces, apart from a constant
+factor, to the commutator of the operator f and the Hamiltonian.
+A very important class of physical quantities is formed by those whose
+operators do not depend explicitly on time, and also commute with the
+Hamiltonian, so that f = 0. Such quantities are said to be conserved. For
+these / = f = 0, that is, f is constant. In other words, the mean value of
+the quantity remains constant in time. We can also assert that, if in a given
+state the quantity f has a definite value (i.e. the wave function is an eigen-
+function of the operator f ), then it will have a definite value (the same one)
+at subsequent instants also.
+§10. Stationary states
+The Hamiltonian of a closed system (and of a system in a constant external
+field) cannot contain the time explicitly. This follows from the fact that,
+for such a system, all times are equivalent. Since, on the other hand, any
+operator of course commutes with itself, we reach the conclysion that
+Hamilton’s function is conserved for systems which are not in a varying
+external field. As is well known, a Hamilton’s function which is conserved
+is called the energy. The law of conservation of energy in quantum mecha-
+nics signifies that, if in a given state the energy has a definite value, this
+value remains constant in time.
++ In classical mechanics we have for the total derivative, with respect to time, of a quantity
+Jf which is a function of the generalized coordinates qi and momenta p; of the system
+LAS (Leet,
+44, val
+a at (sa aD)
+Substituting, in accordance with Hamilton's equations, gi = @H/pi and pi = —2@H/éq,, we
+obtain
+dffdt = Of/at+(H,f],
+where
+is what is called the Poisson bracket for the quantities f and H (see Mechanics, §42). On
+comparing with the expression (9.2), we see that, as we pass to the limit of classical mechanics,
+the operator i(A/—f H) reduces in the first approximation to zero, as it should, and in the
+second approximation (with respect to ft) to the quantity A{H,f]. This result is true also
+for any two quantities f and g; the operator i( /g—gf) tends in the limit to the quantity
+ALf.g], where (f,g] is the Poisson bracket
+This follows from the fact that we can always formally imagine a system whose Hamiltonian
+isé
+Ue

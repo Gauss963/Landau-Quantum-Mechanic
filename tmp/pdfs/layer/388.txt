@@ -1,0 +1,39 @@
+§94 Representations of groups 371
+some other function. On performing in turn all the g transformations
+in the group (g being the order of the group), we in general obtain g different
+functions from 4. For certain %1, however, some of these functions
+may be linearly dependent. As a result we obtain some number f (< g) of
+linearly independent functions y,, yo, ...,%,, which are transformed into
+linear combinations of one another under the transformations belonging to
+the group in question. In other words, as a result of the transformation G,
+each of the functions , (i = 1, 2, 3, ... , f) is changed into a linear combina-
+tion of the form
+5, Gute
+where the G,, are constants depending on the transformation G. The array
+of these constants is called the matrix of the transformation.t
+In this connection it is convenient to regard the elements G of the group
+as operators acting on the functions y,, so that we can write
+Ce = E Gusts (94.1)
+the functions y; can always be chosen so as to be orthonormal. Then the
+concept of the matrix of the transformation is the same as that of the matrix
+of the operator, in the form defined in §11:
+Gu = [ WCtn da. (94.2)
+To the product of two elements G and H of the group there corresponds
+the matrix obtained from the matrices of G and H by the ordinary rule
+of matrix multiplication (11.12):
+(GA)a = F GaHn (94.3)
+The set of matrices of all the elements in a group is called a representation
+of the group. The functions j,, ..., %, with respect to which these matrices
+are defined are called the basis of the representation. The number f of these
+functions gives what is called the dimension of the representation.
+Let us consider the integrals fy;*px dg. Since the integration is taken
+over all space, it is evident that the values of the integrals are unchanged by
+any rotation or reflection of the coordinate system. That is, the symmetry
+transformations do not destroy the orthonormality of the base functions,
+and therefore the operators G are unitary (see §12).[ Accordingly, the
+matrices which represent the elements of a group in a representation with
+an orthonormalized basis are also unitary.
++ Since the functions i are assumed one-valued, a definite matrix corresponds to each
+element of the group.
+t In this argument it is important that the integrals are either equal to zero (for i#A), or
+definitely not zero (for i = &) because the integrand | y1|* is positive.

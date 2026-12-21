@@ -1,0 +1,40 @@
+584 Elastic Collisions g140
+with the operator of the conserved quantity 1?, The most general form of such
+an operator is
+f=G+bi.e, (140.1)
+where é and 6 are orbital operators depending only on 1?.
+The S-matrix, and therefore the matrix of the operator /, are diagonal with
+respect to the wave functions of states with definite values of the conserved
+quantities / and j (and the component m of the total angular momentum), and
+the diagonal elements are expressed in terms of the phases 5 of the wave
+functions by formula(123.15). Forgiven /and given total angular momentum
+j = 1+} or 1—} the eigenvalues of 1. are $/ and — }(/+1) respectively (see
+(118.5)). Hence, to determine the diagonal matrix elements of the operators
+4 and 6 (denoted by a; and 6;), we have the relations
+1
+ay 4s = (et —1),
+1 (140.2)
+ai i(l+ Nb = =e" —1),
+where the phases 5;+ and 8;~ correspond to states with y = 1+} andj = /-}
+respectively.
+We are interested, however, not in the diagonal elements themselves of
+the operator / with respect to the states with given / and j, but in the scatter-
+ing amplitude as a function of the directions of the incident and scattered
+waves. This amplitude is still an operator, but only with respect to the spin
+variables—an operator which is non-diagonal with respect to the spin com-
+ponent g. In the rest of this section / will denote this operator.
+To derive this operator we must apply the operator (140.1) to the function
+(125.17) which corresponds to a plane wave incident along the z-axis. Thus
+fe S (21+ 1)(a,+ bf . 8)P;(cos 6). (140.3)
+10
+Here we must also calculate the result of the action of the operator {. 8 on
+the function P;(cos @). This can be done by writing
+fe =Hht+lLyjrhs,
+(see (29.11)) and using formulae (27.12) for the matrix elements of the oper-
+ators 1,, or still more simply by using the operator expressions (26.14),
+(26.15). The result is
+1. 8Pi(cos @) = iv. 8P;(cos 6),
+where Pj! is the associated Legendre polynomial and v a unit vector in the
+direction nxn’ which is perpendicular to the plane of scattering (n being
+the direction of incidence (the z-axis) and n’ the direction of scattering,
+defined by the spherical polar angles 8, ¢).

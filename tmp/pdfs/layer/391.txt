@@ -1,0 +1,36 @@
+374 The Theory of Symmetry 994
+i.e. the sum of the squared moduli of the characters of an irreducible represen-
+tation is equal to the order of the group. We may notice that this relation
+can be used as a criterion of the irreducibility of a representation; for a
+reducible representation, this sum is always greater than g (for instance, it is
+ng if the representation contains n different irreducible parts).
+It also follows from (94.10) that the equality of the characters of two
+irreducible representations is not only a necessary but also a sufficient con-
+dition for them to be equivalent.
+Since the characters of elements of the same class are equal, the sum
+(94.10) actually contains only r independent terms, and can be written in
+the form
+Zecx'e(Cx'(C)* = Bey, (94.11)
+where the summation is over the r classes of the group (arbitrarily denoted
+by C) and gc is the number of elements in class C.
+Since the number of irreducible representations is equal to the number of
+classes, the quantities fac =-V(gc/g)x(C) form a square matrix of r2
+quantities.
+The orthogonality relations for the first suffix,
+Efechsc® = Sap,
+then automatically give those for the second suffix,
+L fecfec* = 8ce.
+Hence, besides (94.11), we have
+E x(C)x(C)* = (Blec)Bec-. (94.12)
+Among the irreducible representations of any group there is always a
+trivial one, given by a single base function invariant under all the transforma-
+tions in the group. This one-dimensional representation is called the unit
+representation; in it, all characters are unity. If one of the representations
+in the orthogonality relation (94.10) or (94.11) is the unit representation,
+the other is such that
+E x(G) = Eecx(C) = 0, (94.13)
+i.e. the sum of the characters of all the elements of the group is zero for
+every irreducible representation.
+The relation (94.10) enables any reducible representation to be very easily
+decomposed into irreducible ones if the characters of both are known. Let
+x(G) be the characters of some reducible representation of dimension f,

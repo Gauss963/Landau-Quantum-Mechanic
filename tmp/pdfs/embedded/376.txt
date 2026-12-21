@@ -1,0 +1,58 @@
+§92 
+Transformation groups 
+359 
+For it is obvious that the resulting transformation is also a rotation; after 
+the first rotation (about Oa) the point Ρ is carried into P', and after the second 
+(about Ob) it returns to its original position. This means that the line P P ' 
+remains fixed, and is therefore an axis of rotation. T o determine the angle 
+of rotation, it is sufficient to note that, in the first rotation, the axis Oa 
+remains fixed, while after the second it takes the position Oa\ which makes 
+an angle 2φ with Oa. 
+In the same way we can see that, when the order of the 
+two transformations is reversed, we obtain a rotation in the opposite direction. 
+Although the result of two successive transformations in general depends 
+on the order in which they are performed, in some cases the order of opera­
+tions is immaterial: the transformations commute. This is so for the following 
+transformations: 
+(1) Two rotations about the same axis. 
+(2) Two reflections in mutually perpendicular planes (equivalent to a 
+rotation through π about their line of intersection). 
+(3) Two rotations through π about mutually perpendicular axes (equivalent 
+to-a rotation through π about the third perpendicular axis). 
+(4) A rotation and a reflection in a plane perpendicular to the axis of 
+rotation. 
+(5) Any rotation or reflection and an inversion with respect to a point 
+lying on the axis of rotation or in the plane of reflection; this follows 
+from (1) and (4). 
+§92. T r a n s f o r m a t i o n 
+groups 
+The set of all the symmetry transformations for a given body is called its 
+symmetry transformation group (or simply its symmetry group). 
+Hitherto we 
+have spoken of these transformations as geometrical rearrangements of the 
+body. However, in quantum-mechanical applications it is more convenient 
+to regard symmetry transformations as transformations of the coordinates 
+which leave the Hamiltonian of the system in question invariant. It is obvious 
+that, if the system is left unaltered by some rotation or reflection, the cor­
+responding transformation of the coordinates does not change its Schrodin­
+ger's equation. T h u s we shall speak of a transformation group with respect to 
+which a given Schrodinger's equation is invariant.f 
+t T h i s point of view enables us to include in our considerations not only the rotation and 
+reflection groups discussed here, but also other types of transformation which leave Schrodin­
+ger's equation unaltered. 
+T h e s e include the interchange of the coordinates of identical 
+particles forming part of the system considered (a molecule or atom). T h e set of all possible 
+permutations of identical particles in a given system is called its permutation 
+group (we have 
+already met these permutations in §63). T h e general properties of groups given below apply 
+to permutation groups also; we shall not pause to study this type of group in more detail here. 
+T h e following remark should be made concerning the notation which we use in this 
+chapter. 
+Symmetry transformations are essentially operators just like those which we con­
+sider all through the book. T h e y ought, therefore, to be denoted by letters with circumflexes. 
+W e do not do this, in view of the generally accepted notation, and because this omission 
+cannot lead to misunderstandings in the present chapter. For the same reason we denote the 
+identical transformation by the customary symbol E, and not by 1, which would correspond 
+to the notation in the other chapters. Lastly, the inversion operator is denoted in this chapter 
+by /, instead of Ρ as in §30, although the latter is customary in recent literature on q u a n t u m 
+mechanics. 

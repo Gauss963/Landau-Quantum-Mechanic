@@ -1,0 +1,44 @@
+360 The Theory of Symmetry §92
+Symmetry groups are conveniently studied with the help of the general
+mathematical techniques of what is called group theory, the fundamentals of
+which we shall explain below. At first we shall consider groups, each of which
+contains a finite number of transformations (known as finite groups). Each of
+the transformations forming a group is said to be an element of the group.
+Symmetry groups have the following important properties: Each group
+contains the identical transformation E (called the unit element of the group).
+The elements of a group can be multiplied by one another; by the product
+of two (or more) transformations we mean the result of applying them in
+succession. It is obvious that the product of any two elements of a group is
+also an element of that group. For the multiplication of elements we have
+the associative law (AB)C = A(BC), where A, B, C are elements of a group.
+There is evidently no general commutative law; in general, AB # BA.
+For each element 4 of a group there is in the same group an inverse element
+A7? (the inverse transformation), such that AA-! = E. In some cases an
+element may be its own inverse; in particular, E-! = E. It is evident that
+mutually inverse elements A and A-! commute.
+The element inverse to the product AB of two elements is
+(AB) = B47,
+and similarly for the product of a greater number of elements; this is easily
+seen by effecting the multiplication and using the associative law.
+Tf all the elements of a group commute, the group is said to be Abelian.
+A particular case of Abelian groups is formed by what are called cyclic groups.
+By a cyclic group we mean a group, all of whose elements can be obtained by
+raising one of them to successive powers, i.e. a group consisting of the
+elements
+A, A’, A’,..., A" =E,
+where n is some integer.
+Let G be some group.t If we can separate from it some set of elements
+H such that the latter is itself a group, then the group H is called a sub-group
+of the group G. A given element of a group may appear in several of its
+sub-groups.
+By taking any element A of a group and raising it to successive powers,
+we finally obtain the unit element (since the total number of elements in the
+group is finite). If 2 is the smallest number for which A" = E, then n is
+called the order of the element A, and the set of elements A, 4?,..., A" = E
+is called the period of A. The period is denoted by {4}; it is itself a group, i.e.
+it is a sub-group of the original group, and is cyclic.
+In order to find whether a given set of elements of a group is a sub-group
+of it, it is sufficient to find whether, on multiplying any two of its elements,
+we obtain another element of the set. For in that case we have, together with
+each element A, all its powers, including A*-! (where n is the order of A),
++ We shall denote groups by bold italic letters.

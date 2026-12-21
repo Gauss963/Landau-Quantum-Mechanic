@@ -1,0 +1,38 @@
+464 Motion in a Magnetic Field §y3
+may be regarded as the operator of the “‘intrinsic’” magnetic moment of the
+atom, which it possesses in the absence of the field.
+The external magnetic field splits the atomic levels and removes the
+degeneracy with respect to the directions of the total angular momentum (the
+Zeeman effect). Let us determine the amount of this splitting for atomic
+levels having definite values of the quantum numbers J, L and S (i.e.
+assuming the case of LS coupling for the levels; see §72).
+We shall assume that the magnetic field is so weak that ugH is small com-
+pared with the distances between the energy levels of the atom, including the
+fine-structure intervals. Then the second and third terms in (113.2) can be
+regarded as a perturbation, the unperturbed levels being the separate com-
+ponents of the multiplets. In the first approximation we can neglect the third
+term, which is quadratic with respect to the field, in comparison with the
+second term, which is linear.
+In this approximation, the energy AE of the splitting is determined by the
+mean values of the perturbation in the (unperturbed) states which have
+different values of the projection of the total angular momentum on the
+direction of the field. Taking this direction as the z-axis, we have
+AE = paH(L. +25.) = pe(Je+ $2). (113.4)
+The mean value J; is just the given eigenvalue of J; = My. The mean value
+S, can be found as follows, using stepwise averaging (cf. §72).
+We first average the operator Gover a state of the atom with fixed values of
+S, Land J, but not of My. The operator § thus averaged must be “‘parallel’’
+to J, the only conserved ‘“‘vector” characterizing a free atom. We can there-
+fore write
+§ = constant xJ.
+In this form, however, the equation is purely conventional, since the three
+components of the vector J cannot simultaneously have definite values. Its
+z-component can be taken literally:
+5, = constant x J, = constant x My,
+as can the equation
+§.J = constant x J? = constant x J(J+1),
+which is obtained on multiplying both sides by J. Taking the conserved
+vector J under the averaging sign gives §. J = S.J. The mean value S.J
+is the same as the eigenvalue
+S.J = MJU+1)-L(L41)4+ S(S+1)),
+to which it is equal in a state having definite values of L?, S2 and J?; cf.

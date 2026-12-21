@@ -1,0 +1,39 @@
+236 Identity of Particles §63
+possible symmetry: symmetrization with respect to all the variables, and
+alternation with respect to all the variables. These operations can be general-
+ized as follows.
+We divide the set of all the N variables r,, rp, ..., ty (or, what is the same
+thing, the suffixes 1, 2, 3, ... , N) into several sets, containing Nj, Nj, ... ele-
+ments (variables); Nj +N,+...=N. This division can be conveniently
+shown by a diagram (known as a Young diagram) in which each of the num-
+bers Ny, Np, ... is represented by a line of several cells (thus, Fig. 21 gives a
+diagram of the divisions 6+4+4+3+3+1+41 and 7+5+5+3+1+41 for
+N = 22); one of the numbers 1, 2, 3, ... is to be placed in each square. If
+we place the lines in order of decreasing length (as in Fig. 21), the diagram
+contains not only successive horizontal rows, but also vertical columns.
+) (ETT
+Fic. 21
+Let us symmetrize an arbitrary function (rj, re, ..., rv) with respect to the
+variables in each row. The alternation operation can then be performed only
+with respect to the variables in different rows; alternation with respect to a
+pair of variables in the same row clearly gives zero identically.
+Having chosen one variable from each row, we can, without loss of gener-
+ality, regard them as being in the first cells in each row (after symmetrization,
+the order of the variables among the cells in each row is immaterial); let us
+alternate with respect to these variables. Having then deleted the first column,
+we alternate with respect to variables chosen one from each row in the thus
+“curtailed” diagram; these variables can again be regarded as being in the
+first cells of the ‘‘curtailed” rows. Continuing this process, we finally have
+the function first symmetrized with respect to the variables in each row and
+then alternated with respect to the variables in each column. After alternation,
+of course, the function in general ceases to be symmetrical with respect to
+the variables in each row. The symmetry is preserved only with respect to
+the variables in the cells of the first row which project beyond the other rows.
+Having distributed the N’ variables in various ways among the rows of a
+Young diagram (the distribution among the cells in each row is immaterial),
+we thus obtain a series of functions, which are transformed linearly into one
+another when the variables are permuted in any manner.t However, it must
++ It would be possible to perform the symmetrization and alternation in the reverse order:
+to alternate with respect to the variables in each column, and then to symmetrize with respect
+to those in the rows. This, however, would give effectively the same thing, since the functions
+obtained by the two methods are linear combinations of one another.

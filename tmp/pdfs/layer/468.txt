@@ -1,0 +1,36 @@
+§109 Matrix elements for addition of angular momenta 451
+To establish the relation between the reduced matrix elements on the right-
+hand sides of (109.1) and (109.2) we write, using the definition of the matrix
+elements,
+mrjv I'M fea? |mp JM) = f bam *fea bom dg
+= > (epee eyes snar+(”, ao J )x
+mim my me atl
+ii D
+x (: * ) <ayji'my'| fea |mjim).
+m, mz — My
+Substituting here (109.1) and (109.2) and comparing the resulting relation
+with formula (108.4), we see that the ratio of the reduced matrix elements in
+(109.1) and (109.2) must be proportional to a certain 6j-symbol. A careful
+comparison of the two relations mentioned leads to the final formula
+Cm JL fej] = (— Tenet aude [QI+ 120" + 1)] x
+“fr? is Fm i feMimjr>, (109.3)
+where ji max iS the greater of j1, j1', and Jmin the smaller of J, J’. A similar
+formula for the reduced matrix elements of the spherical tensor pertaining
+to the second sub-system is
+Cna'ja’ Jl fina joJ > =(— 1p irmutdantty/[(2I + 1)(2J'+1)] x
+x fe cn’ fe inajad. (109.4)
+J ja ki
+The lack of complete symmetry between the expressions (109.3) and (109.4)
+(in the exponent of —1) is due to the dependence of the phase of the wave
+functions on the order of addition of the angular momenta. The difference
+must be borne in mind when calculating matrix elements for both sub-systems
+simultaneously.
+We shall also derive a useful formula for the matrix elements, with respect
+to the wave functions of the whole system, of a scalar product (see the defini-
+tion (107.4)) of two spherical tensors of the same rank k pertaining to different
+sub-systems (and therefore commuting). According to (107.10), these matrix
+elements are given in terms of the reduced matrix elements of each tensor
+(with respect to the wave functions of the whole system) by
+Cima TMI SAFE olmarahseJ 6D
+* OT aad my jy fem pr J ><neje "ti feline je),
+where we have used the fact that the matrix of a quantity pertaining to one

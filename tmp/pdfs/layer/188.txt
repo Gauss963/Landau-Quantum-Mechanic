@@ -1,0 +1,32 @@
+§48 Bohr and Sommerfeld’s quantization rule 171
+Applying the same rule to the region left of the point x = a, we obtain the
+same function in the form
+¢ - Sool [poet]
+If these two expressions are the same throughout the region, the sum of their
+phases (which is a constant) must be an integral multiple of 7:
+yeeros
+with C =(—1)"C’. Hence
+agi de anti (48.2)
+where § pdx = 2 f pdx is the integral taken over the whole period of the
+classical motion of the particle. This is the condition which determines
+the stationary states of the particle in the quasi-classical case. It corresponds
+to Bohr and Sommerfeld’s quantization rule in the old quantum theory.
+The quantity I = (1/2n)§p dx is called an adiabatic invariant (see
+Mechanics, §49); the quantization condition (48.2) can be written as
+I(E) =h(n +3).
+It has already been mentioned in §41 that, when the parameters vary
+sufficiently slowly (‘adiabatically’), the system remains in the same
+quantum state; in the present case, a state with a certain value of n.
+We see that in the quasi-classical limit this statement is the same as
+the classical theorem that the adiabatic invariant is constant when the
+parameters vary slowly.
+It is easy to see that the integer n is equal to the number of zeros of the
+wave function, and hence it is the ordinal number of.the stationary state.
+For the phase of the wave function (48.1) increases from —}m at x = 6 to
+(n+})m at x = a, so that the cosine vanishes n times in this range (outside
+the range b < x < a, the wave function decreases monotonically and has
+no zeros at a finite distance).
+As has been shown previously, the number mis large in the quasi-classical
+case. It must be emphasized, however, that the retention of the term } added
++ Strictly speaking, the zeros should be counted by means of the exact form of the wave
+function near the turning points. If this is done, the result given in the text is confirmed.

@@ -1,0 +1,44 @@
+§151 Scattering of neutrons 643
+This gives the following expression for the averaged cross-section:
+do, = aae®l ie cae ¥10)|2 +
++ et Ds acne 0] do.
+Me
+Prosem 2. Apply formula (151.3) to the scattering of slow neutrons by parahydrogen
+and orthohydrogen (J. Schwinger and E. Teller 1937).
+SoLutio. Before the matrix elements of the spin operators are taken, the expression
+(151.3) for the scattering by a hydrogen molecule is
+don = FElacolet + e210] +
++8. Cnjhre!*"72 + tret*/2I09|2 do, (1)
+a=U3frtf-) ba fr-f-
++4/2 being the radius vectors of the two nuclei in the molecule relative to their centre of mass.
+The rotational and vibrational states of the molecule are defined by the quantum numbers
+K, Mx, v (which are together-represented by n in (1)). In the electron ground state of the
+Ha molecule, even values of K are possible only for a total nuclear spin J = 0 (parahydrogen),
+and odd values of K only for J = 1 (orthohydrogen) (see §86). We must therefore distin-
+guish two cases: (1) transitions between rotational states with values of K of the same parity,
+which are possible only for unchanged J (ortho-ortho and para-para transitions), (2) tran-
+sitions between states with values of K of different parity, which are possible only when I
+changes (ortho-para and para-ortho transitions). In the first case we have
+Cnje-42}0) = Cnlet**'2[0) = Calcos Iq. r/0);
+it should be remembered that the rotational wave function is multiplied by (—1)% when the
+sign of r is changed. The spin operator in (1) then becomes 2a+58. i, where f = ii +ia.
+‘This operator is diagonal with respect to J, in accordance with the above discussion. The
+square (2a+s.1)? is averaged, as in Problem 1, giving
+4a? + $211 +1).
+The result is
+don = $Elcnleos Yq. HlO>i{Gf- +f +I + INS +f] do. @)
+In the second case
+cnler2|0) =~ Cnle #**2|0) = i¢nlsin $q. 1/0,
+and the spin operator in (1) becomes $.(i1— iz); it has only matrix elements which are non-
+diagonal with respect to J. The squared moduli of these elements, summed over all possible
+values of the component of the total spin I’ in the final state, are calculated as the mean values
+(diagonal elements) of the square (s.(i, —i;)]* (see the first footnote to §140):
+(si —i2)F = 4.
+=2(2i,"+2i,'-1)
+=#3-1+1)).
+The result is
+don = nay Eicaisin 1q. FIUDIUf + =f)? do, (3)
+where the coefficient 1 appears for ortho-para transitions and the coefficient 3 for para-ortho
+transitions.
+If the neutrons are so slow that their wavelength is large even compared with the size of
+the molecule, then we can put cos(q.r) = 1, sin(#q-r) = 0 in the matrix elements in (2)

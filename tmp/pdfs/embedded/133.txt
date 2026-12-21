@@ -1,0 +1,60 @@
+On solving for the ratio B/Ay this equation gives an expression of the form 
+B/A = constant x r 0« i - * « . 
+(35.6) 
+Passing now to the limit r 0 
+0, we find that BjA -+ 0 (recalling that 
+si > 52). Thus, of the two solutions of Schrodinger's equation (35.1) which 
+diverge at the origin, we must choose that which becomes infinite less rapidly: 
+R - Α/Μ. 
+(35.7) 
+Next, let γ > 
+Then sx and s2 are complex: 
+s1 = - J + i V ( y - i ) , 
+* 2 = 
+sf. 
+Repeating the above analysis, we again arrive at equation (35.6), which, on 
+substituting the values of sx and i 2, gives 
+BjA = constant χ r0* v«r-i>. 
+(35.8) 
+On passing to the limit r 0 ->· 0, this expression does not tend to any definite 
+limit, so that a direct passage to the limit is not possible. Using (35.8), the 
+general form of the real solution can be written 
+R = constant x r
+1 '
+2 cos( v'(y—J) log(r/r 0)+ constant). 
+(35.9) 
+This function has a number of zeros which increases without limit as rn 
+decreases. Since, on the one hand, the expression (35.9) is valid for the 
+wave function (when r is sufficiently small) with any finite value of the energy 
+Ε of the particle, and, on the other hand, the wave function of the normal 
+state can have no zeros, we can infer that the "normal state" of a particle in 
+the field considered corresponds to the energy Ε = — oo. In every state of a 
+discrete spectrum, however, the particle is mainly in a region of space where 
+Ε > U. Hence, for Ε -> — oo, the particle is in an infinitely small region 
+round the origin, i.e. the particle falls to the centre. 
+T h e "critical" field UCT for which the fall of a particle to the centre 
+becomes possible corresponds to the value y = i- The smallest value of the 
+coefficient of — 1/r
+2 is obtained for / = 0, i.e. 
+Ucr = -A
+2/8mr
+2. 
+(35.10) 
+It is seen from formula (35.3) (for si) that the permissible solution of Schro-
+dinger's equation (near the point where U ~ 1/r
+2) diverges, as r 
+0, not 
+more rapidly than Ι/V^· If the field becomes infinite, as r 
+0, more slowly 
+than 1/r
+2, we can neglect U(r), in Schrodinger's equation near the origin, 
+in comparison with the other terms, and we obtain the same solutions 
+116 
+Motion in a Centrally Symmetric Field 
+§35 
+or 
+Α{*χ+1)τ0'*+Β(ι%+1)τ0: 
+, 
+, , 
+= v y cot vy. 
+Λ Γ 0· . + Β Γ 0· . 

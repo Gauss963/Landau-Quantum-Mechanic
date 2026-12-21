@@ -1,0 +1,78 @@
+§ 119 
+Non-spherical nuclei 
+491 
+turn of the system calculated by means of the wave function (1) is 
+9 
+4 
+1 
+Μ = βι = —hp + —MP + -τ( JMP + Jfin) + 
+ID 
+ID 
+1 5 
+1 
+4 
+1 
+b 
+3 
+ID 
+From formulae (118.12), (118.13) it follows that, for a nucleon in the p 3/ 2 state, μη = — 1 -91 
+and μρ = 3-79. T h u s μ = 3 03. 
+PROBLEM 4. 
+Determine the magnetic moment of a nucleus in which all nucleons outside 
+closed shells are in like states and the number of protons is equal to the number of neutrons. 
+SOLUTION. 
+Since, for Ν = Z> the component Τζ of the isotopic spin is zero, diagonal 
+matrix elements occur only for the isotopic-scalar part of the operator 
+η 
+ρ 
+see the end of §116. Separating this part in accordance with formula (116.5), we find that 
+it is 
+n.p 
+T h e total mean magnetic moment of the nucleus is therefore ±(gn +£ρ).Λ 
+PROBLEM 5. 
+Calculate the additional magnetic moment of a nucleon with angular momen­
+tum j t expressing it in terms of the spin-orbit splitting (118.6) (M. Goppert-Mayer and 
+J. H. D . Jensen 1952). 
+SOLUTION. 
+T h e averaging of the angular part of the operator (118.14) (the expression in 
+braces in that formula, which we denote by δ) is effected by means of the formula derived 
+in §29, Problem. T h e result is 
+S s § - ( s \ n ) n 
+(a.i)Ui(U)-j/(/+l)s 
+5 
+( 2 / - l ) ( 2 / + 3 ) 
+After complete averaging with respect to the motion of the nucleon, the mean value of σ 
+can only be in the direction of j , i.e. σ = flj, whence a « o»j,J a. Taking the component of 
+the vector (2) in the direction of j (noting that the operator j commutes with Ls), and taking 
+eigenvalues of the quantities l*s, l2 etc., we easily find the following expression for the addi­
+tional magnetic moment of the nucleon (in units of the nuclear magneton): 
+mpR* 
+2/+1 
+M.dd - ?/(r) 
+' 
+' 
+„ 
+for; = / i t , 
+(3) 
+A2 
+4 0 + 1) 
+where mv is the nucleon mass and R the radius of the nucleus. In the averaging of r 2/, the 
+factor r2 is replaced by R2 owing to the rapid decrease of f(r) inside the nucleus. T h e mean 
+value / i n (3) can be expressed in terms of the spin-orbit splitting by means of (118.6). 
+§119. N o n - s p h e r i c a l 
+n u c l e i 
+A system of particles in a spherically symmetric field cannot have a 
+rotational energy spectrum; in quantum mechanics, the concept of rotation 
+has no meaning for such a system. 
+This applies to the shell model of the 
+nucleus with a spherically 
+symmetric self-consistent 
+field 
+considered in 
+§117. 
+T h e division of the energy of the system into 
+< <
+ΰ η β Γ Μ ΐ Μ and "rotational" 
+parts has no precise meaning in quantum mechanics. It can only be approxi-
+η 
+ρ 

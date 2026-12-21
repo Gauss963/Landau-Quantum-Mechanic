@@ -1,0 +1,43 @@
+462 Motion in < Magnetic Field §112
+and m is again the mass of the particle. This equation has the same form as Schrédinger's
+equation for one-dimensional motion in a potential well U(z), with ¢ the energy of this motion.
+We can therefore simply use the result of §45, Problem 1, according to which the discrete
+level is
+-- Bal | | Ueto rater de de
+7 (4)
+The wave function Reo(p) is damped at distances p~an. If the magnetic field is so weak
+that aya, the integral over p is governed by the range p <a, in which we can take Ree()
+= Re(0) = Ian. Then
+(5)
+here dV = 2np dp da -r4nrtdr. In the opposite case of a strong magnetic field, when an a,
+the integral in (4) is governed by the range p<aw, in which we can put U(V/(z"+ p')) + U(2).
+Then the integral over p reduces to the normalization integral of the function Ry and is
+equal to unity, so that
+2m F vey ae?
+a -B( [ eevee) (6)
+In either case, an estimate of the integral shows that «€ hwy.
+Prosiem 3. Find the energy levels of a hydrogen atom in a magnetic field that is so strong
+that aw €ap, where ag is the Bohr radius (R. J. Elliott and R. Loudon 1960).
+SoLuTION. With the condition stated, hwx > met/h?, the influence of the Coulomb field
+of the nucleus on the motion of the electron in the plane transverse to H may be regarded as a
+small perturbation. We thus return to the situation considered in Problem 2, and equation (3)
+may be used, with
+Oe) = -f eee dp. (7)
+By wnting the radial function Rye in this expression, we take only the energy levels of the
+longitudinal motion, pertaining to the zero Landau level (jhwy) of the transverse motion.
+The ground-state wave function x¢(z) extends to a distance |2|< aa and varies slowly over
+this distance (without zeros, so that it does not vanish at z = 0). Hence the ground level
+satisfies the conditions used in §45, Problem 1, and we can use formula (6), which is based
+on the solution of that problem. ‘The logarithmically divergent integral is “‘cut off” at an
+upper limit of distance |z|~az and at a lower limit |a|~aw (where |3|~ p and it is not per-
+missible to replace v(p*+2*) by |2| in (7)). The result is
+co = —2ME hog?
+ht ay
+meg MH
+= tO Nog
+eB gels ®
+This formula has what is called logarithmic accuracy. The assumption made is that not only
+the ratio as/aw but also its logarithm is large. A numerical factor in the argument of the
+logarithm remains undetermined.
+The excited states of the discrete spectrum are obtained as solutions of Schrédinger's
+equation (3) with the field O(z)= —e#/z (obtained from (7) with z~ a> p). But this equation

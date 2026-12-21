@@ -1,0 +1,39 @@
+CHAPTER IX
+IDENTITY OF PARTICLES
+§61. The principle of indistinguishability of similar particles
+In classical mechanics, identical particles (electrons, say) do not lose their
+“individuality”, despite the identity of their physical properties. For we
+can imagine the particles at some instant to be ‘‘numbered”’, and follow the
+subsequent motion of each of these in its path; then at any instant the particles
+can be identified.
+In quantum mechanics the situation is entirely different. We have
+already mentioned several times that, by virtue of the uncertainty principle,
+the concept of the path of an electron ceases to have any meaning. If the
+position of an electron is exactly known at a given instant, its coordinates have
+no definite values even at the next instant. Hence, by localizing and num-
+bering the electrons at some instant, we make no progress towards identifying
+them at subsequent instants; if we localize one of the electrons, at some other
+instant, at some point in space, we cannot say which of the electrons has
+arrived at this point.
+Thus, in quantum mechanics, there is in principle no possibility of separ-
+ately following each of a number of similar particles and thereby distinguish-
+ing them. We may say that, in quantum mechanics, identical particles
+entirely lose their “individuality”. The identity of the particles with respect
+to their physical properties is here very far-reaching: it results in the complete
+indistinguishability of the particles.
+This principle of the indistinguishability of similar particles, as it is called,
+plays a fundamental part in the quantum theory of systems composed of
+identical particles. Let us start by considering a system of only two particles.
+Because of the identity of the particles, the states of the system obtained
+from each other by merely interchanging the two particles must be com-
+pletely equivalent physically. This means that, as a result of this inter-
+change, the wave function of the system can change only by an unimportant
+phase factor. Let (£;, £2) be the wave function of the system, £, and £ con-
+ventionally denoting the three coordinates and the spin projection for each
+particle. Then we must have
+HE; Fa) = bE fr),
+where « is some real constant. By repeating the interchange, we return to
+the original state, while the function y is multiplied by e#*. Hence it follows
+that ec = 1, or ef = 41, Thus
+WE &) = EWE £1).
+227

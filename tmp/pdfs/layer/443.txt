@@ -1,0 +1,46 @@
+426 Polyatomic Molecules §105
+possess stereoisomers. If stereoisomerism is present, the molecule assumes
+on inversion a configuration which can by no rotation in space be made to
+coincide with the original configuration; these are the “right-hand” and
+“left-hand” modifications of the substance.t Hence, when stereoisomerism
+is present, the wave functions obtained from each other on inversion belong
+essentially to different molecules, and it is meaningless to compare them.
+We have seen in §86 that, for diatomic moleciles, the spin of the nuclei
+exerts an important indirect effect on the arrangement of the molecular
+terms by determining their degree of degeneracy, and in some cases entirely
+forbidding levels of a certain symmetry. The same is true for polyatomic
+molecules. Here, however, the investigation of the problem is considerably
+more complex, and requires the application of the methods of group theory
+to each particular case.
+The idea of the method is as follows. The total wave function must con-
+tain, besides the coordinate part (the only part we have considered so far), a
+spin factor, which is a function of the projections of the spins of all the nuclei
+on some chosen direction in space. The projection o of the spin of a nucleus
+takes 2i+1 values (where 7 is the spin of the nucleus); by giving to all the
+1, Og, ..., Oy (where N is the number of atoms in the molecule) all possible
+values, we obtain altogether (2i,+1) (2i,+1) ... (2iy+1) different values of
+the spin factor. In each symmetry transformation, certain nuclei (of the same
+kind) change places, and if we imagine the spin values to “remain fixed”,
+the transformation is equivalent to an interchange of spin values among
+the nuclei. Accordingly, the various spin factors will be transformed into
+linear combinations of one another, thus giving some representation (in
+general reducible) of the symmetry group of the molecule. Decomposing
+this into irreducible parts, we find the possible types of symmetry for the
+spin wave function.
+A general formula can easily be written down for the characters x,,(G)
+of the representation given by the spin factors. To do this, it is sufficient
+to notice that, in a transformation, only those spin factors are unchanged in
+which the nuclei changing places have the same o.; otherwise, one spin
+factor changes into another and contributes nothing to the character. Bearing
+in mind that oq takes 2i,+1 values, we find that
+Xap(G) = TT (2i,-+1), (105.1)
+where the product is taken over the groups of atoms which change places
+under the transformation G considered (there being one factor in the product
+from each group).
+We are, however, interested not so much in the symmetry of the spin
+function as in that of the coordinate wave function (by which we mean its
++ For stereoisomerism to be possible, the molecule must have no symmetry element per-
+taining to reflection (i.e. no centre of symmetry, plane of symmetry, or rotary-reflection axis)
+J Strictly speaking, quantum mechanics always gives a non-zero probability for the tran-
+sition from one modification to the other. This probability, however, which relates to the
+passage of nuclei through a barrier, is extremely small.

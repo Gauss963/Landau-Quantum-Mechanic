@@ -1,0 +1,31 @@
+130 Motion in a Centrally Symmetric Field 937
+4737 oY a op ]*3 1 ay (F
+2M) 2 (spy no. 78
+rla() es in og ta)* (76)
+Let us seek the eigenfunctions y in the form
+% =L(Ofndem, (37.7)
+where m is the magnetic quantum number. Substituting this expression in
+equation (37.6) multiplied by }(¢+-), and separating the variables ¢ and 7,
+we obtain for f; and f2 the equations
+Ges +(REE—Lm*E+BIf, = 0,
+(37.8)
+(2) +a Aan =0,
+dn\ dy
+where the separation parameters Bj, Bz are related by
+B, +, = 1. (37.9)
+Let us consider the discrete energy spectrum (E < 0). We introduce in
+place of E, £, 7 the quantities
+n= 1/v(—2E), p, = €v(—2E) = én, p, = a/n, (37.10)
+whereupon we obtain the equation for fi
+and a similar equation for f2, with the notation
+my = —H lm] +1) +B, m2 = —H(|n|+1)+nf,. (37.12)
+Similarly to the calculation for equation (36.4), we find that /, behaves as
+e-1» for large p, and as p,*""' for small p,. Accordingly, we seek a solution
+of equation (37.11) in the form
+Silex) = €7?1/4p,'™"/2004 (py),
+and similarly for fe, obtaining for w; the equation
+Pt" +(|m|+1—p,)eo,'+m20, = 0.
+This is again the equation for a confluent hypergeometric function. The
+solution satisfying the conditions of finiteness is
+tw = F(—n, |m| +1, p,),
+where m must be a non-negative integer.

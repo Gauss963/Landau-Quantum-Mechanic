@@ -1,0 +1,44 @@
+298 The Atom §77
+Az = A = —(c8,w) sin wt. Then the Hamiltonian of the electron in the region outside the
+well is
+Ae He HE + sine)
+see (111.3). It does not contain z. With the dimensionless vcriables and parameters
+2mw twp _ |eimdo
+het TE Wd
+nln, =
+we can write Schrédinger’s equation in the form
+yo. -(£+ Sain ur) Y
+a ear
+The boundary condition is that the solution ¥'(7, r) with 7+ 0 should be the same as the
+electron wave function in the well (with energy E = —|E|), unperturbed by the wave:
+Vre as 9 0. ”)
+Since the problem is quasi-classical, we seek the solution (with exponential accuracy) in
+the form ¥ = exp(iS), where S(7, 7) is the classical action. Since the Hamiltonian is in-
+dependent of the coordinate 7, the generalized momentum p,= p is conserved along the
+classical path, so that
+S=- [Ho r)dr'+np+d, H(p.7) = 4° + Fin ar)! (8)
+where A and 1, are constants. From the significance of the action as a function of the
+coordinates (see Mechanics, §43), we must take p as the value which brings the path to the
+specified point 7 at time r, i.e. regard p as a function of » and r determined by the equation of
+motion 2S/ép = constant
+a ae
+. jaye : °
+the constant is chosen so that 7 = 0 for + = 75. Formulae (8) and (9) give the action as a
+function of the two constants 7, and A. In order to obtain a solution satisfying the condition
+(1) we must (as in finding the general integral of the Hamilton-Jacobi equation; see the
+footnote in Mechanics, §47) regard A as a function of ro, and 7 as a function of coordinate and
+time defined by
+2S]ar0 = 0. (10)
+It is evident that A(r,) = 79; then, for 7 = 0 and 7 = 17», we have S = 7, i.e. S =r in
+accordance with the condition (7). Equation (10) then becomes
+H(p, 10) +1 = 0. (a)
+Equations (9) and (11) together determine the functions 79(7, 7) and p(n, 7), and hence (after
+substitution in (8)) the wave function ¥(1, 7).
+‘The required probability w is proportional to the current density along the z-axis. In
+the classically accessible region, this is v«|¥'|*. The coordinate value at which this region
+begins is given by the point where im S ceases to increase. At that point (2 im S/n), = 0,
+and since 2S/éy = p, im p = 0; from (9) and (11) it then follows that re p = 0 also. From
+this condition we find the value of 7», and substituting p = 0 in (11) gives
+4Fe
+4F sin? Gro = -
+artin? Gro = 1,

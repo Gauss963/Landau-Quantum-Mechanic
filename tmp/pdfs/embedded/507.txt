@@ -1,0 +1,82 @@
+490 
+Nuclear Structure 
+§118 
+Combining these states in groups of three different ones, we find the following pairs of 
+values of (Mjt 
+Τζ).ίοτ 
+the svstem of three nucleons: 
+( 7 / 2 , 1 / 2 ) , 2(5/2,1/2), (3/2, 3/2), 4(3/2,1/2). (1/2, 3/2), 5(1/2, 1/2). 
+(The number before the parenthesis indicates the number of such states; states with negative 
+values of Mj and Τζ need not be written out.) These correspond to states of the system with 
+the following values of 
+(J,T): 
+(7/2, 1/2), (5/2, 1/2), (3/2, 3/2), (3/2, 1/2), (1/2, 1/2). 
+PROBLEM 3. 
+Determine the magnetic moment of the ground state of a configuration of 
+two neutrons and one proton in pz/z 
+states (with the same w), taking account of isotopic 
+invariance.t 
+SOLUTION. 
+T h e ground state of such a configuration has J = 3/2, and from the rule 
+given in the text its isotopic spin has the minimum possible value Τ = |Γς| = J. 
+Let us determine the wave function of the system corresponding to the greatest possible 
+value M j = 3/2. This value can occur (when Pauli's principle for two like nucleons is applied) 
+for the following sets of values of m) for the nucleons p,n,n 
+respectively: 
+(3/2, 3/2, - 3 / 2 ) , (3/2, 1/2, - 1 / 2 ) , (1/2, 3/2, - 1 / 2 ) , ( - 1 / 2 , 3/2, 1/2). 
+Hence the required wave function Φ*ττΊ is a linear combination of the form 
+ψ3'2,3'2 - 
+fl
+rW,3'2^3/2 (Λ-3/2Ί + fcU3/2,Al '2 ώ-1'*λ + 
+1/2,-1/2' 
+L
+M / 2 ^ - l / 2 ^ - l / 2 J 
+l V
+l / 2 r_ l / 2 ^ - l / 2 J^ 
++ cfi£3,2 W,l/2W,-l/2-| + 
+<
+/U3/2 J,l 2 .Α-1/2Ί 
+( 1 ) 
+where [...] denotes the normalized antisymmetrized product (i.e. a determinant of the form 
+(61.5)) of the wave functions φ™£ of the individual nucleons. 
+T h e function (1) must vanish under the action of the operators 
+3 
+3 
+T.^^W 
+and / +=]>V + < i )
+; 
+i-l 
+<-i 
+see §67, Problem. T h e operators τ.( <) convert the proton function of the ith nucleon to the 
+neutron function, an'4 the latter to zero. It is therefore easily seen that the operator T- reduces 
+the first term in (1) to a determinant with two identical rows, i.e. to zero, while the deter­
+minants in the three remaining 
+terms become 
+equal; 
+thus we have the 
+condition 
+b + c + d = 0. 
+Next, for a single nucleon with j = 3/2 and various values of mj we have, according to 
+(27.12), 
+;+03rt = 0, 
+μφ™ = 
+h<l>-vl ** 2<l>m, )+Φ'3η = 
+V^'m-
+Hence we see that the action of the operator J+ on the function (1) gives 
+J+Vn^F 
+v'3(*+* - O l O i & f c v * ) + 
+the change in sign of some terms is due to interchanging the rows of the determinant. T h e 
+conditions for this expression to vanish are 
+a + b-c 
+= 0, 
+c-d 
+= 0. 
+Together with the normalization condition for the function (1), these relations give 
+a . 3/V15, 
+b = - 2 / v ' 1 5 , 
+c = d= 
+l/ v'15. 
+Since the mean value of the magnetic moment component of the proton (or neutron) in 
+a state with given mj is ftpm//)' (or ^mj/j), 
+we find that the mean value of the angular momen-
+t The nucleus L i 7 has this configuration (outside the closed shell ( l * i / a) 4) . 

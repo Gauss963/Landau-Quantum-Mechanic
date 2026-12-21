@@ -1,0 +1,51 @@
+§150 
+Inelastic collisions between heavy particles and atoms 
+639 
+which in practice reduces to 
+qh « Μνθ 
+(150.5) 
+everywhere except for very small angles. On the other hand, when consider­
+ing the collisions of electrons with an atom, we had (for small angles) 
+</ = V{[(En-Eo)lv]*+(mvW}lh. 
+Hence we can deduce that the formulae which we obtained for collisions be­
+tween electrons and atoms, if expressed in terms of the velocity and the angle 
+of deviation, become formulae for the collision of heavy particles if we 
+everywhere make the substitution 
+(150.6) 
+(including the element of solid angle do = 2π sin $ d& « 2ττθ d$), the 
+velocity of the incident particle remaining unchanged. 
+Qualitatively, this 
+means that the whole picture of small-angle scattering is (for a given velocity) 
+compressed in the ratio 
+m/M. 
+T h e rules obtained above relate also to elastic scattering through small 
+angles. Making the transformation (150.6) in formula (139.4) with θ <| 1, 
+we have the cross-section 
+dae = Sn(ze*IMv*)Z[Z-F(Mv&lh)]z d&l&. 
+(150.7) 
+T h e elastic scattering of heavy particles through angles θ ~ 1 reduces to 
+Rutherford scattering at the nucleus of the atom. 
+Inelastic scattering in which the atom is ionized with a large transfer of 
+momentum requires special consideration. Unlike the situation for ionization 
+by an electron, there are of course no exchange effects. For heavy particles 
+it is characteristic that a large momentum transfer (qa0 
+> 1) does not mean 
+a deviation through a large angle; θ always remains small. T h e cross-section 
+for ionization with the emission of an electron of energy between € and € -f de 
+is found immediately from formula (148.25), which we write in the form 
+dar = 8n(ze2/hv)2Z dq/q*, 
+putting h2q2\2m = e (the whole of the momentum hq is given to a single 
+atomic electron). This gives 
+da e = (2πΖ22<ήΙ?ην2) 
+dc/c*. 
+(150.8) 
+In collisions of heavy particles with atoms, the total cross-section and effec­
+tive retardation are of particular interest. T h e total inelastic scattering cross-
+section is given by the previous formula (148.26). T h e total effective retarda­
+tion is obtained by substituting the maximum possible momentum transfer 
+?max in place of q\ in (149.12). ^max is easily expressed in terms of the velocity of 
+the particle as follows. Since even /fymax is small compared with the original 
+momentum Mv 
+of the particle, the change in its energy is related to the 
+change in momentum by Δ2? = ν . hq. 
+On the other hand, for a large 

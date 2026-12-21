@@ -1,0 +1,58 @@
+§89 
+The interaction of atoms at large distances 
+343 
+only on the states of the atoms, but also on the state of the system formed 
+by the two atoms. 
+A special case is the interaction of two similar atoms in different states. 
+The unperturbed system (the two isolated atoms) has here an additional de­
+generacy due to the possibility of interchanging the states of the acorns. 
+Accordingly, the correction in the first approximation will be given by the 
+secular equation, in which the non-diagonal matrix elements of the perturba­
+tion appear as well as the diagonal ones. 
+If the states of the two atoms have 
+different parities, and angular momenta L differing by ± 1 or 0 but not both 
+zero (the same restriction being placed on J)9 
+then the non-diagonal matrix 
+elements of the dipole moment for transitions between these states are in 
+general not zero. Hence an effect in the first approximation is obtained from 
+the dipole term in the perturbation operator. 
+Thus the interaction energy 
+of the atoms is here proportional to 1/r3: 
+U(r) = constant/r3, 
+(89.4) 
+where the constant may have either sign. 
+Usually, however, what is of interest is the interaction of the atoms averaged 
+over all possible orientations of their angular momenta (this formulation 
+corresponds, for instance, to the interaction of atoms in a gas). With this 
+averaging, the mean values of all multipole moments vanish, and so do all 
+effects, linear in these moments in the first approximation of perturbation 
+theory, in the interaction of the atoms. 
+Hence the averaged interaction 
+forces between atoms at large distances always follow the law (89.2).f 
+Let us further consider the kindred question of the interaction between an 
+atom and an ion. In the first approximation of perturbation theory, this 
+interaction is given by the mean value of the operator (76.8), the energy of the 
+quadrupole in the Coulomb field of the ion. Since the potential of this field is 
+φ ~ 1/r, the atom-ion interaction energy is proportional to 1/r
+3. 
+This 
+effect exists, however, only if the atom has a mean quadrupole moment. 
+Even then, it vanishes on averaging over all directions of the angular momen­
+tum J. 
+The next interaction in order of powers of 1/r, which is always non-zero, 
+is that in the second order of perturbation theory with respect to the dipole 
+operator (76.1). 
+Since the ion field strength is ~ l / r
+2, the energy of this 
+interaction is proportional to 1/r4. 
+It can be expressed in terms of the 
+polarizability α of the atom (in the 5 state) by 
+U = -a*2/2r4. 
+(89.5) 
+If the atom is in its ground state, this energy (like all corrections to the 
+t This law, derived on the basis of the non-relativtstic theory, is valid only so long as the 
+retardation of electromagnetic interactions is unimportant. For this to be so, the distance r 
+between the atoms must be small compared with c/o>0„, where ω οη are the frequencies of 
+transitions between the ground state and the excited states of the atom. See RQT, 
+§85, for the 
+interaction of atoms when the retardation is taken into account. 

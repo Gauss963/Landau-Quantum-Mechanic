@@ -1,0 +1,40 @@
+470 Motion in a Magnetic Field §114
+(M= Mg), or finally
+E “salam NR S(S+1)]+
++UU +1) Rik + S184 N]LAAT
+Prostem 4, A diamagnetic atom is in an external magnetic field. Determine the strength
+of the induced magnetic field at the centre of the atom.
+So.ution. For S = L = 0 the Hamiltonian contains no perturbation linear in the field,
+and so the wave function of the atom involves no correction of the first order with respect
+to the magnetic field. The change j’ in the electron current in the atom induced by the
+external magnetic field is due (again in the first approximation with respect to H) only to the
+addition of the term (|e|/mc)A to the electron velocity operator. We therefore havet
+ji = - pletime)A = ~ ple? 2me)H xr, qa)
+where p is the electron density in the atom. The magnetic field produced at the centre of the
+atom by this additional current is
+cf. (121.8). Substituting (1) and averaging in the integrand over the directions of r, we obtain
+e e
+Hing = ———H fiw
+me met J
+= —4.0)H, Q)
+3me?
+where ¢¢(0) is the potential of the field at the centre of the atom due to its electron envelope.
+In the Thomas-Fermi model ¢e(0) = —1-80Z*/3me/f? (see (70.8)), so that
+Hing = —0-60(e2/he)2Z43H
+= -32x10-9Z¢3H,
+§114. Spin in a variable magnetic field
+Let us consider an electrically neutral particle having a magnetic moment,
+and situated in a magnetic field which is uniform but varies with time.
+We may have in mind either an elementary particle (a neutron) or a complex
+one (an atom). The magnetic field is supposed so weak that the magnetic
+energy of the particle in the field is small compared with the intervals between
+its energy levels. Then we can consider the motion of the particle as a whoie,
+its internal state being given.
+Let & be the operator of the “intrinsic” angular momentum of the particle—
+the spin of an elementary particle, or the total angular momentum J for an
+atom. The magnetic moment operator can be represented in the form
+(111.1). The Hamiltonian for the motion of a neutral particle as a whole can
+be written
+A= —(u/s)8.H; (114.1)
++ This expression corresponds to the Larmor precession of the electron envelope of the
+atom round the direction of the external magnetic field; see Fields, §45.

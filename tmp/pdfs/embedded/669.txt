@@ -1,0 +1,41 @@
+652 
+Mathematical Appendices 
+§a 
+For physical applications wc need only consider values η > — \. 
+For 
+these values the contour of integration can be taken as C\ or Cz (Fig. 52); 
+these satisfy the required conditions!, since the function V vanishes at their 
+ends (t = + oo or f = - oo). 
+•φ 
+Φ-
+F I G . 52 
+Let us find the values of the parameter η for which equation (a.l) has 
+solutions finite for all finite x, which tend to infinity, as χ 
+± oo, not more 
+rapidly than every finite power of JC. First, we consider non-integral values 
+of n. T h e integrals (a.2) along Cx and C2 then give two independent solutions 
+of equation (a.l). We transform the integral along Cx by introducing the 
+variable u such that t = 2(x—u). Omitting a constant factor, we find 
+y - **' J *-*^κ/(κ-*)»+ι, 
+(i.3) 
+where the integration
+ 
+:.3 taken over the contour 
+in the complex plane of 
+w, as shown in Fig. 53. 
+j 3 ' — 
+X 
+Fic. 53 
+As * 
++ o o , the whole path of integration C x' moves to infinity, and 
+the integral in (a.3) tends to zero as e~*\ As χ 
+— oo, however, the path 
+of integration extends along the whole of the real axis, and the integral in 
+(a.3) does not tend exponentially to zero, so that the function y(x) 
+becomes 
+infinite essentially as ex\ 
+Similarly, it is easy to see that the integral (a.2) 
+along the contour Cz diverges exponentially as χ 
++ oo. 
+t These paths will not serve for negative integral n, since the integral (a.2) along them then 
+vanishes identically. 

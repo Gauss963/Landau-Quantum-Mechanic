@@ -1,0 +1,45 @@
+562 Elastic Collisions §134
+where
+eth (—1)!1b,° by. (134.9)
+For |E—Eo| > I, the phase 8, is equal to 5), so that 5, is the value of the
+phase far from the resonance.
+In the resonance region 8, varies considerably with energy. If we rewrite
+formula (134.8), using the result
+ean" 14 id
+etttan A =
+efaa Ta"
+in the form
+r
+8; = 8) —tan21—____,
+1 = ome 4 T(E-Eo)
+(134.10)
+we see that the phase changes by = in a passage through the whole resonance
+region (from E < Ey to E > Ep).
+For E = Ey—}iI, the function (134.7) becomes R; = —(1/r):Tb;*et*r.
+If the wave function is normalized by the condition that the integral of ||?
+over the region within the system is unity, the total current in this outgoing
+wave, equal to v|:T;*|2, must be equal to the distintegration probability
+(134.2). Hence we find
+[b|? = 1/hel. (134.11)
+These results enable us to determine the amplitude of elastic scattering
+of a particle with energy E close to some quasi-discrete level Eo of the
+compound system consisting of the scattering system together with the
+particle undergoing scattering. In the general formula (123.11) we must
+substitute the expression (134.8) in the term with the value of / which corres-
+ponds to the level Eo. This gives
+f(8) = 00g) — tt — FP _ aus py cose), (194.12)
+k E-Ey+}0 oo “
+where f()() is the scattering amplitude far from the resonance, which is
+independent of the properties of the quasi-stationary state (it is given by
+formula (123.11) with 8; = 8; in each term of the sum).t The amplitude
+(8) is called the potential scattering amplitude, and the second term
+in (134.12) the resonance scattering amplitude. The latter has a pole at
+E = Ey-}T, which, as shown above, is not on the physical sheet. {
+Formula (134.12) determines the elastic scattering near resonance at one
+of the quasi-discrete levels of the compound system. Its range of validity
++ If scattering of a charged particle by @ system of charged particles is considered, the
+expression (135.11) must be used for the phases 61°.
+{It may be noted that formula (133.15) for resonance scattering of slow particles by a
+positive energy level « with 1#0, with E close to «, is in exact correspondence with the
+resonance term in (134.12). The values of Ey and I” are given by formulae (133.16), and since
+Eis small the phase 5)(® is small, so that e#4 (1.

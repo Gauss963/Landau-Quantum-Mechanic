@@ -1,0 +1,58 @@
+§149 
+The effective retardation 
+635 
+Substituting in (149.4), we obtain the formula 
+2τη 
+Σ * - ^ - * ^ 
+ί" , ," βΐ ° >ΐ 2 - 
+z> 
+( 1 4 9· 5> 
+which effects the summation required, f 
+T h u s we find for the differential effective retardation the formula 
+Ze* dq 
+IZt* do 
+d* =4TT— — = 
+. 
+(149.6) 
+mv2 q 
+mv2 θ 2 
+T h e range of applicability of this formula is given by the inequality 
+(vojv)2 < θ ^ 1, i.e. vo/v <ξ aoq <ξ V/VQ. 
+Next, let us determine the total effective retardation κ(ςχ) for all collisions 
+in which the transfer of momentum does not exceed some value qx such 
+that v0/v 
+« a0qx <^ vjv0: 
+<qi) - Σ J ( ^ n - ^ o ) d a n ; 
+(149.7) 
+?min * s given by (148.11). T h e integration and summation signs cannot be 
+transposed, since ^min depends on n. 
+We divide the range of integration into two parts, from g m in to q0 
+and 
+from q0 to qv where q0 is some value of q such that vjv 
+<ξ qQa0 
+<ζ 1. Then, 
+over the whole range of integration from qmin 
+to q0, we can use for 
+dan 
+the expression (148.14): 
+«{qo) = fcr^)2 £ l<«N<W»-*o) J 
+whence 
+«fo>) = fcrQL)2 J |<»|<**|0>',«(&-ft) 
+1
+ο? ^ Γ · 
+(149.8) 
+In the range from q0 to qv on the other hand, we can first sum over n, which 
+gives the expression (149.6) for d*, and then on integrating over q we have 
+<qi)-*(qo) 
+- 4*{Z+lm*) 
+logtei/go). 
+(149.9) 
+T o transform the above expressions, we use the summation theorem 
+obtained from formula (149.4) by putting there 
+f = dx\e 
+= Σχα, 
+/ = ( 1 Μ ^ χ α . 
+α 
+a 
+t In deriving this relation we have nowhere used the fact that the state denoted by the 
+suffix 0 is the normal state of the atom. T h e relation therefore holds for any initial state. 

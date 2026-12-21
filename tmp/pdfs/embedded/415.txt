@@ -1,0 +1,47 @@
+CHAPTER XIII 
+P O L Y A T O M I C 
+M O L E C U L E S 
+§100. The classification of molecular vibrations 
+IN its applications to polyatomic molecules, group theory first of all resolves 
+the problem of the classification of their electron terms, i.e. of the energy 
+levels for a given situation of the nuclei. They are classified according to 
+the irreducible representations of the point symmetry group appropriate to 
+the configuration of the nuclei. Here, however, we must emphasize what 
+is really obvious, that the classification thus obtained belongs to the definite 
+nuclear configuration considered, since the symmetry is in general destroyed 
+when the nuclei are displaced. We usually discuss the configuration cor­
+responding to the equilibrium position of the nuclei. In this case the classi­
+fication 
+continues to possess a certain amount of meaning even when the 
+nuclei execute small vibrations, but of course becomes meaningless when 
+the vibrations can no longer be regarded as small. 
+In the diatomic molecule this question did not arise, since its axial sym­
+metry is of course preserved under any displacement of the nuclei. 
+A 
+similar situation occurs for triatomic molecules also. 
+The three nuclei 
+always lie in a plane, which is a plane of symmetry of the molecule. Hence 
+the classification of the electron terms of the triatomic molecule with respect 
+to this plane (wave functions symmetric or antisymmetric with respect to 
+reflection in the plane) is always possible. 
+For the normal electron terms of polyatomic molecules there is an empirical 
+rule according to which, in the great majority of molecules, the wave function 
+of the normal electron state is completely symmetrical (this rule, for diatomic 
+molecules, has already been mentioned in §78). Thus, the wave function 
+is invariant with respect to all the elements of the symmetry group of the 
+molecule, i.e. it belongs to the unit irreducible representation of the group. 
+T h e application of the methods of group theory is particularly significant 
+in the investigation of molecular vibrations (E. P. Wigner 1930). 
+Before 
+beginning a quantum-mechanical investigation of this problem, a purely 
+classical discussion of the vibrations of the molecule is necessary, in which 
+it is regarded as a system of several interacting particles (the nuclei). 
+A system of Ν particles (not lying in a straight line) has 3N—6 vibrational 
+degrees of freedom; of the total number of degrees of freedom 37V, three 
+correspond to translational and three to rotational motion of the system as 
+a whole (see Mechanics, §§23, 24).f 
+T h e energy of a system of particles 
+t If all the particles lie in a straight line, the number of vibrational degrees of freedom is 
+3ΛΓ—5; in this case, only two coordinates correspond to rotation, since it is meaningless to 
+speak of the rotation of a linear molecule about its axis. 
+398 

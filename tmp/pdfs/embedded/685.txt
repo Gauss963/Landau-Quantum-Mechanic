@@ -1,0 +1,65 @@
+668 
+Mathematical Appendices 
+§f 
+We represent the function F(a', y, k'z) as a contour integral (d.9), and 
+integrate over z, using formula (f.3) with η = 0: 
+00 
+J = L
+ Γ (
+1 -
+( Χ )
+Γ Μ l Γ (.iJ.'-lJl-./Jy-a'-lafy-le-fCA-ri)/?^^^) d*d/ 
+2πΐ 
+r(y—a') 
+J J 
+c ο 
+1 Γ(1—α')Γ2(ν) 
+r 
+2πΐ 
+r ( y - a ) 
+J 
+C" 
+By the substitution ί 
+λί/(Α ,ί+λ—A 7), this integral is brought to the form 
+(e.3), giving 
+j 
+m I X y ^ - y t A - ^ - ^ A - y ) ^ ^ α ,y, 
+^ 
+) · 
+(MO) 
+If α (or α') is a negative integer, α = —«, this expression can be rewritten, 
+using (e.7), as 
+Γ*ΜΓ(γ+η-«.') 
+τ . 
+v y
+/ 
+V
+/
+T 
+;
+λ-»+«'-τ(λ-Α)»(λ-Α')- β'Χ 
+r ( y + n ) r ( y - « ' ) 
+• 
+λ(λ-Α-Α') \ 
+x,(_„ X,-„ +.. + 1 - , , _ _ ) . 
+„.,„ 
+FinLiiy, let us consider integrals of the form 
+CO 
+//*(α,<χ') = J ^ ^ ^ r - ^ ' F i a . y ^ ^ F i a ' . y - - / ) , ^ ) d*. 
+(f.12) 
+ο 
+T h e values of the parameters are supposed such that the integral converges 
+absolutely; s and ρ are positive integers. T h e simplest of these integrals, 
+//*(«> *')> i*> by (f.10), 
+« , « ' , y , - ^ r ^ i - ) ; ( f . i 3 ) 
+if α (or α') is a negative integer, α = —η, we can also write, by (f.l 1), 
+m 
+2
+r (
+y) ( y - a - ) (
+y- q - + l ) . . . (
+y- ^ n - l ) 
+· " 
+y ( y+ l ) . . . ( y+ n - l ) 
+X ( _ l ) » (A + A ' ) - » +« ' - r ( A - A ' ) " - « ' ^ - « , « ' , « ' + l - « - y> ( j ^ r ) ' ] 
+( « • ) 

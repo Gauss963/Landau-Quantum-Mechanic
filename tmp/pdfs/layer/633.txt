@@ -1,0 +1,48 @@
+616 Inelastic Collisions §146
+nucleons, and p the momentum of their relative motion. We shall suppose
+that p < po, and so the relative energy E = p?/m (m being the nucleon
+mass) is small compared with the energy Eo = po2/4m of the motion of the
+centre of mass. We also suppose that the energy Ep is large compared with the
+energy ¢ of the level (real or virtual) belonging to the system of two nucleons.
+That is, only the relative motion of the nucleons is assumed “‘slow”’, while the
+nucleons themselves are ‘“‘fast’’.
+The probability of reaction is proportional to the squared modulus of the
+wave function of the particles formed when they are in the ‘‘reaction zone’’,
+i.e. at a distance apart which is of the order of the range a of action of nuclear
+forces (cf. the similar discussion in §143 relating to primary particles).
+the present case our object is to determine the dependence of the iy
+probability only on the characteristics of the relative motion of one pair of
+nucleons. It is therefore sufficient to consider only the wave function
+¥,(t) of this motion, so that the probability of the formation of a pair of
+nucleons with relative momentum in the range d3p is
+dwp = constant x |Pp(a)|2d8p. (146.1)
+It has been shown in §136 that, in order to find the probability that a
+system will enter, through scattering, a state with a definite direction of
+motion, we must take as the wave functions of the final state functions
+¥)~ which contain (at infinity) only an ingoing wave together with a plane
+wave; these functions must be normalized by the delta function of momen-
+tum. The functions Y{- are also obtained directly (by taking the complex
+conjugate and changing the sign of p) from the functions ¥°*', which contain
+(at infinity) outgoing spherical waves, i.e. those which correspond to the
+mutual scattering of two particles. On substitution in (146.1) this difference
+is not significant, so that , in (146.1) may be taken to be the functions ¥f~?,
+and the problem is therefore reduced to that of the resonance scattering of
+slow particles, which has already been discussed.
+Although the actual form of the function ¢, in the regionr ~ ais unknown,
+in order to find the dependence of the probability on the energy E it is
+sufficient to consider this function at distances r > 1/k > a (where k = p/h;
+it is assumed that ka < 1), and then continue it in order of magnitude to
+distances r ~ a. The main contribution to ¥, comes from the spherical
+wave (containing the factor 1/r). This wave is an assembly of partial waves
+with various values of /, whose amplitudes are the corresponding scattering
+amplitudes. To determine the square | y,(a) |? it is sufficient to consider the
+s-wave alone, since at low energies the scattering amplitudes with / 4 0 are
+relatively small. According to formula (133.7) we therefore have
+1 eter
+_—, 146.2
+xtiko or ( )
+Yo~
++ This procedure is permissible because in the region r < 1/k the energy E may be neglected
+in Schrodinger's equation which determines the function Up. The dependence of ¥p on E in
+this region is therefore entirely determined by the “joining” to the function in the region
+r~ Wh.

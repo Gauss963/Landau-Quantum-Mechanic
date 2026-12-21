@@ -1,0 +1,41 @@
+§70 The Thomas-Fermi equation 261
+§70. The Thomas-Fermi equation
+Numerical calculations of the charge distribution and field in the atom by
+the self-consistent field method are extremely cumbersome, especially for
+complex atoms. For these, however, there is another approximate method,
+whose value lies in its simplicity ; its results are admittedly much less accurate
+than those of the self-consistent field method.
+The basis of this method (E. Fermi, and L. Thomas, 1927) is the fact that,
+in complex atoms with a large number of electrons, the majority of the elec-
+trons have comparatively large principal quantum numbers. In these condi-
+tions the quasi-classical approximation is applicable. Hence we can apply
+the concept of “cells in phase space” (§48) to the states of the individual
+electrons.
+The volume of phase space corresponding to electrons which have momenta
+less than p and are in the volume element dV of physical space is {mp* dV.
+The number of cells, i.e. possible states, corresponding to this volume ist
+4np* dV/3(2z)8, and in these states there cannot at any one time be more than
+3
+‘np? dV= £ dV
+3(2n)8 3nt
+electrons (two electrons, with opposite spins, in each cell). In the normal
+state of the atom, the electrons in each volume element dV must occupy (in
+phase space) the cells corresponding to momenta from zero up to some maxi-
+mum value py. Then the kinetic energy of the electrons will have its smallest
+possible value at every point. If we write the number of electrons in the
+volume dV as ndV (where 2 is the number density of electrons), we can say
+that the maximum value po of the momenta of the electrons at every point
+is related to n by
+po'/37? = 1.
+The greatest value of the kinetic energy of an electron at a point where the
+electron density is n is therefore
+dpe? = 4(32n)*. (70.1)
+Next, let g(r) be the electrostatic potential, which we suppose zero at
+infinity. The total energy of the electron is }p*—¢. It is evident that the
+total energy of each electron must be negative, since otherwise the electron
+moves off to infinity. We denote the maximum value of the total energy of
+the electron at each point by —¢o, where $y is a positive constant; if this quan-
+tity were not constant, the electrons would move from points with smaller
+$o to those with greater dy. Thus we can write
+apo? = $—bo. (70.2)
++ In this section we use atomic units.

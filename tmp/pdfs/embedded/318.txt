@@ -1,0 +1,68 @@
+§78 
+Electron terms in the diatomic molecule 
+301 
+2 5 + 1 is, as in atoms, called the multiplicity 
+of the term, and is written as an 
+index before the letter for the term; thus
+ 
+3Π denotes a term with A = 1, 
+5 = 1 . 
+Besides rotations through any angle about the axis, the symmetry of the 
+molecule allows also a reflection in any plane passing through the axis. 
+If 
+we effect such a reflection, the energy of the molecule is unchanged. 
+The 
+state obtained from the reflection is, however, not completely identical with 
+the initial state. For, on reflection in a plane passing through the axis of the 
+molecule, the sign of the angular momentum (which is an axial vector) about 
+this axis is changed. T h u s we conclude that all electron terms with non-zero 
+values of Λ are doubly degenerate: to each value of the energy, there corres­
+pond two states which differ in the direction of the projection of the orbital 
+angular momentum on the axis of the molecule. In the case where A = 0 the 
+state of the molecule is not changed at all on reflection, so that the Σ terms are 
+not degenerate. The wave function of a Σ term can only be multiplied by a 
+constant as a result of the reflection. Since a double reflection in the same 
+plane is an identity transformation, this constant is ± 1. Thus we must dis­
+tinguish Σ terms whose wave functions are unaltered on reflection and those 
+whose wave functions change sign. The former are denoted by Σ~, and the 
+latter by Σ -. 
+If the molecule consists of two similar atoms, a new symmetry appears, 
+and with it an additional characteristic of the electron terms. 
+A diatomic 
+molecule with identical nuclei has a centre of symmetry at the point bisecting 
+the line joining the nuclei.f 
+(We shall take this point as the oiigin.) 
+Hence 
+the Hamiltonian is invariant with respect to a simultaneous change of sign 
+of the coordinates of all the electrons in the molecule (the coordinates of the 
+nuclei remaining unchanged). 
+Since the operator of this transformation^ 
+also commutes with the orbital angular momentum operator, we have the 
+possibility of classifying terms with a given value of Λ according to their 
+parity: the wave functions of even (g) states are unchanged when the co­
+ordinates of the electrons change sign, while those of odd (u) states change sign. 
+T h e suffixes u, g indicating the parity are customarily written with the letter 
+for the term: Π Μ, Π^, and so on. 
+It is an empirical fact that the normal electron state in the great majority 
+of chemically stable diatomic molecules is completely symmetrical: the 
+electron wave function is invariant with respect to all symmetry transforma­
+tions in the molecule. T h e total spin 5 is zero too, in the great majority of 
+cases, in the normal state. In other words, the ground term of the molecule 
+is
+ ιΣ 
+and it is
+ ιΣ ~g if the molecule consists of two similar atoms. Exceptions 
+to these rules are formed by the molecules O2 (whose normal term is
+ 
+3
+Σ~9) 
+and X O (normal term
+ 
+2I I ) . 
+f It has also a plane of symmetry perpendicularly bisecting the axis of the molecule. 
+T h i s 
+element of symmetry need not be considered separately, however, since the existence of 
+such a plane follows automatically from the existence of a centre of symmetry and of an 
+axis of symmetry. 
+X Xot to be confused with that of inversion of the coordinates of all the particles in the 
+molecule (cf. §86). 

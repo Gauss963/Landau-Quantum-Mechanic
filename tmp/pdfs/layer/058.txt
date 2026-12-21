@@ -1,0 +1,41 @@
+§15 Momentum 41
+where fnm are the matrix elements of the quantity f. This expression is
+similar to formula (11.1).¢
+The quantities a,,, must satisfy certain inequalities. The ‘diagonal
+elements” p(x, x) of the density matrix, which determine the probability
+distribution for the coordinates, must obviously be positive quantities. It
+therefore follows from the expression (14.6) (with x’ = x) that the quadratic
+form
+LE aankn*Em
+constructed with the coefficients amy (where the £, are arbitrary complex
+quantities) must be positive. This places certain conditions, known from the
+theory of quadratic forms, on the quantities a,,. In particular, all the
+“diagonal” quantities must clearly be positive:
+Ann > 0, (14.9)
+and any three quantities @qq, 2mm 2d Gq, must satisfy the inequality
+FanGenm > |Amnnl?- (14.10)
+To the “pure” case, where the density matrix reduces to a product of
+functions, there evidently corresponds a matrix an, of the form
+Gan = Onan". (14.11)
+We shall indicate a simple criterion which enables us to decide, from the
+form of the matrix am,, whether we are concerned with a “pure” or a
+“mixed” state. In the pure case we have
+(2am =F Omadan
+= z Gy9 Am On* Oy
+= andy” F lal?
+= Anan”,
+or
+(2*) an = mas (14.12)
+i.e. the density matrix is equal to its own square.
+§15. Momentum
+Let us consider a closed system of particles not in an external field. Since
+all positions in space of such a system as a whole are equivalent, we can say,
+in particular, that the Hamiltonian of the system does not vary when the
+system undergoes a parallel displacement over any distance. It is sufficient
+that this condition should be fulfilled for an arbitrary small displacement.
+An infinitely small parallel displacement over a distance dr signifies-a trans-
+formation under which the radius vectors rq of all the particles (a being the
+number of the particle) receive the same increment 6r:r, +r, + dr. An
++ The quantities amn form the density matrix in the energy representation. The description
+of the states of a system by means of this matrix was introduced independently by L. Landau
+and F. Bloch in 1927

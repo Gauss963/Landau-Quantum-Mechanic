@@ -1,0 +1,37 @@
+286 The Atom §76
+of the dipole moment of the atom, induced by the field, is
+dim) = GAE,/06;.
+Substitution of (76.2) gives
+Gn) = ayy. (76.4)
+The polarizability must be calculated by the usual rules of perturbation
+iheory. According to the second-approximation formula (38.10), we have
+ay”) = 25! ‘dient, (76.5)
+7
+The polarizability of the atom depends on its (unperturbed) state, and in
+particular on the quantum number My. The latter dependence can be
+written in a general form. The values of o;.(") for various values of My
+may be regarded as the eigenvalues of the operator
+dul = anda t Bn J Set SeJi— 95a?) (76.6)
+This is the most general symmetrical tensor of rank 2 depending on the
+vector J (cf. §75). From (76.3) and (76.6) we have
+AEn = —}6?{an+2Bn[My?—3J(J+1)]}. (76.7)
+On summation over all values of My, the second term in the braces
+vanishes, so that the first term is the displacement of the ‘‘centre of gravity”
+of the split level. Moreover, according to (76.7) a level with J = } remains
+unsplit, in accordance with Kramers’ theorem (§60).
+If the atom is in a non-uniform external field (which varies only slightly
+over the dimensions of the atom), there can also exist a splitting effect linear
+in the field, due to the quadrupole moment of the atom. The operator of the
+quadrupole interaction between the system and the field has the form which
+corresponds to the classical expression (Fields, §42) for the quadrupole
+energy:
+V=4 ba
+Ox Oxy
+Ou, (76.8)
+where ¢ is the potential of the electric field (the derivatives being understood
+to be taken at the position of the atom).
+PROBLEMS
+Prostem 1. Determine the Stark splitting of the different components of a multiplet
+level as a function of J.
+Souution. The problem is conveniently solved by changing the order in which the per-
+turbations are applied; we first consider the Stark splitting of the level in the absence of fine

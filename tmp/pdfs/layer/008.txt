@@ -1,0 +1,103 @@
+$63.
+565.
+567.
+§69.
+§70.
+§71.
+§72.
+§73.
+574.
+§75.
+§76.
+§7.
+§78,
+§79.
+§81.
+$82.
+§83.
+§84.
+§85.
+§87.
+$88.
+§89.
+$90.
+§91.
+§92.
+993.
+§94.
+995.
+§96.
+Contents
+Symmetry with respect to interchange
+Second quantization. The case of Bose statistics
+Second quantization. The case of Fermi statistics
+X. THE ATOM
+Atomic energy levels
+Electron states in the atom
+Hydrogen-like energy levels
+The self-consistent field
+The Thomas-Fermi equation
+Wave functions of the outer electrons near the nucleus
+Fine structure of atomic levels
+The Mendeleev periodic system
+X-ray terms
+Multipole moments
+An atom in an electric field
+A hydrogen atom in an electric field
+XI. THE DIATOMIC MOLECULE
+Electron terms in the diatomic molecule
+The intersection of electron terms
+The relation between molecular and atomic terms
+Valency
+Vibrational and rotational structures of singlet terms in the diatomic
+molecule
+Multiplet terms. Case a
+Multiplet terms. Case 5
+Multiplet terms. Cases ¢ and d
+Symmetry of molecular terms
+Matrix elements for the diatomic molecule
+A-doubling
+The interaction of atoms at large distances
+Pre-dissociation
+XII. THE THEORY OF SYMMETRY
+Symmetry transformations
+Transformation groups
+Point groups
+Representations of groups
+Irreducible representations of point groups
+Irreducible representations and the classification of terms
+vii
+234
+241
+247
+251
+252
+256
+257
+261
+266
+267
+271
+279
+281
+284
+289
+300
+302
+305
+309
+316
+321
+325
+329
+331
+334
+338
+341
+344
+356
+359
+362
+370
+378
+382

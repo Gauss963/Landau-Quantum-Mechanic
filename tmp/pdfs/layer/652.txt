@@ -1,0 +1,37 @@
+§149 The effective retardation 635
+Substituting in (149.4), we obtain the formula
+2m
+Dag NCE e-#.]0)|2 = Z, (149.5)
+which effects the summation required.t
+Thus we find for the differential effective retardation the formula
+a ZAdqg 2Ze4do 1496
+ie = 4 — = .
+mot g mut 92 (149.6)
+The range of applicability of this formula is given by the inequality
+(vo/v)? <9 < 1, i.e. vo/v < aog < v/00.
+Next, let us determine the total effective retardation «(g,) for all collisions
+in which the transfer of momentum does not exceed some value g, such
+that v/v < agg, < v/v:
+“
+eq) = Ef (Ex—Eo) don; (149.7)
+amin
+Qmin iS given by (148.11). The integration and summation signs cannot be
+transposed, since gmin depends on n.
+We divide the range of integration into two parts, from q,i, tO go and
+from qo to g,, where gy is some value of q such that v/v < qoaq < 1. Then,
+over the whole range of integration from gmi, tO Yo, we can use for do,
+the expression (148.14):
+“
+e\? dg
+x(a) = 8e() 2 lldl0 sa B) j -
+whence
+(go) = a(¢): > Ikn|dz|0>!*€E—E0) log we 1498)
+En—Eo
+In the range from gp to g,, on the other hand, we can first sum over 7, which
+gives the expression (149.6) for dx, and then on integrating over g we have
+(q1)— (go) = 4n( Zet/mv*) log(qu/g0). (149.9)
+To transform the above expressions, we use the summation theorem
+obtained from formula (149.4) by putting there
+fadle=Zse, f= (Im) Epse
++ In deriving this relation we have nowhere used the fact that the state denoted by the
+suffix 0 is the normal state of the atom. The relation therefore holds for any initial state.

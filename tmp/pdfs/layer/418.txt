@@ -1,0 +1,41 @@
+§100 The classification of molecular vibrations 401
+by the vector 58 of the angle of rotation.t The vector 5Q is axial, but with
+respect to rotations of the coordinate system an axial vector behaves like
+a polar vector. Hence a character of 1 +2 cos ¢ also corresponds to the vector
+6Q. Altogether, therefore, we must subtract from (100.3) a quantity
+2(1+2 cos¢). Thus we finally have the character x(C) of the rotation C(¢)
+in the total vibrational representation:
+x(C) = (No—2)(1+2 cos). (100.4)
+The character of the unit element is evidently just the total number of
+vibrational degrees of freedom: x(E) = 3N—6 (as is obtained from (100.4)
+when Nc = N, ¢ = 0).
+In a similar manner, we calculate the character of the rotary-reflection
+transformation S(¢) (a rotation through an angle ¢ about the z-axis and a
+reflection in the xy-plane). Here a vector is transformed according to the
+formulae
+u’, =u, cosd+u, sing,
+4 —u,sind+u, cos¢,
+uss,
+to which there corresponds a character —1+2cos¢. Hence the character
+of the representation given by all the 3N displacements u; is
+Ns(—1+2 cos), 100.5)
+where N, is the number of nuclei left unmoved by the operation S(¢); this
+number is evidently either none or one. To the vector U of the displacement
+of the centre of mass there corresponds a character —1+2cos¢. The vector
+$Q being an axial vector, is unchanged by an inversion of the coordinate
+system; on the other hand, the rotary-reflection transformation S($) can be
+represented in the form
+S(¢) = C(p)on = C($)Col = Cr +41,
+ive. as a rotation through an angle 7+¢, followed by an inversion. Hence
+the character of the transformation S(¢) applied to the vector 58 is equal
+to the character ‘of the transformation C(m+¢) applied to an ordinary vector,
+i.e. it is 142 cos (w+¢) = 1—2 cos. The sum (—1+42 cos ¢)-+(1—2 cos 4)
+= 0, so that we reach the conclusion that the expression (100.5) is equal to
+the required character x(S) of the rotary-reflection transformation S(¢) in
+the total vibrational representation:
+x(S) = Ns(—142 cos¢). (100.6)
+In particular, the character of reflection in a plane ($ = 0) is x(c) = N,,
+while that of an inversion ($ = =) is x(I) = —3N,.
+t Asis well known, the angle of a small rotation can be regarded as a vector 8, whose modulus
+1s equal to the angle of rotation and which is directed along the axis of rotation in the direction
+determined by the corkscrew rule. ‘I'he vector 59 so defined is clearly axial

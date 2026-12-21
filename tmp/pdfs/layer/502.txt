@@ -1,0 +1,47 @@
+§118 The shell model 485
+Experiment shows that the level with j = /+4 (the vectors 1 and s parallel)
+is below the level with j = /—4; this means that f(r) > 0.
+The spin-orbit coupling of a nucleon in the nucleus is relatively weak in
+comparison with its interaction in the self-consistent field. It is, nevertheless,
+in general large compared with the energy of the direct interaction of two
+nucleons in the nucleus, on account of the more rapid decrease of the latter
+with increasing atomic weight.
+This relation between the energies of the various interactions has the
+result that the classification of the nuclear levels must be of the jj coupling
+type: the spins and orbital angular momenta of the various nucleons are
+added to give the total angular momenta j = 1+s, which are definite
+quantities, since the relation between I and s is not affected by the direct
+interaction between the particles (M. Géppert-Mayer 1949; O. Haxel,
+J. H. D. Jensen and H. E. Suess 1949)t. The vectors j of the individual
+nucleons are then added to give the total angular momentum J of the nucleus
+(usually called simply the nuclear spin, as if the nucleus were an elementary
+particle). In this respect the classification of nuclear levels differs essentially
+from that of atomic levels: in the electron shells of the atom, the relativistic
+spin-orbit coupling is in general small in comparison with the direct electric
+and exchange interactions, and so the level classification is usually based
+on LS coupling.
+The state of each nucleon in a nucleus, however, is described by its angular
+momentum j and its parity. Although the vectors I and s are not separately
+conserved, the absolute magnitude of the orbital angular momentum of the
+nucleon is nevertheless definite. For the angular momentum j can arise
+either from a state with / = j—4 or from one with / = j+}. For a given
+(half-integral) j, these two states have different parities (—1)!, and so, if
+j and the parity are specified, the quantum number / is determined also.
+The states of nucleons with given / and j are customarily numbered (in
+order of increasing energy) by the “‘principal quantum number” 7, which
+takes integral values starting from 1.t The various states are denoted by the
+symbols 15;, 1p), 1p}, etc., where the figure before the letter is the principal
+quantum number, the letters s, p, d, ... indicate as usual the value of /, and the
+suffix is the value of j. Not more than 2)+ 1 neutrons and the same number
+of protons can simultaneously be in a state with given values of n, / andj.
+The states of the nucleus as a whole (in a given configuration) are
+customarily described by a figure giving the value of J and the sign + or —
+indicating the parity of the state (the latter being determined in the shell
+model by the parity of the algebraic sum of the values of / for all the nucleons).
+From an analysis of experimental results concerning the properties of
+nuclei it is possible to derive a number of regularities in the positions of the
+nuclear levels. First of all, it is found that the energy of the nucleon increases
+with the orbital angular momentum /. This rule arises because, when /
++ The coupling 1s closer to LS only for the lightest nuclei.
+1 Unlike the usual procedure for electron levels in an atom, where the number n takes values
+starting from /+1

@@ -1,0 +1,46 @@
+232 Identity of Particles §62
+require a value of unity for the total spin, i.e. the spins of the two electrons
+must be ‘“‘parallel’”.
+In other words, the possible values of the energy of a system of electrons
+depend on their total spin. For this reason we can speak of a peculiar inter-
+action of the particles which results in this dependence. This is called
+exchange interaction. It is a purely quantum effect, which entirely vanishes
+(like the spin itself) in the passage to the limit of classical mechanics
+The following situation is characteristic of the case of a system of two
+electrons which we have discussed. To each energy level there corresponds
+one definite value of the total spin, 0 or 1. This one-to-one correspondence be-
+tween the spin values and the energy levels is preserved, as we shall see below
+(§63), in systems containing any number of electrons. It does not hold,
+however, for systems composed of particles whose spin exceeds }.
+Let us consider a system of two particles, each with arbitrary spin s. Its
+spin wave function is a spinor of rank 4s:
+au.
+eres
+half (2s) of whose indices correspond to the spin of one particle, and the other
+half to that of the other particle. The spinor is symmetrical with respect to
+the indices in each group. An interchange of the two particles corresponds
+to an interchange of all the indices A, , ... of the first group with the indices
+p, 9, ... of the second group. In order to obtain the spin function of a state of
+the system with total spin S, we must contract this spinor with respect to
+2s—S pairs of indices (each pair containing one index from A, y, ... and one
+from p, o, ...), and symmetrize it with respect to the remainder; as a result
+we obtain a symmetrical spinor of rank 2S. However, the contraction of a
+spinor with respect to a pair of indices means, as we know, the construction
+of a combination antisymmetrical with respect to these indices. Hence,
+when the particles are interchanged, the spin wave function is multiplied
+by (—1)2"-S,
+On the other hand, the complete wave function of a system of two particles
+must be multiplied by (—1)** when they are interchanged (i.e. by +1 for
+integral s and by —1 for half-integral s). Hence it follows that the symmetry
+of the coordinate wave function with respect to an interchange of the particles
+is given by the factor (—1)S, which depends only on S. Thus we reach the
+result that the coordinate wave function of a system of two identical particles
+is symmetrical when the total spin is even, and antisymmetrical when it is
+odd.
+Recalling what was said above concerning the relation between interchange
+of the particles and inversion of the coordinate system, we conclude also
+that, when the spin S is even (odd), the system can have only an even (odd)
+orbital angular momentum.
+We see that here also a certain dependence is revealed between the possible
+values of the energy of the system and the total spin, but this dependence is
+not necessarily one-to-one. The energy levels to which there correspond

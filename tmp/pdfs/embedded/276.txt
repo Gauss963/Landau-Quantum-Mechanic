@@ -1,0 +1,57 @@
+§69 
+The self-consistent 
+field 
+259 
+These are the final equations resulting from the self-consistent field method; 
+they can, of course, be solved only numerically, f 
+T h e equations are similarly derived in more complex cases. T h e wave 
+function of the atom to be substituted in the integral in the variational 
+principle is in the form of a linear combination of products of the wave func­
+tions of the individual electrons. This combination must be so chosen that, 
+firstly, its permutational symmetry corresponds to the total spin S of the 
+state of the atom considered and, secondly, it corresponds to the given value 
+of the total orbital angular momentum L of the atom.\ 
+By using, in the variational principle, the wave function having the neces­
+sary permutational symmetry, we automatically take account of the exchange 
+interaction of the electrons in the atom. 
+Simpler equations (though leading 
+to less accurate results) are obtained if we neglect the exchange interaction 
+and also the dependence on L of the energy of the atom for a given electron 
+configuration (D. R. Hartree 1928). As an example, let us again consider the 
+helium atom; we can then write the equations for the wave functions of the 
+electrons immediately in the form of ordinary Schrodinger's equations: 
+[ έ Δ α + * α - να(τα)]φα(τα) = 0 (a - 1, 2), 
+(69.7) 
+where Va is the potential energy of one electron moving in the field of the 
+nucleus and in that of the distributed charge of the other electron: 
+V1(rl) = - 2 / r 1 + j ( l / r 1 2) ^ ( r 2) dVti 
+(69.8) 
+and similarly for V2. 
+In order to find the energy Ε of the whole atom, we 
+must notice that, in the sum E1+E2, 
+the electrostatic interaction between the 
+two electrons is counted twice, since it appears in the potential energy 
+Vfa) 
+of the first electron and in that— V2(r2)—of the second. Hence Ε is obtained 
+from the sum E1+E2 by subtracting once the mean energy of this interaction; 
+that is. 
+Ε = Ex+E2- 
+j j {\Ιτη)ΦΛ^{τ2) 
+aVxaV%. 
+(69.9) 
+T o refine the results obtained by this simplified method, the exchange 
+interaction and the dependence of the energy on L can afterwards be taken 
+into account as perturbations. 
+P R O B L E M S 
+PROBLEM 1. 
+Determine approximately the energy of the ground level of the helium atom 
+and helium-like ions (a nucleus of charge Ζ and two electrons), regarding the interaction 
+between the electrons as a percurbation. 
+f A comparison of the energy levels of light atoms, calculated by the self-consistent 
+field 
+method, with spectroscopic data enables us to estimate the accuracy of the method at about 
+5 per cent, and in some cases even better. For complex atoms, however, the error may be­
+come comparable with the intervals between adjacent levels, and hence give an incorrect 
+sequence of levels. 
+X An account of general methods of constructing wave functions for a system of electrons 
+in a central field is given in Kaplan's book quoted in §63. 

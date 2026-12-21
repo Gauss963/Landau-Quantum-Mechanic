@@ -1,0 +1,56 @@
+§103 
+Quantization of the rotation of a top 
+413 
+T h e commutation rules for the operators J.y J,v 
+] . of the angular momen­
+tum components in a rotating system of coordinates are not obvious, since 
+the usual derivation of the commutation rules relates to the components 
+Jxtjyyjt 
+in a fixed system of coordinates. They are, however, easily obtained 
+by using the formula 
+( J . a ) ( J . b ) - ( J . b ) ( J . a ) = - i j . a x b , 
+(103.2) 
+where a, b are any two commuting vectors which characterize the body in 
+question. This formula is easily verified by calculating the left-hand side 
+of the equation in the fixed system of coordinates JC, y\ zy using the general 
+rules for the commutation of angular momentum components with one 
+another and with the components of an arbitrary vector. 
+Let a and b be unit vectors along the ζ and η axes. T h e n a x b is a unit 
+vector along the ζ-axis, and (103.2) gives 
+Λ Λ - Λ Λ - -ί/c· 
+(io3.3) 
+T w o other relations are obtained similarly. T h u s the commutation rules for 
+the operators of the angular momentum components in the rotating system of 
+coordinates differ from those in the fixed system only in the sign on the right-
+hand side of the equation.f 
+Hence it follows that all the results which we 
+have previously obtained from the commutation rules, relating to the 
+eigenvalues and matrix elements, hold for J v J v / ζ also, with the difference 
+that all expressions must be replaced by their complex conjugates. 
+In 
+particular, the eigenvalues of 7ζ (which will be denoted in this section by k, 
+whereas the eigenvalues of Jz 
+are denoted by M) take the values k = —/, 
+···> + / , where / , an integer, is the magnitude of the angular momentum of 
+the top. 
+THE SPHERICAL TOP 
+T h e finding of the eigenvalues of the energy of a rotating top is simplest 
+for the case where all three principal moments of inertia of the body are 
+equal: I A = I Β = Ic= 
+L This holds for a molecule in cases where it has 
+the symmetry of one of the cubic point groups. T h e Hamiltonian (103.1) 
+takes the form 
+n = # j * / 2 / , 
+and its eigenvalues are 
+Ε = A V ( 7 + l ) / 2 / . 
+(103.4) 
+Each of these energy levels is degenerate with respect to the 2/4-1 directions 
+of the angular momentum relative to the body itself (i.e. with respect to the 
+values of / ζ = 
+k).\ 
+f This expresses the fact that, as regards its effect on the wave function of the top, a 
+rotation of the system x, y, z is equivalent to an opposite rotation of the system ξ, η, ζ. 
+X Here and subsequently we ignore the (27+1 )-fold degeneracy with respect to the directions 
+of the angular momentum relative to a fixed coordinate system. This degeneracy always 
+occurs, and is not physically important. If it is included, the total degree of degeneracy of 
+the energy levels of a spherical top is (2./+1)2. 

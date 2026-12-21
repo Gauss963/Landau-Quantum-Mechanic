@@ -1,0 +1,85 @@
+§128 
+Analytical properties of the scattering amplitude 
+529 
+T h e result is 
+2\Eo\ 
+By means of these expressions we find that, near the point Ε = Eo, the prin­
+cipal term in the scattering amplitude (i.e. the amplitude for / = 0) has the 
+form 
+h2A0
+2 
+1 
+'-—-iwi 
+(,28
+T h u s the residue of the scattering amplitude at the discrete level is deter­
+mined by the coefficient Ao in the asymptotic expression 
+/ 
+V(2m|£ol) 
+λ 
+χ = Ao expi 
+- - r 
+1 
+(128.12) 
+of the normalized wave function of the corresponding stationary state. 
+Returning to the examination of the analytical properties of the scattering 
+amplitude, let us consider cases where the condition (128.6) is not satisfied. 
+t Except the point Ε = 0, which is singular, because of the singularity of A(E) 
+and 
+B(E) 
+previously mentioned. The scattering amplitude, however, remains finite as Ε -*0 (see §132). 
+In future we shall, for brevity, omit this qualification. 
+here A and Β are taken on the upper edge of the cut. 
+Considering now the scattering amplitude as a function of Ε over the whole 
+physical sheet, we see that the discrete energy levels are simple poles of this 
+function. If the field U(r) 
+satisfies the condition (128.6a), the above dis­
+cussion shows that the scattering amplitude has no other singular points.f 
+Let us calculate the residue of the scattering amplitude at its pole for some 
+discrete level Ε = Eo < 0. T o do so, we write down the equations satisfied 
+by the function χ and its derivative with respect to energy: 
+2m 
+/ dx \" 2m 
+dv 
+2m 
+X* + 
+( £ - U)x = 0, 
+f — ) 
+4- 
+( £ - ϋ)-- 
+= 
+χ. 
+h2^ 
+)
+X 
+\dEj 
+ΊΪε 
+h2* 
+Multiplying the first by δχ/cE, the second by χ, subtracting, and integrating 
+with respect to r, we obtain 
+^
+.
+^
+V
+-
+^
+f
+V
+d
+r
+. 
+(128.10) 
+* BE 
+X\dE/ 
+h2 J 
+v 
+ο 
+We apply this relation for Ε = E0 and r -> oo. T h e integral on the right-
+hand side becomes unity for r -> oo if the wave function of the bound state is 
+normalized by the usual condition J χ 2 dr = 1. On the left-hand side we 
+substitute χ from (128.1), using the fact that, near the point Ε = Eo, 
+A(E) 
+» A(E0) 
+= Ao, 
+B{E) * ( E + | £ y ) [ d f i / d £ ] w e m jB(£+|JBb|). 
+1 
+/ m 

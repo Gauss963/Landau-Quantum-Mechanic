@@ -1,0 +1,38 @@
+126 Motion in a Centrally Symmetric Field §36
+1
+fe+a2 = -1- 5
++0 z
+with Ai again being replaced by E in calculating it +2. Hence
+in? = jet = -4(1 + 35) s+
+(where j = ji = jz), and then E = —1/2(2j)+1)%. With the notation
+A+lan, n=1,2,3,..., (36.35)
+we get the required result E = 1/2n?, The degree of degeneracy of the levels
+is (2jr + 1)(2je+1) = (2j+1)2 = n2, as it should be. Lastly, sincef = ji+je,
+for a given value of j, = j2 = 4(n—1) the orbital angular momentum / takes
+values from 0 to 2j = n—-1.t
+PROBLEMS
+Proslem 1. Determine the probability distribution of various values of the momentum
+in the ground state of the hydrogen atom,
+Sotution.f The wave function of the ground state is ¥ = Rio Yoo = (1/v/n)e". The
+wave function of this state in the p representation is then given by the integral
+a(p) = | Ure dl
+(see (15.10). The integral is calculated by changing to spherical polar coordinates with the
+polar axis along p; the result is
++ The “accidental” degeneracy of levels with different values of / occurs also for motion
+in a centrally symmetric field U = ¢mw'r* (a three-dimensional oscillator; see §33, Problem
+4). This degeneracy is likewise due to the extra symmetry of the Hamiltonian. In this case,
+the symmetry arises because in A = B*/2m+ }mu'r? both the operators f: and the coordi-
+nates x: occur as sums of squares. If they are replaced by the operators
+Gy = Musee Be
+Vamhw)’
+dg = MOR
+V(2mhw)
+we obtain
+A = hofar. 843).
+This is invariant under any unitary transformations of the operators 4;* and 41 forming a
+group th ider than that of the three-dimensional rotations (under which the particle
+Hamiltonian is invariant in any centrally symmetric field).
+‘The specific property of the Coulomb and oscillator fields in quantum mechanics (presence
+of accidental degeneracy) is in correspondence with the fact that in classical mechanics closed
+particle trajectories exist in these (and only these) fields.
+1 In Problems 1 and 2, atomic units are used.

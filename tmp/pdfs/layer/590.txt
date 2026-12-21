@@ -1,0 +1,40 @@
+§137 Collisions of like particles 573
+first suppose that the spin s of the particles is half-integral. Then the
+probability that the system of two colliding particles will have even S is
+s(2s + 1)/(2s + 1)? = s/(2s + 1), while the probability of odd Sis (s + 1)/(2s +1).
+Hence the cross-section is
+4
+ore aa
+Substituting here (137.2), (137.3), we obtain
+do =
+doa. (137.4)
+1
+da = (fOP+f(7—O)P—> 71 L/(8) f*(7—8) + $9(8) f(7—8)}} do.
+(137.5)
+Similarly, we find for integral s
+do = (If) P +f (7-6) P+ US (2-8) + FU) F7—8)]} do.
+(137.6)
+As an example, we shall write out the formulae for the collision of two
+electrons interacting by Coulomb’s law (U = e2/r), Substitution of the
+expression (135.9) in the formula (137.5) withs = } gives (in ordinary units),
+after a simple calculation,
+de= (5) Law + = sintyo saa (Gale wat) | a,
+(137.7)
+where we have introduced the mass mg of the electron in place of the reduced
+mass m= }mo. This formula is considerably simplified if the velocity is
+so large that e? < vA; we notice that this is just the condition for perturba-
+tion theory to be applicable to a Coulomb field. Then the cosine in the third
+term can be replaced by unity, and we have
+2e2 \2 4—3 sin?6
+do = Ss —— de. (137.8)
+sin4@
+The opposite limiting case, e?>vh, corresponds to the passage to the limit
+of classical mechanics (see the end of §127). In formula (137.7) this transition
+occurs in a very curious way. For e* > vf, the cosine in the third term in the
+square brackets is a rapidly oscillating function. For any given 0, formula
+(137.7) gives for the scattering cross-section a value which in general differs
+considerably from the Rutherford value. However, on averaging over even
+a small range of values of 8, the oscillating term in (137.7) vanishes, and we
+obtain the classical formula.
+All the above formulae for the cross-section refer to a system of co-
+ordinates in which the centre of mass is at rest. The transition to a system

@@ -1,0 +1,41 @@
+§128 Analytical properties of the scattering amplitude 527
+2 -2,
+uv 5 mE) ) +58) en( ; mE) ). (128.1)
+and regard E as a complex variable, defining »/ — E as being positive when E is
+real and negative. The wave function is assumed normalized by some definite
+condition, say ¥(0) = 1.
+On the left half of the real axis (E < 0) the exponential factors in the two
+terms in (128.1) are real; one decreases and the other increases as r > 0.
+From the condition that y is real it follows that the functions A(E) and B(E)
+are real for E < 0, and from this in turn it follows that these functions have
+complex conjugate values at any two points lying symmetrically about the
+real axis:
+x=En= A(E) exp(-
+A(E*) = AE), —-B(E*) = BYE). (128.2)
+On going from the left half to the right half of the real axis through the
+upper half-plane we obtain an asymptotic expression for the wave function
+for E > 0 in the form
+x = A(Eetr+ BE)e#r, k= /(2mE)/A. (128.3)
+If a path through the lower half-plane is used, however, the result is
+x = AM(E)et#r + BYE),
+Since x must be a single-valued function of E, this means that
+A(E)= BYE) for E>0; (128.4)
+this relation also follows directly from the fact that x is real for E > 0.
+Nevertheless, because the root +/—E in (128.1) is not single-valued, the co-
+efficients A(E) and B(E) themselves are not single-valued. To avoid this, we
+cut the complex plane along the right half of the real axis. The cut makes
+/—E single-valued, and so the functions A(E) and B(E) are uniquely
+determined. They have complex conjugate values on the upper and lower,
+edges of the cut (in (128.3), A(E) and B(E) are taken on the upper edge).
+The complex plane cut in the manner described above will be called a
+physical sheet of the Riemann surface. According to our definition we have
+everywhere on this sheet
+re V-E > 0. (128.5)
+In particular, on the upper edge of the cut »/—E£ thus defined becomes
+-iVE+
++ In the rest of this section we shall be considering the properties of the scattering amplitude
+on the physical sheet. Later, however, it will sometimes be necessary to consider another
+“non-physical” sheet of the Riemann surface (see §134). On this sheet
+rey-E<0. (128.52)
+The passage from the right half of the axis to the non-physical sheet is made directly down
+through the cut

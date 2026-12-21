@@ -1,0 +1,39 @@
+§133 Resonance scattering at low energies 553
+in the “inner” region of the field (r < a) we can neglect E in comparison
+with U:
+x'—(2m[h2)U(r)x =0, rw a. (133.1)
+In the “outer” region (r > a), on the other hand, we can neglect U:
+x'+(2m/R)Ey = 0, or >a. (133.2)
+The solution of equation (133.2) must be “joined” at some r; (such that
+1/k > 1, > a) tothe solution of equation (133.1) which satisfies the boundary
+condition x(0) = 0; the joining condition is that the ratio x’/x should be
+continuous. This ratio does not depend on the normalization factor in the
+wave function.
+However, instead of considering the motion in the region r ~ a, we apply
+to the solution in the outer region a suitably chosen boundary condition on
+x'/x for small 7; since the solution in the outer region varies only slowly
+as r +0, we can formally apply this condition at the point r = 0. The
+equation (133.1) for the region r ~a does not contain E; the boundary
+condition which replaces it must therefore also be independent of the energy
+of the particle. In other words, it must be of the form
+X'Ix}0 = — (133.3)
+where « is some constant. But, « being independent of E, the same condition
+(133.3) must also apply to the solution of Schrédinger’s equation for small
+negative energy E = —|e|, i.e. to the wave function of the corresponding
+stationary state of the particle. For E = —|e| we have from (133.2)
+x= Agenri(2miei/n, (133.4)
+where Ap is a constant, and substitution of this function in (133.3) shows that
+x is a positive quantity,
+= ¥(2mlel)/h. (133.5)
+Let us now apply the boundary condition (133.3) to the wave equation for
+free motion,
+x = constant x sin(kr +50),
+which is the exact general solution of equation (133.2) for E > 0. Thus we
+have for the required phase 0
+cotSo = —x/k
+= —V((lel/E). (133.6)
+Since the energy E is here restricted only by the condition ka < 1, and need
+not be small compared with |e|, the phase 59 and the s-wave scattering
+amplitude may not be small.
+The phases 5; with / > 0 and the corresponding partial amplitudes are
+again small. Hence we can again regard the total amplitude as being equal to

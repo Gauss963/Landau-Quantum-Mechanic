@@ -1,0 +1,47 @@
+42 Transitions under the action of a periodic perturbation 151
+compared with that of the K-electron, but the time which it takes to leave the nucleus is small
+in comparison with the time of revolution of the electron (A. B. Migdal 1941, J. S. Levinger
+1953).
+Sovution. After the emergence of the a-particle, the perturbation acting on the electron
+is adiabatic. The required effect is therefore determined essentially by the interval of time
+close to the “instant of application’’ of the perturbation which destroys the sdiabaticity, when
+the a-particle, leaving the nucleus and moving freely, is still at a distance small compared with
+the radius of the K-orbit. The perturbation V which causes the ionization of the atom is
+here represented by the deviation of the combined field of the nucleus and the a-particle
+from the purely Coulomb field Z/r. The dipole moment of two particles with atomic weights
+4 and A—4, and charges 2 and Z—2, at a distance ut apart (where v is the relative velocity of
+the nucleus and the a-particle), is
+YA=4)-(Z-24 A A-2Z)
+— te
+A A
+Hence the dipole term in the field of the nucleus and the a-particle ist
+where the z-axis is in the direction of the velocity v. The matrix element of this perturbation
+reduces to that of x: taking the matrix element of the equation of motion of the electron
+= = —Za/r3, we obtain
+(=/P)ox = (E- Eo)*04/Z.
+‘The required transition probability for one of the two electrons in the K-shell is, by (41.2),
+. 2
+dre = 2] f Voue!tBe-E" dr] dhe
+°
+WA -22)?0?
+at
+dk
+2n'
+to calculate the integral, we include in the integrand an additional damping factor e~** with
+A> 0, and then make A -» 0 in the result. To calculate the matrix element of = = rcus 9,
+we note that, since the orbital angular momentum in the initial state is / = 0, cos 8 has a non-
+zero matrix element only for the transition to a state with / = 1, and
+M(cos @)oil? = $
+[soel? = -SIroel*.
+and
+Calculating rox by means of the radial functions Roo and Rei, we find
+21(4-22)02
+de = ———_—_—_—__
+3JAtZ41 + ht Z2)5
+the function f being as in Problem 4.
+W{k1Z)k dk,
+§42. Transitions under the action of a periodic perturbation
+The results are different for the probability of transitions to the states of
+the continuous spectrum under the action of a periodic perturbation. Let
+t If the difference A—2Z is small, it may be necessary to take account of the next (quad-
+rupole) term also.

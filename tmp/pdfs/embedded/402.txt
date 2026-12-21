@@ -1,0 +1,55 @@
+§97 
+Selection rules for matrix elements 
+385 
+irreducible representations of the group C3t>, it is easy to decompose it into 
+irreducible parts, using the general rule (94.16). T h u s we find that it consists 
+of the representations A\ and Ε of the group Czv- 
+T h e triply degenerate 
+level F2 is therefore split into one non-degenerate level Αχ and one doubly 
+degenerate level E. If the same system is subjected to the action of a per­
+turbation of symmetry Czv, which is also a sub-group of the group Td, then 
+the wave functions of the same level Fz give a representation with characters 
+Ε 
+C 2 
+crv 
+σ'ν 
+3 
+~\ 
+i 
+Γ 
+Decomposing this into irreducible parts, we find that it contains the repre­
+sentations Au B\t £2· T h u s in this case the level is completely split into three 
+non-degenerate levels. 
+§97. Selection r u l e s for m a t r i x 
+e l e m e n t s 
+Group theory not only enables us to carry out a classification of the terms 
+of any symmetrical physical system, but also gives us a simple method of 
+finding the selection rules for the matrix elements of the various quantities 
+which characterize the system. 
+This method is based on the following general theorem. Let φ^α) 
+be one 
+of the base functions of an irreducible (non-unit) representation of a symmetry 
+group 
+T h e n the integral of this function over all spacef vanishes identically: 
+$ψ*«>άς 
+= 0. 
+(97.1) 
+T h e proof is based on the evident fact that the integral over all space is 
+invariant with respect to any transformation of the coordinate system, 
+including any symmetry transformation. 
+Hence 
+j φ/* dq=j 
+Οφ^ dq = j Σ GkW,f* 
+dq. 
+We sum this equation over all the elements of the group. T h e integral on 
+the left is simply multiplied by g, the order of the group, and we have 
+g j φράς 
+= ξ J Φιία) Σ Gki
+i<x) dq. 
+However, for any non-unit irreducible representation we have identically 
+Σ ^ ' 
+= 0 ; 
+this is a particular case of the orthogonality relations (94.7), when one of 
+the irreducible representations is the unit representation. This proves the 
+theorem. 
+t T h a t is, the configuration space of the physical system concerned. 

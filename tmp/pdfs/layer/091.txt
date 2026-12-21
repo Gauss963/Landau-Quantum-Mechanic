@@ -1,0 +1,33 @@
+74 Schrodinger’s Equation §24
+‘We put ¢ = tanh ax and use the notation
+en vl- na 2mUplatht = (+1),
+ni(1+ J+ Fe)
+obtaining
+This is the equation of the associated Legendre polynomials; it can be brought to hyper-
+geometric form by making the substitution # = (1—£2)*/? w(€) and temporarily changing
+the variable tou = 1—€):
+(1 nyo" + (e+ 1)(1— 2u)u’ — (ea) 5+ Io = 0.
+‘The solution finite for € = 1 (i.e. for x = 0) is
+om (1-8) 8F ems, ct 541, +1, 1-8).
+If # remains finite for { = —1 (ie. for x = —co), we must have «—s = —n, where
+n= 0,1,2,...; then F is « polynomial of degree n, which is finite for € = —1.
+Thus the energy levels are determined by s— «=n, or
+There is a finite number of levels, determined by the condition « > 0, ie. n<s.
+§24. Motion in a homogeneous field
+Let us consider the motion of a particle in a homogeneous external field.
+We take the direction of the field as the axis of x; let F be the force acting
+on the particle in this field. In an electric field of intensity E, this force is
+F = eE, where e is the charge on the particle.
+The potential energy of the particle in the homogeneous field is of the
+form U = —Fx-+constant; choosing the constant so that U = 0 for x = 0,
+we have U = —Fx. Schrédinger’s equation for this problem is
+dhydet-+(2m/h*)(E+ Fx)p = 0. (24.1)
+Since Utends to + co asx -> — oo, and vice versa, it is clear that the energy
+levels form a continuous spectrum occupying the whole range of energy
+values E from —co to +00. None of these eigenvalues is degenerate, and
+they correspond to motion which is finite towards x = — co and infinite to-
+wards x = +00,
+Instead of the coordinate x, we introduce the dimensionless variable
+€ = (x+-E/F)(2mF/h)*, (24.2)
+Equation (24.1) then takes the form
+#4) =0. (24.3)

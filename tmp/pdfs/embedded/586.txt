@@ -1,0 +1,49 @@
+§ 1 3 6 
+The system of wave functions of the continuous spectrum 
+5 6 9 
+Hence we can put k = k' in the coefficients in front of the integrals; using 
+also the relation (124.3), we have 
+00 
+I Φί^*Φί
++) dV = ^ δ ( Α ' - k ) 2 ( 2 / + l)Pt(cos y) 
+= — 8 ( A ' - A ) 8 ( l - c o s y ) . 
+A
+2 
+T h e expression on the right is zero for k Φ k'; on being multiplied by 
+2πΑ
+2 sin y ak άγ/(2π)3 and integrated over all k-space it gives 1, and this 
+proves formula (136.2). 
+Together with the system of functions φ
+(^\ we can also introduce a system 
+corresponding to states in which there are at infinity a plane wave and an 
+ingoing spherical wave. These functions, which we denote by φ\^\ are 
+obtained directly from the $ ,
++ ): 
+<//K-) = 
+( 1 3 6 . 4 ) 
+since the complex conjugate of eikr/r (outgoing wave) is e~ikrlr 
+(ingoing 
+wave), and the plane wave becomes * -
+, k , r, so that, in order to retain the 
+previous definition of k (plane wave e*k,r), we must replace k by - k , as in 
+(136.4). Noticing that Pi(- cos Θ) = ( - l)'P,(cos 0), we obtain from (136.1) 
+00 
+= ^ y « 7( 2 / + l)e-»«J?«(r)fl(k · tlkr). 
+( 1 3 6 . 5 ) 
+T h e case of a Coulomb field is of great importance. Here the functions 
+φ\?
+) (and φ^) can be written in a closed form, which is obtained directly 
+from formula (135.7). We express the parabolic coordinates by 
+\Η{ζ-η) 
+s f a - k . r , 
+An - A ( r - * ) » A r - k .r. 
+Thus we obtain for a repulsive Coulomb 
+fieldf 
+φ<£> = E-"MY(\+ilky*-*F{-Hk, 
+Ι , Λ Γ - Λ . Γ ) , 
+( 1 3 6 . 6 ) 
+φΙ~ϊ 
+= e-«i**T(\-ilky*-*F{ilk% 
+1, - ι Α τ - i k . r ) . 
+( 1 3 6 . 7 ) 
+t Using Coulomb units. 

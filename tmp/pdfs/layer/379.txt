@@ -1,0 +1,45 @@
+362 The Theory of Symmetry §93
+each element is conjugate only to itself. We emphasize that a class of a group
+(not being E) is not a sub-group of it; this is evident from the fact that it
+does not contain a unit element.
+All the elements of a given class are of the same order. For, if n is the
+order of the element A (so that A" = E), then for a conjugate element
+B = CAC™ we have (CAC-1)" = CA"C-*= E.
+Let H be a sub-group of G, and G, an element of G not belonging to H.
+It is easy to see that the set of elements G,HG,~' has all the properties of a
+group, i.e. it also is a sub-group of the group G. The sub-groups H and
+G,HG,"? are said to be conjugate; each element of one is conjugate to one
+element of the other. By giving G, various values, we obtain a series of
+conjugate sub-groups, which may partly coincide. It may happen that all
+the sub-groups conjugate to H are H itself. In this case H is called a normal
+divisor or invariant sub-group of the group G. Thus, for example, every
+sub-group of an Abelian group is clearly a normal divisor of it.
+Let us consider a group A with n elements A, A’, A”,..., and a group
+B with m elements B, B’, B’,..., and suppose that all the elements of A
+(apart from the unit E) are different from those of B but commute with
+them. If we multiply every element of group A by every element of group B,
+we obtain a set of nm elements, which also form a group. For, for any two
+elements of this set we have AB. A’B' = AA’. BB’ = AB", i.e. another
+element of the set. The group of order nm thus obtained is denoted by
+AB, and is called the direct product of the groups A and B.
+Finally, we shall introduce the concept of the isomorphism of groups.
+Two groups A and B of the same order are said to be isomorphous if we can
+establish a one-to-one correspondence between their elemer.:s, such that, if
+the element B corresponds to the element A, and B’ to A’, then B’ = BB’
+corresponds to A” = AA’. Two such groups, considered in the abstract,
+clearly have identical properties, though the actual meaning of their elements
+may be different.
+§93. Point groups
+Transformations which appear in the symmetry group of a body of finite
+dimensions (in particular, a molecule) must be such that at least one point of
+the body remains fixed when any of these transformations is applied. In
+other words, all axes and planes of symmetry of a molecule must have at least
+one common point of intersection. For a successive rotation of the body
+about two non-intersecting axes or a reflection in two non-intersecting planes
+results in a translation of the body, which obviously cannot then be left
+unaltered. Symmetry groups having the above property are called point groups.
+Before going on to construct the possible types of point group, we shall
+explain a simple geometrical procedure whereby the elements of a group may
+be easily divided into classes. Let Oa be some axis, and let the element 4
+of the group be a rotation through a definite angle about this axis. Next, let G
+be a transformation (rotation or reflection) in the same group, which on being

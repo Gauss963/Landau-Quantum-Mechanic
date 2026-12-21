@@ -1,0 +1,43 @@
+14 The Basic Concepts of Quantum Mechanics §4
+eigenfunctions common to the operators f and g, we have
+LB n =SE¥ n) = fen’ = Bal En = Bafo¥n
+(the symbol /g denotes an operator whose effect on a function ¥ consists of
+the successive action first of the operator on the function ¥ and then of the
+operator / on the function g'"). We could equally well take the operator gf
+instead of fg, the former differing from the latter in the order ot its factors.
+It is obvious that the result of the action of either of these operators on the
+functions ‘¥,, will be the same. Since, however, every wave function ¥ can
+be represented as a linear combination of the functions ¥,, it follows that
+the result of the action of the operators /# and gf on an arbitrary function will
+also be the same. This fact can be written in the form of the symbolic
+equation fg = éf or
+Se-ef =0. (4.3)
+Two such operators f and are said to be commutative, or to commute
+with each other. Thus we arrive at the important result: if two quantities
+f and g can simultaneously take definite values, then their operators com-
+mute with each other.
+The converse theorem can also be proved (§11): if the operators f and g
+commute, then all their eigenfunctions can be taken common to both;
+physically, this means that the corresponding physical quantities can be
+measured simultaneously. Thus the commutability of the operators is a
+necessary and sufficient condition for the physical quantities to be simultane-
+ously measurable.
+A particular case of the product of operators is an operator raised to some
+power. From the above discussion we can deduce that the eigenvalues of an
+operator /? (where p is an integer) are equal to the pth powers of the eigen-
+values of the operator f. Any function ¢( /) of an operator can be defined
+as an operator whose eigenvalues are equal to the same function ¢( f) of
+the eigenvalues of the operator f. If the function ¢( f) can be expanded as a
+Taylor series, this expresses the effect of the operator ¢( /) in terms of those
+of various powers f ?.
+In particular, the operator f -} is called the inverse of the operator f. It is
+evident that the successive action of the operators f and f-! on any function
+leaves the latter unchanged, ie. ff-! = f-If = 1.
+If the quantities f and g cannot be measured simultaneously, the concept
+of their product does not have the same direct meaning. This appears in
+the fact that the operator /@ is not Hermitian in this case, and hence cannot
+correspond to any real physical quantity. For, by the definition of the
+transpose of an operator we can write
+[¥8 dq = f ¥/G) dq = f (GO)F¥) dy.
+Here the operator f acxs only on the function ’, and the operator g on ®, so
+that the integrand is a simple product of two functions and f¥. Again

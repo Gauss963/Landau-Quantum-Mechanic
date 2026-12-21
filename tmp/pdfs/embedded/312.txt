@@ -1,0 +1,66 @@
+§77 
+A hydrogen atom in an electric 
+field 
+295 
+We shall be interested only in the square 
+Hence the imaginary part of the exponent is 
+unimportant. 
+Denoting by ηχ the root of the equation ρ(η) =» 0, we have 
+W - l ^ ' F - C e x p I - Z J L P L D ^ J . 
+(3) 
+π 
+Ρ 
+ί. 
+f This phenomenon may serve to illustrate how a small perturbation may alter the nature 
+of the energy spectrum. 
+Even a weak field & is sufficient to create a potential barrier and 
+produce a region, far from the nucleus, which is in principle accessible to the electron. As a 
+result, the motion of the electron becomes, strictly speaking, infinite, and hence the energy 
+spectrum becomes continuous instead of discrete. Nevertheless, the formal solution obtained 
+by the methods of perturbation theory has a physical significance: it gives the energy levels 
+of states which are not quite but "almost" stationary. An atom that is in such a state at some 
+initial instant remains in it for a long period of time. 
+However, the series given by perturbation theory for the Stark splitting of the levels 
+cannot be convergent in the strict sense, but is merely an asymptotic series: after a certain 
+point in the series (which becomes later as the perturbation is reduced in magnitude) the 
+terms increase, not decrease. 
+X In this problem we use atomic units. 
+vanishingly small. 
+It increases exponentially with the field, however, and 
+becomes considerable in fairly strong 
+fields.f 
+P R O B L E M S 
+PROBLEM 1. Determine the probability (per unit time) of the ionization of a hydrogen atom 
+(in the ground state) in an electric field such that £ <t 1 (in ordinary units, £ < 
+τηι\έ\*/ΗΑ). 
+SOLUTION.! 
+In parabolic coordinates there is a potential barrier "along the η coordinate" 
+(Fig. 26); the "extraction" of the electron from the atom in the direction ζ 
+— oo 
+corresponds to its passage into the region of large η. T o determine the ionization probability, 
+it is necessary to investigate the form of the wave function for large η (and small ξ; we shall 
+see below that small values of ξ are the important ones in the integral which determines the 
+total probability current for the emerging electron). 
+T h e wave function of the electron in the 
+normal state (in the absence of the field) is 
+φ 
+β e-tf+WI/yV 
+(1) 
+When the field is present, the dependence of φ on £ in the region in which we are interested 
+can be regarded as being the same as in (1), while to determine its dependence on η we have 
+the equation 
+d*x 
+r 
+1
+1 
+η 
+where χ = \/ηφ 
+(the second equation (77.11) with Ε — — i, m = 0, β% = J). 
+Let η0 be 
+some value of η (within the barrier) such that 1 < η0 <t \fSFor 
+η £ η0, the wave function 
+is quasi-classical. Since, on the other hand, equation (2) has the form of the one-dimensional 
+Schrodinger's equation, we can use formulae (50.2). Using as the boundary condition that 
+φ must become the wave function (1) at ^ = ij 0, we obtain in the region outside the barrier 
+the expression 
+where 

@@ -1,0 +1,72 @@
+218 
+Spin 
+§58 
+angles α, β, γ of rotation of the system x'y'z' 
+relative to xyz. 
+The 
+finite-rotation 
+matrix can be built up by means of the spinor represen­
+tation of the functions 
+For j = i, the two functions </^ w(w = ± J) form 
+a covariant spinor of rank 1. According to (56.13), its transformation from 
+x'y'z' 
+to xyz is effected by the matrix LJ (58.6), so that D^lf2) 
+= J?.f Its 
+elements may be written 
+Γ)(1/2) _ 
+e
+im'yJ(l/2)(0\eima 
+where 
+-* 
+sin Ιβ 
+(58.8) 
+cos \β 
+m
+=
+m 
+= 
+\ 
+\ 
+C O S hj 
+- \ 
+- s i n \β 
+For any value o f t h e functions φρΗ are related to the components of a 
+symmetrical covariant spinor of rank 2j by (57.6). T h e transformation 
+matrix for the components of a spinor of rank 2j is the product of 2j matrices 
+2)(ΐ/2)} 
+e
+a
+ch acting on one of the spinor indices. Carrying out the multipli­
+cation and returning to the functions φ^, 
+we find their transformation 
+matrix: 
+#«·«(«· β> Υ) =
+EIMY ^Κ^'· 
+(58·9) 
+the functions d%)m (β) being given by J 
+χ (sin 1/9)»'-* ^-r-
+m'
++m\co» β), 
+(58.10) 
+where 
+t Note that the matrix indices in (58.7) are placed in the order that corresponds to multi­
+plying the columns of the matrix 2>W by the functions φ^' arranged in a row. In the symbolic 
+notation, (58.7) would have to be written φίιη 
+= (φ/ Ζ)<>% in accordance with (56.13). 
+X T h e calculations are described by A. R. Edmonds, Angular 
+Momentum 
+in 
+Quantum 
+Mechanics, 
+Princeton, 1957. T h e definition of the functions D m mu > by (58.9) differs from 
+that used in Edmonds's book by the interchange of α and y, this being the more natural 
+treatment in the approach given here. 
+P„<«. W(cos β) = L_il!(l - cos 
++cos j3)-" χ 
+χ (
+d 
+V[(l - cos j3)«
++»(l +cos 0 ) 6 + » ] 
+(58.11) 
+\ d cos β) 
+m'm 

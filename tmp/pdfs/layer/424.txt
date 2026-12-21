@@ -1,0 +1,40 @@
+§102 Stability of symmetrical configurations of the molecule 407
+G in the irreducible representation considered. The symmetric product of
+the representation with itself o times is the representation whose basis is
+formed by the v+1 quantities x*, x*-ly,...,y%. The characters of this
+representation aret
+xo(G) = sin(v+ 1)¢/sing. (101.7)
+The case where x(G) = 0 requires special consideration, since a zero charac-
+ter corresponds both to a rotation through $m and to a reflection. If
+x(G*) = —2, we have a rotation through 47, and for x,(G) we obtain
+x(G) = -4(-1)*[1 +(-1)"). (101.8)
+If x(G*) = 2, on the other hand, x(G) must be regarded as the character
+of a reflection (i.e. a transformation x > x, y-> —y); then
+x) = 40+(—1)"). “(101.9)
+We can similarly obtain the formulae for the symmetric products of three-
+dimensional representations. The finding of the rotation or reflection which
+formally corresponds to an element of the group in a given representation is
+easily accomplished with the aid of Table 7 (§95). This is the transformation
+which corresponds to the given x(G) in that isomorphous group in which the
+coordinates are transformed by the representation in question. Thus, for
+the representation F, of the groups O and T 4 we must take a transformation
+from the group O, but for the representation F, we must take one from the
+group Ty. We shall not pause here to derive the corresponding formulae for
+the characters y,(G).
+§102. Stability of symmetrical configurations of the molecule
+For a symmetrical position of the nuclei, an electron term of the molecule
+may be degenerate, if there are among the irreducible representations of the
+symmetry group one or more whose dimensions exceed unity. We may ask
+whether such a symmetrical configuration is a stable equilibrium configura-
+tion of the molecule. Here we shall neglect the effect of spin (if any), which
+is usually insignificant in polyatomic molecules. The degeneracy of the
+electron terms of which we shall speak is therefore only the orbital degeneracy,
+and is unrelated to the spin. ,
+If the configuration in question is stable, the energy of the molecule as a
+function of the distances between the nuclei must be a minimum for the given
+position of the nuclei. This means that the change in the energy due to a small
+displacement of the nuclei must contain no terms linear in the displacements.
++ For purposes of calculation it 1s convenient to take the base functions in the form
+(tay), (2b iy) Hx miy), «(2 Hy) "i
+the matrix of the rotation is then diagonal, and the sum of the diagonal elements takes the form
+Eh TE he,

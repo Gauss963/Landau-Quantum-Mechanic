@@ -1,0 +1,73 @@
+§64 
+Second quantization. The case of Bose statistics 
+243 
+be different from zero only for transitions which leave the numbers Nv N2, 
+... 
+unchanged (diagonal elements) and for transitions where one of these numbers 
+is increased, and another decreased, by unity. For, since each of the operators 
+f™a 
+acts only on one function 
+in the product 
+ΦΡχ{ξι)ψρ,(ξ2)<Ppy(t*)> 
+its matrix elements can be different from zero only for transitions whereby 
+the state of a single particle is changed; this, however, means that the number 
+of particles in one state is diminished by unity, while the number in another 
+state is correspondingly increased. 
+T h e calculation of these matrix elements 
+is in principle very simple; it is easier to do it oneself than to follow an account 
+of it. 
+Hence we shall give only the result of this calculation. 
+T h e non-
+diagonal elements are 
+<NitNk-l\FM\Nt-l9Nk> 
+*fMikV(NiNk). 
+(64.2) 
+We shall indicate only those suffixes with respect to which the matrix element 
+is non-diagonal, omitting the remainder for brevity. 
+Here f{l)
+ik 
+is the matrix 
+element 
+f
+(l)ik 
+- J*rtfl/
+( lV*(fldfc 
+(64.3) 
+since the operators/
+ ( 1 )
+a differ only in the naming of the variables on which 
+they act, the integrals (64.3) are independent of a, which is therefore 
+omitted. T h e diagonal matrix elements of F^ 
+are the mean values of the 
+quantity FM in the states 
+.... Calculation gives 
+f™ = Σ f
+{l)iiNi. 
+(64.4) 
+We now introduce the operators au which play a leading part in the method 
+of second quantization; they act, not on functions of the coordinates, but on 
+functions of the occupation numbers. By definition, the operator ά{ acting on 
+the function \NX, N2, 
+...> decreases the value of the variable Nt by unity, 
+and at the same time it multiplies the function by VN,:t 
+di\Nu 
+N2y 
+Nh ...> = V\NU 
+N2, 
+JV,-1, ...>. 
+(64.5) 
+We can say that the operator ά\ diminishes by one the number of particles in 
+the zth state; it is therefore called a particle annihilation operator. 
+It can be 
+represented in the form of a matrix whose only non-zero element is 
+< N , - l | a , | t y > = VNt. 
+(64.6) 
+T h e operator 
++ which is the Hermitian conjugate of ά{ is, by definition 
+(see (11.9)), represented by a matrix whose only non-zero element is 
+<ΛΤ,|α,+|ΛΤ,-1> = <Nt-l\at\Nty 
+= V M . 
+(64.7) 
+tHcre we use the notation a\m> with the natural sense of the result of the operator ά acting on 
+the state wave function 
+\m> 

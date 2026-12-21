@@ -1,0 +1,46 @@
+450 Addition of Angular Momenta §109
+The equivalence of (108.11) and (108.12) can be seen by substituting in
+(108.12) the definition (108.2) and using the orthogonality properties of
+the 3j-symbols.
+The 9j-symbol has a high degree of symmetry, which follows directly from
+the definition (108.11) and the symmetry properties of the 3j-symbols. It is
+easily seen that when any two rows or columns are interchanged the 9j-symbol
+is multiplied by (—1)*/. Moreover, the 9j-symbol is unaltered by transposi-
+tion, i.e. interchange of rows and columns.
+Scalars of still higher orders depend on a still larger number of parameters
+j. It is evident that this number will always be a multiple of three (3nj-
+symbols). We shall not pause to discuss their properties, but merely mention
+that for every n > 3 there is more than one type of 3nj-symbol, and these
+do not reduce to one another. For example, there are two different types of
+12j-symbol.t
+§109. Matrix elements for addition of angular momenta
+Let us again consider a system consisting of two parts (referred to as sub-
+systems 1 and 2), and let fxg) be a spherical tensor pertaining to sub-system
+1, Its matrix elements with respect to the wave functions of this sub-system
+are given, According to (107.6), by the formula
+nok
+Kay jr'my'| feg™® Ini jum> = iH(—1)fvmncm'( ,
+—my' gm
+cmb fem
+(109.1)
+The question arises of calculating the matrix elements of’ these quantities
+with respect to the wave functions of the system as a whole. We shall show
+how they may be expressed in terms of the same reduced matrix elements
+as appear in the expression (109.1).
+The states of the system as a whole are defined by the quantum numbers
+jis Jz, J, M, m, nz (where J and M are the angular momentum and its com-
+ponent for the whole system). Since fxg) refers to sub-system 1, its operator
+commutes with the angular momentum operator of sub-system 2. Its matrix
+is therefore diagonal with respect to j2; it is also diagonal with respect to the
+remaining quantum numbers mz of this sub-system. These indices jz, 2 will
+be omitted, for brevity, and the required matrix elements will be written as
+<a’ freq |\mjJM).
+According to (107.6), their dependence on the number M is given by
+kJ . .
+jemi’ fkO|mpJ>.
+mafi'JM | feolmjrJMy= itm ( 2
+q (109.2)
++ A more detailed account of the theory of 9j-symbols and of the properties of 3nj-symbols
+is given in Edmonds’s book quoted in §106 and by A. P. Yutsis, I. B. Levinson and V. V.
+Vanagas, Mathematical Apparatus of the Theory of Angular Momentum, Oldbourne Press,
+London 1963 (Matematicheskii apparat teorii momenta kolichestva duizheniya, Vilnius 1960).

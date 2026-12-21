@@ -1,0 +1,37 @@
+§90 
+Pre-dissociation 
+345 
+FIG. 
+3 0 
+If, on the other hand, the total energy Ε lies above the dissociation limit 
+in both states (the upper dashed line in Fig. 30), the transition from one 
+state to the other corresponds to what is called a collision of the second kind. 
+Thus the transition ι -> 2 signifies the collision of two atoms, as a result of 
+which the atoms are left in excited states, and separate with diminished 
+kinetic energy (for r ^ oo, curve 1 passes below curve 2; the difference 
+£/2(°°)"~ U^co) is the excitation energy of the atoms). 
+Because of the large masses of the nuclei their motion is quasi-classical. 
+T h e problem of determining the probability of the transitions under considera­
+tion is therefore of the kind discussed in §52. From the general considera­
+tions given there we can say that the transition probability will be mainly 
+determined by the point at which the transition could occur classically.J 
+Since the total energy of the system of two atoms (the molecule) is conserved 
+in the transition, the condition for it to be 'Classically possible" is that the 
+effective potential energies should be equal: Uj\(r) = Uj2{r). On account 
+of the conservation of the total angular momentum of the molecule also, the 
+centrifugal energies are the same in the two states, and so this condition 
+means that the potential energies are equal: 
+Ui(r) - i/2(r), 
+(90.1) 
+the angular momentum not being involved at all. 
+If equation (90.1) has no real roots in the classically accessible region 
+(where Ε > UJU Ujz), 
+the transition probability according to §52 is expo-
+f Curve 1 may have no minimum at all if it corresponds to purely repulsive forces between 
+the atoms. 
+% Or else by the point r = 0 at which the potential energy becomes infinite. 
+disintegrates; this phenomenon is called pre-dissociation.^ 
+As a result of 
+pre-dissociation, the state of the discrete spectrum corresponding to curve 
+2 has in reality a finite lifetime. This means that the discrete energy level 
+is broadened, i.e. acquires a certain width (see the end of §44). 

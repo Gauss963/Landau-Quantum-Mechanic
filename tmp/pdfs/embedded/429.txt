@@ -1,0 +1,70 @@
+412 
+Polyatomic Molecules 
+§103 
+the naming of the representations. The two electron functions φι, φι give 
+the representation Diel) = Ε of the group O, and the 
+representation 
+j(ei) 
+= £ 
+0f 
+the sub-group C 3; the representation of the latter given by the 
+products </α
+2, φι2, 
+φι φο, is [Ε2] = A + E. 
+A similar representation of 
+C 3 
+is obtained with the three components of the vectors of any displacement 
+QA 
+of the nucleus a as basis. The representation DP of Ο is in this case 
+[ / ) < e Z ) 2 ] 
+=
+ Αχ + Ε, and does not contain the representation Fi corresponding 
+to the vector of translation or rotation of the molecule as a whole; it contains 
+both the unit and a non-unit representation. 
+Hence the fact that Dp 
+is 
+(for the same reasons as previously) contained in DQ (whose dimension here 
+is 3s) proves that in this case also the molecule is unstable.f 
+In accordance with the remark at the beginning of this section, the whole 
+of the above discussion has regarded the degeneracy of the electron states 
+as being purely orbital in origin. It may be mentioned, however, that the 
+Jahn-Teller theorem remains valid even when the spin-orbit and spin-spin 
+interactions are taken into account, the only difference being that in (non­
+linear) molecules with half-integral spin the Kramers double degeneracy 
+does not cause instability, in accordance with the general theorem proved in 
+§60. 
+The latter case corresponds to the two-dimensional 
+two-valued 
+irreducible representations of the double point groups. 
+The absence of 
+instability in this case may be seen by the following formal argument. 
+To 
+determine the selection rules for matrix elements (102.3) in the case of 
+two-valued representations D
+{EL\ 
+we must consider the antisymmetric 
+products {Z)
+( e / ) 2}, not the symmetric ones (see §99). But, for every two-
+valued irreducible representation with dimension 2, these products are the 
+unit representation, i.e. they certainly do not contain 
+representations 
+corresponding to any vibrations of the molecule that are not totally 
+symmetrical. 
+§103. Quantization of the rotation of a top 
+The investigation of the rotational levels of a polyatomic molecule is often 
+hampered by the necessity of considering the rotation simultaneously with 
+the vibrations. As a preliminary example, let us consider the rotation of a 
+molecule as a solid body, i.e. with the atoms "rigidly fixed" (a 
+top). 
+Let 
+77, ζ be a system of coordinates with axes along the three principal 
+axes of inertia of a top, and rotating with it. The corresponding Hamiltonian 
+is obtained by replacing the components 
+Jv J. of the angular momentum 
+of the rotation, in the classical expression for the energy, by the corresponding 
+operators: 
+(103.1) 
+where I A , IB, lc are the principal moments of inertia of the top. 
+t One further exceptional case comprises the four-dimensional 
+representations of the 
+icosahedron groups. T h i s is treated similarly, and gives the same result. 

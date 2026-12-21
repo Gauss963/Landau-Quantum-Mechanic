@@ -1,0 +1,55 @@
+26 
+Energy and Momentum 
+§9 
+§9. The differentiation of operators with respect to t i m e 
+The concept of the derivative of a physical quantity with respect to time 
+cannot be defined in quantum mechanics in the same way as in classical mech­
+anics. 
+For the definition of the derivative in classical mechanics involves 
+the consideration of the values of the quantity at two neighbouring but 
+distinct instants of time. In quantum mechanics, however, a quantity which 
+at some instant has a definite value does not in general have definite values at 
+subsequent instants; this was discussed in detail in §1. 
+Hence the idea of the derivative with respect to time must be differently 
+defined in quantum mechanics. 
+It is natural to define the derivative / of a 
+quantity / as the quantity whose mean value is equal to the derivative, with 
+respect to time, of the mean value / . 
+Thus we have the definition 
+/ - / 
+(9-1) 
+Starting from this definition, it is easy to obtain an expression for the 
+quantum-mechanical operator / corresponding to the quantity / : 
+• 
+.
+d
+r
+. 
+Γ 
+df 
+CW, 
+f 
+,3Ψ 
+Here dfjdt is the operator obtained by differentiating the operator / with 
+respect to time; / may depend on the time as a parameter. 
+Substituting for 
+3Ψ/3/, 3 Ψ
+#/ 3 / their expressions according to (8.1), we obtain 
+/ - J Ψ · | ψ d 9 + ^ j ( # · Ψ · ) / Ψ d j - i j Ψ·Α#Ψ) dq. 
+Since the operator f) is Hermitian, we have 
+thus 
+j ( # · Ψ · ) ( / Ψ ) dq = J Ψ · # / ¥ dq: 
+_ Since, on the other hand, we must have, by the definition of mean values, 
+f =J Ψ
+# / Ψ dq> it is seen that the expression in parentheses in the inte-
+— cSjdt is the physical quantity into which the Hermitian operator Η 
+passes. 
+The derivative -6S;dt 
+is just Hamilton's function Η for a mechanical 
+system. Thus the operator Η is what corresponds in quantum mechanics 
+to Hamilton's function; this operator is called the Hamiltonian operator or, 
+more briefly, the Hamiltonian of the system. If the form of the Hamiltonian 
+is known, equation (8.1) determines the wave functions of the physical 
+system concerned. 
+This fundamental equation of quantum mechanics is 
+called the wave equation. 

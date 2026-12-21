@@ -1,0 +1,64 @@
+§d 
+The confluent hypergeometric function 
+661 
+F I G . 5 7 
+the function V{t) returns to its original value of zero on passing round such a 
+contour.f 
+T h e integral thus defined again has no singularity for ζ = 0, 
+and is related to F(a, y, z) by 
+1 
+Γ(1-α)Γ(ν) Γ 
+F(*,y,z) = - Γ - Γ - Ι Γ 
+\ 
+τ «
+t t(-0-
+l(l-0*—
+1 d£- 
+(d.9) 
+2πΐ 
+r ( y — a ) 
+J 
+<r 
+T h e following remark should be made concerning the integrals (d.8), (d.9). 
+For non-integral α and y, the integrands are not one-valued 
+functions. 
+Their values at each point are supposed chosen in accordance with the con­
+dition that the complex quantity which is raised to a power is taken with the 
+argument whose absolute value is least. 
+We may notice the useful relation 
+F(*9y9z) 
+= e*F(y-a,y, - * ) , 
+(d.10) 
+which is obtained at once by substituting t -* t+z 
+in the integral (d.8). 
+We have already remarked that, if α = —π, where η is a positive integer, 
+the function F(a, y, z) reduces to a polynomial. A concise formula can be 
+obtained for these polynomials. Making in the integral (d.9) the substitution 
+l—t/z and applying Cauchy's formula to the resulting integral, we find 
+y ( y + l ) . . . ( y + n - l ) 
+d* n 
+If also y = a positive integer m, we have the formula 
+(—l)m-l 
+dm+n-l 
+F(-n9m9z) 
+= 
+e* 
+(e-*zn). 
+(d.12) 
+m(m+l)...(m + « - l ) dzm+»~i 
+f If γ is a positive integer, C can be any contour which passes round both the points * = 0 
+and t = 1 
+Since F(a, y, 0) = 1, it is evident that 
+Γ(ν) f 
+F(«,Y,z) 
+=
+— 
+df. 
+(d.8) 
+2πΐ 
+J 
+C 
+The integrand in (d.5) has singular points at t = 0 and t = 1. If re(y —a) 
+> 0, and y is not a positive integer, the path of integration can be taken as a 
+contour C starting from the point / = 1, passing round the point / = 0 
+in the positive direction, and returning to t = 1 (Fig. 57); for re(y —a) > 0, 

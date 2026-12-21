@@ -1,0 +1,41 @@
+46 Energy and Momentum §16
+To derive the commutation rule for p, and x, we write
+(pex—xp z= —ih (xp)/Ox+ihx dp/dx
+= —ihy.
+We see that the result of the action of the operator f,x—xp, reduces to
+multiplication by —i/i; the sameis true, of course, of the commutation of py
+with y and f, with z, Thus we havet
+p2—xp.= ih, pyy-ypy = —ih, f.z—26, = —ih. (16.2)
+All the relations (16.1) and (16.2) can be written jointly in the form
+per—nip = —ihB (i,k = x,y, 2). (16.3)
+Before going on to examine the physical significance of these relations and
+their consequences, we shall set down two formulae which will be useful
+later. Let f(r) be some function of the coordinates. Then
+Pfr) —f(r)p = 1h Vf. (16.4)
+For
+(BB) = —iAVPY)-f Vd] = — ih VS.
+A similar relation holds for the commutator of r with a function of the
+momentum operator:
+S(b)r—1f(b) = —ihaf[op. (16.5)
+It can be derived in the same way as (16.4) if we calculate in the momentum
+representation, using the expression (15.12) for the coordinate operators.
+The relations (16.1) and (16.2) show that the coordinate of a particle along
+one of the axes can have a definite value at the same time as the components
+of the momentum along the other two axes; the coordinate and momentum
+component along the same axis, however, cannot exist simultaneously. In
+particular, the particle cannot be at a definite point in space and at the same
+time have a definite momentum p.
+Let us suppose that the particle is in some finite region of space, whose
+dimensions along the three axes are (of the order of magnitude of) Ax, Ay, Az.
+Also, let the mean value of the momentum of the particle be po. Mathe-
+matically, this means that the wave function has the form y = u(r)e('/™)Per,
+where u(r) is a function which differs considerably from zero only in the
+region of space concerned. We expand the function y in terms of the eigen-
+functions of the momentum operator (i.e. as a Fourier integral). The co-
+efficients a(p) in this expansion are determined by the integrals (15.10) of
+functions of the form u(r)e(/*(eP)+, If this integral is to differ consider-
+ably from zero, the periods of the oscillatory factor e('/4)(>->)= must not be
+small in comparison with the dimensions Ax, Ay, Az of the region in which
+the function u(r) is different from zero. This means that a(p) will be con-
+t These relations, discovered in matrix form by Heisenberg in 1925, formed the genesis of
+quantum mechanics.

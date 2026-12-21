@@ -1,0 +1,45 @@
+§48 
+Bohr and Sommerfeld's quantization rule 
+171 
+φ = — COS \\ Ι p dx - *ιτΊ. 
+VP 
+LA J 
+J 
+X 
+If these two expressions are the same throughout the region, the sum of their 
+phases (which is a constant) must be an integral multiple of π: 
+a 
+^jpdx-\n 
+= ηπ, 
+with C = ( - l ) " C \ 
+Hence 
+±fpdx 
+= n+i 
+(48.2) 
+where jp 
+dx = 2 j p dx is the integral taken over the whole period of the 
+classical motion of the particle. This is the condition which determines 
+the stationary states of the particle in the quasi-classical case. It corresponds 
+to Bohr and Sommerfeld's quantization rule in the old quantum theory. 
+T h e quantity / = (1/2π)|/> dx is called an adiabatic invariant (see 
+Mechanics, §49); the quantization condition (48.2) can be written as 
+/(£) = *(«+!). 
+It has already been mentioned in §41 that, when the parameters vary 
+sufficiently slowly ("adiabatically"), the system remains in the same 
+q u a n t u m state; in the present case, a state with a certain value of n. 
+We see that in the quasi-classical limit this statement is the same as 
+the classical theorem that the adiabatic invariant is constant when the 
+parameters vary slowly. 
+It is easy to see that the integer η is equal to the number of zeros of the 
+wave function, and hence it is the ordinal number of the stationary state. 
+For the phase of the wave function (48.1) increases from - \π at χ = b to 
+(η + ±)π at χ = α, so that the cosine vanishes η times in this range (outside 
+the range b < χ < α, the wave function decreases monotonically and has 
+no zeros at a finite distance).! 
+As has been shown previously, the number η is large in the quasi-classical 
+case. It must be emphasized, however, that the retention of the term \ added 
+f Strictly speaking, the zeros should be counted by means of the exact form of the wave 
+function near the turning points. 
+If this is done, the result given in the text is confirmed. 
+Applying the same rule to the region left of the point χ = α, we obtain the 
+same function in the form 

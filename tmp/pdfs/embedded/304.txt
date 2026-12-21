@@ -1,0 +1,66 @@
+§76 
+An atom in an electric field 
+287 
+structure, and then bring in the spin-orbit interaction. Since the spin of the atom does not 
+interact with the external electric field, the Stark splitting of a level with orbital angular 
+momentum L is given by a formula of the same form (76.2), with a tensor ά<* which is ex­
+pressed in terms of the operator L in the same way as α<* in (76.6) is expressed in terms of J: 
+itk - α8»+*(£ι£*+£*£ι-{δαΙ<'), 
+the suffixes η being everywhere omitted. When the spin-orbit interaction is included, the 
+states of the atom must be described by the total angular momentum J. T h e averaging of 
+the operator a<* over states with a given value of the angular momentum J (but not of its 
+component Mj) 
+is formally identical with the averaging carried out in §75, Problem 1. 
+We 
+thus return to formulae (76.6), (76.7), with constants α, β which are given in terms of the 
+constants a, b by 
+&3J.L[2J.L-l]-27(7+l)L(L+l) 
+* 
+" 
+7(/+lX2/-l)(2/+3) 
+This determines the splitting as a function of J (but not of L and 5 , of course; these are 
+characteristics of the unsplit term on which the constants a and b also depend). 
+PROBLEM 2. 
+Determine the splitting of a doublet level (spin .S = J ) in an arbitrary 
+(not weak) electric field. 
+SOLUTION. 
+If the splitting is not small in comparison with the interval between the 
+components of the doublet, the perturbation from the electric field and the spin-orbit inter­
+action must be taken into account simultaneously, i.e. the perturbation operator is the sum 
+\**{a+2b[L 
+,2 - J I ( I +1) ]} 
+(cf. (72.4) and Problem 1). 
+Omitting the constant terms which do not affect the splitting, 
+we can write this operator in the form 
+(see (29.11)). For each given value of Μ s Mj the eigenvalues of this operator are determined 
+by the roots of the secular equation formed from its matrix elements with respect to the 
+states \MLMS> 
+= 
+\M 
++ 
+±*>. 
+From formulae (27.12) we find 
+< M - I , 4|ΙΊΛ*-*, I>= 
+\A{M-\)-bi\M-•})*. 
+<Λ/+·}, - i|K|.V/+i, - } > = 
+- } Λ ( Λ / + » - * / * ( Λ ί + 4 ) * , 
+< Λ / - { , } | Γ | Λ / + } , - i > = IAV[(L 
++ 
+M+\)(L-M+}2)1 
+T h u s (see §39, Problem 1) the level displacement is 
+Δ £ = -b6*M*± 
+\/[\A\L+ 
+1)* + Α/*(6*β + Λ)Λί*]. 
+(1) 
+where all terms which are the same for all components of the split doublet are omitted. 
+This formula (with both signs of the root) applies to all levels with \M\ < L — F o r 
+\A1\ 
+— L — £ there is only one state |iVfr,A/s>, and the displacement of the level is given 
+simply by the corresponding diagonal matrix element, i.e., with the same choice of the 
+additive constant as in (1), 
+A £ = HA + b<f«-)(L + J) - b<?*(L + i)2. 
+(2) 
+This is the same as the result obtained from formula (1) with only one sign of the root. 
+PROBLEM 3. Determine the quadrupole splitting of levels in an axially symmetric electric 
+field.f 
+t A similar problem for any field is in §103, Problem 6. 

@@ -1,0 +1,39 @@
+§112 Motion in a uniform magnetic field 461
+Defining a new independent variable £ = (Muww/2h)p?, we can write this equation in the form
+eens (-te+8-Z)a =0,
+As £ -> © the required function behaves as eM, and for € +0 as £1m1/2, Accordingly we
+seek a solution in the form
+RCE) = e-eRgim aE);
+the equation for w(£) is satisfied by the confluent hypergeometric function
+wo = F(-(B—4|m| 4), [ml +1, €).
+If the wave function is everywhere finite, the quantity 8—tlm|—} must be a non-negative
+integer np. The energy levels are then given by the formula
+E = Neaglty + Sm + sm) + PE
+2M’
+which is equivalent to (112.7). The corresponding radial wave functions are
+Royn(e) = ——E Utena Toop (- A) x
+aap iL 2a, | Sant
+se Fl= ma im| +1, p? 2a), @
+where a = V/(A/Mwu); these are normalized by the condition
+[ Rep dp =1
+‘The hypergeometric function is here a generalized Laguerre polynomial.
+Proste 2. Find the lowest energy level corresponding to a bound state of an electron in
+a potential well U(r) of small depth (|U|</#/ma?, where a is the range of the forces in the
+well), with a uniform magnetic field superimposed (Yu. A. Bychkov 1960).
+SovuTion. The condition stated for the field U(r) ensures (in the absence of the magnetic
+field) that perturbation theory is applicable to it, and there are no bound states in the well
+(G45). When the magnetic field also is present, U(r) can be regarded as a perturbation only
+for the motion in the plane transverse to H; the (discrete) nature of the energy spectrum of
+this motion is unaltered when U is applied. ‘The nature of the motion in the direction of H is
+altered, however, becoming (as we shall see) finite instead of infinite, i.e. the spectrum
+becomes discrete instead of continuous. Thus for this motion the field of the well cannot be
+treated by perturbation theory.
+‘Accordingly, when the variables are separated in Schrédinger's equation (equation (1) of
+Problem 1, with the added term Uy on the left), the radial functions R(p) are taken ia the
+previous form (2); the lowest level corresponds to the values np = m = 0 of the quantum
+numbers. Substituting in Schrédinger's equation ¢ = Ree(p)x(z), multiplying by Rese)
+and integrating over pdp, we obtain for x(=) the equation
+~# ye ler = 0% @)
+om
+where ¢ = E-jho,
+Cis) = f Ci v(et+ p*)Rel pede,

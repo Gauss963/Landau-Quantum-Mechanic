@@ -1,0 +1,43 @@
+§145 Breit and Wigner’s formulae 613
+are oriented at random. There are altogether (2i+ 1) (2s+1) = 2(2i/+1)
+possible orientations of the pair of spins i and s. Of these, 2)+1 correspond
+toa given value j of the total angular momentum. Assuming that all orientations
+are equally probable, we find that the probability of a given value j is
+\ atl
+80) = samy (145.18)
+The formula for the elastic scattering cross-section must be modified
+similarly. Here it must be borne in mind that, in potential scattering, both
+values of j are involved. The factor g(j) (with j corresponding to the resonance
+level) must therefore be included in the second term in (145.15), while the
+term 472 must be replaced by the sum
+Fal) nla
+The fact that resonance reactions go through the stage of formation of a
+compound nucleus in a definite quasi-stationary state leads to some general
+conclusions concerning the angular distribution of the products of these re-
+actions. Each quasi-stationary state has a certain parity (in addition to its
+other characteristics). The system of particles 5+ Y formed in the dis-
+integration of the compound nucleus will therefore have the same parity.
+This means that the wave function of this system, and therefore the reaction
+amplitudes, can only be multiplied by +1 when the coordinate system is
+inverted; the squared amplitudes, i.e. the cross-sections, therefore remain
+unchanged. Inversion of the co-ordinates signifies (in the centre-of-mass
+system) the changes @ > 7—0, $ > 7+¢ for the polar angle and the azimuth
+which determine the direction of scattering. The angular distribution of the
+reaction products must therefore be invariant under this change. In par-
+ticular, after averaging with respect to the directions of the spins of all the
+particles participating in the reaction, the cross-section depends only on the
+scattering angle 8, and the distribution with respect to this angle must be
+symmetrical with respect to the change @ > 7-8, i.e. the angular distri-
+bution (in the centre-of-mass system) is symmetrical about a plane per-
+pendicular to the direction of collision of the particles.t
+Owing to the very large number of closely-packed levels of the compound
+nucleus, the detailed variation with energy of the cross-sections for various
+scattering processes is extremely complex. This complexity makes difficult,
+in particular, the discovery of any systematic changes in the properties of the
+cross-sections from one nucleus to another. It is therefore reasonable to
+consider the behaviour of the cross-sections apart from the details of the
+resonance structure, i.e. averaged over energy ranges which are large
+compared with the distances between levels. With this treatment we also
+make no distinction between the various types of inelastic process, but
++ For particles without spin, the differential reaction cross-section would be simply
+proportional to [Pr (cos 8)]?, and the symmetry is obvious

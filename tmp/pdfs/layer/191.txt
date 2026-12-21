@@ -1,0 +1,37 @@
+174 The Quasi-Classical Case §48
+The matrix elements f,, calculated by means of the quasi-classical wave
+functions decrease rapidly in magnitude as the difference m—n increases,
+though at the same time they vary only slowly with n itself (m—n being fixed).
+Hence we can write approximately
+fe EE ay?a, fet" = Elayl? Efe,
+where we have introduced the notation f, = f;,,,;. 7 being some mean value
+of the quantum number in the range An. But & |a,|? = 1; hence
+=< wat
+f= dpe,
+The sum obtained is in the form of an ordinary Fourier series. Since
+must, in the limit, coincide with the classical quantity f(t), we arrive at the
+result that the matrix elements f,,, in the limit become the components fn»
+in the expansion of the classical function f(t) as a Fourier series.
+Similarly, the matrix elements for transitions between states of the con-
+tinuous spectrum become the components in the expansion of f(t) as a Fourier
+integral. Here the wave functions of the stationary states must be normalized
+by (1/A) times the delta function of energy.
+All the above results can be generalized immediately to systems with
+several degrees of freedom, executing a finite motion for which the problem
+in classical mechanics allows a complete separation of the variables in the
+Hamilton-Jacobi method (called a conditionally periodic motion; see
+Mechanics, §52). After separation of the variables for each degree of freedom,
+the problem reduces to a one-dimensional problem, and the corresponding
+quantization conditions are
+§ i day = 2nh(n+yi), (48.6)
+where the integral is taken over the period of variation of the generalized
+coordinate g;, and y; is a number of the order of unity which depends on
+the nature of the boundary conditions for the degree of freedom considered. t
+In the general case of an arbitrary (not conditionally periodic) motion in
+several dimensions the formulation of the quasi-classical conditions of
+quantization calls for more far-reaching considerations.t The concept of
++ For example, in motion in a centrally symmetric field we have
+$ oar = Anne +4), fo 40 = 2nA(l—m+4), $r dg = 2nhm,
+where ny = n—I—1 is the radial quantum number. The last of the three equations simply
+expresses the fact that pg is the z-component of the angular momentum, equal to fim.
+1 See J. B. Keller, Annals of Physics 4, 180, 1958.

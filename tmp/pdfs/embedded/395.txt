@@ -1,0 +1,55 @@
+378 
+The Theory of Symmetry 
+§95 
+representation (94.21), we simply sum its characters with respect to G and 
+divide the result by the order g of the group, in accordance with (94.16). T h e 
+conclusion stated then follows at once from the orthogonality relations 
+Finally, we shall make a few remarks regarding the irreducible represen­
+tations of a group which is the direct product of two other groups (not 
+to be confused with the direct product of two representations of the same 
+group). If the functions φ^
+α) 
+give an irreducible representation of the group 
+A, and the functions φ ^ 
+give one of the group £, the products 
+φ ^ φ ^ 
+are the basis of an/ a/^-dimensional representation of the group A x B , and 
+this representation is irreducible. The characters of this representation are 
+obtained by multiplying the corresponding characters of the original represen­
+tations (cf. the derivation of formula (94.21)); to an element C = AB of 
+the group Α χ Β there corresponds the character 
+Multiplying together in this way all the irreducible representations of the 
+groups A and B, we obtain all the irreducible representations of the group 
+§95. I r r e d u c i b l e r e p r e s e n t a t i o n s of point groups 
+Let us pass now to the actual determination of the irreducible represen­
+tations of point groups. 
+T h e great majority of molecules have axes of 
+syrrTietry only of the second, third, fourth or sixth order. Hence we shall 
+not consider the icosahedron groups Y, Yh\ we shall examine the groups 
+Cn, Cnh, Cnv* Dny &nh only for the values η = 1, 2, 3, 4, 6, and the groups 
+Szn, Dn(i only for η = 1,2, 3. 
+The characters of the representations of these groups are shown in Table 7. 
+Isomorphous groups have the same representations and are given together. 
+T h e numbers in front of the symbols for the elements of a group in the upper 
+rows show the numbers of elements in the corresponding classes (see §93). 
+The left-hand columns show the conventional names usually given to the 
+representations. The one-dimensional representations are denoted by the 
+letters A, By 
+the two-dimensional ones by E, and the three-dimensional 
+ones by F; 
+the notation Ε for a two-dimensional irreducible representation 
+should not be confused with the unit element of a group.t The base functions 
+of A representations are symmetric, and those of Β representations antisym­
+metric, with respect to rotations about a principal axis of the nth 
+order. 
+T h e functions of different symmetry with respect to a reflection σ& are 
+distinguished by the number of primes (one or two), while the suffixes 
+g and u show the symmetry with respect to inversion. Beside the symbols 
+for the representations are placed the letters xy y, z\ these show the repre-
+t The reason why two complex conjugate one-dimensional representations are shown as 
+one two-dimensional one is explained in §96. 
+(94.10). 
+X(C) = χ™(Α)χ0(Β). 
+(94.24) 
+A 
+xB. 

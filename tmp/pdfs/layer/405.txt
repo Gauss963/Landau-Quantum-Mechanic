@@ -1,0 +1,49 @@
+388 The Theory of Symmetry §97
+The symmetric and antisymmetric products of the irreducible representations of the group O are
+(A) = (42) = Ay (BE) = +E, (Fi) = [Fe] = A+ E+ Pe,
+2 (2)
+{Et} = da, (Fi?) = {Fat} = Fi
+The symmetric products do not contain Fy; hence there are no diagonal (with respect to energy)
+matrix elements of the vector d (which is invariant under time reversal). ‘The magnetic moment,
+which changes sign under time reversal, has diagonal matrix elements for the states Fy and Fz
+Prowiem 2. The same as Problem 1, but for symmetry Das.
+SoLution. The vectors d and have different transformation laws in the group Das.
+d,,dy~Ey,  d2~Aaw,
+Har ty~E,  e~Aags
+here and in the Problems beiow, the symbol ~ stands for the words “is transformed by the
+representation”. We have
+E,XAyy = Ey Ay = Ey EX Ay = EyXdny = Ey
+3
+EXE, = Ayt4utEy, EXE, = Awtdantby ®
+Hence the non-diagonal matrix elements of dz, dy are non-zero for the transitions Ey~+4ig.
+Atg, Ey; Er?Aiu, Azu, Ex. In the same way we find the selection rules
+for dz: AtgrAzw; ArgAui EgrEu
+for wis wy: — Ege*Arg, Arg, Ey; EurrAru, Aru, Eu
+for ws: AigrAng; Aiun*Aau; EgrrEg; EurrEn
+The symmetric and antisymmetric products of the irreducible representations of the group
+Dsa are
+(Aig!) = (Ane) = (dae) = (Anat} = diy a
+(Es!) = (Ex!) = Eyt Ain (Est) = (Ext) = Ate ’
+Hence we see that there are no diagonal (with respect to energy) matrix elements for any of the
+components d; for the vector 4, there are diagonal matrix elements of wz for transitions between
+states belonging to a degenerate level of the type Ey or Ey.
+Prosiem 3. Find the selection rules for the matrix elements of the electric quadrupole
+moment tensor Qix when symmetry O is present.
+So1.vTion. The components of the tensor Qi, (a symmetrical tensor with the sum Q,, equal
+to zero) with respect to group O are transformed by the laws
+Ory Ore, Qyz~Fo,  Qrzt+ Quy t PQer, Orr+ PQ + Qrr~E
+(c= au,
+Decomposing the direct products of Fz and E with all the representations of the group, we find
+the selection rules for the non-diagonal matrix elements:
+for Ory. Ore Ovi
+for Orr, Qvy. Que:
+‘The diagonal matrix elements exist (as we see from (2)) in the following states:
+for Ozy, Oz, Oye: Fi, Fa,
+for Ozs, Oy. Ore E, Fi, Fe.
+Prosiem 4. The same as Problem 3, but for symmetry Dae.
+Fyr+Ao, E, Fi, Fo; F2e+Ai, E, Fay Fai
+ExA), An, Ej FieoPy, Foi FoF a.
+Sowvtion. The transformation laws of the components Qyx with respect to the group
+Dsg are
+Qu~A
+Qrr-Qyy Ory~E gi Orn Oye~Ee-

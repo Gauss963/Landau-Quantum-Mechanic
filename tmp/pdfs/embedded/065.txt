@@ -1,0 +1,59 @@
+48 
+Energy and Momentum 
+§16 
+If this quadratic (in a) trinomial is positive for all a, its discriminant must be 
+negative, which gives the inequality 
+SxSpjc > \h. 
+(167) 
+T h e least possible value of the product is iA, and occurs for wave packets with 
+wave functions of the form 
+*
+ 
+= (2„)*/<V)
+C X P ( i
+P oX -
+ 
+(
+1
+6
+8
+) 
+where po and δ* are constants. T h e probabilities of the various values of the 
+coordinates in such a state are 
+'^'
+2 
+V(2n). 
+Sx
+ C
+XP ( 
+2(&c)*)' 
+and thus have a Gaussian distribution about the origin (the mean value χ = 0) 
+with standard deviation δχ. T h e wave function in the momentum represen­
+tation is 
+αο 
+- 0 0 
+Calculation of the integral gives 
+a(px) 
+= constant χ exp |~ J**)
+2(**-/>o)
+2J 
+T h e distribution of probabilities of values of the momentum, \a(px)\
+2, 
+is also 
+Gaussian about the mean value pi = po» with standard deviation 8px = 
+Λ/2δχ, so that the product hpxhx is indeed \h. 
+Finally, we shall derive another useful relation. L e t / a n d g be two physical 
+quantities whose operators obey the commutation rule 
+/ i - i / = -Μ, 
+(16.9) 
+where £ is the operator of some physical quantity c. On the right-hand side 
+of the equation the factor h is introduced in accordance with the fact that in 
+the classical limit (i.e. as A -> 0) all operators of physical quantities reduce 
+to multiplication by these quantities and commute with one another. 
+Thus, 
+in the "quasi-classical" case, we can, to a first approximation, regard the right-
+hand side of equation (16.9) as being zero. In the next approximation, the 
+operator £ can be replaced by the operator of simple multiplication by the 
+quantity c. We then have 
+This equation is exactly analogous to the relation pxX—xpx 
+= — ih% the only 

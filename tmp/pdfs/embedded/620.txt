@@ -1,0 +1,52 @@
+§144 
+The scattering matrix in the presence of reactions 
+603 
+the ratio of the squared moduli of the Coulomb and free wave functions as 
+r-»0. 
+This ratio is given by formulae (136.10), (136.11). 
+The result is 
+(in Coulomb units) 
+2πΑ 
+σΓ = 
+; 
+(143.5) 
+the plus sign in the exponent corresponds to repulsion and the minus sign to 
+attraction. 
+The coefficient A is the constant in the l/v law; it the velocity is large 
+compared with the Coulomb unit (k^> 1), the Coulomb interaction plays no 
+part and we return to the law ar = 
+A/k. 
+If the velocity is small compared with the Coulomb unit (k < 1, or in 
+ordinary units Z\Zoe2\hv > 1, where Z\e, Zze are the charges of the colliding 
+particles), the Coulomb interaction is predominant in determining the magni­
+tude of the wave function in the reaction zone. Then for ?. collision between 
+attractive particles 
+or = 2πΑ/&, 
+(143.6) 
+and for a collision between repulsive particles 
+ar = (2nAlk2)e-2*/*. 
+(143.7) 
+In the latter case, the cross-section tends to zero as k ->0. The exponential 
+factor by which (143.6) and (143.7) differ is the probability of passage through 
+the Coulomb potential barrier; in ordinary units it is exp( — 2nZ\Z<>e2lhv). 
+Note that the limiting law (143.6) applies not only to the total cross-
+section but also to the partial cross-sections with each angular momentum /.f 
+This is seen from the fact that in the expansion (136.1) of the functions 
+φ^') 
+(which appear in the formulae (136.10) and (136.11) used above) the functions 
+Rki in every term of the sum have the same limiting dependence on k: in the 
+limit k -»0, the radial functions (for the case of attraction) are given by the 
+expressions (36.25), and near the centre we have Rki^V^
+1- 
+The contri­
+butions o f the individual angular momenta to the square of the wave function 
+in the reaction zone are ^a2l/k, i.e. all depend on k in the same way, although 
+they are reduced by the small factor (a/ac)2l> where ac = h2\mZ\Zie2 is the 
+Coulomb unit of length. 
+§144. T h e scattering matrix in the presence of reactions 
+The cross-section σΓ considered in §§142 and 143 was the total cross-
+section for all possible inelastic scattering channels. We shall now describe 
+the derivation of the general theory of inelastic collisions, in which each 
+channel can be considered separately. 
+We shall suppose that, as a result of the collision of two particles, two 
+t The same is true of (143.7). 

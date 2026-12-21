@@ -1,0 +1,51 @@
+§115 
+The current density in a magnetic 
+field 
+473 
+(the integral over an infinitely distant surface vanishing in the usual way). 
+T h e integration by parts is also used in the last term in (115.3), together 
+with the well-known formula of vector analysis 
+a. curlb = —div(axb)+b. curl a. 
+T h e integral of the div term vanishes, so that we have 
+J Ψ #§ Ψ . curl8A dV - j δΑ. ο\ιτ1(ψ·δΨ) dV. 
+T h e final result is 
+bff= -
+— 
+f s A . ( T V ^ # - T #V T ) d F + — f A . 8 A 4 / T #d P r-
+2mcj 
+mc2J 
+-Μ*) 
+j δΑ. curl(T*8T) dV. 
+Comparing this expression with (115.1), we find the following expression 
+for the current density: 
+j = ί ί * [ ( ν ψ * ) Ψ - Ψ * ν Ψ ] - — ΑΨ*Ψ + (μ^€\ιτ\(Ψ*ίΨ). 
+(115.4) 
+2m 
+mc 
+We emphasize that, though this expression contains the vector potential 
+explicitly, it is nevertheless one-valued, as it should be. This is easily seen 
+by direct calculation, recalling that the transformation (111.8) of the vector 
+potential must be accompanied by the transformation (111.9) of the wave 
+function. 
+It is also easy to verify that the current (115.4) and the charge density 
+ρ = e\Y\2 satisfy, as they should, the continuity equation 
+dpi dt + div j = 0. 
+T h e last term in (115.4) gives the contribution of the magnetic moment of 
+the particle to the current density. It is c curl m, where 
+m = ( / x / ^ * s T = Ψ*μΨ 
+(115.5) 
+is the spatial density of the magnetic moment. 
+T h e expression (115.4) is the mean value of the current. 
+It may be 
+regarded as a diagonal matrix element of the current density operator j . 
+This operator is most simply written in the second quantization form, with 
+Ψ and Ψ* replaced by operators Ψ and 
+(and, according to the general 
+rule, with Ψ + on the left of Ψ in each term). T h e non-diagonal matrix 
+elements of this operator can be determined also: 
+Jnm 
+= ^ [ ( V T n * ) T m- T n * V T m] ~ i i A T n * T m + 
+2m 
+mc 
++(nl*)c ο υ τ 1 ( Ψ Λ· 8 ^ ) 
+(115.6) 

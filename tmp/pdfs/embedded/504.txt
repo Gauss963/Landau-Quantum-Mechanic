@@ -1,0 +1,61 @@
+§118 
+The shell model 
+487 
+following groups: 
+Nucleons 
+1*1/2 
+2 
+l/>3/2. lpl/2 
+6 
+l</5,2. 1^3/2, 2$i/2 
+12 
+1/7/2» 2p3/2, I/5/2, 2/>i/2, 1^9/2 
+30 
+2^5/2, l#7/2, ΙΛ11/2, 2^3/2, 3ii/2 
+32 
+2/7/2, 1^9/2, 1*13/2, 2/5/2, 3/>3/2, 3/>i/2 
+44 
+(118.8) 
+For each group the total number of proton or neutron vacancies is shown. 
+According to these numbers the occupation of a group is completed when the 
+total number Ζ of protons or Ν of neutrons in the nucleus is equal to one of 
+the numbers 
+2, 8, 20, 50, 82, 126. 
+These are commonly called magic 
+numbers.^ 
+T h e "doubly magic" nuclei, in which both Ζ and Ν are magic numbers, 
+are particularly stable. 
+In comparison with adjacent nuclei they have an 
+unusually small affinity for a further nucleon, and their first excited states are 
+unusually high.J 
+T h e various states in each of the groups (118.8) are listed in approximate 
+order of successive occupation in the series of nuclei. In reality, however, 
+considerable irregularities are observed in the occupation process. Moreover, 
+it must be borne in mind that, in heavy nuclei not close to the magic numbers, 
+the distances between the various levels may be comparable with the 
+"pairing energy", and the concept of individual states of components of a 
+pair is then itself largely meaningless. 
+We may make some comments regarding the calculation of the magnetic 
+moment of the nucleus in the shell model. By this we mean, of course, the 
+magnetic moment averaged with respect to the motion of the particles in the 
+nucleus. This mean magnetic moment pL is evidently in the direction of the 
+nuclear spin J, which is the only preferred direction in the nucleus; its 
+operator is therefore 
+? - W * J . 
+(Π8.9) 
+where μο is the nuclear magneton and g the gyromagnetic factor. 
+T h e 
+eigenvalue of the projection 
+of this moment is μζ = μogMJ. 
+Usually 
+(cf. (111.1)) the magnetic moment μ of the nucleus is taken to be simply 
+the maximum value of its projection, i.e. μ = μ^ξΐ. 
+In this notation 
+fr-ril* (118-10) 
+f T h e states l / 7/ 2 (8 vacancies) are sometimes placed in a separate group, since the n u m b e r 
+28 also has some magic properties. 
+t These nuclei include {He,, liOit 
+}SCai 0, 
+e.VPb| 2 l l; the 
+4H e nucleus is incapable of adding 
+another nucleon. 

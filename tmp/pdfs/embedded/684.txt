@@ -1,0 +1,66 @@
+§f 
+Calculation of integrals containing confluent hypergeometric functions 667 
+where η is an integer and re ν > 0. T o calculate this, we begin with a more 
+general integral having e*** instead of e~k* in the integrand. We write one 
+of the functions F(-n, 
+y, kz) as a contour integral (d.9), and then integrate 
+over zy using formula (f.3): 
+7 
+1 
+Γ(1+η)Γ(ν) 
+0 
+oo 
+X j § (•0^"Hl-O y +*" l*" t t'* f l e* ,' - 1i ,(--»ty.*») <**d* 
+0 c 
+1 
+/ ( 1 + η ) Π ( ν ) Γ ( ν ) χ 
+2τη 
+T2(y+n) 
+X<j> ( A - * r - A ) r + » - > ( _ r ) - * - i ( l - ^ 
+dr. 
+J 
+dAn 
+c 
+T h e nth derivative with respect to λ can evidently be replaced by a derivative 
+of the same order with respect to i; we then put λ = A, and thereby return 
+to the integral 
+fv: 
+1 Γ ( « + 1 ) Ι » Γ 2 ( ν) 
+f
+ 
+d
+n 
+C 
+By integrating η times by parts, we transfer the operator d n/df n to thfc expres­
+sion ( —t)y~v~l 
+(1— ty**-1, 
+and then expand the derivative by "Leibniz' 
+formula. As a result, we obtain a sum of integrals, each of which reduces 
+to Euler's well-known integral. We finally have the following expression 
+for the integral required: 
+Λ 
+kyfr+l)...(y+n-\) 
+X 
+f 
+n
+^ n ( n - l ) . . . ( n - - 5 ) ( y - - ^ - - 5 ~ l ) ( y - - ^ 5 ) . . . ( y - v 
++ 0 | 
+1 
+έ 
+[ ( ^ i ) ! ] 2y ( y + i ) . - ( y + ^ ) 
+J 
+' 
+It is easy to see that the integrals / „ are related by 
+( y - j > - i ) ( y - j > ) . - ( y + J > - i ) y 
+Λ + * 
+^ 
+- M - * 
+(f-8) 
+where £ is any integer. 
+We similarly calculate the integral 
+00 
+J = j 
+e**-iF(*,Y,kM)F{a',y,kM) 
+d*. 
+(f.9) 
+0 

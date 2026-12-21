@@ -1,0 +1,58 @@
+592 
+Elastic Collisions 
+§141 
+T h e negative values of Ε for which the functions a(E) take "physical" 
+values (i.e. are integers / = 0, 1, 2, ...) correspond to the discfete energy 
+levels of the system. Note that this gives rise to a new principle of classification 
+of bound states, according to the Regge trajectories on which they lie. 
+As an example, let us consider Regge trajectories for motion in an attractive 
+Coulomb field. The scattering matrix elements are then given byf 
+_ Γ ( / + 1 - ζ / * ) 
+(
+1
+4
+U
+) 
+Γ ( / + 1 + ί / Α ) 
+with k in Coulomb units. T h e poles of this expression are at points where the 
+argument of Γ(/+ 1 —ijk) is a negative integer or zero. For E< 0 we have 
+k = * V ( - 2 £ ) , so that 
+a(E) 
+= 
+- « r - l 
++ l / V ( - 2 £ : ) , 
+£ < 0 , 
+(141.11) 
+where nr = 0, 1, 2, ... is the number of the Regge trajectory. Equating a(E) 
+to an integer / = 0, 1,2, 
+we obtain the familiar Bohr formula for discrete 
+energy levels in a Coulomb field: 
+Ε = 
+- £ ( n r + l + / ) - 2 . 
+The number nT here coincides with the radial quantum number which 
+determines the number of nodes of the radial wave function. 
+Each Regge 
+trajectory (i.e. each given value of nr) corresponds to an infinity of levels with 
+different values of the orbital angular momentum. 
+Let us now consider the properties of the functions <x(E) for Ε > 0. The 
+functions A(l, E) and £(/, E) of the complex variable Ε in (141.1) are defined 
+on a plane with a cut along the right half of the real axis (see §128). Corres­
+pondingly, the functions / = <x(E)f for which Z?(/, E) = 0, have a similar cut. 
+On the upper and lower edges of the cut, <x(E) has complex conjugate values, 
+with im α > 0 on the upper edge. Without pausing to give a formal proof of 
+this, we shall present a more physical explanation of the reason. 
+When / is complex, so is the centrifugal energy and therefore the effective 
+potential energy Ui = £7 + /(/ + l)/2mr
+2. 
+Repeating the derivation in §19, 
+we now have instead of (19.6) 
+- | T | 2 + d i v j = 2|*F|*im 
+Uu 
+dt 
+When / = a, and im α > 0, we also have im Ui>Q. Then the right-hand side 
+of the equation is positive, signifying an emission of new particles in the field 
+volume. 
+Accordingly, the asymptotic expression for the wave function 
+(which, when Β = 0, contains only the first term in (141.1)) must represent 
+t Cf. (135.11), in which the sign of k must be changed to convert from repulsion to 
+attraction. 

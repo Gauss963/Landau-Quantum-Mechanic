@@ -1,0 +1,43 @@
+§80 The relation between molecular and atomic terms 307
+in all, (2Z,+1)(L,+1) terms with values of A from 0 to L,+L,.
+The spins S,, S, of the two atoms combine to form the total spin of the
+molecule in accordance with the general rule for the addition of angular
+mamenta, giving the following possible values of S:
+S=S+S;, Sy+5,—1, |S,:- Sy. (80.2)
+On combining each of these values with each value of A in (80.1), we obtain
+the complete list of all possible terms in the molecule formed.
+For = terms there is also the question of sign. This is easily resolved by
+noticing that the wave functions of the molecule can be written, as r + 00,
+in the form of products (or sums of products) of the wave functions of the
+two atoms. An angular momentum A = 0 can be obtained either by adding
+two non-zero angular momenta of the atoms such that M, = —M™,, or from
+M, = M,=0. We denote the wave functions of the first and second atoms
+by $Oy, Pm, For M = |Mq| = |Me| # 0, we form the symmetrized
+and antisymmetrized products
+YF = aed a0 Pads,
+B= Psd a aed,
+A reflection in a vertical plane (i.e. one passing through the axis of the mole-
+cule) changes the sign of the projection of the angular momentum on the
+axis, so that Py, a7 are changed into PW) yy, pl?) 3, respectively, and
+vice versa. The function + is thereby unchanged, while ¢~ changes sign; the
+former therefore corresponds to a X+ term and the latter toa E~term. Thus,
+for each value of M, we obtain one £+ and one Z~ term. Since M can take
+L, different values (M = 1,..., L,), we have in all L, Z* terms and L, =~
+terms.
+If, on the other hand, M, = M, = 0, the wave function of the molecule
+is of the form y = $, f._ In order to ascertain the behaviour of the func-
+tion Wg on reflection in a vertical plane, we take a Coordinate system with
+its origin at the centre of the first atom, and the z-axis along the axis of the
+molecule, and we notice that a reflection i in the vertical xz-plane is equivalent
+to an inversion with respect to the origin, followed by a rotation through 180°
+about the y-axis. On inversion, the function yo is multiplied by P), where
+P, = +1 is the parity of the given state of the first atom. Next, the result
+of applying to the wave function the operation of an infinitely small rotation
+(and therefore that of any finite rotation) is entirely determined by the total
+orbital angular momentum of the atom. Hence it is sufficient to consider
+the particular case of an atom having one electron, with orbital angular
+momentum / (and a z-component of the angular momentum m = 0); on
+putting L in place of / in the result, we obtain the required solution for any
+atom. The angular part of the wave function of an electron with m= Ois, apart
+from a constant coefficient, P;(cos 8) (see (28.8)). A rotation through 180
+about the y-axis is the transformation x + —x, y > y, 2 + —z or, in

@@ -1,0 +1,54 @@
+556 
+Elastic Collisions 
+§133 
+parameters defined above. On calculating the residue of the function (133.9) 
+at its pole Ε = c and comparing with (128.11), we find 
+7 I - 7 - W 
+(133.13) 
+T h e second term is a small correction to the first, since κίο^κα 
+<ζ 1. 
+Without this correction, Ao
+2 = 2κ, i.e. 
+χ = V(2K)e-«, 
+φ = —2L- = 
+/ f — , 
+(133.14) 
+\/(4π)?' 
+\/ 2π 
+r 
+corresponding to the normalization that would occur if (133.14) were valid 
+in all space. 
+We shall briefly discuss resonance in scattering with non-zero orbital 
+angular momenta. T h e expansion of the function gi(k) begins with a term 
+~k~2l\ retaining the first two terms in the expansion, we write the partial 
+scattering amplitude as 
+/ ' = - , „ 
+* 
+.,> 
+(133.15) 
+bE-\ — €+£)+*£ 
+where b and € are two constants, with b > 0 (see below). T h e case of resonance 
+corresponds to an anomalously low value of the coefficient of E~l, i.e. an 
+anomalously small e. However, since Ε is small, the term bzE~l may still 
+be large in comparison with k. 
+If € < 0, the denominator in the expression (133.15) has a real root 
+Ε ^ — 
+so that e is a discrete energy level (with angular momentum /),f 
+but in contrast to resonance in ί-wave scattering the amplitude (133.15) is 
+never large compared with a; the amplitude of resonance scattering with 
+angular momentum / + 1 is only of the same order of magnitude as that of 
+non-resonance scattering with angular momentum /. 
+If c > 0, however, the amplitude (133.15) becomes of the order of \jk 
+in the region Ε ~ €, i.e. large compared with a. T h e relative width of this 
+region is small: ΔΕ/e ~ (ha)21*1. 
+Thus in this case there is a sharp resonance. 
+This type of resonance scattering occurs because a positive level with / Φ 0, 
+though not a true discrete level, is quasi-discrete: owing to the presence 
+of the centrifugal potential barrier, the probability that a particle of low 
+energy will escape from this state to infinity is small, so that the "lifetime'' 
+of the state is long (see §134). This is the reason why resonance scattering 
+with / Φ 0 is different in nature from that in the s state, where there is no 
+centrifugal barrier. The denominator in (133.15) with e > 0 vanishes when 
+f For €<0, and £ close to |c), 
+/, »(_t)»+i|c|'/*(£:+|c|). 
+A comparison with (128.17) shows that 6 > 0 . 

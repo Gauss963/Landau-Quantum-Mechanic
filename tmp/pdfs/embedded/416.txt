@@ -1,0 +1,55 @@
+§100 
+The classification of molecular vibrations 
+399 
+executing small vibrations can be written 
+Ε = \ Σ m^u^+i Σ kikuiUk> 
+(100.1) 
+where mxkt kik are constant coefficients, and the ui are the components of 
+the vector displacements of the particles from their equilibrium positions 
+(the suffixes i, k denumerate both the components of the vector and the 
+particles). By a suitable linear transformation of the quantities uit 
+we can 
+eliminate from (100.1) the coordinates corresponding to translational motion 
+and rotation of the system, and take the vibrational coordinates in such a 
+way that both the quadratic forms in (100.1) are transformed into sums of 
+squares. Normalizing these coordinates so as to make all the coefficients 
+in the expression for the kinetic energy unity, we obtain the vibrational energy 
+in the form 
+Ε = * Σ QJ+\ 
+Σ ω β* Σ QJ. 
+(100.2) 
+\J0L 
+OK 
+% 
+T h e vibrational coordinates Q^i are said to be normal; the ωχ are the fre­
+quencies of the corresponding independent vibrations. It may happen that 
+the same frequency (which is then said to be multiple) corresponds to several 
+normal coordinates; the suffix α to the normal coordinate gives the number 
+of the frequency, and the suffix i = 1, 2, ... , / a numbers the coordinates 
+belonging to a given frequency (fa being the multiplicity of the frequency). 
+T h e expression (100.2) for the energy of the molecule must be invariant 
+with respect to symmetry transformations. 
+This means that, under any 
+transformation belonging to the point symmetry group of the molecule, the 
+normal coordinates Q*u i = 1, 2, ...,/« (for any given a) are transformed 
+into linear combinations of themselves, in such a way that the sum of the 
+squares Σ Qai2 
+remains unchanged. In other words, the normal coordinates 
+belonging to any particular eigenfrequency of the vibrations of the molecule 
+give some irreducible representation of its symmetry group; the multiplicity 
+of the frequency determines the dimension of the representation. 
+T h e 
+irreducibility follows from the same considerations as were given in §96 for 
+the solutions of Schrodinger's equation. T h e equality of the frequencies 
+corresponding to two different irreducible representations would be an 
+improbable coincidence. A reservation is again necessary: since the normal 
+coordinates are by their physical nature real quantities, two complex 
+conjugate representations correspond physically to one eigenfrequency of 
+twice the multiplicity. 
+These considerations enable us to carry out a classification of the eigen-
+vibrations of a molecule without solving the complex problem of actually 
+determining its normal coordinates. T o do so, we must first find (by the 
+method described below) the representation given by all the vibrational 
+coordinates together, which we shall call the total vibrational representation; 
+this representation is reducible, and on decomposing it into irreducible parts 
+we determine the multiplicities of the eigenfrequencies and the symmetry 

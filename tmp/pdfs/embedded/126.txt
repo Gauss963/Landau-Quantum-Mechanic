@@ -1,0 +1,57 @@
+where δ, is a constant, called the phase shift, and the common factor is chosen 
+in accordance with the normalization of the wave function on the "&/27Γ 
+scale".% T h e constant phase shift δ/ is determined by the boundary con­
+dition (RM is finite as r 
+0); to do this, the exact Schrodinger's equation 
+must be solved, and δ/ cannot be calculated in a general form. T h e phase 
+shifts δ; are, of course, functions of both / and ky and are an important 
+property of the eigenfunctions of the continuous spectrum. 
+t As we shall show in §124, the field must decrease more rapidly than 1/r. 
+t T h e term — \lit in the argument of the sine is added so that hi = 0 when the field is 
+absent. Since the sign of the wave function as a whole is not significant, the phase shifts hi 
+are determined to within ntr (not 2nn). 
+Their values may therefore always be chosen in the 
+range between 0 and π. 
+§33 
+Spherical waves 
+109 
+T h e asymptotic expression for these functions is 
+Rkl± « Ae^-t'WIr. 
+(33.17) 
+Near the origin, it has the form 
+Rkl* * A^^}Lr-^x. 
+(33.18) 
+We normalize these functions so that they correspond to the emission (or 
+absorption) of one particle per unit time. 
+T o do so, we notice that, at large 
+distances, the spherical wave can be regarded as plane in any small interval, 
+and the current density in it is j = νψψ*, where ν = khjm is the velocity of a 
+particle. 
+T h e normalization is determined by the condition §jdf= 
+1, 
+where the integration is carried out over a spherical surface of large radius r, 
+i.e. j jr2 
+do = 1, where do is an element of solid angle. If the angular func­
+tions are normalized as before, the coefficient A in the radial function must 
+be put equal to 
+A = \/Vv = V(mlkh). 
+(33.19) 
+An asymptotic expression similar to (33.12) holds, not only for the radial 
+part of the wave function of free motion, but also for motion (with positive 
+energy) in any field which falls off sufficiently rapidly with distance.! 
+At 
+large distances we can neglect both the field and the centrifugal energy in 
+Schrodinger's equation, and there remains the approximate equation 
+r 
+dr
+1 
+T h e general solution of this equation is 
+RU 
+* 2 s i n ( * r - i f a + 8 , ) t 
+(
+3
+3 
+2
+Q
+) 
+r 

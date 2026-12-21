@@ -1,0 +1,69 @@
+§74 
+X-ray terms 
+279 
+For / = 1, 2, 3 this formula gives respectively, after rounding to the nearest 
+integer, the correct values 5, 21, 58. F o r / = 4, formula (73.3) gives Ζ = 124; 
+this means that£ electrons should first appear only in the 124th element. 
+§74. X-ray t e r m s 
+T h e binding energy of the inner electrons in the atom is so large that, if 
+such an electron makes a transition into an outer unfilled shell (or is removed 
+from the atom), the excited atom (or ion) is mechanically unstable with 
+respect to ionization, which is accompanied by the reconstruction of the 
+electron envelope and the formation of a stable ion. However, because of the 
+comparatively weak interaction between the electrons in the atom, the prob­
+ability of such a transition is comparatively small, so that the lifetime τ of 
+the excited state is long. Hence the "width" Η/τ of the level (see §44) is so 
+small that it is reasonable to regard the energies of an atom with an excited 
+inner electron as discrete energy levels of "quasi-stationary*' states of the 
+atom. These levels are called X-ray terms."f 
+T h e X-ray terms are primarily classified according to the shell from which 
+the electron is removed, or in which, as we say, a hole is formed. 
+Where 
+the electron goes has almost no effect on the energy of the atom, and hence 
+is unimportant. 
+T h e total angular momentum of the set of electrons occupying any shell 
+is zero. When one electron has been removed, the shell acquires some 
+angular momentum j . For the (n, /) shell, the angular momentum j can 
+take the values / ± £ . 
+T h u s we obtain levels which might be denoted by 
+lsl/t, 2s1/t, 2p1/2t 2pz/2,where 
+the value of j is added as a suffix to the 
+letter giving the position of the hole. It is usual, however, to employ special 
+symbols as follows: 
+1*1/1 
+2*1/1. 
+2pi/T 
+2pz/2 
+Zpl/2 
+Zpz/2 
+3d9/2 
+3ds/2 
+... 
+Κ 
+Li 
+Ln 
+Lm 
+Mi 
+Mn 
+Mm 
+Mry 
+My 
+T h e levels with η = 4, 5, 6 are similarly denoted by the letters N, O, P . 
+Levels with the same η (denoted by the same capital letter) lie close together 
+and at a distance from levels with a different n. 
+T h e reason for this is that, 
+owing to the relative nearness of the inner electrons to the nucleus, they are 
+in the almost unscreened field of the nucleus, and hence their states are 
+hydrogen-like; the energy is, to a first approximation, — Z2/2n2 (in atomic 
+units), i.e. depends only on n. If relativistic effects are taken into account, 
+terms with different j are separated (cf. the discussion in §72 of the fine 
+structure of the hydrogen levels), such as, for example, L\ and L\\ from L m , 
+and Mi and Mn 
+from Mm 
+and Miy. 
+These pairs of levels are said to be 
+relativistic doublets. T h e separation of terms with different / and the same j 
+(for instance Lx and L n, Ml and Mn) 
+is due to the deviation of the fiefd in 
+f The name is due to the fact that transitions between these levels cause the emission of 
+X-rays by the atom. 

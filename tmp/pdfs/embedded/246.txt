@@ -1,0 +1,75 @@
+§61 
+The principle of indistinguishability of similar particles 
+229 
+Let us consider a system composed of Ν identical particles, whose mutual 
+interaction can be neglected. 
+Let φν φ2,... 
+be the wave functions of the vari­
+ous stationary states which each of the particles separately may occupy. 
+The state of the system as a whole can be defined by giving the numbers of 
+the states which the individual particles occupy. 
+T h e question arises how 
+the wave function φ of the whole system should be constructed from the 
+functions φν φ2} ... . 
+Let pvp2} 
+... ipN 
+be the numbers of the states occupied by the individual 
+particles (some of these numbers may be the same). For a system of bosons, 
+the wave function φ{ξ\> 
+^ 2 , 
+· · · > €N) is given by a sum of products of the form 
+Φ^ίύΦ%{ίύ~Φ,3(ίΝ). 
+(61.1) 
+with all possible permutations of the different suffixes pvp2, 
+... ; this.sum 
+clearly possesses the required symmetry property. 
+For example, for a 
+system of two particles in different states (p\ Φ 
+pi), 
+Wfi.fi) =  [Φ, (&)Φ, 
+((ύΦ9 (fi)]/V2. 
+(61.2) 
+ι 
+a 
+ι 
+ι 
+T h e factor \j V2 is introduced for normalization purposes; all the functions 
+Φι* <^2» ···
+ 
+a
+re orthogonal and are supposed normalized. 
+In the general case of a system containing an arbitrary number Ν of 
+particles, the normalized wave function is 
+/IV, W ?
+1 
+\ 1/2 ^ 
+* w 
+- 
+= ( 
+j v ? " " )
+ 
+Σ
+ < Μ ω < Μ ω . . . 
+(6i.3) 
+where the sum is taken over all permutations of the different 
+suffixes 
+/>i. p2f ·· . Ρ Ν and the numbers Ν χ show how many of these suffixes have the 
+same value i (with Σ Λ
+7
+Ζ = Λ
+Γ). In the integration of \φ\
+2 over flt ξ2, 
+£.v, 
+all terms vanish except the squared modulus of each term of the sum;f 
+since the total number of terms in the sum (61.3) is evidently 
+N\INi\N2
+]. 
+the normalization factor in (61.3) is obtained. 
+For a system of fermions, the wave function φ is an antisymmetrical 
+combination of the products (61.1). For a system of two particles we have 
+Φ(ξι, ft) = [ΦΡ,{ξύΦρ,(ξ2)-φρ,(ξ2)Φρ,(ξύ)ΐν2. 
+(61.4) 
+For the general case of Λ
+τ particles, the wave function can be written in the 
+t T h e integration over ξ is conventionally understood in §§63-65 as including integration 
+over the coordinates and summation over a . 

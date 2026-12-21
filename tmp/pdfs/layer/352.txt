@@ -1,0 +1,30 @@
+§87 Matrix elements for the diatomic molecule 335
+(corresponding to a vector) and the appropriate change in the quantum-
+number notation; from (82.4), .\ is equal to the ¢-component of the total
+angular momentum K. Using the relation (107.1) between the components
+of a spherical tensor of rank one and the Cartesian components of a vector,
+and the values of the 3j-symbols from Table 9 (§106), we obtain the following
+expressions for the matrix elements diagonal with respect to A:
+2K+1
+(KAIAInKA) = A [EEA (wld nA),
+(87.2)
+, . [K2-A2,
+én’, K=1, AJAInKA) = if cw Aland),
+and for those not diagonal with respect to A,
+<n’'KA| AlnK, A-1>
+_ [OKAINK+ANK-A+IP ag iain AW
+- Re <n’A|A,+iA,|n, A-1),
+<n'KA|Aln, K-1, A-1)
+= [ikea any dn’A|A,+iA,|n, A-1), (87.3)
+dn, K-1, Aj AlinK, A-1)
+- [ie-aenaey ent AAg+iA,|n, A=1).
+The remaining non-zero elements are found from these by means of the
+Hermitian property of the reduced matrix elements:
+<nKA|Aln'K'A’) = (n'K'A'|AlnKA)*,
+and of the matrix elements in the coordinates é, 7, ¢,
+(nA|A,-iA A’) = Gn’A'|AgtiA,|nAy*,
+(nA|Adn’A’) = QnA’ |AdnAy*.
+The following are the particular formulae for the matrix elements of the
+vector A = n, a unit vector along the axis of the molecule. In this case,
+we have simply A, = A, = 0, A, = 1, and in the coordinates ¢, n, ¢ only
+the diagonal elements non-zero, <nA|A,|nA) = 1. The reduced matrix

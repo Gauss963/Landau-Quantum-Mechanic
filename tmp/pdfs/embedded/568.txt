@@ -1,0 +1,77 @@
+§132 
+The scattering of slow particles 
+551 
+equation (132.1) for the function χ = rR0 
+becomes 
+d2X 
+1 dx 
+— + - - £ + x « 0. 
+dx2 
+JC dx 
+The general solution of this equation is 
+χ = Λ/οΜ + ΒΝοΜ. 
+where J0 
+and N0 are the Bessel functions of the first and second kinds. The condition χ = 0 
+for r β 0 gives 
+AjB = - Λτ
+0(2*<Ι)/7Ο(2*Λ). 
+The region β < r < 1/A corresponds to χ <^ 1 (it is assumed, of course, that ακ cxp( — Xjak) 
+< 1; here 
+χ % Λ + Β- log iyx = Λ + 
+log »cey 
+, 
+π 
+π 
+πα 
+where γ = e c = 1-78 ... (C is Euler's constant). This expression corresponds to formula 
+(132.3), and from the values of cx and ct thus obtained we find the scattering amplitude 
+/ = -
+«
+^ + 21og«ey^ 
+- 
+r/T 
+x
+p V o ( 2 « f l ) " l o g «ey/o(2*fl)l 
+7o(2icfl)L 
+η 
+J 
+In the limit κβ < 1 , / = 20***, in accordance with the Born approximation (126.14). 
+For 
+κα > 1 we have / = — 2Λ log 
+K t f y. 
+» 
+PROBLEM 6. 
+Determine, in the second approximation of perturbation theory, the scattering 
+amplitude in the limit of low energies (I. Ya Pomeranchuk 1948). 
+SOLUTION. 
+For k -+0 the integral in the second term of (130.13) becomes 
+_p^CV_ d 3 A„ . _JJt/(r)t/(rV*"-"-'')^i.'d^dK' 
+._ 2 f f 2fft/(r)i;(r-) d y d F, ; 
+JJ 
+Ι'-'Ί 
+here we have used the formula 
+f ,·.•.(.-., 
+L_-
+J 
+A*(2ir)»~|r-r'r 
+see Fields, §51. T h u s the scattering amplitude is 
+_.=_[ uavJjL)' 
+f f H l H p d K d r . 
+Ο) 
+2*A*J 
+JJ 
+For a central field, this formula gives 
+/ - - | L j l/,t d' + ^ J J Vi'Mry* 
+^ . r' dr'. 
+T h e second term in (1) is always positive (as is clear from the original form of the integral in 
+k-space). In a repulsive field (U > 0), the first Born approximation therefore always gives too 
+high a value, and in an attractive field (U < 0) too low a value, for the scattering cross-section 
+at low energies. 
+PROBLEM 7. 
+Determine the energy dependence of the scattering amplitude for slow particles in 
+the two-dimensional case. 
+SOLUTION. 
+The wave function at large distances in the two-dimensional case is given by (1) in 
+§124, 
+Problem. Arguments similar to those for the three-dimensional case show that the main 
+contribution to the scattering at low energies comes from the state with m = 0, so that the scattering 

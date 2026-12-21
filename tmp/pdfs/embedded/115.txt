@@ -1,0 +1,87 @@
+98 
+Angular Momentum 
+§30 
+and it can be formally demonstrated from the commutation rule L λΡ - PL* 
+= 0 by the same method as in deriving (29.3) from (29.2). 
+There are specific parity selection rules for the matrix elements of various 
+physical quantities. Let us first consider scalars. Here we must distinguish 
+true scalars, which are unchanged by inversion, from pseudoscalars, 
+which 
+change sign, for instance the scalar product of an axial and a polar vector 
+T h e operator of a true scalar/ commutes with P\ hence it follows that, if the 
+matrix of Ρ is diagonal, then the matrix of / is diagonal also as regards the 
+parity suffix, i.e. the matrix elements are zero except for transitionsg 
+g and 
+u 
+u (where g and u denote even and odd states respectively). 
+For the 
+operator of a pseudoscalar quantity, we have Pf = - / P ; the operators Ρ and 
+/ anticommute. 
+T h e matrix element of this equation for a transition g 
+g is 
+Pggfgg 
+— 
+"J99P991
+ 
+a n c
+* so fgg 
+= 0 since Pgg 
+= 1. Similarly we find that 
+fuu = 0. Thus, in the matrix of a pseudoscalar quantity, only those elements 
+can be different from zero* which correspond to transitions with change of 
+parity. The selection rules for the matrix elements of scalars are therefore : 
+true scalars 
+ρ -> ρ, u -+ u: 
+) 
+(30.4) 
+pseudoscalars 
+g -> u, u 
+g. 
+j 
+These rules can also be obtained directly from the definition of the matrix 
+elements. 
+Let us consider, for example, the integral fug 
+= J Φη*ίΦ9 d?» 
+where the function ψ9 is even and φη odd. When all the coordinates change 
+sign, the integrand does so if/is a true scalar; on the other hand, the integral 
+taken over all space cannot change when the variables of integration are 
+renamed. Hence it follows that fug 
+= 
+- / u ? , i.e./u? = 0. 
+We can similarly derive selection rules for vector quantities. Here it must 
+be recalled that ordinary (polar) vectors change sign on inversion, while 
+axial vectors (such as the angular momentum vector, which is the vector 
+product of the two polar vectors ρ and r) are unchanged by inversion. 
+The 
+selection rules are found to be: 
+polar vectors 
+ρ -> u, u 
+P: 
+) 
+(30.5) 
+axial vectors 
+g -+ g, u -> u. 
+J 
+Let us determine the parity of the state of a single particle with angular 
+momentum /. 
+T h e inversion transformation (x 
+—x>y -> —y, ζ -+ —z) 
+is, in spherical polar coordinates, the transformation 
+r 
+r, 
+θ 
+π—β, 
+φ 
+n+φ. 
+(30.6) 
+The dependence of the wave function of the particle on the angle is given by 
+the spherical harmonic Y j m, which, apart from a constant that is here 
+unimportant, has the form Pj
+m(cos 8)eim+. 
+When φ is replaced by π + φ, 
+the factor eim* is multiplied by ( — l )
+m, and when θ is replaced by π — θ, 
+P/
+m(cos Θ) becomes P /
+m( - c o s Θ) = (-\)l-mPim(cos 
+Θ). T h u s the whole 

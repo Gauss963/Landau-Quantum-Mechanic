@@ -1,0 +1,34 @@
+§108 6j-symbols 445
+Since in each ‘‘contraction’’ a pair of numbers m is involved, we must
+consider products of an even number of 3j-symbols in constructing the
+complete scalar. The contraction of the product of two 3j-symbols gives,
+owing to their orthogonality, the trivial result
+> ( ed *)( ak 28) = 1ypeieiememem
+m, mz m3 —m, —m2 — m3,
+mumums
+_ > (” je PV aa;
+my me msg, ,
+mumams
+here we have used the equation m,+m2+m3 = 0 and formulae (106.6) and
+(106.12). The smallest number of factors needed to form a non-trivial scalar
+is therefore four.
+In each 3j-symbol the three numbers j form a closed triangle. Since
+each number j must appear in the “‘contraction” in two 3j-symbols, it is clear
+Fic. 45
+that in the construction of a scalar from the products of four 3j-symbols
+there are six numbers j forming the edges of an irregular tetrahedron (Fig. 45),
+one face of which corresponds: to each 3j-symbol. In defining the required
+scalar it is customary to use a certain condition as regards the contraction
+process, given by the formula
+(rea D(-yevem ( aA he *),
+Ja is i) ot —m, —m, —ms
+x (2 Js Js yc Je *)( Ja Js Js ). (108.2)
+mm, —ms me/ \mg mz —me/ \—mq ms ms,
+The summation here is over all possible values of all the numbers m; however,
+since the sum of the three m in every 3j-symbol must be zero, only three of the
+six m are in fact independent. The quantities defined by the formula (108.2)
+are called 6j-symbols or Racah coefficients.t
++ The notation
+,
+W(jrjajajsiisie) = (- aa 4 al
+1s also used in the literature.

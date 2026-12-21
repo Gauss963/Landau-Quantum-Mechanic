@@ -1,0 +1,43 @@
+§104 Interaction between the vibrations and the rotation of the molecule 421
+Owing to the complete formal analogy between this expression and the Hamiltonian (103.1),
+the problem under consideration is equivalent to that of finding the energy levels of an
+asymmetrical top, the only difference being that here the sum of the coefficients A+B+C=0,
+and the angular momentum can have half-integral values also. For these the calculations must
+be done afresh by the same method, but for integral J we can use the results of Problems 3
+to 5, obtaining the following values for the energy displacement AE for the first few values
+of J:
+Jal: \E=-4,-B,-C;
+ME = + RAE+ B+ C2) 2);
+J=2: SE =34,3B,3C,+ (6-2+B+C)].
+For J = 3/2 the energy levels remain doubly degenerate, in accordance with Kramers’
+theorem (§60).
+§104. The interaction between the vibrations and the rotation of the
+molecule
+Hitherto we have regarded the rotation and the vibrations as independent
+motions of the molecule. In reality, however, the simultaneous presence of
+both motions results in a peculiar interaction between them (E. Teller,
+L. Tisza and G. Placzek 1932-33).
+Let us start by considering linear polyatomic molecules. A linear molecule
+can execute vibrations of two types (see the end of §100): longitudinal'vibra-
+tions with simple frequencies and transverse ones with double frequencies.
+We shall here be interested in the latter. A molecule executing transverse
+vibrations has in general some angular momentum. This is evident from
+simple mechanical considerations,t but it can also be shown by a quantum-
+mechanical discussion. The latter also enables us to determine the possible
+values of this angular momentum in a given vibrational state.
+Let us suppose that some one double frequency w, has been excited in
+the molecule. The energy level with the vibrational quantum number z,
+is (v,+1)-fold degenerate. To this level there correspond the v,+1 wave
+functions
+Prayea, = constant x e72"'Cn't Qan)i2Hy, (CaQat) Hg (CaQaa)s
+where v,;+U,2 =U, or any independent linear combinations of them.
+The total degree (in Q,, and Q,, together) of the polynomial by which the
+exponential factor is multiplied is the same in all these functions, and is equal
+to v,. It is evident that we can always take, as the fundamental functions,
+linear combinations of the functions 4, of the form
+Poata = constant x e7€2'(Gar'+ Qan9/? [(Qq +i Daa) "a*2"/2( Qn
+aa)!" W24 ... J.
+(104.1)
+The square brackets contain a determinate polynomial, of which we have
++ For example, two mutually perpendicular transverse vibrations with a phase difference
+of $7 can be regarded as a pure rotation of a bent molecule about a longitudinal axis

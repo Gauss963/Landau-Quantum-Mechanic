@@ -1,0 +1,45 @@
+292 
+The Atom 
+§77 
+Calculation gives 
+jBx« = J<f(6Hi
+2+6n1|m| + m H 6 n 1+ 3 | m | + 2)/^. 
+d, 
+=M17n*-9m*+19)<f. 
+(77.9) 
+The expression for β 2α) is obtained by replacing nx by 
+and changing the 
+sign. 
+In the second approximation we have, by the general formulae of perturba­
+tion theory, 
+16 n ^ 
+β^-β^η,') 
+T h e integrals appearing in the matrix elements (f
+ 2) B l f I l. are calculated in § f 
+of the Mathematical Appendices. T h e only non-zero elements are 
+( ^ - , , η , - ι - ( Η η ι- ι Λ - -2(2« 1+|m|)V[« l(« 1+|«|)]/*
+i, 
+(Γ)»,.»,-» = (i*)-,-*.., = vl»i(«H-lX«i+IH)(«i+IH-l)]/A 
+The differences occurring in the denominators are 
+As a result of the calculations we have 
+the expression for j9 2
+( 2) is obtained by replacing 
+by 
+Combining the 
+expressions obtained and substituting in the relation 
+= 1, we have 
+the equation 
+Solving by successive approximations, we have in the second approximation 
+for the energy Ε = — £ €
+2 the expression 
+£ = - ^ + | < f „ ( n i- n 2 ) - ^ [ 1 7 n « - . 3 ( n 1 - n 2 )
+2 - 9 m H 1 9 ] . 
+(77.8) 
+2/r 
+16 
+The second term is the already familiar linear Stark effect, and the third is 
+the required quadratic effect (G. Wentzel, I. Waller and P. Epstein 1926). 
+We notice that this quantity is always negative, i.e. the terms are always 
+displaced downwards by the quadratic effect. T h e mean value of the dipole 
+moment is obtained by differentiating (77.8) with respect to the field; in the 
+states with it\ = nz it is 

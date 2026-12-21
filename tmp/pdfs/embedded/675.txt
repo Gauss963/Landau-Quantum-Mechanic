@@ -1,0 +1,50 @@
+658 
+Mathematical Appendices 
+§c 
+T h e calculation of the normalization integral for the associated Legendre 
+polynomials is easily effected by a similar method. We write [ΡΓ(μ)]2 as a 
+product of the expressions (c.3) and (c.4), and integrate l-m 
+times by parts; 
+the result is 
+It is also easily seen that the functions Pj" with different / (and the same m) are 
+orthogonal: 
+J P J W / V ) άμ = 0, 
+l Φ /'. 
+(c.9) 
+-1 
+T h e calculation of the integrals of products of three Legendre polynomials is 
+discussed in §107. 
+T h e following addition theorem holds for Legendre polynomials. Let y be 
+the angle between two directions defined by the spherical angles 0, φ and 
+θ', φ': cos y = cos θ cos θ' + sin θ sin θ' cos (φ - φ'). T h e n 
+P z(cos y) = Pj(cos 0)P/(cos 0') 
++ V 2 ^ ~ M) ; P R ( c o s 0)Pr(cos A') cos m(φ-φ,). 
+(c.10) 
+^ 
+(/ + m)! 
+m - l 
+v
+ 
+' 
+This theorem can also be written in terms of the spherical harmonic functions 
+defined by (28.7): 
+P
+,
+(
+n·
+n
+<) 
+= zTTl 2 W*')YJP)- 
+(cii) 
+w «• — I 
+Here η and n' are two unit vectors, and Yim(n) denotes the spherical har­
+monic function of the polar angle and azimuth of the direction of η relative to 
+a fixed system of coordinates. 
+If equation (c. 10) is multiplied by P*(cos Θ) and integrated over do = 
+sin θ άθ άφ, the integration with respect to φ gives zero for all terms on 
+the right that contain factors cos m(φ-φ') \ using (c.6) and (c.7), we obtain 
+J p , ( c o s y ) P | . ( c o s 0)do = S „ , - ± ^ P , ( c o s 
+θ'). 
+ί [ΡΓ(μ)]2 άμ = - 2 — iLtHUl. 
+(C.8) 
+-ι 

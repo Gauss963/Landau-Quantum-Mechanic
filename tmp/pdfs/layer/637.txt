@@ -1,0 +1,31 @@
+620 Inelastic Collisions §147
+Depending on whether the angle 25 -- « is in the first, second, third or
+fourth quadrant, the energy dependence of the cross-section described by
+this formula has the forms shown in Fig. 50a, b, c, d. In every case there are
+two branches lving on either side of a common vertical tangent.
+alt
+(o)
+Lie
+bd)
+cd !
+I
+i
+(e)
+Y
+es 2
+ake
+Fic. 50
+In the integration of the expressions (147.9) with respect to 0, the integrals
+of the second terms contain a non-zero contribution only from the isotropic
+part of the amplitude f,(6), the s-wave partial elastic scattering amplitude
+(e?44,—1)/2ike. We thus obtain for the total elastic scattering cross-section
+near the threshold
+sin? 59 for E>E,,
+= 1-2 -E.
+oar 2A VIE El) x cos 59 for E> Ey
+\ (147.10)
+This has the form (a) or (b) in Fig. 50, for positive and negative sin 59 cos 59
+respectively.
+Thus the existence of a reaction threshold leads to a characteristic singu-
+larity in the energy dependence of the elastic scattering cross-section. If
+the particles have spin, of course, the formulae are quantitatively different,

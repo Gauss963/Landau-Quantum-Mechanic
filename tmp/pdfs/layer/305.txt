@@ -1,0 +1,44 @@
+288 The Atom §76
+Soution. In a field symmetrical about the z-axis we have 24; éx? = 64/dy? = a,
+#662? = —2a, the remaining second derivatives being zero. The quadrupole energy
+operator (76.8) is
+a
+aaah Ye
+Replacing the operators by their eigenvalues, we obtain for the displacement of the levels
+FOr Quy 20:8
+=o 2 2
+Em aU + 300)
+Prosem 4. Calculate the polarizability of the hydrogen atom in the ground state.
+SoLtTION. Owing to the spherical symmetry of the s state, the polarizability tensor is a
+scalar (aix = a5,t), for which we have, according to (76.5),
+the dipole moment of the electron is d: = ez, and Ey is the energy of the ground state. We
+define an auxiliary operator 6 by
+where m is the electron mass. Then zox = (im/h?)(Ey—Ex)box, and
+ime’
+ro
+> sorbso = Pe ab ew oy
+To calculate this quantity, we need only know the result of applying 5 to the wave function
+Yolr).
+According to (9.2),
+m db im
+= ey, = (Hb bBo.
+zh0 ; Pra r ( )o.
+Denoting the function 6 yy by 6(r) o and noticing that yp satisfies the equation Hye = Eos,
+where H = —h?A/2m+ U(r), we obtain for b(r) the differential equation
+40d + Vb.T yo = izpo.
+By substituting 6 = f(r) cos 6 (where @ is the polar angle in spherical polar coordinates and
+z =r cos 8), this becomes
+(2)
+Its solution must satisfy the condition that fq is finite as r +O and as r > oo.
+For the ground state of the hydrogen atom, Jo = (1/-/2an%) exp(—r/as), where ap = ft/me?
+is the Bohr radius. The solution of equation (2) which satisfies the condition stated is
+f{ = —iras(ag+}r). From formula (1) we now havet
+a= Zot cost )oo = eee = past.
+Prostem 5. Calculate the polarizability of an electron in a bound ¢ state in a potential
+well with force range @ such that ax < 1, with « = /(2m|Ey|)/h and Ey the electron binding
+energy
+SoivTiox. From the condition ax < 1, in calculating the matrix element (2b)gg we can
+neglect the region within the well, and use in all space the wave function
+vor Ie
+t This result will be derived by a different method in §77.
+r

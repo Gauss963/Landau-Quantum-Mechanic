@@ -1,0 +1,48 @@
+144 
+Perturbation Theory 
+§40 
+where 
+/>-« - / . Λ 0 + / Λ 
+Substituting here Ψη
+α) 
+= Σ α^Ύ^», 
+with a k n
+a ) determined by formula 
+(40.9), it is easy to obtain the required expression 
+\Ln(wkm—ω) 
+h(wkn+w)J 
+This formula is applicable if none of its terms becomes large, i.e. if none of 
+the frequencies ω* η, a>*m is too close to ω. For ω = 0 we return to formula 
+(38.12). 
+In all the formulae given here, it is understood that there is only a discrete 
+spectrum of unperturbed energy levels. 
+However, these formulae can be 
+immediately generalized to the case where there is also a continuous spectrum 
+(as before, we are concerned with the perturbation of states of the discrete 
+spectrum); this is done by simply adding to the sums over the levels of the 
+discrete spectrum the corresponding integrals over the continuous spectrum. 
+Here it is necessary for the denominators co^ nicu in formulae (40.9), (40.11) 
+to be non-zero when the energy Ek
+i0) 
+takes all values, not only of the discrete 
+but also of the continuous spectrum. 
+If, as usually happens, the continuous 
+t More precisely, if none is so small that the quantities 
+are no longer small compared 
+with unity. 
+Substituting in (40.5) and integrating, we obtain the following expression for 
+the expansion coefficients of the wave functions: 
+Fkne*wkn-«M 
+« 
+. 
+(40.9) 
+h(wkn—w) 
+h(wkn+w) 
+These expressions are applicable if none of the denominators vanishes,! i.e. 
+if for all k (and the given n) 
+Ek<°>-£n<°> Φ ±Αω. 
+(40.10) 
+In a number of applications it is useful to have expressions for the matrix 
+elements of an arbitrary quantity / , defined with respect to the perturbed 
+wave functions. 
+In the first approximation we have 

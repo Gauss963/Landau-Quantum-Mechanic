@@ -1,0 +1,44 @@
+§39 The secular equation 141
+with respect to the suffixes n, n’ (belonging to the same group of functions of a degenerate
+level), and the diagonal elements Veq, Var are equal to the corresponding corrections
+E,0), Ey), ... in the first approximation.
+‘Let us consider a perturbation of the eigenfunction ya!®, so that in the zeroth approxima-
+tion E = Ex, cn!) = 1, cm(®) = O for m # n. Inthe first approximation E = Ex!) + Von,
+ea = 14¢q(, cq = Cull), We write out from the system (38.4) the equation with k # m,n’,...,
+retaining in it terms of the first order:
+(ESE? = Vinca? = Views
+whence
+64% = Vani E Ey") foe h gh mn’, Oy
+Next we write out the equation with k = n’, retaining in it terms of the second order:
+EM eg me Vigra ey OE Verne
+(the terms with m = n,n’, ... are omitted in the sum over m), Substituting E.() = Vyq and
+the expression (1) for ¢m'!), we obtain for n’ #
+co dy Peet (2)
+EO-E”
+(In this approximation the coefficient cn!) is zero.) Formulae (1) and (2) determine the
+correction a) = Een‘ ¥m( to the eigenfunctions in the first approximation.t
+Finally, writing out the second-order terms in equation (38.4) with k = n, we obtain for
+the second-order corrections to the energy the formula
+Q)
+which is formally identical with (38.10).
+Prostem 3. At the initial instant ¢ = 0, a system is in a state {") which belongs to a
+doubly degenerate level. Determine the probability that, at « subsequent instant f, the
+syatem will be in the state y3!° with the same energy; the transition occurs under the action
+of a constant perturbation.
+SoLution. We form the correct functions in the zeroth approximation,
+bmcdbiteden VW sch tety
+where ¢,, (9; €;', ¢" are two pairs of coefficients determined by formulae (2) of Problem 1
+(for brevity, we omit the index ‘ on all quantities).
+Converzely,
+1 ety
+The functions ¢ and ¢’ belong to states with perturbed energies E+E and E+E”, where
+E" and £0)’ are the two values of the correction (1) in Problem 1. On introducing the time
+factors we pass to the time-dependent wave functions:
+met
+y= ey be cay ME ty
+ae ety
++ Note that the condition for the quantities (1) and (2) to be small (and therefore the condi-
+tion for this method of perturbation theory to be applicable) again requires the conditions
+(38.9) to be satisfied only for transitions between states belonging to different energy levels.
+Transitions between states belonging to the same degenerate level are taken into account
+exactly (in a certain sense) by the secular equation.

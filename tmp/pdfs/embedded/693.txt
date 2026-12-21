@@ -1,0 +1,218 @@
+676 
+Index 
+Self-adjoint operator, see Self-conjugate 
+operator 
+Self-conjugate operator 
+12 
+Self-consistent field 
+252, 257 - 60, 483 
+Shell model of the nucleus 
+4 8 2 - 9 1 
+Sign of terms 
+331 - 2, 425 
+6/-symbols 
+444 - 9 
+Slow particles 
+elastic scattering of 
+5 4 5 - 6 9 
+inelastic scattering of 
+601 - 3 
+5-matrix 
+512; see also Scattering matrix 
+Spectral terms 
+252, 300 
+Spectrum 
+continuous 
+8, 15 - 19, 567 - 71 
+discrete 
+8 - 1 5 
+of eigenvalues 
+8 
+Spherical Bessel functions 
+107 
+Spherical harmonics 
+91, 656 - 9 
+Spherical tensor 
+441 
+Spherical top 
+413 
+Spin 
+(VIII) 199 ff. 
+commutation relations 
+201 
+components 
+200 
+in magnetic field 
+470 - 2 
+nuclear 
+485 
+operator 
+204 
+total 
+202 
+variable 
+200 
+Spin - axis interaction 
+321 
+Spin - orbit interaction 
+267 - 70, 321, 484, 
+583 - 7 
+Spin - spin interaction 
+267, 270, 326 
+Spinors 
+206 ff. 
+contraction of 
+209 
+metric 
+209 
+multiplication of 
+209 
+symmetrical 
+209 
+and tensors 
+2 1 0 - 15 
+unit 
+209 
+Spur of matrix 
+36 
+Stability of molecules 
+407 - 12 
+Stark effect 
+284 - 99 
+in diatomic molecule 
+337 - 8 
+linear 
+289 
+Stationary states 
+28 
+Statistical weight 
+333 n., 427 n., 607 
+Sum of quantities 
+13 
+Summation theorem 
+634 
+Superposition principle 
+7 
+j-wave scattering 
+546 
+Symmetric term 
+332 
+Symmetrization 
+of functions 
+235 
+of spinors 
+209 - 12 
+Symmetry 
+axis of 
+356 
+bilateral 
+363 
+equivalent 
+363 
+centre of 
+357 
+charge 
+474 
+groups 
+359 IT. 
+Symmetry (cont.) 
+plane of 
+356 
+equivalent 
+363 
+of terms 
+in diatomic molecule 
+300 - 1, 331 - 4 
+in polyatomic molecules 
+398 ff. 
+theory of 
+(XII) 356 ff. 
+transformations 
+356 - 9 
+Tensor 
+antisymmetric unit 
+84 
+forces 
+479 
+irreducible 
+214 
+matrix elements of 
+4 4 1 - 4 
+spherical 
+441 
+Thomas - Fermi method 
+2 6 1 - 6 , 2 7 7 - 9 
+3/-symbols 
+433 - 40 
+Threshold of reactions 
+618 
+Time reversal 
+24, 55, 207 n., 223 - 6, 436 n., 
+455 n., 512, 606 
+Time-reversed states 
+606 
+Top 
+4 1 2 - 2 1 
+asymmetrical 
+4 1 5 - 1 8 
+spherical 
+413 
+symmetrical 
+4 1 4 - 1 5 
+Trace of matrix 
+36 
+Transition 
+frequency 
+31 
+probability, in quasi-classical case 
+1 9 1 - 5 
+Transmission coefficient 
+77 
+in quasi-classical case 
+1 8 2 - 5 
+Transport cross-section 
+519, 581 
+Transposed operator 
+11 
+Tunnel effect 
+179 
+Turning points 
+165 
+Uncertainty 
+principle 
+2 
+relations 
+47 
+for energy 
+157 
+Unitarity condition 
+512 
+complex 
+590 
+Unitary operator 
+36 
+Valency 
+3 0 9 - 16 
+Van der Waals forces 
+342 
+Variational principle 
+58 - 60 
+Vector addition coefficients 
+436 
+Vector model 
+100 
+Velocity, in quantum mechanics 
+4, 55 - 6, 
+457 
+Vibrational 
+angular momentum 
+422 
+coordinates 
+399 
+energy levels 
+405 - 7 
+quantum number 
+319 
+states and rotational states in diatomic 
+molecule 
+3 1 6 - 2 1 , 3 2 3 - 3 1 

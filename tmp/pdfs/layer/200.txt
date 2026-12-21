@@ -1,0 +1,26 @@
+§50 Penetration through a potential barrier 183
+Evaluating the integral, we finally obtain
+In the limiting case r, > 0, this formula becomes
+oN etm IED we g-t00 0,
+‘These formulae are applicable when the exponent is large, i.e. when a/v > 1. This condi-
+tion agrees, as it should, with the condition (49.11) for quasi-classical motion in » Coulomb
+field.
+Prosizm 3. The field U(x) consists of two symmetrical potential wells (I and II in Fig.
+16), separated by a barrier. If the barrier were impenetrable to a particle, there would be energy
+levels corresponding to the motion of the particle in one or other well, the same for both
+wells. The fact that a passage through the barrier is possible results in a splitting of each of
+these levels into two neighbouring ones, corresponding to states in which the particle moves
+simultaneously in both wells. Determine the magnitude of the splitting (the field U(x) is
+supposed quasi-classical).
+x)
+SoLuTion. An approximate solution of Schrddinger’s equation in the field U(x), neglecting
+the probability of passage through the barrier, can be constructed with the quasi-classical
+wave function $9(x) which describes the motion with a certain energy Ey in one well, say I,
+i.e. which is exponentially damped on both sides of this well; the function ¥a(x) is assumed to
+be norm~":zed so that the integral of yo" over well I is unity. When the small probability of
+tunnelling is taken into account, the level Ey splits into levels E, and Ey. The correct zero-
+approximation wave functions corresponding to these levels are the symmetric and anti-
+symmetric combinations of Yg(x) and Ye(—x):
+vals) = Zales) + Yok - 2), im
+1
+vals) = ldots) ol 2)

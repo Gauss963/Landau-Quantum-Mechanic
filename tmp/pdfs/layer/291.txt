@@ -1,0 +1,45 @@
+274 The Atom §73
+The first group is occupied in H and He; the occupation of the second and
+third groups corresponds to the first two (short) periods of the periodic
+system, containing 8 elements each. Next follow two long periods of 18 ele-
+ments each, and a long period containing the rare-earth elements and 32
+elements in all. The final group of states is not completely occupied in the
+natural (and artificial transuranic) elements.
+To understand the variation of the properties of the elements as the states
+of each group are occupied, the following property of d and f states, which
+distinguishes them from s and p states, is important. The curves of the effec-
+tive potential energy of the centrally symmetric field (composed of the electro-
+static field and the centrifugal field) for an electron in a heavy atom have a
+rapid and almost vertical drop to a deep minimum near the origin; they then
+begin to rise, and approach zero asymptotically. For s and p states, the rising
+parts of these curves are very close together. This means that the electron
+is at approximately the same distance from the nucleus in these states. The
+curves for the d states, and particularly for the f states, on the other hand,
+pass considerably further to the left; the classically accessible region which
+they delimit ends considerably closer in than that for the s and p states
+with the same total electron energy. In other words, an electron in the d and f
+states is mainly much closer to the nucleus than in the s and p states.
+Many properties of atoms (including the chemical properties of elements;
+see §81) depend principally on the outer regions of the electron envelopes. The
+above characteristic of the d and f states is very important in this connection,
+Thus, for instance, when the 4f states are being filled (in the rare-earth ele-
+ments; see below), the added electrons are located considerably closer to the
+nucleus than those in the states previously occupied. As a result, these
+electrons have practically no effect on the chemical properties, and all the
+rare-earth elements are chemically very similar.
+The elements containing complete d and f shells (or not containing these
+shells at all) are called elements of the principal groups; those in which the
+filling up of these states is actually in progress are called elements of the inter-
+mediate groups. These groups of elements are conveniently considered separ-
+ately.
+Let us begin with the elements of the principal groups. Hydrogen and
+helium have the following normal states:
+1H: 1s*Syjp aHe : Ist4S,
+(the number with the chemical symbol always signifies the atomic number).
+The electron configurations of the remaining elements of the principal groups
+are shown in Table 3.
+In each atom, the shells shown on the right of the table in the same line
+and above are completely filled. The electron configuration in the shells
+that are being filled is shown at the top, while the principal quantum number
+of the electrons in these states is shown by the figure on the left of the table
+in the same line. The normal states of the whole atom are shown at the bot-

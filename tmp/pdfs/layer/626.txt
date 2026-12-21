@@ -1,0 +1,37 @@
+§145 Breit and Wigner’s formulae 609
+first term appears only if a = 6, and represents the amplitude of potential
+elastic scattering in channel a; the constants 5, are the same as the phases
+§,( which appear in (134.12). The second term in (145.1) corresponds to
+resonance processes. The form of the coefficient of the resonance factor in
+this term is chosen so as to simplify the result of applying the unitarity
+conditions (see below).
+Since we are considering scattering for a given value of the absolute
+magnitude of the orbital angular momentum, a quantity which does not
+change sign under time reversal, the reciprocity theorem (symmetry with
+respect to time reversal) is expressed simply by the symmetry of the ampli-
+tudes fay with respect to the suffixes a and b. Hence it follows that the
+coefficients Mg, must also be symmetrical (May = Moa).
+The unitarity conditions for the amplitudes fap) are
+im foo? = Thefae'foc*; (145.2)
+cf. (144.8). Substituting the expressions (145.1), we find after a straight-
+forward calculation
+Mav® Mav TEMacMpe®
+E-Eo-}T  E—Eot hl (E—Ee)?+30?
+If this equation is satisfied identically for all energies E, we must have first
+of all May = Map*, i.e. the quantities Wap are real. We then find
+Mav = EMacMboe, (145.3)
+i.e. the matrix of coefficients May must be equal to its own square.
+The real symmetrical matrix Map can be brought to diagonal form by a
+suitable orthogonal linear transformation 0. Denoting the diagonal elements
+(eigenvalues) of the matrix by M‘), we can write this transformation in the
+form
+2 UseUpoMav = M55,
+ad
+where the transformation coefficients satisfy the orthogonality relations
+LU acU ge = Bap. (145.4)
+Conversely
+Man = EU caVarM®. (145.5)
+The relations (145.3) give the conditions M“) = (M\))2 for the eigen-
+values M‘), so that these must be zero or unity. If only one of the M‘) is
+different from zero (say :f/() = 1), then (145.5) gives
+Mav = Ura 0, (145.6)

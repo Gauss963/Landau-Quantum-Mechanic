@@ -1,0 +1,51 @@
+6 4 
+Schrodinger's Equation 
+§22 
+a 
+χ 
+FIG. 1 
+In the region 0 < χ < a we have Schrodinger's equation 
+ψ"+(2τηΙ&)Εφ = 0 
+(22.1) 
+(the prime denotes differentiation with respect to x), while in the region 
+outside the well 
+ψ"+(2»ιΙ&)(Ε- 
+υ0)φ = 0. 
+(22.2) 
+For χ = 0 and χ = a the solutions of these equations must be continuous 
+together with their derivatives, while for χ = ± o o the solution of equation 
+(22.2) must remain finite (for the discrete spectrum when Ε < U0, it must 
+vanish). 
+For Ε < U0, the solution of equation (22.2) which vanishes at infinity is 
+φ = constant xe*KX, 
+where κ = V[(2»ilh2)(U0-E)]; 
+(22.3) 
+the signs — and + in the exponent refer to the regions χ > a and χ < 0 
+respectively. T h e probability \φ\2 of finding the particle decreases exponen­
+tially in the region where Ε < U(x). 
+Instead of the continuity of φ and φ' 
+at the edge of the potential well, it is convenient to require the continuity of 
+φ and of its logarithmic derivative φ'\φ. 
+Taking account of (22.3), we obtain 
+the boundary condition in the form 
+ΦΊΦ = =F«. 
+(22 A) 
+We shall not pause here to determine the energy levels in a well of arbitrary 
+depth U0 (see Problem 2), and shall analyse fully only the limiting case of 
+infinitely high walls (C70 
+oo). 
+For U0 = co, the motion takes place only between the points χ = 0 and 
+χ = a and, as was pointed out in §18, the boundary condition at these points 
+is 
+φ = 0. 
+(22.5) 
+(It is easy to see that this condition is also obtained from the general condition 
+(22.4). 
+For, when U0 
+oo, we have also κ - • oo and hence φ'/φ 
+oo; 
+since φ' cannot become infinite, it follows that φ = 0.) We seek a solution 
+of equation (22.1) inside the well in the form 
+φ = c sin(fac+S), 
+where k = \Ζ(2τηΕ/Η%). 
+(22.6) 

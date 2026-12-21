@@ -1,0 +1,39 @@
+§125 The unitarity condition for scattering 51
+(124.1), and a finite quantity remains. Thus, to calculate the scattering
+amplitude in the case considered, we can use the formula
+12
+10) == > (2141)Pi(cos 8)e%@s-80. (124.5)
+-0
+§125. The unitarity condition for scattering
+The scattering amplitude in an arbitrary (not necessarily central) field
+satisfies certain relations which follow from general physical requirements.
+The asymptotic form of the wave function at large distances for elastic
+scattering in an arbitrary field is
+pe crea’ 41 (aya! (125.1)
+This expression differs from (123.3) in that the scattering amplitude depends
+on the directions of two unit vectors, one (n) in the direction of incidence of
+the particles and the other (n’) along the direction of scattering, and not only
+on the angle between them.
+Any linear combination of functions of the form (125.1) with different
+directions of incidence n also represents a possible scattering process.
+Multiplying the functions (125.1) by an arbitrary coefficient F(n) and inte-
+grating over all directions n (solid angle element do), we can write such a linear
+combination as the integral
+othr
+f Faye’ dot — f F(n)f(ayn’) do. (125.2)
+Since the distance r is arbitrarily large, the factor e*™=-»’ in the first integral
+is a rapidly oscillating function of the direction of the variable vector n.
+The value of the integral is therefore determined mainly by the regions near
+those values of n for which the exponent has an extremum (n = +n’). In
+each of these regions the factor F(n) = F(+n’) can be taken outside the
+integral, and the integration then givest
+ev ter etkr —gtkr
+2miF(—n')—— ~2miF(n')}—— + — | fasn')F(a) do.
+This expression can be written in a concise operator form, omitting the
+common factor 27i/k:
+etkr efkr
+—F(-2)- Sra), (125.3)
++ To calculate the integral, we displace the path of integration with respect to the variable
+» = cos 6 (8 being the angle between n and n’) in the complex u-plane in such way that it
+bends into the upper half-plane, the end points » = +1 being kept fixed. Then the
+function eT decreases rapidly as we move away from these end points.

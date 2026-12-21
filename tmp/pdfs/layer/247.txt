@@ -1,0 +1,38 @@
+230 Identity of Particles §62
+form of a determinant
+Yo (Ei) Ys(Es) oa (Ew) |
+o,(6r) Ya(E) dC) |
+1
+Yo,() Yoy(G) de, (Ew) |
+Here an interchange of two particles corresponds to an interchange of two
+columns of the determinant, as a result of which the latter changes sign.
+The following important result is a consequence of the expression
+(61.5). If among the numbers pj, 2, ... two are the same, two rows of the
+determinant are the same, and it therefore vanishes identically. It will be
+different from zero only when all the numbers fj, po, ... are different. Thus,
+in a system consisting of identical fermions, no two (or more) particles can
+be in the same state at the same time. This is called Pault’s principle (1925).
+§62. Exchange interaction
+The fact that Schrédinger’s equation does not take account of the spin
+of particles does not invalidate this equation or the results obtained by means
+of it. This is because the electrical interaction of the particles does not
+depend on their spins. Mathematically, this means that the Hamiltunian
+of a system of electrically interacting particles (in the absence of a magnetic
+field) does not contain the spin operators, and hence, when it is applied to the
+wave function, it has no effect on the spin variables. Hence Schrédinger’s
+equation is actually satisfied by each component of the wave function; in
+other words, the wave function of the system of particles can be written in
+the form of a product
+¥(E1, €2) = x(on, o2, «-)P(F1, Fa, «--)
+where the function ¢ depends only on the coordinates of the particles and the
+function y only on their spins. We call the former a coordinate or orbital wave
+function, and the latter a spin wave function. Schrédinger’s equation essen-
+tially determines only the coordinate function ¢, the function x remaining
+arbitrary. In any instance where we are not interested in the actual spin of
+the particles, we can therefore use Schrédinger’s equation and regard as the
+wave function the coordinate function alone, as we have done hitherto.
+However, despite the fact that the electrical interaction of the particles
+is independent of their spin, there is a peculiar dependence of the energy
++ This is true only so long as we consider the non-relativistic approximation. When
+relativistic effects are taken into account, the interaction of charged particles does depend
+on their spin.

@@ -1,0 +1,40 @@
+§56 Spinors 207
+where y and ¢ are two spinors. A simple calculation gives
+Hg — 42791" = (ad —bey( yg? — 929%),
+i.e. (56.4) is transformed into itself when the coordinate system is rotated.
+If, however, there is only one function which is transformed into itself, it can
+be regarded as corresponding to zero spin, and therefore must be a scalar,
+ie. must remain unchanged when the coordinate system is rotated in any
+manner. Hence we have
+ad—be = 1: (56.5)
+the determinant of the transformation matrix is unity.t
+Further relations follow from the requirement that the expression
+pipe + yay, (56.6)
+which determines the probability of finding the particle at a given point in
+space, should be a scalar. A transformation which leaves unchanged thesum
+of the squared moduli of the quantities is a unitary transformation, i.e. we
+must have 0+ = O-1 (see §12). With the condition (56.5) the inverse
+matrix is
+01 = (? *).
+—c¢ a
+Equating this to the Hermitian conjugate matrix
+a® c#
+o-=(% fs
+a=d*, b= -c*. (56.7)
+we find
+By virtue of the relations (56.5) and (56.7), the four complex quantities
+a, 6, c, d actually contain only three independent real parameters, corres-
+ponding to the three angles which define a rotation of a three-dimensional
+system of coordinates.
+Comparison of the expressions for the scalars (56.4) and (56.6) shows that
+y1* and ¥2* must be transformed as ¢2 and — 1 respectively. It is easy to
+verify that this is in fact so, using (56.5) and (56.7).
+It is possible to put the algebra of spinors in a form analogous to that of
+tensor algebra. This is done by introducing, in addition to contravariant
++ Such a transformation of two quantities is called a binary transformation.
+This property is closely associated with symmetry under time reversal. The latter
+(see §18) involves the replacement of the wave function by its complex conjugate. Under
+time reversal, the angular momentum components also change sign. Hence the functions that
+are the complex conjugates of the components ¥! = (4) and ¢? = y(—4) must have proper-
+ties equivalent to those of the components corresponding to spin projections —$ and ¢
+respectively.

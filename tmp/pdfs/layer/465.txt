@@ -1,0 +1,40 @@
+448 Addition of Angular Momenta §108
+First of all, since the transformation (108.5) is unitary and its coefficients
+are real, the relation
+2.G+0er +f? ia
+ed "We Pe Spy (108.7)
+ass
+holds.
+Next, let us consider the three coupling schemes of three angular momenta,
+with intermediate sums ji2, j2s and jg, respectively. The coefficients (108.6)
+of the corresponding transformations are related, according to the matrix
+multiplication rule, by
+E Cjrzljoa><joalja1> = Cjreljsi>.
+Substituting here (108.6) and renumbering the suffixes we have
+Je is mii A ‘\ - (* je *)
+Dee peenapen le ee | = ee
+7 Ji JS J INJ2 Js Ja) J4 JS 16
+(108.8)
+Finally, by considering the various coupling schemes of four angular
+momenta, we can derivet the following addition formula for the products of
+three 6j-symbols:
+Soren es alisnal
+= | 08.9)
+Ja J8 J6)\J7 Js Jo)
+(L.'C. Biedenharn, and J. P. Elliott, 1953).
+For reference we shall give some explicit formulae for the 6j-symbols.
+In the general case, a 6j-symbol can be written as the following sum:
+(27279) = ciunh Uni) Gani Geis x
+J4 JS Je)
+«5 — ier
+7p (@—f—fe-Ia)!(2-j—js— jo)! -ja—ja—jo)!(2 —ja—js— Ja)!
+1
+x
+(jtjetjetjs—2)\(jetjstistje—2)\(jsthitjetji—2)!
+(108.10)
+where
+(a+b—c)a—b+0)l(—a+b+0)! Fe
+(eb) = [ (a+b+c+1)! ] ,
+and the sum is taken overall positive integers z for which none of the factorials
+in the denominator has a negative argument.
+t+ See Edmonds’s book quoted in §106.

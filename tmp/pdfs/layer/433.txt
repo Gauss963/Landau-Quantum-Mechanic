@@ -1,0 +1,42 @@
+416 Polyatomic Molecules §103
+it is assumed that all functions have some common value of .\f. Substitution
+in Schrédinger’s equation Hwy = Eyyy leads to the equations
+E (CJRIURY — E8iu Jer = 0, (103.10)
+and the condition for these to have a solution leads to the secular equation
+[CJRIH[JR’) - E8zx-| = 0. (103.11)
+The roots of this equation give the energy levels of the top, and then the
+equations (103.10) give the linear combinations (103.9) which diagonalize
+the Hamiltonian, i.e. the wave functions of the stationary states of the top
+with a given value of J (and of 1). The calculation of the matrix elements
+of any physical quantity with respect to these wave functions thus reduces
+to that of the matrix elements of the symmetrical top.
+The operators Jota have matrix elements only for transitions in which
+k changes by unity, while J, has only diagonal elements (see formulae (27.13),
+in which we must write /, k instead of L, M). Hence the operators /,?,
+Jy, J 2, and therefore Ay, have matrix elements only for transitions with
+k +k or k42. The absence of matrix elements for transitions between
+states with even and odd k has the result that the secular equation of degree
+2] +1 immediately falls into two independent equations of degrees J and
+J +1. One of these contains matrix elements for transitions between states
+with even k, and the other contains those for transitions between states
+with odd k. Each of these equations, in turn, can be reduced to two equations
+of lower degree. To do this, we must use the matrix elements defined, not
+with respect to the functions ¥,,, but with respect to the functions
+tat =(rtW-dlV2, $70 = Yo
+103.12
+dare =(bu-bs-wiV2 — (k #0). ( )
+Functions differing in the index + and —~ are of different symmetry (with
+respect to a reflection in a plane passing through the ¢-axis, which changes
+the sign of k), and hence the matrix elements for transitions between them
+vanish. Consequently we can form the secular equations separately for the
++ and — states.
+The Hamiltonian (103.1), with the commutation rules (103.3), has a
+particular symmetry: it is invariant with respect to a simultaneous change in
+sign of any two of the operators J,, J,, J; This symmetry formally cor-
+responds to the group Dz. Hence the levels of an asymmetrical top can be
+classified in accordance with the irreducible representations of this group.
+Thus there are four types of non-degenerate level, corresponding to the
+representations 4, B,, Bz, Bg (see Table 7, §95).
+It is easy to establish which states of the asymmetrical top belong to each
+of these types. To do so, we must find the symmetry properties of the
+wax and the functions (103.12). This could be done directly from (103.8),

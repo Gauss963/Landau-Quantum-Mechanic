@@ -1,0 +1,66 @@
+344 
+The Diatomic Molecule 
+§90 
+ground-state energy) is negative, i.e. there is an attraction between the atom 
+and the ion.f 
+P R O B L E M 
+Derive a formula giving the van der Waals forces in terms of the matrix elements of dipole 
+moments for two like atoms in 5 states. 
+SOLUTION 
+T h e answer is obtained by applying the general formula (38.10) of perturbation 
+theory to the operator (89.1). O n account of the isotropy of the atoms in the 5 state it is 
+evident a priori that, on summation over all intermediate states, the squared matrix elements 
+of the three components of each of the vectors d i and d 2 give equal contributions, while the 
+terms which contain products of different components give zero. T h e result is 
+where Eo' and En are the unperturbed values of the energies of the ground state and excited 
+states of the atom. 
+Since by hypothesis L — 0 in the ground state, the matrix elements 
+(dz)on 
+are non-zero only for transitions to Ρ states (L = 1). Using formulae (29.7), we bring 
+U{r) to the final form 
+where in the suffixes nL of the energy levels and the reduced matrix elements the second 
+suffix gives the value of L and the first represents the assembly of the remaining quantum 
+numbers which determine the energy level. 
+§90. 
+Pre-dissociation 
+A basic premise of the theory of diatomic molecules as given in this chapter 
+is the assumption that the wave function of the molecule falls into the product 
+of an electron wave function (depending on the distance between the nuclei 
+as a parameter) and a wave function for the motion of the nuclei. 
+This sup­
+position amounts to neglecting, in the exact Hamiltonian of the molecule, 
+certain small terms corresponding to the interaction of the nuclear 
+and 
+electron motions. 
+When these terms are taken into account and perturbation theory is applied, 
+transitions between different electron states appear. Physically, the transi­
+tions between states of which at least one belongs to the continuous spectrum 
+are of particular importance. 
+Figure 30 shows curves for the potential energy of two electron terms 
+(more precisely, the effective potential energy Uj in some given rotational 
+states of the molecule). T h e energy E' (the lower dashed line in Fig. 30) is 
+the energy of some vibrational level of a stable molecule in the electron 
+state 2. In state 1, this energy lies in the range of the continuous spectrum. 
+In other words, in passing from state 2 to state 1 the molecule automatically 
+t A similar attraction occurs between an atom and an electron at large distances. 
+T h i s 
+attraction is the reason for the ability of the atom to form a negative ion by attachment of an 
+electron (with binding energy from a fraction of an electron-volt to several electron-volts). 
+Not all atoms possess this property, however, since, in a field which decreases at large distances 
+as 1/r4 (or 1/r3), the number of levels (corresponding to bound states of the electron) is 
+always finite and, in particular cases, may be zero. 
+U(r) = 
+6 V 
+< » | ^ | 0 ) 2< » Ί ^ | 0 > ' 
+K l 
+τ*£. 
+£ „ + £ „ . - 2 £ 0 
+' 
+VM = 
+2
+ Τ 
+<"'ll'fll00>2<"'1Ml! 0 0>2 
+u 
+3 r « ; £ 
+£ . ι + £ . · ι - 2 £ « » 
+' 

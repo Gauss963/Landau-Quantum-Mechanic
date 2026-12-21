@@ -1,0 +1,65 @@
+§127. The quasi-classical c a s e 
+Let us investigate the manner in which the passage occurs from the 
+quantum-mechanical theory of scattering to the limit of the classical theory. 
+Omitting from consideration a scattering angle θ of zero, we can write 
+the scattering amplitude given by the exact theory in the form (124.4): 
+Μ 
+= (1/2**){Σ (2/+l)jPKcoe 9Y«*. 
+(127.1) 
+We know that the quasi-classical wave functions are characterized by having 
+large phases. 
+It is therefore natural to suppose that large phases Sj 
+correspond to the passage to the limit of the classical theory of scattering. 
+§127 
+The quan-classical case 
+521 
+The phases hi with large / are calculated from ( 1 2 4 . 1 ) : 
+00 
+, 
+_ _ am 
+Γ 
+dr 
+' ~ 
+Λ2 J 
+( r2 + 
+fl2)n/2(*2_/2/r2)l/2 
+* 
+l/k 
+By the substitution Γ* + α* = (A*+ /*/*')/£, the integral is brought to the familiar Euler form, 
+and the result is 
+Δ 
+= 
+MA*"-
+2 
+R(S)R(|w-J) 
+( 2
+) 
+1 
+2Λ2(β2^2 + /2)(η-1)/2 
+f(J«) 
+T h e integral ( 1 ) is determined by the range l^akf>\t 
+and this justifies the assumption made. 
+A calculation of the integral gives the result 
+According-to ( 1 2 6 . 2 ) , the condition for the Born approximation to be valid in this case is 
+malh%kan"l^\. 
+Note the dependence o^k~l
+f 
+which is in accordance with the general 
+statement made above. 
+PROBLEM 6 . 
+Determine in the Born approximation the scattering amplitude in the two-
+dimensional case of a field U = U(x, z) with the particle flux incident along the z-axis. 
+SOLUTION. 
+Using the second footnote to § 4 5 and the kno* a asymptotic expression of the 
+Hankel function 
+JYO ( 1 )(K) * 
+/ — *<(·-•/«> as u -> oo, 
+yj TTU 
+we find for the correction to the wave function at large distances R0 from the field axis (the 
+y-axis) the expression 
+where the scattering amplitude is 
+with ρ » (x,z) the two-dimensional radius vector, d2p = dxdz, 
+and φ the scattering angle in the 
+xi-plane. 
+In the two-dimensional case, the scattering amplitude has the dimensions of square root 
+of length, and the scattering cross-section da = 1/12 d 0 those of length. 

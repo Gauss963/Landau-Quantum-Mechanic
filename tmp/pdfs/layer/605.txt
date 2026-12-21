@@ -1,0 +1,39 @@
+588 Elastic Collisions §140
+linear function. The most general form of operator satisfying these condi-
+tions can be written as
+PHA + Ble. AV(B2- A+ Cr w)lBe- +
++ D(81 «v)(82 «v) + E(81 + 82) .v+F(Si—82)-v. (140.12)
+The coefficients A, B, ... are scalar quantities, which can depend only on the
+scalar n,n’, i.e. on the scattering angle @ (and on the energy); A, p, v are
+three mutually perpendicular unit vectors along n+n’, n—n’ and nxn’
+respectively. The operations of time reversal correspond to the changes
+81> -81, 82> —S2, a>-n’, n’>-na,
+so that
+A+-A BOR VO
+and the invariance of the operator (140.12) is obvious.
+In the mutual scattering of nucleons (protons and neutrons) the last term
+in (140.12) does not appear. This is evident from the fact that the nuclear
+forces acting between nucleons conserve the absolute magnitude of the total
+spin S of the system; the operator 8,—82, however, does not commute with
+the operator §2, (The remaining terms in (140.12) are expressed, according
+to (117.4), in terms of the total spin operator §, and therefore commute with
+§2.) In the scattering of like nucleons (pp or nn), the coefficients A, B, ...
+as functions of the angle of scattering also satisfy certain symmetry relations
+as a result of the identity of the two particles (see Problem 2).
+PROBLEMS
+Propiem 1. Determine the polarization after the scattering of particles with spin } by
+particles with spin zero when the polarization before scattering is non-zero.
+Sotution. A calculation using formula (140.9) is conveniently effected in components,
+with the z-axis in the direction of v. The result is
+Pp (|Al*?—|B)?)P + 2|B|*v.P)+2 im(AB*) x P+ 2v re(AB*)
+|Al?+|Bl?+2 re(AB*y . P °
+Prostem 2. Find the symmetry conditions satisfied by the coefficients in the scattering
+amplitude for two like nucleons, as functions of the angle @ (R. Oehme 1955).
+SoLuTion. We regroup the terms in (140.12) in such a way that each is non-zero only
+for singlet (S = 0) or triplet (S = 1) states of the system of two nucleons:
+f= a(By be 2) +00 242) +ef8 + (Bi -v)lbe -v)) +
++ {br « n)(b2-m') + (th - a')(be - n)] +h +h) .v. 0)
+Using formulae (117.4), we easily see that the first term is non-zero only for S = 0 and the
+remainder only for S = 1, Owing to the identity of the particles, the scattering amplitude
+must be symmetric with respect to interchange of the particle coordinates for S = 0, and
+antisymmetric for S = 1. This transformation is equivalent to @ > n—8, or to a change in

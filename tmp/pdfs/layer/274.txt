@@ -1,0 +1,41 @@
+§69 The self-consistent field 257
+Rydberg’s correction is (by definition) independent of n, but it is of course
+a function of the azimuthal quantum number / of the excited electron (which
+we add as a suffix to A), and of the angular momenta L and S of the whole
+atom. For given L and S, A; decreases rapidly as / increases. The greater /,
+the less time the electron spends near the nucleus, and hence the energy levels
+must approach more and more closely those of hydrogen as / increases.t
+PROBLEM
+Find the asymptotic form of the wave function for the hydrogen-like s state of an electron
+at large distances from the rest of the atom.
+SoLution. At large distances, where the field U = —1/r (in atomic units), the required
+function 4(r) satisfies Schrédinger’s equation
+4 2yr— ety +2y = 0,
+7 7
+where « = y/(2|E|). Seeking the solution in the form y = constant x r’e-*” and neglecting
+terms in the equation that decrease more rapidly than ¢/r, we find
+= constant x r/e-te-#7,
+§69. The self-consistent field
+Schrédinger’s equation for atoms containing more than one electron
+cannot be solved in an analytical form. Approximate methods of calculating
+the energies and wave functions of the stationary states of the atoms are
+therefore important. The most important of these methods is what is called
+the self-consistent field method. The idea of this method consists in regarding
+each electron in the atom as being in motion in the “self-consistent field”
+due to the nucleus together with all the other electrons.
+As an example, let us consider the helium atom, restricting ourselves to
+those terms in which both the electrons are in s states (with or without the
+same n); the states of the whole atom will then be S states also. Let ¥,(r,)
+and ,(72) be the wave functions of the electrons; in the s states they are
+functions only of the distances’ 7,, 7, of the electrons from the nuclei. The
+wave function ¢(r1, 72) of the atom as a whole is a symmetrized
+B= dalribala) + a(raala) (69.1)
+or antisymmetrized
+b= dlrs bata) —Palradbalra) (69.2)
++ Asan illustration, we may give the experimental values of Rydberg’s correction for the
+highly excited states of the helium atom. The total spin of this atom can have the values
+S = 0 and 1, while the total orbital angular momentum L is, in the states considered, the
+same as the angular momentum / of the excited electron (the other electron being in the
+state 13). Rydberg’s corrections are
+for S = 0: Ag = —0-140, 4; = +0-012, dz = —0-0022;
+for Sm 1: Mg = -0-296, Ay = —0-068, Az = —0:0029.

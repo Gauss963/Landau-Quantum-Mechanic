@@ -1,0 +1,56 @@
+CHAPTER V 
+Using the familiar expression for the Laplacian operator in spherical polar 
+102 
+M O T I O N 
+I N 
+A 
+C E N T R A L L Y 
+S Y M M E T R I C 
+F I E L D 
+§32. M o t i o n in a c e n t r a l l y s y m m e t r i c 
+field 
+THE problem of the motion of two interacting particles can be reduced in 
+quantum mechanics to that of one particle, as can be done in classical mech­
+anics. T h e Hamiltonian of the two particles (of masses mi, mz) interacting in 
+accordance with the law U(r) (where r is the distance between the particles) 
+is of the form 
+h
+1 
+& 
+ίϊ - ——Lx—-—Δ2+ 
+I7(r)f 
+(32.1) 
+Lmx 
+Lttx^ 
+where Δ ι and Δ2 are the Laplacian operators with respect to the coordinates 
+of the particles. 
+Instead of the radius vectors rx and r 2 of the particles, we 
+introduce new variables R and r : 
+r = τ2-τΐ9 
+R = (m1Tl+m2T2)l(m1+m2)\ 
+(32.2) 
+r is the vector of the distance between the particles, and R the radius vector 
+of their centre of mass. A simple calculation gives 
+ΪΪ - —
+—
+— 
+Δ Λ- - Δ + 1 7 ( f ) , 
+(32.3) 
+2(m 1+m 2) 
+2m 
+where Δ Λ and Δ are the Laplacian operators with respect to the components 
+of the vectors R and r respectively, m ! + m 2 is thetotal mass of the system, and 
+m = mimz\(m\ 
++ m2) is the reduced mass. 
+Thus the Hamiltonian falls into 
+the sum of two independent parts. Hence we can look for ψ(τ\, r 2) in the 
+form of a product φ(Κ)φ(τ), 
+where the function <£(R) describes the motion 
+of the centre of mass (as a free particle of mass mi + W2)> and φ(τ) 
+describes 
+the relative motion of the particles (as a particle of mass m moving in the cen­
+trally symmetric field U(r)). 
+Schrodinger's equation for the motion of a particle in a centrally sym­
+metric field is 
+Δ^+(2,η/Α*)[£- υ(τ)]φ = 0. 
+(32.4) 

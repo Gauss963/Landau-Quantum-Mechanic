@@ -1,0 +1,71 @@
+558 
+Elastic Collisions 
+§133 
+PROBLEM 2. 
+Determine the change in the phases Si when the field U(r) is varied. 
+SOLUTION. 
+Varying U(r) in Schrodinger's equation 
+. . 2mr 
+I 
+* Tirl £—S?r- Ί*'=°· 
+we obtain 
+β 
+m
+ 
+2mr 
+* 2/ ( / + l ) 
+ν 
+2m 
+t
+r
+y 
+Multiplying the first equation by δ χ*, the second by χι, subtracting, and integrating with 
+respect to r, we find 
+- 
+00 
+2m r 
+[λ'*δχ/'-χι'δχ/]Γ-.« « — j 
+xfbUar. 
+ο 
+Substituting on the left-hand side the asymptotic expressions 
+XI = sin(Ar-J/ir-5|), 
+δχ/ « ^S/Jcos^r-J/rr + S,) 
+(the choice of the coefficient 1 in this expression determining the normalization used), we 
+obtain 
+ο 
+From this formula we can draw certain conclusions regarding the sign of the phases 
+hi, considered as continuous functions of energy. T o avoid the ambiguity in the definition 
+of these functions (an additive multiple of ir) we shall normalize them by the condition 
+δ,(οθ) « 0. 
+Starting from £7 = 0, when all the hi are zero, and gradually increasing \ U\, we find that 
+in a repulsive field (U 
+> 0) all the δι < 0 , and in an attractive field (U < 0) δι > 0 . 
+In a 
+repulsive field δι(0) « 0 and therefore, for small energies, the δι are small; the scattering 
+amplitude is therefore negative: / * 
+hoik < 0 . 
+In an attractive field the corresponding 
+deduction t h a t / i s positive can be made only if there are no discrete levels. Otherwise, when 
+Ε is small, the phases hi are close to nit, not to zero (see (133.17)), and no conclusion can be 
+drawn concerning the sign of / . 
+PROBLEM 3. 
+Find the scattering length α and the effective range of interaction r 0 for a 
+spherical square potential well of radius a and depth U0 containing a single discrete energy 
+level near zero. 
+SOLUTION. 
+We proceed as in §132, Problem 1, except that in the region within the well 
+we do not neglect the particle energy Ε ** Wjlm 
+in comparison with C/e- T h e equation to 
+determine the phase δφ is found to be 
+k cot (h9+ak) 
+- Κ cot oK, Κ - j | VP>"(U9 + E)]. 
+In order that the well should contain only one level, close to zero, it is necessary that 
+Uo - (π2Λ2/8>ηβ2)(1 + Δ) 
+with Δ < 1; see §33, Problem 1. Expanding the above equation in powers of ka and Δ, we 
+find that 
+Α εο ι δ ο * 
+~ Λ + 
+oa 
+whence α » l / « 0 ** 8α/π"Δ, r 0 * a. T h e value of « 0 coincides, as it should, with that of 
+y/{2m\Ex\)lh, 
+where Ex is the energy of the level in the well; see §33, Problem 1. 

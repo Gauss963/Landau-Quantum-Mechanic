@@ -1,0 +1,38 @@
+24 
+The Basic Concepts of Quantum Mechanics 
+§7 
+not agree with that obtained from the first measurement.^ T o predict (in the 
+sense of calculating probabilities) the result of the second measurement from 
+the known result of the first, we must take from the first measurement the 
+wave function 4>n(q) of the state in which it resulted, and from the second 
+measurement the wave function Ψη(ς) 
+of the state whose probability is re­
+quired. This means that from the equations of quantum mechanics we deter­
+mine the wave function φη(ς, t) which, at the instant when the first measure­
+ment is made, is equal to^n(<?); the probability of the mth result of the second 
+measurement, made at time tt is then given by the squared modulus of the 
+i n t e g r a l / ^ , t)YM*{q) 
+dq. 
+We see that the measuring process in quantum mechanics has a "two-
+faced" character: it plays different parts with respect to the past and future 
+of the electron. With respect to the past, it "verifies" the probabilities of the 
+various possible results predicted from the state brought about by the previ­
+ous measurement. 
+With respect to the future, it brings about a new state 
+(see also §44). T h u s the very nature of the process of measurement involves 
+a far-reaching principle of irreversibility. 
+This irreversibility is of fundamental significance. We shall see later (at 
+the end of §18) that the basic equations of quantum mechanics are in them­
+selves symmetrical with respect to a change in the sign of the time; here 
+quantum mechanics does not differ from classical mechanics. T h e irrever­
+sibility of the process of measurement, however, causes the two directions 
+of time to be physically non-equivalent, i.e. creates a difference between the 
+future and the past. 
+f There is, however, an important exception to the statement that results of measurements 
+cannot be reproduced: the one quantity the result of whose measurement can be exactly 
+reproduced is the coordinate. T w o measurements of the coordinates of an electron, made at 
+a sufficiently small interval of time, must give neighbouring values; if this were not so, it 
+would mean that the electron had an infinite velocity. Mathematically, this is related to the 
+fact that the coordinate commutes with the operator of the interaction energy between the 
+electron and the apparatus, since this energy is (in non-relativistic theory) a function of the 
+coordinates only. 

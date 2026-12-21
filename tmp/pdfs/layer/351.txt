@@ -1,0 +1,43 @@
+334 The Diatomic Molecule §87
+molecules. Hence molecules differing in the parity of J, and accordingly
+having only symmetric or only antisymmetric terms, behave almost as differ-
+ent forms of matter. Such, for instance, are orthohydrogen and parahydro-
+gen; in the molecule of the former, the spins i = 4 of the two nuclei are
+parallel (J = 1), while in that of the latter they are antiparallel (J = 0).
+§87. Matrix elements for the diatomic molecule
+In this section we shall give some general formulae for the matrix elements
+of physical quantities in a diatomic molecule. Let us first consider the matrix
+elements for transitions between states with zero spin.
+Let A be some vector physical quantity for a molecule with fixed nuclei,
+such as its electric or magnetic dipole moment. Let us first consider this
+quantity in coordinates €, n, ¢ that rotate with the molecule, the {-axis being
+along the axis of the molecule. The angular momentum of the molecule
+relative to this system (i.e. the electron angular momentum L) is not con-
+served completely, but its {-component is conserved. The selection rules
+for the quantum number L, = A therefore remain valid (and they are the
+same as for M in §29). Thus the non-zero matrix elements of the vector are
+<n AJAnA), <n’ AJA, +iA,|n, A-1),
+\ gn)
+<n', A-1|A,-14,|nA),
+where 1 numbers the electron terms for the given A.
+If both the terms are Z terms, we must also bear in mind the selection
+rule arising from the symmetry with respect to reflection in a plane passing
+through the axis of the molecule. In such a reflection, the {-component of an
+ordinary (polar) vector is unchanged, while that of an axial vector changes
+sign. Hence we conclude that, for a polar vector, A, has non-zero matrix
+elements only for the transitions £+ + L+ and L- + Z-, and for an axial
+vector only for + +Z-. We need not discuss the components A,, A,,
+since for these no transitions without change of A are possible.
+If the molecule consists of similar atoms, there is also a selection rule
+regarding parity. The components of a polar vector change sign under
+inversion. Hence its matrix elements are non-zero only for transitions
+between states of different parity (the reverse is true for an axial vector). In
+particular, all the diagonal matrix elements of the components of a polar
+vector vanish identically.
+The question of the relation between the matrix elements (87.1) and those
+of the same vector in a fixed coordinate system x, y, z is solved by the general
+formulae derived in §110 below for any axially symmetric physical system.
+After separating the dependence (the same for any vector) on the quantum
+number Mx (the z-component of the total angular momentum K of the
+molecule), we are left with the reduced matrix elements (n'K’A'||A||nKA).
+Their relation to the matrix elements (87.1) is given by (110.7) withk = k’ =1

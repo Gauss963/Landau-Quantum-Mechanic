@@ -1,0 +1,61 @@
+424 
+Polyatomic Molecules 
+§104 
+the rotational angular momentum of the top is replaced by the difference 
+between the total (conserved) angular momentum J of the molecule and its 
+vibrational angular momentum 
+y
+v): 
+= - ^ ^ J - J ^ + l ^ f f - f ) 
+^ W c
+(
+r
+))
+2 - 
+(104.6) 
+21A 
+V C 
+J
+A/ 
+The required energy is the mean value i?rot- The terms in (104.6) which 
+contain the squared components of J give a purely rotational energy which is 
+the same as (103.6). T h e terms which contain the squared components of 
+j(v) give constants independent of the rotational quantum numbers and may 
+be omitted; the terms which contain products of components of J and J ( v) 
+constitute the interaction here considered between the vibrations of the 
+molecule and its rotation. 
+This is called the Coriolis interaction (since it 
+corresponds to the Coriolis forces in classical mechanics). In averaging these 
+terms it must be borne in mind that the mean values of the transverse 
+(ξ,η) 
+components of the vibrational angular momentum are zero. T h e mean energy 
+of the Coriolis interaction is therefore 
+£cor = -VkkvIICy 
+(104.7) 
+where the integer k is, as in §103, the component of the total angular momen­
+tum along the axis of the molecule, and kv = Jr}v) 
+is the mean value of 
+the component of the vibrational angular momentum for the vibrational 
+state concerned; kVl unlike kt is not an integer. 
+Finally, let us consider molecules of the spherical-top type. These include 
+molecules whose symmetry is that of any of the cubic groups. Such molecules 
+have simple, double and triple frequencies (there being one-, two- and three-
+dimensional irreducible representations of the cubic groups). The degeneracy 
+of the vibrational levels is, as usual, partly removed by the presence of 
+anharmonic motion; when these effects have been taken into account there 
+remain, apart from the non-degenerate levels, only doubly and triply degene­
+rate levels. Here we shall discuss these levels that are split by the presence of 
+anharmonic motion. 
+It is easy to see that, for molecules of the spherical-top type, the mean 
+vibrational angular momentum is zero not only in the non-degenerate 
+vibrational states but also in the doubly degenerate ones. This follows from 
+simple considerations based on symmetry properties. T h e mean angular 
+momentum vectors in two states belonging to the same degenerate energy 
+level must be transformed into each other in all possible symmetry trans­
+formations of the molecule. None of the cubic symmetry groups, however, 
+allows the existence of two directions transformed only into each other; 
+only sets of three or more directions are so transformed. 
+From these arguments it follows that, in states corresponding to triply 
+degenerate vibrational levels, the mean vibrational angular momentum is 
+non-zero. After averaging over the vibrational state, this angular momentum 
+is represented by an operator whose matrix elements correspond to transitions 

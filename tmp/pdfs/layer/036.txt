@@ -1,0 +1,39 @@
+§6 The passage to the limiting case 19
+Hence the expansion of an arbitrary wave function in terms of the eigenfunc-
+tions of such a quantity has the form
+¥(@) = Zan¥alat f ai¥(a) af, (6.15)
+where the sum is taken over the discrete spectrum and the integral over the
+whole continuous spectrum.
+The coordinate q itself is an example of a quantity having a continuous
+spectrum. It is easy to see that the operator corresponding to it is simply
+multiplication by g. For, since the probability of the various values of the
+coordinate is determined by the square |‘(q)|?, the mean value of the
+coordinate is
+T= [ al¥i?dg = f ¥*q¥ dg.
+Comparison of this with the definition (3.8) of an operator shows thatt
+g=¢. (5.16)
+The eigenfunctions of this operator must be determined, according to the
+usual rule, by the equation g'¥., = go'¥,,, where gq temporarily denotes the
+actual values of the coordinate as distinct from the variable g. Since this
+equation can be satisfied either by ¥,, = 0 or by g = 9p, it is clear that the
+eigenfunctions which satisfy the normalization condition are{
+(5.17)
+§6. The passage to the limiting case of classical mechanics
+Quantum mechanics contains classical mechanics in the form of a certain
+limiting case. The question arises as to how this passage to the limit is
+made.
+In quantum mechanics an electron is described by a wave function which
+determines the various values of its coordinates; of this function we so far
+know only that it is the solution of a certain linear partial differential equation.
+In classical mechanics, on the other hand, an electron is regarded as a material
+particle, moving in a path which is completely determined by the equations
+of motion. There is an interrelation, somewhat similar to that between
+quantum and classical mechanics, in electrodynamics between wave optics
++ In future we shall always, for simplicity, write operators which amount to multiplication
+by some quantity in the form of that quantity itself.
+t The expansion coefficients for an arbitrary function ¥ in terms of these eigenfunctions
+are
+44, = [ ¥DBK— a) 49 = Ya.
+The probability that the value of the coordinate lies in a given interval dq is
+lag" dge = I¥(90)1? yoy
+as it should be.

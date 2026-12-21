@@ -1,0 +1,53 @@
+76 
+Schrodinger's Equation 
+§25 
+P R O B L E M 
+Determine the wave functions in the momentum representation for a particle in a homo­
+geneous field. 
+S O L U T I O N . The Hamiltonian in the momentum representation is 
+/-/ = p- Im-ihFd 
+dp, 
+so that Schrodinger's equation for the wave function a{p) has the form 
+da 
+/ ρ2 
+\ 
++( -—E)a 
+= 0 
+dp 
+\2m 
+) 
+Solving this equation, we find the required functions 
+aE(p) 
+= (2rrΛF)-1 /V,/Λ^£P-', ,/6"', 
+These functions are normalized by the condition 
+I aE*(p)aE{p)dp 
+= 
+S(E'-E) 
+§25. T h e t r a n s m i s s i o n 
+coefficient 
+Let us consider the motion of particles in a field of the type shown in 
+Fig. 5: 
+U(x) increases monotonically from one constant limit (U = 0 as 
+χ -> — oo) to another (U = U0 as χ 
++oo). 
+According to classical mech­
+anics, a particle of energy Ε < U0 moving in such a field from left to right, 
+on reaching such a "potential wall", is reflected from it, and begins to move 
+in the opposite direction; if. however, Ε > £/0, the particle continues to 
+move in its original direction, though with diminished velocity. 
+In quantum 
+mechanics, a new phenomenon appears: even for Ε > U0) the particle may 
+be reflected from the potential wall. T h e probability of reflection must in 
+principle be calculated as follows. 
+tuix) 
+F I G . 5 
+Let the particle be moving from left to right. For large positive values of 
+X) the wave function must describe a particle which has passed "above the 
+wall" and is moving in the positive direction of x, i.e. it must have the asymp­
+totic form 
+for χ 
+oo, φ « Aeik*x, 
+where k2 = (l/A)-v/[2m(£- U0)] 
+(25.1) 
+and A is a constant. T o find the solution of Schrodinger's equation which 
+satisfies this boundary condition, we calculate the asymptotic expression for 

@@ -1,0 +1,35 @@
+§58 The operator of finite rotations 215
+PROBLEMS
+Prostem 1. Rewrite the definition (57.4) of the operator of spin 4 in terms of the spinor
+components of the vector &.
+SoLuTIoN. By means of formulae (57.9), which give the relation between the vector #
+and the spinor #*4, the definition (57.4) can be written as
+Pn = aver sven.
+Prostem 2. Derive formulae which determine the effect of the spin operator on a vector
+wave function of a particle with spin 1.
+SoLuTioN. The relation between the components of the vector function () and the com-
+ponents of the spinor 4 is given by formulae (57.9), and from (57.5) we have
+fle —de, Sete me, fie = 0
+(where $s = #2 tidy) or
+fds = —iby  fiby = i, fie = 0.
+The remaining formulae are derived from these by cyclic permutation of the suffixes x, y, z.
+They can be written together as
+Sie = itu.
+‘The complex vector tp can be put in the form wp = e'*(u+iv), where u and v are real
+vectors, which can be taken to be mutually perpendicular if the common phase « is suitably
+chosen. The two vectors u and v determine a plane which has the property that the spin
+component perpendicular to it can take only the values +1.
+§58. The operator of finite rotations
+Let us now return to the transformation of spinors, and show how the
+coefficients of this transformation can in fact be expressed in terms of the
+angles of rotation of the coordinate axes.
+By the definition of the angular momentum operator (in this case, the spin
+operator), 1+75¢.n.8 is the operator of a rotation through an angle 5¢
+about a direction specified by the unit vector n; for application to thé wave
+function of a particle with spin }, i.e. a spinor of rank one, we must take
+8 = 44 in this operator. The operator of a rotation through a finite angle ¢
+about the same direction will be correspondingly given by
+0, = exp(tién . 4); (58.1)
+cf. (15.13). Like any function of the Pauli matrices (see §55, Problem 1), this
+expression reduces to one that is linear in these matrices:
+0, = cos }¢+in. @ sin $¢. (58.2)

@@ -1,0 +1,73 @@
+§82 
+Vibrational and rotational structures of singlet terms 
+319 
+Thus, in the approximation considered, the energy levels are composed of 
+three independent parts: 
+Ε = Etl+Er+Ev. 
+(82.9) 
+The first term, Eet 
+= Ue, is the electron energy (including the energy of the 
+Coulomb interaction of the nuclei for r = re) \ the second term is 
+Er =B,K(K+l) 
+(82.10) 
+the rotational energy from the rotation of the molecule,f and the third term 
+Ev =hc»9{v+i) 
+(82.11) 
+is the energy of the vibrations of the nuclei within the molecule. T h e number 
+ν denumerates, by definition, the levels with a given Κ in order of increasing 
+energy; it is called the vibrational quantum number. 
+For a given form of the potential energy curve C/(r), the frequency we is 
+inversely proportional to \JM. 
+Hence the intervals L\EV between 
+the 
+vibrational levels are proportional to l / γ Μ . 
+T h e intervals L\ER between 
+the rotational levels contain in the denominator the moment of inertia /, and 
+are therefore proportional to 1/M. 
+T h e intervals AE^ between the electron 
+levels, however, are independent of M, like the levels themselves. Since 
+mjM 
+(m being the electron mass) is a small parameter in the theory of diatomic 
+molecules, we see that 
+ΑΕβ1 >AEV pAEr. 
+(82.12) 
+This shows the rather unusual distribution of the energy levels of the mole­
+cule. T h e vibrational motion of the nuclei splits the electron terms into 
+levels lying comparatively close together. These levels, in turn, exhibit a fine 
+splitting due to the rotational motion of the molecule. J 
+In subsequent approximations, the separation of the energy into indepen­
+dent vibrational and rotational parts is impossible; rotational-vibrational 
+terms appear, which contain both Κ and v. 
+On calculating the successive 
+f T h e wave function describing the rotation of a diatomic molecule (without spin) is 
+essentially the same as that of a symmetrical top (§103). Unlike the top, the molecule has a 
+rotation described by only two angles (a s 
+φ, β = θ), which define the direction of its 
+axis. T h e rotational wave function differs from (103.8) by the absence of the factor eikyl 
+y/{2n) 
+and in the notation for the q u a n t u m numbers. Since, by (82.4), the n u m b e r Λ is equal to the 
+component of the total angular m o m e n t u m Κ along the axis of the molecule (the ζ-axis in 
+§103), we must replace 
+Μ and k by Kt Μ and Λ (here Μ = Kt). 
+T h u s 
+Φ™(Φ, 9) = i* 
+0ΑΜΜ(φ, 
+θ, 0). 
+X As an example, we give the values of 
+Ue, 
+Λω« and Be 
+(in electron-volts) for a few 
+molecules: 
+H 2 
+N 2 
+o , 
+4-7 
+7-5 
+5-2 
+0-54 
+0-29 
+0-20 
+1 0 3x £ * 
+7 6 
+0-25 
+0 1 8 

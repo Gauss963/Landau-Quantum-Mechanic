@@ -1,0 +1,61 @@
+330 
+The Diatomic Molecule 
+§85 
+t In adding the two total angular momenta Jlt Jt of the atoms to form the resultant angular 
+momentum Ω, the sign of Ω is clearly immaterial. 
+I The correspondence between the classification of terms of types a and c cannot be 
+derived in a general form. Its derivation necessitates a consideration of the actual potential 
+energy curves, taking into account the rule that levels of like symmetry cannot intersect ( § 7 9 ) . 
+As the distance r between the nuclei increases, the interaction between the 
+atoms is diminished, and finally becomes small compared with the spin-orbit 
+interaction within the atoms. 
+Hence, if we consider the electron terms for 
+fairly large r, we shall have case c. 
+This must be borne in mind when 
+ascertaining the relation between the electron terms of the molecule and the 
+states of the atoms obtained as r -> oo. In §80 we have already discussed this 
+relation, neglecting the spin-orbit interaction. When the fine structure of 
+the terms is included, there arises also the question of the relation between 
+the values J, and / 2 of the total angular momenta of the isolated atoms and 
+the values of the quantum number Ω for the molecule. 
+We shall give the 
+results here, without reiterating arguments which are entirely similar to those 
+of §80. 
+If the molecule consists of different atoms, the possible values off |Ω· 
+obtained on combining atoms with angular momenta Jv 
+J2 (Jx ^ / 2) are 
+given by the same table (80.1), in which we must put Jv J2 in place of L„ L 2, 
+and |Ω| in place of Λ. The only difference is that, for half-integral Ji+J2> 
+the smallest value of |Ω| is not zero as shown in the table, but i. For integral 
+7i+72>
+ o n ^ e other hand, there are 2 / 2- f l terms with Ω = 0, for which (as 
+for Σ terms when the fine structure is neglected) we have to decide the 
+question of sign. 
+If Jx and J2 are each half-integral, the number 2/ 24-l is 
+even, and there are equal numbers of terms, which we shall denote by 0+ 
+and 0~. If Jx and J2 are both integral, however, then/o + l terms are 0
++ and 
+J2 are 0" (if ( - l ) ^ ' ^
+lP 1P 2 = 1) or vice versa (if ( - 1 ) ^ ' Ρ ι Ρ 2 = - 1). 
+If the molecule consists of similar atoms in different states, the resulting 
+molecular states are the same as in the case of different atoms, the only 
+difference being that the total number of terms is doubled, with each term 
+appearing once as an even and once as an odd term. 
+Finally, if the molecule consists of similar atoms in the same state (with 
+angular momenta Jx = Jt 
+=. / ) , the total number of states is the same as in 
+the case of different atoms, while their distribution in parity is such that, 
+if J is integral and Ω is even, Ng = Nu+l; 
+if J is integral and Ω is odd, Ng=* Nu; 
+if 7 is half-integral and Ω is even, iV u = 
+Ng; 
+if J is half-integral and Ω is odd, Nu = Ng+l. 
+All the 0+ terms are even and all the 0" terms odd. 
+As the nuclei approach, a coupling of type c usually passes into one of 
+type a\. Here the following interesting circumstance may arise. As already 
+mentioned, the term with A = 0 belongs to case 6, and as regards the classi­
+fication of case a this means that multiplet levels with different values of Ω 
+(and the same A = 0) have the same energy; but such levels can occur on 
+the approach of atoms which are in different 
+fine-structure 
+states. 

@@ -1,0 +1,39 @@
+168 The Quasi-Classical Case §47
+To determine the coefficients in this combination we must follow the
+variation in the wave function from positive x—a (where (47.1) holds) to
+negative x—a. In doing so, however, it is necessary to pass through a region
+near the turning point where the quasi-classical approximation is invalid,
+and the exact solution of Schrédinger's equation must be considered. For
+small |x —a| we have
+E-U(x) = Fo(x-a), Fo = —[dU/dx]z.q < 0; (47.3)
+that is, the problem in this region is one of movement in a homogeneous
+field. The exact solution of Schrédinger’s equation for this problem has been
+found in §24, and the relation between the coefficients in (47.1) and (47.2)
+can be derived by comparison with the asymptotic forms (24.5) and (24.6) of
+this exact solution on either side of the turning point. Here it must be noted
+that (47.3) gives p(x) = V[2mFo(x —a)], so that the integral
+i | pdx = = V(2mFo)(x - a)P/2
+is equal to the argument of the exponential in (24.5) or the sine in (24.6).
+In this discussion it is important that the region where the expansion (47.3)
+is valid and the quasi-classical region partly overlap: if the motion is quasi-
+classical in almost the whole of the field region (as we assume), then there
+exist values of |x —a| small enough for the expansion (47.3) to be valid but
+also large enough for the quasi-classicality condition to be satisfied and for
+the asymptotic forms (24.5) and (24.6) to be applicable.t
+There is, however, another approach that is methodologically more
+instructive and does not make use of the exact solution. For this, ¥(x) must
+be formally regarded as a function of a complex variable x, and the passage
+from positive to negative x—a must be along a path which is always suffi-
+ciently far from the point x = a, so that the quasi-classicality condition is
+formally satisfied along the whole path (A. Zwaan 1929). We then again
+consider values of |x —a| such that the expansion (47.3) is also valid, so that
+the wave function (47.1) has the form
+c if j
+= ——_ -— /2(y—
+(x) 3m |Fole cape exp { ‘| V[(2m|Fol)'/2(x-a)] dx if (47.4)
+Let us first examine the variation of this function on passing round the
+point x = a from right to left along a semicircle of radius p in the upper half-
++ The expansion (47.3) is valid for |x—al < L, where L is the characteristic distance for
+variation of the field U(x). The quasi-classicality condition (46.7) requires that |z—al*/* >
+Al V(m|F,]). These two Eonditions are compatible, since the quasi-classicality of the motion
+far from the turning-point (i.e. for |x—a| ~ L) implies that L"* > A/y/(m|F,l).

@@ -1,0 +1,40 @@
+§137 Collisions of like particles 571
+This becomes clear if we consider how the problem would be solved by
+perturbation theory applied not only as regards the perturbation V but also
+as regards the field U(r) in which the particle is moving. In the zero-order
+approximation (with respect to U), the matrix element (136.12) is
+View = fet Pem av,
+In subsequent approximations with respect to U, this integral is replaced by
+a series of which each term is an integral
+Vcr Dit, + Uren
+ee hake, nk gk deg
+(B,—E,, +10) ... (By — Ey, +10)
+cf. §§43 and 130. The numerator contains the matrix elements (in varying
+order) with respect to the unperturbed plane waves, and all poles are avoided
+in the integrations, according to one fixed rule. On the other hand, this
+series can be obtained as the matrix element (136.12) with the wave functions
+y; and yy as perturbation-theory series with respect to the field U. The fact
+that the result must be a sum of integrals in which all poles are avoided by the
+same rule means, therefore, that the poles in the terms of the series represen-
+ting ¥; and ¢* must be avoided by a similar rule. But if the wave equation
+is solved by perturbation theory with this avoidance rule, we necessarily
+obtain a solution whose asymptotic form includes an outgoing (as well as a
+plane) wave. In other words, the wave functions, which in the zero-order
+approximation (with respect to U) have the form
+must be replaced by exact solutions of the wave equation, respectively ¥,*?
+and p) + (¥£~)*. This proves the rule (136.13).
+The choice of (=) as the final wave function applies also to transitions
+from the discrete to the continuous spectrum; here there is, of course, no
+problem of choosing yi.
+§137. Collisions of like particles
+The case where two identical particles collide requires special considera-
+tion. The identity of the particles leads in quantum mechanics to the
+appearance of a peculiar exchange interaction between them. This has an
+important effect on scattering also (N. F. Mott 1930).t
+The orbital wave function of a system of two particles must be symmetric
+or antisymmetric with respect to the particles, according as their total spin
+is even or odd (see §62). The wave function which describes the scattering,
+and which is obtained by solving the usual Schrédinger’s equation, must
+therefore be symmetrized or antisymmetrized with respect to the particles.
+An interchange of the particles is equivalent to reversing the direction of the
++ Here the direct spin-orbit interaction is again ignored.

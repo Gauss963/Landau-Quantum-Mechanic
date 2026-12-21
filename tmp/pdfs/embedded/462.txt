@@ -1,0 +1,50 @@
+§108 
+6j-symbols 
+445 
+Since in each *'contraction" a pair of numbers m is involved, we must 
+consider products of an even number of 3/-symbols in constructing the 
+complete scalar. T h e contraction of the product of two 3/-symbols gives, 
+owing to their orthogonality, the trivial result 
+here we have used the equation mi + mz + mz = 0 and formulae (106.6) and 
+(106.12). T h e smallest number of factors needed to form a non-trivial scalar 
+is therefore four. 
+In each 3/-symbol the three numbers j form a closed triangle. 
+Since 
+each number j must appear in the "contraction" in two 3/-symbols, it is clear 
+that in the construction of a scalar from the products of four Sj-symbols 
+there are six numbers/forming the edges of an irregular tetrahedron (Fig. 45), 
+one face of which corresponds to each 3/-symbol. In defining the required 
+scalar it is customary to use a certain condition as regards the contraction 
+process, given by the formula 
+T h e summation here is over all possible values of all the numbers m; however, 
+since the sum of the three m in every 3/-symboi must be zero, only three of the 
+six m are in fact independent. T h e quantities defined by the formula (108.2) 
+are called bj-symbols or Racah coefficients.^ 
+t T h e notation 
+y 
+/h h h\t h 
+it 
+JA{_l)U+u+j,-m-mt.m, 
+\m\ mi mz) \ — m\ —mi — m^l 
+vi 
+i . m i * f f l t 
+- Σ (
+jl h 
+;3)
+2=
+1· 
+\ιη\ mi mz/ 
+7711,Tilt,7712 
+Fic. 
+45 
+OWs/eJ 
+tr
+4 
+\ - m i - w i 2 - m 3 / 
+J 
+a l l m 
+\ Μ \ 
+— ms me/ \m^ mi — we/ V — m\ m$ mz) 
+(108.2) 
+^•.>.;w.)-(-^-'-*''-*{;>;; 
+is also used in the literature. 

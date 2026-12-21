@@ -1,0 +1,84 @@
+t When En = 0, the function im S(En) has a cusp from which it increases for both positive 
+and negative En (the negative values corresponding to the capture of the neutron by the 
+nucleus). 
+194 
+The Quasi-Classical Case 
+§52 
+£„ + £„ = £ - 1 , 
+νμ + χ'η = 1νΛί 
+(2) 
+whence 
+vp « 2i + vnt 
+z'd - * + *n, 
+- 
+= £ + 1 - t „ 2 + 2/Vn. 
+The action of the system before the transition corresponds to the motion of the deuteron 
+in the field of the nucleus up to the point of disintegration; its imaginary part is 
+i
+m
+5l = Z ^ i
+m] j [ 4 ( £ - i ) ] d ? 
+no 
+= Ze2J- 
+im ^2q0vd 
+- 
+cosh - 1 V(9o£) j - 
+(3) 
+After the transition, the action corresponds to the motion of the neutron and the proton 
+away from the point of disintegration: 
+oo 
+oo 
+im & = Zt>-J?Lim j J v, d«+ 
+[Z(EP - J)] d?J 
+» ZetJ'jim 
+j - ingo - r , t f o + 
+J - cosh - 1 \Z(qoEp) j . 
+(4) 
+According to (52.1), the probability of the process is 
+w ~* exp j - 
+^ " 7 ί Γ Τ
+1 [ y j γ 
+c
+o
+s
+h "* ^(1°ΕΡ) 
+" ^ 
+c
+o
+s
+h 
+_1 V ( ^ o £ ) J | - 
+(5) 
+In accordance with the fact that the two inverse hyperbolic cosines here come from (4) and 
+(3), the signs of their imaginary' parts must be the same as those of im vp and im va respectively, 
+and the signs of the latter in the solution of equations (2) are chosen so as to make 
+i m ^ 
++ S,) > 0. 
+Because w depends exponentially on £ n, the total probability of disintegration (with any 
+values of En and Ep = £ — 1 — £ n) is given by the minimum absolute value of the exponent 
+as a function of £ n. Analysis shows that this occurs when £ n -> 0. Then q9 = l / ( £ + l ) , and 
+from (5) we find 
+The condition for this formula to be valid is that the exponent should be large compared 
+with unity. 
+Having calculated the imaginary part of the action 5 = Sx + St for non-zero values of 
+En, we can find the energy distribution of the particles released. Near En = 0, we ha vet 
+im SIB.) - im S(0) „ 
+=
+ q' 
+A calculation of the derivative gives 
+*L _ e x p { - ? 5 £ /=£;Γ 
+3-
+£ 
++ 
+! 
+c o s - / t i l l 
+άΕη
+ 
+Fi 
+h V« L(£-i)(£+i)
+2
+ 
+ΛΆΕ-m 
+V ^ + U J 
+PROBLEM 2. Determine the coefficient of reflection above the barrier for particle energies 
+such that perturbation theory is applicable. 

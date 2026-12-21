@@ -1,0 +1,41 @@
+§46 The wave function in the quasi-classical case 165
+The integrand is simply the classical momentum p(x) of the particle, expres-
+sed as a function of the coordinate. Defining the function p(x) with the +
+sign in front of the radical, we have
+o = f pdx, p = v[2mE-U)], (46.5)
+as we should expect from the limiting expression (6.1) for the wave function.t
+The approximation made in equation (46.4) is legitimate only if the second
+term on the left-hand side is small compared with the first, i.e. we must have
+Alo" |o"*| < lor
+[d(A/o’)/dx| < 1.
+In the first approximation we have, according to (46.5), o’ =p, so that the
+condition obtained can be written
+|d(A/2m)/dx| < 1, (46.6)
+where A(x) = 27h/p(x) is the de Broglie wavelength of the particle, expressed
+as a function of x by means of the classical function p(x). Thus we have
+obtained a quantitative quasi-classicality condition: the wavelength of the
+particle must vary only slightly over distances of the order of itself. The
+formulae here derived are not applicable in regions of space where this condi-
+tion is not satisfied.
+The condition (46.6) can be written in another form by noticing that
+dp d mdU mF
+— =—y[2m(E-U)] = —- — ==,
+vv [2m(: )) > ?
+where F = —dU/dx is the classical force acting on the particle in the external
+field. In terms of this force we find
+mh|F\/p? < 1. (46.7)
+It is seen from this that the quasi-classical approximation becomes inapplic-
+able if the momentum of the particle is too small. In particular, it is clearly
+inapplicable near turning points, i.e. near points where the particle, according
+to classical mechanics, would stop and begin to move in the opposite direction.
+These points are given by the equation p(x) = 0, ie. E = U(x). Asp +0,
+the de Broglie wavelength tends to infinity, and hence cannot possibly be
+supposed small.
+It must be emphasized, however, that the condition (46.6) or (46.7) alone
+may be insufficient for the quasi-classical approximation to be valid. The
+reason is that this condition has been derived from estimates of the various
+terms in the differential equation (46.4), the term omitted containing a higher
+derivative. It would be necessary, in fact, to stipulate the smallness of the
++ Asis well known, J p dx is the time-independent part of the action. The total mechanical
+action S of a particle is S = —Et+ pdx. The term —Et is absent from og, since we are
+considering a time-independent wave function $.

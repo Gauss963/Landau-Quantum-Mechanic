@@ -1,0 +1,55 @@
+38 
+Energy and Momentum 
+§14 
+a view to applications in the relativistic theory. 
+We define the operator (which is unitary; see (12.13)) 
+§ = exp[-(i/*)J?*]. 
+(13.2) 
+where d is the Hamiltonian of the system. By definition, its eigenfunctions 
+are the same as those of the operator/?, i.e. the stationary-state wave functions 
+Φυ(ς), where 
+tyn{q) = e-«/**.ty,( ?). 
+(13.3) 
+Hence it follows that the expansion (10.3) of an arbitrary wave function 
+Ψ in terms of the stationary-state wave functions can be written in the 
+operator form 
+%
+ή 
+= % 0 ) , 
+(13.4) 
+i.e. the effect of the operator .§ is to convert the wave function of the system 
+at some initial instant into the wave function at an arbitrary instant. 
+Defining, as in (12.7), the time-dependent operator 
+f(t) - S-i/S, 
+(13.5) 
+we have 
+/ ( f ) - lv*(q,0)fW(q,0)dq, 
+(13.6) 
+and thus obtain the formula (3.8) for the mean value of the quantity / in a 
+form in which the time dependence is entirely transferred to the operator (for 
+our definition of an operator rests on formula (3.8)). 
+It is evident that the matrix elements of the operator (13.5) with respect 
+to the stationary-state wave functions are the same .ia the time-dependent 
+matrix elements fnm{t) defined by formula (11.3). 
+Finally, differentiating the expression (13.5) with respect to time (assuming 
+that the operators / and i ? do not themselves involve *), we obtain 
+jjit) 
+= ί[#/(ί) - /(<)#]. 
+(13.7) 
+dt 
+η 
+which is similar in form to (9.2) but has a somewhat different significance: 
+the expression (9.2) defines the operator / corresponding to the physical 
+quantity / , while the left-hand side of equation (13.7) is the time derivative 
+of the operator of the quantity / itself. 
+§14. T h e density matrix 
+The description of a system by means of a wave function is the most 
+complete description possible in quantum mechanics, in the sense indicated 
+at the end of §1. 
+States that do not allow such a description are encountered if we consider 
+a system that is part of a larger closed system. We suppose that the closed 
+system as a whole is in some state described by the wave function
+ 
+xV(qy x), 
+where χ denotes the set of coordinates of the system considered, and q the 
+remaining coordinates of the closed system. This function in general does 

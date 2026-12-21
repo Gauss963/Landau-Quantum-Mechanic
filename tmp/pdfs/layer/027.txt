@@ -1,0 +1,38 @@
+10 The Basic Concepts of Quantum Mechanics §3
+where dam = 1 forn = mand ,, = Oforn # m. The fact that the integrals
+of the products ¥,,'!,® with m # n vanish is called the orthogonality of the
+functions ‘¥,. Thus the set of eigenfunctions ‘,, forms a complete set of
+normalized and orthogonal (or, for brevity, orthonormal) functions.
+We shall now introduce the concept of the mean value f of the quantity f
+in the given state. In accordance with the usual definition of mean values,
+we define / as the sum of all the eigenvalues f, of the given quantity, each
+multiplied by the corresponding probability |a,|?. Thus
+f= Zfrlagl*. (3.7)
+We shall write 7 in the form of an expression which does not contain the
+coefficients a, in the expansion of the function ’, but this function itself.
+Since the products a,a,* appear in (3.7), it is clear that the required expres-
+sion must be bilinear in ‘¥ and ¥*. We introduce a mathematical opera-
+tor, which we denotet by / and define as follows. Let (/Y’) denote the result
+of the operator / acting on the function ¥. We define f in such a way that
+the integral of the product of (f') and, the complex conjugate function ¥*
+is equal to the mean value /:
+f= fer) do. (3.8)
+It is easily seen that, in the general case, the operator / is a lineart
+integral operator. For, using the expression (3.5) for a,, we can rewrite the
+definition (3.7) of the mean value in the form
+J = Efndata® = [¥*(E an fan) dg.
+Comparing this with (3.8), we see that the result of the operator / acting on
+the function ‘¥ has the form
+PY) = Zanfiln. (3.9)
+If we substitute here the expression (3.5) for a,, we find that fis an integral
+operator of the form
+(8) = [ Ke. a ¥G@) de, (3.10)
+where the function K(q, g’) (called the kernel of the operator) is
+K(q, 7’) = Efa¥n*(Q')¥n(9)- (3.11)
+Thus, for every physical quantity in quantum mechanics, there is a definite
+corresponding linear operator.
+It is seen from (3.9) that, if the function ¥ is one of the eigenfunctions Y,
++ By convention, we shall always denote operators by letters with circumflexes.
+1 An operator is said to be linear if it has the properties
+HAY) =S¥its¥, and fe¥) = of ¥,
+where ¥, and ¥; are arbitrary functions and a is an arbitrary constant.

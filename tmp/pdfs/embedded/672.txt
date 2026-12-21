@@ -1,0 +1,62 @@
+§b 
+The Airy function 
+655 
+The constant in (b.2) has been put equal to —if2χ/π, and we have denoted 
+the function thus obtained by Φ(χ)\ it is called the Airy function.^ 
+The asymptotic expression for Φ(χ) for large values of χ is obtained by 
+calculating the integral (b.2) by the saddle-point method. For χ > 0, the 
+exponent in the integrand has an extremum for t = ± χ/χ, and the
+ 4 4 direction 
+of steepest descent" of the integrand is parallel to the imaginary axis. 
+Accordingly, to obtain the asymptotic expression for large positive x, we 
+expand the exponent in powers of t + y/x and integrate along the line Ci 
+(Fig. 54), which is parallel to the imaginary axis; the distance OA = \/.v. 
+Making the substitution t = — χ/χ + iu, we have 
+Φ(χ) χ ±\/τ7 jc-W*"*wan, 
+-00 
+whence 
+Φ(*) » i*-i/4<?-<2/3>*"\ 
+(b.4) 
+Thus, for large positive #, the function Φ(χ) diminishes exponentially. 
+T o obtain the asymptotic expression for large negative values of x, we 
+notice that, for χ < 0, the exponent has an extremum for t = ι'νΊ*Ι
+ 
+a n (* 
+/ = — ίχ/\χ\, and the direction of steepest descent at these points is along 
+lines at angles — ±π and ±π respectively to the real axis. Taking as the path 
+of integration the broken line C 3 (the distance OB = χ/\χ |), we have, after 
+some simple transformations, 
+Φ(χ) - W -Wein(f|*|»/«+Jir). 
+(b.5) 
+Thus, in the region of large negative x, the function Φ(χ) is oscillatory. 
+We may mention that the first (and highest) maximum of the function Φ(χ) 
+is Φ ( - 1 · 0 2 ) = 0·95. 
+T h e Airy function can be expressed in terms of Bessel functions of order 
+T h e equation (b.l), as can easily be seen, has the solution 
+where Zx/3(x) 
+is any solution of BesseFs equation of order J. T h e solution 
+which is the same as (b.3) is 
+, f We follow the definition proposed by V. A. Fok; see G. D . Yakovleva, Tablitsy 
+funktsii 
+EXri (Tables 
+of Airy 
+Functions), 
+Nauka, Moscow, 1969. T h e function Φ(χ) is one of two 
+defined by Fok, who denotes it by V(x). 
+In the literature, another definition of the Airy 
+function is also found, which differs from (b.3) by a constant factor: 
+Ai(*) = Φ(χ)/ V » · 
+Φ(Χ) = i V M [ / - l / 3 ( ^
+/ 2) - A / 3 ( S *
+3 / 2) ] 
+= ν(χβπ)Κι/3($χζι2)(οτ χ>0, 
+(b.6) 
+Φ(Χ) = iVH^I)[7-i/3(5kl
+3 / 2)+/i/3(ikl
+3 / 2)]forx<o, 
+where 
+IM 
+= i-Mix),KM 
+= 
+[/-.(*)-/^*)]. 
+Ζ SIN Κ7Γ 

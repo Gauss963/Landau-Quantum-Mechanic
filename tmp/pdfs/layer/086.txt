@@ -1,0 +1,38 @@
+§23 The linear oscillator 69
+The result (23.5) can also be obtained by solving Schrédinger’s equation.
+For an oscillator, this has the form
+dy 2m .
+Gat pee x3) = 0. (23.6)
+Here it is convenient to introduce, instead of the coordinate x, the dimension-
+less variable € by the relation
+£ = V(mu/h)x. (23.7)
+Then we have the equation
+o' +[(2E/hw)— Fy = 05 (23.8)
+here the prime denotes differentiation with respect to €.
+For large £, we can neglect 2E/fw in comparison with ¢?; the equation
+yy" = £ has the asymptotic integrals y = e*#* (for differentiation of this
+function gives ” = £% on neglecting terms of order less than that of the
+term retained). Since the wave function ¢ must remain finite as € +100,
+the index must be taken with the minus sign. It is therefore natural to make
+in equation (23.8) the substitution
+b= et? (6), (23.9)
+For the function x(£) we obtain the equation (with the notation (2E/Aw)—' =
+2n; since we already know that E > 0, we haven > —})
+x" —2£x'+2nx = 0, (23.10)
+where the function x must be finite for all finite £, and for € +00 must not
+tend to infinity more rapidly than every finite power of ¢ (in order that the
+function y should tend to zero).
+Such solutions of equation (23.10) exist only for positive integral (and
+zero) values of n (see §a of the Mathematical Appendices); this gives the
+eigenvalues (23.5) for the energy, which we know already. The solutions of
+equation (23.10) corresponding to various integral values of n are x = con-
+stant x H,,(£), where H,() are what are called Hermite polynomials; these
+are polynomials of the nth degree in , defined by the formula
+H,(g) = (—1)Pet"d"(e# iden. (23.11)
+Determining the constants so that the functions yp satisfy the normalization
+condition
+Peace dx = 1,
+we obtain (see (a.7))
+v4 1
+Yale) = we
+e- muss 2H (x4/[muw/h)). (23.12)

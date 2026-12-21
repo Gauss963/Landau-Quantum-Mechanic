@@ -1,0 +1,42 @@
+§90 Pre-dissociation 353
+formula (79.4) of perturbation theory, we have for the displaced levels the
+expression
+HE,+AE) + VRE Ex)?+| Viz nucl?h (90.20)
+where Vjo,4- is the matrix element of the perturbation for the transi-
+tion between the molecular states 1 and 2; the matrix elements Vj,,,,. and
+Veo nue Must, of course, be included in E, and E,. From this formula we see
+that the two levels are moved apart, being displaced in opposite directions
+(the higher level is raised and the other lowered). The amount of the dis-
+placement is the greater, the smaller the difference |E, —E,|.
+The matrix element Vj»... is calculated in exactly the same way as for
+determining the probability of a collision of the second kind. The only
+difference is that the wave functions x,,.1 aNd Xpuc,2 belong to the discrete
+spectrum, and hence must be normalized to unity. According to (48.3) we
+have
+Zw,
+and similarly for yjue2- A comparison with formulae (90.3) to (90.5)
+shows that the matrix element V19,,,, here considered is related to the
+transition probability w for a twofold passage through the point of inter-
+section by
+[Vaemuel? = 2(e0,/2n)(Fieag/2n). (90.21)
+PROBLEMS
+Prostem 1. Determine the total cross-section for collisions of the second kind, as a
+function of the kinetic energy E of the colliding atoms, for transitions pertaining to the spin-
+orbit interaction (L. D. Landau 1932).
+Sotvtion. On account of the quasi-classical motion of the nuclei, we can introduce the
+concept of the impact parameter p (the distance at which the nuclei would pass if there were
+no interaction between them) and define the cross-section de as the product of the “target
+area’ 2np dp and the transition probability w() per collision (cf. Mechanics, §18). The total
+cross-section @ is obtained by integrating with respect to p.
+For spin-orbit interaction, the matrix element V(r) is independent of the angular momen-
+tum M of the colliding atoms. We write the velocity v at the point r = ro, where the curves
+intersect, in the form
+v= V[(2/m(E—U—M?/2ur)} = v/{(2/u)(E—U—p*E}r03))
+Here U is the common value of U; and U; at the point of intersection, u is the reduced mass
+of the atoms, and the angular momentum M = upto, where to is the relative velocity of the
+atoms at infinity. The zero of energy is chosen so that the interaction energy of the atoms in
+the initial state is zero at infinity; then E = $uv_%. Substituting this expression in (90.7),
+we find
+8ntV? dp
+do = 2npdp.0 = ———_— —___________
+ome ee RF VRE-O-P Ere]

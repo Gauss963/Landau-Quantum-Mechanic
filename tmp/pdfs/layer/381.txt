@@ -1,0 +1,46 @@
+364 The Theory of Symmetry 993
+symmetry. We shall denote point groups by bold italic Latin letters with
+appropriate suffixes.
+I. C, groups
+The simplest type of symmetry has a single axis of symmetry of the nth
+order. The group C,, is the group of rotations about an axis of the nth order.
+This group is evidently cyclic. Each of its n elements forms a class by itself.
+The group C, contains only the identical transformation E, and corresponds
+to the absence of any symmetry.
+Il. Sp, groups
+The group Se» is the group of rotary reflections about a rotary-reflection
+axis of even order 2n. It contains 2n elements and is evidently cyclic. In
+particular, the group S, contains only two elements, E and J; it is also denoted
+by C,. We may note also that, if the order of a group is a number of the form
+2n = 4p+2, inversion is among its elements; it is clear that (S,,49)??+?
+= C, 0, = J. Sucha group can be written as a direct product S454. = Cy,
+p+
+xC,; it is also denoted by C,5,, ;.
+III. C,, groups
+These groups are obtained by adding to an axis of symmetry of the nth
+order a plane of symmetry perpendicular to it. The group C,, contains
+2n elements: n rotations of the group Cy and n rotary-reflection trans-
+formations C,*o,, k = 1,2,...,m (including the reflection C,"o, = 04).
+All the elements of the group commute, i.e. it is Abelian; the number of
+classes is the same as the number of elements. If nis even (n = 2p), the group
+contains a centre ef symmetry (since C,,?0, = C,0, = J). The simplest
+group, C,,, contains only two elements, E and o,; it is also denoted by C,.
+IV. C,, groups
+If we add to an axis of symmetry of the nth order a plane of symmetry
+passing through it, this automatically gives another n—1 planes intersecting
+along the axis at angles of 7/n, as follows at once from the geometrical
+theoremt (91.7). The group Cn» thus obtained therefore contains 2n
+elements: 7 rotations about the axis of the nth order, and n reflections oy in
+vertical planes. Figure 34 shows, as an example, the systems of axes and
+planes of symmetry for the groups C,, and C,,.
+To determine the classes, we notice that, because of the presence of planes
+of symmetry passing through the axis, the latter is bilateral. The actual
+distribution of the elements among the classes depends on whether n is
+even or odd.
+If n is odd (n = 2p+1), successive rotations C,,,, carry each of the
+planes successively into each of the other 2p planes, so that all the planes of
+t Ina finite group, there cannot be two planes of symmetry intersecting at an angle which
+is not a rational fraction of 2n. If there were two such planes, it would follow that there were
+an infinite number of other planes of symmetry, intersecting along the same line and obtained
+by reflecting one plane in the other ad infinitum. In other words, if there are two such planes,
+there must be complete axial symmetry.

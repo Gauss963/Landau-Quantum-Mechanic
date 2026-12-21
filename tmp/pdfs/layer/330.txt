@@ -1,0 +1,47 @@
+§81 Valency 313
+may say that the molecule consists of ions with charges equal (in units of e)
+to the valency. The elements of the first group are electropositive: in hetero-
+polar compounds they lose electrons, forming positive ions. As we pass to
+the subsequent groups the electropositive character of the elements becomes
+gradually less marked and changes into electronegative character, which is
+present to the greatest extent in the elements of the seventh group. Regard-
+ing heteropolarity the same remark should be made as was made above con-
+cerning excited atoms in the molecule. If a molecule is heteropolar, this does
+Not mean that, on moving the atoms apart, we necessarily obtain two ions.
+Thus, from the molecule CsF we should in fact obtain the ions Cs* and F-,
+but the molecule NaF gives in the limit the neutral atoms Na and F (since
+the affinity of fluorine for an electron is greater than the ionization potential
+of caesium but less than that of sodium).
+In the opposite limiting case of what is called homopolar binding, the atoms
+in the molecule remain neutral on the average. Homopolar molecules, un-
+like heteropolar ones, have no appreciable dipole moment. The difference
+between the heteropolar and homopolar types is purely quantitative, and any
+intermediate case may occur.
+Let us now turn to the elements of the intermediate groups. Those of
+the palladium and platinum groups are very similar to the elements of the
+principal groups as regards their valency properties. The only difference is
+that, owing to the comparatively deep position of the d electrons inside the
+atom, they interact only slightly with the other atoms in the molecule. Asa
+result, “‘unsaturated’’ compounds, whose molecules have non-zero spin
+(though in practice not exceeding }), are often found among the compounds
+of these elements. Each of the elements can exhibit various valencies, and
+these may differ by unity, and not only by two as with the elements of the
+principal groups (where the change in valency is due to the excitation of some
+electron whose spin is compensated, so that the spins of two electrons are
+simultaneously released).
+The elements of the rare-earth group are characterized by the presence of an
+incomplete f shell. The f electrons lie much deeper than the d electrons,
+and therefore take no part in the valency. Thus the valency of the rare-
+earth elements is determined only by the s and p electrons in the incomplete
+shells.t However, it must be borne in mind that, when the atom is excited,
+f electrons may pass into s and p states, thereby increasing the valency by
+one. Hence the rare-earth elements too exhibit valencies differing by unity
+(in practice they are all tervalent and quadrivalent).
+The elements of the actinium group occupy a unique position. Actinium
+and thorium have no f electrons, and their valencies involve d electrons.
+In their chemical properties they are therefore analogous to elements of the
+palladium and platinum groups, not to the rare earths. The uranium atom in
+the normal state contains f electrons, but in its compounds it too has no f
++ The d electrons which are found in the incomplete shells of the atoms of some rare-earth
+elements are unimportant, since these atoms in practice always form compounds in excited
+states where there are no d electrons.

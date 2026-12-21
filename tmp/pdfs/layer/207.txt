@@ -1,0 +1,35 @@
+190 The Quasi-Classical Case §51
+PROBLEMS
+Prosiem 1. Calculate the quasi-classical matrix elements (exponential factor only) in a
+field U = Uye-*?.
+Sowution. U(x) becomes infinite only for x-» —co. Accordingly, we put x)= —0
+in (51.6). We can extend the integration to +0.
+Each of the integrals diverges at the lower limit. Hence we first calculate them from —x
+to «, and then pass to the limit x + co. We find
+Sag w etre 9),
+where 01 = V/(2Ei/m), v2 = V(2Ez/m) are the velocities of the particle at infinity (x + ©),
+where the motion is free.
+Prostem 2. The same as Problem 1, but in a Coulomb field U = a/r, for transitions be-
+tween states with | = 0.
+Souution. The only singular point of the function U(r) is r= 0. The corresponding
+integral has been calculated in §50, Problem 2. As a result we have by formula (51.8)
+Prostem 3. The same as Problem 1, but for an anharmonic oscillator with potential energy
+{mw?x? + Bx*, under the condition
+hw < E,, E, €m'w*/B. (1)
+Souvtion. ‘The generalization of the analysis given in the text to the case of finite motion shows
+that (51.6) remains valid. As xo we must take the points x -+ +00, both of which give contributions
+of the same order. ‘Then
+fo~ere( Ff j Vl2m(U  £,)} dx ~ f view -enar))
+With the condition (1), the main contribution comes from the range
+V(Eyimen?),  /(Eq/ma*) |x| < /(man/B), (2)
+in which
+Sma?x? > E,, E,, Bx*.
+Expanding the exponent in powers of E,,/U (the zero-order terms cancel) and neglecting Bx‘,
+we have
+E, (dixl E, (diet
+‘The logarithmically divergent integrals are to be cut off at the ends of the range (2): x ~ ,/(mw*/B)
+above and x ~ a, ~ J/(E,/mw), x ~ a, ~ \/(E,/mw*) below. The result is
+E, mot Emo
+= to + = to .
+hao °8 BE, * Dh °8 BE,
+With the state numbers n, = (£\/hw), n = (E,/hw), we can write this as

@@ -1,0 +1,44 @@
+§120 
+Isotopic shift 
+497 
+appears in the Hamiltonian, where Μ is the mass of the nucleus and the p< 
+are the momenta of the electrons.! T h e isotopic shift due to this effect is 
+therefore given by the mean value 
+calculated from the wave function of the relevant state of the atom {M\ and 
+M 2 being the masses of the nuclei of the isotopes). 
+In heavy atoms the main contribution to the isotopic shift comes from the 
+finite size of the nucleus. This effect is in practice appreciable only for the 
+levels of an outer electron in the s state, since the wave function of the s state 
+(unlike those of states with / Φ 0) does not vanish as r ->0, and so the 
+probability of finding the electron "within the nucleus" is comparatively 
+large. We shall calculate the isotopic shift for this case.J 
+Let φ{τ) be the true electrostatic potential of the field of the nucleus, as 
+opposed to the potential Zejr of the Coulomb field of a point charge Ze. 
+T h e n the change in the electron energy in comparison with its value in a 
+purely Coulomb field Ze\r is given by the integral 
+where φ(τ) 
+is the electron wave function; 
+in the s state this function is 
+spherically symmetric and real. Although the integration here is formally 
+extended to all space, in practice the difference φ—Zejr in the integrand is 
+zero except within the nucleus. T h e wave function of the s state tends to a 
+constant limit as r -> 0 (see §32), and this constant value is practically reached 
+even outside the nucleus. We can therefore take φ2 outside the integral and 
+replace ^r(r) by its value at r = 0, calculated for the Coulomb field of a point 
+charge. 
+For a further transformation of the integral we use the identity Δ Γ * = 6 
+and write (120.2) as 
+in transforming the volume integral we have used the fact that the resulting 
+t In the centre-of-mass system of the atom, the sum of the momenta of the nucleus and the 
+electrons is zero: pnuc + Σρ* = 0· Their total kinetic energy is therefore 
+*(^-ΐ)(2
+ρ <)· 
+(120.1) 
+Δ £ = -e 
+\(φ-ΖβΙτ)ψψ)άν, 
+(120.2) 
+Δ £ = 
+- ^ 0 ) | ( * - Ζ · / Γ ) Δ Λ < 1 Κ 
+= -Wm r*&{<t>-Zelr)aV; 
+X T h e calculation given below does not take account of relativistic effects in the motion of 
+the electron near the nucleus, and is valid only if the condition Ze*lhc<t \ holds. 

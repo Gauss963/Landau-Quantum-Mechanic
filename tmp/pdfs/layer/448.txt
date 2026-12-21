@@ -1,0 +1,57 @@
+§105 The classification of molecular terms 431
+The value Mr = 2 corresponds to only one spin factor, in which all the nuclei have a spin
+component + 4. The value Mr = 1 corresponds to four different spin factors differing as
+regards the nucleus which has spin component —}. Finally, the value Mr = 0 is given
+by six spin factors, depending on the pair of nuclei which have spin components —$. The
+characters of the three corresponding representations are as follows:
+E o(xy) — o(xz) of yz) I Coz) Cay) C2x)
+1
+M:=2 1 1 1 1 1 1 1
+M=1 4 4 0 ) oO 0 0 0
+M:=0 6 6 2 2 2 2 2 2
+The first of these representations is the unit representation Ay; since the value My = 2
+can occur only for J = 2, we conclude that a state with symmetry Ay corresponds to spin
+1=2.
+‘The value Mr = 1 can occur for both J = 1 and J = 2. Subtracting the first representa-
+tion from the second and decomposing the result irto irreducible parts, we find that states
+Big, Bru, Bay correspond to spin J = 1.
+Finally, the value Mr = 0 can occur in all cases where Mr = 1 is possible, and also for
+I = 0. Subtracting the second representation from the third, we find two states Ag corres-
+ponding to spin J — 0.
+Prosiem 2. Determine the types of symmetry of the total (coordinate) wave functions,
+and the statistical weights of the corresponding levels, for the molecules CH", C'%sH's,
+N'40!, (all these molecules are of the same form; the spins are i(H*) = 1, i(C') = 4,
+i(N“) = 1).
+Sotution. By the method shown in the text for the molecule C'%,H',, we find the follow-
+ing states (the axes of coordinates being taken the same as above):
+Molecule + -
+Cl2QH%4 27Ag, 18Big 18Bau, 18B3v
+C133Hl4 16Ag, 12Big 12Bau, 24Bau
+N14,0185 6A, 3Bau
+ProsLem 3. The same as Problem 2, but for the molecule N'*H*,.
+SoLuTION. In the way shown in the text for the molecule N'4H',, we find the states 304i,
+3Ay, 24E.
+In the normal electron and vibrational term, the following states are possible for various
+values of the quantum number k:
++ -
+|| not a multiple of 3 24E 24E
+|a| a multiple of 3 304,34, 304,34,
+awo{ Jeven 304, 34,
+=O} Jodd 34, 304,
+Prostem 4. The same as Problem 2, but for the molecule C'%4H', (see Fig. 43f; the
+symmetry is Dy).
+Soution. The possible states are of the types 7Ays, 1Aiw, 3g, 13 Ay, 9Ee, Ew.
+In the normal electron and vibrational term, the following states are obtained:
++ -
+[a| not a multiple of 3 9E, 1Ew
+|k| a multiple of 3 Aye, 3Ary Aww, 13 Aye
+anwol Seven Ay 1A
+=O Fodd 3Aye 134s
+Prosiem 5. The same as Problem 2, but for the methane molecule C'*H', (the C atom
+is at the centre of a tetrahedron with the H atoms at the vertices).
+SoLuTIoN. The molecule is of the spherical-top type, and has the symmetry Ty. Follow-
+ing the same method, we find that the possible states are of the types Az, 1E, 3F1 (cor-
+responding to a total spin of the molecule of 2, 0, 1 respectively).
+‘The rotational states of a spherical top are classified according to the values of the total
+angular momentum J. The 2J +1 rotational functions belonging to a particular value of J
+give a (2J-+1)-dimensional representation of the group O, which is isomorphous with the

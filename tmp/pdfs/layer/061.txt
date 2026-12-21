@@ -1,0 +1,34 @@
+“4 Energy and Momentum gs
+The integration is effected by means of the formulat
+x J eet dg = 8(a). (15.7)
+This shows that the constant in (15.5) is equal to unity if the normalization
+is according to (15.6):]
+bp = etter, (15.8)
+The expansion of an arbitrary wave function y(r) of a particle in terms
+of the eigenfunctions y,, of its momentum operator is simply the expansion
+as a Fourier integral:
+= <) Tw
+He) = [ aprsinreke = | apyenmnr as)
+(where d*p = dp,dp,dp,). The expansion coefficients a(p) are, according
+to formula (5.3),
+ap) = f HeWn%(x) dV = [ oa)e-wimer dv. (15.10)
+The function a(p) can be regarded (see §5) as the wave function of the
+particle in the ‘momentum representation” ; |a(p)|? d3p/(27h)3 is the proba-
+bility that the momentum has a value in the interval d3p.
+Just as the operator f corresponds to the momentum, determining its
+eigenfunctions in the coordinate representation, we can introduce the
+operator # of the coordinates of the particle in the momentum represen-
+tation. It must be defined so that the mean value of the coordinates can be
+represented in the form
+te fas dp
+? Jew sO an (15.11)
+On the other hand, this mean value is determined from the wave function
+(x) by
+t= J very dV.
++ The conventional meaning of this formula is that the function on the left-hand side has
+the property (5.8) of the delta function. Substituting 5(x—a) in the form (15.7), we obtain
+from (5.8) the well-known Fourier integral formula
+f(a)= J yapenen dx dé/2n.
+J Note that with this normalization the probability density ||" = 1, i.e. the function is
+normalized to “one particle per unit volume”. This agreement of normalizations is, of
+course, no accident; see the last footnote to §48.

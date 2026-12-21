@@ -1,0 +1,32 @@
+§26 Angular momentum 85
+From the operators Lz, Ly, Lz we can form the operator of the square of
+the modulus of the angular momentum vector, and which we denote by L?:
+L = £24L4L,%. (26.9)
+This operator commutes with each of the operators L,, L,, L,:
+{LL =0, (L4L,} =0, (LL) =0. (26.10)
+Using (26.8), we have
+(LL) = LLL) +(Lo Lil.
+= -i(£,L,+£,L,),
+(LL) =i(LL,+L,L.),
+{L3,L,} =0.
+Adding these equations, we have {L*, £,} = 0. Physically, the relations
+(26.10) mean that the square of the angular momentum, i.e. its modulus, can
+have a definite value at the same time as one of its components.
+Instead of the operators Lz, Ly it is often more convenient to use the
+complex combinations
+Le=Li+il, L.=1,-il,. (26.11)
+It is easily verified by direct calculation using (26.8) that the following
+commutation rules hold:
+{L,,Lj}=2L, {LiL =L., \ (26.12)
+{L,, £3 = -L.,
+and it is also not difficult to see that
+Le= £,1-+L2-L,
+= LL,4+12+L,. (26.13)
+Finally, we shall give some frequently used expressions for the angular
+momentum operator of a single particle in spherical polar coordinates.
+Defining the latter by means of the usual relations
+x=rsinOcos¢, y=ersin@sing, z= 7cosd,
+we have after a simple calculation
+a
+Le= are (26.14)
+l= ente( atic #2). (26.15)

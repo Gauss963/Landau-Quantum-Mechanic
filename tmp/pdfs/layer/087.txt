@@ -1,0 +1,39 @@
+70 Schrédinger’s Equation §23
+Thus the wave function of the normal state is
+Yo(x) = (mus/h)/4e-mazr/2n, (23.13)
+It has no zeros for finite x, which is as it should be.
+By calculating the integrals ij Yntlmé dé, we can determine the matrix ele-
+ments of the coordinate; this calculation leads, of course, to the same values
+(23.4).
+Finally, we shall show how the wave functions y, may be calculated by the
+matrix method. We notice that, in the matrices of the operators £+iw%,
+the only elements different from zero are
+(2 iw), ayn = —(F +102) ann = —HV(2whin]/m), (23.14)
+Using the general formula (11.11), and taking into account the fact that
+w-1 = 0, we conclude that
+(S—iex)p> = 0.
+After substituting the expression 2 = —1(h/m)d/dx, we obtain the equation
+do/dx = —(mu/h)sYo,
+whose normalized solution is (23.13). And, since
+(B+ iu) yaa = (¢+iu2)a natn = iy(2uhn/m) Yn,
+we obtain the recurrence formula
+dn = verena (h[m) d/dx + wx]pn—1
+1
+£6 hey = hia Seong.
+Ven ag* = Fan i to)
+when this is applied x times to the function (23.13), we obtain the expression
+(23.12) for the normalized functions pn.
+PROBLEMS
+Prosiem 1. Determine the probability distribution of the various values of the momentum
+for an oscillator.
+SoLurton. Instead of expanding the wave function of the stationary state in terms of the
+eigenfunctions of momentum, it is simpler in the case of the oscillator to start directly from
+Schrédinger's equation in the momentum representation. Substituting in (23.1) the coordi-
+nate operator # = ihd/dp (15.12), we obtain the Hamiltonian in the p representation,
+B= \pim— }muth? d2/dp?.
+The corresponding Schrédinger's equation a(p) = Ea(p) for the wave function a(p) in the
+momentum representation is
+dta(p)
+apt math
+aie) = 0.
+This equation is of exactly the same form as (23.6); hence its solutions can be written down

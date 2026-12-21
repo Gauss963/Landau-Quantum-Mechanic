@@ -1,0 +1,54 @@
+56 
+Schrodinger's Equation 
+§19 
+Using the expression (17.5) for # and formula (16.5), we obtain 
+ν = p/m. 
+(19.1) 
+Similar relations will clearly hold between the eigenvalues of the velocity 
+and momentum, and between their mean values in any state. 
+The velocity, like the momentum of a particle, cannot have a definite value 
+simultaneously with the coordinates. 
+But the velocity multiplied by an 
+infinitely short time interval dt gives the displacement of the particle in the 
+time dt. 
+Hence the fact that the velocity cannot exist at the same time as 
+the coordinates means that, if the particle is at a definite point in space at 
+some instant, it has no definite position at an infinitely close subsequent 
+instant. 
+We may notice a useful formula for the operator / of the derivative, with 
+respect to time, of some quantity/(r) which is a function of the radius vector 
+of the particle. Bearing in mind that / commutes with t/(r), we find 
+/ = («/*)(#/-/#) 
+= 
+VI2mh)(W-fP). 
+Using (16.4), we can write 
+W-P'(fP-AVf). 
+fP
+2 = 
+Thus we obtain the required expression: 
+/ = ( l / 2 m ) ( £ . V/+V/.W- 
+(19.2) 
+Next, let us find the acceleration operator. We have 
+* = (f/A)(/ft - 
+) = {}lmh){fip - pfi) = (ilmh)(UP - pC/> 
+Using formula (16.4), we find 
+m* = - V t A 
+(19.3) 
+This operator equation is exactly the same in form as the equation of motion 
+(Newton's equation) in classical mechanics. 
+The integral J | Ψ |
+2 dV9 taken over some finite volume V, is the probability 
+of finding the particle in this volume. Let us calculate the derivative of this 
+probability with respect to time. We have 
+d r 
+Γ / 
+3 Τ · 
+ΒΨ\ 
+if 
+-
+Substituting here 
+# = 
+= -(#l2m)A 
++ U(x9y,M) 
+and using the identity 
+Ψ Δ Ψ · _ Ψ · Δ Ψ = div (ψνψ·-.ψ·νψ·), 

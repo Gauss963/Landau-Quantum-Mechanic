@@ -1,0 +1,12 @@
+§16 Uncertainty relations 49
+difference being that, instead of the constant A, we havet the quantity Ac.
+We can therefore conclude, by analogy with the relation AxAp, ~ A, that
+in the quasi-classical case there is an uncertainty relation
+Afdg ~ he (16.10)
+for the quantities f and g.
+In particular, if one of these quantities is the energy (f=) and the
+operator (g) of the other does not depend explicitly on the time, then by
+(9.2) ¢ == g, and the uncertainty relation in the quasi-classical case is
+AEdg ~ hg. (16.11)
++ The classical quantity c is the Poisson bracket of the quantities f and g; see the footnote
+in §9.

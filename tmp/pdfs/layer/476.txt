@@ -1,0 +1,35 @@
+§112 Motion in a uniform magnetic field 459
+The eigenvalues pz and p; take all values from — «0 to + 20. Since A; = 0,
+the z-component of the generalized momentum is equal to the ordinary
+momentum component mv;. Thus the velocity of the particle in the direction
+of the field can take any value; we can say that the motion along the field is
+“not quantized”.
+Substituting (112.4) in (112.3), we obtain the following equation for the
+function x(y):
+2m wor, pe?
+te (e+ “u-f) - jmont(y—y0)* x =0, (112.5)
+with the notation yo = —cpz/eH and
+wx = |e|H|me. (112.6)
+Equation (112.5) is formally identical with Schrédinger’s equation (23.6) for
+a linear oscillator, oscillating with frequency wy. Hence we can conclude
+immediately that the expression in round brackets in (112.5), which takes the
+part of the oscillator energy, can have the values (n+4)hwy, where n =
+0, 1, 2, ....
+Thus we obtain the following expression for the energy levels of a particle
+in a uniform magnetic field:
+E = (n+4)hon +p:2/2m—poH|s. (112.7)
+The first term here gives the discrete energy values corresponding to motion
+in a plane perpendicular to the field; they are called Landau levels. For an
+electron, /s = —|e|A/mc, and formula (112.7) becomes
+E = (n+h+o)hun + p:2/2m. (112.8)
+The eigenfunctions x,(y) corresponding to the energy levels (112.7) are
+given by (23.12) with the appropriate changes of notation:
+xnly) = 1 exp [- 2 Jan), (112.9)
+wiAayil?/(2"n!) 2an? aH
+whereay = V/(h/mwy).
+In classical mechanics, the motion of particles in a plane perpendicular to
+the field H (the xy-plane) takes place in a circle about a fixed centre. The
+quantity yo, which is conserved in the quantum case, corresponds to the
+classical y coordinate of the centre of the circle. The quantity xo = cpyeH +x
+is also conserved; it is easy to see that its operator commutes with the
+Hamiltonian (112.2). This quantity xo corresponds to the classical x co-

@@ -1,0 +1,40 @@
+§91 Symmetry transformations 357
+A simultaneous application of the two transformations (rotation and
+reflection) gives what are called the rotary-reflection axes. A body has a
+rotary-reflection axis of the nth order if it is left unaltered by a rotation
+through an angle 27/n about this axis, followed by a reflection in a plane
+perpendicular to the axis (Fig. 32). It is easy to see that this is a new form
+bree"
+Ni2nfn
+‘y
+ZO
+t
+a
+Fic. 32
+of symmetry only when z is even. For, if 2 is odd, an n-fold repetition of the
+rotary-reflection transformation would be equivalent to a simple reflection
+in a plane perpendicular to the axis (since the angle of rotation is 27, while
+an odd number of reflections in the same plane amounts toa simple reflection).
+Repeating this transformation a further 7 times, we have as a result that the
+rotary-reflection axis reduces to the simultaneous presence of an axis of
+symmetry of the nth order and an independent plane of symmetry perpen-
+dicular to this axis. If, however, n is even, an n-fold repetition of the rotary-
+reflection transformation returns the body to its initial position.
+We denote the rotary-reflection transformation by the symbol Sy.
+Denoting by o, a reflection in a plane perpendicular to a given axis, we can
+put, by definition,
+Sn = Cntr = onCni (91.4)
+the order in which the operations C,, and o, are performed clearly does not
+affect the result.
+An important particular case is a rotary-reflection axis of the second
+order. It is easy to see that a rotation through an angle =, followed by a
+reflection in a plane perpendicular to the axis of rotation, is the inversion
+transformation, whereby a point P of the body is carried into another point
+P’, lying on the continuation of the line which joins P to the intersection O
+of the axis and the plane, and such that the distances OP and OP’ are the same.
+A body symmetrical with respect to this transformation is said to have a
+centre of symmetry. We shall denote the operation of inversion by J, so that
+we have
+1=S, = Cyon, (91.5)
+It is also evident that Ic, = C,, JC, = o,; in other words, an axis of the
+second order, a plane of symmetry perpendicular to it and a centre of sym-

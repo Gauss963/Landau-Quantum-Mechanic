@@ -1,0 +1,57 @@
+§141 
+Regge poles 
+5 8 9 
+sign of one of the vectors η and n' (cf, §137). From these conditions we obtain the rejations 
+- 
+tyr-0) 
+= -0(0), 
+- -<(*), 
+j 
+<ί(π-0) « </(0), 
+€(π-θ) 
+« <0). 
+J 
+Owing to isotopic invariance, the scattering amplitude is the same for nn and pp scattering 
+and for np scattering in the isotopic state with Τ «• 1. For the np system, however, the state 
+with Γ •» 0 is also possible, and the np scattering amplitude is therefore described by other 
+coefficients a, b,... in (1), which do not possess the symmetry properties (2). 
+§141. Regge poles 
+In §128 we have considered the analytical properties of the scattering 
+amplitude as a function of the complex variable E, the energy of the particle; 
+the orbital angular momentum / acted as a parameter having real integral 
+values. Further properties of the scattering amplitude that are of metho­
+dological importance appear if we now regard / as a continuous complex 
+variable for real values of the energy E.f 
+As in §128, we shall take radial wave functions whose asymptotic form 
+(as r->oo) is 
++ B(l,E) e x p (
+V
+(^
+2
+w
+i
+?
+)
+r ) 
+(141.1) 
+These functions are solutions of Schrodinger's equation (32.8) (in which / is 
+now regarded as a complex parameter); the choice from the two independent 
+solutions is governed by the condition 
+Ri % constant χ W 
+f o r r - ^ 0 . 
+(141.2) 
+It is immediately evident that this condition places a certain limitation on 
+the permissible values of the parameter /: the general form of the solution of 
+equation (32.8) for small r is 
+Ri « cirl + cir-1"1 
+(see the end of §32). In order for the second solution to be clearly distin­
+guished from the first solution and eliminated, the term in r
+- ' -
+1 must exceed 
+that in rl as r -*0. For complex /, this leads to the condition re / > re ( — /— 1), 
+or 
+r e ( / + i ) > 0 . 
+(141.3) 
+In the following, we shall consider only this half of the complex /-plane, to the 
+right of the vertical line / = - i. 
+f These properties were first investigated by T . Regge (1958). 

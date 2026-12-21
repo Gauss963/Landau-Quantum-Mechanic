@@ -1,0 +1,57 @@
+§81 
+Valency 
+311 
+such a way that the spins of the atoms compensate one another. As a quanti-
+tative characteristic of the mutual combining powers of atoms, it is convenient 
+to use an integer, twice the spin of the atom. 
+This is equal to the chemical 
+valency of the atom. 
+Here it must be borne in mind that the same atom may 
+have different valencies according to the state it is in. 
+Let us examine, from this point of view, the elements of the principal 
+groups in the periodic system. 
+The elements of the first group (the first 
+column in Table 3, the group of alkali metals) have a spin S = £ in the normal 
+state, and accordingly their valencies are unity. An excited state with a higher 
+spin can be attained only by exciting an electron from a completed shell. 
+Accordingly, these states are so high that the excited atom cannot form a stable 
+molecule, f 
+T h e atoms of elements in the second group (the second column in Table 3, 
+the group of alkaline-earth metals) have a spin S = 0 in the normal state. 
+Hence these atoms cannot enter into chemical compounds in the normal state. 
+However, comparatively close to the ground state there is an excited state 
+having a configuration sp instead of s2 in the incomplete shell, and a total 
+spin 5 = 1 . 
+T h e valency of an atom in this state is 2, and this is the principal 
+valency of the elements in the second group. 
+T h e elements of the third group have an electron configuration s2p in the 
+normal state, with a spin S = 
+However, by exciting an electron from the 
+completed j-shell, an excited state is obtained having a configuration sp2 and a 
+spin 5 = 3/2, and this state lies close to the normal one. 
+Accordingly, the 
+elements of this group are both univalent and tervalent. 
+The first two ele-
+ments in the group (boron, aluminium) behave only as tervalent elements. 
+T h e tendency to exhibit a valency 1 increases with the atomic number, and 
+thallium behaves equally as a univalent and as a tervalent element (for example, 
+in the compounds T1C1 and T1C13). This is due to the fact that, in the first 
+few elements, the binding energy in the tervalent compounds is greater than 
+for the univalent compounds, and this difference exceeds the excitation energy 
+of the atom. 
+In the elements of the fourth group, the ground state has the configuration 
+s2p2 with a spin of 1, and the adjacent excited state has a configuration sp3 
+with a spin 2. T h e valencies 2 and 4 correspond to these states. As in the 
+third group, the first two elements (carbon, silicon) exhibit mainly the higher 
+valency (though the compound CO, for example, forms an exception), and 
+the tendency to exhibit the lower valency increases with the atomic number. 
+In the atoms of the elements of the fifth group, the ground state has the 
+configuration s2pz with a spin S = 3/2, so that the corresponding valency 
+is three. 
+An excited state of higher spin can be obtained only by the transi-
+tion of one of the electrons into the shell with the next higher value of the 
+principal quantum number. 
+T h e nearest such state has the configuration 
+sp3s' and a spin S = 5/2 (by s' we conventionally denote here an s state of an 
+electron with a principal quantum number one greater than in the state s). 
+f See the end of this section for the elements copper, silver and gold. 

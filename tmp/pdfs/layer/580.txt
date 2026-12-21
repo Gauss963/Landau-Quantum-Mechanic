@@ -1,0 +1,44 @@
+§134 Resonance at a quasi-discrete level 563
+is defined by the requirement that the difference |E—o| should be small
+compared with the distance D to the adjoining quasi-discrete levels:
+|E-Bo| < D. (134.13)
+This formula is somewhat simplified if the scattering of slow particles is
+being considered, i.e. if the wavelength of the particles in the resonance
+region is large compared with the dimensions of the scattering system. Here
+only s-wave scattering is important; we shall suppose that the level Eo
+does in fact belong to motion with / = 0. The potential scattering amplitude
+then reduces to a real constant — a (see §132).t In the resonance scattering
+amplitude we put / = 0 and replace e?/40 by unity, since 59 = —ak< 1.
+Thus we find
+we
+(134.14)
+In a narrow range {E—Eo| ~ I the second term is large compared with the
+amplitude «, and the latter may be omitted. Farther from the resonance,
+however, the two terms may be comparable.
+In the above derivations it has been tacitly assumed that the value Eo of
+the level itself is not too small, and that the resonance region is not in the
+neighbourhood of the point E = 0. If resonance at the first quasi-discrete
+level of the compound system is considered, which lies at a distance from
+E = 0 small compared with the distance to the next level (Eo < D), the ex-
+pansion (134.6) may be no longer permissible. This is seen from the fact
+that the amplitude (134.14) does not tend to a constant limit as +0, as
+would be necessary for s-wave scattering according to the general theory.
+Let us consider the case of a quasi-discrete level close to zero, again
+assuming that in the resonance region the particles undergoing scattering are
+so slow that only s-wave scattering is of importance.
+The expansion of the coefficients B,(E) in the wave function must now be
+made in powers of the energy E itself. The point E = 0 is a branch point of
+the functions B,(E), and a passage round this point from the upper to the lower
+edge of the cut changes B,(E) into B,*(E). This means that the expansion is
+in powers of »/—E, which changes sign on the above-mentioned passage.
+We write the first terms in the expansion of the function Bo(E) for real positive
+E in the form
+Bo(E) = (E-eo+ iy E)bo( E), (134.15)
+where eo and y are real constants, and bo(£) a function of energy, which can
+also be expanded in powers of »/E but has no zero near the point E = 0.¢
+The quasi-discrete level E = Ey—}iI' corresponds to the vanishing of the
++ Itis assumed that the scattering field decreases sufficiently rapidly with increasing distance
+In §145 the results given here will be applied to the scattering of slow neutrons by nuclei.
+} The function 6,(E) determines, according to (134.9), the phase of the potential scattering.
+In the scattering of slow particles, the first terms in its expansion are 6(£) = constant x
+i(1 +iak)

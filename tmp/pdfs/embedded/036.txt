@@ -1,0 +1,61 @@
+§6 
+The passage to the limiting case 
+19 
+Hence the expansion of an arbitrary wave function in terms of the eigenfunc­
+tions of such a quantity has the form 
+= Σ αηΨη(ς)+ j 
+d/, 
+(5.15) 
+where the sum is taken over the discrete spectrum and the integral over the 
+whole continuous spectrum. 
+T h e coordinate q itself is an example of a quantity having a continuous 
+spectrum. 
+It is easy to see that the operator corresponding to it is simply 
+multiplication by q. For, since the probability of the various values of the 
+coordinate is determined by the square |T(^)|
+2, the mean value of the 
+coordinate is 
+? = jq\Y\idq 
+= 
+$Ψ*ςΨάς. 
+Comparison of this with the definition (3.8) of an operator shows thatf 
+4 - i . 
+(5.16) 
+T h e eigenfunctions o f this operator must be determined, according to the 
+usual rule, by the equation <f¥q% = qj¥q,, 
+where qO temporarily denotes the 
+actual values of the coordinate as distinct from the variable q. Since this 
+equation can be satisfied either by Ψ β # = 0 or by q = q0, it is clear that the 
+eigenfunctions which satisfy the normalization condition arej 
+Yf. «*(«-*>)· 
+(5.17) 
+§6. T h e passage to the limiting c a s e of classical m e c h a n i c s 
+Quantum mechanics contains classical mechanics in the form of a certain 
+limiting case. T h e question arises as to how this passage to the limit is 
+made. 
+In quantum mechanics an electron is described by a wave function which 
+determines the various values of its coordinates; of this function we so far 
+know only that it is the solution of a certain linear partial differential equation*. 
+In classical mechanics, on the other hand, an electron is regarded as a material 
+particle, moving in a path which is completely determined by the equations 
+of motion. 
+There is an interrelation, somewhat similar to that between 
+quantum and classical mechanics, in electrodynamics between wave optics 
+t In future we shall always, for simplicity, write operators which amount to multiplication 
+by some quantity in the form of that quantity itself. 
+t T h e expansion coefficients for an arbitrary function Ψ in terms of these eigenfunctions 
+are 
+=
+/
+^
+(
+ί
+-
+^
+-
+^
+ω
+-
+Τηβ probability that the value of the coordinate lies in a given interval dq0 is 
+l« eJ«df t-|V(fc)|«d*, 
+as it should be. 

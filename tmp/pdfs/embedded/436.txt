@@ -1,0 +1,76 @@
+§103 
+Quantization of the rotation of a top 
+419 
+dence of the wave function on the angles α and y is given by the factor exp(i*a:V/ + /yA)). Then 
+y 
+=7^'7v = ^ ( ^ - . u c o t ^ - * - Y 
+V P 
+sin β/ 
+j 
+=J,-iJ„ 
+= e->>(-±-Mcotfi 
++ 
+JL-). 
+\ <P 
+sin β/ 
+The rest of the derivation is exactly as at the end of § 2 8 . We start from the equation 
+] +tyjjk 
+= 0 , which is valid for the wave function with Μ = J. 
+Hence 
+( 4 ~ 7 c o t ^ - - ^ W , = 0. 
+\(β 
+sin β/ 
+T h e normalized solution of this equation is 
+Φ,η = 
+^-JILLUL^^ 
+\ c o s j ^ . / . . (
+s
+i
+n w-> 
+x 
+x 
+-; 
+2n 
+the normalization integral is an Euler beta function. 
+This expression is in fact the same, 
+apart from a phase factor, as 
+cf. ( 5 8 . 2 6 ) . T h e phase factor is chosen in accordance with the definition in ( 1 0 3 . 7 ) . 
+The wave functions with Μ < J are then calculated by repeated application to *\>jjk of the 
+formula 
+J 
+<I>JM>I.*~ 
+ν [ 7 - Λ / ) ( 7 + Λ / + 1 ) ] ^ Λ Π . . 
+T h e final result is the same as ( 1 0 3 . 8 ) , where the functions D£M are ( 5 8 . 1 0 ) and ( 5 8 . 1 1 ) , and 
+the symmetry properties ( 5 8 . 1 8 ) of these functions are to be taken into account. 
+PROBLEM 2 . 
+Calculate the matrix elements (Jk'\H\Jky 
+for an asymmetrical top. 
+SOLUTION. 
+From formulae ( 2 7 . 1 3 ) we find 
+<*L/r'*> = <*ΙΛ'Ι*> = -ΗΛ/+!)-**]. 
+<*ΙΛ
+2Ι* + 2 > = <* + 2|/<2|A> « -<A|/,*|A + 2 > - 
+-<A + 2|/,*|A> 
+= Μ ί 7 - * Χ . / - Α - ΐ Χ . / + Α+ΐΧ./ + Α + 2 ) ] ; 
+for brevity, we everywhere omit the diagonal suffixes J, J of the matrix elements. Hence we 
+have for the required matrix elements of the Hamiltonianf 
+(k\wky 
+= i / / - ( e + A ) [ y ( y + i ) - A 2] + jA2fA2. 
+</<[//!*+ 2> = </< + 2!/7i/?> 
+^ 
+= • A - V - / > ) v[ ( y - W - ^ - l ) ( y 4 - A + l ) ( y - f / r + 2 ) ] . 
+T h e matrix elements with respect to the functions ( 1 0 3 . 1 2 ) are expressed in terms of the 
+elements in formulae ( 1 ) by 
+<k±\H\k±y 
+= <A|//|A>(A#1), 
+< 1 ± | / / | 1 ± > - 
+< 1 | / / | 1 > ± < 1 | / / | - 1>, 
+<A±|//|A + 2 , ± > = <A|//|A + 2 > ( A * 0 ) , 
+< 0 + | / / | 2 + > - 
+V 2 < 0 | / f | 2 > . 
+t In Problems 2 - 5 , the formulae are simplified by using the notation 
+a - \JIA, 
+b - 
+1 / / B. 
+c « l / / c. 
+• 

@@ -1,0 +1,47 @@
+594 Elastic Collisions §l41
+12
+= are, i -1Pi(u), e = 6. 141.14)
+f(e) ak (2+ 1)[S(/, E)- 1] Pi(u), # = cos ( )
+10
+To obtain this, we must first define the functions P;() not only for integral
+120 but also for complex /. This can be done by taking P,(z) as the solution
+of equation (c.2):
+(1 = p?)Pr''(u) — 2m Pr'(u) + + 1)Pi(z) = 0 (141.15)
+with the boundary condition P;(1) = 1. The P;(u) thus defined as a function
+of / has no singularities for finite values of l.t
+It is easily seen that the series (141.14) is equal to the integral
+1 f 241
+S(#) = z sails E)-1)Pi(-p)dl, (141.16)
+taken along a contour C that passes in a negative direction (clockwise) round
+all the points / = 0, 1, 2, ... on the real axis and is closed at infinity :
+na 1 i ; ;
+=o ° t 2 3 ry
+X . c
+All the poles / = a, a2, ... of the function S(/, E) (which are not on the real
+axis if E>0) must remain outside the contour C. The integral (141.16)
+reduces to — 271 times the sum of the residues of the integrand at the points
+1 = 0, 1, 2, ..., which are poles of the function 1/sin 7/, and the residues of
+this function itself are (—1)!'/7. Since for integral / we have P;(—y) =
+(=1)'P,(u), we arrive at (141.14) from (141.16).t
+PROBLEM
+Show that the phase shifts corresponding to successive integral values of / satisfy the inequality
+6,,(E) - 6(E) <3.
+Sotvtion. We will regard / as a continuous real variable, and differentiate (32.10) with respect
+wi
+oy” (+d
+x +[Fe-w- + 2] R= ar one
+a Lh r
+Multiplication of this by x and the original equation by d/@/, and subtraction, gives
+[x0x/10l = x/Ox 01) = (21 + 1) x2 /r?.
+We integrate this over r from 0 to 0. For r = 0 the expression in the square brackets is zero, and
+for r + a we can use for x the asymptotic expression (33.20). The result is
+4k (jm — 86,/1) = (21 + 1) form dr >0,
+>
+so that 5,/4l < 4x. Integration over / from [to | + 1 gives the required inequality. Together with
+(133.17), it shows that the number 1, of discrete levels does not increase with /. As E -+ co and the
+Born approximation becomes valid, the scattering phases tend to zero, so that 6,(0) = 0. Then
+mim = (UPR) (5, (0) - 6,(0)]<}, m,,— 4 <0.
++ By comparison of (141.15) with (e.2) we can express P;(u) as a hypergeometric function:
+Pi(u) = F(—l,1+1, 1; $—dn).
+1A more detailed account of the ideas discussed in this section (for non-relativistic theory)
+is given in the book by de Alfaro and Regge quoted in §123.

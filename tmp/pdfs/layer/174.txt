@@ -1,0 +1,43 @@
+44 The uncertainty relation for energy 157
+§44. The uncertainty relation for energy
+Let us consider a system composed of two weakly interacting parts. We
+suppose that it is known that at some instant these parts have definite values
+of the energy, which we denote by E and ¢ respectively. Let the energy be
+measured again after some time interval At; the values E’, <’ obtained are
+in general different from E, «. It is easy to determine the order of magnitude
+of the most probable value of the difference E’ + «’ —E—« which is found as a
+result of the measurement.
+According to formula (42.3) with w = 0, the probability of a transition of
+the system (after time t), under the action of a time-independent perturbation,
+from a state with energy E to one with energy E’ is proportional to
+sin'{(E’—E):/2h))(E"—E)*.
+Hence we see that the most probable value of the difference E’—E is of the
+order of A/t.
+Applying this result to the case we are considering (the perturbation being
+the interaction between the parts of the system), we obtain the relation
+|E+e—-E’—e [At wl. (44.1)
+Thus the smaller the time interval At, the greater the energy change that is
+observed. It is important to notice that its order of magnitude h/At is inde-
+pendent of the amount of the perturbation. The energy change determined
+by the relation (44.1) will be observed, however weak the interaction between
+the two parts of the system. This result is peculiar to quantum theory and has
+a deep physical significance. It shows that, in quantum mechanics, the law
+of conservation of energy can be verified by means of two measurements only
+to an accuracy of the order of A/At, where At is the time interval between the
+measurements.
+The relation (44.1) is often called the uncertainty relation for energy. How-
+ever, it must be emphasized that its significance is entirely different from
+that of the uncertainty relation ApAx ~ A for the coordinate and momen-
+tum. In the latter, Ap and Ax are the uncertainties in the values of the
+momentum and coordinate at the same instant; they show that these two
+quantities can never have entirely definite values simultaneously. The
+energies E, ¢, on the other hand, can be measured to any degree of accuracy
+at any instant. The quantity (E+e)—(E’+e’) in (44.1) is the difference
+between two exactly measured values of the energy E+e at two different
+instants, and not the uncertainty in the value of the energy at a given instant.
+If we regard E as the energy of some system and ¢ as that of a “measuring
+apparatus”, we can say that the energy of interaction between them can be
+taken into account only to within A/At. Let us denote by AE, Ae, ... the
+errors in the measurements of the corresponding quantities. In the favour-
+able case when ¢, «’ are known exactly (Ae = Ae’ = 0), we have
+AMEE’) ~ hjAt. (44.2)

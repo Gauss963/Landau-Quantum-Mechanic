@@ -1,0 +1,44 @@
+386 The Theory of Symmetry §97
+If p is a function belonging to the basis of some reducible representation
+of a group, the integral { 4 dg will be zero except when this representation
+contains the unit representation. This theorem is a direct consequence of
+the previous one.
+The matrix elements of a physical quantity f are given by the integrals
+<BR flaiy = f dxf dg, (97.2)
+where the indices « and distinguish different energy levels of the system,
+and the suffixes i, k denumerate wave functions belonging to the same
+degenerate level.t We denote the irreducible representations of the symmetry
+group of the system concerned that are given by the functions yy) and
+yx by the symbols D@ and D), and by Dy the representation of the same
+group that corresponds to the symmetry of the quantity f; this representation
+depends on the tensor character of f. For example, if f is a true scalar, then
+its operator f is invariant under all the symmetry transformations, and Dy is
+the unit representation. The same occurs for a pseudoscalar quantity if
+the group contains only axes of symmetry, but if there are also reflections,
+Dy is not the unit representation, though its dimension is unity. If f is a
+vector, then Dy is a representation given by the three vector components
+that are transformed into combinations of each other; this representation is
+in general different for polar and axial vectors.
+The products Yx(fy4(° give the representation that is the direct product
+D®) x Dy xD), The matrix elements are non-zero if this representation
+contains the unit representation or, equivalently, if the direct product
+Dé) x D) contains Dy. In practice, it is more convenient to decompose
+into irreducible parts the product D*) x Dy; this gives us immediately all
+the types D) of states for transitions into which (from a state of the type
+D()) the matrix elements are not zero.
+In the simplest case of a scalar quantity, for which Dy is the unit representa-
+tion, it then follows immediately that the matrix elements are non-zero only
+for transitions between states of the same type: the direct product D® x Di)
+of two different irreducible representations does not contain the unit
+representation, but the latter is always present in the direct product of an
+irreducible representation with itself. This is most general statement of a
+theorem of which particular cases have already been met with.
+The matrix elements diagonal with respect to energy, i.e. those for transi-
+tions between states belonging to the same term (as opposed to transitions
+between states belonging to two different terms of the same type), need special
+treatment. In this case we have only one set of functions #1), Yo), ..., not
+two different ones. The selection rules here are found by different methods,
+depending on the behaviour of the quantity f under time reversal.
+t Since the base functions can be taken as real when “physically irreducible” represen-
+tations are used, we do not distinguish in (97.2) between the wave functions and their complex
+conjugates

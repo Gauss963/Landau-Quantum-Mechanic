@@ -1,0 +1,30 @@
+500 Nuclear Structure §121
+We shall seek the operator of the interaction with the nucleus as the operator
+— A. of the energy of the magnetic moment fi = ii of the nucleus in the
+magnetic field H created (at the origin) by the electron. According to a
+well-known formula of electrodynamics, this field is
+f= 1 {ttay, (121.8)
+cj r
+where jis the operator of the current density due to the moving electron spin,
+and r = nr the radius vector from the centre to the element dV.t According
+to (115.4),
+J = —2pgc curl (28)
+where yg is the Bohr magneton. Writing dV = r? drdo and carrying out the
+integration, we find
+= ~tun [SE ar [ nx(nx8) do
+ar
+= ~2uap Os.
+The interaction operator is, finally,
+Pa= -a. A= 1 waad0) 8 (121.9)
+If the total angular momentum of the atom J = S = }, the hyperfine
+splitting leads to the appearance of a doublet (F = +4); according to
+(121.5) and (121.9) we find for the distance between the two levels
+Esy — Exy = (81/34)ppn(2i + 1)$2(0). (121.10)
+Since the value of ¥(0) is proportional to »/Z (see §71), the magnitude of
+this splitting is proportional to the atomic number.
+PROBLEMS
+Prostem 1. Calculate the hyperfine splitting (due to magnetic interaction) for an atom
+containing (outside closed shells) one electron with orbital angular momentum i (E. Fermi
+1930).
++ See Fields, (43.7). In that formula, the vector R is in the opposite direction, from dV
+to the centre (the point at which the field is observed).

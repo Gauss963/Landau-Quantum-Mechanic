@@ -1,0 +1,41 @@
+§70 The Thomas-Fermi equation 263
+Taste 2
+Values of the function x(x)
+x x(x) x x(=) = x(x)
+0-00 1-000 14 0-333 6 0-0594
+0-02 0-972 16 0-298 7 0-0461
+0-04 0-947 13 0-268 8 00366
+0-06 0-924 20 0-243 9 0-0296
+0-08 0-902 22 0-221 10 0-0243
+0-10 0-882 24 0-202 i 0-0202
+0-2 0-793 2-6 0-185 12 0-0171
+03 0-721 238 0-170 13 0-0145
+O-4+ 0-660 3-0 0-157 14 0-0125
+0-5 0-607 3:2 0-145 15 0-0108
+06 0-561 34 0-134 20 0-0058
+07 0-521 36 0-125 23 00035
+0-8 0-485 38 0-116 30 0-0023
+09 0-453 +0 0-108 40 0-0011
+1-0 0-424 3 00919 50 0-00063
+1:2 0-374 3-0 0-0788 60 0-00039
+The value of the derivative y'(x) for x = 0 is x'(0) = —1-59. Hence, as
+x +0, the function x(x) is of the form y + 1—1-59x, and accordingly the
+potential ¢(r) is
+O(r) = Zir—1-80243, (70.8)
+The first term is the potential of the field of the nucleus, while the second
+is the potential at the origin due to the electrons.
+Substituting (70.6) in (70.3), we find for the electron density an expression
+of the form
+n= Zf(rZ'3/b), f(x) = (32/99)(xix)*. (70.9)
+We see that, in the Thomas-Fermi model, the charge density distribution in
+different atoms is similar, with Z-!'3 as the characteristic length (in ordinary
+units A2/me2Z1/3, i.e. the Bohr radius divided by Z13). If we measure
+distances in atomic units, the distances at which the electron density has its
+maximum value are the same for all Z. Hence we can say that the majority
+of the electrons in an atom of atomic number Z are at distances from the
+nucleus of the order of Z-!/3. A numerical calculation shows that half the
+total electron charge in an atom lies inside a sphere of radius 1:33271°.
+Similar considerations show that the mean velocity of the electrons in the
+atom (taken, as an order of magnitude, as the square root of the energy) is of
+the order of Z?/,
+The Thomas-Fermi equation becomes inapplicable both at very small and

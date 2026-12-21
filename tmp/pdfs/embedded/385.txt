@@ -1,0 +1,32 @@
+368 
+The Theory of Symmetry 
+§93 
+F I G . 37 
+second order and two of the third order. T h e axes of the second order thereby 
+become rotary-reflection axes of the fourth order (as in the case of the group 
+D2d). 
+This system is conveniently represented by showing the three rotary-
+reflection axes as passing through the centres of opposite faces of a cube, the 
+four axes of the third order as its spatial diagonals, and the six planes of 
+symmetry as passing through each pair of opposite edges (Fig. 37 shows one 
+of each kind of axis and one plane). 
+Since the planes of symmetry are vertical with respect to the axes of the 
+third order, the latter are bilateral axes. All the axes and planes of a given 
+kind are equivalent. Hence the 24 elements of this group are divided into 
+the following five classes: E, eight rotations Cz and C 3
+2, six reflections in 
+planes, six rotary-reflection transformations S 4 and S4
+3, and three rotations 
+c t 
+= 
+s 4* . 
+The three axes of the second order are mutually equivalent. The axes of 
+the third order are also equivalent, since they are carried into one another by 
+the rotations C 2, but they are not bilateral axes. Hence it follows that the 
+twelve elements in the group Τ are divided into four classes: E, the three 
+rotations C 2, the four rotations C 3 and the four rotations C 3
+2. 
+IX. The group Td 
+This group contains all the symmetry transformations of the tetrahedron. 
+Its system of axes and planes can be obtained by adding to the axes of the 
+group Τ planes of symmetry, each of which passes through one axis of the 

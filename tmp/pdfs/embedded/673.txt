@@ -1,0 +1,29 @@
+656 
+Mathematical Appendices 
+Using the recurrence relations 
+χ 
+2Kv'(x) « 
+-Kv-i(x)-Kv+i(x), 
+we easily find for the derivative of the Airy function 
+When * = 0, 
+Φ'(0) = _
+3 1 / 6 Γ
+( § ) = -0-459. 
+Figure 55 shows a graph of the Airy function. 
+(b.7) 
+F I G . 55 
+§c. Legendre p o l y n o m i a l s ! 
+The Legendre polynomials P/(cos Θ) are defined by the formula 
+2'/! (d cos oy 
+(c.l) 
+t There are in the mathematical literature many good accounts of the theory of spherical 
+harmonics. Here we shall give, for reference, only a few basic relations, and make no attempt 
+at a systematic discussion of the theory of these functions. 
+Φ' ( * ) = 
+— ^ - r ^ 2 / 3 ( ^ 3
+/
+2
+) f o r x > 0 . 
+ν(3π) 
+φ(0) 
+^ ϋ — = 0-629, 

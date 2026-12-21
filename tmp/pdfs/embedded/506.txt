@@ -1,0 +1,58 @@
+§118 
+The shell model 
+489 
+P R O B L E M S 
+P R O B L E M 1. 
+Determine the magnetic moment of a system of two nucleons (with total 
+angular momentum J = j i + j a ) , expressing it in terms of the magnetic moments μι and μ% 
+of the two nucleons. 
+SOLUTION. 
+Similarly to the derivation of formula (118.11) we obtain 
+L = 
+J'iii _ ^
+2}0W2)(ji+y2+i) 
+J 
+V/'i 72/ 
+j*) 
+AJ+i) 
+PROBLEM 2. 
+Find the possible states of a system of three nucleons with angular momenta 
+j = 3/2 (and the same principal quantum numbers). 
+SOLUTION. 
+W e proceed as in §67 when finding the possible states of a system of equivalent 
+electrons. 
+Each nucleon can be in one of eight states with the following pairs of values 
+of (mi, τζ): 
+(3/2, 1/2), (1/2, 1/2), ( - 1 / 2 , 1/2), ( - 3 / 2 , 1/2), 
+(3/2, 
+- 1 / 2 ) , (1/2, - 1 / 2 ) , ( - 1 / 2 , - 1 / 2 ) , ( - 3 / 2 , 
+- 1 / 2 ) . 
+t Note, however, that the "single-particle" calculation of nuclear magnetic moments is in 
+practice fairly inaccurate. 
+The pairs of values (118.12) and (118.13) are upper and lower 
+limits rather than exact values of the moments. 
+the individual nucleons. If the nucleon configuration and the state of the 
+nucleus as a whole are given, the wave function can be constructed uniquely 
+in cases where only one state of the system with the given values of J and Τ 
+can correspond to the given configuration (see, for example, Problem 3); 
+otherwise, the state of the nucleus is a mixture of several independent 
+states (with the same J and T), and in general the coefficients in the linear 
+combination which gives the wave function of the nucleus remain unknown.f 
+Finally, we may mention that the existence of spin-orbit coupling of 
+nucleons in the nucleus leads to the appearance of a certain magnetic moment 
+of the protons in the nucleus, additional to (118.9) (M. Goppert-Mayer and 
+J. H. D. Jensen 1952). T h e reason is that, when the interaction operator 
+depends explicitly on the velocity of the particle, the case where an external 
+field is present is obtained by replacing the momentum operator ρ by ρ — eA/c. 
+Carrying out this replacement in (118.3) and using the expression (111.7) 
+for the vector potential, we find that the Hamiltonian of the proton contains 
+an additional term 
+^ ( r ) - L n xA , S = / ( r ) — r χ (Η χ r).s 
+2ch 
+= / ( r ) ^ r x ( 5 x r ) . H . 
+This term is equivalent to the appearance of an additional magnetic moment 
+whose operator is 
+Aadd= - ^ - / ( r ) r x ( S x r ) 
+= -^-r^f{r){s-{%.n)n). 
+(118.14) 
+2ch 

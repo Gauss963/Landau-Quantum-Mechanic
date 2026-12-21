@@ -1,0 +1,42 @@
+602 Inelastic Collisions §143
+The limiting laws (143.1) and (143.2) are, of course, only the first terms
+of expansions of the cross-sections in powers of k. It is interesting to note that
+the next term in the expansion for each cross-section contains no constants
+other than those which appear in (143.1) and (143.2) (F. L. Shapiro 1958).
+This result is due to the fact that the function go(k2), in the expression (142.13)
+1) = aa
+for the partial scattering amplitude (/ = 0), is even. For small & this function
+can therefore be expanded in even powers of k, and the term following
+0 = —1/ais ~k?. If we neglect this term, we can still write two terms of
+the expansion in fo(k):
+So(k) = —a(1 —tka).
+Correspondingly we can retain the next terms of the expansions in the cross-
+sections, for which the following expressions are easily obtained:
+oe = 4n|a2(1 — 2h|a"|), (143.3)
+or = 4nr|a"|(1 —2h|a"|)/R. (143.4)
+These results assume a sufficiently rapid decrease of the interaction at
+large distances. We have seen in §132 that the elastic scattering amplitude
+tends to a constant limit as k + 0 if the field U(r) decreases more rapidly
+than r~3. This is a necessary condition also for the validity of the analogous
+result (143.1) when inelastic cnannels are present.t
+The 1/v law for the reaction cross-section is subject to a weaker condition:
+the field must decrease more rapidly than r-2, as is clear from the following
+intuitive derivation of the 1/v law.
+The probability that a reaction will occur in a collision is proportional to
+the squared modulus of the wave function of the incident particle in the
+“reaction zone” (in the region r ~ a). Physically, this statement expresses
+the fact that, for example, a slow neutron colliding with a nucleus can bring
+about a reaction only if it “penetrates” into the nucleus. If the interaction
+decreases more rapidly than r~2, it does not change the order of magnitude
+of the wave function between large r and r ~ a; in other words, the ratio
+| ¥(a)/(co) |? tends to a finite limit as k + 0 (this is seen from the fact that
+the term Uy in Schrédinger’s equation is small compared with Ay). The
+reaction cross-section is obtained by dividing |y|? by the current density.
+If ~ is taken as a plane wave normalized to unit current density, we have
+|¥|?~1/e, the required result.
+In collisions of charged nuclear particles, there is a slowly decreasing
+Coulomb field in addition to the short-range nuclear forces. The Coulomb
+field may considerably alter the magnitude of the incident wave in the
+reaction zone. The reaction cross-section is found by multiplying 1/v by
+t The formula (143.3), which takes into account the next term in the expansion in powers of
+A, requires that U should decrease more rapidly than r~*.

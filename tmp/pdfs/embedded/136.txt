@@ -1,0 +1,66 @@
+§36 
+Motion in a Coulomb 
+field 
+119 
+T h e solution of this equation must diverge at infinity not more rapidly than 
+every finite power of />, while for ρ = 0 it must be finite. The solution which 
+satisfies the latter condition is the confluent hypergeometric function 
+w « F ( - » + / + l f 2/+2,p) 
+(36.7) 
+(see §d of the Mathematical Appendices).! 
+A solution which satisfies the 
+condition at infinity is obtained only for negative integral (or zero) values of 
+—
+w
+h
+e
+n 
+the function (36.7) reduces to a polynomial of degree 
+n—/—1. 
+Otherwise it diverges at infinity as ef (see (d.14)). 
+Thus we reach the conclusion that the number η must be a positive integer, 
+and for a given / we must have 
+η > / + l . 
+(36.8) 
+Recalling the definition (36.3) of the parameter n, we find 
+Ε = - l / 2 n
+2, 
+Λ - 1,2 
+(36.9) 
+This solves the problem of determining the energy levels of the discrete 
+spectrum in a Coulomb field. We see that there are an infinite number of 
+levels between the normal level E\ = — £ and zero. 
+T h e distances between 
+successive levels diminish as η increases; the levels become more crowded 
+as we approach the value Ε = 0, where the discrete spectrum closes up into 
+the continuous spectrum. 
+In ordinary units, formula (36.9) is t 
+Ε = - m a
+2/ 2 A V . 
+(36.10) 
+The integer η is called the principal quantum number. T h e radial quantum 
+number defined in §32 is 
+nr = η—/— 1. 
+For a given value of the principal quantum number, / can take the values 
+/ = 0 , 1 , . . . , « - 1 , 
+(36.11) 
+i.e. η different values in all. 
+Only η appears in the expression (36.9) for the 
+energy. Hence all states with different / but the same η have the same energy. 
+T h u s each eigenvalue is degenerate, not only with respect to the magnetic 
+quantum number m (as in any motion in a centrally symmetric field) but 
+also with respect to the number /. This latter degeneracy (called accidental 
+or Coulomb degeneracy) is a specific property of the Coulomb field. T o each 
+value of / there correspond 2 / + 1 different values of m. Hence the degree of 
+degeneracy of the nth energy level is 
+ΛΣ(2/+1) = n
+2. 
+(36.12) 
+i-o 
+t The second solution of equation (36.6) diverges as ρ-%ι
+~ι 
+as p -* 0. 
+t Formula (36.10) was first derived by N. Bohr in 1913, before the discovery of quantum 
+mechanics. 
+In quantum mechanics it was derived by W. Pauli in 1926 using the matrix 
+method, and a few months later by E. Schrodinger using the wave equation. 

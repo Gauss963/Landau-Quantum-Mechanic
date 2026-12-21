@@ -1,0 +1,53 @@
+30 
+Energy and Momentum 
+§11 
+zero at infinity (or becomes zero insufficiently rapidly). 
+Hence we can say 
+that the integral J | Ψ | 2 dq, taken over the region of space outside any arbi­
+trarily large but finite closed surface, will always diverge. This means that, 
+in the state considered, the system (or some part of it) is at infinity. 
+For a 
+wave function which is a superposition of the wave functions of various 
+stationary states of a continuous spectrum, the integral J | Ψ | 2 dq 
+may 
+converge, so that the system lies in a finite region of space. However, in the 
+course of time, this region moves unrestrictedly, and eventually the system 
+moves off to infinity. This can be seen as follows. Any superposition of 
+wave functions of a continuous spectrum has the form 
+ψ = J 
+aEe-<i^E^B(q)dE. 
+The squared modulus of Ψ can be written in the form of a double integral: 
+|ψ|ΐ = jl αΒαΒ^^
+Ε,'^
+ίφΒ{9)φΒ'^) 
+dEdE'. 
+If we average this expression over some time interval Γ, and then let Τ tend 
+to infinity, the mean values of the oscillating factors 
+and there­
+fore the whole integral, tend to zero in the limit. Thus the mean value, 
+with respect to time, of the probability of finding the system at any given 
+point of configuration space tends to zero. 
+This is possible only if the 
+motion takes place throughout infinite space.fThus the stationary states of 
+a continuous spectrum correspond to an infinite motion of the system. 
+§11. Matrices 
+We shall suppose for convenience that the system considered has a discrete 
+energy spectrum; all the relations obtained below can be generalized at once 
+to the case of a continuous spectrum. 
+Let Ψ = Σ Λ ηΨ η be the expansion of 
+an arbitrary wave function in terms of the wave functions Ψ Λ of the stationary 
+states. If we substitute this expansion in the definition (3.8) of the mean 
+value of some quantity / , we obtain 
+/ - Σ Σ Ο ^ Λ . ( 0 . 
+(Π.1) 
+η m 
+where fnm(t) 
+denotes the integral 
+/.-(0-J*«Y*.d* 
+<»*) 
+T h e set of quantities fnm(t) with all possible η and m is called the matrix of the 
+t Note that, for a function Ψ which is a superposition of functions of a discrete spectrum, 
+we should have 
+η m 
+Λ 
+i.e. the probability density remains finite on averaging over time. 

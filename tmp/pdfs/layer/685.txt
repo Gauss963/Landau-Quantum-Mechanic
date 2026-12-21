@@ -1,0 +1,29 @@
+668 Mathematical Appendices §f
+We represent the function F(a’, y, k’z) as a contour integral (d.9), and
+integrate over z, using formula (f.3) with n = 0:
+J= a ai f (—1)e'-A(1—2)7-2'-Agy-te-#-¥ OF (a, y, ba) dd
+= roe a AL -2)7-# AA k't)#-1(A— th) -* dt.
+By the substitution t + At/(k't+A—R’), this integral is brought to the form
+(c.3), giving
+a+e'=7(A—k)-*(A—R’)-2'F | ‘ il £.10
+J = TGy)Ast 70h) #) («na oa). (£.10)
+If « (or a’) is a negative integer, « = —n, this expression can be rewritten,
+using (e.7), as
+POO +n—e) ae
+ESN Ae 1A BMA R')-#”
+7 Doemrgaay MOTO BY x
+, rag ARRE*)
+xF(—me's—nte'4] non) (f.11)
+Fin-liy, let us consider integrals of the form
+Jy?(a, 0’) = ii ectkek/2g7-144F (a, y,kz)F(a’,y—p,k'z) dz. (f.12)
+°
+The values of the parameters are supposed such that the integral converges
+absolutely; s and p are positive integers. The simplest of these integrals,
+J,°%(% «’), is, by (f.10),
+4
+J (a, 0") = 27T (y)(k-+R’)+8'-7(k’—h)-#(kh—k’)-* F(a, 0',y, wom ) 3 (£13)
+if « (or a’) is a negative integer, « = —n, we can also write, by (f.11),
+Ty)(y—2')(y—@’ +1)... (ya +n— ue
+Hy+1)...(y+n—1)
+X(—1)"(k+ A’) 48-7’) FL -n a’,a’+1—n—y, ()} (£.14)
+2 (—my0’) = Dr

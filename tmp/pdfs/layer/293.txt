@@ -1,0 +1,38 @@
+276 The Atom §73
+TABLE 4
+Electron configurations of the atoms of elements in the iron, palladium and
+platinum groups
+Iron group
+Sc eT aV 2aCr 2sMn-26Fe = 27Co— as Ni
+3d 452 3d¥ 4s? 3d? 4st 309 4s Sd? 4st dt 4st 3d? 4s* Sat st
+Ar envelope +
+"Din *Fs ‘Fra "Ss "Sin 'De ‘Fin Fe
+Palladium group
+a0Y aoZr  aiNb @Mo = gsTe | aaRu asRhasPd
+4d Sst Ad? Ss? 4d*5Ss 4d* Ss 4d55s2 4075s 4d* Ss 4a
+Kr envelope +
+"Dip Fi ‘Dip Ss $Ssr Fs ‘Fin ‘Se
+Platinum group
+soLa
+Sd 6%
+Xe envelope + Din
+nlLu  nHf Ta uW owsRe 60s alr aaPt
+- Sd 6s* Sd 6s* Sd3 6s? Sd* 6s? Sd* 6st Sd%6s? Sd76s? Sd” 6s
+Xe envelope
+Hap ey
+‘Dip “Fi Fx2 "De "Stn SDa AF oy "Ds
+element in the principal groups). This lack of regularity is observed in the
+terms of ions also: the electron configurations of the ions do not usually
+agree with those of the preceding atoms. For instance, the V+ ion has the
+configuration 3d4 (and not 3d? 4s? like titanium); the Fe+ ion has 3d6 4s
+(instead of 3d5 4s? as in manganese). We may remark that all ions found
+naturally in crystals and solutions contain only d (not s or p) electrons in their
+incomplete shells. Thus iron is found in crystals or solutions only as the
+ions Fe++-and Fe+++, whose configurations are 3d6 and 3d5 respectively.
+A similar situation occurs in the filling up of the 4f shell; this takes place
+in the series of elements known as the rare earths (Table 5).¢ The filling up
+of the 4f shell also occurs in a slightly irregular manner characterized by the
+competition between 4f, 5d and 6s states.
++ An books on chemistry, lutetium is also usually placed with the rare-earth elements. This,
+however, is incorrect, since the 4f shell is complete in lutetium; it must therefore be placed
+in the platinum group, as in Table 4.

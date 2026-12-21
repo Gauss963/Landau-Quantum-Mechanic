@@ -1,0 +1,70 @@
+At low velocities the scattering is isotropic, and the cross-section is inde­
+pendent of the particle energy.f 
+T h e constant α is called the scattering 
+length; it may be either positive or negative. 
+In the above discussion it has been tacitly assumed that the 
+field 
+U(r) 
+decreases at large distances (r > a) sufficiently rapidly for the approximations 
+made to be legitimate. It is easy to see how rapidly U(r) must in fact decrease. 
+For large r, the second term in the function Ri (132.3) is small in comparison 
+with the first. In order for the retention of this term to be nevertheless 
+legitimate, the small terms ~czlrl+lr2 
+retained in equation (132.2) must 
+be large compared with the term URi ~ Uc\rl omitted in going from (132.1) 
+to (132.2). Hence it follows that U(r) must decrease more rapidly than l / r
+2' +
+3 
+if the result (132.8) is to be valid for the partial amplitude//. In particular, 
+the calculation of /o, and therefore the result (132.9) of isotropic scattering 
+independent of energy, are valid only when U(r) 
+decreases at large dist­
+ances more rapidly than 1/r
+3. 
+If the field U(r) decreases exponentially at large distances, we can draw 
+certain conclusions regarding the nature of the subsequent terms in the 
+expansion of the amplitudes fi in powers of k. We have seen in §128 that in 
+this case the amplitude //, regarded as a function of the complex vamble 
+Et is real when Ε is real and negative.} T h e same is therefore true of the 
+function gi(E) 
+in the expression (125.15): 
+(ik is real for Ε < 0). T h e function gi(E) 
+is also real (by definition) when 
+Ε > 0. T h u s this function is real for all real 2?, and can therefore be expanded 
+in integral powers of E, i.e. in even powers of k. T h e amplitude fi(k) 
+itself, 
+therefore, can be expanded in integral powers of ik; 
+all terms with even 
+powers of k are real, while those with odd powers of k are imaginary. Accord­
+ing to (132.8) the expression of fi(k) 
+begins with the term ~8i/k 
+~k21; 
+accordingly, the expansion of gi(k) 
+begins with a term proportional to A"
+2 1. 
+When the field decreases at large distances according to a power law 
+U « $r~n 
+with η < 3, the result (132.9) that the amplitude is constant is, 
+as already stated, invalid. 
+t In the scattering of electrons by atoms, the length a with which \/k must be compared (the 
+condition ka < 1) is represented by the radius of the atom, which is several times the Bohr 
+radius (several times H*lmel) for complex atoms. Owing to the large value of this radius, the 
+constancy of the effective cross-section actually applies here only up to energies of the order 
+of fractions of an electron-volt; at greater electron energies there is a marked energy depen­
+dence of the cross-section (called the Ramsauer 
+effect). 
+X For small E, the condition (128.6) is satisfied even when U decreases as 
+e~r,a. 
+fi = 
+l / f e - Λ ) 
+§132 
+The scattering of slow particles 
+547 
+we obtain for the total amplitude 
+Μ 
+* /ο = So/* = ezld = - a , 
+(132.9) 
+so that da = a
+2 do, and the total cross-section is 
+σ = W . 
+(132.10) 

@@ -1,0 +1,44 @@
+200 Spin §54
+Let us consider a composite particle, such as an atomic nucleus, which is at
+rest as a whole and is in a definite internal state. In addition to an internal
+energy, it has also an angular momentum of definite magnitude L, due to the
+motion of the particles within the nucleus. This angular momentum can
+have 2L +1 different orientations in space. Thus, in considering the move-
+ment of a complex particle as a whole, we must assign to it, as well as its
+coordinates, another discrete variable: the projection of its internal angular
+momentum on some chosen direction in space.
+However, with the preceding understanding of the concept of angular
+momentum, the origin of it becomes unimportant, and we naturally arrive at
+the concept of an “intrinsic” angular momentum which must be ascribed
+to the particle regardless of whether it is “composite” or “elementary”.
+Thus, in quantum mechanics an elementary particle must be assigned a
+certain “intrinsic” angular momentum unconnected with its motion in space.
+This property of elementary particles is peculiar to quantum theory (it
+disappears in the limit A + 0), and therefore has in principle no classical
+interpretation.t
+The intrinsic angular momentum of a particle is called its spin, as distinct
+from the angular momentum due to the motion of the particle in space,
+called the orbital angular momentum.{ The particle concerned may be either
+elementary, or composite but behaving in some respect as an elementary
+particle (e.g. an atomic nucleus). The spin of a particle (measured, like the
+orbital angular momentum, in units of /) will be denoted by s.
+For particles having spin, the description of the state by means of the wave
+function must determine the probability not only of its different positions in
+space but also of the possible orientations of the spin. Thus the wave function
+must depend not only on three continuous variables, the coordinates of the
+particle, but also on a discrete spin variable, which gives the value of the
+projection of the spin on a selected direction in space (the z-axis) and takes a
+limited number of discrete values, which we shall denote by o.
+Let o(x, 9, 5; 0) be such a wave function. It is essentially a set of several
+different functions of the coordinates, corresponding to different values of o;
+these functions will be called the spin components of the wave function. The
+integral
+flues, 25 0)? av
+determines the probability that the particle has a certain value of o. The
+probability that the particle is in the volume element dV with any value of a is.
+AV E Yx, y, 25 o)]2.
++ In particular, it would be wholly meaningless to imagine the “intrinsic” angular
+momentum of an elementary particle as being the result of its rotation “about its own axis”.
+t The physical idea that an electron has an intrinsic angular momentum was put forward
+by G. Uhlenbeck and 3. Goudsmit in 1925. Spin was introduced into quantum mechanics
+in 1927 by W. Pauli

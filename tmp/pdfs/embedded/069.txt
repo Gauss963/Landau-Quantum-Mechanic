@@ -1,0 +1,72 @@
+52 
+Schrodinger* s Equation 
+§17 
+In this equation there are purely real and purely imaginary terms (we recall 
+that S and a are real); equating each separately to zero, we obtain two 
+equations 
+35 
+1 
+h
+2 
+— + - ( V S ) ' + f / - — Δ * = 0, 
+dt 
+2m 
+2ma 
+da 
+α Λ 
+1 
+— I — Δ 5 Ή — \ / S . Vfl = 0. 
+dt 2m 
+m 
+Neglecting the term containing h
+2 in the first of these equations, we obtain 
+dS 
+1 
+— + - ( V S ) * + t / = 0, 
+(17.10) 
+dt 
+2m 
+that is; the classical Hamilton-Jacobi equation for the action 5 of a particle, 
+as it should be. We see, incidentally, that, as A -* 0, classical mechanics is 
+valid as far as quantities of the first (and not only the zero) order in h inclusive. 
+T h e second equation obtained above, on multiplication by 2a, can be re­
+written in the form 
+da
+2 
+/ 
+V 5 \ 
+„,.„> 
+This equation has an obvious physical meaning: a
+2 is the probability density 
+for finding the particle at some point in space ( | Ψ |
+2 = a
+2)\ VSjm = p/m 
+is the classical velocity ν of the particle. 
+Hence equation (17.11) is simply 
+the equation of continuity, which shows that the probability density "moves" 
+according to the laws of classical mechanics with the classical velocity ν at 
+every point. 
+P R O B L E M 
+Find the transformation law for the wave function in a Galilean 
+transformation. 
+S o l u t i o n . 
+Let us apply the transformation 
+to the wave function for free motion of a 
+particle (a plane wave). Since any function Ψ can be expanded in plane waves, this will also 
+give the transformation law for any wave function. 
+The plane waves in the frames of reference Κ and K' (K' moving with velocity V relative 
+to K) are 
+T(r, 0 « constant χ 
+4"'(r\ /) - constant χ *«/*><*'·'' 
+where r = r' + Vf; the particle momenta and energies in the two frames are related by 
+ρ = p' + mV, £ = 
+F + V . p ' + A m K * 
+(see Mechanics, §8). Substitution of these expressions in Ψ gives 
+T(r, 0 - H"(r\ /) exp £ i (mV.r' + }mF*/)J 
+- 4"(r-V/, t) exp 
+( m V - r - J m ^ o J 
+(1) 
+This formula does not contain the parameters of the free motion of the particle, and gives the 
+required general transformation law for the wave function of any state of the particle. 
+For a 
+system of particles, the exponent in (1) contains a summation over the particles. 

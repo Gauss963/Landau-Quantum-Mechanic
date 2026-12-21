@@ -1,0 +1,30 @@
+454 Addition of Angular Momenta §i10
+The squared modulus of the matrix element (110.6), summed over all
+values of the final number m’ (and over g = m’ — m) for a given m, is indepen-
+dent of the value of m and equal, by the general rule (107.11), to
+i'p'm' 2 =~ Ma 2
+2 liam frainmsl? = IF fem
+= a +0 Je : Jew awl (110.8)
+The Hermitian relations (107.9) for the reduced matrix elements in the
+coordinates x, y, z (110.7) are, as we should expect, in agreement with the
+relations (107.8)
+Xu'| feale> = (—1)F-@' Cp] fe, -ele’>*®
+for the matrix elements in the coordinates é, 7, ¢.
+The rotation of such axially symmetric systems as a diatomic molecule (or
+an axial nucleus) is described by only two angles (« = ¢, 8 = @), which
+define the direction of the axis of the system. The rotational wave function
+differs in this case from (110.5) by the absence of the factor e‘#y/4/(27); cf.
+the second footnote to §82. This difference, however, does not affect the
+matrix elements: since the dependence of the functions D,Y)(a, B, y) on y
+is represented by the factor e*™'y, formula (110.3) can be written as
+bn | De, a, B, OD, (a, 2, 0)DY,(a, p, 0) 4248
+4n
+= (i ie a) ji je Js)
+my mz ms/\my' mo’ ms'/'
+where m' = my'+mo'+mg'; the result of calculating the integral is un-
+changed. The selection rule for the axial component of the angular momen-
+tum is the same as before (u’—y = q’), resulting from the orthogonality of
+the electron wave functions (because of the symmetry of the molecule about
+the {-axis). In formulae (110.6) and (110.7), <u’| feg-#> must now be
+understood as the matrix elements with respect to the electron states for
+nuclei at rest.

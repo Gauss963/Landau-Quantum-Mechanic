@@ -1,0 +1,53 @@
+§107 
+Matrix elements of tensors 
+443 
+is entirely governed by the symmetry properties with respect to the rotation 
+group, whereas the dependence on the other quantum numbers is deter­
+mined by the physical nature of the fkq 
+themselves.f 
+T h e operators fkq are related by 
+= ( - Ι ) * "
+9/ * . - , · 
+(107.7) 
+T h e equation 
+(nj'm'\fkq\njmy 
+= ( - l)*-<<*/m| fk.-qW'tn') 
+(107.8) 
+therefore holds for their matrix elements. Substituting (107.6) and using the 
+properties (106.5) and (106.6) of the 3/-symbols, we obtain for the reduced 
+matrix elements the "Hermitian" relation}; 
+<</ΊΙΛ!Ι»;> = <»;ΊΙΛ!Ι»7'>·. 
+007.9) 
+T h e matrix elements of the scalar (107.4) are diagonal in j and m. According 
+to rule of matrix multiplication 
+WJm\(hgk)oo\njm} = Σ ( - 1)*-? Σ ii{n'jm\fkq\n"j"m"y) 
+χ 
+Q 
+η ,j ,m 
+x 
+(n"j"m"\gkt-q\njm}. 
+Substituting here the expressions (107.6) and effecting the summation over q 
+and m" by means of the orthogonality relation for the 3/-symbols, we obtain 
+<n'jm\(fkgk)oo\njmy = 
+2 
+<ηΊ\ /*!!"' 7')<»' 7"!Ιί*!Ι
+Λ7>· 
+7 + 
+(107.10) 
+Similarly, we easily obtain the following formulae for the sums of the 
+squared matrix elements: 
+2 \<n'j'm'\fkq\njmyr- 
+= -L-|<ιΓ,1Mnj>\*, 
+(107.11) 
+^\Wj'm'\fkq\njm}\ 
+* = _1_|<»';·'ϋ/ Λ||»,>|2. 
+(107.12) 
+m «,' 
++ 1 
+tn,m 
+In the first of these the summation is over q and m' for a given value of m, 
+and in the second it is over m and m for a given value of q (in every case, 
+m = m + q). 
+f From these results, in particular, there follow at once the selection rules given in §29 for 
+the matrix elements of a vector and formulae (29.7)-(29.9) for these. 
+X T h e phase factor in the definition (107.6) is in fact chosen so as to make this relation valid. 

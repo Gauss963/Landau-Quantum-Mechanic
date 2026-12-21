@@ -1,0 +1,20 @@
+§58 The operator of finite rotations 217
+complete transformation is equal to tt.e product of three matrices (58.3) and
+(58.4):
+O(a, B, y) = Ox(y)0Y(B)0.(a).
+By direct multiplication of the matrices we finally obtain
+Ole, 8») = ( (58.6)
+cos $B. efle+r/2 sin $B, e-fls-r0/2
+—sin 4B. eflz-n/2 cos $B, e-He+ 02 |’
+Spinors of higher ranks are, by definition, transformed as products of
+components of a spinor of rank one. In physical applications, however, we
+are interested in the wave functions jm rather than the transformation laws
+of the spinors themselves.
+Let the functions jm (m = j,j—1, ..., —j) describe, in a coordinate system
+xyz, a state having a definite value of the angular momentum j, and jm: the
+same state for the axes x’y’z’; in the first case m is the value of jz, and in the
+second case m’ is the value of jz... The two sets of functions are connected by
+linear relations, which we write in the form
+dim = E, DP m'm(ay Bs ¥) Yam (58.7)
+The coefficients Di) m.m form a matrix of order 2j+1 with respect to m’ and
+m, called the finite-rotation matrix D\), its elements are functions of the

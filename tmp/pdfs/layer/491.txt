@@ -1,0 +1,39 @@
+CHAPTER XVI
+NUCLEAR STRUCTURE
+§116. Isotopic invariance
+THERE is as yet no complete theory of nuclear forces—that is, the forces which
+act between nuclear particles or nucleons and hold them together in the nucleus
+of an atom. In consequence, to describe nuclear forces it is still necessary to
+rely on experiment to a much greater extent than would be needed if a con-
+sistent theory were available.
+The two types of particle which are nucleons differ mainly in their electrical
+properties, the proton (p) having a positive charge, while the neutron (7) is
+neutral. They have the same spin , and their masses are almost equal (1836-1
+and 1838-6 electron masses respectively). This similarity is no accident.
+Despite the difference in electrical properties, the proton and the neutron are
+very similar particles, and this similarity is of fundamental importance.
+It is found that, apart from the relatively weak electric forces, the forces
+of interaction between two protons are very similar to those between two
+neutrons. This is called the charge symmetry of nuclear forces.t
+In so far as this symmetry is maintained we can, in particular, say that
+systems of two protons (pp) and two neutrons (nm) have states whose properties
+are the same. Here, of course, it is important that protons and neutrons obey
+the same statistics (namely Fermi statistics) and so only states with the same
+symmetry of the wave functions ¢(r}, 61; r2, 02) are permissible for the pp
+and nn systems, namely those antisymmetrical with respect to a simultaneous
+interchange of the coordinates and spins of the particles.
+Charge symmetry is, however, only one of the manifestations of a still more
+far-reaching physical similarity between protons and neutrons, known as
+isotopicinvariance.t This leads to the existence of an analogy not only between
+pp and nn systems (obtained from one other by interchanging all protons
+and neutrons), but also between these and the pn system, which consists of
+different particles. There cannot be a complete analogy here, of course,
+since the possible states of the pn system, in which the particles are non-
+identical, are certainly not restricted to those with antisymmetrical wave
+functions. It is found, however, that among the possible states of the pn
+system there are some whose properties are almost exactly the same as
++ It appears, in particular, in the similarity of the properties (binding energy, energy
+spectrum, etc.) of what are called mirror nuclei, i.e. those which differ in that the numbers of
+protons and neutrons are interchanged.
+1 Also called isobaric invariance in the literature.
+474

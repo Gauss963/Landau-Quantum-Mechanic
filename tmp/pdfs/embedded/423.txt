@@ -1,0 +1,52 @@
+406 
+Polyatomic Molecules 
+§101 
+The wave functions (101.3) belonging to the same degenerate vibrational 
+term give some representation (in general reducible) of the symmetry group 
+of the molecule. 
+The functions belonging to different frequencies are 
+transformed independently of one another. Hence the representation given 
+by all the functions (101.3) is the product of the representations given by the 
+functions (101.4), so that we need consider only the latter. 
+The exponential factor in (101.4) is invariant with respect to all the 
+symmetry transformations. In the Hermite polynomials, the terms of any 
+given degree are transformed only into similar terms; a symmetry trans­
+formation evidently does not change the degree of any term. Since, on the 
+other hand, each Hermite polynomial is completely determined by its highest 
+term, it follows that it is sufficient to consider only the highest term, writing 
+fa 
+n^v^zQcci) 
+= constant xQal
+v^Qa2
+v^ 
+... 
++ terms of lower degree. 
+The functions for which the sum va = Σ vai 
+has the same value belong 
+to the same term. Thus we have a representation given by the products of 
+va quantities Qai; this is just the symmetric product (see §94) of the irreducible 
+representation given by the Qai with itself z\ times (L. Tisza 1933). 
+For one-dimensional representations, the finding of the characters of their 
+symmetric products with themselves ν times is trivial :f 
+Xv(G) = [x(G)]*. 
+For two- and three-dimensional representations it is convenient to use the 
+following mathematical device.X The sum of the squared base functions of 
+an irreducible representation is invariant with respect to all symmetry 
+transformations. Hence we can formally regard these functions as the com­
+ponents of a vector in two or three dimensions, and the symmetry transfor­
+mations as some rotations (or reflections) applied to these vectors. We 
+emphasize that there is in general no relation between these rotations and 
+reflections and the actual symmetry transformations, the former depending 
+(for any given element G of the group) also on the particular representation 
+considered. 
+Let us consider two-dimensional representations more closely. Let x(G) 
+be the character of some element of the group in the two-dimensional repre­
+sentation concerned, with x(G) φ 0. The sum of the diagonal elements of 
+the transformation matrix for the components xy y of a two-dimensional 
+vector on rotation through an angle φ in a plane is 2 cos φ. Putting 
+2cos<£ = v(G), 
+(101.6) 
+we find the angle of the rotation which formally corresponds to the element 
+f W e use the notation xv(G) in place of the cumbersome 
+[xv](G). 
+I It was applied to this problem by A. S. Kompaneets (1940). 

@@ -1,0 +1,13 @@
+§f | Calculation of integrals containing confluent hypergeometric functions 669
+The general formula for J,*%(«, «’) can be derived, but it is so complex that
+it cannot be used conveniently. It is more convenient to use recurrence
+formulae, which enable us to reduce the integrals J,*%(a, a’) to the integral
+withs = p = 0. The formula
+1
+J 08) = Uy tHe, 02) Jost? Hee!) (65)
+enables us to reduce J,*?(a, «’) to the integral with p = 0. The formula
+4
+Ja, 0’) = papa llinh—k)— hat Ha W SJ, 7%(a0') +
+H8(y— 15-20) Jyt-M0(a, a’) + 2a] gt -0(a, a’ + 1)} (f.16)
+then makes possible the final reduction to the integral with s = p = 0.¢
++ See W. Gordon, Annalen der Physik (S] 2, 1031, 1929.

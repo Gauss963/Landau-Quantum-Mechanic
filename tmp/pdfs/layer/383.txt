@@ -1,0 +1,38 @@
+366 The Theory of Symmetry §93
+VI. Dy, groups
+If we add to the system of axes of a group D,, a horizontal plane of sym-
+metry passing through the m axes of the second order, m vertical planes
+automatically appear, each of which passes through the vertical axis and one
+of the horizontal axes. The group D,,, thus obtained contains 4n elements ;
+besides the 2n elements of the group D,, it contains also » reflections o,
+and n rotary-reflection transformations Cyto. Figure 35 shows the system
+of axes and planes for the group D,,.
+°
+1
+°
+sn 226 930
+Fic, 35
+The reflection o, commutes with all the other elements of the group;
+hence we can write D,,, as the direct product D,, = D, xC,, where C, is
+the group consisting of the two elements E and oy. For even n the inversion
+operation is among the elements of the group, and we can also write
+Day n= ep X Cy.
+Hence it follows that the number of classes in the group D,,, is twice the
+number in the group D,. Half of them are the same as those of the group
+D,, (rotations about axes), while the remainder are obtained by multiplying
+these by o,. The reflections o, in vertical planes all belong to a single class
+(if n is odd) or form two classes (if n is even). The rotary-reflection trans-
+formations o,C,* and o,C,-* are conjugate in pairs.
+VI. Dy @ groups
+There is another way of adding planes of symmetry to the system of axes
+of the group D,. This is to draw vertical planes through the axis of the nth
+order, midway between each adjacent pair of horizontal axes of the second
+order. The adding of one such plane again involves the appearance of another
+(n—1) planes. The system of axes and planes of symmetry thus obtained
+determines the group Dng. Figure 35 shows the axes and planes for the groups
+D, and Dy.
+The group D, contains 4 elements. To the 2n erements of the group
+D,, are added n reflections in the vertical planes (denoted by o g—the “‘diago-
+nal” planes) and n transformations of the form G = U,04. In order to
+ascertain the nature of these latter, we notice that the rotation U, can, by
+(91.6), be written in the form U, = o,0,, where a, is a reflection in the verti-

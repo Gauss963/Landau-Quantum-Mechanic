@@ -1,0 +1,49 @@
+482 Nuclear Structure §118
+SoLuTIoN. The required operators Usr are obtained from the general expression (117.1)
+—(117.3), using (116.3) and (117.4):
+Ooo = Ur—2U2t Ui Bs,
+Wor = Ur — BU 2~ Let Us,
+Tyo = Ut 82+ Ue BU st
++H(Us+ Ua)[3(S.n)?—2),
+On = Unt 2U2— Ug 3s +
++H(Us—U)[38.n)2—2}.
+PRoBLEM 2. Find the conditions for the saturation of nuclear furces, assuming tensor
+forces absent. The radii of action of forces of all other types are supposed equal.
+SoLuTion. Let us consider some extreme cases (between which lie all other possible
+cases) for the state of a system of A nucleons, and write down the conditions for the inter-
+action energy of an “average” pair of nucleons in this system to be positive.
+Let the total spin and the isotopic spin of the nucleus have the greatest possible values:
+Soue = Toue = $A (when all the particles in the system are protons with their spins parallel)
+‘Then for each pair of nucleons we have S = T = 1, and the condition is
+Un > 0. q)
+Next, let Toue = 44, Snue = 0. Then for each pair of nucleons T = 1, and the mean value
+of ss for an individual nucleon is zero. The latter result means that the nucleon can have
+2 = 4 and s, = —4 with equal probability; under these conditions the probabilities that a
+pair of nucleons are in states with S = 0 or 1 are respectively } and } (being proportional to
+the number 2S +1 of possible values of S:). The condition for the mean energy of the pair
+to be positive is therefore
+Uo. + 2Un>0. Oy
+Similarly, a discussion of the state with Tauc = 0, Snue = $A gives the condition
+$Ui0+ 2Un>0. @)
+In a state with Tove =
+is }. 4, thatfor T= 1,5
+= 0, the probability for a pair of nucleons to have S = T= 1
+9 2. ¢, and so on, Hence we find the condition
+9 3 1
+<u; U; = 0. 4)
+ie ate 10+ Uo) + 5Uo0 > (4)
+Finally, let the system consist of $4 protons and $4 neutrons, with the spins of all the
+protons in one direction and the spins of all the neutrons in the other direction. An individual
+nucleon can with equal probability be poor n, i.e. have r¢ = $ or 7¢ = —4; the probability
+for a pair of nucleons to have T = 0 is $. Here one of the pair of nucleons is p and the other
+n, and hence S: = 0. This value of S; can occur with equal probability from states with
+S = Oand S = 1. Consequently the probabilities for the pair to be in the states with T = 0,
+S = 0 and T=0, S=1 are each ¢ .$ = 4. The probability of the state with T=1,
+S = 0 is the same, and the remaining § relates to the state with T = S = 1. Thus we have
+the condition
+4(Uoo+ Uor+ Uio)+ §Un > 0. (8)
+The inequalities (1)—(5) form the required set of conditions for the saturation of nuclear
+forces.
+§118. The shell model
+Many properties of nuclei can be well described by means of the shell
+model, which is basically similar to the structure of the electron shells of an

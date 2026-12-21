@@ -1,0 +1,65 @@
+568 
+Elastic Collisions 
+§ 13 6 
+may be expanded. Such a set of functions is, however, not appropriate for 
+problems in scattering theory. Here another set is convenient, in which the 
+wave functions of the continuous spectrum are described by a particular 
+asymptotic behaviour: at infinity there is a plane wave and an outgoing 
+spherical wave. In these states the particle has a definite energy, but no 
+definite angular momentum magnitude or component. 
+According to (123.6) and (123.7), such wave functions, here denoted by 
+</£
++), are given by 
+oo 
+Φί+) = ^2 *'(2/ + 
+Rki(r)Pi(k . r/Ar). 
+(136.1) 
+**** 
+t 
+Λ 
+1-0 
+The argument of the Legendre polynomials is written as cos θ = k . r\kr, 
+and the expression therefore does not involve any particular choice of the 
+coordinate axes as it did in (123.6) (where the s-axis was the direction of 
+propagation of the plane wave). By giving the vector k all possible values, 
+we obtain a set of wave functions, which, as we shall now show, are ortho­
+gonal and normalized by the usual rule for the continuous spectrum: 
+j 
+dV = (2TT)3 8(k' - k ) . 
+(136.2) 
+To prove this,f we note that the product 0L'
+H)*
+(/
+rk
++) *
+s expressed by a double 
+sum over / and /' of terms containing the products 
+P/(k . r/Ar)P/.(k' . rjk'r). 
+The integration over the directions of r is effected by means of the formula 
+f P,(k . r/*r)P,.(k'. r/*'r)do = hi- 
+Pi(k . k'/**'); 
+(136.3) 
+J 
+21+1 
+cf. (c.12) in the Mathematical Appendices. This leaves 
+00 
+0 0 
+j A
+t >* A
++ ) 
+= J L ^ ( Z ' + i ) ^ * ^ ^ 
+uo 
+ο 
+where γ is the angle between k and k'. The-radial functions R^i are ortho­
+gonal; however, and are normalized by 
+00 
+j RkiRu r
+2dr = 2n8(k'-k). 
+ο 
+t Essentially, only the orthogonality of the 
+£ ) needs to be proved separately; the nor­
+malization could be derived directly from the asymptotic form of the functions (cf. §21), In 
+this sense, the validity of (136.2) is evident from the fact that, as r 
+χ , the only non-decreasing 
+term in these functions is ^ £ ^ e ,
+k- r . 

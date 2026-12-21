@@ -1,0 +1,35 @@
+§13 The Heisenberg representation of operators 37
+since the rule of matrix multiplication gives
+tr (fg) = EE fugen = EE genfar = tr (ef).
+Similarly we can easily see that, for a product of several matrices, the trace
+is unaffected by a cyclic permutation of the factors; for example,
+tr (fgh) = tr (hfe) = tr (ghf). (12.10)
+An important property of the trace is that it does not depend on the choice
+of the set of functions with respect to which the-matrix elements are defined,
+since
+(tr fy’ = tr (S-IfS) = tr (SS-If) = trf. (12.11)
+A unitary transformation leaves unchanged the sum of the squared
+moduli of the functions that are transformed: from (12.6) we have
+12 *y* = = 2
+Ely] py SHS we = = dedr*Ser = EZ [pal?. (12.12)
+Any unitary operator may be written-as
+$= eth, (12.13)
+where R is an Hermitian operator: since R+ = R, we have
+S+ = e-tht = e-th = 8-1,
+The expansion
+fi = SAPS = ft (fiR FHS IR), Rh + (12.14)
+is easily verified by a direct expansion of the factors exp ( +R) in powers of
+R. This expansion may be useful when R is proportional to a small para-
+meter, so that (12.14) becomes an expansion in powers of the parameter.
+§13. The Heisenberg representation of operators
+In the mathematical formalism of quantum mechanics described here, the
+operators corresponding to various physical quantities act on functions of the
+coordinates and do not usually depend explicitly on time. The time depen-
+dence of the mean values of physical quantities is due only to the time
+dependence of the wave function of the state, according to the formula
+Se) = f Yea OF HQ. 1) dg. (13.1)
+The quantum-mechanical treatment can, however, be formulated also in a
+somewhat different but equivalent form, in which the time dependence is
+transferred from the wave functions to the operators. Although we shall not
+use this Heisenberg representation (as opposed to the Schrodinger represen-
+tation) of operators in the present volume, a statement of it is given here with

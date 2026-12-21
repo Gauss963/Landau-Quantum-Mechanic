@@ -1,0 +1,45 @@
+§77 A hydrogen atom in an electric field 297
+In the rest of this solution the units of mass, length and time will be m, 1/« and m/Ax*
+respectively.
+‘The function (6) is a product of functions of § and 7. In the presence of an electric field,
+the dependence of ¥ on £ may be taken to be the same as in (6) (cf. Problem 1). To determine
+its dependence on 7, we use Schrédinger’s equation in parabolic coordinates. Unlike the
+case of the Coulomb field, the rapid decrease of the field of the well has the result that this
+field may be neglected at the large distances important in the problem. The separation of
+variables in Schrddinger's equation then gives again the equations (77.11), in which we must
+put E = —$, m = 0, and the separation parameters now satisfy the condition
+B+ Be = 0.
+The parameter f, must be taken as } (so that the dependence y ~ e~£/* satisfies the first
+equation (77.11)—approximately for small £4); then By = —}, and the equation for yas a
+function of is
+My (-~-L4 - -
+zat (-t i tat Ha) ose
+Solving this in the same way as (2), we have in place of (3)
+: ,
+ix? = 4 He-texp(~2{inldn— no
+nop
+with
+an J[-t- p+ Ae ter]
+Next, instead of (4) we find
+As
+bit = Tyee (-£- &)
+and finally, instead of (5),
+w = A% exp (~2/38),
+or in ordinary units,
+mele a? ( 2k
+tele? exp (—
+he Sm\eid,
+Prostem 3. Find with exponential accuracy the probability that an electron will be removed
+from a potential well by a uniform variable electric field & = &q cos wt; it is assumed that
+the field frequency and amplitude satisfy the conditions
+hw € El, \e\Eo < hPx8/m,
+where x = y/(2mlE|)/fi, and |E|1s the binding energy of the electron in the well (L. V. Keldysh
+1964).+
+SoLuTION. With the conditions stated, the removal probability w is exponentially small.
+To calculate just the exponent (not the coefficient of the exponential), it is sufficient to
+regard the motion as one-dimensional in the direction of the field (the z-axis).
+Tt will be convenient to describe the electric field by a vector (not scalar) potential,
++ This may refer, for example, to the ionization of a singly charged negative ion by an
+intense light-wave; here the potential well is created by the interaction of the electron with
+the neutral remainder of the atom. The condition fiw < |E| then ensures that the field of
+the electromagnetic wave may be treated classically.

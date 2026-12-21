@@ -1,0 +1,45 @@
+§103 Quantization of the rotation of a top 419
+dence of the wave function on the angles x and y is given by the factor exp(iz.M +iyk)). Then
+é k
+=j. =e(Low —).
+J =J.tif, <6 (3 cot a+ 85)
+J =)-ily= on(
+wna)
+‘The rest of the derivation is exactly as at the end of §28. We start from the equation
+Jase = 0, which is valid for the wave function with M = J. Hence
+-Mcot B+
+Fy
+k
+~Jeot B+ Aaa =0.
+sin B,
+The normalized solution of this equation is
+dun =H =1y Tel “(cos 4B) “# (sin $B) -* x
+eldarty)
+2m
+x
+the normalization integral is an Euler beta function. This expression is in fact the same,
+apart from a phase factor, as
+eto. ni:
+cf. (58.26). The phase factor is chosen in accordance with the definition in (103.7).
+The wave functions with M</J are then calculated by repeated application to yuu of the
+formula
+J barra = VJ ~ MY + M+ ane:
+The final result is the same as (103.8), where the functions Di¥y are (38.10) and (58.11), and
+the symmetry properties (58.18) of these functions are to be taken into account.
+Prostem 2. Calculate the matrix elements <Jk'|H|Jk> for an asymmetrical top.
+SoLution. From formulae (27.13) we find
+Ca 2D = CAL ZIRD = SU + ke),
+Chl ek+2) = Chr 2Jelk> = — CRS MA+2) = — Ch+ AT AAD
+= LV (JANI -- WJ ht J +h +2);
+for brevity, we everywhere omit the diagonal suffixes J, J of the matrix elements. Hence we
+have for the required matrix elements of the Hamiltoniant
+ChiHiky = hea by JJ +1) ke] + Witch?
+Ch\Hik+2) = Cle 2Hiky
+= (ab) [J = AV Jk IN +R + YS + +2).
+()
+The matrix elements with respect to the functions (103.12) are expressed in terms of the
+elements in formulae (1) by
+cht |Hlkt > = CRIHIRD (#1), (14/1 £> = CALI) £ CUA-1), @
+ht |HIR+2,£) = (R|H|R+2> (h#0), CO+|HI2Z+) = V2C0IHI2).
+t In Problems 2-5, the formulae are simplified by using the notation
+a=1/I4, b= Ilg, ¢ = IIo.

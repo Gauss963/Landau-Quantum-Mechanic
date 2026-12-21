@@ -1,0 +1,62 @@
+§46 
+The wave function in the quasi-classical case 
+165 
+T h e integrand is simply the classical momentum p(x) of the particle, expres­
+sed as a function of the coordinate. Defining the function p(x) with the + 
+sign in front of the radical, we have 
+*o = ±jp**> 
+Ρ = V[2m(E-U)]t 
+(46.5) 
+as we should expect from the limiting expression (6.1) for the wave function.! 
+T h e approximation made in equation (46.4) is legitimate only if the second 
+term on the left-hand side is small compared with the first, i.e. we must have 
+Α|σ"/σ'*| <ξ 1 or 
+|d(A/a )/d*| « 1. 
+In the first approximation we have, according to (46.5), σ' =/>, so that the 
+condition obtained can be written 
+|d(A/27r)/d*| <ξ 1, 
+(46.6) 
+where X(x) = 2nhlp(x) is the de Broglie wavelength of the particle, expressed 
+as a function of χ by means of the classical function p(x). 
+Thus we have 
+obtained a quantitative quan-clasncality 
+condition: 
+the wavelength of the 
+particle must vary only slightly over distances of the order of itself. 
+The 
+formulae here derived are not applicable in regions of space where this condi­
+tion is not satisfied. 
+T h e condition (46.6) can be written in another form by noticing that 
+dp 
+d 
+mdU 
+mF 
+-L = — y/[2m(E-U)] = 
+= —, 
+dx 
+dx 
+p dx 
+ρ 
+where F = — dUjdx is the classical force acting on the particle in the external 
+field. 
+In terms of this force we find 
+n*\F\lp< 1. 
+(46.7) 
+It is seen from this that the quasi-classical approximation becomes inapplic­
+able if the momentum of the particle is too small. 
+In particular, it is clearly 
+inapplicable near turning points, i.e. near points where the particle, according 
+to classical mechanics, would stop and begin to move in the opposite direction. 
+These points are given by the equation p(x) 
+= 0, i.e. Ε = U{x). As ρ -> 0, 
+the de Broglie wavelength tends to infinity, and hence cannot possibly be 
+supposed small. 
+It must be emphasized, however, that the condition (46.6) or (46.7) alone 
+may be insufficient for the quasi-classical approximation to be valid. 
+T h e 
+reason is that this condition has been derived from estimates of the various 
+terms in the differential equation (46.4), the term omitted containing a higher 
+derivative. It would be necessary, in fact, to stipulate the smallness of the 
+f As is well known, j ρ dx is the time-independent part of the action. The total mechanical 
+action S of a particle is 5 = — Et± j ρ dx. T h e term — Et is absent from σ0, since we are 
+considering a time-independent wave function φ. 

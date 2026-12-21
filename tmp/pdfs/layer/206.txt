@@ -1,0 +1,39 @@
+§51 Calculation of the quasi-classical matrix elements 189
+m
+t -| latin = [ae (x)
+can be regarded as the complex time at which the particle reaches the point
+Xv in the complex x-plane. The quantity
+whey - pe —U(x)]
+m
+is the corresponding complex velocity. It is easily seen that (51.6a) in fact
+gives the approximate expression for the Fourier component of f(x (¢)]
+if wy imt > 1.
+The quasi-classical matrix elements for motion in a centrally symmetric
+field must be calculated by the same method. However, we must now replace
+U(r) by the effective potential energy (the sum of the potential energy and
+the centrifugal energy), which will be different for states with different /.
+In view of further applications of the method in question, we shall write the
+effective potential energies in the two states in a general form, as U;(r) and
+U,(r). Then the exponent in the exponential factor in the integrand in (51.5)
+has an extreme value not only at the points where U,(r) or U(r) becomes
+infinite, but also at those where
+U,(r)— U(r) = E,—-E,. (51.7)
+Hence, in the formula
+fu~ exn(- ‘ im [ ij " Vlom( Es Us) dr— [veme- U)) «| (51.8)
+the possible values of 7, include not only the singular points of U,(r) and
+U,(r), but also the roots of equation (51.7).
+The centrally symmetric case differs also in that the integration over r in
+(51.1) is taken from 0 (and not from —0) to 00:
+fa = i xifxe dr.
+Here two cases must be distinguished. If the integrand is an even function
+of r, the integration can be formally extended to the whole range from —0o
+to 00, so that there is no difference from the previous case. This may occur
+if U,(r) and U,(r) are even functions of r [U(—r) = U(r)]. Then the wave
+functions y,(r) and x,(r) are either even or odd functionst (see §21), and,
+if the function f(r) is also even or odd, the product y, fy, may be even.
+If, on the other hand, the integrand is not even (as always happens if U(r)
+is not even), the start of the path of integration cannot be moved away from
+the point r = 0, and this point must be included among the possible values of
+7 in (51.8).
++ For even U(r), the radial wave function R(r) is even (or odd) when / is even (or odd), as
+is seen from its behaviour for small r (where R ~ r').

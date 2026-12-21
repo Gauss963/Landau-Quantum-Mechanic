@@ -1,0 +1,46 @@
+234 Identity of Particles §63
+where the summation is over pairs of particles 12, 13 and 23. The matrix elements of the
+operators $q . $) between states with different values of the pair of numbers og, op are given
+by formulae (55.6) as
+Ch. diSa-Soib ED = 4. Che Hie. Sold b= 2, Che 218080
+We first determine the energy corresponding to the greatest possible value of the total-spin
+component Ms = 01+¢2+03, viz. Ms = 3/2. This gives the energy of the state with total
+spin S = 3.2. On calculating the corresponding diagonal matrix element of the operator
+(1), we find
+SEs2 = —(Ji2+Jist Jes).
+Next we take states with Ms = }. This value can occur in three ways, depending on which
+of the numbers 01, o2, o3 is —# (the other two being 4). Thus for these states we should
+have a secular equation of the third degree. The calculation can, however, be simplified
+immediately by noting that one of the roots of this equation must correspond to the cnergy
+already found for the state with S = 3/2, and the secular equation must therefore have the
+factor AE—SEs,2. In this way the calculation of the free term in the cubic equation can
+be avoided.t
+‘The leading terms of the equation are found to be
+(AEP + (S12 + Jia + J23)(SE)? + (Ji2di9 + Ji2d23 + JisJ23—
+—(Si2? +Jis?+Jas*)JSE+ .. = 0.
+Dividing by AE +Jiz+ Jia +Jza, we find the two energy levels corresponding to states with
+spins S = 4:
+Eva = + [a2 + Jas? + Jes*)— Si2dis— JizJ23— Jisdea}!®.
+Thus there are three energy levels, in accordance with the calculation in §63, Problem 1
+PROBLEM 3. In which states can the "Be nucleus decay into two a-particles ?
+SOLUTION. Since the @-particle has no spin, a system of two a-particles can only have an
+even orbital angular momentum (equal to the total angular momentum), and its states are
+even.” The decay in question is therefore possible only from even states of the "Be nucleus
+with even total angular momentum.
+§63. Symmetry with respect to interchange
+By considering a system composed of only two particles, we have been able
+to show that its coordinate wave functions ¢(rj, rz) for the stationary states
+must be either symmetrical or antisymmetrical. In the general case of a sys-
+tem of an arbitrary number of particles, the solutions of Schrédinger's
+equation (the coordinate wave functions) need not necessarily be'either sym-
+metrical or antisymmetrical with respect to the interchange of any pair of
+particles, as the complete wave functions (which include the spin factor)
+must be. This is because an interchange of only the coordinates of two par-
+ticles does not correspond to a physical interchange of them. The physical
+identity of the particles here leads only to the fact that the Hamiltonian of the
+system is invariant with respect to the interchange of the particles, and hence,
+if some function is a solution of Schrédinger’s equation, the functions ob-
+tained from it by various interchanges of the variables will also be solutions.
+Let us first of all make some remarks regarding interchanges in general.
+t This device is particularly useful in similar calculations for systems with a larger number
+of particles.

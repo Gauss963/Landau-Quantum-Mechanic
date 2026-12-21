@@ -1,0 +1,57 @@
+74 
+Schrodinger's Equation 
+§24 
+We put ( « tanh ax and use the notation 
+e - y/(-2mE)lhxt 
+2mt/0/«2A2 - 
+1), 
+·-·(-./['• S]> 
+obtaining 
+This is the equation of the associated Legendre polynomials; 
+it can be brought to hyper-
+geometric form by making the substitution φ =* (1 — f 2) 1' 2 w(f) and temporarily 
+changing 
+the variable to u « J(l — f): 
+«(1 - 
++ (« + 1 )(1 - 2u)u>' - (c - *)(« + x + 1 )w « 0. 
+T h e solution finite for f « 1 (i.e. for χ « » ) is 
+If ψ remains finite for i =* —1 (i.e. for * 
+β
+ 
+— oo), we must have %—χ = 
+—π, where 
+η « 0 , 1 , 2 , t h e n F is a polynomial of degree n, which is finite for ( » — 1 . 
+T h u s the energy levels are determined by s — c *= n, or 
+£--^[-
+(1+2-
+)+Λ
+1+^τ)]· 
+There is a finite number of levels, determined by the condition c > 0, i.e. n< 
+s. 
+§24. Motion in a h o m o g e n e o u s 
+field 
+Let us consider the motion of a particle in a homogeneous external field. 
+We take the direction of the field as the axis of x\ let F be the force acting 
+on the particle in this field. In an electric field of intensity Ey this force is 
+F = eE, where e is the charge on the particle. 
+The potential energy of the particle in the homogeneous field is of the 
+form U = — F*+constant; choosing the constant so that U • 
+0 for χ mm 0, 
+we have U « 
+— Fx. 
+Schrodinger's equation for this problem is 
+dV/d^+(2m/A*)(£+F*)^ - 0. 
+(24.1) 
+Since U tends to + oo as χ 
+— oo, and vice versa, it is clear that the energy 
+levels form a continuous spectrum occupying the whole range of energy 
+values Ε from — oo to + o o . 
+None of these eigenvalues is degenerate, and 
+they correspond to motion which is finite towards χ = — oo and infinite to­
+wards X = 
++ o o . 
+Instead of the coordinate *, we introduce the dimensionless variable 
+ξ - (x+EIF)(2mFlh*y*. 
+(24.2) 
+Equation (24,1) then takes the form 
+(24.3) 

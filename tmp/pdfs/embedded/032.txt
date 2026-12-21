@@ -1,0 +1,53 @@
+§5 
+The continuous spectrum 
+15 
+using the definition of the transpose of an operator, we can write 
+J YJ&O dq = { 
+dq-J 
+Φ ^ Κ dj. 
+T h u s we obtain an integral in which the functions Ψ and Φ have changed 
+places as compared with the original one. In other words, the operator / / 
+is the transpose of fg, and we can write 
+fi=& 
+(4-4) 
+i.e. the transpose of the product fg is the product of the transposes of the 
+factors written in the opposite order. Taking the complex conjugate of both 
+sides of equation (4.4), we have 
+(fir = tt- 
+(4-5) 
+If each of the operators / and g is Hermitian, then (fg)
+1" = gf. It follows 
+from this that the operator fg is Hermitian if and only if the factors / and g 
+commute. 
+We note that, from the products fg and gf of two non-commuting Hermitian 
+operators, we can form an Hermitian operator, the symmetrized product 
+K / i + i / ) . 
+(4.6) 
+It is easy to see that the difference fg— gf is an anti-Hermitian operator 
+(i.e. one for which the transpose is equal to the complex conjugate taken with 
+the opposite sign). It can be made Hermitian by multiplying by i\ thus 
+i(fg-gf) 
+(4-7) 
+is again an Hermitian operator. 
+In what follows we shall sometimes use for brevity the notation 
+{/S 
+=fg-& 
+(4-8) 
+called the commutator of these operators. It is easily seen that 
+OM} = 
+A 
+(4.9) 
+We notice that, if {/, ft} = 0 and {g, h) = 0, it does not in general follow 
+that fzndg 
+commute. 
+§5. T h e c o n t i n u o u s 
+s p e c t r u m 
+All the relations given in §§3 and 4, describing the properties of the eigen­
+functions of a discrete spectrum, can be generalized without difficulty to the 
+case of a continuous spectrum of eigenvalues. 
+Let / be a physical quantity having a continuous spectrum. 
+We shall 
+denote its eigenvalues by the same letter / simply, and the corresponding 
+eigenfunctions by Τ / · Just as an arbitrary wave function Ψ can be expanded 
+in a series (3.2) of eigenfunctions of a quantity having a discrete spectrum, 
+it can also be expanded (this time as an integral) in terms of the complete 

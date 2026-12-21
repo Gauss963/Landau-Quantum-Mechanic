@@ -1,0 +1,31 @@
+124 Motion in a Centrally Symmetric Field §36
+ina repulsive Coulomb field (U = «/r) there is only a continuous spectrum
+of positive eigenvalues of the energy. Schrédinger’s equation in this field
+can be formally obtained from the equation for an attractive field by changing
+the sign of r. Hence the wave functions of the stationary states are found
+immediately from (36.18) by the same alteration. The normalization co-
+efficient is again determined from the asymptotic expression, and as a result
+we obtain
+Ce . a
+Rua = ——— sik, -
+ee Es Tyee F(i/k+1+41, 214+2, —2ikr),
+Cur = 2 ke-™ (P(14144/8)]
+= —V(82k) Al (# 1 36.27
+The asymptotic expression for this function for large r is
+2. 1
+Re ® ; sin(tr— log2hr—dln +8), (36.28)
+8, = argP(l+1+i/h).
+THE NATURE OF THE COULOMB DEGENERACY
+In classical motion of a particle in a Coulomb field, there is a conservation
+law peculiar to this type of field; if the field is an attractive one,
+A = r/r—px1 = constant (36.29)
+(see Mechanics, §15). In quantum mechanics, the corresponding operator is
+A = r/r-4(p x 1-1), (36.30)
+and is easily seen to commute with the Hamiltonian H = }p2-1/r.
+Direct calculation gives the following commutation rules for the operators
+A, with one another and with the angular momentum operators:
+{h, Au} = tear, {Ai Ac} = -2iAeerh (36.31)
+The non-commutativity of the 4; means that the quantities Az, Ay, Az
+cannot simultaneously have definite values in quantum mechanics. Any one
+of the operators, say A,, commutes with the corresponding angular momen-
+tum component /;, but not with the squared angular momentum operator 12,

@@ -1,0 +1,50 @@
+§ 119 
+Non-spherical nuclei 
+495 
+Thus we have finally the following expression for the rotational energy of 
+the nucleus with Ω = \ : 
+ETOt = 
+1) + ( - i y - i / 2 * ( 7 + l ) 
+(119.3) 
+(A. Bohr and B. R. Mottelson 1953). Note that, if the constant b is positive 
+and sufficiently large, the level with / = 3/2 may lie below that with / 
+= 
+i.e. the normal order of rotational levels (where the lowest level corresponds 
+to the smallest possible value of J) will be altered. 
+T h e moment of inertia of a non-spherical nucleus cannot be calculated as 
+that of a solid of given shape. Such a calculation would be possible only if 
+the nucleons moving in the self-consistent field of the nucleus could be 
+regarded as not directly interacting. In reality, the pairing effect leads to a 
+reduction in the moment of inertia, in comparison with the value for a rigid 
+body. 
+T h e magnetic moment μ of a non-spherical nucleus consists of the magnetic 
+moment of the "fixed" nucleus and that due to the rotation of the nucleus. 
+T h e former (after averaging over the motion of the nucleons in the nucleus) 
+is along the axis of the nucleus; denoting its value by μ\ and the unit vector 
+along the axis of the nucleus by n, we can write it in the form μη. 
+T h e mag­
+netic moment due to the rotation is (after the same averaging) along the 
+vector J - Ω η , the total angular momentum of the nucleus minus that of the 
+nucleons in the "fixed nucleus'\f 
+T h u s 
+μ-μ'η+^α-Ωη). 
+(119.4) 
+Here gr is the gyromagnetic factor for the rotation of the nucleus. Since the 
+contribution to the magnetic moment in rotation comes only from the protons, 
+we have 
+ir = 
+(119.5) 
+where In and Iv are the neutron and proton parts of the moment of inertia 
+of the nucleus; for a system of protons only, gr 
+= 1 simply. T h e ratio 
+(119.5) is in general not the same as the ratio Z\A of the number of protons 
+to the total mass of the nucleus. 
+After averaging over the rotation of the nucleus, the magnetic moment 
+is in the direction of the conserved vector J: 
+ϊ. = 
+μ ] μ = ( μ ' - ^ τ ) ^ 1 
+As usual, we multiply both sides of this equation by J and take eigenvalues. 
+In the ground state of the nucleus Ω = 7, and so 
+M - i ^ + i r V / ^ + l ) - 
+( H 9 . 6 ) 
+f This formulation can be used only if ί\Φ i (see Problem 2). 

@@ -1,0 +1,37 @@
+§108 6j-symbols 447
+angular momenta jg and j3 are added to give jg3, and then jeg and jy, to give J.
+The former scheme corresponds to states in which the quantity j12 (as well
+as ji, j2, 73, J, M) has a definite value; their wave functions will be denoted
+by yy (omitting for brevity the repeated suffixes j1, j2, j3). Similarly, the
+wave functions of the second coupling scheme are denoted by ¥j,y31.
+In both cases the values of the “intermediate” angular momentum (j\2 or
+Jeg) are in general not unique, so that (for given J and M) we have two different
+sets of states differing in the values of jig or j23. According to the general
+tules, functions of these two sets are related by a certain unitary transfor-
+mation:
+YM = z <jrelj2a>¥4,,0m- (108.5)
+It is evident from physical considerations that the coefficients in this
+transformation are independent of the number M: they must be independent
+of the orientation of the whole system in space. Thus they depend only on
+the values of the six angular momenta ji, j2, j3, fiz, j2s, J, not on their com-
+ponents, i.e. are scalar quantities (in the sense defined above). The actual
+calculation of these coefficients is easily effected as follows.
+By a repeated application of formula (106.9) we find
+Pym = 2, <myme3| JM >h4,.m,¥5,m,,
+= z, <mymo3|_ JM) <moms| joss) 45,m,b, m.vii,my
+Pim = z, <mgm2| JM) (mmol ji2mi2>$j,m,$5,m,h3,my
+where (m) denotes that the summation is over all numbers mj, mz, ... that
+appear in the expression. From the orthonormality of the functions jm we
+have
+Cireljes> = J o4,,s "4,00 4g
+=5, mgmy2| JM) <myme3| JM <mymo|jr2mi2) (mamalj2ames).
+The sum on the right-hand side is taken for a fixed M, but the result is
+actually independent of M (for the reason already mentioned). The sum-
+mation can therefore be extended over the values of M if the sum is multiplied
+by a factor 1/(2J+1). Expressing the coefficients <mmz| jm) in terms of
+3j-symbols by (106.10), we obtain the following expression:
+ji jz eal
+<hiel jes> = (= Dreher yitiat Dia+ DI? (108.6)
+The relation between the 6j-symbols and the transformation coefficients in
+(108.5) makes it easy to derive some useful formulae for the sums of products
+of 6j-symbols.

@@ -1,0 +1,28 @@
+§45 Potential energy as a perturbation 163
+or
+121 = wiann|} ve
+We see that, in accordance with the hypothesis, the energy of the level is a small quantity of «
+higher order (the second) than the depth of the well.
+Prosuem 2. Determine the energy level in a two-dimensional potential well U(r) (where
+ris the polar coordinate in the plane) of small depth; it is assumed that the integral f'rU dr
+°
+converges.
+Sotution. Proceeding as in the previous problem, we have in the region of the well the
+equation
+1d7dyy 2m
+-<(1*) = Su,
+rdr\drJ he”
+Integrating this with respect to r from 0 to 7, (where a € 7, << 1/x), we find
+GF.
+At large distances from the well, the equation of free motion in two dimensions is
+~ [ry
+ir Jr Kr) dr. (1)
+14 (aH) 2m
+aa) te =
+and has a solution (vanishing at infinity) ¥ = éonstant x H,((ixr); for small values of the
+argument, the leading term in this function is proportional to log xr. Bearing this in mind, we
+equate the logarithmic derivatives of for r ~ a inside the well (the right-hand side of (1))
+and outside it, obtaining
+whence
+We see that the energy of the level is exponentially small compared with the depth of the
+well.

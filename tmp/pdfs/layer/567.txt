@@ -1,0 +1,41 @@
+550 Elastic Collisions §132
+‘This corresponds to.scattering from an impenetrable sphere of radius a; we note that classical
+mechanics would give a result four times smaller (o = 7a’),
+Prosiem 3. Determine the scattering cross-section for particles of low energy in a field
+U = alr", a>0, n>3.
+SotuTion. Equation (132.1) with / = 0 is
+X= FxlP = 0, y= V2ma)/h.
+By the substitutions
+Xt OVn = Qyiln—2)ePree
+it can be brought to the form
+ive. Bessel’s equation of order i/(n—2), with imaginary argument iz. The solution which
+vanishes at 7 = 0 (i.e. x = 0) is, apart from a constant factor,
+X= VIA n-2)"\(2iyr-O— 2/(n—2)),
+Using the well-known formulae
+HyM(z) = ile-!"Jp(2)—J-p(2))/sin px,
+Solz) = 27/290 (pt!) (2 <1),
+we obtain for the function yx at large distances (y <r <1/k) the expression
+x = constant x (¢,7 +c), and from the ratio ca/cy we find the scattering amplitude
+¥ \Me-2 P= 3/(n—2)]
+f= -(3) T@—Die—2)
+Prostem 4. Determine the scattering amplitude for slow particles in a field which
+decreases at large distances as U © Br-* with 2 <n < 3.
+Sotution. The principal term in the scattering amplitude is given by the expression
+(132.14), in which the lower limit in the integral can be replaced by zero. The calculation
+of the integral leads to the result
+mmB gh > .
+I" Wiech 76" S3 a
+and for n = 3
+fa =e og OE @)
+q
+Expanding (1) in Legendre polynomials, we obtain the partial scattering amplitudes
+(defined in accordance with (123.14):
+virmB Pdn— Ht (l—in+ 9)
+f= -~—TTaataesded @
+For n > 3 the same formula (1) determines the “anomalous” part of the scattering amplitude.
+In the partial amplitudes the quantity (3) is always the principal part for values of / such
+that 21>n—3, and instead of (132.8) we then have fi~ kh"?
+Prostem 5. Determine the scattering amplitude for slow particles in a field U(r) =
+—U, exp(—r/a), Us>0.
+SoLuTioN. After the change of variable
+v= Quer, ¢ = yi(2mUo)ih,

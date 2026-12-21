@@ -1,0 +1,44 @@
+660 
+Mathematical Appendices 
+§d 
+T h e second term, unlike the first, has a singular point at ζ = 0. 
+Equation (d.2) is of Laplace's type, and its solutions can be represented 
+as contour integrals. Following the general method, we form the functions 
+P(t) = y z - a , 
+Q(t) = r ( f - l ) , 
+Z(t) = i - i ( i - l ) r — i , 
+so that 
+u = J e * * i « - i ( / - - l ) r - « - i d i . 
+(d.5) 
+The 
+path 
+of integration 
+must 
+be chosen so that 
+the function 
+V(t) 
+= e**?*^ — I)7"* returns to its original value on traversing the path. Applying 
+the same method to equation (d.3), we can obtain for u a contour integral of 
+another form: 
+u = ζ*-r J ^ / a- r ( / - l ) - « d/. 
+The substitution tz 
+/ reduces this integral to the convenient form 
+u(z) = J e*(r-*)-«i«-rd/, 
+(d.6) 
+and the corresponding function V to 
+V(t) = ^/^-r+iir-z) 1"-. 
+T h e integrand in (d.6) has in general two singular points, at t = ζ and 
+/ = 0. 
+We take a contour of integration C which passes from 
+infinity 
+(re t 
+— oo) round the two singular points in the positive direction and bade 
+to infinity (Fig. 56). This contour satisfies the required conditions, since 
+V(t) vanishes at its ends. The integral (d.6), taken along the contour C, 
+has no singular point for ζ = 0; hence it must be the same, apart from a 
+F i c . 56 
+constant factor, as the function Ρ(α, y, *), which also has no singularity. 
+For ζ = 0 the two singular points of the integrand coincide; according to a 
+well-known formula in the theory of the gamma function, 
+-Ljett-rdt = lir(r). 
+(d.7) 

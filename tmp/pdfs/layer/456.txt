@@ -1,0 +1,40 @@
+§106 3}-symbols 439
+(2j1)!( ja +2 +i3)!(jn +2 + ms)!(js— ms)! ue
+(jtjet jst IM ji—je+ss)!(j1 +42 —J3)!( Aa Fomine
+are obtained directly from (106.14). The derivation of the formula
+(: he *) =(- yf tij2—js)Mi—jetis)(-fAtie sary
+00 0, (2p+1)!
+p!
+x ————_————_—_,,
+(p—j1)\(p—j2)!(P-ja)!
+where 2p = j, +j2+Js is even, requires a number of additional calculations;
+when 2p is odd, this 3j-symbol is zero owing to the symmetry property
+(106.6).
+Table 9 gives for reference the values of the 3j-symbols for jg = 4, 1, 9, 2.
+For each jg the minimum number of 3j-symbols are shown from which
+the remainder may be obtained by means of the relations (106.5), (106.6).
+(106.18)
+TABLE 9
+Formulae for 3j-symbols
+(33 i ') = (-tyeminf_Jomet
+m -m-+4 (i+ NG +2).
+7
+a ee)
+0
+we
+: 2m
+; ++
+\ Aj+ms IN j- Meme micne ey?
+* (2+ B+ 243)
+ol 1
+x E m\(jtm+1))!
+J 25+ 1442)
+1 =m\(j-m+1)
+a+ 13+ 2G +3).
+ny ed E
+J 4
+ia -+inen ey
+2i(2j+ N+ 2+
+43 [Menthe Dene we
+me (Hr G+ A+ IA+4
++ See Edmonds'’s book already quoted.

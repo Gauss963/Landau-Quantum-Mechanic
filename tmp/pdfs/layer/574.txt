@@ -1,0 +1,42 @@
+§133 Resonance scattering at low energies 557
+E = Ey-i. 41, vhere
+2v (2m)
+RG Tea
+boxe bh
+ene, (133.16)
+This pole of the scattering amplitude is, however, on the non-physical sheet.
+The small quantity I’ is the width of the quasi-discrete level (see §134).
+Finally, we may mention an interesting property of the phases 5; which is
+easily derived from the above results. We shall regard the phases 8,(E) as
+continuous functions of the energy, and not restrict them to the range from
+0 to (cf. the footnote following (33.20)). We shall show that the equation
+8(0)—8,(00) = nw (133.17)
+then holds, where 1 is the number of discrete levels with angular momentum /
+in the attractive field U(r) (N. Levinson 1949).
+To prove this, we note that, in a field which satisfies the condition
+|U| < A®/ma?, the Born approxintation is valid at all energies, so that 8,(E) < 1
+for all Z, and 8;(00) = 0, since for E + oo the scattering amplitude tends
+to zero, while 5,(0) = 0 in accordance with the general results of §132. In
+such a field there are no discrete levels (see §45), and so m = 0. We now
+consider the variation of the difference 5,(A) — 5;(0o), where A is some given
+small quantity, as the potential well U(r) gradually becomes deeper. As this
+occurs, the first, second etc. levels successively appear at the top of the well,
+and the phases 5,(A) are increased by 7 each time.t On reaching the given
+U(r) and then making A - 0, we obtain formula (133.17).
+PROBLEMS
+Propiem 1. Express the effective interaction range r, in terms of the wave function of the
+stationary state E = ¢ in the “inner” region r~a (Ya. A. Smorodinskii 1948).
+SOLUTION. Let x» be the wave function in the region r~a, normalized by the condition
+that x»—r1 as r+co. Then the square of the wave function can be written in all space in the
+form x? = A,%e-™" + x_'—1); this expression becomes A,%e-™" for «r > 1 and Ay*x.* for
+xr <1, It must be normalized by the condition
+Jre- aa(z.- fone) =1,
+and a comparison with (133.13) gives
+r=? f (1=y0?) dr.
+°
+From equation (133.1) with U(r) <0, the solution of which is xo, it follows that x6(r)<
+xl) = 1. Hence we always have r9>0.
++ In formula (133.6) this corresponds to a change of 8, from 0 to when, for a given small
+value of k, the quantity « changes from a negative value (—« > k) to a positive value « > k.
+When 10, the same follows from the formula k cot 8; = —bE-\(E—«) when, for a given
+E = A, evaries from «> Ato —«> A.

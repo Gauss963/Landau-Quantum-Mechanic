@@ -1,0 +1,40 @@
+§123 The general theory of scattering 50S
+centre, by an outgoing spherical wave of the form f(8)e*/r, where f(@) is
+some function of the scattering angle 6 (the angle between the z-axis and the
+direction of the scattered particle). This function is called the scattering
+amplitude. Thus the exact wave function, which is a solution of Schrédinger’s
+equation with potential energy U(r), must have at large distances‘the asymp-
+totic form
+bw eke ef (Aettr/r, (123.3)
+The probability per unit time that the scattered particie will pass through
+a surface element dS = r’do (where do is an element of solid angle) is
+(v/r?) |f|? dS = v|f|? do.t Its ratio to the current density in the incident
+wave is
+do =|f(6)|? do. (123.4)
+This quantity has the dimensions of area, and is called the effective cross-
+section, or simply the cross-section, for scattering into the solid angle do.
+If we put do = 27 sin 6 d@, we obtain for the cross-section
+do = 2nsin 0 |f(0)|* 4 (123.5)
+for scattering through angles in the range from 6 to 0+d0.
+A solution of Schrédinger’s equation for scattering in a central field U(r)
+must evidently be axially symmetric about the z-axis, the direction of the
+incident particles. Any such solution can be represented as a superposition
+of wave functions of the continuous spectrum, corresponding to motion, in
+the field concerned, of particles with given energy Ak2/2m and orbital
+angular momenta having various magnitudes / and zero z-components;
+these functions are independent of the azimuthal angle ¢ round the z-axis,
+ive. they are axially s, ametric. Thus the required wave function has the
+form
+y= E,AP(cos 9)Rei(r), (123.6)
+where the A; are constants and the Rx; are radial functions satisfying the
+equation
+id nike)
+rdr
+The coefficients A; must be chosen so that at large distances the function
+(123.6) has the asymptotic form (123.3). We shall show that this implies that
+=0. (123.7)
+= welt 1) exp(i:), (123.8)
++ It is supposed that the incident beam of particles is defined by a wide (to avoid diffraction
+effects) but finite diaphragm, as happens in actual experiments on scattering. There is there-
+fore no interference between the two terms of the expression (123.3); the squared modulus
+[¥|? is taken at points where there is no incident wave.

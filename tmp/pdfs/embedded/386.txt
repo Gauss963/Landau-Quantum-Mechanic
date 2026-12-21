@@ -1,0 +1,38 @@
+§93 
+Point groups 
+369 
+5 
+F I G . 
+3 8 
+The group contains 24 elements divided among eight classes, which are 
+obtained at once from those of the group T. 
+XI. 
+The group Ο (the octahedron group) 
+T h e system of axes of this group is the system of axes of symmetry of a 
+cube: three axes of the fourth order pass through the centres of opposite 
+c 3 
+F I G . 39 
+faces, four axes of the third order through opposite corners, and six axes of the 
+second order through the midpoints of opposite edges (Fig. 39). 
+It is easy to see that all the axes of a given order are equivalent, and each 
+of them is bilateral. Hence the 24 elements are divided among the following 
+five classes: Et eight rotations C 3 and C 3
+2, six rotations C 4 and C 4
+3, three 
+rotations C 4
+2 and six rotations C 2. 
+XII. 
+The group Oh 
+This is the group of all symmetry transformations of the cube.f 
+It is 
+f T h e groups 7 , T((l 
+T,„ O, Oh are called cubic 
+groups. 
+X. The group Th 
+This group is obtained from Τ by adding a centre of symmetry: 
+Th 
+= T x C < f 
+As a result, three mutually perpendicular planes of symmetry 
+appear, passing through each pair of axes of the second order, and the axes of 
+the third order become rotary-reflection axes of the sixth order (Fig. 38 
+shows one of each kind of axis and one plane). 

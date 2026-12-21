@@ -1,0 +1,54 @@
+634 
+Inelastic Collisions 
+veniently characterized by the quantity 
+§149 
+άκ = Σ (E„-E0) da„, 
+(149.1) 
+which we shall call the (differential) effective retardation; 
+the summation 
+is taken, of course, over states of both the discrete and the continuous spec­
+trum, άκ relates to scattering into a given element of solid angle.f 
+The general formula for the effective retardation of fast electrons is 
+d« = 8π(Ρ\
+2 Σ (Ε*-Ε0)\<η\Σ * - ' ^ | 0 > | 2 % 
+(149.2) 
+\hvj 
+n 
+a 
+q3 
+where άση has been taken from (148.9). As in the derivation of (148.23), we 
+exclude from consideration the region of very small angles, and suppose that 
+1 > θ > (vo/v)2. Then q is independent of the amount of energy transferred, 
+and the sum over η can therefore be calculated in a general form. 
+This is done by means of a summation theorem derived as follows. T h e 
+matrix elements of some quantity / , a function of the coordinates, and of 
+its derivative / with respect to time are related by 
+(/)on = -(ilh)(En-Eo)fon. 
+(149.3) 
+Hence we have 
+Σ ( £ η- £ ο ) | / ο η | 2 = Σ ( £ „ - £ 0) / θ η / θ η # 
+ft 
+ft 
+= Σ (En-Eo)fon(J+)no = Λ Σ (/)o»(/ +)»o = 
+tf(//+)oo. 
+II 
+ft 
+The wave functions of the stationary states of the atom can be taken real. 
+Then the matrix elements of the function / of the coordinates are related 
+by /on = /no, and for the matrix elements (149.3) we accordingly have 
+(J)on = — (/)no.. T h u s we can also write the sum in question as 
+- Λ Σ (/+)on(/)«o = -Λ(/+/)οο. 
+ft 
+Taking half the sum of these two equations, we have the required theorem: 
+Σ (£«-S))|/<>»|2 = Mf+-fi)to. 
+(149.4) 
+We apply it to the quantity 
+/ • Σ Η · » . . 
+According to (19.2), its derivative with respect to time is represented by the 
+operator 
+/ - - (HI2m) Σ [r-«.'.(q. Va)+(q · V a ) r ^ - ' . ] . 
+A direct calculation gives 
+t If an electron is passing through a gas, the scattering at various atoms is independent, and 
+Νάκ 
+(where Ν is the number of gas atoms per unit volume) is the energy lost by the electron 
+in unit p&th by collisions in which it deviates into the given element of solid angle. 

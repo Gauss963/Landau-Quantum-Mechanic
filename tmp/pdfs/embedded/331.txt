@@ -1,0 +1,70 @@
+314 
+The Diatomic Molecule 
+§81 
+P R O B L E M 
+Determine the electron terms of the molecular ion H 2 + obtained when a hydrogen atom in 
+the normal state combines with an H + ion, for distances R between the nuclei large compared 
+with the Bohr radius (L. Landau 1961; C. Herring 1961).f 
+SOLUTION. 
+T h i s problem is analogous in form 
+to §50, Problem 3 : 
+instead of two 
+one-dimensional potential wells we have here two three-dimensional wells (round the two 
+nuclei) with axial symmetry about the line joining the nuclei. T h e level J E0 = — £ (the ground 
+level of the hydrogen atom) is split into two levels Ug(R) and UU(R) 
+(the terms 
+ΖΣ9
++ 
+and 
+t For the corresponding problem of the H j molecule, see L. P. Gor'kov and L. P. Pitaevskii, 
+Soviet Physics Doklady 
+8, 788, 1964; C. Herring and M . Flicker, Physical 
+Review 
+134, A362, 
+1964 (the second of these papers corrects an error of calculation in the 
+first). 
+X Here we are using atomic units. 
+electrons. 
+Finally, the atoms of the elements neptunium, 
+plutonium, 
+americium and curium contain/electrons in compounds also, but the electrons 
+which participate in their valencies are again s and d electrons. In this sense 
+they are homologues of uranium. T h e maximum possible number of "un­
+paired" s and d electrons is one and five respectively, and so the maximum 
+valency of elements in the actinium group is six, whereas the maximum 
+valency of the rare-earth elements (with s and p electrons participating in 
+the valency) is 1 4-3 = 4. 
+The elements of the iron group occupy, as regards their valency properties, 
+a position intermediate between the rare-earth elements and those of the palla­
+dium and platinum groups. 
+In their atoms, the d electrons lie comparatively 
+deep, and in many compounds take no part in the valency bonds. 
+In these 
+compounds, therefore, the elements of the iron group behave like rare-earth 
+elements. 
+Such compounds include those of ionic type (for instance FeCl 2, 
+FeCl 3), in which the metal atom enters as a simple cation. 
+Like the rare-
+earth elements, the elements of the iron group can show very various valencies 
+in these compounds. 
+Another type of compound of the iron-group elements is formed by what 
+are called complex compounds. 
+These are characterized by the fact that the 
+atom of the intermediate element enters into the molecule not as a simple 
+ion, but as part of a complex ion (for instance the ion M n 0 4~ in K M n 0 4, or 
+the ion F e ( C N ) 6
+4" in K 4Fe(CN) 6). 
+In these complex ions, the atoms are 
+closer together than in simple ionic compounds, and in them the d electrons 
+take part in the valency bond. 
+Accordingly, the elements of the iron group 
+behave in complex compounds like those of the palladium and platinum groups. 
+Finally, it must be mentioned that the elements copper, silver and gold, 
+which in §73 we placed among the principal groups, behave as intermediate 
+elements in some of their compounds. These elements can exhibit valencies 
+of more than one, on account of a transition of an electron from a d shell to a 
+p shell of nearly the same energy (for example, from 2d to 4p in copper). 
+In 
+such compounds the atoms have an incomplete d shell, and hence behave as 
+intermediate elements: copper like the elements of the iron group, and silver 
+and gold like those of the palladium and platinum groups. 

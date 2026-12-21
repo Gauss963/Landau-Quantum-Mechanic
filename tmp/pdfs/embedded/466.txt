@@ -1,0 +1,108 @@
+t According to the general rule of contraction (108.1) it would be necessary to write the 
+arguments m in the last three 3;-symbols with the minus sign and to include in the summand 
+a factor ( — 1)Σϋ-"«). However, by using the property (106.6) of the 3/-symbols and the fact 
+that in this case, as is easily seen, the sum £ m of all the nine numbers m is zero, we have the 
+definition (108.11). 
+§108 
+^symbols 
+449 
+Table 10 gives the values of the 6;-symbols for cases where one of the 
+parameters is 0, \ or 1. 
+Finally, we shall make a few remarks concerning the higher-order scalars 
+constructed from the 3/-symbols. 
+T h e next in complexity after the 6/-symbols is a scalar formed by contract­
+ing products of six 3/-symbols. 
+These 3/-symbols contain 18 numbers j 
+equal in pairs, and so the resulting scalar depends on 9 parameters j. 
+It 
+is called a 9j-symbol and is defined as followsf (E. P. Wigner 1951): 
+T A B L E 
+10 
+Formulae for 6j-symbols 
+ta b c\ 
+( - 1 ) * 
+= 
+, 
+s = a + b + c 
+lO c b\ 
+ν'[(2*+ΐχ2*+1)] 
+j* 
+*> c\ 
+Γ 
+(J-2*XI-2*+1) 
+γ/t 
+\\ c-\ 
+" 
+L(26+l)(26 + 2)2f(2c+l)J 
+ια 
+b 
+f j 
+Γ 
+( ι + ΐ χ * - 2 α ) " 1 1 /2 
+»i 
+" 
+L26(2* + l)2f(2f+1)J 
+h c - l 
+L(26-l)26(20+l)(2<:-l)2i-(2c+l)J 
+ll c - 1 6 ) 
+' L2A(2*+lX26 + 2)(2c-l)2£(2f+l)J 
+\a 
+b 
+c j _ 
+Γ(5-26-ΐχί-25Χί-2ί+ΐΧί-2Γ + 2)ηΐ'2 
+ll c-1 3 + ] / " 
+(~ 1 )9L{2b + 1 χ2ό + 2){2b + 3)(2<:- 1 )2r(2c + 1)J 
+J* 
+* 
+< j 
+2[*(»+l) + c( g+!)-«(«+1)] 
+U 
+c 
+b) 
+[20(26+lX2o + 2)2f(2c+lX2r + 2)p/» 
+Λ/ll j\2 J\3\ 
+ST 
+/Jll 
+Jl2 JlZ\/j2l 
+J22 J22\/J2l 
+JZ2 JZZ \ 
+\)2l 722 723 = 
+> I 
+II 
+)( 
+)
+X 
+- x 
+^ 
+W/13/ \ m o i 
+W 9 2 ^23/ \ m3 l
+ m32 ^ 3 3 / 
+V31 732 ; 3 3 ; 
+a 1
+1 
+m 
+hi 
+; 3 i \ / ; i 2 ; 2 2 
+; » 
+M\ 
+{
+m
+n
+) 
+W l l m2l W 3 1 / \Wl2 
+m
+2 2 
+mZ2t 
+\^13 
+^23 ^33/ 
+This quantity can also be written as the sum of products of three 67-symbols: 
+(
+in ii2 ;'ΐ3λ 
+Μ Μ Μ) - J < - ' ) ( " ' * Τ 
+f * • (><«·'2) 
+. 
+. . 
+4-* 
+l;32 /33 ; H;2i ; ;23H; ;n;i2J 
+731 732 ; 3 3 ; 
+1 

@@ -1,0 +1,45 @@
+280 The Atom §74
+which the inner electrons move from the Coulomb field of the nucleus,
+i.e, to the taking into account of the interaction of the electron with other
+electrons. These are said to be screening doublets. The main correction
+term to the “hydrogen-like”’ energy of the electron results from the potential
+due to the remaining electrons in the region near the nucleus, and is pro-
+portional to 24/3 (see (70.8)). However, since this correction does not
+depend on either n or /, it does not affect the level spacings. The principal
+correction terms in the level differences are therefore due to the interaction
+of one electron with those adjoining it. Since the distances between the inner
+electrons are r ~ 1/Z (the Bohr radius in the field of a charge Z), the energy
+of this interaction is ~ 1/r ~ Z. Taking this correction into account, we can
+write the energy of an X-ray term, to the same accuracy, as —(Z—68)?/2n?,
+where & = 8(n,/) is a quantity small compared with Z, and may be regarded
+as a measure of the screening of the nuclear charge.
+Terms with two and three holes may exist in the electron shells together
+with the X-ray terms with one hole. Since the spin-orbit interaction is
+strong for the inner electrons, the holes are subject to jj coupling.
+The width of an X-ray term is determined by the total probability of all
+possible processes by rearrangement of the electron envelope of the atom so
+as to fill the hole in question. In the heavy atoms, transitions of the hole
+from a given shell to a higher one (i.e. electron transitions in the opposite
+direction) are the most important, and are accompanied ‘by the emission of
+X-ray quanta. The probability of these “‘radiative’’ transitions, and therefore
+the corresponding part of the level width, increase very rapidly with the
+atomic number (as Z4) but decrease towards higher levels for a given Z.
+For lighter atoms (and higher levels) an important or even predominant
+part is played by radiationless transitions, in which the energy liberated when
+a hole is filled by an electron from above goes to remove another inner
+electron from the atom (called the Auger effect). As a result of this process
+the atom is in a state with two holes. The probabilities of these processes and
+the corresponding contribution to the level width are independent of the
+atomic number toa first approximation with respect to 1/Z (see the Problem)t.
+PROBLEM
+Find the limiting law of dependence of the Auger width of X-ray terms on atomic number
+when the latter is sufficiently large.
+Sotution. The Auger transition probability is proportional to the square of a matrix
+element of the form
+M= [[dyevgeMdanadrid¥,
+where $1, #2 and o}, $2 are the initial and final wave functions of the two electrons involved
+in the transition, and V = e%/ri2 is their interaction energy. When Z is sufficiently large, the
+wave functions of the inner electrons may be regarded as hydrogen-like and the screening of
+the field of the nucleus by other electrons may be neglected (the wave function of the ioniza-
++ As an example it may be mentioned that the Auger width of the K level is about 1 eV,
+and reaches values of the order of 10 eV for higher levels.

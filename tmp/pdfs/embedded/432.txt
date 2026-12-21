@@ -1,0 +1,53 @@
+§103 
+Quantization of the rotation of a top 
+415 
+t T h e direct derivation of (103.8) without the use of the theory of finite rotations is given 
+in Problem 1. See §§110 and 87 for the calculation of the matrix elements of various quantities 
+with respect to the wave functions (103.8); the corresponding formulae differ from those for a 
+diatomic molecule (without spin) only in the nomenclature of the q u a n t u m numbers (see the 
+second footnote to §82). 
+rigidly attached to a physical system (such as the top), the 
+have definite 
+values φ$ independent of the spatial orientation of the system, 
+formula 
+(103.7) gives the angle dependence of the 4JJM- 
+Let the state \JM} 
+also 
+have a definite value k of the angular-momentum component along the ζ-axis. 
+This means that only the 0$ with that k will be non-zero. T h e n the sum 
+in (103.7) reduces to one term: 
+Φ™* = ιΑΜ#(«, β» γ)· 
+This gives the dependence of the wave functions of the states \ JMk} 
+on 
+the Eulerian angles, which define the rotation of the axes of the top with 
+respect to the fixed axes. Normalizing the wave function by the condition 
+j WJMIC\2 sin β da dj3 dy 
+= 
+1, 
+we have 
+4>JK* = i'JlL^Dffli*, 
+0. Y); 
+(103.8) 
+the phase factor is chosen so that, for k = 0, the function (103.8) becomes the 
+eigenfunction of the free (not attached to the ζ-axis) integral angular momen­
+tum J with component M, i.e. the ordinary (spherical harmonic) function; 
+cf. (58.25).f 
+THE ASYMMETRICAL TOP 
+For IΑ Φ IB Φ IC> the calculation of the energy levels in a general form is 
+impossible. T h e degeneracy with respect to the directions of the angular 
+momentum relative to the top is here removed completely, so that 2J + 1 
+different non-degenerate levels correspond to any given / . 
+T o calculate 
+these levels (for a given / ) we have to start from Schrodinger's equation 
+written in matrix form (O. Klein 1929). This is done as follows. 
+T h e wave functions 
+of states of the top with definite values of / and the 
+ζ-component of the angular momentum are the functions (103.8) derived 
+above (we shall omit for brevity the suffix Μ giving the ^-component of the 
+angular momentum, since the energy does not depend on this); in these 
+states the energy of the asymmetrical top does not have definite values. 
+In the stationary states, on the other hand, the component / ζ does not have 
+definite values, i.e. no definite values of k can be assigned to the energy levels. 
+T h e wave functions of these states are sought as linear combinations 
+φJ = Σεφ*; 
+(103.9) 

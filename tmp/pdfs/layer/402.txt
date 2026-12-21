@@ -1,0 +1,36 @@
+§97 Selection rules for matrix elements 385
+irreducible representations of the group C3», it is easy to decompose it into
+irreducible parts, using the general rule (94.16). Thus we find that it consists
+of the representations A, and E of the group Czy. The triply degenerate
+level Fe is therefore split into one non-degenerate level A, and one doubly
+degenerate level E. If the same system is subjected to the action of a per-
+turbation of symmetry C2», which is also a sub-group of the group Ta, then
+the wave functions of the same level F2 give a representation with characters
+E C2 oy oy
+3 -1 1 1
+Decomposing this into irreducible parts, we find that it contains the repre-
+sentations A), Bi, Bz. Thus in this case the level is completely split into three
+non-degenerate levels.
+§97. Selection rules for matrix elements
+Group theory not only enables us to carry out a classification of the terms
+of any symmetrical physical system, but also gives us a simple method of
+finding the selection rules for the matrix elements of the various quantities
+which characterize the system.
+This method is based on the following general theorem. Let ¥,‘) be one
+of the base functions of an irreducible (non-unit) representation of asymmetry
+grour Then the integral of this function over all spacet vanishes identically:
+J Yd =0. (97.1)
+The proof is based on the evident fact that the integral over all space is
+invariant with respect to any transformation of the coordinate syster.,
+including any symmetry transformation. Hence
+fu dg = f Cui dq = f EZ Gy," dg.
+We sum this equation over all the elements of the group. The integral on
+the left is simply multiplied by g, the order of the group, and we have
+gf Wr dg = & f ia? E Gu do.
+However, for any non-unit irreducible representation we have identically
+ZG = 0;
+a
+this is a particular case of the orthogonality relations (94.7), when one of
+the irreducible representations is the unit representation. This proves the
+theorem.
++ That is, the configuration space of the physical system concerned.

@@ -1,0 +1,32 @@
+292 The Atom Q77
+Calculation gives
+B = 46 (6n,2+ 6n,|m| + m?-+ 6n, +3]m|-+2)/e2,
+The expression for ,") is obtained by replacing , by n, and changing the
+sign.
+In the second approximation we have, by the general formulae of perturba-
+tion theory,
+o (Geta
+@) = —ee— ee.
+i 6,2 ea)
+The integrals appearing in the matrix elements (£*),,,, are calculated in §f
+of the Mathematical Appendices. The only non-zero elements are
+(Fn na = (F)n ay = —2(2my+|m|)V [mm +|m|)]/e,
+(Fane = (F)n-an, = Vi(—1)(m+|m|)(m,+|m| — 1) et.
+The differences occurring in the denominators are
+By%(m)—B,%(m') = e(m—M,').
+As a result of the calculations we have
+By? = —8%(|m| + 2m + 1)[4n?-+ 17(2| m|n + 2g? + |m| +2n,) + 18]/16e5;
+the expression for B,) is obtained by replacing m, by 7. Combining the
+expressions obtained and substituting in the relation 6, +8, = 1, we have
+the equation
+en— &%n[ 172? 4 51(m—M)*— Im? + 19]/168 + $F (2 —ng)/et = 1.
+Solving by successive approximations, we have in the second approximation
+for the energy E = —}e? the expression
+E= wag t balm) Lat Tat Slap) Sm 19]. (77.8)
+The second term is the already familiar linear Stark effect, and the third is
+the required quadratic effect (G. Wentzel, I. Waller and P. Epstein 1926).
+We notice that this quantity is always negative, i.e. the terms are always
+displaced downwards by the quadratic effect. The mean value of the dipole
+moment is obtained by differentiating (77.8) with respect to the field; in the
+states with m, = ne it is
+d, = gn'(17n*—9m?-+19)8. (779)

@@ -1,0 +1,62 @@
+§85 
+Multiplet terms 
+329 
+§85. Multiplet terms. 
+Cases c and d 
+Besides cases of a and b coupling and those intermediate between them, 
+there are also other types of coupling. 
+These originate as follows. 
+T h e 
+occurrence of the quantum number Λ is due ultimately to the electric interac­
+tion of the two atoms in the molecule, which results in the axial symmetry 
+of the problem of determining the electron terms (this interaction in the 
+molecule is called the coupling between the orbital angular momentum and 
+the axis). 
+T h e distances between terms with different values of Λ give a 
+measure of the magnitude of this interaction. 
+Previously we have tacitly 
+supposed this interaction so strong that these distances are large both com­
+pared with the intervals in the multiplet splitting and compared with those 
+in the rotational structure of the terms. 
+There are, however, opposite cases 
+where the interaction of the orbital angular momentum with the axis is com­
+parable with or even small compared with the other effects; in such cases, of 
+course, we cannot in any approximation speak of a conservation of the pro­
+jection of the orbital angular momentum on the axis, so that the number Λ 
+is no longer meaningful. 
+If the coupling of the orbital angular momentum with the axis is small 
+in comparison with the spin-orbit coupling, we say that we have case c. 
+It 
+is found in molecules which contain an atom of a rare-earth element. 
+These 
+atoms are characterized by the presence of / electrons with uncompensated 
+angular momenta; their interaction with the axis of the molecule is weakened 
+by the deep position of the / electrons in the atom. 
+Cases intermediate be­
+tween the a and c types of coupling are found in molecules consisting of 
+heavy atoms. 
+If the coupling of the orbital angular momentum with the axis is small 
+compared with the intervals in the rotational structure, we say that we have 
+case d. This case is found for high rotational levels (with large J) in some elec­
+tron terms of the lightest molecules (H2. He2). These terms are characterized 
+by the presence in the molecule of a highly excited electron, whose interaction 
+with the remaining electrons (or, as we say, with the "core" of the mole­
+cule) is so weak that its orbital angular momentum is not quantized along the 
+axis of the molecule (whereas the "core" has a definite angular momen­
+tum Acore about the axis). 
+We see that there are no transitions between states with Κ = / and those with Κ = 
+J±\. 
+Hence one of the levels is simply Ex = iJ\V\J)>. 
+T h e other two (Et, £ 3) are obtained by 
+solving the quadratic secular equation formed from the matrix elements for transitions 
+between states J±\. 
+Since we are here interested only in the relative position of the com­
+ponents of the triplet, we subtract the constant a« from all three energies Elt E2, E3. 
+As a 
+result we obtain 
+Ea,3 = £ , ( / * + . / + l ) - * a f ± v W ( 2 / + 1 ) ' - + 
+*]· 
+In case b (a small), by considering three levels with the same Κ and different / ( / = 
+Kt 
+K±\), 
+we again obtain the formulae of Problem 1. 

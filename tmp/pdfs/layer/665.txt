@@ -1,0 +1,44 @@
+648 Inelastic Collisions §152
+Note that (152.13)-(152.15) are in agreement with the general formulae
+(142.3)-(142.5): on changing, in the latter, from summation (over large /) to
+integration over d?p with p = //k, and replacing S; by the function S(p), we
+obtain (152.13)-(152.15).
+PROBLEMS
+ProsLem 1. Express the amplitude for elastic scattering of a fast particle by a deuteron
+in terms of those for the proton and the neutron (R. J. Glauber 1955).
+Soxution. According to (152.11), the amplitude for elastic scattering by a deuteron 1s
+fq) M f NaC R)I?(exp[2ia(p — {Ry) + 215 9(p + $Ry)] ~ 1} xe" dR d?p (1)
+Here ¥a(R) is the wave function of the relative motion of the neutron (n) and the proton (p)
+in the deuteron; R = Ra—Rp, and Rj is the component of R in the plane perpendicular to
+the wave vector k of the incident particle. The difference in the braces in (1) may be written
+exp(2iby + 2i5p)—1 = (e2lbe— 1) + (e241) + (62 — 1245 — 1)
+The integrals can then be transformed, using the definition of the scattering amplitudes for
+the neutron f ‘") and the proton f (>), according to (152.10) and the converse formulae
+2nt
+exp[2i8a(o)) ara
+fretares *dtgl(2n)?
+‘The result is
+1'8(q) = f°™(Q)F(Q) +f°9XQ)F(—9)
+~ aay f FeaDdasarsna-ay ey, (2)
+where
+Fla) = J vA Ry? e082 BR
+is the deuteron form factor.
+Putting in (2) q = 0 (with F(0) = 1) and using the optical theorem (142.10), we find the
+total deuteron scattering cross-section:
+oD me a4) + 4(P) +2 re f F(2q)f'"(q) f 9" - q) d?g. (3)
+Propiem 2. Determine the cross-section for disintegration of a fast deuteron into a
+separate neutron and proton in scattering by a heavy absorbing nucleus whose radius Ry is
+large compared with the deuteron wavelength (kR, > 1, where fik is the deuteron momentum)
+and the deuteron radius (E. L. Feinberg 1954; R. J. Glauber 1955; A. I. Akhiezer and
+A. G. Sitenko 1955).
+SoLution. With regard to the-incident deuteron plane wave, the large (kRy > 1) ab-
+sorbing nucleus acts as an opaque screen at which the wave is diffracted. The wave function
+of the incident deuterons is er ya(R), where a(R) is the internal wave function of the
+deuteron (R = Ry—Rp is the radius vector between the neutron and the proton in it, r =
+4(Rx +R,) that of their centre of mass). The presence of the absorbing nucleus “removes” #
+part of this function corresponding to transverse coordinates of the neutron and the proton
+(pn and pp) that lie in the “shadow” of the nucleus, i.e. within a circle of radius Ra. Thus the
+wave function becomes
+4 = &*S(on, Ps alR),
+where S = 1 for px, pp > Rp and S = 0 if either py or pp is less than Ry.t This function,
++ The Coulomb interaction of the deuteron with the nucleus is neglected.

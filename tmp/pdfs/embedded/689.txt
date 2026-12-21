@@ -1,0 +1,226 @@
+672 
+Index 
+Degeneracy of energy levels 
+28, 88, 251 
+accidental 
+119, 125, 256 
+Coulomb 
+119, 1 2 4 - 6 
+permutational 
+237 
+removal of 
+139 
+Delta function 
+17, 43 n., 152, 510 n. 
+Density matrix 
+3 8 - 4 1 
+Derivative, in quantum mechanics 
+26, 31 
+Detailed balancing, principle of 
+606 
+Deuteron disintegration 
+1 9 3 - 4 , 648 - 50 
+Diatomic molecule 
+(XI) 300 ff. 
+Dimension of representation 
+199 n., 371 
+Dipole moment 
+281 
+Discrete spectrum 
+8 - 1 5 
+Dispersion relation 
+532 - 5 
+Doublets (see also Multiplet) 
+levels 
+252 n. 
+relativistic 
+279 
+screening 
+280 
+Dummy indices 
+208 
+Eigenfunctions 
+8 
+Eigenvalues 
+8 
+complex 
+560 
+Eikonal approximation 
+541 n., 644 
+Elastic collisions 
+(XVII) 504 fl. 
+with inelastic processes 
+595 - 9 
+Electron 
+configuration 
+253, 274 - 7 
+diffraction experiment 
+1 - 2 
+states in the atom 
+252 IT. 
+terms in the diatomic molecule 
+300 ff. 
+intersection of 
+302 - 5 
+Element of group, see Group, element of 
+Energy 
+27 
+levels 
+28 
+atomic 
+2 5 1 - 2 
+complex 
+560 
+degenerate 
+28, 88, 251 
+hydrogen-like 
+256 - 7 
+of linear oscillator 
+68 
+anharmonic 
+136 
+in magnetic field 459 
+in potential well 
+65 
+in quasi-classical case 
+1 7 3 - 5 
+vibrational 
+405 - 7 
+virtual 
+554 
+width of 
+159, 559, 610 
+representation 
+33 n. 
+Equivalent 
+axes 
+363 
+planes 
+363 
+states 
+253 
+Eulerian angles 
+216 
+Even - even nuclei 
+486 
+Even states 
+97 
+of molecules 
+301 
+Exchange 
+integral 
+233 
+interaction 
+232, 572 
+"Fall" to the centre 
+54, 1 1 4 - 1 7 
+Fermi( - Dirac) statistics 
+228 
+second quantization 
+247 - 50 
+Fermions 
+228 
+Fine structure 
+252, 322 
+of atomic levels 
+267 - 71 
+Finite-displacement operator 
+45 
+Finite motion 
+29 
+Finite-rotation matrix 
+217 
+Forbidden transition 
+101 
+Form factor, atomic 
+580 
+Franck and Condon's principle 
+346 
+Free motion 
+50 - 2 
+in centrally symmetric field 
+105 - 14 
+Galileo's relativity principle 
+50 
+Generators of rotation group 
+390 n. 
+Ground state 
+28 
+Group 
+Abelian 
+360 
+class of 
+361 
+conjugate 
+362 
+continuous 
+370, 389-93 
+cubic 
+369 n. 
+cyclic 
+360 
+direct product of 
+362 
+double 
+394 
+element of 
+360 
+conjugate 
+361 
+generating 
+381 
+inverse of 
+360 
+multiplication of 
+360 
+order of 
+360 
+period of 
+360 
+product of 
+360 
+unit 
+360 
+finite 
+360 
+icosahedron 
+370 
+isomorphous 
+362 
+normal divisor of 
+362 
+octahedron 
+369 
+order of 
+361 
+point 
+362 - 70, 378 - 82, 389 - 97 
+representation of 
+3 7 0 - 8 5 ; see also 
+Representation of group 
+rotation 
+389 
+sub- 
+360 
+conjugate 
+362 
+tetrahedron 
+367 
+theory 
+360 ff. 
+unit element of 
+360 
+Gyromagnetic factor 
+465, 487 
+Hamiltonian (operator) 
+26 
+of freely moving particle 
+50 
+of interacting particles 
+51 
+of linear oscillator 
+67 
+Heisenberg representation 
+3 7 - 8 
+Helium atom 
+257 - 60 

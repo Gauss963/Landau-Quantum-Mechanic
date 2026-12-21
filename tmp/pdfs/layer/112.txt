@@ -1,0 +1,32 @@
+§29 Matrix elements of vectors 95
+the reduced matrix elements. The non-zero matrix elements of 4 - are,
+<n’, L, M-1|A-|nLM) )
+(L-M+1)(L+M) ,
+~ Sebo <WLIlAllnL,
+<n’, L, M—1|A_|n, L—1, My
+- /& M+1XL—M) oo 1 Ain, L—1, (29.9)
+L(2L —1)(2L +1)
+<n’, L-1, M-1|A_|nLM)
+(L+M-1)(L+M)
+- eo <n’, L—MAllnd).
+The matrix elements of A, need not be written out separately: since 4; and
+Ay are real we have
+<n'L'M'|As|nLM) = (nLM|A_|n'L'M’)*. (29.10)
+There is a formula which expresses the matrix elements of the scalar A. B
+in terms of the reduced matrix elements of the two vector quantities A and
+B. The calculation is conveniently carried out by writing the operator
+A. Bin the form
+A.B = \(4,B8-+A_B.)+A.B:. (29.11)
+The matrix of A.B (like that of any scalar) is diagonal with respect to L
+and M. A calculation by means of formulae (29.7)-(29.9) gives the result
+1
+<n LM|A.B|nLM) = Ist, > WL |All" L" <n" L"||B||nL), (29.12)
+“L
+where L” takes the values L, L + 1.
+For reference, we shall give the reduced matrix elements for the vector L
+itself. A comparison of (29.9) and (27.12) shows that
+CLIILIL> = V{L(L + 1)(2L +1)],
+\ (29.13)
+(L~AI[L|IL) = <LIILIL—1) = 0.
+A quantity that often occurs in applications is the unit vector n along the
+radius vector of the particle. Its reduced matrix elements can be calculated

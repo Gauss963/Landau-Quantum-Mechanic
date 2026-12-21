@@ -1,0 +1,70 @@
+Hitherto we have spoken of spinors as wave functions of the intrinsic angular 
+momentum of elementary particles. Formally, however, there is no difference 
+between the spin of a single particle and the total angular momentum of any 
+system regarded as a whole, neglecting its internal structure. It is therefore 
+evident that the transformation properties of spinors apply equally to the 
+behaviour, with respect to rotations in space, of the wave functions </^m of any 
+particle or system of particles with total angular momentum j \ independent of 
+whether orbital or spin angular momentum is concerned. There must therefore 
+be some definite relation between the laws of transformation for the eigen­
+functions φ}ηι under rotations of the coordinate system and those for the 
+components of a symmetrical spinor of rank 2j. 
+212 
+Spin 
+§57 
+T h e relation (57.2) ensures the fulfilment not only of the condition (57.1), 
+but also, as we easily see, of the more general condition 
+- 5 ( - ^ - ^ σ ^ - σ ) , 
+(57.3) 
+where φχΡ··· 
+and φχμ^ are two different spinors of the same rank, while 
+φ(σ),φ(σ) are functions derived from these spinors by formula (57.2); the 
+factor ( — 1)'~ σ is due to the fact that, when all the indices of the spinor com­
+ponents are raised, the sign changes as many times as there are twos among 
+the indices. 
+Formulae (55.5) determine the result of the action of the spin operator 
+on the wave functions φ(σ). 
+It is not difficult to find how these operators act 
+on a wave function written in the form of a spinor of rank 2s. 
+For a spin J, 
+the functions ^(£), φ( — £) are the same as the components ψ1, φ2 of the spinor. 
+According to (55.6) and (55,7), the result of the spin operators' acting on them 
+will be 
+I 
+T o pass to the general case of arbitrary spin, we again consider a system 
+of 2s particles with spin 
+and write its wave function as a product of 2s 
+spinors. 
+T h e spin operator of the system is the sum of the spin operators 
+of each particle, acting only on the corresponding spinor, the result of this 
+action being given by formulae (57.4). Next, returning to arbitrary symmetri­
+cal spinors, i.e. to the wave functions of a particle with spin i, we obtain 
+/ <? 
+/ vll ... 22 . . . 
+, , 
+, 
+ν 
+. 11 ..· 
+22 . . . 
+w
+ 
+ν . 11 . . . 22 . . . 
+1 ^ V f f 
+i-o 
+z
+v 
+/ τ
+ι + α - 1 ι - σ + ΐ 
+z
+v 
+/ r
+i+a+l i-a-l' 
+(/ ^ l ^ i L i - = _ $ f ( , + < T)0il^: ^+Μ-ο)φ— 
+— , 
+> (57.5) 
+f i 
+, 1 1 . · · 22 ... 
+1 1 . . . 2 2 . . . 
+(ί,ψ) 
+= αφ 
+. 

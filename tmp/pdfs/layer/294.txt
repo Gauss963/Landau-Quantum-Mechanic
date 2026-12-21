@@ -1,0 +1,42 @@
+§73 The Mendeleev periodic system 277
+The last group of intermediate elements begins with actinium. In this
+group the 6d and Sf shells are filled, similarly to what happens in the group
+of rare-earth elements (Table 6).
+To conclude this section, let us examine an interesting application of the
+Thomas-Fermi method. We have seen that the electrons in the p shell first
+appear in the fifth element (boron), the d electrons for Z = 21 (scandium),
+and the f electrons for Z = 58 (cerium). These values of Z can be predicted
+by the Thomas-Fermi method, as follows.
+An electron with orbital angular momentum / in a complex atom moves
+with an “‘effective potential energy’’t of
+Ur) = — dr) +44+4)/7.
+The first term is the potential energy in an electric field described by the
+Thomas-Fermi potential ¢(7). The second term is the centrifugal energy,
+in which we put (/+ 4)? instead of (/+1), since the motion is quasi-ciassical.
+Since the total energy of the electron in the atom is negative, it is clear that,
+if (for given values of Z and /) U(r) > 0 for all r, there can be no electrons
+in the atom concerned with the given value of the angular momentum I. If
+we consider any definite value of /and vary Z, it is found that in fact U(r) > 0
+everywhere when Z is sufficiently small. As Z is increased, a value is reached
+for which the curve of U,(r) touches the axis of abscissae, while for larger Z
+there is a region where Ur) < 0. Thus the value of Z at which electrons
+with the given / appear in the atom is determined by the condition that the
+curve of U;(r) touches the axis of abscissae, i.e. by the equations
+Ufr) = —S-+H4HF = 0, U0) = — 8) (4 DHF = 0.
+Substituting here the expression (70.6) for the potential, we obtain the
+equations
+Z2Ax(x)/x = (4/32)*A(14+49)'/22,
+73.2
+ZL y (2) x(x = —24/9n)P LY, } say
+Dividing each side of the second equation by the corresponding side of the
+first, we find for x the equation
+x'()/x(#) = —1/s,
+and w then calculate Z from the first of equations (73.2). A numerical
+calculation gives
+Z = 0-155(21-+1)%.
+This formula determines the value of Z for which electrons with a given /
+first appear in the atom; the error is about 10 per cent.
+Very accurate values are obtained by taking the coefficient as 0:17 instead
+of 0-155:
+Z = 0-17(2141). (73.3)
++ As in §70, we use atomic units.

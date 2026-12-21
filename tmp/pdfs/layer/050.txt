@@ -1,0 +1,43 @@
+§11 Matrices 33
+Ym, and J Yn*n dg = 1 by virtue of their normalization.t Thus
+Zfamem = Sens (11.14)
+or
+E fam—Soam)em = 0,
+where 5, = 0 form #nand = 1 form=n.
+Thus we have obtained a system of homogeneous algebraic equations of
+the first degree (with the c,, as unknowns). As is well known, such a system
+has solutions different from zero only if the determinant formed by the
+coefficients in the equations vanishes, i.e. only if
+| fam—Pam| = 0. (11.15)
+The roots of this equation (in which f is regarded as the unknown) are the
+possible values of the quantity f. The set of values c,, satisfying the equations
+(11.14) when f is equal to any of these values determines the corresponding
+eigenfunction.
+If, in the definition (11.5) of the matrix elements of the quantity f, we take
+as , the eigenfunctions of this quantity, then from the equation fui, = fry
+we have
+Sam = [ Un*hm dq = Sm f tum 42.
+By virtue of the orthogonality and normalization of the functions Ym, this
+gives fam = 0 for » # m and fmm = fm. Thus only the diagonal matrix
+elements are different from zero, and each of these is equal to the correspond-
+ing eigenvalue of the quantity f. A matrix with only these elements different
+from zero is said to be put in diagonal form. In particular, in the usual
+representation, with the wave functions of the stationary states as the functions
+in, the energy matrix is diagonal (and so are the matrices of all other physical
+quantities having definite values in the stationary states). In general, the
+matrix of a quantity f, defined with respect to the eigenfunctions of some
+operator §, is said to be the matrix of f in a representation in which g is diagonal.
+We shall always, except where the subject is specially mentioned, understand
+in future by the matrix of a physical quantity its matrix in the usual repre-
+sentation, in which the energy is diagonal. Everything that has been said
+above regarding the dependence of matrices on time refers, of course, only
+to this usual representation.
+t In accordance with the general rule (§5), the set of coefficients ¢n in the expansion (11.13)
+can be considered as the wave function in the “energy representation” (the variable being
+the suffix n that gives the number of the energy eigenvalue). The matrix fam here acts as
+the operator f in this representation, the action of which on the wave function is given by
+the left-hand side of (11.14). The formula / = EE c&( famem) then corresponds to the general
+expression for the mean value of a quantity in terms of its operator and the wave function of
+the state concerned.
+1 Bearing in mind the diagonality of the energy matrix, it is easy to see that equation (11.8)
+18 the operator relation (9.2) written in matrix form.

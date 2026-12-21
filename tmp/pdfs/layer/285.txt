@@ -1,0 +1,42 @@
+268 The Atom §72
+spin operators of the electrons, and A, are some “orbital” operators, i.e. opera-
+tors acting on functions of the coordinates. In the self-consistent field
+approximation the operators Ag are proportional to the operators i, of the
+orbital angular momentum of the electrons, and Vg. can then be written in
+the form
+Dar = Laale 8. (72.2)
+The coefficients in the sum are given in terms of the potential energy U(r)
+of the electron in the self-consistent field by
+he dU (ra)
+a Omer, dra (72.3)
+Since | U(r)| decreases away from the nucleus, all the aq > 0.
+Regarding the interaction (72.2) as a perturbation, we should, in order to
+calculate the energy, average it with respect to the unperturbed state. The
+main contribution to the energy is given by distances close to the nucleus,
+of the order of the Bohr radius (~ A?/Zme?) for a nucleus with charge Ze.
+In this region the field of the nucleus is almost unscreened and the potential
+energy is
+|U(r)|~ Ze2/r~ Z2meA/h?,
+so that
+a~ h2U/mec2r?
+~Z4(e2/hic)*mes/h2,
+The mean value of « is obtained by multiplying by t!.c probability w of
+finding the electron near the nucleus. According to (71.3), w~ Z-2, so that
+we have finally that the energy of the spin-orbit interaction of the electron is
+given by
+. ( Ze y mes
+a~(——] —,
+he Re
+i.e. differs from the fundamental energy of the outer electrons in the atom
+(~ me‘/h) only by the factor (Ze?/Ac)?. This factor increases rapidly with
+the atomic number, and reaches values of the order of unity in heavy atoms.
+The actual averaging of the operator (72.2) over the unperturbed states
+of the electron envelope is done in two steps. First of all, we average over
+electron states of the atom with given values L and S of the total orbital
+angular momentum and spin, but not with given directions of these. After
+this averaging /,; is still an operator, which, however, we must now express
+only in terms of operators of quantities characterizing the atom as a whole,
+not its individual electrons. These are the operators L and §. We denote by
+Ds, the operator of the spin-orbit interaction thus averaged. Being linear
+in §, it has the form
+Vs, = ASL, (72.4)

@@ -1,0 +1,36 @@
+560 Elastic Collisions §134
+the energy must be real. On the contrary, by solving Schrédinger’s equa-
+tion, we cbtain a set of complex values, which we write in the form
+E=E.—}T, (134.1)
+where E, and I’ are two constants, which are positive (see below).
+It is easy to see the physical significance of the complex energy values.
+The time factor in the wave function of a quasi-stationary state is of the form
+eHIMEt = e-t ME,te dT /m0/2_
+Hence all the probabilities given by the squared modulus of the wave function
+decrease with time as e~‘T/*+ In particular, the probability of finding
+the particle “inside the system” decreases according to this law. Thus I
+determines the lifetime of the state; the disintegration probability per unit
+time is
+w =TA. (134.2)
+At large distances the wave function of the quasi-stationary state (the
+outgoing wave) contains the factor
+expliry/(2m(Eo—HT))/A],
+which increases exponentially as r > oo (the imaginary part of the root
+is negative). Hence the normalization integral { ||? dV for these functions
+diverges. It may be noted, incidentally, that this resolves the apparent
+contradiction between the decrease with time of ||? and the fact that the
+normalization integral can be shown from the wave equation to be a constant.
+Let us ascertain the form of the wave function which describes the motion
+of a particle with energy close to one of the quasi-discrete levels of the system.
+As in §128, we write down the asymptotic form (at large distances) of the
++ We may note that this shows the physical necessity for I” to be positive, a condition which
+1s automatically satisfied on account of the boundary condition imposed at infinity on the
+solution of the wave equation, or by the equivalent (see §130) rule of passage round poles in
+the formulae of perturbation theory. Let transitions from the discrete level n to the states »
+of the continuous spectrum be caused by a constant perturbation V. Then the second-order
+correction to the energy level is
+z -{ Val? dv
+Ex - E,+i0'
+ef. (38.10). The rule (43.10) gives
+P= -2imE,@ = 2m f Paul? (En -E,) dv,
+in agreement with (43.1) for the transition probability.

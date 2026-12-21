@@ -1,0 +1,64 @@
+§80 
+The relation between molecular and atomic terms 
+305 
+possible intersection of terms is that the terms should belong to different 
+irreducible representations of the symmetry group of the Hamiltonian of 
+the system.f 
+In a polyatomic molecule, the electron terms are functions of not one but 
+several parameters, the distances between the various nuclei. 
+Let s be the 
+number of independent distances between the nuclei; in a molecule of N( > 2) 
+atoms, this number is s = 3ΛΓ—6 for an arbitrary arrangement of the nuclei. 
+Each term Un(rv ... , r,) is, from the geometrical point of view, a surface in 
+a space of s 4-1 dimensions, and we can speak of the intersections of these 
+surfaces in manifolds of varying numbers of dimensions, from 0 (intersection 
+in a point) to 5 — 1. T h e derivation given above is wholly valid, except that 
+the perturbation V is here determined not by one but by s parameters, the 
+displacements δ^, ... , Sr 5. 
+Even with two parameters, the two equations 
+(79.5) can in general be satisfied. 
+T h u s we conclude that, in polyatomic 
+molecules, any two terms may intersect. 
+If the terms are of like symmetry, 
+the intersection is given by the two conditions (79.5), from which it follows 
+that the number of dimensions of the manifold in which the intersection 
+occurs is 5 — 2 . 
+If the terms are of different symmetry, on the other hand, 
+there remains only one condition, and the intersection takes place in a mani­
+fold of 5 — 1 dimensions. 
+Thus for 5 = 2 the terms are represented by surfaces in a three-dimensional 
+system of coordinates. T h e intersection of these surfaces occurs in lines 
+( 5 — 1 = 1) when the symmetry of the terms is different, and in points 
+( 5 — 2 = 0) when it is the same. It is easy to ascertain the form of the surfaces 
+near the point of intersection in the latter case. The value of the energy near 
+the points of intersection of the terms is given by formula (79.4). 
+In this 
+expression the matrix elements V1V 
+Vl2 are linear functions of the dis­
+placements 8rlt 8r2, and hence are linear functions of the distances rx, r2 
+themselves. 
+Such an equation determines an elliptic cone, as we know from 
+analytical geometry. 
+Thus, near the points of intersection, the terms are 
+represented by the surface of an arbitrarily situated double elliptic cone 
+(Fig. 28, p. 304). 
+§80. T h e relation b e t w e e n m o l e c u l a r a n d a t o m i c t e r m s 
+As we increase the distance between the nuclei in a diatomic molecule, we 
+have in the limit two isolated atoms (or ions). 
+T h e question thus arises of 
+the correspondence between the electron terms of the molecule and the states 
+of the atoms obtained by moving them apart (E. Wigner and E. Witmer 1928). 
+t An apparent exception to this rule occurs tor the electron terms of the H 2* ion. 
+T h e s e 
+are described by the angular m o m e n t u m component Λ and the two elliptical 
+q u a n t u m 
+numbers n. and ηη (see §78, Problem). 
+Since all these numbers are related to functions of 
+different variables, there is in general nothing to prevent the intersection of terms 
+E{R) 
+which differ IN the values of nt and ηη for the same Λ, even though such terms have the same 
+symmetry with respect to rotations and reflections 
+In reality, however, the separability of 
+variables in Schrodinger's equation for this system means that its Hamiltonian has a higher 
+symmetry than follows from its geometrical properties; with respect to this complete group, 
+the symmetries of states with different values of n* and nn are of different types. 

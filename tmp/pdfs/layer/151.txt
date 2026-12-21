@@ -1,0 +1,33 @@
+134 Perturbation Theory §38
+To do this, we expand the required tunction ¥ in terms of the functions
+bn:
+¥ = Zena. (383)
+Substituting this expansion in (38.2) we obtain
+E em(Em 4D) bg = = Fem E bm”
+multiplying both sides of this equation by ¥,°* and integrating, we find
+(E-E,)cy = Z Viemem:- (38.4)
+Here we have introduced the matrix V,, of the perturbation operator P,
+defined with respect to the unperturbed functions y,,):
+Vim = il 20" Pin” dg. (38.5)
+We shall seek the values of the coefficients c,, and the energy E in the form
+of series
+E = EOL EVE EMG ey = CQ FEM eg Mb...
+where the quantities E® and ¢,,“) are of the same order of smallness as the
+perturbation P, the quantities E®) and c,,") are of the second order of small-
+ness, and so on.
+Let us determine the corrections to the th eigenvalue and eigenfunction,
+putting accordingly c, = 1, ¢,,(°) = 0 form # n. To find the first approxi-
+mation, we substitute in equation (38.4) E = E, +E), c, =e, +¢,%,
+and retain only terms of the first order. The equation with k =n gives
+E,® = Va, = J vi" Pu dg. (38.6)
+Thus the first-order correction to the eigenvalue E,") is equal to the mean
+value of the perturbation in the state ¥,,,°).
+The equation (38.4) with k # n gives
+cx” = Veq|(EQ—E,®) for k # 1, (38.7)
+while c,%) remains arbitrary; it must be chosen so that the function $, =
+Yn + Yn) is normalized up to and including terms of the first order. For
+this we must put cn) = 0. For the functions
+va t= > patie Eom o Ee_pe” (38.8)
+(the prime means that the term with m =n is omitted from the sum) are
+orthogonal to ¥,,°°), and hence the integral of |y,,+y,,,%|* differs from unity
+only by a quantity of the second order of smallness.

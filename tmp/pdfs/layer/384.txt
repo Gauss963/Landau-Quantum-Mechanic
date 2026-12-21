@@ -1,0 +1,35 @@
+§93 Point groups 367
+cal plane passing through the corresponding axis of the second order. Then
+G = o,0,04 (the transformations ¢,, o, alone are not, of course, among
+the elements of the group). Since the planes of the reflections o, and og
+intersect along an axis of the nth order, forming an angle (2k+1)7/2n,
+where k = 1,..., (n—1) (since here the angle between adjacent planes is
+n/2n), it follows that, by (91.6), we have oyog = Cy,’*+1. Thus we find that
+G = onCon2**} = Soy2*-}, i.e. these elements are rotary-reflection trans-
+formations about the vertical axis, which is consequently not a simple axis
+of symmetry of the nth order, but a rotary-reflection axis of the 2nth order.
+The diagonal planes reflect two adjacent horizontal axes of the second
+order into each other; hence, in the groups under consideration, all axes of
+the second order are equivalent (for both even and odd 2). Similarly, all
+diagonal planes are equivalent. The rotary-reflection transformations
+Son2*+1 and Son-?*-! are conjugate in pairs.¢
+Applying these considerations to the group D,, g, we find that it contains
+the following 2p+3 classes: E, the rotation C, about the axis of the nth
+order, (p—1) classes each of two conjugate rotations about the same axis,
+one class of the 2p rotations U;, one class of 2p reflections og, and p classes
+each of two rotary-reflection transformations.
+For odd n (= 2p+1), inversion is among the elements of the group; this
+is seen from the fact that, in this case, one of the horizontal axes is perpen-
+dicular to a vertical plane. Hence we can write Deis = DapiiXC;,
+so that the group D,,,,4 contains 2p+4 classes, which are obtained at
+once from the p+ 2 classes of the group D2,,,.
+VIII. The group T (the tetrahedron group)
+The system of axes of this group is the system of axes of symmetry of a
+tetrahedron. It can be obtained by adding to the system of axes of the group
+V four oblique axes of the third order, rotations about which carry the three
+axes of the second order into one another. This system of axes is conveniently
+represented by showing the three axes of the second order as passing through
+the centres of opposite faces of a cube, and those of the third order as the
+spatial diagonals of the cube. Figure 36 shows the position of these axes in a
+cube and in a tetrahedron (one axis of each type is shown).
+Cy

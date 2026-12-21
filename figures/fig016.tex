@@ -1,0 +1,16 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-3.7,0)--(3.8,0) node[right] {$x$};
+\draw[axisline] (0,0)--(0,5) node[above] {$U(x)$};
+\node at (-1.66,4.14) {II};\node at (1.66,4.14) {I};
+% Identical wells. Use analytic turning points for all three levels.
+\foreach \s in {-1,1}{
+ \draw[profile,domain=0:1.5,samples=64] plot ({\s*\x},{2.65-1.38*sin(60*\x)^2});
+ \draw[profile,domain=1.5:3.43,samples=64] plot ({\s*\x},{1.27+.85*(\x-1.5)^2});}
+\node[below left] at (0,2.19) {$U_0$};
+\foreach \h/\i/\style in {1.7/1/dashed,2.05/0/solid,2.4/2/dashed}{
+ \pgfmathsetmacro{\xa}{asin(sqrt((2.65-\h)/1.38))/60}
+ \pgfmathsetmacro{\xb}{1.5+sqrt((\h-1.27)/.85)}
+ \draw[ForceRed,\style] (\xa,\h)--(\xb,\h);
+ \draw[ForceRed,thin] (\xb,\h)--(3.01,{\h+(\h-2.05)*.38}) node[right] {$E_{\i}$};
+ \ifnum\i=0 \draw[guide] (\xa,\h)--(\xa,0) node[below] {$a$};\fi}
+\end{tikzpicture}%

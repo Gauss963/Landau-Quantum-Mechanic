@@ -1,0 +1,51 @@
+§21 
+General properties of motion in one dimension 
+61 
+Wc shall suppose that the function U(x) tends to finite limiting values as 
+x 
+± °o (though it need not be a monotonic function). We take the limiting 
+value U( + co) as the zero of energy (i.e. we put U( + co) = 0), and we denote 
+£/(—oo) by £/ 0, supposing that U0 > 0. T h e discrete spectrum lies in the 
+range of energy values for which the particle cannot move off to infinity; for 
+this to be so, the energy must be less than both limiting values i/(±co), 
+i.e. it must be negative: 
+Ε < 0, 
+(21.3) 
+and we must, of course, have in any case Ε > Umin, i.e. the function U(x) 
+must have at least one minimum with 
+< 0. 
+Let us now consider the range of positive energy values less than U0: 
+0<E<U0. 
+(21.4) 
+In this range the spectrum will be continuous, and the motion of the particle 
+in the corresponding stationary states will be infinite, the particle moving off 
+towards χ = + oo. It is easy to see that none of the eigenvalues of the energy 
+in this part of the spectrum is degenerate either. T o show this, it is sufficient 
+to notice that the proof given above (for the discrete spectrum) still holds if 
+the functions ψτ, φ2 are zero at only one infinity (in the present case they tend 
+to zero as χ -> — oo). 
+For sufficiently large positive values of x, we can neglect U(x) in Schro­
+dinger's equation (21.1): 
+ψ"+(2ηΙ&)Εφ = 0. 
+This equation has real solutions in the form of a stationary plane wave 
+φ = a cos(kx+8), 
+(21.5) 
+where a and δ are constants, and the wave number k = pjh = 
+^/{2mE)jh. 
+This formula determines the asymptotic form (for χ -*+oo) of the wave 
+functions of the non-degenerate energy levels in the range (21.4) of the 
+continuous spectrum. For large negative values of xy Schrodinger's equation 
+is 
+0"-(2m/A*)(t/ o-£W = 0. 
+T h e solution which does not become infinite as χ -* — oo is 
+φ = be<*t where κ = ^[2m(U^E)]lh. 
+(21.6) 
+This is the asymptotic form of the wave function as χ 
+— co. Thus the 
+wave function decreases exponentially in the region where Ε < U. 
+Finally, for 
+E>U0 
+(21.7) 
+the spectrum will be continuous, and the motion will be infinite in both 
+directions. In this part of the spectrum all the levels are doubly degenerate. 
+This follows from the fact that the corresponding wave functions are deter-

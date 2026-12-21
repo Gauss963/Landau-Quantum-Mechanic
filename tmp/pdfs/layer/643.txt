@@ -1,0 +1,38 @@
+626 Inelastic Collisions §148
+where dr = dV, dV, ...dVz is the element of configuration space of the Z
+electrons in the atom, and we omit the prime to do.t Forn = Oand p = p
+(148.3) becomes the formula for the elastic scattering cross-section.
+Since the functions 1, and YJ are orthogonal, the term in U which contains
+the interaction Ze®/r with the nucleus vanishes on integration over 7, and
+so we have for inelastic collisions
+m'
+2p a 2
+a 18. tying drd V] do. 148.4
+4n2ht p ZS f fran Verde erat] do. (148-4)
+on =
+The integration over V can be effected as in §139. The integral
+$a(ta) = f eM" dV /|p—ral
+is formally the same as the Fourier component of the potential at the point r
+due to charges distributed in space with density p = 8(r—rq). Formula
+(139.1) therefore gives
+a(Fa) = (47/q°)e-* (148.5)
+Substituting this expression in (148.4), we finally obtain the following
+general expression for the inelastic collision cross-section:
+don = (Fr) gale E e410)? do; (148.6)
+here the matrix element is taken with respect to the wave functions of the
+atom, and we have introduced, in place of the momenta, the wave vectors
+k' = p'/h,k = p/h. This formula gives the probability of a collision in
+which the electron is scattered into an element of solid angle do and the atom
+enters the nth excited state. The vector — fq is the momentum given to the
+atom by the electron in the collision.
+In effecting the calculations, it is more convenient to refer the cross-
+section, not to the element of solid angle, but to the element dg of the absolute
+magnitudes of the vector q. The vector q is defined by q = k’—k; for its
+absolute magnitude we have
+gt = k2+k 22K’ cos 9. (148.7)
+Hence, for given k, k’, i.e. for a given loss of energy by the electron,
+qdq = kk’ sin 9 d8 = (kk’/2n) do. (148.8)
++ In this form, it is a general result of perturbation theory, applicable not only to collisions
+of electrons with an atony but also to any inelastic collisions of two particles, and determines
+the scattering cross-section in a system of coordinates where the centre of mass of the particles
+is at rest (m being then the reduced mass of the two particles)

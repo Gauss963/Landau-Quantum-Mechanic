@@ -1,0 +1,72 @@
+§67 
+Electron states in the atom 
+255 
+T A B L E 
+1 
+Posnble terms for configurations of equivalent electrons 
+P.P* 
+P\P* 
+P> 
+*P 
+*PD 
+• P 
+• 5 
+d,d> 
+•Λ 
+d\ d* 
+lSDG 
+%PF 
+d», ά< 
+*PDFGH 
+s 
+«PF 
+d\ d* 
+xSDFGl 
+*PDFGH 
+»D 
+S I 
+T 
+ι 
+l 
+dl 
+%SPDFGHI 
+• P D P C 
+•S 
+1 1 ) 
+example, let there be four d electrons outside the closed shells in an atom. 
+T h e magnetic quantum number of the d electron can take five values: 
+0, ± 1 , ± 2 . Hence all four electrons can have the same spin component 
+σ = 
+and the maximum possible total spin is S = 2. We must then assign 
+to the electrons different values of m so as to give the maximum value of 
+Μι 
+= Σ*π, namely 2, 1, 0, - 1 , ML = 2. This means that the maximum 
+value of L for 5 = 2 is also 2, and the term is
+ 5Ζλ 
+P R O B L E M 
+Find the orbital wave functions of the possible states of a system of three equivalent ρ 
+electrons. 
+SOLUTION. 
+In the states AS the spin projections σ of all the electrons are the same, and the 
+values of m are therefore different. T h e wave function is given by a determinant of the form 
+(61.5) composed of the functions φ0, Φι, Φ-ι (where the suffix shows the value of m). 
+For the *D term we consider the state with the maximum possible value ML = 2. T w o 
+of the components m will be 1 and the other 0. Let electrons 2 and 3 have ? « + } and 
+electron 1 have ο « — J (corresponding to total spin 5 » 1). T h e orbital wave function 
+having the required symmetry is 
+Φ - 4r^i(U[W2)*i(3)-*e(3)^(2)], 
+the argument of each function φ being the number of the electron to which tr refers. 
+For the *P term we consider the state with ML • 1 and the same values of the electron 
+spin components as previously. T h i s state can be obtained with two different sets of values 
+of m, so that the orbital wave function is given by the linear combination 
+Φ - e^-m+tyioo. 
+* - m - *i(l)[M2tfi(3)-^(3)fc(2)], 
+0ioo - ΜΐΧλ(?)Μ3)-Μ3)Μ2)]. 
+T o determine the coefficients, we use the relation 
+L+φ »(i>>+/•<*>+.V
+3W - 0, 
+which must be satisfied by the wave function with ML « L (see (27.8)). Using the matrix 
+elements (27.12), we find that 
+ί,φι - 0, Ι+φ-ι - 
+ν2φ* 
+Ι+Φο - VWi> 

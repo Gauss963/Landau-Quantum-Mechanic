@@ -1,0 +1,60 @@
+§77 
+A hydrogen atom in an electric 
+field 
+289 
+which relates to the region outside the well. ( T h e normalization of this function also uses the 
+condition ακ < 1; see §133.) Equation (2) in Problem 4 becomes 
+and its solution satisfying the boundary conditions is / = — ι>*/2κ. 
+A calculation using 
+formula (1) gives 
+a - *π*2/4Λ2*<. 
+§77. A hydrogen atom in an electric 
+field 
+The levels of the. hydrogen atom, unlike those of other atoms, undergo 
+a splitting proportional to the field (the linear Stark effect) in a uniform 
+electric field. This is due to the occurrence of an accidental degeneracy in 
+the hydrogen terms, whereby states with different / (for a given principal 
+quantum number n) have the same energy. T h e matrix elements of the dipole 
+moment for transitions between these states are not zero, and hence the secular 
+equation gives a non-zero displacement of the levels, even in the first approxi­
+mation.! 
+For purposes of calculation it is convenient to choose the unperturbed 
+wave functions so that the perturbation matrix is diagonal with respect to 
+each group of mutually degenerate states. 
+It is found that this is achieved 
+by quantizing the hydrogen atom in parabolic coordinates. T h e wave func­
+tions φηχη%η% 
+of the stationary states of the hydrogen atom in parabolic co­
+ordinates are given by formulae (37.15) and (37.16). 
+T h e perturbation operator (the energy of an electron in the field £) is 
+fz 
+= \ ^(f—η); the field is directed along the positive jar-axis, and the force 
+on the electron along the negative ^-axis.J We are interested in the matrix 
+elements for transitions nxnjn -> nx'n2m\ for which the energy (i.e. the prin­
+cipal quantum number n) is unaltered. 
+It is easy to see that, of these, only 
+the diagonal matrix elements 
+• •2ir 
+/ |*„,.,.JV* dV = Κ Jjj (?-η*)\φηιη,η\* άφάξάη 
+0 0 0 
+« « 
+= W / / / » , Mfn, 
+Λρ*){ΡΧ*-Ρ& 
+dPidpi 
+(77.1) 
+0 0 
+are non-zero (we have made the substitution ξ = npv 
+η = np 2). T h e matrix 
+concerned is evidently diagonal with respect to the number m, while its 
+diagonality with respect to the numbers nl9 n^ follows from the orthogonality 
+of the functions fnim 
+for different n\ and the same m (see below). 
+T h e integra­
+tions over px and p2 in (77.1) are separable; the integrals obtained are calcu-
+t In the following calculations we do not take account of the fine structure of the hydrogen 
+levels 
+Hence the field must be, though not strong (for perturbation theory to be applicable), 
+yet such that the Stark splitting is large in comparison with the fine structure. For the opposite 
+case see RQT% 
+§52, Problem. 
+I In this section we use atomic units. 

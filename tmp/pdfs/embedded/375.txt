@@ -1,0 +1,46 @@
+358 
+The Theory of Symmetry 
+§91 
+ρ 
+Ρ" 
+Fic 
+3 3 
+t The suffix ν customarily denotes a reflection in a plane passing through a given axis (a 
+"vertical" plane), and the suffix h a reflection in a plane perpendicular to the axis (a 
+"horizontal" plane). 
+metry at their point of intersection are mutually dependent: if any two of 
+these elements are present, the third is automatically present also. 
+We shall now give varous purely geometrical properties of rotations and 
+reflections which it is useful to bear in mind in studying the symmetry of 
+bodies. 
+A product of two rotations about axes intersecting at some point is a 
+rotation about some third axis also passing through that point. A product 
+of two reflections in intersecting planes is equivalent to a rotation; the axis 
+of this rotation is evidently the line of intersection of the planes, while 
+the angle of rotation is easily seen, by a simple geometrical construction, to 
+be twice the angle between the two planes. If we denote a rotation through 
+an angle 
+about an axis by C(<£), and reflections in two planes passing through 
+that axis by the symbols! σν and οt., the above statement can be written as 
+cvo'v 
+= C(2*)f 
+(91.6) 
+where φ is the angle between the two planes. It must be noted that the order 
+in which the two reflections are performed is not immaterial. The trans­
+formation σνσ'ν 
+gives a rotation in the direction from the plane of σ v to 
+that of σν\ 
+on interchanging the factors we have a rotation in the oppo­
+site direction. Multiplying equation (91.6) on the left by o-r, we obtain 
+σ'ν = avC(2i); 
+(91.7) 
+in other words, the operation of rotation, followed by reflection in a plane 
+passing through the axis, is equivalent to a reflection in another plane 
+intersecting the first at half the angle of rotation. In particular, it follows 
+from this that an axis of symmetry of the second order and two mutually 
+perpendicular planes of symmetry passing through it are mutually dependent; 
+if two of them are present, so is the third. 
+We shall show that the product of rotations through an angle ττ about two 
+axes intersecting at an angle φ (Oa and Ob in Fig. 33) is a rotation through 
+an angle 2φ about an axis perpendicular to the first two (PPf 
+in Fig. 33). 

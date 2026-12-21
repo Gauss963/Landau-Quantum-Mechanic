@@ -1,0 +1,225 @@
+Index 
+675 
+Potential wall 
+7 6 - 8 , 170 
+Potential well 
+63 - 7, 72 - 4, 110 - 11, 127 - 8, 
+1 3 7 - 8 , 160, 1 6 2 - 3 , 549 
+Predictable measurements 
+5 
+Pre-dissociation 
+344 - 55 
+Principal groups 
+274 - 5, 311 - 13 
+Principal quantum number 
+119, 252, 485 
+Principle of least action 
+20 
+Probability current density 
+57 
+Product 
+of elements of group 
+360 
+of groups 
+362 
+of matrices 
+32 
+of operators 
+14 
+of quantities 
+13 
+of representations of groups 
+376 
+of spinors 
+209 
+Pseudo-potential 
+641 
+Pseudoscalar 
+98 
+^-operators 
+246 
+Pure states 
+39 n. 
+Quadrupole moment 
+281 - 4 , 496 
+Quantum mechanics 
+2 
+basic concepts of 
+(I) 1 ff. 
+and classical mechanics 
+2 - 3, 20 - 1, 51 - 2, 
+54, 97, 160, (VII) 164 ft, 199 f, 227, 
+456, 509, 5 2 1 - 6 
+Quantum number 
+azimuthal 
+104 
+magnetic 
+104, 130 
+parabolic 
+131 
+principal 
+119, 252, 485 
+radial 
+104, 119 
+vibrational 
+319 
+Quasi-classicality condition 
+165 
+Quasi-classical systems 
+20, 48, 114, (VII) 
+164 IT., 521 - 6 
+Quasi-discrete spectrum 
+559 
+Quasi-stationary states 
+159, 559, 593, 608 
+Racah coefficients 
+445 
+Radial 
+quantum number 
+104, 119 
+wave function 
+1 0 3 - 5 
+in Coulomb 
+field 
+1 1 7 - 2 6 
+in free motion 
+1 0 6 - 9 
+Rainbow scattering 
+526 n. 
+Ramsauer effect 
+547 n. 
+Range, effective 
+555 
+Reciprocity theorem for scattering 
+513, 
+586, 606 
+Reflection above the barrier 
+1 9 1 - 3 
+Reflection amplitudes 
+78 
+Reflection coefficient 
+77 
+in quasi-classical case 
+1 9 1 - 3 
+Regge poles 
+590 
+Regge trajectories 
+590 
+Representation 
+coordinate 
+44 
+energy 
+33 n. 
+Representation 
+(cont.) 
+momentum 
+44, 535 - 8 
+of group 
+370 - 85 
+antisymmetric product of 
+377 
+basis of 
+371 
+character of 
+372 
+dimension of 
+199 n., 371 
+direct product of 
+376 
+equivalent 
+372 
+irreducible 
+199 n., 3 7 2 - 8 5 
+Kroneclcer product of 
+376 
+physically irreducible 
+383 
+reducible 
+372 
+regular 
+375 
+symmetric product of 
+377 
+total vibrational 
+399 
+two-valued 
+393 - 7 
+unit 
+374 
+of matrices 
+33 
+of operators 
+3 7 - 8 , 44 
+of wave functions 
+18 
+Schrodinger 
+37 
+Resonance 
+152 
+scattering 
+552 - 64, 574 - 9 
+Retardation, effective 
+633 - 7 
+Rigid body, rotation of 
+4 1 2 - 2 1 
+Rotary-reflection axis 
+357 
+Rotation of molecules 
+3 1 6 - 2 1 , 323 - 31, 
+4 2 1 - 5 
+Russell-Saunders coupling 
+270 
+Rutherford's formula 
+567 
+Rydberg's correction 
+256 
+Saddle-point method 
+655 
+Scattering (set also Elasti collisions; In-
+elastic collisions) 
+amplitude 
+505, 526 - 38 
+nuclear 
+578 
+partial 
+507 
+general theory of 
+504 ff. 
+length 
+547 
+in magnetic field 544 - 5 
+matrix 
+512 ff, 603 - 7 
+operator 
+512 
+potential 
+562, 611 
+quasi-classical 
+5 2 1 - 6 
+rainbow 
+526 n. 
+resonance 
+552 - 64, 574 - 9 
+Schrodinger representation 
+37 
+Schrodinger's equation 
+51 IT. 
+in central 
+field 
+1 0 2 - 3 
+for free particle 
+51 
+in homogeneous field 74 
+for linear oscillator 
+69 
+in magnetic field 455 - 8 
+in one dimension 
+60, 64 
+in quasi-classical case 
+164 
+Second quantization 
+241 - 50 
+Secular equation 
+139 
+Selection rules 
+93 - 4, 98. 385 - 9, 442 

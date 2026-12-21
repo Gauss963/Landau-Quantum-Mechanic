@@ -1,0 +1,38 @@
+68 Schrédinger’s Equation §23
+from zero, we use the commutation rule
+it—2i = —ih|m,
+written in the matrix form
+(2%) mn— (2%) mn = —(th/)8 mn
+By the matrix multiplication rule (11.12) we hence have for m =n
+id (watXniXin—Xnwinkin) = 20 z wnitnl® = —th/m.
+In this sum, only the terms with / = n + 1 are different from zero, so that
+we have 7
+(Xn +140)? —(Xn,n-1)? = h/2mw. (23.3)
+From this equation we deduce that the quantities (xn41,n)* form an arith-
+metic progression, which is unbounded above, but is certainly bounded
+below, since it can contain only positive terms. Since we have as yet fixed
+only the relative positions of the numbers of the states, but not their abso-
+lute values, we can arbitrarily choose the value of n corresponding to the first
+(normal) state of the oscillator, and put this value equal to zero, Accordingly
+%o,-1 must be regarded as being zero identically, and the application of equa-
+tions (23.3) with n = 0, 1, ... successively leads to the result
+(Xana)? = nhi[2mey.
+Thus we finally obtain the following expression for the matrix elements of
+the coordinate which are different from zero:
+Sat = kan = V nh |2mu), (23.4)
+The matrix of the operator #f is diagonal, and the matrix elements Hy
+are the required eigenvalues E,, of the energy of the oscillator. To calculate
+them, we write
+Han = En = $[(#)ant+o(2*)nn]
+= dol £ ira rttnintin tw? F xqi%in)
+=HnF (wt wqit)xin*
+In the sum over /, only the terms with / = n41 are different from zero;
+substituting (23.4), we obtain
+E, = (n+})hw, 2 =0,1,2,... (23.5)
+Thus the energy levels of the oscillator lie at equal intervals of Aw from
+one another. The energy of the normal state (n = 0) is }iw; we call atten-
+tion to the fact that it is not zero.
++ We choose the indeterminate phases an (see the second footnote to §11) so as to obtain the
+plus sign in front of the radical in all the matrix elements (23.4). Such a choice is always
+possible for a matrix in which only those elements are different from zero which correspond
+to transitions between states with adjacent numbers

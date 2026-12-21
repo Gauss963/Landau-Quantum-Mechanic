@@ -1,0 +1,39 @@
+642 Inelastic Collisions §151
+state of the motion of the nuclei in the molecule (transition 0 + ), and is the
+solution of the problem stated: from the amplitudes (assumed known) for
+scattering of neutrons by free nuclei, it determines the cross-section for
+scattering by the molecule, taking account of the intrinsic motion of the nuclei
+and interference effects due to scattering by different nuclei.
+Tf the nuclei have non-zero spin, the fact must also be taken into account
+that the scattering amplitudes fa depend on the total spin of the scattering
+nucleus and the neutron. This can be done as follows.
+The total spin of the nucleus and the neutron can take two values,
+Ja = ta + 4, where tq is the spin of the nucleus; we denote the corresponding
+scattering amplitudes by fj and f>. We form a spin operator whose eigen-
+values for definite values of jq are f; and fz respectively. This operator is
+Fa = aq + ba8 ia, (151.4)
+where ig and § are the spin operators of the nucleus and the neutron, and the
+coefficients ag and bg are given by the formulae
+in ae
+«- galernetat]
+(151.5)
+2
+rr es
+This is easily seen if we note that, for a given value of j, the eigenvalue of
+the operator 8.i is
+s.i= 4+ -@+-B.
+The operators (151.4) must replace fg in formula (151.3), and their matrix
+elements corresponding to the transition considered must be taken. If the
+incident neutrons and the target nuclei are unpolarized, then the scattering
+cross-section must be appropriately averaged.
+PROBLEMS
+Propiem 1. Average formula (151.3), assuming the directions of the spins of the neutrons
+and the nuclei to be distributed entirely at random, and all the nuclei in the molecule to be
+different.
+SoLvtion. The averagings with respect to the directions of the spins of the neutrons and
+of the nuclei are independent, and each spin gives zero on averaging; hence 8.is = 0. If
+the molecule contains no two like atoms, there is no exchange interaction of the nuclear
+spins, and, since their direct interaction is negligible, the directions of the spins of the various
+nuclei in the molecule may be regarded as independent; the products of the form
+(s.i1) (S. iz) therefore also give zero on averaging. For the square (8.i)? we have
+(si)? = gs?i? = $s(s + 1)i(i+ 1) = f(r +1).

@@ -1,0 +1,35 @@
+324 The Diatomic Molecule §83
+When the multiplet splitting has been determined, we can take account of
+the rotation of the molecule as a perturbation, just as in the derivation given
+at the beginning of §82. The angular momentum of the rotation of the nuclei
+is obtained from the total angular momentum by subtracting the orbital
+angular momentum and spin of the electrons. Hence the operator of the
+centrifugal energy now has the form
+Bi(J-L-S).
+Averaging this quantity with respect to the electron state and adding to
+(83.3), we obtain the required effective potential energy U,(r):
+Ug(r) = U(r) +A(r)Q4B(r)J—L—S)*
+= U(r) + A(7)O4 BE) J*—2J .(L+ 8) +L? 2L. $+ S¥.
+The eigenvalue of J? is J(J +1). Next, by the same argument as in §82, we
+have
+L=n\, S=n%, (83.4)
+and also (J—L—S).n = 0, whence we have for the eigenvalues
+J.n =(L+S).n =A+ZE =. (83.5)
+Substituting these values, we find
+Ua{r) = Ul) +A) 2+ BON J(J+1)— 2024-14 20. $+ 83),
+The averaging with respect to the electron state is effected by means of the
+wave functions of the zero-ordert approximation. In this approximation,
+however, the magnitude of the spin is conserved, and hence S? = S(S+1).
+The wave function is the product of the spin and coordinate functions; hence
+the averaging of the angular momenta L and S takes place independently, and
+we obtain
+L.S =An.S =AZ.
+Finally, the mean value of the squared orbital angular momentum L? is
+independent of the spin, and is some function of r characterizing the given
+(unsplit) electron term. All the terms which are functions of r but indepen-
+dent of J and & can be included in U(r), while the term proportional to =
+(or, what is the same thing, to 2) can be included in the expression A(r)Q.
+Thus we have for the effective potential energy the formula
+Ud) = Ul) + AQ+BN[ J +1)—207). (83.6)
++ That is, the zero-order approximation with respect to both the effect of the rotation of
+the molecule and the spin-axis interaction.

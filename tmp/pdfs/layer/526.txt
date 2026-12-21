@@ -1,0 +1,45 @@
+§124 An investigation of the general formula 509
+of the wave function of free motion, and letting r + co, we obtain, by
+definition, the quantity 6,. For large values of J, the value of ry also becomes
+large; U(r) is therefore small throughout the range of integration, and we
+have approximately
+&=- f mU(r) dr[h2 Je
+r
+] (124.1)
+n
+In order of magnitude this integral (if convergent) is
+8 ~ mU(ro)ro/RA?. (124.2)
+The order of magnitude of rq is ry ~ I/k.
+If U(r) vanishes at infinity a: i/r* with n > 1, the integral (124.1) converges,
+and the phases 6, are finite. On the other hand, for n < 1 the integral
+diverges, so that the phases 8, are infinite. This holds for any J, since the
+convergence or divergence of the integral (124.1) depends on the behaviour
+of U(r) for large r, while at large distances (where the field U(r) is weak)
+the radial motion is quasi-classical for all 1. We shall show below how the
+formulae (123.11), (123.12) are to be interpreted when 8, is infinite.
+Let us first consider the convergence of the series (123.12) which gives the
+total scattering cross-section. For large /, the phases 5; < 1, as is seen from
+(124.1) if we take into account the fact that U(r) decreases more rapidly
+than l/r. Hence we can put sin?5, = 8,2, and so the sum of the high terms
+in the series (123.12) will be of the order of 2 151. From the well-known
+integral test for the convergence of series, we conclude that the series in
+Py
+question converges if the integral { /5,2d/ does so. Substituting here (124.2)
+and replacing / by kro, we obtain the integral
+f U%(r0)r42 dro.
+If U(r) decreases at infinity as 1/r" with n> 2, this integral converges,
+and the total cross-section is finite. If, on the other hand, the field U(r)
+decreases not more rapidly than 1/r?, the total cross-section appears to be
+infinite. The physical reason for this is that, when the field falls off only
+slowly with distance, the probability of scattering through small angles
+becomes extremely large. In this connection we may recall that, in classical
+mechanics, in any field which vanishes only as r > oo, a particle passing
+at any finite impact parameter p, however large, always undergoes a deviation
+through some angle which, though small, is not zero; hence the total
+scattering cross-section is infinite for any law of decrease of U(r).t In
+quantum mechanics, this argument is invalid, since we can speak of scat-
+tering through a certain angle only if this angle is large compared with the
+indeterminacy in the direction of motion of the particle. If the impact
+parameter is known to within Ap, an indeterminacy f/Ap is caused in the
++ This is seen from the divergence of the integral | 2#p dp which gives the total cross-
+section in classical mechanics.

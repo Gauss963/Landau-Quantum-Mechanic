@@ -1,0 +1,38 @@
+§139 Elastic collisions between fast electrons and atoms 581
+order term is proportional to f rn(r) dV, i.e. to the mean value of the dipole
+moment of the atom; this vanishes identically (see §75). We must therefore
+continue the expansion up to the second-order term, obtaining
+1
+2—FQg) = x J mrt dV;
+substituting in (139.4), we obtain
+de = fm av a. (139.5)
+Thus, in the range of small angles, the cross-section is independent of the
+scattering angle, and is given by the mean square distance of the atomic
+electrons from the nucleus.
+In the opposite limiting case of large ¢(gaq > 1, i.e. # > vo/v), the factor
+e-a+ in the integrand in (139.3) is a rapidly oscillating function, and there-
+fore the whole integral is nearly zero. Consequently, we can neglect F(g)
+in comparison with Z, so that
+Ze\2 do
+do = Gs ——, (139.6)
+2mv?/ sin4hd
+ice., we have Rutherford scattering at the nucleus of the atom.
+We may also calculate the transport cross-section
+oy = J (1—c0s 9) de. (139.7)
+In the range of angles 9 <vo/v we have, according to (139.5), do =constant x
+x sin 9d9 = constant x 9d, where the constant is independent of 9.
+Hence, in this region, the integrand in the above integral is proportional
+to 93, so that the integral converges rapidly at the lower limit. In the region
+1 > % > vo/v we have do ~ constant x d 9/33; the integrand is proportional
+to 1/9, and the integral (139.7) diverges logarithmically. Hence we see that
+this range of angles plays the chief part in the integral, and we need integrate
+only over this range. The lower limit of integration must be taken as of the
+order of vo/v; we shall write it in the form e2/yhv, where y is a dimensionless
+constant. As a result we have the formula
+ote = 40 Ze2/mo2)? log(yhu/e2). (139.8)
+An exact calculation of the constant y requires a consideration of scattering
+through angles 9 > vo/v, and cannot be carried out in a general form; otr
+depends only slightly on the choice of this constant, since it enters only in
+a logarithm, and multiplied by the large quantity Av/e?.
+For a numerical calculation of the atomic form factor for heavy atoms, we
+can use the Thomas-Fermi distribution of the density n(r). We have seen

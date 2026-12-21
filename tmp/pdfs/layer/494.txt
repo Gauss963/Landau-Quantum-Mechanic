@@ -1,0 +1,43 @@
+§116 Isotopic invariance 477
+is an operator which, acting on a neutron wave function, converts it into a
+proton wave function, and acting on a proton wave function gives zero.
+Similarly, the operator
+mC)
+=+,-i#, =
+tty 1 0,
+converts a proton into a neutron and ‘“‘annihilates”’ a neutron. Finally, the
+operator
+$ * ( )
+t=
+f"\o 0.
+leaves a proton wave function unchanged and annihilates a neutron; on
+multiplication by e, it may be called the nucleon charge operator.
+We shall also show that the operator P of the interchange of two particles
+may be expressed in terms of the operators 1, tz of their isotopic spins.
+By definition, the result of the action of the interchange operator on the wave
+function ¥(r1, 01; r2, 62) of the system of two particles consists in interchang-
+ing their coordinates and spins, i.e. interchanging the variables r1, 1 and
+¥2, og. The eigenvalues of this operator are + 1, and occur when it acts on a
+symmetrical or antisymmetrical function y:
+Pusym = Yorm Pant = —Yant. (116.2)
+We have seen above that the functions sym and Yant correspond to charge
+functions wr with values of the total isotopic spin T = 0 and T = 1. Hence,
+in order to put the operator P in a form in which it acts on charge variables,
+it must have the properties
+Pur = wo, Puy = — 3. (116.3)
+These conditions are satisfied by the operator 1-P, as is easily seen by
+noting that wr is the eigenfunction of the operator T? corresponding to the
+cigenvalue T(T+1). Finally, writing T = t1+ 2 and using the fact that a
+and a have the same definite values r(7+ 1) = 3, we find the required xt
+pressiont
+P= 1-2 = -}-24).42. (116.4)
+For the matrix elements of different physical quantities in a system of
+nucleons there are certain selection rules for the isotopic spin (L.A. Radicati
+1952). Let F be some quantity (of any tensor rank) having the property of
+additivity, in the sense that its value for the system is equal to the sum of its
+values for the individual nucleons. We write the operator of such a quantity
+as
+Ps Eft Efe.
+where the summations are over all protons and all neutrons in the system.
++ An operator of this form derived from the ordinary spins of the particles has already been
+met in §62, Problems.

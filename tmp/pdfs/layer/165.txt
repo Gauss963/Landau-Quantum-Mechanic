@@ -1,0 +1,37 @@
+148 Perturbation Theory §41
+small. In the limit when the applied perturbation varies arbitrarily slowly, the
+probability of any transition with change of energy (i.e. with a non-zero
+frequency wy;) tends to zero. Thus, when the applied perturbation changes
+sufficiently slowly (adiabatically), a system in any non-degenerate stationary
+state will remain in that state (see also §53).
+In the opposite limiting case of a very rapid, ‘‘instantaneous” application of
+the perturbation, the derivatives @V’;/ét become infinite at the ‘‘instant of
+application”. In the integral of (eV y/ét)et,,', we can take outside the
+integral the comparatively slowly varying factor e‘~,;! and use its value at
+this instant. The integral is then found at once, and we obtain
+wr = |Vyil?[hPwy?, (41.5)
+The transition probabilities in instantaneous perturbations can also be
+found in cases where the perturbation is not small. Let the system be in a
+state described by one of the eigenfunctions ¥; of the original Hamiltonian
+Ho. If the change in the Hamiltonian occurs instantaneously (i.e. in a time
+short compared with the periods 1/wy; of transitions from the given state i
+to other states), then the wave function of the system is “unable” to vary and
+remains the same as before the perturbation. It will no longer, however, be
+an eigenfunction of the new Hamiltonian Al of the system, i.e. the state
+i will not be a stationary state. The probabilities wy for transitions of
+the system into the new stationary states are determined, according to the
+general rules of quantum mechanics, by the coefficients in the expansion of the
+function y® in terms of the eigenfunctions yy of the Hamiltonian H:
+wr = | f YP by* dgl?. (41.6)
+We shall show how this general formula becomes (41.5) if the change
+DU = A-Ap in the Hamiltonian is small. We multiply the equations
+Foy = Ep, A*ps® = Eyyis®
+by y¥* and y,( respectively, integrate with respect to g and subtract.
+Using also the self-conjugacy of the operator A, we obtain
+(Ey- Ey) f ob dg = foe Pyo dg.
+If the perturbation P is small, in the first approximation we can replace
+Ey by the adjoining unperturbed level Ey, and the wave function yy (on
+the right-hand side of the equation) by the corresponding function py,
+This gives
+f by dg = iz, J fy * Py: dg,
+and formula (41.6) becomes (41.5).

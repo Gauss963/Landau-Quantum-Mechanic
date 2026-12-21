@@ -1,0 +1,225 @@
+674 
+Index 
+Momentum 
+4 2 - 5 
+commutation relations 
+43, 46 
+representation 
+44 
+Multiplet 
+inverted 
+269 
+normal 
+269 
+splitting 
+252, 322 
+terms in diatomic molecule 
+321 - 31 
+Multiplicity 
+252, 301 
+of frequency 
+399 
+Multipole moments 
+2 8 1 - 4 
+Negative terms 
+331, 425 
+Neutrons, scattering of 
+640 - 4 
+9/-symbol 
+449 - 50 
+Nodes 
+59 
+line of 
+216 
+Normal coordinates 
+399 
+Normal state 
+28 
+Normalization 
+7, 1 6 - 1 7 
+Notation 
+xiv, 104, 252, 279, 300 
+Nuclear forces 
+474 ff. 
+charge symmetry of 
+474 
+saturation of 
+481 
+spin dependence of 
+478 - 80 
+Nuclear magneton 
+457 
+Nuclear scattering 
+578 
+Nuclear structure 
+(XVI) 474 IT. 
+Nucleons 
+474 ff. 
+Nuclei (see also Nuclear forces; Nuclear 
+structure) 
+compound 
+608 
+non-spherical 
+4 9 1 - 6 
+Occupation numbers 
+242 
+Odd-odd nuclei 
+486 
+Odd states 
+97 
+of molecules 
+301 
+One-dimensional motion 
+60-81 
+quasi-classical case 
+162-74 
+Operators 
+10 ff. 
+addition of 
+13 
+annihilation 
+243 
+anticommuting 
+98 
+anti-Hermitian 
+15 
+commutative 
+14 
+commutator of 
+15 
+commuting 
+14 
+creation 
+244 
+differentiation of 
+2 6 - 7 
+of finite displacement 
+45 
+of finite rotation 
+215-21 
+Hermitian 
+11 
+Hermitian conjugate 
+11 
+inverse 
+14 
+linear 
+10 n. 
+momentum 
+4 2 - 5 
+multiplication of 
+14 
+particle density 
+247 
+Operators (cont.) 
+self-conjugate 
+12 
+spin 
+204 
+symmetrized products of 
+15 
+transposed 
+11 
+unitary 
+36 
+Optical model 
+614 n., 615 
+Optical theorem for scattering 
+512, 597 
+Orbital angular momentum 
+200 
+total 
+202 
+Orthogonal functions 
+10 
+Orthohelium 
+258 n. 
+Orthohydrogen 
+334, 6 4 3 - 4 
+Orthonormal functions 
+10 
+Oscillation theorem 
+60-1 
+Oscillator 
+in external 
+field 
+149 
+linear 
+6 7 - 7 4 
+anharmonic 
+136 
+strength 
+636 
+three-dimensional 
+111 
+Parabolic-
+coordinates 
+129 
+quantum numbers 
+131 
+Parahelium 
+258 n. 
+Parahydrogen 
+334, 643 - 4 
+Parity 
+97 
+addition rule for 
+101 
+selection rules for 
+98 
+Particle density operator 
+247 
+Paschen - Back effect 
+467, 468 
+Pauli matrices 
+204 
+Pauli's principle 
+230 
+Periodic system 
+2 7 1 - 9 
+Permutations 
+234 - 41 
+Perturbation theory 
+(VI) 133 ff. 
+Perturbations 
+adiabatic 
+148, 1 9 5 - 8 
+in diatomic molecule 
+352 - 3 
+Phase 
+factor 
+7 
+shift 
+109 
+space 
+172,261,481 
+Physical quantity 
+5 
+Physical sheet 
+527 
+Planck's constant 
+20 
+Plane wave, resolution of 
+1 1 2 - 1 4 
+Point groups 
+362 - 70, 378 - 82, 389 - 97 
+continuous 
+370, 3 8 9 - 9 3 
+Poisson bracket 
+27 n., 36 n. 
+Polar vector 
+98 
+Polarizability 
+285 
+Polarization of particles, partial 
+2 2 1 - 3 
+Polyatomic molecules 
+(XIII) 398 ff. 
+Positive terms 
+331, 425 
+Potential barrier 
+7 9 - 8 1 
+in quasi-classical case 
+1 7 9 - 8 5 , 191 - 5 
+Potential scattering 
+562, 611 

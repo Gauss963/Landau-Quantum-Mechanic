@@ -1,0 +1,63 @@
+§41 
+Transitions under a perturbation acting for a finite time 
+147 
+the initial (ith) to the final ( / th) stationary state isf 
+00 
+W f i = Ι; Γ Vfiei°>,it d,f. 
+(41.2) 
+— 00 
+Let us now consider a perturbation which, once having begun, continues 
+to act for an indefinite time (always, of course, remaining small). 
+In other 
+words, V(t) tends to zero as t -> — oo and to a finite non-zero limit as / 
++ oo. 
+Formula (41.2) cannot be applied directly here, since the integral in 
+it diverges. 
+This divergence, however, is physically unimportant and can 
+easily be removed. 
+T o do this, we integrate by parts: 
+t 
+t 
+- -» 
+ν""·"""- 
+- [ - i ^ r L
++ ) - ϊ Γ τ ^ ,
+ά ' -
+- oo 
+- αο 
+T h e value of the first term vanishes at the lower limit, while at the upper 
+limit it is formally identical with the expansion coefficients in formula (38.8); 
+the presence of an additional periodic factor e
+iuia
+% 
+is merely due to the fact 
+that the aj\ are the expansion coefficients of the complete wave function Ψ, 
+while the Cf% in §38 are the expansion coefficients of the time-independent 
+function φ. 
+Hence it is clear that its limit as t 
+oo gives simply the change 
+in the original wave function Ψ^°) under the action of the "constant" p a t 
+V( + ao) of the perturbation, and consequently has no relation to transitions 
+into other states. 
+T h e probability of a transition is given by the squared 
+modulus of the second term and is 
+00 
+*»fi - T^S\ 
+f ^ 2 « « - / . « d/:'. 
+(41.3) 
+- 00 
+T h e derivation is also valid when the transition is from a state of the discrete 
+spectrum to a state of the continuous spectrum. T h e only difference is that 
+here we have the probability of the transition from a given (ith) state to states 
+in a range of values of v/ (see the end of §38) from v/ to i// + di//, so that, for 
+example, formula (41.2) must be written 
+CO 
+dwfi 
+= i j j V/iS-fit dtf avf. 
+(41.4) 
+- 00 
+If the perturbation V(t) varies little during time intervals of the order of 
+the period 1/α>/* the value of the integral in (41.2) or (41.3) will be very 
+t For uniformity, the initial and final states will henceforward be denoted by ι and / w h e n 
+transition probabilities are discussed. T h e suffixes of these probabilities will be written in 
+the order / / , the same as for matrix elements. 

@@ -1,0 +1,30 @@
+576 Elastic Collisions §138
+where C = 0-577... is Euler’s constant, and A(k) denotes the function
+Hk) = rey —i/k) +logk, (138.8)
+(z) = I(z)/T(z) being the logarithmic derivative of the I function.t
+The general integral of equation (138.1) may be written as the sum
+xX = constant x (Fo coté9 + Go), (138.9)
+where cot 5o is a constant. The notation is chosen so that the asymptotic
+form of this solution is
+1
+x~ sin( tr log 2hr+-8,cou +h). (138.10)
+Thus 8p is the additional phase shift of the wave function due to the short-
+range forces. We have to relate it to the constant appearing in the boundary
+w
+to]
+09)
+os
+07]
+os
+ala)
+os
+04
+os
+o2
+©: v
+.
+Fic. 49
++ The expansion (138.7) is obtained from (138.5) by means of the expansion (d.17), using
+the well-known relation
+Al+s) = a)+1/2
+(which is easily derived from [(z+1) = 21-(z)) and the values Y(1) = —C, y(2) = —C+1.

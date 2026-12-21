@@ -1,0 +1,40 @@
+546 Elastic Collisions §132
+The general solution of this equation is
+Ri = arr!peg/r!42, (132.3)
+The values of the constants c, and c, can in principle be determined only by
+solving equation (132.1) for a particular function U(r); they are, of course
+different for different J. At still greater distances, r ~ 1/k, the term in
+U(r) can be omitted from Schrédinger’s equation, but the term in k? cannot
+be neglected, so that we have
+2 UF
+Ri's-Ri+[ BH ie) Ja =9, (132.4)
+Tr r
+ite, the equation of free motion. The solution of this equation is (see §33)
+(214-1)! u ul
+R= a(S <)= sin
+Ralth
+1) cose 132.5
+tee(=1 Yaa) . (132.5)
+r
+The constant coefficients have been chosen so that, for kr < 1, this solution
+becomes (132.3); this ensures the “joining” of the solution (132.3) in the
+region kr < 1 to the solution (132.5) in the region kr ~ 1.
+Finally, for kr > 1 the solution (132.5) takes the asymptotic form (§33)
+in(kr—pln) ——egh!
+Rix (2+) co
+ba Wt par
+(kr pln).
+This expression can be put in the form
+in(kr—pla +8
+Ry = constant x Hn +8) (132.6)
+Tr
+where the phase 4, is given by the equation
+tand, 81 = cok®2/c,(21—1)!1(21-41)!! (132.7)
+(since & is small, all the phases 5; are small).
+According to (123.15) the partial scattering amplitudes are
+1
+fh= 7h) = Ok,
+and so we conclude that in the limit of low energies
+fi~ Bh (132.8)
+Thus all the partial amplitudes with / # 0 are small compared with the
+scattering amplitude with / = 0 (called s-wave scattering). Neglecting them,

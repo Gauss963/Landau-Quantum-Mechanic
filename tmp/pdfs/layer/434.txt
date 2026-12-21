@@ -1,0 +1,41 @@
+§103 Quantization of the rotation of a top 417
+but it is simpler to begin from the more usual spherical harmonic functions,
+noting that, as regards their symmetry properties, the wave functions of
+states with definite values of the {-component of the angular momentum are
+the same as the angular-momentum eigenfunctions
+dae ~ Yan*(9, 6) ~ oO Oyx(9), (103.13)
+where @ and ¢ are the spherical angles in the axes &, n, f, and the symbol ~
+stands for the words “‘is transformed as’’; the complex conjugate is taken in
+(103.13) because of the change in sign on the right of the commutation
+relations (103.3).
+A rotation through an angle 7 about the ¢-axis (i.e. the symmetry operation
+C2\*1) multiplies the function (103.13) by (—1)*:
+CLO: de> —1)Fbaee
+The operation C2” may be regarded as the result of successively per-
+forming an inversion and a reflection in the £¢-plane; the first operation
+multiplies Yy, by (—1)Y, and the second (a change in sign of ¢) is equivalent
+to changing the sign of k. Using the definition (28.6) of the functions
+Oy,-%, we therefore have
+CO: bre >(— 1 ty ee
+Finally, the operation C2) = C2(C26) gives
+Cos ae >(— 1% bs,-k-
+Using these transformation rules, we find that the states corresponding
+to the functions (103.12) belong to the following types of symmetry:
+Jeven, keven A
+,} Seven, Rodd By
+Jodd, keven By
+Jodd, kodd Bz
+Jeven, keven By
+_| Jeven, kodd Bs
+Jodd, keven A
+Jodd, kodd By
+Pax
+\ (103.14)
+dor
+By simple counting it is easy to find the number of states of each type for
+a given value of J. The following numbers of states correspond to the types
+A and each of By, Bo, Bs:
+A By, Bo, Bs
+Jeven 4J+1 ay
+(103.15)
+J odd +J-+ t+

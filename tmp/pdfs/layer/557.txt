@@ -1,0 +1,32 @@
+540 Elastic Collisions §131
+Substituting the expression for F, we have finallyt
+f- A} [S(p)—T]e-* dtp. (131.7)
+If the energy is so high that 5~|U|a/hu < 1, the Born approximation is
+valid: expanding S—1 ~ 218, we obtain from (131.7)
+m fog
+= 4) Ue-» d2p dz,
+in accordance with (126.4).
+Using the optical theorem (125.9), we can derive the total scattering cross-
+section from (131.7). The amplitude for scattering at zero angle is the value
+of f for q = 0. We thus have
+a = [2re(1-S)d2p = f 4 sin® 8(p) dp. (131.8)
+The integrand may be regarded as the scattering cross-section tor particles
+with impact parameter in the range d2p.f
+Formula (131.7) does not presuppose that the field has central symmetry.
+It is instructive to see how this formula can be derived, for a centrally
+symmetric field, directly from the exact general formula (123.11).
+Under the conditions (131.1)-(131.3), the main role in the scattering is
+played by the partial amplitudes with large angular momenta /. The quasi-
+classical condition is therefore satisfied for the wave functions, and we can
+use formula (124.1) for 5). Putting there ro ~ //k, r? = 22+/2/k2, we find
+© o
+wm ( Ud im
+aim He | en ay [Ulva as
+Uk o
++ In the two-dimensional case, the scattering amplitude in the field U(x, z) is determined, as in
+§123, Problem, by the analogous formula
+s-t JE fis - me de. (131.7a)
+‘The square | /|? d@ is the scattering cross-section per unit length along the y-axis, and ¢ is the angle
+of scattering in the xz-plane; cf. also §126, Problem 6.
+1 In §152 a generalization of formulae (131.7) and (131.8) to the case of scattering by a
+system of particles will be given.

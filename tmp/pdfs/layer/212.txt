@@ -1,0 +1,44 @@
+§53 Transitions under the action of adiabatic perturbations 195
+Sotution. Formula (43.1) is used, the initial and final wave functions being plane waves
+propagated in opposite directions and normalized respectively by unit current density and the
+delta function of momentum divided by 2nh, with du = dp’/2nh and p’ the momentum after
+reflection. Carrying out the integration with respect to p’ (taking account of the delta function),
+we obtain
+a Uap al w
+‘This formula is valid if the conditions for perturbation theory to be applicable are sati
+Ualhu <1, where a is the width of the barrier (see the third footnote to §45), and
+pa/hk <1. The latter condition ensures that the function R(p) is not exponential; otherwise
+the question of the validity of formula (1) would require further investigation.
+PRoBLEM 3. Determine the coefficient of reflection above the barrier for a quasi-classical
+barrier when the function U(x) has a discontinuity of slope at x = x».
+Sotution. If the function U(x) has a singularity for real x, the reflection coefficient is
+determined mainly by the field near that point, and perturbation theory can be formally
+applied to calculate it, without having to be valid for allx; the fulfilment of the quasi-classical
+condition is sufficient. We then have formula (1) of Problem 2, the only difference being that
+the momentum of the incident particle must be replaced by the value of p(x) at the singular
+point.
+In this case we take the point of discontinuous slope as x = 0, and thus have near this point
+U= -Fix for x>0, U=-Fyx for x<0,
+with different F; and F3. The integration with respect to x is effected by including in the
+integrand a damping factor e4# and then letting A > 0. The result is
+Rm lh
+where po = p(0).
+§53. Transitions under the action of adiabatic perturbations
+It has already been mentioned in §41 that, in the limit of a perturbation
+which varies arbitrarily slowly with time, the probability of a transition of
+a system from one state to another tends to zero. Let us now consider this
+problem quantitatively, by calculating the transition probability under the
+action of a slowly varying (adiabatic) perturbation (L. D. Landau 1961).
+Let the Hamiltonian of the system be a slowly varying function of time,
+tending to definite limits as f -> + 00, and let pn(q, t) and E,(t) be the eigen-
+functions and the eigenvalues of the energy (depending on time as a para-
+meter) obtained by solving Schrédinger’s equation H(t)$n = Eniin; on
+account of the adiabatic variation of H with time, the time variation of En
+and Yn with time will also be slow. The problem is to determine the proba-
+bility wz: of finding the system in a certain state Yo ast > + oc, if it was in
+the state y as t > — a.
+The slow variation of the perturbation means that the duration of the
+“transition process” is very long, and therefore the change in the action during
+this time (given by the integral — { E(t) dt) is large. In this sense the problem
+is quasi-classical, and the required probability is mainly determined by the
+values to of t for which

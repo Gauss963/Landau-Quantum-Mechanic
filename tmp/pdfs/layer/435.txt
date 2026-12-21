@@ -1,0 +1,45 @@
+418 Polyatomic Molecules §103
+For the asymmetrical top there are selection rules for the matrix elements
+of transitions between states of the types A, B,, Bz, B,; these rules are easily
+obtained from symmetry considerations in the usual way. Thus, for the
+components of a vector physical quantity A we have the selection rules
+for Ag: Ae B;®, Be B,,
+for A, : AB, Bes BY, (103.16)
+for Ay: AB, — Be BY,
+For clarity we show, as an index to the symbol for the representation, the
+axis about which a rotation has the character +1 in the representation
+concerned.
+PROBLEMS
+Prostem 1. Find the wave functions of the states | Mk) of a symmetrical top by direct
+calculation as the eigenfunctions of the operators J*, Jr, Jy (F. Reiche and H. Rademacher
+1926).
+SoLution. In order to obtain the yvarr as functions of the Eulerian angles a, B, y, we
+must express in terms of them the operators of the angular momentum components along
+fixed axes x, y, z. Since the operator of such a component along any axis is—i2/2¢, where ¢
+is the angle of rotation about this axis, we can write
+Ji =~ i0$s, Jy = 1'by, Ja = = HPfddy,
+where $2, $y, $2 are the angles of rotation about the corresponding axes. The derivatives
+with respect to these angles can be expressed in terms of those with respect to a, B, y by
+noting that infinitesimal rotations are added like vectors along the axes of rotation. Figure 20
+(§58) shows the di <.tions of the vectors 52, 6B, y of the infinitesimal rotations in terms of
+Eulerian angles. Taking components along the fixed axes x, y, 2, we obtain for the angles of
+rotation about these axes
+842 = —sin 5B + cos asin B by,
+34y = cosa 88 + sina sin B by,
+342 = 8a + cos B by.
+Hence, conversely,
+4 = —cot B cos a 8¢s —cot Bsin a 54y + 42,
+5B = —sin a 54: + cos a 54y,
+cosa sing
+= bo + “2% 54,
+by cin BOO * Sing OMY
+From these expressions we find
+Js 1( cos xeon 8S - sina ie wee).
+ea 7B sin B dy,
+é é . sing a
+y= if -sinacorB £ + cosa + ne 2)
+J ( in acon = + cosa =)
+Je= -i5
+Ga
+When the operators J; = —i/éx and J, = —ié/@y (y being the angle of rotation about the
+S-axis) act on the function Yyata, they are replaced by M and k (the corresponding depen-

@@ -1,0 +1,38 @@
+458 Motion in a Magnetic Field §112
+In motion in a magnetic field, the symmetry with respect to time reversal
+occurs only if the sign of the field H (and of the vector potential A) is changed.
+This means (see §§18 and 60) that Schrédinger’s equation Hy = Ey must
+keep the same form when we take complex conjugates and change the sign of
+H. This is immediately evident for all terms in the Hamiltonian (111.4)
+except — §.H. The term - &.Hy in Schrédinger's equation becomes
+§* . Hy* under the transformation in question, and at first sight this destroys
+the required invariance, since the operator 8* is not the same as —8. It must
+be remembered, however, that the wave function is in reality a contravariant
+spinor w*“, which has the complex conjugate y*“* transformed as a
+covariant spinor (see §60). The spinor yf,... is contravariant. Using
+(57.4) and (57.5) to find the components (§.Hy)* and expressing them in
+terms of yf, , we can see that under time reversal a Schrédinger’s
+equation for the yf, is obtained which has the same form as the original
+equation for the y**
+§112. Motion in a uniform magnetic field
+Let us determine the energy levels of a particle in a constant uniform
+magnetic field (L. D. Landau 1930). The vector potential of the uniform
+field is conveniently taken here not in the form (111.7), but as
+Az = -Hy, Ay = A, =0 (112.1)
+(the z-axis being taken in the direction of the field’
+The Hamiltonian then becomes
+1 ts . bv b2
+R= gy beteH oleh + +5 — (ule). (112.2)
+First of all, we notice that the operator §, commutes with the Hamiltonian,
+since the latter does not contain the operators of the other components of the
+spin. This means that the z-component of the spin is conserved, and there-
+fore that f, can be replaced by the eigenvalue sz = o. Then the spin depen-
+dence of the wave function becomes unimportant, and y in Schrédinger’s
+equation can be taken as the ordinary coordinate function. For this function
+we have the equation
+al (82+) +By?+ pt y—Hony = Ey. (112.3)
+The Hamiltonian of this equation does not contain the coordinates x and z
+explicitly. The operators pz and , (of differentiation with respect to x and z)
+therefore also commute with the Hamiltonian, i.e. the x and z components of
+the generalized momentum are conserved. We accordingly seek y in the form
+yp = etIMa,24P2y(y), (112.4)

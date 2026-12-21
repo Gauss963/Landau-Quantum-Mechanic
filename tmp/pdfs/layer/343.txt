@@ -1,0 +1,38 @@
+326 The Diatomic Molecule §84
+A(r)n. §, which is proportional to the projection n. § of the spin operator
+on the axis of the molecule. Next we average this operatar with respect
+to the rotation of the molecule, taking the direction of the spin vector
+to be arbitrary; then n.S=f.8. The mean value fi is a vector which,
+from considerations of symmetry, must have the same direction as the
+“vector” K, the only vector which characterizes the rotation of the molecule.
+Thus we can write
+fi = constant xR.
+The coefficient of proportionality is easily determined by multiplying both
+sides of this equation by R; noting that the eigenvalues of n . K and K? are
+respectively A (see (82.4)) and K(K + 1), we find
+n.§ = AR.8/K(K+1).
+Finally, the eigenvalue of the product K . S, according to the general formula
+(31.3), is
+K.S =U U+1)—K(K+1)—S(S+1)}. (84.4)
+As a result, we arrive at the following expression for the required mean
+value of the energy of the spin-axis interaction:
+A(AL JJ +1)— S(S+1)—K(K+1)]/2K(K+1)
+= AMT —S)(J+S+1)\/2K(K+1)—44()A.
+This exp.ession must be added to the energy (84.2). The term }A(r)A, being
+independent of K and J, can be included in U(r), so that we have finally for
+the effective potential energy the expression
+Ur(r) = U(r) + B()K(K+1)+ AAJ —S)J+S41)/2K(K+1). (84.5)
+An expansion in powers of £ = r—r, gives, in the usual manner, an expres-
+sion for the energy levels of the molecule in case b:
+E = Ue+fiuev+4)-+BeK(K+1)+AeA(J—S)J+S+1)/2K(K+1). (84.6)
+As has been pointed out in the previous section, the spin-orbit interaction
+for & terms does not give a multiplet splitting in the first approximation, and
+to determine the fine structure we must take into account the spin-spin
+interaction, whose operator is quadratic with respect to the spins of the elec-
+trons. Weare at present interested not in this operator itself, but in the result
+of averaging it with respect to the electron state of the molecule, as was done
+for the operator of the spin-orbit interaction. It is evident from considera-
+tions of symmetry that the required averaged operator must be proportional
+to the squared projection of the total spin of the molecule on the axis, i.e.
+it can be written in the form
+a(r) (8.0), (84.7)

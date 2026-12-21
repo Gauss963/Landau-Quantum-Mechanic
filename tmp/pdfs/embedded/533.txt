@@ -1,0 +1,58 @@
+516 
+Elastic Collisions 
+§126 
+(where k' = kn' is the wave vector of the particle after scattering). Compar­
+ing this with the scattering amplitude given by formula (123.3), we find for 
+the latter the expression 
+f=~^!
+Ue~
+iqrdv' 
+( ΐ 2 6· 4 ) 
+where we have renamed the variable of integration and introduced the vector 
+q = k ' - k , 
+(126.5) 
+whose absolute magnitude is 
+q = 2 * s i n i 0 , 
+(126.6) 
+θ being the angle between k and k', i.e. the scattering angle. 
+Finally, squaring the modulus of the scattering amplitude, we have the 
+following expression for the cross-section for scattering into the solid angle 
+element do: 
+m
+2 
+Λ 
+| 2 
+da = 
+I Cfc-<«W 
+do. 
+(126.7) 
+We see that the scattering with a momentum change hq is determine
+A by the 
+squared modulus of the corresponding Fourier component of the field U. 
+Formula (126.7) was first obtained by M. Born (1926). In the theory of 
+collisions, the approximation considered here is often called the Born approxi­
+mation. 
+It may be noted that, in this approximation, the relation 
+/(k,k')=/*(k\k) 
+(126.8) 
+holds between the amplitudes of the direct and inverse scattering processes, 
+i.e. processes differing by the interchange of the initial and final momenta, 
+without the change of sign such as occurs in time reversal. Thus another 
+symmetry property, in addition to the reciprocity theorem (125.12), appears 
+in scattering. This property is closely related to the smallness of the scatter­
+ing amplitudes in perturbation theory, and follows immediately from the 
+unitarity condition (125.8) if we neglect the integral term quadratic in /.f 
+Formula (126.7) can also be obtained by another method (which, however, 
+does not determine the phase of the scattering amplitude). We can start 
+from the general formula (43.1), according to which the transition probability 
+f Hence it is clear that this property no longer holds in even the second approximation of 
+perturbation theory*. This will be proved directly in §130; cf. (130.13). 
+φα): 
+m eikR* Γ 
+~ 
+UWW>* 
+dV 
+2πΛ
+2 
+Ro 
+J 

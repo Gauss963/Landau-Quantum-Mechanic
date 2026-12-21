@@ -1,0 +1,73 @@
+66 
+Schrodinger's Equation 
+§22 
+υ(χ) 
+(hi 
+u% 
+a 
+χ 
+FIG. 2 
+while in the region χ > a 
+φ = 
+Cje—*, 
+where « t = 
+V[(2m/7i2)(Ut-E)]. 
+Inside the well (0 < * < a) we look for 0 in the form 
+φ « c sin(A*+ δ), 
+where A = 
+V(2mE/hl). 
+T h e condition of the continuity of φ'/ψ at the edges of the well gives the equations 
+k cot δ * κ, = v'ttfm/A*)^-**], Α α>ι(Α*+δ) - 
+- - Λ '[(2ιιι;Λ»)ί/,-Α»], 
+or 
+sin δ = AA/Y(2mt/.), ίίη(Α*+δ) = 
+-kh>v'{lmVt). 
+Eliminating δ, we obtain the transcendental equation 
+ha = n7r-sin-|[A/2/\/(2mLf
+1)]-sin-I[A/i/\/(2ml/t)] 
+(1) 
+(where η — 1, 2, 3 
+and the values of the inverse sine are taken between 0 and \n)t 
+whose 
+roots determine the energy levels Ε 
+A*A*/2m. For each η there is in general one root; 
+the values of n number the levels in order of increasing energy. 
+Since the argument of the inverse sine cannot exceed unity, it is clear that the values of k 
+can lie only in the range from 0 to y/ilmUJH*). 
+T h e left-hand side of equation (1) increases 
+monotonically with A, and the right-hand side decreases monotonically. 
+Hence it is neces­
+sary, for a root of equation (1) to exist, that for A — V(2mC71/As) the right-hand side should 
+be less than the left-hand side. 
+In particular, the inequality 
+«\'(2mi/,)/A >*»-Μη-ν(ί/ι/1/β). 
+<2) 
+which is obtained for η — 1, is the condition that at least one energy level exists in the well. 
+We tee that for given and unequal Ult 
+U% there are always widths a of the well which are so 
+small that there is no discrete energy level. 
+For Ul — U9t the condition (2) is evidently always 
+satisfied. 
+For Ui — U% se U9 (a symmetrical well), equation (1) reduces to 
+sin->[/iA,Y(2mt/0)] = $(«π-Α«7). 
+(3) 
+Introducing the variable £ — \kat 
+we obtain for odd η the equation 
+co$f = ± y i , where γ = (A/eh/(2/ml70), 
+(4) 
+and those roots of this equation must be taken for which tan f > 0. 
+For even n we obtain 
+the equation 
+sin ξ = ±γξ, 
+(5) 
+and we must take those roots for which tan ζ < 0. 
+T h e roots of these two equations deter­
+mine the energy levels Ε » 2£ ,A 2/rae f. T h e number of levels is finite when γ φ 0. 
+In particular, for a shallow well in which 17ο <ζ h2jma2, 
+we have y ^> 1 and equation (5) 
+has no root. 
+Equation (4) has one root (with the upper sign on the right-hand side), 
+ξ S 1/y — \Ι2γ*. T h u s the well contains only one energy level, 
+EQ S 
+l / 0- ( ! ~ . 2 / 2 A 2 ) i / o 2, 
+which is near the top of the well. 

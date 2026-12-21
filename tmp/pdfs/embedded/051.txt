@@ -1,0 +1,52 @@
+34 
+Energy and Momentum 
+§11 
+By means of the matrix representation of operators we can prove the 
+theorem mentioned in §4: if two operators commute with each other, they 
+have their entire sets of eigenfunctions in common. 
+Let / and g be two 
+such operators. 
+From fg = gf and the matrix multiplication rule (11.12), 
+it follows that 
+^fmkgkn 
+= 
+^gmkfkn-
+If we take the eigenfunctions of the operator / as the set of functions ψη with 
+respect to which the matrix elements are calculated, we shall have fmh 
+= 0 
+for m Φ k% so that the above equation reduces to fmmgmn 
+= gmnfnn, 
+or 
+gmn(fm-fn) 
+= 
+0. 
+If all the eigenvalues fn of the quantity / are different, then for all m Φ η we 
+have /m—fn φ 0, so that we must have gmn = 0. 
+Thus the matrix gmn 
+is 
+also diagonal, i.e. the functions φη are eigenfunctions of the physical quantity 
+g also. If, among the values / n, there are some which are equal (i.e. if there 
+are eigenvalues to which several different eigenfunctions correspond), then 
+the matrix elements gmn 
+corresponding to each such group of functions φη 
+are, in general, different from zero. 
+However, linear combinations of the 
+functions φη which correspond to a single eigenvalue of the quantity / are 
+evidently also eigenfunctions of / ; one can always choose these combinations 
+in such a way that the corresponding non-diagonal matrix elements gmn are 
+zero, and thus, in this case also, we obtain a set of functions which are 
+simultaneously the eigenfunctions of the operators / and g. 
+T h e following formula is isefulin applications: 
+(dHldX)nn 
+= dEnldX, 
+(11.16) 
+where Λ is a parameter on which the Hamiltonian /? (and therefore the 
+energy eigenvalues En) depends. It is proved as follows. 
+Differentiating 
+the equation (ίϊ-Εη)φη 
+= 0 with respect to λ and then multiplying on the 
+left by φη*, we obtain 
+On integration with respect to q, the left-hand side gives zero, since 
+the operator Η being Hermitian. T h e right-hand side gives the required 
+equation. 
+A widely used notation (introduced by Dirac) in recent literature is that 

@@ -1,0 +1,39 @@
+§51 Calculation of the quasi-classical matrix elements 185
+In the expression (2), the first term represents the incident wave, and the second the reflected
+wave (the direction of propagation of a wave is that in which its phase increases). The
+relation between A and B can be found by using the fact that in this case the asymptotic
+expression for ¥ is valid in the whole of a sufficiently distant region of the plane of the complex
+variable ¢. Let us follow the variation of the function (1) as we go round a semicircle of large
+radius p in the upper half-plane’ of €:
+£ = peleag? = p2(—sin 26 + i cos 24),
+with ¢ varying from 0 to . As a result of traversing this semicircle, the function (1) becomes
+the second term in (2), with coefficient
+Am Bette? mw -iB-™; (3)
+in the part of the path (}7 < ¢ < m) where the modulus |e‘/4] is exponentially large, the
+exponentially small quantity which should give the first term in (2) is lost.t
+With the normalization of the incident wave chosen in (2), the condition of conservation of
+number of particles is
+|Al2+/B)? = 1. (4)
+From (3) and (4) we find the required transmission coefficient:
+D = (Bit = 1/(1+e-2**)
+This formula holds for any E. If the energy 1s large and negative, it gives D = e-*!€!
+in accordance with formula (50.5). For E > 0, the quantity
+R=1-D= 1+
+is the coefficient of reflection above the barrier.
+§51. Calculation of the quasi-classical matrix elements
+A direct calculation of the matrix elements of any physical quantity f with
+respect to the quasi-classical wave functions presents great difficulty. We may
+suppose that the energies of the states between which the matrix element is
+calculated are not close to each other, so that the element does not reduce to
+the Fourier component of the quantity f (§48). The difficulties arise because,
+owing to the fact that the wave functions are exponential (with a large imagin-
+ary exponent), the integrand oscillates rapidly.
+We shall consider a one-dimensional case (motion in a field U(x)), and sup-
+pose for simplicity that the operator of the physical quantity is merely a func-
+tion f (x) of the coordinate. Let yy and yz be the wave functions correspond-
+ing to some values E, and E, of the energy of the particle (with E, > E,,
+Fig. 17); we shall suppose that y, and y, are taken real. We have to calculate
+the integral
++ The passage through the lower half-plane to determine A would be unsuitable, since
+on the part of the path (—» < ¢ < —$n) that adjoins its left-hand end (where ¢ is given
+by (2)), the term in et" is exponentially small in comparison with e~¥*.

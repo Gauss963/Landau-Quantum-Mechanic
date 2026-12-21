@@ -1,0 +1,62 @@
+312 
+The Diatomic Molecule 
+§81 
+t Some of them nevertheless form stable compounds with fluorine and oxygen. 
+These 
+valencies may be due to a transfer of electrons from the outermost complete shell to the 
+incomplete j ox d states, whose energies are comparatively near. 
+There is also an attraction which occurs in the interaction of an inert gas atom with an 
+excited atom of the same element. 
+This is due to the doubling in the number of possible 
+states obtained on bringing together two atoms, if these atoms are of the same element but 
+in different states (see §80). The transition of the excitation from one atom to the other here 
+replaces the exchange interaction which brings about the ordinary valency. 
+The molecule 
+H e 2 is an example of such a molecule. 
+The same type of bond occurs in molecular ions 
+composed of two similar atoms (for instance, H 2
++) . 
+Although the excitation energy of this state is comparatively high, the 
+excited atom can still form a stable compound. 
+Accordingly, the elements of 
+the fifth group behave as both tervalent and quinquevalent elements (thus, 
+nitrogen is tervalent in N H 3 and quinquevalent in H N 0 3) . 
+In the sixth group of elements, the spin is 1 in the ground state (configura-
+tion J 2/ ) 4) , so that the atom is bivalent. The excitation of one of the/) electrons 
+leads to a state s^h' 
+of spin 2, while the excitation of an s electron in addition 
+gives a state sp3s'p' of spin 3. 
+In both excited states the atom can enter into 
+stable molecules, and accordingly exhibits valencies of 4 and 6. The first 
+element of the sixth group (oxygen) shows only the valency 2, while the sub-
+sequent elements show higher valencies also (thus, sulphur in H 2S, S 0 2, S 0 3 
+is respectively bivalent, quadrivalent and sexivalent). 
+In the seventh group (the halogen group), the atoms are univalent in the 
+ground state (configuration s2pb
+y spin S = £). They can, however, enter into 
+stable compounds when they are in excited states having configurations 
+s2p*s\ s2p2s'p', sp3s'p'2 with spins 3/2, 5/2, 7/2 and valencies 3, 5, 7 respec-
+tively. 
+The first element in the group (fluorine) is always univalent, but the 
+subsequent elements also exhibit the higher valencies (thus, chlorine in HC1, 
+HC10 2, HC10 3, HC10 4 is respectively univalent, tervalent, quinquevalent 
+and septivalent). 
+Finally, the atoms of the elements in the group of inert gases have com-
+pletely filled shells in their ground states (so that the spin S = 0), and their 
+excitation energies are high. Accordingly, the valency is zero, and these 
+elements are chemically inactive,*)* 
+The following general remark should be made concerning all these discus-
+sions. The assertion that an atom enters into a molecule with a valency per-
+taining to an excited state does not mean that, on moving the atoms apart to 
+large distances, we necessarily obtain an excited atom. It means only that the 
+distribution of the electron density in the molecule is such that, near the 
+nucleus of the atom in question, it is close to that in the isolated and excited 
+atom; but the limit to which the electron distribution tends as the distance 
+between the nuclei is increased may correspond to non-excited atoms. 
+When atoms combine to form a molecule, the completed electron shells in 
+the atoms are not much changed. 
+The distribution of the electron density 
+in the incomplete shells, on the other hand, may be considerably altered. 
+In 
+the most clearly defined cases of what is called heteropolar binding, all the 
+valency electrons pass over from their own atoms to other atoms, so that we 

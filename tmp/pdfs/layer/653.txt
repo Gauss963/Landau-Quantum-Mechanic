@@ -1,0 +1,39 @@
+636 Inelastic Collisions §149
+Commuting * and / gives (in the present case, f~ is the sameas/)/ f--f-f =
+-thZ/m, so thatt
+X Non = ¥ (2m/ePh?)(En — Eo)|<n|dz|0>|? = Z. (149.10)
+The quantities No, are called the oscillator strengths for the corresponding
+transitions.
+We introduce some mean energy J of the atom, defined by the formula
+logI = = Non log(En—Eo)/= Non
+= (1/2) E Non log(En—Eo)- (149.11)
+Then, using (149.10), we can rewrite formula (149.8) in the form «(go) =
+(4 Ze4/mv?) log(gohv/I). Adding this to (149.9), we have finally
+«(q1) = (47 Zet/mv®) log(qiho/!). (149.12)
+Only one constant characterizing the atom concerned appears in this
+formula.}
+Expressing q, in terms of the scattering angle $, by means of g, =‘mv9,/h,
+we obtain the effective retardation in scattering through all angles 9 < 9,:
+(91) = (42 Zet/mv®) log(mv?9,/I). (149.13)
+If q@5 > 1 (i.€.9, > v/v), we can express x as a function of the greatest
+amount of energy that can be transferred from the incident electron to
+the atom. We have shown in the previous section that, for gay > 1, the atom
+is ionized, almost all the momentum fiq and energy being given to one atomic
+electron. Hence fig and ¢ are related by being the momentum and energy
+of an electron, i.e. by ¢ = h2q?/2m. Substituting in (149.12) 9:2 = 2mey/h?,
+we obtain the effective retardation in collisions where the energy transfer is
+e<q:
+K(€1) = (20 ZeA/mv®) log(2meyv2/I?). (149.14)
+In conclusion, we may make the following remark. The energy levels of the
+discrete spectrum of an atom mainly involve excitations of a single
+(outer) electron; the excitation of even two electrons usually requires an
+“t The remark made concerning (149.5) applies to this relation also.
+1 For hydrogen, J = 0:5Smet/ht = 14-9 eV. For heavy atoms we should expect to get good
+accuracy on calculating the constant J by the Thomas-Fermi method. It is easy to establish
+how the values of J thus calculated will depend on Z. In the quasi-classical case, the eigen-
+frequencies of the system of particles correspond to the differences of the energy levels. The
+mean eigenfrequency of the atom is of the order of v/ay; hence we can deduce that J ~ hvlay.
+‘The velocities of the atomic electrons in the Thomas-Fermi model depend on Z as Z¥3,
+while the dimensions of the atom vary as Z~*/, Thus we find that J should be proportional
+to Z: J = constant x Z. From experimental results it can be found that the constant is of the
+order of magnitude of 10 eV.

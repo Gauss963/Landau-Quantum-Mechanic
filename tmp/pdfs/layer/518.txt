@@ -1,0 +1,48 @@
+§122 Hyperfine structure of molecular levels 501
+Sotution. The vector potential and the magnetic field strength due to the magnetic
+moment » of the nucleus are
+Aw HEE gy Sawn) — 9
+7
+’ a
+(div A = 0). Using these expressions, we can write the interaction operator in the form
+Waste » M2084 3@0)n-
+ZAB+ mid Fall +3(@.a)n-4.
+After averaging over state with a given value of j, the expressiun in the brackets is in the
+direction of j. We can therefore write
+Dy = Maki} +38-aKn.J) -2. jl j+1).
+‘The mean value of mnz has been calculated in §29, Problem. Using this and taking eigen-
+values, we find
+[Lie MD COVED) Hii +1),
+2upe
+i (2/=1X21+3)
+whence, after a simple calculation, we have finally
+wa Kl+1) 73,
+eae RE,
+where F = j+i, andj = /+4. The averaging of r-? is with respect to the radial part of the
+electron wave function.
+PROBLEM 2. Determine the Zeeman splitting of the components of the hyperfine structure
+of an atomic level (S. A. Goudamit and R. F. Bacher 1930).
+SotuTION. In formula (113.4) (the field being assumed so weak that the splitting which
+it causes is small in comparison with the hyperfine structure intervals), the averaging must
+be effected not only with respect to the electron state but also with respect to the directions
+of the nuclear spin. From the first averaging we get AE = pyagyJeH, with the same gy
+(113.7). The second averaging gives, analogously to (113.5),
+Ji = (J. F)Mp/F*.
+‘Thus we have finally
+FF ++ J+
+2F(F+1)
+1
+DE = wagrHHMr, gr = gs +),
+§122. Hyperfine structure of molecular levels
+The hyperfine structure of the energy levels of molecules is similar to that
+of the atomic levels.
+In the great majority of molecules the total electron spin is zero. The main
+source of the hyperfine splitting of the levels is then the quadrupole inter-
+action of the nuclei and the electrons; here, of course, only those nuclei
+participate in the interaction whose spin # is neither 0 nor }, since otherwise
+their quadrupole moment is zero.
+On account of the comparative slowness of the motion of the nuclei in the
+molecule, the averaging of the quadrupole interaction operator with respect
+to the state of the molecule is effected in two stages: first we must average
+with respect to the electron state for fixed nuclei, and then with respect to
+the rotation of the molecule.

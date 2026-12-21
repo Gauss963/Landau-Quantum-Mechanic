@@ -1,0 +1,47 @@
+§113 An atom in a magnetic field 469
+In the absence of a magnetic field, the term is a doublet, the distance between the com-
+ponents being « = A(L+4); see (72.6). We take the lower of these levels as the origin of
+energy. Then the final formulae for the levels in the magnetic field are
+E = ¢tyoH(L+1) for M = 4(L+4),
+= JetuaHM + V (e+ put?) + ua Me(2L + I),
+M=L-
+-L+h.
+For usH/«€1 we have
+E> = c+ pa Ul.+ W)i(2L+1), E> = wo. 20/2141),
+in accordance with formulae (113.6), (113.7) (in which we must put S = 4, J = L+}).
+For wsH/«>1 we have
+Me
+2L+1
+Et = waH(Mt})+$er Me,
+in accordance with (113.14).
+Prosiem 2. Determine the Zeeman splitting for the terms of a diatomic molecule in
+case a.
+Sovurion. The magnetic moment arising from the motion of the nuclei is very small in
+comparison with the magnetic moment of the electrons. Hence the perturbation due to the
+magnetic field can be written for the molecule as for a system of electrons, i.e. in the form
+used previously: V = yaH . (L+2S), where L, S are the electron orbital and spin angular
+momenta.
+‘Averaging the perturbation with respect to the electron state, we have in case a
+palin \ +22) = pabln(2Q-.\).
+‘The mean value of mz with respect to the rotation of the molecule is the ¢‘agonal matrix
+element
+Mind JMy = QM +1).
+where M = My; the matrix element is calculated from the reduced matrix element given by
+(87.4) with J and Q in place of K and A. Thus the required splitting is
+(20 = A)
+= M—————.
+AE = pal
+Prosiem 3. The same as Problem 2, but for case 0.
+Souution. The diagonal matrix elements <AKJ|V|AKJ> which determine the required
+splitting could be calculated from the general rules given in §87. However, it 1s simpler and
+more comprehensible to perform the calculation as follows. Averaging the perturbation
+operator with respect to the orbital and electron’ states, we obtain
+peH( An, +2582)
+(the spin operator is unaffected by this averaging). Next, we average with respect to rotation
+of the molecule; the mean value of n, is given by formula (87.4), and so we have
+paH[{\2/K(K+1)}R+ 283)
+Lastly, we average with respect to the spin wave function ; after the whole averaging, the mean
+values of the vectors must be directed parallel to the total angular momentum J, which is the
+only conserved vector. Hence we have (cf. (113.5))
+eH ft ’
+Tee Keen 3428-4]

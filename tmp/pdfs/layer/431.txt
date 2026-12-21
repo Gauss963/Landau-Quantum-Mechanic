@@ -1,0 +1,42 @@
+414 Polyatomic Molecules §103
+‘THE SYMMETRICAL TOP
+There is also no difficulty in calculating the energy levels in the case where
+only two of the moments of inertia of the top are the same: J, = Ig # Ic.
+This holds for molecules having one axis of symmetry of order above the
+second. The Hamiltonian (103.1) takes the form
+A= RS E+J,)/2at hf e/e
+= mpatatim(2—7) Te. (103.5)
+Ie Ih
+Hence we see that, in a state with given values of / and &, the energy is
+E= autnsin(a 7a, (103.6)
+2I4 Ic Ia.
+which determines the energy levels of a symmetrical top.
+The degeneracy with respect to values of k which occurred for a spherical
+top is here partly removed. The values of the energy are the same only for
+values of k differing in sign alone, corresponding to opposite directions of
+the angular momentum relative to the axis of the top. Thus the energy
+levels of a symmetrical top are (for k # 0) doubly degenerate.
+The stationary states of a symmetrical top are thus described by three
+quantum numbers: the angular momentum / and its components along the
+axis of the top (J; = &) and along the z-axis fixed in space (Jz = M); the
+energy of the top is independent of the last of these. The simultaneous
+measurability of the angular momentum and its components along an axis
+fixed in space and along an axis rigidly attached to a physical systemt
+follows since the operators J2 and J; commute not only with each other but
+also with the operator J, = J.n, where n is a unit vector along the ¢-axis.
+This is easily shown by direct calculation, but is also obvious a priori: the
+angular momentum operator is that of an infinitesimal rotation, and the
+scalar product J. n of two vectors fixed to the top is invariant under any
+rotation of the coordinate axes.
+The determination of the wave functions of the stationary states of a
+symmetrical top therefore amounts to finding the common eigenfunctions
+of the operators J, fz and J;. This is in turn mathematically dependent on
+the law of transformation of the angular momentum eigenfunctions under
+finite rotations. With a change in the notation for the quantum numbers, we
+can write this law (58.7) as
+dum = & DGX(a, B, yar. (103.7)
+We shall take Yyas to be the wave function of a state of the top described in
+terms of the fixed coordinates x, y, z, and the yy, to be the wave functions of
+states described in terms of the axes , n, { attached to the top. In coordinates
++ Not to be confused with the components (not simultaneously measurable) along two axes
+fixed in space.

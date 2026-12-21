@@ -1,0 +1,42 @@
+§ll4 Spin in a variable magnetic field 471
+here we write out only the part of the Hamiltonian that depends on the spin.
+In a uniform field, this operator does not contain the coordinates ex-
+plicitlyt. Hence the wave function of the particle falls into a product of a
+coordinate and a spin function. Of these, the former is simply the wave
+function of free motion; in what follows, we shall be interested only in the
+spin part. We shall show that the problem of a particle with any angular
+momentum s can be reduced to the simpler problem of the motion of a
+particle of spin $(E. Majorana). To do this, it is sufficient to use the method
+which we have already employed in §57. That is, instead of one particle of
+spin s, we can formally introduce a system of 2s “particles” of spin 4. The
+operator & is then represented as a sum = &, of the spin operators of these
+“particles”, and the wave function as a product of 2s spinors of rank one. The
+Hamiltonian (114.1) then falls into the sum of 2s independent Hamiltonians:
+A=SA,, Ag = —(u/s)H. $4, (114.2)
+so that the motion of each of the 2s “‘particles” is determined independently of
+the others. When this has been done, we need only reintroduce the com-
+ponents of an arbitrary symmetrical spinor of rank 2s in place of the products
+of components of 2s spinors of rank one.
+PROBLEMS
+Prosem 1, Determine the spin wave function for a neutral particle of spin ¢, in a uni-
+form magnetic field which is constant in direction but varies in absolute magnitude
+according to an arbitrary law H = H(1).
+Souution. The wave function is a spinor y* satisfying the wave equation
+thopret = —2wH. Ayr (1)
+Taking the direction of the field as the z-axis, we can write this equation in spinor com-
+ponents:
+thegdt = -pHy', — idagt/et = pHyt
+Hence
+# = celtuinr| Hat, G8 = cge7uinnf Hat,
+The constants ¢,, c, must be determined from the initial conditions and from the normaliza-
+tion condition | ¥1/*+| ¥41? = 1.
+Prostem 2. The same as Problem 1, but for a uniform magnetic field constant in absolute
+magnitude, whose direction rotates uniformly, with angular velocity w, around the z-axis and
+at an angle 8 to it.
+Souution. The magnetic field has the components
+H, = Hsin @ cos wt, Hy = Hsin 6 sin wt, H, = Hos 6,
++ These arguments can also be applied to the case where any particle (charged or not)
+moves in a non-uniform magnetic field, if its motion can be regarded as quasi-classical. The
+magnetic field, which varies as the particle moves along its path, can then be regarded simply
+as a function of time, and we can apply the same equations to the variation of the spin wave
+function.

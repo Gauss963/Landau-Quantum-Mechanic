@@ -1,0 +1,36 @@
+92 Angular Momentum §29
+Next, using (27.12), we write
+LY mer = (lon Yim
+= v{l—m)(14m+1)] Yin:
+A repeated application of this formula gives
+V{(t—m)'(1-++-m)}¥im = ((2))!- (Lr Yn
+The right-hand side of this equation is easily calculated by means of the
+expression (26.15) for the operator 1. We have
+LLy(O)etme] = ef'm-1¢ sint-m9 d(f sin™)/d(cos 6).
+A repeated application of this formula gives
+(L)™e60,, = ef sin-™6 di-™(sin! 8. @,,)/d(cos 6)-™.
+Finally, using these relations and the expression (28.10) for Oy, we obtain
+the formula
+Orn(6) = (—i9, |
+which is the same as (28.5).
+een 1 nt, (28.11)
+2(l—m)!_ 24 sin”@ d(cos 6)-"
+§29. Matrix elements of vectors
+Let us again consider a closed system of particles;+ let f be any scalar
+physical quantity characterizing the system, and f the operator corresponding
+to this quantity. Every scalar is invariant with respect to rotation of the
+coordinate system. Hence the scalar operator f does not vary when acted
+on by a rotation operator, i.e. it commutes with a rotation operator. We know,
+however, that the operator of an infinitely small rotation is the same, apart
+from a constant factor, as the angular momentum operator, so that
+tf Ly =0. (29.1)
+From the commutability of / with the angular momentum operator it
+follows that the matrix of f with respect to transitions between states with
+definite values of L and M is diagonal with respect to these suffixes. More-
+over, since the specification of M defines only the orientation of the system
+relative to the axes of coordinates, and the value of a scalar is independent of
+this orientation, we can say that the matrix elements (n'LM| f |nLM) are
+independent of the value of M; n conventionally denotes all the quantum
+numbers other than L and M which define the state of the system. A formal
++ All the results in this section are valid also for a particle in a centrally symmetric field
+(and in general whenever the total angular momentum of the system is conserved).

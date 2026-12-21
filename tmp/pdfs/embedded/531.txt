@@ -1,0 +1,58 @@
+514 
+Elastic Collisions 
+§ 12 Γ> 
+This formula can also be derived directly from the expression (123.15), 
+according to which \2ikfi + 1|
+2 = 1. T h e optical theorem (125.9) is also easily 
+deduced directly from formulae (123.11) and (123.12) for the case of scatter­
+ing in a central field. 
+Rewriting (125.14) as im(l///) = 
+we see that the amplitude fi must 
+have the form 
+/. = l / f e - Λ ) , 
+(125.15) 
+wheregi = gi(k) is a real quantity; it is related to the phase δ* by 
+gi = A cot δι. 
+(125.16) 
+We shall several times make use of this formula for the amplitude. 
+Let us examine (for scattering in a central field) the relation between the 
+scattering operator defined above and the quantities which appear in the 
+theory given in §123. 
+Since the orbital angular momentum is conserved in a central field, the 
+scattering operator commutes with the angular momentum operator. 
+In 
+other words, the S matrix is diagonal in the / representation, and since the 
+operator § is unitary its eigenvalues must have unit modulus, i.e. must be of 
+the form e
+2i6i 
+with real δ/. It is easy to see that these quantities are the same 
+as the phase shifts of the wave functions, so that the eigenvalues of the 5 -
+matrix are the quantities Si defined in (123.10). T h e eigenvalues of the 
+o p e r a t o r / = ( . § - l)/2z£ are the partial amplitudes (123.15). For, if we take 
+P/(cos Θ) as the function F(n) (so that F ( - n ) = P / ( - c o s θ) = 
+( - Ι ) ' Ρ Ϊ 
+(cos 0)), the wave function (125.3) must be the solution of Schrodinger's 
+equation represented by a term in the sum (123.9). Thus §Pi(cos 
+Θ) = 
+SiPi(cos 
+Θ). 
+For a plane wave incident along the 2-axis, the function P(n) in (125.3) is 
+the delta function F = 45(1 — cos 0), where 0 is the angle between η and the 
+-z-axis, the delta function is defined as indicated in the second footnote to §124, 
+and the coefficient of it is so chosen as to give simply /(0) on substitution on 
+the right-hand side of the definition (125.5); 0 is now the angle between n ' 
+and the #-axis. Writing the delta function in the form (124.3): 
+F = 46(l-cos0) » f (2/+l)P,(cos0), 
+(125.17) 
+/-o 
+and applying the operator / to it, we find that the scattering amplitude has the 
+form (123.14), as it should. 
+Finally, we may add the following remark. Mathematically, the unitary 
+condition (125.8) signifies that not every specified function/ (η,η') can be the 
+scattering amplitude in some field. In particular, not every function /(0) can 
+be the scattering amplitude in some central field. From (125.13), a certain 
+relation must hold between its real and imaginary parts. 
+If we write 
+f (Θ) = | / | ^
+t e, then, when the modulus | / | is given for all angles, (125.13) 
+gives an integral equation from which the unknown phase a(0) can in principle 

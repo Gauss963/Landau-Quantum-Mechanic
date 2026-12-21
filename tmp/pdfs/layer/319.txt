@@ -1,0 +1,43 @@
+302 The Diatomic Molecule §79
+PROBLEM
+Effect the separation of variables in Schrédinger’s equation for the electron terms of the
+ion Hy~, using elliptic coordi
+SoucTion. Schrédinger's equation for an electron in the field of two protons at rest is
+(using atomic units)
+toa
+ave2(E+ —+ =) =0
+not
+The elliptic coordinates ¢, 7 are defined by
+fa(ntnR ae(n-niRi 166 <0, -16081,
+and the third coordinate ¢ is the angle of rotation about an axis passing through the two
+nuclei at a distance R apart. (See Mechanics, §48.) The Laplacian operator in these co-
+ordinates is
+4 1
+[ee nee e]+ 2
+8 RL gt aa) * RE
+Putting
+= XY (ne,
+we obtain for X and Y the equations
+z[e- oe }+( (ten +2RE+ 4- wa)*-%
+sle-"]+( ¥ERHA—A- ree
+where A is the separation parameter.
+Each electron term E(R) is described by three quantum numbers: A, and two “elliptical
+quantum numbers” mg, n, which determine the number of zeros of the functions X(f) and
+¥(n).
+§79. The intersection of electron terms
+The electron terms in a diatomic molecule, as functions of the distance r
+between the nuclei, can be represented graphically by plotting the energy as
+a function of r. It is of considerable interest to examine the intersection
+of the curves representing the different terms.
+Let U,(r), U;(r) be two different electron terms. If they intersect at some
+point, then the functions U, and U, will have neighbouring values near this
+point. To decide whether such an intersection can occur, it is convenient to
+put the problem as follows. Let us consider a point ry where the functions
+U,(r), U,{(r) have very close but not equal values (which we denote by E,, E,),
+and examine whether or not we can make U, and U, equal by displacing the
+point a short distance dr. The energies E, and E, are eigenvalues of the
+Hamiltonian A’, of the system of electrons in the field of the nuclei, which
+are at a distance r, from each other. If we add to the distance r, an increment
+8r, the Hamiltonian becomes Ay+P, where V = &r . 2Ag/ar is a small cor-
+rection; the values of the functions U,, U, at the point rotor can be regarded
+as eigenvalues of the new Hamiltonian. This point of view enables us to

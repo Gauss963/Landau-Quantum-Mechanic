@@ -1,0 +1,18 @@
+650 
+Inelastic Collisions 
+§152 
+The result isf 
+- f 
+Λο (log 2 - 1 ) . 
+t With the same condition KR0 > 1, the capture cross-section is 
+σ«ρι - w/?o2 + w/?O,'4k; 
+the integral (1) over the region p>R0 
+is calculated by means of (3), and that over the region 
+P<R0 
+gives nR0
+l. 
+This cross-section includes both capture of the whole deuteron and 
+capture of one nucleon with release of the other (stripping reaction). The cross-section for 
+the latter reaction is calculated as the impact area (averaged with respect to φά*) corresponding 
+to the incidence of only one nucleon on the shadow region, and is 
+(R. Serber 1947). 

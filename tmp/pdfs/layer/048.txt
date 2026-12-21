@@ -1,0 +1,39 @@
+§11 Matrices 31
+quantity f, and each of the fm(¢) is called the matrix element corresponding
+to the transition from state m to state n.t
+The dependence of the matrix elements /,,(¢) on time is determined (if
+the operator / does not contain the time explicitly) by the dependence of the
+functions , on time. Substituting for them the expressions (10.1), we find
+that
+Sam(t) = fameent, (11.3)
+where
+Gam = (Ex—En)/A (1.4)
+is what is called the transition frequency between the states n and m, and the
+quantities
+fam = | Uthn da (11.5)
+form the matrix of the quantity f which is independent of time, and which
+is commonly used.
+The matrix elements of the derivative f are obtained by differentiating the
+matrix elements of the quantity f with respect to time; this follows directly
+from the fact that
+fa f = BE an*anfan(t). (11.6)
+From (11.3) we thus have for the matrix elements of f
+Sam(t) = tnmfam(t) (11.7)
+or (cancelling the time factor e““«»! from both sides) for the matrix elements
+independent of time
+Cam = aman = (iM(En—En) fam (11.8)
+To simplify the notation in the formulae, we shall derive all our relations
+below for the matrix elements independent of time; exactly similar relations
+hold for the matrices which depend on the time.
+Fox the matrix elements of the complex conjugate f* of the quantity f we
+obtain, taking into account the definition of the Hermitian conjugate operator,
+(fam =f Untfttm da = [ taf *m da = f inf nt dg
+or
+(f°) nm = (fmn)®- (11.9)
+For real physical quantities, which are the only ones we usually consider,
+t The matrix representation of physical quantities was introduced by Heisenberg in 1925,
+before Schrédinger's discovery of the wave equation. “Matrix mechanics” was later de-
+veloped by M. Born, W. Heisenberg and P. Jordan.
+1 Because of the indeterminacy of the phase factor in normalized wave functions (see §2),
+the matrix elements fam (and fam(t)) also are determined only to within a factor of the form
+eq ~,), Here again this indeterminacy has no effect on any physical results.

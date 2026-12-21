@@ -1,0 +1,42 @@
+538 Elastic Collisions §131
+When perturbation theory is applicable, equation (130.9) is easily solved by
+iteration. In the first approximation, omitting the integral term, we have
+F(k,q) = —U(q—k). In the next approximation, we substitute this in the
+integral term; the scattering amplitude (130.12) is then found to be (with a
+slight change of notation)
+k")U(k’ —k) d3k”
+2—k'2 +10 (2m)8
+flan’) = -—% {ue 1 +38 | o
+ion } (130.13)
+with k = kn, k’ = kn’. The first term is the same as (126.4) in the first Born
+approximation; the second term shows the contribution of the second
+approximation to the scattering amplitude.t
+From (130.13) we have the result already mentioned in §126: even in the
+second approximation, the scattering amplitude does not have the symmetry
+property (126.8). At first sight it may seem that the integral term in (130.13)
+is also symmetrical with respect to interchange of the initial and final states.
+Actually, however, this symmetry does not exist, because the path of in-
+tegration and the direction of passage round the pole are altered when the
+complex conjugate expression is taken.
+§131. Scattering at high energies
+If the potential energy is not small compared with A2/ma? (a being as usual
+the range of action of the field), a situation can uccur where the energy of the
+particles undergoing scattering is so large that
+|U| <E~(h?/ma?)(ka)?, (131.1)
+yet the condition
+|U| 2(A2/ma2)ka = hola (131.2)
+holds; here it is, of course, assumed that
+ka> 1. (131.3)
+In such a case we have scattering of fast particles to which the Born approxi-
+mation is not applicable; neither of the conditions (126.1) and (126.2) is
+satisfied.
+To examine this case, we can use the expression for the wave function in
+the form (45.9):
+i
+b = eke F(t), F(t) = oo(-f Uds); (131.4)
+lv
+J.
++ This It can, of course, also be easily obtained without recourse to the momentum
+repres : the fact that the second-approximation formula differs from the first-
+approximation formula by the replacement of U(k’—k) by the expression in the braces in
+(130.13) is evident from a comparison of (43.1) and (43.6).

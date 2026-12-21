@@ -1,0 +1,43 @@
+§72 Fine structure of atomic levels 269
+where A is a constant characterizing a given (unsplit) term, i.e. depending
+on S and L but not on the total angular momentum J of the atom.t
+To calculate the energy of the splitting of a degenerate level, we must
+now solve the secular equation formed from the matrix elements of the
+operator (72.4). In this case, however, we already know the correct functions
+in the zeroth approximation, in which the matrix of Vsz is diagonal. These
+are the wave functions of states with definite values of the total angular
+momentum J. The averaging with respect to such a state involves replacing
+the operator §.L by its eigenvalues, which, according to (31.3), are
+LS = $U/(J+1)—L(L+1)—S(S+1)).
+Since the values of L and S are the same for all the components of a multiplet,
+and we are interested only in their relative position, we can write the energy
+of the multiplet splitting in the form
+t4J(J +1). (72.5)
+The intervals between adjacent components (with numbers J and J—1) are
+consequently
+AEs y-1 = AJ. (72.6)
+This formula gives what is called Landé’s interval rule (1923).
+The constant A can be either positive or negative. For A > 0 the lowest
+component of the multiplet level is the one with the smallest possible J, i.e.
+J = |L—S|; such multiplets are said to be normal. If A < 0, on the other
+hand, the lowest level of the multiplet is that with J = L+5S; these multi-
+plets are said to be inverted.
+It is easy to determine the sign of A for the normal states of atoms if the
+electron configuration is such that there is only one shell not completely
+filled. If this shell is not more than half filled, then according to Hund’s
+rule (§67) all n electrons in it have parallel spins, so that the total spin has
+the greatest possible value, S = 4n. Substituting in (72.2) sq = S/n and
+taking aq (which is the:same for all electrons in a given shell) outside the
+sum we obtain
+Dsu = (2/2S)8.L,
+ie. A = a/2S>0. If the shell is more than half full, we first add and sub-
++ In order to clarify the meaning of this operation, it may be noted that averaging in
+quantum mechanics has the general significance of taking the appropriate diagonal matrix
+element. A partial averaging consists in taking a set of matrix elements that are diagonal with
+respect to only some of the quantum numbers describing the state of the system. For example,
+in this case the averaging of the operator (72.2) denotes the construction of a matrix with
+elements (nM'1M’s|VulnMiMs_ with all possible Mz, M’z and Ms, M’s and diagonal with
+respect to all the other quantum numbers (the assembly of which we denote by n). Correspond-
+ingly, the operators § and L are to be regarded as matrices <:Ms|S|Ms> and (M'c|L| Mu.
+whose elements are given by (27.13). A similar device of stepwise averaging will be needed
+in several subsequent treatments.

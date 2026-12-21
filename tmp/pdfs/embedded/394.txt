@@ -1,0 +1,57 @@
+§94 
+Representations of groups 
+3 7 7 
+the representation with itself is given by the f
+2 functions φ^>^ and has the 
+characters 
+(XXX)(G) 
+= 
+b((G)]2. 
+This reducible representation can be at once decomposed into two represen­
+tations of smaller dimension (although these are, in general, themselves 
+reducible). One of them is given by the £ / ( / + l ) functions Φ^Η+ΦΗΦΟ 
+^
+E 
+other by the £/(/— 1) functions Φχ4Η—ΦϊΦ\> « # A; it is evident that the func­
+tions in each of these sets are transformed only into combinations of them­
+selves. T h e former is called the symmetric product of the representation with 
+itself, and its characters are denoted by the symbol [x
+2](G);the latter is 
+called the antisymmetric product, and its characters are denoted by {χ
+2} (G). 
+T o determine the characters of the symmetric product, we write 
+£(ΦχΦ*+ΦκΦχ) = Σ G HG m f c( ^ m- r " A m ^ i ) 
+ί,τη 
+Hence we have for the character 
+b(2](G) 
+= b 
+£k(GiiGkh+GikGki). 
+But Σ Gi{ = x(G), and Σ GikGki 
+= x(G
+2); 
+thus we finally obtain the 
+formula 
+lx2](G) 
+= hMG)]2+x(G*)}, 
+( 9 4 . 2 2 ) 
+which enables us to determine the characters of the symmetric product of a 
+representation with itself from the characters of the representation. In an 
+exactly similar manner, we find for the characters of the antisymmetric 
+product the formulaf 
+{X*}(G) - m&Y-xi<?)}' 
+( 9 4 . 2 3 ) 
+If the functions φί and φί are the same, we can evidently construct from 
+them only the symmetric product, formed by the squares φ{
+2 and the pro­
+ducts φιΦίο i Φ k. In applications, symmetric products of higher orders are 
+also encountered; their characters may be obtained in a similar manner. 
+An important property of direct products is the following. T h e decom­
+position of the direct product of two different irreducible representations into 
+irreducible parts contains the unit representation (and only once) only if 
+the representations multiplied together are complex conjugates. For real 
+representations, the unit representation is present only in the direct product 
+of an irreducible representation with itself, and is of course in the symmetric 
+part. In order to know whether the unit representation is present in the 
+t It is useful to note that, for representations of dimension 2, the characters {x*}(G) are 
+equal to the determinants of the linear transformations G, as can easily be shown by direct 
+calculation. 

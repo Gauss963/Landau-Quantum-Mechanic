@@ -1,0 +1,47 @@
+410 Polyatomic Molecules §102
+matrix elements always vanish. Thus the linear position of the nuclei in the
+molecule may be stable, even if the electron state is degenerate.
+A constructive general proof of the theorem is based on the following
+consideration (E. Ruch 1957). The degeneracy of electron states due to the
+symmetry of the configuration of the nuclei can exist only in point symmetry
+groups of the molecule which include at least one rotation (Cy) or rotary-
+reflection (Sy) axis of order n > 2. Then the wave functions of mutually
+degenerate states (i.e. the base functions of the corresponding representation
+D‘e)) include at least one for which the electron density p = |p|? = 2 is
+not invariant under rotations about this axis; the electric field due to the
+electrons, like the electron density, will not be symmetrical about the axis.
+In a (non-linear) molecule, there are equivalent nuclei, not on the axis,
+which move to one another's positions in the rotation C, or S,. Thus
+equivalent nuclei lie at points that are not equivalent as regards the electric
+field. But an equivalence of the equilibrium positions of charged particles
+in a field that is not required by the symmetry of the field is impossible, in
+the sense that it can only result from an unlikely coincidence.
+The systematic proof is a mathematical embodiment of this physical
+situation. We shall indicate the structure of the proof (E. Ruch and A.
+Schénhofer 1965).
+Let us consider (in a non-linear molecule) some nucleus @ that is not at
+the ‘‘centre”’ of the molecule (i.e. not at the fixed point for the transformations
+in its symmetry group) and not on the principal axis of symmetry, if any.t
+Let H be the set of all symmetry transformations of the molecule that leave
+the nucleus a fixed; H is a sub-group of the total symmetry group G of the
+molecule, and may be one of the point groups Ci, Cs, Cn, Cav. The trans-
+formations in G that are not in H move the nucleus a to the positions of other
+equivalent nuclei a’, a’’, ... ; let s be the number of nuclei in this set. It
+is evident that the order of the sub-group H is g/s, where g is the order of
+the whole group G (i.e. s is the index of the sub-group H in the group G).t
+The number sis certainly at least 3, since for the existence of an irreducible
+representation D(¢! with dimension exceeding unity it is necessary (as
+already mentioned) that there should be at least one axis of symmetry of
+higher than the second order, and the nucleus a is not on this axis, by the
+condition stated.
+The representation D(¢ of the group G is in general reducible with respect
+to the group H, which has a lower symmetry. Let us suppose that its de-
+composition into irreducible representations of H includes a representation
+d‘¢l) of dimension unity. This is given by an electron wave function y, one
+of the base functions of the representation D‘e). Since the dimension of
+d‘el) is unity, p = ¥? is invariant under all transformations in H, i.e. it gives
+a unit irreducible representation of this group.
++ By the principal axis we mean (in symmetry groups other than cubic and icosahedron)
+the axis Cy or Sn with >2.
+} All the elements of the group G can be divided into s cosets H, G'H, GH, ..., where G’,
+G’, ..., are the elements that move the nucleus a to a’, a,

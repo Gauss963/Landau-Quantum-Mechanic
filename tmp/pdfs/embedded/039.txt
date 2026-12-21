@@ -1,0 +1,61 @@
+22 
+The Basic Concepts of Quantum Mechanics 
+initial wave function of the whole system is the product 
+§7 
+Ψ(ϊ)Φο(ί). 
+(7.1) 
+Next, the apparatus and the electron interact with each other. 
+Applying the 
+equations of quantum mechanics, we can in principle follow the change of 
+the wave function of the system with time. 
+After the measuring process it 
+may not, of course, be a product of functions of ξ and q. 
+Expanding the 
+wave function in terms of the eigenfunctions Φ Λ of the apparatus (which 
+form a complete set of functions), we obtain a sum of the form 
+where the An(q) 
+are some functions of q. 
+T h e classical nature of the apparatus, and the double role of classical 
+mechanics as both the limiting case and the foundation of quantum mechanics, 
+now make their appearance. 
+As has been said above, the classical nature of 
+the apparatus means that, at any instant, the quantity g (the "reading of the 
+apparatus") has some definite value. 
+This enables us to say that the state 
+of the system apparatus + electron after the measurement will in actual fact 
+be described, not by the entire sum (7.2), but by only the one term which 
+corresponds to the "reading" gn of the apparatus, 
+It follows from this that An{q) 
+is proportional to the wave function of the 
+electron after the measurement. It is not the wave function itself, as is seen 
+from the fact that the function An(q) 
+is not normalized. It contains both 
+information concerning the properties of the resulting state of the electron 
+and the probability (determined by the initial state of the system) of the 
+occurrence of the nth "reading" of the apparatus. 
+Since the equations of quantum mechanics are linear, the relation between 
+An(q) 
+and the initial wave function of the electron Ψ(#) is in general given by 
+some linear integral operator: 
+with a kernel Kn{q, q') which characterizes the measurement process con­
+cerned. 
+We shall suppose that the measurement concerned is such that it gives a 
+complete description of the state of the electron. 
+In other words (see §1), 
+in the resulting state the probabilities of all the quantities must be indepen­
+dent of the previous state of the electron (before the measurement). Mathe­
+matically, this means that the form of the functions An(q) 
+must be determined 
+by the measuring process itself, and does not depend on the initial wave 
+function *¥(q) of the electron. 
+Thus the An must have the form 
+(7.2) 
+4.(ί)Φ·(0. 
+(7.3) 
+Ml) 
+= j 
+Κη(ς,9')Ψ(9·)άς', 
+An(q) = an<f>n(q), 
+(7.5) 
+(7.4) 
+Σ ^ η( ί ) Φ „ ( ί ) , 

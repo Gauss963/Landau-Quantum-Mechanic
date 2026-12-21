@@ -1,0 +1,38 @@
+184 The Quasi-Classical Case §50
+In well I, the function yo(—x) is vanishingly small in comparison with y4(x); in well II the
+opposite is true. The product yo(x)¥a(—x) is therefore vanishingly small everywhere, and
+the functions (1) are normalized so that the integrals of their squares over wells I and II
+are unity.
+Schrédinger's equations are
+bo" +(2m/M*)\(Ey— Ube = 0, yy"+(2mi/A*(E,— Up, = 0;
+we multiply the former by 4, and the latter by ¥o, subtract corresponding terms, and integrate
+over x from 0 to «, Bearing in mind that, for x = 0, 4, = V2 and ¥’ = 0, and that
+[vba fue =v2,
+v2
+we find . .
+E,—E, = —(A/m)yq(OWe'(0)-
+Similarly, we find for E,—E, the same expression with the sign changed. Thus
+E,—E, = (2h*/me(OWe (0).
+By means of formula (47.1), with the coefficient C from (48.3), we find that
+o if mit
+40) ~ dameml-a i a}, wo = S40),
+where vy = V(2(Uy—Es)/m). Thus
+oh iw
+E,-E, = Sel; fia «].
+where a is the turning point corresponding to the energy Ey; see Fig. 16.
+Prosiem 4. Determine the exact value of the transmission coefficient D for the passage
+of a particle through a parabolic potential barrier U(x) = —}kx! (supposing that D is not
+small) (E. C. Kemble 1935).t
+Sotution. Whatever the values of k and E, the motion is quasi-classical at sufficiently
+large distances |x|, with
+P= v[2m(E+ jhxt)) = xy (mk) + Ey(m/k)/x,
+and the asymptotic form of the solutions of Schrédinger's equation is
+= constant xettl'/agate-i/2,
+where we have introduced the notation
+€ = x(mh/hy, = (EVA) Y(m/h),
+We are interested in the solution which, as x + +40, contains.only a wave which has
+passed the barrier, i.e. is propagated from left to right. We put
+asx, f= Betitgie-t/2, (a)
+a8 x, bm eG) HIG Alle —€ (2)
++ The solution of this problem can also be applied to penetration sufficiently near the top
+of any barrier U(x) whose dependence on x near the maximum is quadratic.

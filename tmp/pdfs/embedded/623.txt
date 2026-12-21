@@ -1,0 +1,46 @@
+which gives formula (142.4) for σΓ. 
+T h e symmetry of the scattering process with respect to time reversal (the 
+reciprocity theorem) is given by the equation 
+Sfi 
+= St./., 
+(144.11) 
+or, what is the same thing, 
+/ft 
+= / . . / . · 
+(H4.12) 
+T h e symbols i* and / * denote states which differ from i and / b y a change 
+in the signs of the momenta and spin components of the particles ;f they are 
+said to be time-reversed 
+relative to the states i and / . The relations (144.11) 
+and (144.12) generalize formulae (125.11) and (125.12) for elastic scattering.! 
+Equation (144.12) leads to the following relation for the reaction cross-
+sections : 
+dafilpftdof 
+= d a i . / . / p t ^ c i . , 
+(144.13) 
+This expresses the principle of detailed balancing. 
+t For complex particles (atoms and nuclei) the "spin" is here to be taken as the total 
+intrinsic angular momentum, consisting of the spins and the orbital angular momenta of the 
+internal motions of the constituent parts. 
+t Here we omit the factor — 1 which may appear in collisions of particles having spin (cf. 
+(140.11)). This, of course, does not affect formula (144.13) for the cross-sections. 
+606 
+Inelastic Collinons 
+§144 
+T h e corresponding integral cross-sections are 
+on = ^^{2U\)\\-Si^\\ 
+j 
+1 
+1-0 
+/ 
+J 
+(144.10) 
+σ/< = £Σ
+( 2 / + 1 ) | 5 / < < , ) | 2· 
+' 
+1 - 0 
+' 
+T h e former is the same as (142.3). T h e total reaction cross-section σ Γ (from 
+input channel i) is 
+f 
+taken over all / Φ i. Since the S-matrix is unitary, we have 

@@ -1,0 +1,44 @@
+622 Inelastic Collisions §147
+of particles A and B and the reaction A+B -> A’+B’. Near the reaction
+threshold, the coefficients a; and «2 depend considerably on the small momen-
+tum kp, while the arbitrarily chosen functions ¥; and #2 do not have singu-
+larities at kp = 0.
+At large distances, the function y must represent the sum of two terms
+corresponding to the motion of pairs of particles in the channels a and 6.
+These terms are the products of the “internal” functions of the particles and
+the wave function of their relative motion.t In channel a the latter function
+has the form Ra~— SaaRa*, and in channel b it is — SgpRp*, where R+ and
+R- are the outgoing and ingoing waves in the corresponding channels. At
+distances ro which are large compared with the range of action of the short-
+range forces and small in comparison with 1/k», these functions (and their
+derivatives) must join on to the values calculated from the wave function ¢ in
+the “reaction zone’’. These conditions are expressed by equations of the
+form
+210) +0202 = [Ra~— SaaRa*}r,, «1b: + x2b2 = [— SavRo*]re»
+aya’ + 2202’ = [Ra — SagRa*]'r,, arbi’ + a2b2' = [— Sao] 1
+where a}, a)’, by, by’, ... are quantities calculated from the functions y and
+2; according to the above discussion, they may be regarded as constants
+independent of kp near the threshold. Dividing these two pairs of equations,
+we obtain two linear equations for two unknowns («)/a2 and Saq), the coeffi-
+cients in these equations involving only one quantity which depends “critic-
+ally’’ on kp, namely the logarithmic derivative of the outgoing wave in channel
+b. We define this as
+1 (rRot)’
+Lome Je
+There is no need to derive the actual solution of these equations; it is suffi-
+cient to note that the quantity Saq of interest here (which determines the
+elastic scattering amplitude) is a fractional-linear function of A. Below the
+threshold the quantity A is real, since the wave function Rp* is real, being the
+solution of a real Schrédinger’s equation with a real condition at infinity
+(decrease as e~"*', where x» = 4/[2mo(E:—E))/h). Below the threshold we
+must have |Saq| = 1, whence it follows that the fractional-linear function
+Saa(A) must have the form
+1+£A
+Soa = pet (147.12)
+where 7 is a real constant and £ a complex constant.
+Let us determine the value of A as a function of the momentum kp. Since
++ The law (147.11) holds not only for the total cross-section but also for the partial cross-
+sections with various values of /; cf. the end of §143. The singularity discussed below there-
+fore occurs also for all the partial scattering cross-sections. Its nature is entirely evident from
+the treatment for the case ! = 0 given below. The index 0 will be omitted, for simplicity,
+from the corresponding partial amplitudes.

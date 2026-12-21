@@ -1,0 +1,40 @@
+§ Addition and multiplication of operators 13
+fg, «.. The eigenfunctions ’, then correspond to states in which all the
+quantities concerned have definite values, i.e. they correspond to definite
+sets of eigenvalues fn, gn, ... , and are simultaneous solutions of the system
+of equations
+fasy, er =e...
+§4. Addition and multiplication of operators
+If f and g are the operators corresponding to two physical quantities f and
+g, the sum f+g has a corresponding operator f+. However, the signi-
+ficance of adding different physical quantities in quantum mechanics
+depends considerably on whether the quantities are or are not simul-
+taneously measurable. If f and g are simultaneously measurable, the
+operators f and g have common eigenfunctions, which are also eigen-
+functions of the operator f +4, and the eigenvalues of the latter operator are
+equal to the sums f,+gn. But if f and g cannot simultaneously take definite
+values, their sum f +g has a more restricted significance. We can assert only
+that the mean value of this quantity in any state is equal to the sum of the
+mean values of the separate quantities:
+fg = fre. (4.1)
+The eigenvalues and eigenfunctions of the operator f +4 will not, in general,
+now bear any relation to those of the quantities f and g. It is evident that,
+if the operators f and g are Hermitian, the operator f+ will be so too, so
+that its eigenvalues are real and are equal to those of the new quantity f+g
+thus defined.
+The following theorem should be noted. Let fy and gq be the smallest
+eigenvalues of the quantities f and g, and (f+g)o that of the quantity f+g.
+Then
+(f+8)o > fotgo- (4.2)
+The equality holds if f and g can be measured simultaneously. The proof
+follows from the obvious fact that the mean value of a quantity is always
+greater than or equal to its least eigenvalue. In a state in which the quantity
++g has the value (f+g), we have f+g = (f+g)o, and since, on the other
+hand, f-+g = /+é > fotgo, we arrive at the inequality (4.2).
+Next, let f and g once more be quantities that can be measured simultane-
+ously. Besides their sum, we can also introduce the concept of their product
+as being a quantity whose eigenvalues are equal to the products of those of the
+quantities f and g. It is easy to see that, to this quantity, there corresponds
+an operator whose effect consists of the successive action on the function
+of first one and then the other operator. “Such an operator is represented
+mathematically by the product of the operators f and g. For, if ¥,, are the

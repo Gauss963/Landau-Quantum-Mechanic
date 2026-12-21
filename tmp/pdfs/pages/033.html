@@ -1,0 +1,54 @@
+<div data-bbox="134 63 161 80" data-label="Page-Header">16</div>
+<div data-bbox="292 63 693 82" data-label="Page-Header">The Basic Concepts of Quantum Mechanics</div>
+<div data-bbox="833 63 861 81" data-label="Page-Header">§5</div>
+<div data-bbox="134 88 862 124" data-label="Text">
+<p>set of eigenfunctions of a quantity with a continuous spectrum. This expansion has the form</p>
+</div>
+<div data-bbox="393 130 862 156" data-label="Equation-Block">
+<math display="block">\Psi(q) = \int a_f \Psi_f(q) df, \quad (5.1)</math>
+</div>
+<div data-bbox="134 160 862 196" data-label="Text">
+<p>where the integration is extended over the whole range of values that can be taken by the quantity <math>f</math>.</p>
+</div>
+<div data-bbox="134 195 863 338" data-label="Text">
+<p>The subject of the normalization of the eigenfunctions of a continuous spectrum is more complex than in the case of a discrete spectrum. The requirement that the integral of the squared modulus of the function should be equal to unity cannot here be satisfied, as we shall see below. Instead, we try to normalize the functions <math>\Psi_f</math> in such a way that <math>|a_f|^2 df</math> is the probability that the physical quantity concerned, in the state described by the wave function <math>\Psi</math>, has a value between <math>f</math> and <math>f+df</math>. Since the sum of the probabilities of all possible values of <math>f</math> must be equal to unity, we have</p>
+</div>
+<div data-bbox="437 347 864 374" data-label="Equation-Block">
+<math display="block">\int |a_f|^2 df = 1 \quad (5.2)</math>
+</div>
+<div data-bbox="134 384 674 402" data-label="Text">
+<p>(similarly to the relation (3.3) for a discrete spectrum).</p>
+</div>
+<div data-bbox="134 401 862 437" data-label="Text">
+<p>Proceeding in exactly the same way as in the derivation of formula (3.5), and using the same arguments, we can write, firstly,</p>
+</div>
+<div data-bbox="410 448 614 476" data-label="Equation-Block">
+<math display="block">\int \Psi \Psi^* dq = \int |a_f|^2 df</math>
+</div>
+<div data-bbox="134 480 274 497" data-label="Text">
+<p>and, secondly,</p>
+</div>
+<div data-bbox="408 501 691 529" data-label="Equation-Block">
+<math display="block">\int \Psi \Psi^* dq = \iint a_f^* \Psi_f^* \Psi df dq.</math>
+</div>
+<div data-bbox="134 542 862 577" data-label="Text">
+<p>By comparing these two expressions we find the formula which determines the expansion coefficients,</p>
+</div>
+<div data-bbox="396 586 864 612" data-label="Equation-Block">
+<math display="block">a_f = \int \Psi(q) \Psi_f^*(q) dq, \quad (5.3)</math>
+</div>
+<div data-bbox="134 623 373 641" data-label="Text">
+<p>in exact analogy to (3.5).</p>
+</div>
+<div data-bbox="134 641 860 675" data-label="Text">
+<p>To derive the normalization condition, we now substitute (5.1) in (5.3), and obtain</p>
+</div>
+<div data-bbox="387 681 627 707" data-label="Equation-Block">
+<math display="block">a_f = \int a_f (\int \Psi_f \Psi_f^* dq) df'.</math>
+</div>
+<div data-bbox="134 719 864 861" data-label="Text">
+<p>This relation must hold for arbitrary <math>a_f</math>, and therefore must be satisfied identically. For this to be so, it is necessary that, first of all, the coefficient of <math>a_f</math> in the integrand (i.e. the integral <math>\int \Psi_f \Psi_f^* dq</math>) should be zero for all <math>f' \neq f</math>. For <math>f' = f</math>, this coefficient must become infinite (otherwise the integral over <math>f'</math> would vanish). Thus the integral <math>\int \Psi_f \Psi_f^* dq</math> is a function of the difference <math>f' - f</math>, which becomes zero for values of the argument different from zero and is infinite when the argument is zero. We denote this function by <math>\delta(f' - f)</math>:</p>
+</div>
+<div data-bbox="389 871 864 898" data-label="Equation-Block">
+<math display="block">\int \Psi_f \Psi_f^* dq = \delta(f' - f). \quad (5.4)</math>
+</div>

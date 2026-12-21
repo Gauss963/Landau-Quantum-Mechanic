@@ -1,0 +1,23 @@
+576 
+Elastic Collisions 
+§138 
+where C = 0-577... is Euler's constant, and h(k) denotes the function 
+h(k) - r e ^ - t V ^ + l o g A , 
+(138.8) 
+φ(ζ) = Γ'(ζ)/Γ(ζ) 
+being the logarithmic derivative of the Γ function.")" 
+T h e general integral of equation (138.1) may be written as the sum 
+χ = constant χ (FQ cotSo + Go), 
+(138.9) 
+where cot So is a constant. T h e notation is chosen so that the asymptotic 
+form of this solution is 
+χ ~ sin^Ar— - log2Ar+8o,coui+8o^. 
+(138.10) 
+T h u s δο is the additional phase shift of the wave function due to the short-
+range forces. We have to relate it to the constant appearing in the boundary 
+t T h e expansion (138.7) is obtained from (138.5) by means of the expansion (d.17), using 
+the well-known relation 
+fll+*)-**)+1/* 
+(which is easily derived from Γ(* + 1) = ζΓ(ζ)) 
+and the values ^(1) = —C, φ(2) = — C + l . 
+F I G . 49 

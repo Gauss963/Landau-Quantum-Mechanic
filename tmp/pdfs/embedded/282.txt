@@ -1,0 +1,77 @@
+§70 
+The Thomas-Fermi equation 
+265 
+1 
+1 
+Λ 
+\ 
+V 
+V \ 
+\ 
+» ~ 
+* 
+- s 
+Λ 
+1 
+IS 
+1 
+1 ' Τ - , 
+0 
+I 
+2
+3
+4
+5
+6
+7
+8
+9 
+10 
+II 
+12 
+F i c . 23 
+Equation (70.7) also has solutions which are nowhere zero; these diverge 
+at infinity. 
+They can be regarded as corresponding to negative values of the 
+constant φο. Figure 23 also shows two such curves of χ(χ); 
+they lie above the 
+curve for the neutral atom. At the point χ = xv 
+where 
+x ( * i ) - * i X ' ( * i ) 
+= 0 , 
+(70.11) 
+the total charge inside the sphere χ < xx is zero (graphically, this point is 
+evidently the one where the tangent to the curve passes through the origin). 
+If we cut off the curve at this point, we can say that it defines χ(χ) for a neutral 
+atom at whose boundary the charge density remains non-zero. 
+Physically, 
+this corresponds to a "compressed" atom confined to some given 
+finite 
+volume.f 
+T h e Thomas-Fermi equation does not take account of the exchange inter­
+action between electrons. 
+T h e effects which this involves are of the next 
+order of magnitude with respect to Z ~
+2 / 3. 
+Hence an allowance for the ex­
+change interaction in the Thomas-Fermi method requires a simultaneous 
+consideration of both these effects and others of the same order of magnitude. J 
+P R O B L E M 
+Find the relation between the energy of the electrostatic interaction between electrons 
+and that of their interaction with the nucleus in a neutral atom, using the T h o m a s - F e r m i 
+model. 
+SOLUTION. 
+T h e potential <j>t of the field due to the electrons is found by subtracting the 
+potential Zr 
+of the nucleus from the total potential φ. T h e energy of the interaction between 
+t T h i s approach may be useful in studying the equation of state of highly compressed 
+matter 
+1 T h i s has been done by A. S. Kompaneets a n d K. S Pavlovskii {Soviet 
+Physics JETP 
+4, 
+3 2 8 , 1957) and by D. Kirzhnits {ibid. 5 , 6 4 , 1338, 1957). 
+T h e thick line in Fig. 23 shows the curve of χ(χ) for a neutral atom; below 
+it are two curves for ions of different degrees of ionization. T h e quantity 
+zjZ 
+is shown graphically by the length of the segment intercepted on the 
+axis of ordinates by the tangent to the curve at χ = x 0. 

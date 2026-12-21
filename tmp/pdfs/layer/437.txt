@@ -1,0 +1,42 @@
+420 Polyatomic Molecules §103
+Prosiem 3. Determine the energy levels for an asymmetrical top with J = 1.
+SoLvtion. The secular equation, of the third degree, falls into three linear equations.
+One of these gives
+Ey = (0+ iAl0= > = Yr
+(a +b) 3)
+From this we can at once write down the other two energy levels, since it is obvious that the
+three parameters a, b, ¢ enter the problem in a symmetrical manner. Hence
+Fy = Y{ase), Ey = W%(b+0) )
+The levels E,, E;, E belongt to the symmetry types B,, B,, By respectively. The wave
+functions of these states are $, = dit, or = vil. vs = in
+Prosiem4. The same as Problem 2, but for J = 2
+SoLuTioN. The secular equation, of the fifth degree, falls into three linear equations and
+one quadratic. One of the linear equations gives
+Ey = (2-|H|2-) = Utes a+), (8)
+a level of the type By. Hence we at once conclude that there must be two other levels, of the
+types B, and By:
+Ez = 2+ Wace), Ey = a+ MN%{h+e)
+These three levels have the wave functions $, = Yi, ¢2 = dae vs = Ua
+‘The equation of the second degree is
+[Cr+ >-E eine ag (6)
+<2+|H|0+> (2+ |H/2+)-E
+Solving this, we obtain
+Eqs = Wa+b4+c) + he{(a+b +e)? ~3(ab + be +ac))}" ”)
+These levels belong to the type A. The corresponding wave functions are linear combinations
+of yap and yi.
+Prostem S$. The same as Problem 2, but for J = 3.
+SoLuTION. The secular equation, of the seventh degree, falls into one linear equation and
+three quadratic. The linear equation gives
+Ey = (2-|H|2-) = 2n%(a+b+0), (8)
+a level of the type A. One of the quadratic equations is equation (6) of Problem 3, with »
+different value of J. Its roots are
+Ex3 = ea +) +hRe + At[4(a—b)8 + 2 + ab — ac — be], (9)
+levels of the type B,. The remaining levels are obtained from these by permuting a, 6 and ¢
+ProBteM 6. Determine the splitting of the levels of a system having a quadrupole
+moment, in an arbitrary external electric field
+SoLution. Taking as coordinate axes the principal axes of the tensor 8°¢/axidxx (see
+§76, Problem 3), we bring the quadrupole part of the Hamiltonian of the system to the form
+A= AjP+BS2+Cfe, A+B+C=0.
++ This follows at once from considerations of symmetry. The energy Ey, for instance, is
+symmetrical with respect to the parameters a and 6, and this property belongs to the energy of
+a state whose symmetry about the € and 7 axes is the same, i.e. a state of the type By

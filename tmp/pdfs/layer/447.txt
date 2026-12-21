@@ -1,0 +1,40 @@
+430 Polyatomic Molecules §105
+levels with even and odd J can only be negative and positive respectively;
+the statistical weight is 6 in either case (levels of the type A,).
+Summarizing these results, we have the following table of possible states
+for various values of the quantum number & for the normal electron and
+vibrational term of the molecule N14H}3 (the symbols + and — denoting
+positive and negative states).
++ -
+|&| not a multiple of 3 6E 6E
+| k| a multiple of 3 124» 124»
+_ J even - 6A2
+k=0 | Foda 642 -
+For given J and k, the energy levels of the NH3 molecule are in general
+degenerate (see also the table for ND3 in Problem 3). This degeneracy is
+partly removed by a peculiar effect due to the flat shape of the ammonia
+molecule and the small mass of the hydrogen atoms. By a fairly small vertical
+displacement of the atoms in this molecule a transition can be brought about
+between two configurations obtained from one another by a reflection in a
+plane parallel to the base of the pyramid (Fig. 44). These transitions cause a
+splitting of the levels, separating positive and negative levels (an effect
+similar to the one-dimensional case considered in §50, Problem 3). The
+magnitude of the splitting is proportional to the probability of passage of the
+atoms through the “potential barrier” separating the two configurations of
+the molecule. Although this probability is comparatively high in the ammonia
+molecule, owing to the above-mentioned properties, the splitting is still
+small (1 x 10-* eV)
+An example cf a molecule of the spherical-top type is discussed in
+Problem 5.
+N
+ON,
+N
+Fic, 44
+PROBLEMS
+PRroBLeM 1. Find the relation between the symmetry of the state of the C!#sH, molecule
+and the total spin of the hydrogen nuclei in the molecule.
+SoLution.t The total spin of the four H! nuclei can take the values J = 2, 1, 0, and its
+component M; takes values from 2 to —2. Let us consider the representations given by the
+spin factors for each value of Mz, beginning with the largest.
++ A method of solving problems of this kind, based on the theory of permutation groups,
+is given in Kaplan's book (quoted in §63), ch. VI, §2.

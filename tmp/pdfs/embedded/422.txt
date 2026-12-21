@@ -1,0 +1,58 @@
+§ 101 
+Vibrational energy levels 
+405 
+the end of §98), we can say that there are ρ vibrations of the type Ax9 and ρ —1 of the types 
+Ax%t Ei9t 
+Ε^-
+Κ Ν is odd (iV = 2p-M), similar arguments show that there are ρ vibrations of each of the 
+types Ax9t 
+AXUt 
+Exu and ρ —1 of the type Ex9. 
+§101. Vibrational e n e r g y levels 
+From the viewpoint of quantum mechanics, the vibrational energy of a 
+molecule is determined by the eigenvalues of the Hamiltonian 
+fa 
+_ 
+ft* 
+= \ Σ .Σ (Α<
+2 + ω«*ρ β <2), 
+(101.1) 
+where Pai = —ihdjdQ^ are the momentum operators corresponding to the 
+normal coordinates Q^. 
+Since this Hamiltonian falls into the sum of in­
+dependent terms ( Α α
+2 + ω β
+2£ , *
+2) , the energy levels are given by the sums 
+B* = h Σ ω β Σ (vai+i) 
+= Σ ΗωΛ(να+^9 
+(101.2) 
+where να = Σ vait and fa is the multiplicity of the frequency ωα. T h e wave 
+functions are given by the products of the corresponding wave functions for 
+linear harmonic oscillators: 
+Ψ = ηψ*> 
+(101.3) 
+where ψΛ = constant x e x p { - ^ e« Σ QJ}U HvJcaQai), 
+(101.4) 
+where Hv 
+denotes the Hermite polynomial of order v, and ca = \/(ω Λ/Λ). 
+If there are multiple frequencies among the ω α, the vibrational energy levels 
+are in general degenerate. T h e energy (101.2) depends only on the sums 
+va = Σ vai. 
+Hence the degree of degeneracy of, the level is equal to the 
+number of ways of forming the given set of numbers νΛ from the vai. 
+For a 
+single number va it isf 
+( * . + / « - l ) l / * . t ( / e- l ) ! . 
+Hence the total degree of degeneracy is 
+U 
+>.l(A-l)l 
+For double frequencies, the factors in this product are va + lf while for triple 
+frequencies they are b(va + 
+\)(va+2). 
+It must be borne in mind that this degeneracy occurs only so long as we 
+consider purely harmonic vibrations. When terms of higher order in the 
+normal coordinates are taken into account in the Hamiltonian (anharmonic 
+vibrations), the degeneracy is in general removed, though not completely 
+(see §104 for a further discussion of this point). 
+f This is the number of ways in which υ α balls can be distributed a m o n g / a urns. 

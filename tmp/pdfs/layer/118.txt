@@ -1,0 +1,41 @@
+§31 Addition of angular momenta 101
+total angular momentum L, the scalar products L,.L,, L. L, and L. L, also
+have definite values. These values are easily found. To calculate L, . L,,
+we write L = L, +L, or, squaring and transposing,
+2,2, = Bebb.
+Replacing the operators on the right-hand side of this equation by their
+eigenvalues, we obtain the eigenvalue of the operator on the left-hand side:
+Ly Ly = HL(L4+1)—L,(L,4+1)-L,(L,+1)}. (31.3)
+Similarly we find
+L.L, = HL(L+1)4L,(L,4+1)-L(L,+)}- (31.4)
+Let us now determine the ‘‘addition rule for parities”. The wave function
+¥ of a system consisting of two independent parts is the product of the wave
+functions ‘, and ‘V2 of these parts. Hence it is clear that if the latter are of
+the same parity (i.e. both change sign, or both do not change sign, when the
+sign of all the coordinates is reversed), then the wave function of the whole
+system is even. On the other hand, if ‘7; and ‘V2 are of opposite parity, then
+the function ¥ is odd. These statements may be written
+P = PiPr, (31.5)
+where P is the parity of the whole system and P;,P2 those of its parts. This
+tule can, of course, be generalized at once to the case of a system composed of
+any number of non-interacting parts.
+In particular, if we are concerned with a system of particles in a centrally
+symmetric field (the mutual interaction of the particles being supposed weak),
+then the parity of the state of the whole system is given by
+P= (—1)htht... ; (31.6)
+see (30.7). We emphasize that the exponent here contains the algebraic sum
+of the angular momenta jj, and this is not in general the same as their ‘“‘vector
+sum”, i.e. the angular momentum L of the system.
+If a closed system disintegrates (under the action of internal forces), the
+total angular momentum and parity must be conserved. This circumstance
+may render it impossible for a system to disintegrate, even if this is energetic-
+ally possible.
+For instance, let us consider an atom in an even state with angular momen-
+tum L = 0, which is able, so far as energy considerations go, to disintegrate
+into a free electron and an ion in an odd state with the same angular momen-
+tum L =0. It is easy to see that in fact no such disintegration can occur
+(it is, as we say, forbidden). For, by virtue of the law of conservation of angu-
+lar momentum, the free electron would also have to have zero angular momen-
+tum, and therefore be in an even state (P = (—1)° = +1); the state of the
+system ion-+electron would then be odd, however, whereas the original state
+of the atom was even.

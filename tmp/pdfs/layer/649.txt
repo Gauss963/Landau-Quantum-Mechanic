@@ -1,0 +1,47 @@
+632 Inelastic Collisions §148
+The wave function of the normal state 1s
+ooo = ate “tube
+The matrix elements are non-zero only for transitions to states with m = 0. The wave
+functions of these states are the functions
+bn, (I//anteHes 9F(— my, 1, €/n)F(—n2, 1 nin)
+(n = n+m+1). The required matrix elements are the integrals
+<nynzQ)e"**1000) = J [ere-91 *Gon0bs no $2220 dédn
+ii
+The integration is effected by means of the formulae of §f in the Mathematical Appendices
+‘The result is
+[cmins0]e'**]000)|2 = renege HWE (GMD — n+ (gn)
+(4 DE (gape
+All states with the same n,+n, = n—1 have the same energy. Summing over all possible
+values of m,—n, for the given , and substituting the result in (148.9), we obtain the required
+cross-section:
+(n+ (gn)? )"-9 dg
+1
+= Mp —[}(n2—1) +
+dog = 2 n—n?[}(n?—1). (oN T(r? g
+Propem 3. Determine the total cross-section for the excitation of the first excited state
+of the hydrogen atom.
+SoLution. We have to integrate
+dg
+doz = 2r— —*__
+2 (e+ 9/4)
+over all q from. min = (Ey—E;)/v = 3/80 to gmax = 2v, only the terms of the highest degree
+in v being retained. The integration is elementary, and the result ist
+2b 25 4m
+= Bh ioe (ae) - 28] = 470-555 log 2.
+02 = Sapa 28 (4) FA 7a 1855 log
+Prostem 4. Determine the cross-section for the ionization of a hydrogen atom (in the
+normal state), with the emission of a secondary electron in a given direction; the energy of the
+secondary electron is small in comparison with that of the primary, and so exchange effects
+are unimportant (H. S. W. Massey and C. B. O. Mohr 1933).
+SoruTion. The wave function of the atom in the initial state is ¥ = e-"//m. In the
+final state, the atom is ionized, and the secondary electron emitted from it has a wave vector
+which we denote by « (and energy « = $x). This state is described by a function 7).
++ The cross-section can also be calculated for arbitrary n. By numerical calculation, we can
+obtain also the total cross-section for inelastic scattering by a hydrogen atom:
+or = £ tog(x2/0 160)
+a
+This includes the following contributions from collisions in which states of the discrete
+spectrum are excited, and from those in which the atom is ionized:
+or = & tog(x?/0-160)
+a
+on = £ x 0-285 log(v2/0-012),

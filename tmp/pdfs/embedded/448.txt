@@ -1,0 +1,174 @@
+§105 
+The classification of molecular terms 
+431 
+T h e value M i = 2 corresponds to only one spin factor, in which all the nuclei have a spin 
+component + 
+T h e value M i = 1 corresponds to four different spin factors differing as 
+regards the nucleus which has spin component 
+— £. Finally, the value M i = 0 is given 
+by six spin factors, depending on the pair of nuclei which have spin components — £. 
+T h e 
+characters of the three corresponding representations are as follows: 
+Ε 
+o{xy) 
+o{xz) 
+o(yz) 
+I 
+Cz(z) 
+Ct(y) 
+Cz(x) 
+Mi 
+= 2 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+Mi 
+= 1 
+4 
+4 
+0 
+0 
+0 
+0 
+0 
+0 
+Mi 
+= 0 
+6 
+6 
+2 
+2 
+2 
+2 
+2 
+2 
+T h e first of these representations is the unit representation A g ; since the value M i = 2 
+can occur only for 7 = 2, we conclude that a state with symmetry A g corresponds to spin 
+1 = 2. 
+T h e value M i = 1 can occur for both / = 1 and 1=2. 
+Subtracting the first representa­
+tion from the second and decomposing the result into irreducible parts, we find that states 
+Big, 
+Biuy 
+Btu 
+correspond to spin 7 = 1 . 
+Finally, the value M i = 0 can occur in all cases where M i = 1 is possible, and also for 
+7 = 0. Subtracting the second representation from the third, we find two states A
+g corres­
+ponding to spin I — 0. 
+PROBLEM 2. 
+Determine the types of symmetry of the total (coordinate) wave functions, 
+and the statistical weights of the corresponding levels, for the molecules C^jH**, 
+C ' ^ H 1^ 
+N l* aO l #
+4 (all these molecules are of the same form; the spins are i(H f) = 1, *(C1 3) = J, 
+t ( N 1 4) - 
+1). 
+SOLUTION. 
+By the method shown in the text for the molecule Cl\Hl
+t, 
+we find the follow­
+ing states (the axes of coordinates being taken the same as above): 
+Molecule 
++ 
+— 
+C 1 2
+2H 24 
+27Ag,\SBig 
+18B 2u, 1 8 5 3u 
+ClhHU 
+\6Agt\2Big 
+\2B2u, 
+2 4 £ Ju 
+Ν " 20 1
+Β4 
+6Λ> 
+3 £ 3« 
+PROBLEM 3. 
+T h e same as Problem 2, but for the molecule N " H Y 
+SOLUTION. 
+In the way shown in the text for the molecule N l* H l
+t, we find the states 
+30Alt 
+3Att 
+24E. 
+In the normal electron and vibrational term, the following states are possible for various 
+values of the quantum number k: 
++ 
+|A| not a multiple of 3 
+2 4 £ 
+2 4 £ 
+|*| a multiple of 3 
+3(L41( 3^4, 
+3 0 ^ , 
+ZAt 
+u-cs 
+\ J
+e
+v
+en 
+3
+0
+A
+i 
+3A
+* 
+* ~
+ ϋ I / o d d 
+3At 
+30A, 
+PROBLEM 4. 
+T h e same as Problem 2, but for the molecule C l l
+tH l
+t (see Fig. 43f; the 
+symmetry is 
+Dt4). 
+SOLUTION. 
+T h e possible states are of the types 7Aig, 
+\AIU, 
+3Atg, 
+13i4 t v, 9E9, 
+11£«. 
+In the normal electron and vibrational term, the following states are obtained: 
++ 
+-
+|λ| not a multiple of 3 
+9E9 
+\\EU 
+\k\ a multiple of 3 
+7Al9t 
+3Atg 
+\AIU, 
+\3A%U 
+j 
+/ e v e n 
+7Axg 
+\AIU 
+* 
+~ 
+ϋ
+ 
+j 
+/ o d d 
+3 A t g 
+\ 3 A t u 
+PROBLEM 5. 
+T h e same as Problem 2, but for the methane molecule C l iH l
+4 (the C atom 
+is at the centre of a tetrahedron with the Η atoms at the vertices). 
+SOLUTION. 
+T h e molecule is of the spherical-top type, and has the symmetry 7 Y 
+Follow­
+ing the same method, we find that the possible states are of the types 5 A 2 , IE, 
+3 F i (cor­
+responding to a total spin of the molecule of 2, 0, 1 respectively). 
+T h e rotational states of a spherical top are classified according to the values of the total 
+angular momentum / . 
+T h e 2 / + 1 rotational functions belonging to a particular value of 
+/ 
+give a (2/4*l)-dimensional representation of the group O, which is isomorphous with the 

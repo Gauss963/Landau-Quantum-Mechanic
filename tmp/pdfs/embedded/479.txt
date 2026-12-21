@@ -1,0 +1,89 @@
+462 
+Motion in a Magnetic Field 
+§112 
+and m is again the mass of the particle. This equation_has the same form as Schrodinger's 
+equation for one-dimensional motion in a potential well U(z), with c the energy of this motion. 
+We can therefore simply use the result of §45, Problem 1, according to which the discrete 
+level is 
+oc 
+- X 
+T> or 
+= - 
+[ U 
+1·:Μ**+Ρ2))*&Ρ)Ρ 
+cip d - J . 
+(4) 
+-sp ο 
+The wave function RM(p) 
+is damped at distances P ^ O H . If the magnetic field is so weak 
+that OHPO, 
+the integral over ρ is governed by the range p£fl, in which we can take ΛΟΟ(Ρ) 
+^Λοο(Ο) = ΜαΗ· 
+Then 
+• - - η £ ( / < * > « - ) ' ' 
+here dV = 2*ρ dp dz -+4nr%dr. 
+In the opposite case of a strong magnetic field, when 
+the integral in (4) is governed by the range Ρ£<*Η, in which we can put U(y/(zl+ 
+p 1) ) ^ C/(z). 
+Then the integral over ρ reduces to the normalization integral of the function R00 
+and is 
+equal to unity, so that 
+·- 
+-ΐ,{ 
+j < * · > * ) • • 
+<« 
+In either case, an estimate of the integral shows that 
+t<£hu>H. 
+PROBLEM 3. 
+Find the energy levels of a hydrogen atom in a magnetic field that is so strong 
+that QH<QB, 
+where α Β is the Bohr radius (R. J. Elliott and R. Loudon 1960). 
+SOLUTION. 
+With the condition stated, tiwH>me*lhf
+t 
+the influence of the Coulomb field 
+of the nucleus on the motion of the electron in the plane transverse to Η may be regarded as a 
+small perturbation. We thus return to the situation considered in Problem 2, and equation (3) 
+may be used, with 
+OP 
+D(S) - -t* [-Hkfte-dp. 
+(7) 
+By writing the radial function 
+in this expression, we take only the energy levels of the 
+longitudinal motion, pertaining to the zero Landau level ϋΠω») 
+of the transverse motion. 
+The ground-state wave function χ9(ζ) extends to a distance \z\ £ as and varies slowly over 
+this distance (without zeros, so that it does not vanish at ζ = 0). Hence the ground level 
+satisfies the conditions used in §45, Problem 1, and we can use formula (6), which is based 
+on the solution of that problem. The logarithmically divergent integral is "cut off" at an 
+upper limit of distance \Z\~QB 
+and at a lower limit \z\~*aH (where 
+ρ and it is not per­
+missible to replace 
+v
+/ ( p t + * e) by |*| in (7)). The result is 
+2me* . 
+, aB 
+< 0~ 
+- " A T 1 0* 2; ; 
+- 
+-
+-
+V
+J
+^
+. 
+(8) 
+2Λ2 
+8
+ 
+m
+*;|f|3 
+ ' 
+This formula has what is called logarithmic accuracy. The assumption made is that not only 
+the ratio QB\QH 
+but also its logarithm is large. A numerical factor in the argument of the 
+logarithm remains undetermined. 
+The excited states of the discrete spectrum are obtained as solutions of Schrodinger's 
+equation (3) with the field ϋ{ζ)^> —ex\z (obtained from (7) with Z~~QB> 
+P). But this equation 

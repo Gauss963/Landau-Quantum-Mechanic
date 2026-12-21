@@ -1,0 +1,63 @@
+92 
+Angular Momentum 
+§29 
+Next, using (27.12), we write 
+^ - ^ / , τ η + Ι 
+=
+ 
+(l-)m,m+lYlm 
+= 
+V [ ( / - m ) ( / + m + l ) ] y t m. 
+A repeated application of this formula gives 
+V[(/-m)!/(/+m)!]y lm = 
+[(2l)\]^(L^Yn. 
+T h e right-hand side of this equation is easily calculated by means of the 
+expression (26.15) for the operator /_. We have 
+L[f(ey»*] = ^^-^^sini-^^df/sin^^/dicos^). 
+A repeated application of this formula gives 
+(/_)'-V*©,, = ^ s i n - ^ d ' - ^ s i n ^ . ^ O / d i c o s f l ) ^ . 
+Finally, using these relations and the expression (28.10) for 
+we obtain 
+the formula 
+/ r ( 2 / + l ) ( / + m ) h 
+1 
+d'-
+m 
+0 l m(0) = (-*)' / 
+h 
+—sin*0, 
+(28.11) 
+im\ ) 
+\ 
+VL 
+2(/-m)l 
+J 2H\ sin
+md d(cos 0)»—
+ 
+V
+ 
+' 
+which is the same as (28.5). 
+§29. M a t r i x e l e m e n t s of v e c t o r s 
+Let us again consider a closed system of particles ;f let / be any scalar 
+physical quantity characterizing the system, and / t h e operator corresponding 
+to this quantity. 
+Every scalar is invariant with respect to rotation of the 
+coordinate system. Hence the scalar operator / does not vary when acted 
+on by a rotation operator, i.e. it commutes with a rotation operator. We know, 
+however, that the operator of an infinitely small rotation is the same, apart 
+from a constant factor, as the angular momentum operator, so that 
+{/. L} - 0. 
+(29.1) 
+From the commutability of / with the angular momentum operator it 
+follows that the matrix of / with respect to transitions between states with 
+definite values of L and Μ is diagonal with respect to these suffixes. 
+More­
+over, since the specification of Μ defines only the orientation of the system 
+relative to the axes of coordinates, and the value of a scalar is independent of 
+this orientation, we can say that the matrix elements <n''LM\ f \nLMy are 
+independent of the value of M\ η conventionally denotes all the quantum 
+numbers other than L and Μ which define the state of the system. A formal 
+t All the results in this section are valid also for a particle in a centrally symmetric 
+field 
+(and in general whenever the total angular momentum of the system is conserved). 

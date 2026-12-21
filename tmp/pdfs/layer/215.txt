@@ -1,0 +1,42 @@
+198 The Quasi-Classical Case §53
+where the upper limits are the “‘points of intersection” of the terms E,(t), E,(¢)
+and E,(t), E,(t) respectively. This result is obtained by means of a contour which
+encloses both these complex points.t
+PROBLEM
+invariant for a classical oscillator which obeys the equation
+Determine the change in the adiabati
+dx /dt? + w?(t)x = 0, (1)
+when the frequency « (t) varies slowly from its value a, at ¢-* — 00 to @, at +» a (A. M. Dykhne
+1960). .
+Sovution. Equation (1) is derived from Schrédinger’s equation by a change of notation:
+woe, xh P(x)h = k(x) + w(t);
+the problem is then formally equivalent to that of reflection from a potential barrier (§25). This
+allows the calculation of the change in the adiabatic invariant to be reduced to that of the reflection
+amplitude.
+We write the solution of (1) for 1 + Foo as
+xa Aes Ape™, x 0,
+aA + Ape, x40.
+From (25.6),
+A, = aA, + BAP. (2)
+The adiabatic invariant of the oscillator is E/w, so that
+Ty = max? = 2m) A|?, fy = 2ma,|A,|".
+or, substituting (2),
+Jy= 2mev, [ (||? + |B 714)? + 2 re(aB *47)).
+With the relation (25.7), which in the present notation is ||? =|B|? + @,/w), we have
+Ty — 1, = 4c, [|B "14,1? + re(aB*A3)). (3)
+The case where w(t) varies slowly corresponds, in the barrier reflection problem, to the
+quasi-classical case in §52. Then f is exponentially small, and ||?  @, aa). (It is assumed that w(t)
+has no singularities or zeros on the real /-axis.) The procedure described in §52 for calculating the
+reflection amplitude gives the estimate
+6
+Ar =~ 4~1Bl~exp{ -25m foe ar),
+where fg is the singular point in the upper half-plane of ¢ that gives the greatest contribution to Al.
+This formula coincides with the results in Mechanics, §51, for the harmonic oscillator case considered.
+When w?(t) has a simple zero in the upper half-plane, the formulae in §52 allow the coefficient of
+the exponential to be found also; see the footnote on p.
+The second (and principal) term in (3) depends on the i
+zero when averaged over that phase, so that
+| phase of the oscillations. It becomes
+B7 = 2Rh,,
+where R % (w,/w,)|B |? is the “reflection coefficient”.
++ The intermediate states of a continuous spectrum require a special discussion.

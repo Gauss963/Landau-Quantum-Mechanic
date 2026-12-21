@@ -1,0 +1,36 @@
+382 The Theory of Symmetry §96
+basis of the complex conjugate representations E of the group T) change into
+each other on reflection in a plane passing through this axis, so that one
+two-dimensional representation is obtained. Finally, of three base functions
+of the representation F of the group T, one is transformed into itself on
+reflection (and can either remain unaltered or change sign), while the other
+two change into each other. Thus we have altogether two one-dimensional
+representations, one two-dimensional and two three-dimensional.+
+The representations of the remaining point groups in which we are inter-
+ested can be obtained immediately from those already given, if we notice
+that the remaining groups are direct products of those already considered
+with the group C, (or C,):
+Cy =C,xC, Dy =D,xC, Dye = Dx,
+Cy =C,xC, Du =D,xC; Dy, = Dx,
+Cu=QxC, Sy =C,xC, TT, =TxG,
+0, =O0xC,
+Each of these direct products has twice as many irreducible representations
+as the original group, half of them being symmetric (denoted by the suffix g)
+and the other half antisymmetric (suffix u) with respect to inversion. The
+characters of these representations are obtained from those of the representa-
+tions of the original group by multiplying by +1 (in accordance with the
+tule (94.24)). Thus, for instance, we have for the group Dgg the repre-
+sentations:
+Dye E 2, 3, TT 2S, ae
+Ay 1 1 1 1 1 1
+Ay 1 1-1 1 1-1
+E, 20 -1 0 2 -1 0
+Aw 1 1 Po-1 0 -100 1
+Aw 1 1 -1  -1 =-1 1
+EB 20 -1 0 -2 1 0
+§96. Irreducible representations and the classification of terms
+The quantum-mechanical applications of group theory are based on the
+fact that the Schrédinger’s equation for a physical system (an atom or
+molecule) is invariant with respect to symmetry transformations of the
++ Irreducible representations of higher dimension (4 and 5) occur in the icosahedron
+groups.

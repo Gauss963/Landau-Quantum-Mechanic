@@ -1,0 +1,80 @@
+§25 
+The transmisnon coefficient 
+8 1 
+SOLUTION. T h e Schrodinger's equation is the same as that obtained in the solution of 
+Problem 5, §23; it is necessary merely to alter the sign of C70 and to regard the energy Ε 
+now as positive. A similar calculation gives the solution 
+φ m ( l - f t ) H * / i . f T - f t / e - i , - t * / « + , + 1 , - f t / e + l . K l - f l ] , 
+where 
+£ - tanh out, 
+k - ^(2m£)/A, 
+-
+(
+-
+y
+[
+'
+-
+^
+]
+> 
+This solution satisfies the condition that, as JC - > O O (i.e. a s f 
+1, (1—£) ^ 2*"***), the wave 
+function should include only the transmitted wave (~~eikx). 
+T h e asymptotic form of the 
+wave function a s * - * — o° ( ί 
+— 1) is found by transforming the hypergeometric function 
+with the l i d of formula (e.7): 
+^ e. . . ^ ( i W O - « * / » ) 
+e
+i
+t
+x 
+r ( - « w ( i - * / « ) 
+Γ ( - ί ) Γ ( 1 + ί ) 
+Γ ( - ϊ Α / β - 0 Γ ( - ι > / β + ί + 1 ) ' 
+* ' 
+Taking the squared modulus of the ratio of coefficients in this function, we obtain the follow­
+ing expression for the transmission coefficient D m 1 — R: 
+(if 8mC/o/A2a2 > 1). T h e first of these formulae holds also for the case U o < 0, i.e. when 
+the particle is passing over a potential well instead of a potential barrier. It is interesting to 
+note that in that case D ** 1 if 1 +8m|C/ol/A 2a 2 = (2n + l ) 2; thus, for certain values of the 
+depth I Col of the well, particles passing over it are not reflected. This is evident from equation 
+(2), where the term in e~ik* vanishes for positive integral s . 
+PROBLEM 5. 
+Determine how the transmission coefficient tends to zero as Ε -* 0, assuming that 
+the potential energy U(x) decreases rapidly at distances | x | > a, where a is the dimension of the 
+interaction region. 
+SOLUTION. 
+For distances k \x \ 4 1, Ε can be neglected in Schrodinger's equation. If also |χ | > a, 
+the potential energy can also be neglected, and the equation becomes - (h2j2m) ά2ψ/dx2 
+= 0; the 
+solution of this may be written as 
+φ = A, + bxx 
+for χ < 0, 
+φ - a2 + b2x 
+for χ > 0. 
+(1) 
+The relation between a,, bx and a2, b2 can be found by solving the equation at distances |JT | — ^z. 
+It is linear: 
+ax=pa2 
++ μb2, 
+bx = va2 + xb2. 
+(2) 
+The coefficients ρ, μ, ν and τ are real and independent of the energy, which does not appear in the 
+equation, t The solution (1) must be the same as the first two terms in the expansion of (25.1) and 
+(25.2) in powers of x, so that 
+a, = 1 + /?, 
+bx = ik (1 - B), 
+a2 = Λ, 
+b2 = ikA. 
+Substituting these in (2) and solving for A, we get, for small k> A % 2ik/v, whence D % 4k'2ly'2 ~» E. 
+The transmission coefficient thus tends to zero in proportion to the particle energy. This is of course 
+true for the examples in Problems 2 and 4. 
++ Since the flux is constant, ρτ - μν = 1. 
+^ 
+sinh*(»r*/*) 
+" svih^trA/a)+cos*(Jtr y/{ i - 8m Ujh*x*) ] 
+(if 8mC/o/A*a«<l), or 
+$inh*(irA/a) 
+* linhVAM+cosMUtr v'(8mCVAV-1)] 

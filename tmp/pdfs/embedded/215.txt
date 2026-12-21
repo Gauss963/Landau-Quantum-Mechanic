@@ -1,0 +1,59 @@
+198 
+The Quasi-Classical Case 
+§53 
+where the upper limits are the "points of intersection
+,, of the terms E}(t), 
+Es(t) 
+and E3(t)> E2(t) respectively. This result is obtained by means of a contour which 
+encloses both these complex points, f 
+P R O B L E M 
+Determine the change in the adiabatic invariant for a classical oscillator which obeys the equation 
+d 2*/d/ 2 + G > 2( / ) * = 0 , 
+(i) 
+when the frequency ω (/) varies slowly from its value ω, at / 
+- oo to ω 2 at / 
+oo (A. M. Dykhne 
+1960). 
+S o l u t i o n . 
+Equation (1) is derived from Schrodinger's equation by a change of notation: 
+φ-+χ, 
+x - f , 
+p(x)h 
+« * ( * ) - ω ( 0 ; 
+the problem is then formally equivalent to that of reflection from a potential barrier (§25). This 
+allows the calculation of the change in the adiabatic invariant to be reduced to that of the reflection 
+amplitude. 
+We write the solution of (1) for / 
+Τ oo as 
+χ — Ayt'"*1' + A* t~*°yt ^ χ -> - oo, 
+χ ^Aje^' 
++ Af 
+χ -> oo. 
+From (25.6), 
+A2 = *Ax + 
+fiAf. 
+(2) 
+The adiabatic invariant of the oscillator is Ε/ω, so that 
+/, = τηω,χ2 = 2πιωι\Αϊ\2, 
+I2 = 2ιηω2|/1_»|-. 
+or, substituting (2), 
+/2 = 2ma>2[(\a | 2 + \β|2|Λ,|2 
++ 2 re(otf *A])]. 
+With the relation (25.7), which in the present notation is |α | 2 = \β\2 + ω,/ω 2, we have 
+/ 2 - /, « 4 , π ω 2[ | 0 | 2μ , | 2 + τφβ*Α2)]. 
+(3) 
+The case where ω{ί) 
+varies slowly corresponds, in the barrier reflection problem, to the 
+quasi-classical case in §52. Then β is exponentially small, and |α | 2 * ω,/ω 2. (It is assumed that ω 2 (/) 
+has no singularities or zeros on the real /-axis.) The procedure described in §52 for calculating the 
+reflection amplitude gives the estimate 
+A / « / 2- / l - | ^ | - e x p ^ - 2 i m | c u ( / ) d ^ , 
+where /0 is the singular point in the upper half-plane of / that gives the greatest contribution to Δ7. 
+This formula coincides with the results in Mechanics, §51, for the harmonic oscillator case considered. 
+When ω 2( / ) has a simple zero in the upper half-plane, the formulae in §52 allow the coefficient of 
+the exponential to be found also; see the footnote on p. HW. 
+The second (and principal) term in (3) depends on the initial phase of the oscillations. It becomes 
+zero when averaged over that phase, so that 
+Δ>%2/?/,, 
+where R % ( ω 2/ ω , ) | ^ | 2 is the "reflection coefficient". 
+t The intermediate states of a continuous spectrum require a special discussion. 

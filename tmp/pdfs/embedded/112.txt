@@ -1,0 +1,48 @@
+T h e matrix of A . Β (like that of any scalar) is diagonal with respect to L 
+and M. 
+A calculation by means of formulae (29.7)-(29.9) gives the result 
+(n'LM\A.B\nLM} = ^—γ- Ύ 
+<n
+,L||^||n"L
+, ,><w"L
+/ ,||fi||nL>, 
+(29.12) 
+where L" takes the values L> L ± 1. 
+For reference, we shall give the reduced matrix elements for the vector L 
+itself. A comparison of (29.9) and (27.12) shows that 
+<L||L||I> = v W + l ) ( 2 L + l)], 
+) 
+< I - 1 | | I | | I > - 
+< I | | L | | I - 1 > « 0. 
+j 
+A quantity that often occurs j n applications is the unit vector η along the 
+radius vector of the particle. Its reduced matrix elements can be calculated 
+§29 
+Matrix elements of vectors 
+95 
+the reduced matrix elements. T h e non-zero matrix elements of A _ are. 
+<«', L, M-\\A-\nLM} 
+\J 
+L(L+l)(2L+l) 
+<«', L, M-\\A_\n, 
+L-l,M} 
+_ 
+/ ( L - M + 1 ) ( L - M ) 
+(29.9) 
+V L ( 2 L - 1 ) ( 2 L + 1) 
+" 
+" 
+<»', L - l , M-\\A-\nLM} 
+The matrix elements of A + need not be written out separately: since Az and 
+Ay are real we have 
+(n'L'M'\A+\nLM> = (nLM\A-\n'L'M'y. 
+(29.10) 
+There is a formula which expresses the matrix elements of the scalar A . Β 
+in terms of the reduced matrix elements of the two vector quantities A and 
+B. 
+T h e calculation is conveniently carried out by writing the operator 
+A . Β in the form 
+A . 6 = ΐ(Α+β- 
++ Α-β+) 
++ Αζβ;. 
+(29.11) 

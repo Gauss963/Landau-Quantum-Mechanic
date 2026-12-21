@@ -1,0 +1,40 @@
+172 The Quasi-Classical Case §48
+to n in (48.2) is nevertheless legitimate: to take account of the subsequent
+correction terms in the phase of the wave functions would give only terms
+~A/L on the right of (48.2), which are small in comparison with unity; see
+the remark at the end of §46.T
+In normalizing these wave functions, the integration of |y|? can be re-
+stricted to the range 6 < x < a, since outside this range ys decreases exponen-
+tially. Since the argument of the cosine in (48.1) is a rapidly varying function,
+we can with sufficient accuracy replace the squared cosine by its mean value }.
+This gives
+f dz
+|2 dx = 4C2 | —
+vv net Ion
+= 7C?/2mw = 1,
+where w = 2n/T is the frequency of the classical periodic motion. Thus
+the normalized quasi-classical function is
+y= Rs cos Lil dr-4n]. (48.3)
+b
+It must be recalled that the frequency w is in general different for different
+levels, being a function of energy.
+The relation (48.2) can also be interpreted in another manner. The
+integral § p dx is the area enclosed by the closed classical phase trajectory
+of the particle (i.e. the curve in the px-plane, which is the phase space of the
+particle). Dividing this area into cells, each of area 27h, we have n cells
+altogether; , however, is the number of states with energies not exceeding
+the given value (corresponding to the phase trajectory considered). Thus
+we can say that, in the quasi-classical case, there corresponds to each quantum
+state a cell in phase space of area 27h. In other words, the number of states
+belonging to the volume element ApAx of phase space is
+ApAx/2zh. (48.4)
+If we introduce, instead of the momentum, the wave number k = p/h, this
+number can be written
+AkAx/2n.
+It is, as we should expect, the same as the familiar expression for the number
+of characteristic vibrations of a wave field (see Fields, §52).
+t In some cases the exact expression for the energy levels E(n) (as a function of the quantum
+number 7), obtained from the exact Schrédinger’s equation, is such that it retains its form as
+n+ «; examples are the energy levels in a Coulomb field, and those of a harmonic oscillator.
+In these cases, of course, the quantization rule (48.2), although really applicable only for large
+n, gives for the function E(n) an expression which is the exact one

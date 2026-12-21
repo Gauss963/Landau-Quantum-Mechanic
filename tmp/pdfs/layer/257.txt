@@ -1,0 +1,40 @@
+240 Identity of Particles §63
+SouuTion. A given value of the projection of the total spin of the system, Ms = Eo, can
+be obtained in
+(Ms) = N1(AN + Ms)!\(QN - Ms)!
+ways, with 4N+Ms particles taken to have o = } and the remainder o = —}. To each
+energy level with a given S, there correspond 2S+1 states with Ms = S, S-1, ..., —S.
+Hence it is easy to see that the number of different energy levels with a given value of S is
+n(S) = f(S)-f(S+1) = NM2S+1)AN+ S+1)(GN-S)!.
+The total number of different energy levels is
+n= En(S) = f(0) = NN)!
+for even N, and
+n= f(t) = NUGN+IGN-})!
+for odd N.
+ProBLem 2. Find the values of the total spin S that occur for various types of symmetry
+of the spin functions of a system of two, three or four particles with spin 1.
+SoLuTION. For two particles, the correspondence is established by the fact that the factor
+by which the spin function is multiplied when the particles are interchanged must be (—1)#-S
+(see the end of §62). For particles with spin s = 1 this gives
+(a) (b)
+(a)
+$= Oor2 Sel
+‘The Young diagrams for a system of three particles are obtained by adding to the diagrams
+(1) one cell in every possible way. The result may be written as the symbolic equations
+(a) (d)
+mM «CO = + EP
+0,2 1 ————
+1,1, 2,3
+(b) (c)
+xO = fA + A
+1
+0, 1,2
+‘The values of S are shown beneath each diagram, and the values of the total spin of the
+system of three particles (the diagrams on the right) are found from the spins of the two-
+particle and one-particle systems (the diagrams on the left) by the rule of addition of angular
+momenta.t The distribution of the resulting values of S among the diagrams on the right is
+established by noting thet diagram (c) (a column of three cells) corresponds to S = 0, and
+(b) therefore to the remaining values 1 and 2 in the second equation, while (a) belongs to the
++ The repetition of 1 beneath the right-hand diagrams occurs because this value of the
+angular momentum comes firstly from adding the angular momenta 0 and 1, and secondly
+from adding 2 and 1.

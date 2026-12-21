@@ -1,0 +1,33 @@
+§36 Motion in a Coulomb field 127
+By
+a(p) = me
+and the probability density in p-space is |a(p)]*/(2#)*.
+Prostem 2. Determine the mean potential of the field created by the nucleus and the
+electron in the ground state of the hydrogen atom.
+SoLuTion. The mean potential ¢- created by an “electron cloud"? at an arbitrary point r
+is most simply found as the spherically symmetric solution of Poisson's equation with charge
+density p = —|y|*:
+Integrating this equation, and choosing the constants so that $4(0) is finite and ¢<(00) = 0,
+and adding the potential of the field of the nucleus, we obtain
+o= : +4(r) = ( tiem.
+For r € 1 we have ¢ © 1/r (the field of the nucleus), and for r > 1 the potential ¢ ~ e-**
+(the nucleus is screened by the electron).
+ur)
+Fio. 11
+Prostzm 3. Determine the energy levels of a particle moving in « centrally symmetric
+field with potential energy U = A/r*—B/r (Fig. 11).
+SoLution. The spectrum of positive energy levels is continuous, while that of negative
+levels is discrete; we shall consider the latter. Schrédinger’s equation for the radial function is
+GR 2dR 2m7 It
+SRE (eure S+2)e 1
+dry dr arr iaa s+2)e ° o
+We introduce the new variable
+p = 2v(—2mE)r/h,
+and the notation
+2mAIN + K+ 1) = a(+1), 03)
+By (ml—2E)h =n. Q)
+‘Then equation (1) takes the form
+2
+R’42R'+(--47—
+D
+tn yt tte
