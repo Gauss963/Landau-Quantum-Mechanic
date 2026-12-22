@@ -6,9 +6,9 @@ def words(s):
  s=re.sub(r'[-\xad]\s*\n','',s)
  return re.findall('[a-z]{4,}',s)
 def review(c):
- text=Path(f'chapter{c}.tex').read_text()
+ text=Path(texfile(c)).read_text()
  pages={int(i):s for i,s in re.findall(r'% Source PDF (\d+)\s*(.*?)(?=% Source PDF |\Z)',text,re.S)}
- labels=re.findall(r'\\tag\{(\d+\.\d+[a-z]?)\}',text)
+ labels=re.findall(r'\\tag\{((?:\d+|[a-f])\.\d+[a-z]?)\}',text)
  assert list(pages)==list(range(starts[c],max(pages)+1))
  for sec in dict.fromkeys(a.split('.')[0] for a in labels):
   b=list(dict.fromkeys(int(a.split(".")[1].rstrip("abcdef")) for a in labels if a.startswith(sec+".")))
@@ -23,7 +23,7 @@ def review(c):
   add=list(dict.fromkeys(v for v in b if v not in a and v not in ('source','figure','htbp','figures','constant','ideal','fluids','scshape')))
   if miss or add:print(n,' '.join(miss)[:220],'|',' '.join(add)[:140])
   for x,y,r,u,t in ls:
-   if x>310 and re.fullmatch(r'\(\d+\.\d+[a-z]?\)',t) and t[1:-1] not in labels:print('missing tag?',n,t)
+   if x>310 and re.fullmatch(r'\((?:\d+|[a-f])\.\d+[a-z]?\)',t) and t[1:-1] not in labels:print('missing tag?',n,t)
   if s.count('$')%2:print('math?',n)
   for j in re.findall(r'\\\[(.*?)\\\]|\$([^$]*)\$',s,re.S):
    t=''.join(j)

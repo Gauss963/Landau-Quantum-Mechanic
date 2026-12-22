@@ -1203,28 +1203,28 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <5> on input line 82.
  (figures/bookaid) [4
 
-]) (main.toc)
-\tf@toc=\write5
-\openout5 = `main.toc'.
-
- [5
+]) (main.toc [5
 
 
 ]
-[6
+[6] [7])
+\tf@toc=\write5
+\openout5 = `main.toc'.
 
-] (preface [7
+ [8] [9
+
+] (preface [10
 
 
-] [8
-
-] [9
-
-]) (notation [10
-
-]) [11
+] [11
 
 ] [12
+
+]) (notation [13
+
+]) [14
+
+] [15
 
 ] (chapter1
 Chapter I.
@@ -1240,11 +1240,142 @@ Chapter II.
 [20
 
 ] [21] [22] [23] [24] [25] [26] [27] [28] [29] [30] [31] [32] [33] [34]
-[35] [36] [37] [38]) (chapter3) (chapter4) (chapter5) (chapter6) (chapter7)
-(chapter8) (chapter9) (chapter10) (chapter11) (chapter12) (chapter13)
-(chapter14) (chapter15) (chapter16) (chapter17) (chapter18) (appendix) [39]
-(index) (main.aux (cover.aux))
+[35] [36] [37] [38]) (chapter3 [39]
+Chapter III.
+[40
+
+] [41] [42] [43] [44] [45] [46] [47] [48] [49] [50] (figures/fig001)
+[51] (figures/fig002) [52] [53] [54] [55] [56] [57] (figures/fig003) [58]
+(figures/fig004) [59] [60] [61] (figures/fig005) [62] [63] (figures/fig006)
+(figures/fig007) [64] [65] (figures/fig008) [66]) (chapter4 [67]
+Chapter IV.
+[68
+
+] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80] [81] [82])
+(chapter5 [83]
+Chapter V.
+[84
+
+] [85] [86] [87] [88] [89] (figures/fig009) [90] [91] [92] [93] [94]
+[95] [96] [97] [98] [99] (figures/fig010) [100] [101] [102] [103]
+(figures/fig011) [104] (figures/fig012) [105] [106] [107]) (chapter6 [108]
+Chapter VI.
+[109
+
+] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119] [120]
+[121] [122] [123] [124] [125] [126] [127] (figures/eq043-04) [128] [129]
+[130] [131] [132] [133]) (chapter7 [134]
+Chapter VII.
+[135
+
+] [136] [137] [138] [139] [140] [141] [142] [143] [144] [145]
+(figures/fig013) [146] [147] (figures/fig014) (figures/fig015) [148] [149]
+(figures/fig016) [150] [151] (figures/fig017) [152] [153] (figures/fig018)
+[154] [155] [156] (figures/fig019) [157] [158] [159] [160] [161] [162])
+(chapter8 [163]
+Chapter VIII.
+[164
+
+] [165] [166] [167]
+LaTeX Font Info:    Trying to load font information for U+euf on input line 90.
+
+ (ueuf.fd
+File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
+) (mt-euf.cfg
+File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
+
+) [168] [169] [170] [171] [172]
+[173] [174] [175] [176] (figures/fig020) [177] [178] [179] [180] [181] [182]
+[183]) (chapter9 [184]
+Chapter IX.
+[185
+
+] [186] [187] [188] [189] [190] [191] (figures/fig021) [192]
+(figures/fig022) [193] [194] [195] [196] [197] [198] [199] [200] [201])
+(chapter10 [202]
+Chapter X.
+[203
+
+] [204] [205] [206] [207] [208] [209] [210] [211] [212] [213]
+(figures/fig023) [214] [215] [216] [217] [218] [219] (figures/fig024) [220]
+[221] [222] [223] [224] [225] [226] [227] [228] [229] [230] [231] [232]
+[233] [234] [235] [236] [237] (figures/fig025) (figures/fig026) [238] [239]
+[240] [241] [242]) (chapter11 [243]
+Chapter XI.
+[244
+
+] [245] [246] (figures/fig027) [247] (figures/fig028) [248] [249] [250]
+[251] (figures/fig029) [252] [253] [254] [255] [256] [257] [258] [259] [260]
+[261] [262] [263] [264] [265] [266] [267] [268] [269] [270] [271] [272]
+[273] [274] [275] [276] [277] [278] (figures/fig030) [279] [280] [281]
+(figures/fig031) [282] [283] [284] [285] [286]) (chapter12 [287]
+Chapter XII.
+(figures/fig032) [288
+
+] [289] (figures/fig033) [290] [291] [292] [293]
+(figures/fig034) [294] (figures/fig035) [295] (figures/fig036) [296]
+(figures/fig037) [297] (figures/fig038) (figures/fig039) (figures/fig040)
+[298] [299] [300] [301] [302] [303] [304] [305] [306] [307] [308] [309]
+[310] [311] [312] [313] [314] [315] [316] [317] [318]) (chapter13 [319]
+[320
+
+]
+Chapter XIII.
+[321
+
+] [322] [323] (figures/fig041) (figures/fig042) [324] (figures/fig043)
+[325] [326] [327] [328] [329] [330] [331] [332] [333] [334] [335] [336]
+[337] [338] [339] [340] [341] [342] [343] [344] [345] [346] (figures/fig044)
+[347] [348]) (chapter14 [349]
+Chapter XIV.
+[350
+
+] [351] [352] [353] [354] [355] [356] [357] [358] [359] (figures/fig045)
+[360] [361] [362] [363] [364] [365] [366]) (chapter15 [367]
+Chapter XV.
+[368
+
+] [369] [370] [371] [372] [373] [374] [375] [376] [377] [378] [379]
+[380] [381] [382]) (chapter16 [383]
+Chapter XVI.
+[384
+
+] [385] [386] [387] [388] [389] [390] [391] [392] [393] [394] [395]
+[396] [397] [398] [399] [400] [401] [402] [403] [404] [405] [406] [407])
+(chapter17 [408]
+Chapter XVII.
+[409
+
+] [410] [411] [412] [413] [414] [415] [416] [417] [418] [419] [420]
+[421] [422] [423] [424] [425] [426] [427] [428] [429] [430] [431]
+(figures/fig046) [432] (figures/fig047) [433] (figures/fig048) [434] [435]
+[436] [437] [438] [439] [440] [441] [442] [443] [444] [445] [446] [447]
+[448] [449] [450] [451] [452] [453] [454] [455] [456] [457] [458] [459]
+[460] [461] [462] [463] [464] (figures/fig049) [465] [466] [467] [468] [469]
+[470] [471] [472] [473] [474] [475] [476] [477] [478]) (chapter18 [479]
+[480]
+Chapter XVIII.
+[481
+
+] [482] [483] [484] [485] [486] [487] [488] [489] [490] [491] [492]
+[493] [494] [495] [496] [497] [498] [499] (figures/fig050) [500] [501]
+(figures/fig051) [502] [503] [504] [505] [506] [507] [508] [509] [510] [511]
+[512] [513] [514] [515] [516] [517] [518] [519] [520] [521] [522] [523])
+(appendix [524] (figures/fig052) (figures/fig053) [525
+
+] [526] (figures/fig054)
+[527] [528] (figures/fig055) [529] [530] [531] (figures/fig056) (figures/fig057
+) [532] [533] [534] [535] [536] [537] [538]) [539] (index [540
+
+
+] [541] [542]
+[543] [544] [545] [546]) [547] (main.aux (cover.aux))
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 428C15E889152117B3334B1D15D4D5CB;4722.
+(rerunfilecheck)             Checksum: 8730B0BFDD4966FE8DB0CE583A2142C1;41245.
  )
-Output written on main.xdv (53 pages, 1303748 bytes).
+(\end occurred inside a group at level 2)
+
+### simple group (level 2) entered at line 808 ({)
+### simple group (level 1) entered at line 782 ({)
+### bottom level
+Output written on main.xdv (564 pages, 16053004 bytes).

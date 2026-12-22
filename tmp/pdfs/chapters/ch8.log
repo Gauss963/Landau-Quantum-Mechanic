@@ -1027,7 +1027,7 @@ LaTeX Info: Redefining \nameref on input line 182.
 \@outlinefile=\write4
 \openout4 = `ch8.out'.
 
- (chapter8
+ (chapter8.tex
 Chapter VIII.
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 6
 .
@@ -1078,30 +1078,22 @@ LaTeX Font Info:    Trying to load font information for U+rsfs on input line 6.
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9> on input line 10.
+(Font)              <9> on input line 8.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 10.
+(Font)              <5> on input line 8.
  [1
 
 
 
-] [2] [3] [4]
-LaTeX Font Info:    Trying to load font information for U+euf on input line 90.
-
- (ueuf.fd
-File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
-) (mt-euf.cfg
-File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
-
-)
-[5] [6] [7] [8] [9] [10] [11] [12] [13] (figures/fig020
+] [2] [3] [4] [5] [6] [7] [8] [9] [10]
+[11] [12] [13] (figures/fig020
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10> on input line 11.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <7> on input line 11.
-) [14] [15] [16]
-[17] [18] [19] [20]) [21] (ch8.aux)
+) [14] [15] [16] [17] [18] [19] [20]) [21]
+(ch8.aux)
 Package rerunfilecheck Info: File `ch8.out' has not changed.
 (rerunfilecheck)             Checksum: 834DC762DDABDD6AA3013BE26CF5F05C;1398.
  )
-Output written on ch8.xdv (21 pages, 610452 bytes).
+Output written on ch8.xdv (21 pages, 611412 bytes).

@@ -7,9 +7,10 @@ s=p+r'''\begin{document}
 \setcounter{chapter}{%d}
 \setcounter{section}{%d}
 \setcounter{figure}{%d}
-\input{chapter%d}
+\setcounter{table}{%d}
+\input{%s}
 \end{document}
-'''%(c-1,sp.index(starts[c]),sum(n<starts[c] for n in figpages),c)
+'''%(c-1,sp.index(starts[c]),sum(n<starts[c] for n in figpages),sum(n<starts[c] for n in [272,280,292,293,295,295,396,412,456,466,599]),texfile(c))
 dest=root/'chapters'/f'ch{c}.tex'
 dest.write_text(s)
 p=subprocess.run(['tectonic','-Z','search-path='+str(Path.cwd()),'--keep-logs',str(dest)],capture_output=True,text=True)

@@ -1027,7 +1027,7 @@ LaTeX Info: Redefining \nameref on input line 182.
 \@outlinefile=\write4
 \openout4 = `ch9.out'.
 
- (chapter9
+ (chapter9.tex
 Chapter IX.
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 1
 2.
@@ -1087,29 +1087,14 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <9> on input line 23.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <5> on input line 23.
- [2] [3] [4] [5]
-Overfull \hbox (8.5677pt too wide) detected at line 132
-[][]
- []
-
-[6] [7] (figures/fig021) [8] (figures/fig022
+ [2] [3] [4] [5] [6] [7] (figures/fig021)
+[8] (figures/fig022
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10> on input line 3.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <7> on input line 3.
-) [9] [10] [11] [12] [13] [14]
-Overfull \hbox (30.4684pt too wide) detected at line 348
-\OML/lmm/m/it/10.95 H \OT1/lmr/m/n/10.95 = [] [] []\OML/lmm/m/it/10.95 ^^X \OT1
-/lmr/m/n/10.95 + [] [] [] [](\OML/lmm/m/it/10.95 ^^X[]\OT1/lmr/m/n/10.95 )\OML/
-lmm/m/it/10.95  []\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 ^^X[]\OT1/lmr/m/n/10.
-95 )\OML/lmm/m/it/10.95 U[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 ^^X; ^^X[]\O
-T1/lmr/m/n/10.95 )[](\OML/lmm/m/it/10.95 ^^X[]\OT1/lmr/m/n/10.95 )[](\OML/lmm/m
-/it/10.95 ^^X\OT1/lmr/m/n/10.95 )[]\OML/lmm/m/it/10.95 ^^X[]^^X[] \OT1/lmr/m/n/
-10.95 + []
- []
-
-[15] [16] [17]) [18] (ch9.aux)
+) [9] [10] [11] [12] [13] [14] [15] [16] [17]) [18] (ch9.aux)
 Package rerunfilecheck Info: File `ch9.out' has not changed.
 (rerunfilecheck)             Checksum: 21C34290E336547EF550AFFF6CC68C89;1553.
  )
-Output written on ch9.xdv (18 pages, 597456 bytes).
+Output written on ch9.xdv (18 pages, 597512 bytes).

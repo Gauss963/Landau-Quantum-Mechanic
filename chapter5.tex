@@ -395,39 +395,41 @@ i.e.~$n$ different values in all. Only $n$ appears in the expression (36.9) for 
 % Source PDF 137
 \origpage{120}%
 The wave functions of the stationary states are determined by formulae (36.5) and (36.7). The confluent hypergeometric functions with both parameters integral are the same, apart from a factor, as what are called the \emph{generalized Laguerre polynomials} (see \S{}d of the Mathematical Appendices). Hence
-\[R_{nl} = \text{constant} \times \rho^l e^{-\rho/2} L_{n+l}^{2l+1}(\rho).\]
+\[R_{nl} = \text{constant} \times \rho^l \e^{-\rho/2} L_{n+l}^{2l+1}(\rho).\]
 The radial functions must be normalized by the condition
-\[\int_0^\infty R_{nl} h^2 r^3 \dd r = 1.\]
-Their final form is\fn{The normalization integral can also be calculated by substituting the expression (d.13) for the Laguerre polynomials and integrating by parts (similarly to the calculation of the integral (c.8) for the Legendre polynomials).}
-\[\begin{aligned} R_{nl} &= -\frac{2}{n^2} \sqrt{\frac{(n-l-1)!}{[(n+l)!]^3}} e^{-r/n} \left(\frac{2r}{n}\right)^l L_{n+l}^{2l+1}\left(\frac{2r}{n}\right) \\ &= \frac{2}{n^{l+2}(2l+1)!} \sqrt{\frac{(n+l)!}{(n-l-1)!}} (2r)^l e^{-r/n} F(-n+l+1, 2l+2, 2r/n); \end{aligned}\tag{36.13}\]
-the normalization integral is calculated by (f.6).
+\[\int_0^\infty R_{nl}^2 r^2 \dd r = 1.\]
+Their final form is\fn{We give the first few functions $R_{nl}$ explicitly:
+\[\begin{aligned} R_{10} &= 2\e^{-r}, \\ R_{20} &= (1/\sqrt{2})\e^{-r/2}(1-\frac{1}{2}r), \\ R_{21} &= (1/2\sqrt{6})\e^{-r/2}r, \\ R_{30} &= (2/3\sqrt{3})\e^{-r/3}\left(1-\frac{2}{3}r+\frac{2}{27}r^2\right), \\ R_{31} &= (8/27\sqrt{6})\e^{-r/3}r\left(1-\frac{1}{6}r\right), \\ R_{32} &= (4/81\sqrt{30})\e^{-r/3}r^2. \end{aligned}\]}
+\[\begin{aligned} R_{nl} &= -\frac{2}{n^2} \sqrt{\frac{(n-l-1)!}{[(n+l)!]^3}} \e^{-r/n} \left(\frac{2r}{n}\right)^l L_{n+l}^{2l+1}\left(\frac{2r}{n}\right) \\ &= \frac{2}{n^{l+2}(2l+1)!} \sqrt{\frac{(n+l)!}{(n-l-1)!}} (2r)^l \e^{-r/n} F(-n+l+1, 2l+2, 2r/n); \end{aligned}\tag{36.13}\]
+the normalization integral is calculated by (f.6).\fn{The normalization integral can also be calculated by substituting the expression (d.13) for the Laguerre polynomials and integrating by parts (similarly to the calculation of the integral (c.8) for the Legendre polynomials).}
 
 Near the origin, $R_{nl}$ has the form
 \[R_{nl} \approx r^l \frac{2^{l+1}}{n^{2+l}(2l+1)!} \sqrt{\frac{(n+l)!}{(n-l-1)!}}.\tag{36.14}\]
 At large distances,
-\[R_{nl} \approx (-1)^{n-l-1} \frac{2^n}{n^{n+1} \sqrt{[(n+l)!(n-l-1)!]}} r^{n-1} e^{-r/n}.\tag{36.15}\]
-The wave function $R_{10}$ of the normal state decreases exponentially at distances of the order $r \sim 1$, i.e.~$r \sim \hbar^2/mx$ in ordinary units.
+\[R_{nl} \approx (-1)^{n-l-1} \frac{2^n}{n^{n+1} \sqrt{[(n+l)!(n-l-1)!]}} r^{n-1} \e^{-r/n}.\tag{36.15}\]
+The wave function $R_{10}$ of the normal state decreases exponentially at distances of the order $r \sim 1$, i.e.~$r \sim \hbar^2/m\alpha$ in ordinary units.
 
- We give the first few functions $R_{nl}$ explicitly:
-\[\begin{aligned} R_{10} &= 2e^{-r}, \\ R_{20} &= (1/\sqrt{2})e^{-r/2}(1-\frac{1}{2}r), \\ R_{21} &= (1/\sqrt{2})e^{-r/2}r, \\ R_{30} &= (2/\sqrt{3})e^{-r/3}\left(1-\frac{2}{3}r+\frac{2}{27}r^2\right), \\ R_{31} &= (8/\sqrt{27})e^{-r/3}r\left(1-\frac{1}{6}r\right), \\ R_{22} &= (4/81\sqrt{30})e^{-r/3}r^2. \end{aligned}\]
 % Source PDF 138
 \origpage{121}%
 The mean values of the various powers of $r$ are calculated from the formula
-\[\bar{r}^k = \int_0^{\infty} r^{k+k} R_{nl}^{-k} \dd r.\]
-The general formula for $\bar{r}^k$ can be obtained by means of formula (f.7). Here we shall give the first few values of $\bar{r}^k$ (for positive and negative $k$):
-\[\bar{r} = \frac{1}{2}[3n^3 - l(l+1)], \quad \bar{r}^2 = \frac{1}{2}n^2[5n^3 + 1 - 3l(l+1)], \quad \left. \begin{array}{l} \\ \\ \end{array} \right\}\tag{36.16}\]
-\[\bar{r}^{-1} = 1/n^3, \quad \bar{r}^{-2} = 1/n^3(l+\frac{1}{2}).\]
+\[\overline{r^k} = \int_0^{\infty} r^{k+2} R_{nl}^2 \dd r.\]
+The general formula for $\overline{r^k}$ can be obtained by means of formula (f.7). Here we shall give the first few values of $\overline{r^k}$ (for positive and negative $k$):
+\[\left.\begin{aligned}
+\bar r&=\tfrac12[3n^2-l(l+1)], &\overline{r^2}&=\tfrac12 n^2[5n^2+1-3l(l+1)],\\
+\overline{r^{-1}}&=1/n^2, &\overline{r^{-2}}&=1/n^3(l+\tfrac12).
+\end{aligned}\right\}\tag{36.16}\]
+
 \subsection*{Continuous spectrum}
 
 The spectrum of positive eigenvalues of the energy is continuous and extends from zero to infinity. Each of these eigenvalues is infinitely degenerate; to each value of $E$ there corresponds an infinite number of states, with $l$ taking all integral values from 0 to $\infty$ (and with all possible values of $m$ for the given $l$).
 
 The number $n$ and the variable $\rho$, defined by the formulae (36.3), are now purely imaginary:
-\[n = -i/\sqrt{(2E)} = -i/k, \quad \rho = 2\ii kr,\tag{36.17}\]
-where $k = \sqrt{(2E)}$. The radial eigenfunctions of the continuous spectrum are of the form
-\[R_{kl} = \frac{C_{kl}}{(2l+1)!} (2kr)^l \e^{-\ii kr} F(i/k+l+1, 2l+2, 2\ii kr),\tag{36.18}\]
+\[n = -\ii/\sqrt{(2E)} = -\ii/k, \quad \rho = 2\ii kr,\tag{36.17}\]
+where $k = \sqrt{(2E)}$.\fn{It would be possible to define $n$ and $\rho$ by the complex conjugate expressions $n = \ii/k$, $\rho = -2\ii kr$; the real functions $R_{kl}$ do not, of course, depend on which definition is used.} The radial eigenfunctions of the continuous spectrum are of the form
+\[R_{kl} = \frac{C_{kl}}{(2l+1)!} (2kr)^l \e^{-\ii kr} F(\ii/k+l+1, 2l+2, 2\ii kr),\tag{36.18}\]
 where the $C_{kl}$ are normalization factors. They can be represented as a complex integral (see \S{}d):
-\[R_{kl} = C_{kl} (2kr)^l \e^{-\ii kr} \frac{1}{2\pi i} \oint e^{\xi} \left( 1 - \frac{2\ii kr}{\xi} \right)^{-i/k-l-1} \xi^{-u-k} \dd \xi,\tag{36.19}\]
-which is taken along the contour shown in Fig.~10. The substitution $\xi = 2\ii kr(t + \frac{1}{2})$ converts this integral to the more symmetrical form\fn{It would be possible to define $n$ and $\rho$ by the complex conjugate expressions $n = i/k$, $\rho = -2\ii kr$; the real functions $R_{kl}$ do not, of course, depend on which definition is used.}\fn{Instead of this contour we could use any closed loop passing round the singular points $\xi = 0$ and $\xi = 2\ii kr$ in the positive direction. For integral $l$, the function $V(\xi) = \xi^{-n-l}(\xi - 2\ii kr)^{n-l}$ (see \S{}d) returns to its initial value on passing round such a contour.}
+\[R_{kl} = C_{kl} (2kr)^l \e^{-\ii kr} \frac{1}{2\pi \ii} \oint \e^{\xi} \left( 1 - \frac{2\ii kr}{\xi} \right)^{-\ii/k-l-1} \xi^{-2l-2} \dd \xi,\tag{36.19}\]
+which is taken along the contour\fn{Instead of this contour we could use any closed loop passing round the singular points $\xi = 0$ and $\xi = 2\ii kr$ in the positive direction. For integral $l$, the function $V(\xi) = \xi^{-n-l}(\xi - 2\ii kr)^{n-l}$ (see \S{}d) returns to its initial value on passing round such a contour.} shown in Fig.~10. The substitution $\xi = 2\ii kr(t + \frac{1}{2})$ converts this integral to the more symmetrical form
 
 % Source PDF 139
 \origpage{122}%
@@ -435,15 +437,15 @@ which is taken along the contour shown in Fig.~10. The substitution $\xi = 2\ii 
   \centering\input{figures/fig010}
   \caption{}\label{fig:10}
 \end{figure}
-\[R_{kl} = C_{kl} \frac{(-2kr)^{-l-1}}{2\pi} \oint e^{2ikrt} (t+\frac{1}{2})^{i/k-l-1} (t-\frac{1}{2})^{-i/k-l-1} \dd t;\tag{36.20}\]
+\[R_{kl} = C_{kl} \frac{(-2kr)^{-l-1}}{2\pi} \oint \e^{2\ii krt} (t+\frac{1}{2})^{\ii/k-l-1} (t-\frac{1}{2})^{-\ii/k-l-1} \dd t;\tag{36.20}\]
 the path of integration passes in the positive direction round the points $t = \pm \frac{1}{2}$. It is seen at once from this representation that the functions $R_{kl}$ are real.
 
 The asymptotic expansion (d.14) of the confluent hypergeometric function enables us to obtain immediately a similar expansion for the wave functions $R_{kl}$. The two terms in (d.14) give two complex conjugate expressions in the function $R_{kl}$, and as a result we obtain
-\[R_{kl} = C_{kl} \frac{e^{-\pi/2k}}{kr} \operatorname{re} \left\{ \frac{\e^{-\ii kr-\pi(l+1)/2+(1/k) \log 2kr}}{\Gamma(l+1-i/k)} G(l+1+i/k, i/k-l, -2\ii kr) \right\}.\tag{36.21}\]
-If we normalize the wave functions on the "$k/2\pi$ scale" (i.e.~by the condition (33.4)), the normalization coefficient is
-\[C_{kl} = 2ke^{\pi/2k} |\Gamma(l+1-i/k)|.\tag{36.22}\]
+\[R_{kl} = C_{kl} \frac{\e^{-\pi/2k}}{kr} \operatorname{re} \left\{ \frac{\e^{-\ii[kr-\pi(l+1)/2+(1/k)\log 2kr]}}{\Gamma(l+1-\ii/k)} G(l+1+\ii/k, \ii/k-l, -2\ii kr) \right\}.\tag{36.21}\]
+If we normalize the wave functions on the ``$k/2\pi$ scale'' (i.e.~by the condition (33.4)), the normalization coefficient is
+\[C_{kl} = 2k\e^{\pi/2k} |\Gamma(l+1-\ii/k)|.\tag{36.22}\]
 For the asymptotic expression for $R_{kl}$ when $r$ is large (the first term of the expansion (36.21)) is then of the form
-\[R_{kl} \approx \frac{2}{r} \sin \left( kr + \frac{1}{k} \log 2kr - \frac{1}{2} l\pi + \delta_l \right), \quad \delta_l = \arg \Gamma(l+1-i/k),\tag{36.23}\]
+\[R_{kl} \approx \frac{2}{r} \sin \left( kr + \frac{1}{k} \log 2kr - \frac{1}{2} l\pi + \delta_l \right), \quad \delta_l = \arg \Gamma(l+1-\ii/k),\tag{36.23}\]
 in agreement with the general form (33.20) of the normalized wave functions of the continuous spectrum in a centrally symmetric field. The expression (36.23) differs from (33.20) by the presence of a logarithmic term in the argument of the sine; however, since $\log r$ increases only slowly compared with $r$ itself, the presence of this term is immaterial in calculating a normalization integral which diverges at infinity.
 
 The modulus of the gamma function which appears in the expression (36.22) for the normalization factor can be expressed in terms of elementary functions. Using the familiar properties of gamma functions:
@@ -451,11 +453,11 @@ The modulus of the gamma function which appears in the expression (36.22) for th
 % Source PDF 140
 \origpage{123}%
 we have
-\[\begin{aligned}\Gamma(l+1+i/k) &= (l+i/k) \dots (1+i/k)(i/k)\Gamma(i/k), \\ \Gamma(l+1-i/k) &= (l-i/k) \dots (1-i/k)\Gamma(1-i/k),\end{aligned}\]
+\[\begin{aligned}\Gamma(l+1+\ii/k) &= (l+\ii/k) \dots (1+\ii/k)(\ii/k)\Gamma(\ii/k), \\ \Gamma(l+1-\ii/k) &= (l-\ii/k) \dots (1-\ii/k)\Gamma(1-\ii/k),\end{aligned}\]
 and also
-\[\begin{aligned}|\Gamma(l+1-i/k)| &= [\Gamma(l+1-i/k)\Gamma(l+1+i/k)]^{1/2} \\ &= \sqrt{\frac{\pi}{k}} \prod_{i=-1}^l \sqrt{\left(s^2 + \frac{1}{k^2}\right)} \sinh^{-\frac{1}{2}} \frac{\pi}{k}.\end{aligned}\]
+\[\begin{aligned}|\Gamma(l+1-\ii/k)| &= [\Gamma(l+1-\ii/k)\Gamma(l+1+\ii/k)]^{1/2} \\ &= \sqrt{\frac{\pi}{k}} \prod_{s=1}^l \sqrt{\left(s^2 + \frac{1}{k^2}\right)} \sinh^{-\frac{1}{2}} \frac{\pi}{k}.\end{aligned}\]
 Thus
-\[C_{kl} = \frac{\sqrt{(8\pi k)}}{\sqrt{(1-e^{-2\pi/k})}} \prod_{i=1}^l \sqrt{\left(s^2 + \frac{1}{k^2}\right)};\tag{36.24}\]
+\[C_{kl} = \frac{\sqrt{(8\pi k)}}{\sqrt{(1-\e^{-2\pi/k})}} \prod_{s=1}^l \sqrt{\left(s^2 + \frac{1}{k^2}\right)};\tag{36.24}\]
 for $l = 0$ the product is replaced by unity.
 
 The radial function for the special case of zero energy can be obtained by taking the limit $k \rightarrow 0$, for which
@@ -471,77 +473,75 @@ The factor $\sqrt{k}$ disappears if we change to normalization on the energy sca
 % Source PDF 141
 \origpage{124}%
 In a repulsive Coulomb field ($U = \alpha/r$) there is only a continuous spectrum of positive eigenvalues of the energy. Schrödinger's equation in this field can be formally obtained from the equation for an attractive field by changing the sign of $r$. Hence the wave functions of the stationary states are found immediately from (36.18) by the same alteration. The normalization coefficient is again determined from the asymptotic expression, and as a result we obtain
-\[R_{kl} = \frac{C_{kl}}{(2l+1)!} (2kr)^l \e^{\ii kr} F(i/k+l+1, 2l+2, -2\ii kr),\]
-\[C_{kl} = 2 ke^{-r/2k} |\Gamma(l+1+i/k)|\]
-\[= \frac{\sqrt{(8\pi k)}}{\sqrt{(e^{2\pi/k}-1)}} \prod_{i=1}^l \sqrt{\left(s^2 + \frac{1}{k^2}\right)}.\tag{36.27}\]
+\[R_{kl} = \frac{C_{kl}}{(2l+1)!} (2kr)^l \e^{\ii kr} F(\ii/k+l+1, 2l+2, -2\ii kr),\]
+\[C_{kl} = 2 k\e^{-\pi/2k} |\Gamma(l+1+\ii/k)|\]
+\[= \frac{\sqrt{(8\pi k)}}{\sqrt{(\e^{2\pi/k}-1)}} \prod_{s=1}^l \sqrt{\left(s^2 + \frac{1}{k^2}\right)}.\tag{36.27}\]
 The asymptotic expression for this function for large $r$ is
-\[R_{kl} \approx \frac{2}{r} \sin\left(kr - \frac{1}{k} \log 2kr - \frac{1}{2}l\pi + \delta_l\right), \quad \left. \begin{array}{l} \\ \\ \end{array} \right\}\tag{36.28}\]
-\[\delta_l = \arg \Gamma(l+1+i/k).\]
-\subsection*{The nature of the coulomb degeneracy}
+\[\left.\begin{aligned}R_{kl} &\approx \tfrac{2}{r}\sin(kr - k^{-1}\log 2kr -\tfrac12 l\pi+\delta_l),\\\delta_l &= \arg\Gamma(l+1+\ii/k).\end{aligned}\right\}\tag{36.28}\]
+
+\subsection*{The nature of the Coulomb degeneracy}
 
 In classical motion of a particle in a Coulomb field, there is a conservation law peculiar to this type of field; if the field is an attractive one,
-\[\mathbf{A} = \mathbf{r}/r - \mathbf{p} \times \mathbf{1} = \text{constant}\tag{36.29}\]
+\[\mathbf{A} = \mathbf{r}/r - \mathbf{p} \times \mathbf l = \text{constant}\tag{36.29}\]
 (see \emph{Mechanics}, \S{}15). In quantum mechanics, the corresponding operator is
-\[\hat{\mathbf{A}} = \mathbf{r}/r - \frac{1}{2}(\hat{\mathbf{p}} \times \hat{\mathbf{1}} - \hat{\mathbf{1}} \times \hat{\mathbf{p}}),\tag{36.30}\]
+\[\hat{\mathbf{A}} = \mathbf{r}/r - \frac{1}{2}(\hat{\mathbf{p}} \times \hat{\mathbf l} - \hat{\mathbf l} \times \hat{\mathbf{p}}),\tag{36.30}\]
 and is easily seen to commute with the Hamiltonian $\hat{H} = \frac{1}{2}\hat{\mathbf{p}}^2 - 1/r$.
 
 Direct calculation gives the following commutation rules for the operators $\hat{A}_i$ with one another and with the angular momentum operators:
 \[\{\hat{l}_i, \hat{A}_k\} = \ii e_{ikl}\hat{A}_l, \quad \{\hat{A}_i, \hat{A}_k\} = -2\ii \hat{H}e_{ikl}\hat{l}_l.\tag{36.31}\]
-The non-commutativity of the $\hat{A}_i$ means that the quantities $A_z, A_y, A_z$ cannot simultaneously have definite values in quantum mechanics. Any one of the operators, say $\hat{A}_z$, commutes with the corresponding angular momentum component $\hat{l}_z$, but not with the squared angular momentum operator $\hat{\mathbf{1}}^2$.
+The non-commutativity of the $\hat{A}_i$ means that the quantities $A_x, A_y, A_z$ cannot simultaneously have definite values in quantum mechanics. Any one of the operators, say $\hat{A}_z$, commutes with the corresponding angular momentum component $\hat{l}_z$, but not with the squared angular momentum operator $\hat{\mathbf l}^2$.
 
 % Source PDF 142
 \origpage{125}%
 The existence of a further conserved quantity, which cannot be measured simultaneously with the others, leads (see \S{}10) to an additional degeneracy of the levels, and this is the `accidental' degeneracy of the discrete energy levels, peculiar to the Coulomb field.
 
-The origin of this degeneracy may also be formulated in terms of the increased symmetry of the Coulomb problem in quantum mechanics, in comparison with the symmetry relative to spatial rotations (V. A. Fok 1935). For this purpose we note that, in discrete-spectrum states with a fixed negative energy, we can replace $\hat{H}$ on the right of the second equation (36.31) by $E$, and use instead of the $\hat{A}_t$ the operators $\hat{u}_t = \hat{A}_t/\sqrt{(-2E)}$. The commutation rules for these operators are
-\[\{\hat{l}_t, \hat{u}_k\} = \ii e_{tk}\hat{u}_l, \quad \{\hat{u}_t, \hat{u}_k\} = \ii e_{tk}\hat{l}_l.\tag{36.32}\]
-These, together with the rule $\{\hat{l}_t, \hat{l}_k\} = \ii e_{tk}\hat{l}_l$, are formally identical with the commutation rules for the operators of infinitesimal rotations in four-dimensional Euclidean space.\fn{Here $l_x, l_y, l_z$ represent the operators of infinitesimal rotations in the $xy$ and $xy$ planes in four-dimensional Cartesian coordinates $x, y, z, u, v$; $\hat{u}_x, \hat{u}_y, \hat{u}_z$ are the operators of infinitesimal rotations in the $xu, yu$ and $zu$ planes.} This is the symmetry of the Coulomb problem in quantum mechanics.\fn{The symmetry appears explicitly in the wave functions in the momentum representation: see V. A. Fok, \emph{Zeitschrift für Physik} 98, 145, 1935.}
+The origin of this degeneracy may also be formulated in terms of the increased symmetry of the Coulomb problem in quantum mechanics, in comparison with the symmetry relative to spatial rotations (V. A. Fok 1935). For this purpose we note that, in discrete-spectrum states with a fixed negative energy, we can replace $\hat{H}$ on the right of the second equation (36.31) by $E$, and use instead of the $\hat{A}_i$ the operators $\hat{u}_i = \hat{A}_i/\sqrt{(-2E)}$. The commutation rules for these operators are
+\[\{\hat{l}_i, \hat{u}_k\} = \ii e_{ikl}\hat{u}_l, \quad \{\hat{u}_i, \hat{u}_k\} = \ii e_{ikl}\hat{l}_l.\tag{36.32}\]
+These, together with the rule $\{\hat{l}_i, \hat{l}_k\} = \ii e_{ikl}\hat{l}_l$, are formally identical with the commutation rules for the operators of infinitesimal rotations in four-dimensional Euclidean space.\fn{Here $\hat l_x, \hat l_y, \hat l_z$ represent the operators of infinitesimal rotations in the $yz$, $zx$ and $xy$ planes in four-dimensional Cartesian coordinates $x, y, z, u$; $\hat{u}_x, \hat{u}_y, \hat{u}_z$ are the operators of infinitesimal rotations in the $xu, yu$ and $zu$ planes.} This is the symmetry of the Coulomb problem in quantum mechanics.\fn{The symmetry appears explicitly in the wave functions in the momentum representation: see V. A. Fok, \emph{Zeitschrift für Physik} 98, 145, 1935.}
 
-From the commutation rules (36.32) we can again derive an expression for the energy levels in a Coulomb field.\fn{This derivation is essentially as given by W. Pauli (1926).} They can be rewritten by using instead of $\hat{l}$ and $\hat{u}$ the operators
-\[\hat{j}_1 = \frac{1}{2}(\hat{l} + \hat{u}), \quad \hat{j}_2 = \frac{1}{2}(\hat{l} - \hat{u}).\tag{36.33}\]
+From the commutation rules (36.32) we can again derive an expression for the energy levels in a Coulomb field.\fn{This derivation is essentially as given by W. Pauli (1926).} They can be rewritten by using instead of $\hat{\mathbf l}$ and $\hat{\mathbf u}$ the operators
+\[\hat{\mathbf j}_1 = \frac{1}{2}(\hat{\mathbf l} + \hat{\mathbf u}), \quad \hat{\mathbf j}_2 = \frac{1}{2}(\hat{\mathbf l} - \hat{\mathbf u}).\tag{36.33}\]
 For these,
-\[\{j_{1t}, j_{1k}\} = \ii e_{tk}j_{1l}, \quad \{j_{2t}, j_{2k}\} = \ii e_{tk}j_{2l}, \quad \{j_{1t}, j_{2k}\} = 0.\tag{36.34}\]
-These are formally identical with the commutation rules for two independent three-dimensional angular momentum vectors. The eigenvalues of $j_{1t}^2$ and $j_{2t}^2$ are therefore $j_1(j_1 + 1)$ and $j_2(j_2 + 1)$, where $j_1, j_2 = 0, \frac{1}{2}, 1, \frac{3}{2}, \dots$. On the other hand, the definition of the operators $\hat{u}$ and $\hat{l} = r \times \hat{p}$ shows by a simple calculation that
-\[\hat{l} \cdot \hat{u} = \hat{u} \cdot \hat{l} = 0,\]\fn{Here we anticipate the properties of the angular momentum that are to be described in \S{}54 (the possibility of integral and half-integral $j$).}
+\[\{\hat j_{1i}, \hat j_{1k}\} = \ii e_{ikl}\hat j_{1l}, \quad \{\hat j_{2i}, \hat j_{2k}\} = \ii e_{ikl}\hat j_{2l}, \quad \{\hat j_{1i}, \hat j_{2k}\} = 0.\tag{36.34}\]
+These are formally identical with the commutation rules for two independent three-dimensional angular momentum vectors. The eigenvalues of $\mathbf j_1^2$ and $\mathbf j_2^2$ are therefore $j_1(j_1 + 1)$ and $j_2(j_2 + 1)$, where $j_1, j_2 = 0, \frac{1}{2}, 1, \frac{3}{2}, \dots$.\fn{Here we anticipate the properties of the angular momentum that are to be described in \S{}54 (the possibility of integral and half-integral $j$).} On the other hand, the definition of the operators $\hat{\mathbf u}$ and $\hat{\mathbf l} = \mathbf r \times \hat{\mathbf p}$ shows by a simple calculation that
+\[\hat{\mathbf l} \cdot \hat{\mathbf u} = \hat{\mathbf u} \cdot \hat{\mathbf l} = 0,\]
 
 % Source PDF 143
 \origpage{126}%
-\[\hat{\mathbf{I}}^2 + \hat{\mathbf{u}}^2 = -1 - \frac{1}{2E}\]
-with $\hat{H}$ again being replaced by $E$ in calculating $\hat{\mathbf{I}}^2 + \hat{\mathbf{u}}^2$. Hence
-\[\mathbf{j}_1^2 = \mathbf{j}_2^2 = -\frac{1}{2} \left( 1 + \frac{1}{2E} \right) = j(j+1)\]
+\[\hat{\mathbf{l}}^2 + \hat{\mathbf{u}}^2 = -1 - \frac{1}{2E}\]
+with $\hat{H}$ again being replaced by $E$ in calculating $\hat{\mathbf{l}}^2 + \hat{\mathbf{u}}^2$. Hence
+\[\mathbf{j}_1^2 = \mathbf{j}_2^2 = -\frac{1}{4} \left( 1 + \frac{1}{2E} \right) = j(j+1)\]
 (where $j \equiv j_1 \equiv j_2$), and then $E = -1/2(2j+1)^2$. With the notation
 \[2j+1 = n, \quad n = 1, 2, 3, \dots,\tag{36.35}\]
-we get the required result $E = 1/2n^2$. The degree of degeneracy of the levels is $(2j_1+1)(2j_2+1) = (2j+1)^2 = n^2$, as it should be. Lastly, since $\hat{\mathbf{I}} = \hat{\mathbf{j}}_1 + \hat{\mathbf{j}}_2$, for a given value of $j_1 = j_2 = \frac{1}{2}(n-1)$ the orbital angular momentum $l$ takes values from 0 to $2j = n-1$.\fn{In Problems 1 and 2, atomic units are used.}
+we get the required result $E = 1/2n^2$. The degree of degeneracy of the levels is $(2j_1+1)(2j_2+1) = (2j+1)^2 = n^2$, as it should be. Lastly, since $\hat{\mathbf{l}} = \hat{\mathbf{j}}_1 + \hat{\mathbf{j}}_2$, for a given value of $j_1 = j_2 = \frac{1}{2}(n-1)$ the orbital angular momentum $l$ takes values from 0 to $2j = n-1$.\fn{The ``accidental'' degeneracy of levels with different values of $l$ occurs also for motion in a centrally symmetric field $U = \frac{1}{2}m\omega^2 r^2$ (a three-dimensional oscillator; see \S{}33, Problem 4). This degeneracy is likewise due to the extra symmetry of the Hamiltonian. In this case, the symmetry arises because in $\hat{H} = \hat{\mathbf{p}}^2/2m + \frac{1}{2}m\omega^2 r^2$ both the operators $\hat{p}_i$ and the coordinates $x_i$ occur as sums of squares. If they are replaced by the operators
+\[\hat{a}_i = \frac{m\omega x_i + \ii \hat{p}_i}{\sqrt{(2m\hbar\omega)}},\]
+\[\hat{a}_i^+ = \frac{m\omega x_i - \ii \hat{p}_i}{\sqrt{(2m\hbar\omega)}}\]
+we obtain
+\[\hat{H} = \hbar\omega[\hat{\mathbf{a}}^+ \cdot \hat{\mathbf{a}} + \frac{3}{2}].\]
+This is invariant under any unitary transformations of the operators $\hat{a}_i^+$ and $\hat{a}_i$ forming a group that is wider than that of the three-dimensional rotations (under which the particle Hamiltonian is invariant in any centrally symmetric field).
 
-\problems
+The specific property of the Coulomb and oscillator fields in quantum mechanics (presence of accidental degeneracy) is in correspondence with the fact that in classical mechanics closed particle trajectories exist in these (and only these) fields.}
+
+\problems\fn{In Problems 1 and 2, atomic units are used.}
 
 \problem Determine the probability distribution of various values of the momentum in the ground state of the hydrogen atom.
 
-\solution The wave function of the ground state is $\psi = R_{10} Y_{00} = (1/\sqrt{\pi})e^{-r}$. The wave function of this state in the $\mathbf{p}$ representation is then given by the integral
+\solution The wave function of the ground state is $\psi = R_{10} Y_{00} = (1/\sqrt{\pi})\e^{-r}$. The wave function of this state in the $\mathbf{p}$ representation is then given by the integral
 \[a(\mathbf{p}) = \int \psi(\mathbf{r}) \e^{-\ii \mathbf{p} \cdot \mathbf{r}} \dd V'\]
 (see (15.10)). The integral is calculated by changing to spherical polar coordinates with the polar axis along $\mathbf{p}$; the result is
-
- The ``accidental'' degeneracy of levels with different values of $l$ occurs also for motion in a centrally symmetric field $U = \frac{1}{2}m\omega^2 r^2$ (a three-dimensional oscillator; see \S{}33, Problem 4). This degeneracy is likewise due to the extra symmetry of the Hamiltonian. In this case, the symmetry arises because in $\hat{H} = \hat{\mathbf{p}}^2/2m + \frac{1}{2}m\omega^2 r^2$ both the operators $\hat{p}_i$ and the coordinates $x_i$ occur as sums of squares. If they are replaced by the operators
-\[\hat{a}_i = \frac{m\omega x_i + \ii \hat{p}_i}{\sqrt{(2m\hbar\omega)}},\]
-\[\hat{a}_i^* = \frac{m\omega x_i - \ii \hat{p}_i}{\sqrt{(2m\hbar\omega)}}\]
-we obtain
-\[\hat{H} = \hbar\omega[\hat{\mathbf{a}}^* \cdot \hat{\mathbf{a}} + \frac{1}{2}].\]
-This is invariant under any unitary transformations of the operators $\hat{a}_i^*$ and $\hat{a}_i$ forming a group that is wider than that of the three-dimensional rotations (under which the particle Hamiltonian is invariant in any centrally symmetric field).
-
-The specific property of the Coulomb and oscillator fields in quantum mechanics (presence of accidental degeneracy) is in correspondence with the fact that in classical mechanics closed particle trajectories exist in these (and only these) fields.
 
 % Source PDF 144
 \origpage{127}%
 \[a(\mathbf{p}) = \frac{8\sqrt{\pi}}{(1+p^2)^2},\]
-and the probability density in $\mathbf{p}$-space is $|a(\mathbf{p})|^2/(2\pi)^2$.
+and the probability density in $\mathbf{p}$-space is $|a(\mathbf{p})|^2/(2\pi)^3$.
 
 \problem Determine the mean potential of the field created by the nucleus and the electron in the ground state of the hydrogen atom.
 
-\solution The mean potential $\phi_e$ created by an ``electron cloud'' at an arbitrary point $\mathbf{r}$ is most simply found as the spherically symmetric solution of Poisson's equation with charge density $\rho = -|\phi|^2$:
-\[\frac{1}{r} \frac{\dd^2}{\dd r^2}(r\phi_e) = 4e^{-2r}.\]
+\solution The mean potential $\phi_e$ created by an ``electron cloud'' at an arbitrary point $\mathbf{r}$ is most simply found as the spherically symmetric solution of Poisson's equation with charge density $\rho = -|\psi|^2$:
+\[\frac{1}{r} \frac{\dd^2}{\dd r^2}(r\phi_e) = 4\e^{-2r}.\]
 Integrating this equation, and choosing the constants so that $\phi_e(0)$ is finite and $\phi_e(\infty) = 0$, and adding the potential of the field of the nucleus, we obtain
-\[\phi = \frac{1}{r} + \phi_e(r) = \left(\frac{1}{r} + 1\right)e^{-2r}.\]
-For $r \ll 1$ we have $\phi \approx 1/r$ (the field of the nucleus), and for $r \gg 1$ the potential $\phi \approx e^{-2r}$ (the nucleus is screened by the electron).
+\[\phi = \frac{1}{r} + \phi_e(r) = \left(\frac{1}{r} + 1\right)\e^{-2r}.\]
+For $r \ll 1$ we have $\phi \approx 1/r$ (the field of the nucleus), and for $r \gg 1$ the potential $\phi \approx \e^{-2r}$ (the nucleus is screened by the electron).
 \begin{figure}[htbp]
   \centering\input{figures/fig011}
   \caption{}\label{fig:11}
@@ -551,44 +551,44 @@ For $r \ll 1$ we have $\phi \approx 1/r$ (the field of the nucleus), and for $r 
 \solution The spectrum of positive energy levels is continuous, while that of negative levels is discrete; we shall consider the latter. Schrödinger's equation for the radial function is
 \[\frac{\dd^2 R}{\dd r^2} + \frac{2}{r} \frac{\dd R}{\dd r} + \frac{2m}{\hbar^2} \left( E - \frac{\hbar^2}{2m} l(l+1) \frac{1}{r^2} - \frac{A}{r^2} + \frac{B}{r} \right) R = 0.\tag{1}\]
 We introduce the new variable
-\[\rho = 2\sqrt{(-2mE)r/\hbar},\]
+\[\rho = 2\sqrt{-2mE}\,r/\hbar,\]
 and the notation
 \[2mA/\hbar^2 + l(l+1) = s(s+1),\tag{2}\]
-\[B \sqrt{(m/-2E)/\hbar} = n.\tag{3}\]
+\[B \sqrt{m/(-2E)}/\hbar = n.\tag{3}\]
 Then equation (1) takes the form
-\[R'' + \frac{2}{\rho} R' + \left( -\frac{1}{4} + \frac{\pi}{\rho} - \frac{s(s+1)}{\rho^2} \right) R = 0,\]
+\[R'' + \frac{2}{\rho} R' + \left( -\frac{1}{4} + \frac{n}{\rho} - \frac{s(s+1)}{\rho^2} \right) R = 0,\]
 % Source PDF 145
 \origpage{128}%
 which is formally identical with (36.4). Hence we can at once conclude that the solution satisfying the necessary conditions is
-\[R = \rho^4 e^{-\rho/2} F(-n+s+1, 2s+2, \rho),\]
+\[R = \rho^s \e^{-\rho/2} F(-n+s+1, 2s+2, \rho),\]
 where $n-s-1 = p$ must be a positive integer (or zero), and $s$ must be taken as the positive root of equation (2). From the definition (3) we consequently obtain the energy levels
-\[-E_s = \frac{2B^2 m}{\hbar^2} [2p+1 + \sqrt{(2l+1)^2 + 8mA/\hbar^2}]^{-1}.\]
+\[-E_p = \frac{2B^2 m}{\hbar^2} [2p+1 + \sqrt{(2l+1)^2 + 8mA/\hbar^2}]^{-2}.\]
 \problem The same as Problem 3, but with $U = A/r^2 + Br^2$ (Fig.~12).
 
 \solution There is only a discrete spectrum. Schrödinger's equation is
-\[\frac{\dd^2 R}{\dd r^2} + \frac{2 \dd R}{r} + \frac{2m}{\hbar^2} \left[ E - \frac{\hbar^2 l(l+1)}{2mr^2} - \frac{A}{r^2} - Br^2 \right] R = 0.\]
+\[\frac{\dd^2 R}{\dd r^2} + \frac{2}{r}\frac{\dd R}{\dd r} + \frac{2m}{\hbar^2} \left[ E - \frac{\hbar^2 l(l+1)}{2mr^2} - \frac{A}{r^2} - Br^2 \right] R = 0.\]
 Introducing the variable
-\[\xi = \sqrt{(2mB)r^2/\hbar}\]
+\[\xi = \sqrt{2mB}\,r^2/\hbar\]
 \begin{figure}[htbp]
   \centering\input{figures/fig012}
   \caption{}\label{fig:12}
 \end{figure}
 and the notation
 \[l(l+1) + 2mA/\hbar^2 = 2s(2s+1),\]
-\[\sqrt{(2m/B)E/\hbar} = 4(n+s)+3,\]
+\[\sqrt{2m/B}\,E/\hbar = 4(n+s)+3,\]
 we obtain the equation
-\[\xi R'' + \frac{3}{2} R' + [n+s+\frac{1}{2} - \frac{1}{2}\xi - s(s+\frac{1}{2})/\xi] R = 0.\]
-The solution required behaves asymptotically as $e^{-\frac{1}{2}\xi}$ when $\xi \rightarrow \infty$, while for small $\xi$ it is proportional to $\xi^2$, where $s$ must be taken as the positive quantity
-\[s = \frac{1}{2} [-1 + \sqrt{(2l+1)^2 + 8mA/\hbar^2}].\]
+\[\xi R'' + \frac{3}{2} R' + [n+s+\frac{3}{4} - \frac{1}{4}\xi - s(s+\frac{1}{2})/\xi] R = 0.\]
+The solution required behaves asymptotically as $\e^{-\frac{1}{2}\xi}$ when $\xi \rightarrow \infty$, while for small $\xi$ it is proportional to $\xi^s$, where $s$ must be taken as the positive quantity
+\[s = \frac{1}{4} [-1 + \sqrt{(2l+1)^2 + 8mA/\hbar^2}].\]
 Hence we seek a solution in the form
-\[R = e^{-l/2} \xi^s w,\]
+\[R = \e^{-\xi/2} \xi^s w,\]
 obtaining for $w$ the equation
 \[\xi w'' + \left( 2s + \frac{3}{2} - \xi \right) w' + nw = 0,\]
 % Source PDF 146
 \origpage{129}%
 \[w = F\left(-n, 2s + \frac{3}{2}, \xi\right),\]
 where $n$ must be a non-negative integer. We consequently find as the energy levels the infinite set of equidistant values
-\[E_n = \hbar \sqrt{(B/2m)[4n+2 + \sqrt{((2l+1)^2 + 8mA/\hbar^2)}]}, \quad n = 0, 1, 2, \dots\]
+\[E_n=\hbar\sqrt{B/2m}\,[4n+2+\sqrt{(2l+1)^2+8mA/\hbar^2}],\quad n=0,1,2,\dots\]
 \section{Motion in a Coulomb field (parabolic coordinates)}
 
 The separation of the variables in Schrödinger's equation written in spherical polar coordinates is always possible for motion in any centrally symmetric field. In the case of a Coulomb field, the separation of the variables is also possible in what are called \emph{parabolic coordinates}. The solution of the problem of motion in a Coulomb field in terms of parabolic coordinates is useful in investigating a number of problems where a certain direction in space is distinctive; for example, for an atom in an external electric field (see \S{}77).
@@ -600,7 +600,7 @@ or conversely
 $\xi$ and $\eta$ take values from 0 to $\infty$, and $\phi$ from 0 to $2\pi$. The surfaces $\xi = \text{constant}$ and $\eta = \text{constant}$ are paraboloids of revolution about the $x$-axis, with focus at the origin. This system of coordinates is orthogonal. The element of length is given by the expression
 \[(\dd l)^2 = \frac{\xi + \eta}{4\xi} (\dd \xi)^2 + \frac{\xi + \eta}{4\eta} (\dd \eta)^2 + \xi \eta (\dd \phi)^2,\tag{37.3}\]
 and the element of volume is
-\[\dd V = \frac{1}{2}(\xi + \eta) \dd \xi \dd \eta \dd \phi.\tag{37.4}\]
+\[\dd V = \frac{1}{4}(\xi + \eta) \dd \xi \dd \eta \dd \phi.\tag{37.4}\]
 From (37.3) we have the Laplacian operator
 \[\Delta = \frac{4}{\xi + \eta} \left[ \frac{\partial}{\partial \xi} \left( \xi \frac{\partial}{\partial \xi} \right) + \frac{\partial}{\partial \eta} \left( \eta \frac{\partial}{\partial \eta} \right) \right] + \frac{1}{\xi \eta} \frac{\partial^2}{\partial \phi^2}.\tag{37.5}\]
 Schrödinger's equation for a particle in an attractive Coulomb field with $U = -1/r = -2/(\xi + \eta)$ is
@@ -609,18 +609,18 @@ Schrödinger's equation for a particle in an attractive Coulomb field with $U = 
 \[\frac{4}{\xi+\eta} \left[ \frac{\partial}{\partial \xi} \left( \xi \frac{\partial \psi}{\partial \xi} \right) + \frac{\partial}{\partial \eta} \left( \eta \frac{\partial \psi}{\partial \eta} \right) \right] + \frac{1}{\xi \eta} \frac{\partial^2 \psi}{\partial \phi^2} + 2 \left( E + \frac{2}{\xi+\eta} \right) \psi = 0.\tag{37.6}\]
 Let us seek the eigenfunctions $\psi$ in the form
 \[\psi = f_1(\xi) f_2(\eta) \e^{\ii m\phi},\tag{37.7}\]
-where $m$ is the magnetic quantum number. Substituting this expression in equation (37.6) multiplied by $\frac{1}{2}(\xi+\eta)$, and separating the variables $\xi$ and $\eta$, we obtain for $f_1$ and $f_2$ the equations
-\[\left. \begin{aligned} \frac{\dd }{\dd \xi} \left( \xi \frac{\dd f_1}{\dd \xi} \right) + \left[ \frac{1}{2} E \xi - \frac{1}{2} m^2 / \xi + \beta_1 \right] f_1 &= 0, \\ \frac{\dd }{\dd \eta} \left( \eta \frac{\dd f_2}{\dd \eta} \right) + \left[ \frac{1}{2} E \eta - \frac{1}{2} m^2 / \eta + \beta_2 \right] f_2 &= 0, \end{aligned} \right\}\tag{37.8}\]
+where $m$ is the magnetic quantum number. Substituting this expression in equation (37.6) multiplied by $\frac{1}{4}(\xi+\eta)$, and separating the variables $\xi$ and $\eta$, we obtain for $f_1$ and $f_2$ the equations
+\[\left. \begin{aligned} \frac{\dd }{\dd \xi} \left( \xi \frac{\dd f_1}{\dd \xi} \right) + \left[ \frac{1}{2} E \xi - \frac{1}{4} m^2 / \xi + \beta_1 \right] f_1 &= 0, \\ \frac{\dd }{\dd \eta} \left( \eta \frac{\dd f_2}{\dd \eta} \right) + \left[ \frac{1}{2} E \eta - \frac{1}{4} m^2 / \eta + \beta_2 \right] f_2 &= 0, \end{aligned} \right\}\tag{37.8}\]
 where the \emph{separation parameters} $\beta_1, \beta_2$ are related by
 \[\beta_1 + \beta_2 = 1.\tag{37.9}\]
 Let us consider the discrete energy spectrum ($E < 0$). We introduce in place of $E, \xi, \eta$ the quantities
 \[n = 1/\sqrt{-2E}, \quad \rho_1 = \xi \sqrt{-2E} = \xi/n, \quad \rho_2 = \eta/n,\tag{37.10}\]
 whereupon we obtain the equation for $f_1$
-\[\frac{\dd^2 f_1}{\dd \rho_1^2} + \frac{1}{\rho_1} \frac{\dd f_1}{\dd \rho_1} + \left[ -\frac{1}{2} + \frac{1}{\rho_1} \left( \frac{|m|+1}{2} + n_1 \right) - \frac{m^2}{4\rho_1^2} \right] f_1 = 0,\tag{37.11}\]
+\[\frac{\dd^2 f_1}{\dd \rho_1^2} + \frac{1}{\rho_1} \frac{\dd f_1}{\dd \rho_1} + \left[ -\frac{1}{4} + \frac{1}{\rho_1} \left( \frac{|m|+1}{2} + n_1 \right) - \frac{m^2}{4\rho_1^2} \right] f_1 = 0,\tag{37.11}\]
 and a similar equation for $f_2$, with the notation
 \[n_1 = -\frac{1}{2}(|m|+1) + n\beta_1, \quad n_2 = -\frac{1}{2}(|m|+1) + n\beta_2.\tag{37.12}\]
-Similarly to the calculation for equation (36.4), we find that $f_1$ behaves as $\e^{-\ii \rho_1}$ for large $\rho_1$ and as $\rho_1^{\frac{1}{2}|m|}$ for small $\rho_1$. Accordingly, we seek a solution of equation (37.11) in the form
-\[f_1(\rho_1) = e^{-\rho_1/2} \rho_1^{|m|/2} w_1(\rho_1),\]
+Similarly to the calculation for equation (36.4), we find that $f_1$ behaves as $\e^{-\rho_1/2}$ for large $\rho_1$ and as $\rho_1^{\frac{1}{2}|m|}$ for small $\rho_1$. Accordingly, we seek a solution of equation (37.11) in the form
+\[f_1(\rho_1) = \e^{-\rho_1/2} \rho_1^{|m|/2} w_1(\rho_1),\]
 and similarly for $f_2$, obtaining for $w_1$ the equation
 \[\rho_1 w_1'' + (|m|+1-\rho_1) w_1' + n_1 w_1 = 0.\]
 This is again the equation for a confluent hypergeometric function. The solution satisfying the conditions of finiteness is
@@ -638,11 +638,11 @@ For given $n$, the number $|m|$ can take $n$ different values from 0 to $n-1$. F
 different states, in agreement with the result obtained in \S{}36.
 
 The wave functions $\psi_{n_1 n_2 m}$ of the discrete spectrum must be normalized by the condition
-\[\int |\psi_{n_1 n_2 m}|^2 \dd V = \frac{1}{2} \iint_{0,0}^{\infty} \int_0^{2\pi} |\psi_{n_1 n_2 m}|^2 (\xi + \eta) \dd \phi \dd \xi \dd \eta = 1.\tag{37.14}\]
+\[\int |\psi_{n_1 n_2 m}|^2 \dd V = \frac{1}{4} \int_0^\infty\!\int_0^\infty \int_0^{2\pi} |\psi_{n_1 n_2 m}|^2 (\xi + \eta) \dd \phi \dd \xi \dd \eta = 1.\tag{37.14}\]
 The normalized functions are
 \[\psi_{n_1 n_2 m} = \frac{\sqrt{2}}{n^2} f_{n_1 m} \left( \frac{\xi}{n} \right) f_{n_2 m} \left( \frac{\eta}{n} \right) \frac{\e^{\ii m\phi}}{\sqrt{2\pi}},\tag{37.15}\]
 where
-\[f_{pm}(\rho) = \frac{1}{|m|!} \sqrt{\frac{(p+|m|)!}{p!}} F(-p, |m|+1, \rho) e^{-\rho/2} \rho^{|m|/2}.\tag{37.16}\]
+\[f_{pm}(\rho) = \frac{1}{|m|!} \sqrt{\frac{(p+|m|)!}{p!}} F(-p, |m|+1, \rho) \e^{-\rho/2} \rho^{|m|/2}.\tag{37.16}\]
 The wave functions in parabolic coordinates, unlike those in spherical polar coordinates, are not symmetrical about the plane $z = 0$. For $n_1 > n_2$ the probability of finding the particle in the direction $z > 0$ is greater than that for $z < 0$, and \emph{vice versa} for $n_1 < n_2$.
 
 To the continuous spectrum ($E > 0$) there corresponds a continuous spectrum of real values of the parameters $\beta_1, \beta_2$ in equations (37.8) (connected as before, of course, by the relation (37.9)). We shall not pause to write out here the corresponding wave functions, since it is not usually necessary to employ them. Equations (37.8), regarded as equations for the ``eigenvalues'' of the quantities $\beta_1, \beta_2$, have also (for $E > 0$) a spectrum of complex values. The corresponding wave functions are written out in \S{}135, where we shall use them to solve a problem of scattering in a Coulomb field.
@@ -654,8 +654,8 @@ the energy, have definite values. Calculating the diagonal matrix elements of th
 \[A_z = (n_1 - n_2)/n.\tag{37.17}\]
 Here $u_z = n_1 - n_2$, and the components of the ``angular momenta'' $j_1$ and $j_2$ are
 \[\left. \begin{aligned} j_{1z} &= \frac{1}{2}(m + n_1 - n_2) \equiv \mu_1, \\ j_{2z} &= \frac{1}{2}(m - n_1 + n_2) \equiv \mu_2. \end{aligned} \right\}\tag{37.18}\]
-These properties of the states $|n_1 n_2 m\rangle$ (or, equivalently, $|n\mu_1\mu_2\rangle$) make it easy to establish the relation between their wave functions and those of the states $|nlm\rangle$. Since $1 = j_1 + j_2$, the change from one of these descriptions to the other is essentially the construction of wave functions with addition of two angular momenta, discussed in \S{}106. In terms of the ``angular momenta'' $j_1$ and $j_2$, the states $|nlm\rangle$ and $|n_1 n_2 m\rangle$ are described as $|j_1 j_2 lm\rangle$ and $|j_1 j_2 \mu_1 \mu_2\rangle$, where, from (36.35) and (37.13),
+These properties of the states $|n_1 n_2 m\rangle$ (or, equivalently, $|n\mu_1\mu_2\rangle$) make it easy to establish the relation between their wave functions and those of the states $|nlm\rangle$. Since $\mathbf{l} = \mathbf{j}_1 + \mathbf{j}_2$, the change from one of these descriptions to the other is essentially the construction of wave functions with addition of two angular momenta, discussed in \S{}106. In terms of the ``angular momenta'' $j_1$ and $j_2$, the states $|nlm\rangle$ and $|n_1 n_2 m\rangle$ are described as $|j_1 j_2 lm\rangle$ and $|j_1 j_2 \mu_1 \mu_2\rangle$, where, from (36.35) and (37.13),
 \[j_1 = j_2 = \frac{1}{2}(n-1) = \frac{1}{2}(n_1 + n_2 + |m|).\tag{37.19}\]
 According to the general formulae (106.9)--(106.11),
-\[\left. \begin{aligned} \psi_{nlm} &= \sum_{\mu_1 + \mu_2 = n} \langle lm | \mu_1 \mu_2 \rangle \psi_{n\mu_1 \mu_2}, \\ \psi_{n\mu_1 \mu_2} &= \sum_{l=0}^{n-1} \langle l, \mu_1 + \mu_2 | \mu_1 \mu_2 \rangle \psi_{nlm} \end{aligned} \right\}\tag{37.20}\]
+\[\left. \begin{aligned} \psi_{nlm} &= \sum_{\mu_1 + \mu_2 = m} \langle lm | \mu_1 \mu_2 \rangle \psi_{n\mu_1 \mu_2}, \\ \psi_{n\mu_1 \mu_2} &= \sum_{l=0}^{n-1} \langle l, \mu_1 + \mu_2 | \mu_1 \mu_2 \rangle \psi_{nlm} \end{aligned} \right\}\tag{37.20}\]
 (D. Park 1960).

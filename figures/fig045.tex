@@ -1,0 +1,7 @@
+\begin{tikzpicture}[mechanics]
+\coordinate (A) at (0,0);\coordinate (B) at (3.12,1.5);
+\coordinate (C) at (4.24,0);\coordinate (D) at (1.56,-3.25);
+\draw[track] (A)--node[above left] {$j_1$}(B)--node[above right] {$j_2$}(C)--node[below right] {$j_4$}(D)--node[below left] {$j_5$}cycle;
+\draw[track] (A)--node[pos=.35,below] {$j_3$}(C);
+\draw[ForceRed,thick,dashed] (B)--node[pos=.59,right] {$j_6$}(D);
+\end{tikzpicture}%

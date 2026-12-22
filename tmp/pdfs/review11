@@ -1,10 +1,9 @@
-numbering 80 [2]
 317 tunctions stite | state
 318 igin transformationt itis | origin
 319 coordi souction ntnr niri erha rotor | solution aligned
 320 electron cibabeate eyyy hete maal | aligned array
 322 itis schrddinger | schr dinger
-323 diatomic lytly ltermwith | term
+323 diatomic lytly ltermwith | array aligned term
 324 relation between molecular atomic mamenta pads | 
 325 diatomic fora ctums iterms moment fiir | momen
 326 anda problems proplem sotution concemed prostem wags dasye | solution concerned
@@ -27,8 +26,8 @@ math 335 U_R(r) = U_e + B_e K(K+1) + \frac{1}{2}M\omega_e^2\xi^2,\tag{82.7}
 math 335 B_e = \hbar^2/2Mr_e^2 = \hbar^2/2I
 math 335 I = Mr_e^2
 336 structures singlet denumerates wand mand yools electrea | denominates
-337 eytho xaleibnlasr | 
-math 337 U_K(r) = U_e + \frac{1}{2}M\omega_e^2\xi^2 + (\hbar^2/2Mr_e^2)K(K+1) - a\xi^3 + b\xi^
+337 eytho xaleibnlasr | gathered
+math 337 \begin{gathered}U_K(r) = U_e + \frac{1}{2}M\omega_e^2\xi^2 + (\hbar^2/2Mr_e^2)K(K+1) 
 math 337 B_e = \hbar^2/2I, \quad D_e = 4B_e^3/\hbar^2\omega_e^2,
 math 337 \alpha_e = \frac{6B_e^2}{\hbar\omega_e} \left( \frac{a\hbar}{M\omega_e^2} \sqrt{\frac
 math 337 \hat{\mathbf{P}}_n^2/2(M_1 + M_2) = \hat{\mathbf{P}}_e^2/2(M_1 + M_2)
@@ -76,4 +75,4 @@ math 361 \mathbf{d}_2
 372 dissociation side upalt waka uexp sintn reet | aligned
 math 372 \eta = \frac{4}{v} \int_0^\infty \frac{R^2 e^{-R-1}}{\sqrt{(R^2 - \rho^2)}} \dd R.
 math 372 \begin{aligned} \eta &\approx \frac{2\sqrt{2}}{ev} \rho^2 e^{-\rho} \int_0^\infty \fr
-11 372 74 tags 13 sections 12 problems 16 solutions
+11 372 75 tags 13 sections 12 problems 16 solutions

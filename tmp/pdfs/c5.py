@@ -36,4 +36,42 @@ edit(135,(r'10^{-2}$ g',r'10^{-28}$ g'),(r'-\frac{1}{2} + \frac{n}',r'-\frac{1}{
 pages[135]=re.sub(r'(?<=\d) \\cdot (?=\d)',r'{\\cdot}',pages[135])
 edit(136,(r'diverges as $\rho',r'diverges as $\rho^{-2l-1}$ as $\rho'),(r'$e^\rho',r'$\e^\rho'))
 
+
+edit(137,(r'R_{nl} h^2 r^3',r'R_{nl}^2 r^2'),(r'\hbar^2/mx',r'\hbar^2/m\alpha'),(r'e^{-\rho',r'\e^{-\rho'),(r'e^{-r',r'\e^{-r'),(r'R_{21} &= (1/\sqrt{2})',r'R_{21} &= (1/2\sqrt{6})'),(r'R_{30} &= (2/\sqrt{3})',r'R_{30} &= (2/3\sqrt{3})'),(r'8/\sqrt{27}',r'8/27\sqrt{6}'),('R_{22}','R_{32}'))
+a,b=pages[137].split(' We give the first')
+pages[137]=movenote(a.rstrip()+'\\fn{We give the first'+b.rstrip()+'}\n\n','final form is','We give the first')
+pages[137]=movenote(pages[137],'calculated by (f.6).','The normalization')
+line(417,r'''\[\left.\begin{aligned}
+\bar r&=\tfrac12[3n^2-l(l+1)], &\overline{r^2}&=\tfrac12 n^2[5n^2+1-3l(l+1)],\\
+\overline{r^{-1}}&=1/n^2, &\overline{r^{-2}}&=1/n^3(l+\tfrac12).
+\end{aligned}\right\}\tag{36.16}\]''')
+line(418,'')
+edit(138,(r'\bar{r}^k',r'\overline{r^k}'),('r^{k+k} R_{nl}^{-k}','r^{k+2} R_{nl}^2'),(r'\xi^{-u-k}',r'\xi^{-2l-2}'),(r'\pi i}',r'\pi \ii}'),(r' e^{\xi}',r' \e^{\xi}'),(r'-i/\sqrt',r'-\ii/\sqrt'))
+pages[138]=movenote(movenote(pages[138],r'where $k = \sqrt{(2E)}$.','It would be'),'along the contour','Instead of this')
+edit(139,(r'e^{2ikrt}',r'\e^{2\ii krt}'),(r'e^{-\pi',r'\e^{-\pi'),(r'e^{-\ii kr-\pi(l+1)/2+(1/k) \log 2kr}',r'\e^{-\ii[kr-\pi(l+1)/2+(1/k)\log 2kr]}'),(r'2ke^{',r'2k\e^{'),(r'"$k/2\pi$ scale"',chr(96)*2+r"$k/2\pi$ scale''"))
+edit(140,('prod_{i=-1}',r'prod_{s=1}'),('prod_{i=1}',r'prod_{s=1}'),('1-e^{',r'1-\e^{'))
+line(477,r'\[\left.\begin{aligned}R_{kl} &\approx \tfrac{2}{r}\sin(kr - k^{-1}\log 2kr -\tfrac12 l\pi+\delta_l),\\\delta_l &= \arg\Gamma(l+1+\ii/k).\end{aligned}\right\}\tag{36.28}\]')
+line(478,'')
+edit(141,(r'2 ke^{-r/',r'2 k\e^{-\pi/'),('prod_{i=1}','prod_{s=1}'),(r'(e^{2\pi',r'(\e^{2\pi'),(r'\mathbf{1}',r'\mathbf l'),(r'A_z, A_y, A_z',r'A_x, A_y, A_z'),('THE NATURE OF THE COULOMB DEGENERACY',r'\subsection*{The nature of the Coulomb degeneracy}'))
+for n in range(138,142):pages[n]=re.sub(r'(?<![a-zA-Z\\])i/k',r'\\ii/k',pages[n])
+edit(142,('}_t','}_i'),('e_{tk}',r'e_{ikl}'),('Here $l_x, l_y, l_z$',r'Here $\hat l_x, \hat l_y, \hat l_z$'),('the $xy$ and $xy$',r'the $yz$, $zx$ and $xy$'),('x, y, z, u, v','x, y, z, u'),(r'j_{1t}^2',r'\mathbf j_1^2'),(r'j_{2t}^2',r'\mathbf j_2^2'),(r'= r \times \hat{p}',r'= \mathbf r \times \hat{\mathbf p}'))
+for k in (499,500,503,504):
+ pass
+pages[142]=re.sub(r'\\hat\{([lu])\}(?!_)',r'\\hat{\\mathbf \1}',pages[142])
+pages[142]=pages[142].replace(r'\hat{j}',r'\hat{\mathbf j}')
+pages[142]=re.sub(r'j_\{(\d)([tlk])\}',lambda m:r'\hat j_{'+m[1]+m[2].replace('t','i')+'}',pages[142])
+pages[142]=movenote(pages[142],r'\frac{3}{2}, \dots$.','Here we anticipate')
+
+
+edit(143,(r'\mathbf{I}',r'\mathbf{l}'),(r'-\frac{1}{2} \left( 1',r'-\frac{1}{4} \left( 1'),(r'\hat{a}_i^*',r'\hat{a}_i^+'),(r'\hat{\mathbf{a}}^*',r'\hat{\mathbf{a}}^+'),(r'+ \frac{1}{2}].',r'+ \frac{3}{2}].'),(r')e^{-r}',r')\e^{-r}'))
+a,b=pages[143].split(' The '+chr(96)*2+"accidental")
+pages[143]=movenote(a.rstrip()+'\n\n','\n\\problems','In Problems').replace('2j = n-1$.','2j = n-1$.'+r'\fn{The '+chr(96)*2+'accidental'+b.strip()+'}')
+edit(144,(r'(2\pi)^2',r'(2\pi)^3'),(r'-|\phi|^2',r'-|\psi|^2'),(r'e^{-2r}',r'\e^{-2r}'),(r'\sqrt{(-2mE)r/\hbar}',r'\sqrt{-2mE}\,r/\hbar'),(r'\sqrt{(m/-2E)/\hbar}',r'\sqrt{m/(-2E)}/\hbar'),(r'\frac{\pi}{\rho}',r'\frac{n}{\rho}'))
+edit(145,(r'\rho^4 e^{-',r'\rho^s \e^{-'),('-E_s','-E_p'),('}]^{-1}.','}]^{-2}.'),(r'\frac{2 \dd R}{r}',r'\frac{2}{r}\frac{\dd R}{\dd r}'),(r'\sqrt{(2mB)r^2/\hbar}',r'\sqrt{2mB}\,r^2/\hbar'),(r'\sqrt{(2m/B)E/\hbar}',r'\sqrt{2m/B}\,E/\hbar'),(r'n+s+\frac{1}{2} - \frac{1}{2}\xi',r'n+s+\frac{3}{4} - \frac{1}{4}\xi'),(r'$\xi^2$',r'$\xi^s$'),(r's = \frac{1}{2} [',r's = \frac{1}{4} ['),(r'e^{-l/2}',r'\e^{-\xi/2}'),(r'e^{-\frac',r'\e^{-\frac'))
+line(590,r'\[E_n=\hbar\sqrt{B/2m}\,[4n+2+\sqrt{(2l+1)^2+8mA/\hbar^2}],\quad n=0,1,2,\dots\]')
+edit(146,(r'\dd V = \frac{1}{2}',r'\dd V = \frac{1}{4}'))
+edit(147,(r'\frac{1}{2}(\xi+',r'\frac{1}{4}(\xi+'),(r'- \frac{1}{2} m^2',r'- \frac{1}{4} m^2'),(r'-\frac{1}{2} +',r'-\frac{1}{4} +'),(r'\e^{-i\rho_1}',r'\e^{-\rho_1/2}'),(r' e^{-\rho',r' \e^{-\rho'))
+edit(148,(r'\frac{1}{2} \iint_{0,0}^{\infty}',r'\frac{1}{4} \int_0^\infty\!\int_0^\infty'),(r' e^{-\rho',r' \e^{-\rho'))
+edit(149,(r'\mu_2 = n}',r'\mu_2 = m}'),('$1 = j_1 + j_2$',r'$\mathbf{l} = \mathbf{j}_1 + \mathbf{j}_2$'))
+
 save()

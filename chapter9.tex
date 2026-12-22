@@ -129,7 +129,7 @@ We first determine the energy corresponding to the greatest possible value of th
 Next we take states with $M_S = \frac{1}{2}$. This value can occur in three ways, depending on which of the numbers $\sigma_1, \sigma_2, \sigma_3$ is $-\frac{1}{2}$ (the other two being $\frac{1}{2}$). Thus for these states we should have a secular equation of the third degree. The calculation can, however, be simplified immediately by noting that one of the roots of this equation must correspond to the energy already found for the state with $S = 3/2$, and the secular equation must therefore have the factor $\Delta E - \Delta E_{3/2}$. In this way the calculation of the free term in the cubic equation can be avoided.\fn{This device is particularly useful in similar calculations for systems with a larger number of particles.}
 
 The leading terms of the equation are found to be
-\[\begin{aligned} (\Delta E)^3 + (J_{12} + J_{13} + J_{23})(\Delta E)^2 + [J_{12}J_{13} + J_{12}J_{23} + J_{13}J_{23} \\ &{}-(J_{12}^2 + J_{13}^2 + J_{23}^2)]\Delta E + \dots = 0. \end{aligned}\]
+\[\begin{aligned} &(\Delta E)^3 + (J_{12} + J_{13} + J_{23})(\Delta E)^2\\ &{}+ [J_{12}J_{13} + J_{12}J_{23} + J_{13}J_{23} -(J_{12}^2 + J_{13}^2 + J_{23}^2)]\Delta E + \dots = 0. \end{aligned}\]
 Dividing by $\Delta E + J_{12} + J_{13} + J_{23}$, we find the two energy levels corresponding to states with spins $S = \frac{1}{2}$:
 \[\Delta E_{1/2} = \pm [(J_{12}^2 + J_{13}^2 + J_{23}^2) - J_{12}J_{13} - J_{12}J_{23} - J_{13}J_{23}]^{1/2}.\]
 Thus there are three energy levels, in accordance with the calculation in \S{}63, Problem 1
@@ -345,7 +345,7 @@ where it is understood that the operator $\hat{f}^{(1)}$ acts on functions of th
 % Source PDF 264
 \origpage{247}%
 In particular, the Hamiltonian of the system, expressed in terms of the $\psi$ operators, is
-\[H = \int \left\{ -\frac{\hbar^2}{2m} \hat{\psi}^+(\xi) \Delta \hat{\psi}(\xi) + \hat{\psi}^+(\xi) U^{(1)}(\xi) \hat{\psi}(\xi) \right\} \dd \xi + \frac{1}{2} \iint \hat{\psi}^+(\xi') \psi^+(\xi') U^{(2)}(\xi, \xi') \hat{\psi}(\xi') \hat{\psi}(\xi) \dd \xi \dd \xi' + \dots\tag{64.25}\]
+\[\begin{gathered}\hat H = \int \left\{ -\frac{\hbar^2}{2m} \hat{\psi}^+(\xi) \Delta \hat{\psi}(\xi) + \hat{\psi}^+(\xi) U^{(1)}(\xi) \hat{\psi}(\xi) \right\} \dd \xi\\ {}+ \frac{1}{2} \iint \hat{\psi}^+(\xi) \hat{\psi}^+(\xi') U^{(2)}(\xi, \xi') \hat{\psi}(\xi') \hat{\psi}(\xi) \dd \xi \dd \xi' + \dots\end{gathered}\tag{64.25}\]
 The operator $\hat{\psi}^+(\xi) \hat{\psi}(\xi)$, constructed from the $\psi$ operators by analogy with the product $\psi^* \psi$ which determines the probability density for a particle in a state with wave function $\psi$, is called the \emph{particle density operator}. The integral
 \[\hat{N} = \int \hat{\psi}^+ \hat{\psi} \dd \xi\tag{64.26}\]
 represents in the second-quantization formalism the operator of the total number of particles in the system. For, substituting the $\psi$ operators in the form (64.20) and using the normalization and the orthogonality of the wave functions, we have

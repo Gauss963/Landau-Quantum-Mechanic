@@ -1,0 +1,157 @@
+kage hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter12.tex
+Chapter XII.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) (figures/fig032) [1] [2] (figures/fig033)
+[3] [4] [5] [6] (figures/fig034) [7] (figures/fig035) [8]
+! ! LaTeX Error: File `figures/fig036.tex' not found..
+\@missingfileerror ...or: File `#1.#2' not found.}
+                                                  
+\reserved@a ...se \filename@ext \fi }}\reserved@a 
+                                                  \edef \reserved@a {\noexpa...
+l.201   \centering\input{figures/fig036}
+                                        
+Output written on ch12.xdv (8 pages, 303128 bytes).
+Transcript written on ch12.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+et{compat=1.18}).
+
+(ltcaption.sty) (nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter13.tex
+Chapter XIII.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3]
+! ! LaTeX Error: File `figures/fig041.tex' not found..
+\@missingfileerror ...or: File `#1.#2' not found.}
+                                                  
+\reserved@a ...se \filename@ext \fi }}\reserved@a 
+                                                  \edef \reserved@a {\noexpa...
+l.65   \centering\input{figures/fig041}
+                                       
+Output written on ch13.xdv (3 pages, 105604 bytes).
+Transcript written on ch13.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+/it/10.95 ;
+[5])
+Runaway argument?
+{\left [ \frac {(-1)^{j-m-1/2} (j_1 - j_1 - j_1 - j_1 - j_1 - j_1 - j\ETC.
+! File ended while scanning use of \frac .
+<inserted text> 
+                \par 
+<argument> ...le /before}\@@input "chapter14.tex" 
+                                                  
+\@swaptwoargs #1#2->#2
+                      #1
+\@input@file@exists@with@hooks ...ore}\@@input #1}
+                                                  \UseHook {file/\CurrentFil...
+
+\reserved@a ...ooks \expandafter {\@filef@und }}{}
+                                                  \@expl@@@filehook@file@pop@@ 
+l.187 \input{chapter14.tex}
+                           
+Output written on ch14.xdv (5 pages, 143060 bytes).
+Transcript written on ch14.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+15 16 pages 5 sections 19 anchors
+rsion=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(ltcaption.sty) (nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter16.tex
+Chapter XVI.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3] [4] [5] [6] [7] [8]
+! Extra \right.
+\rbrace ->\delimiter "5267309 
+                              
+\}->\ifmmode \rbrace 
+                     \else \textbraceright \fi 
+l.192 ...d} \quad \left. \begin{array}{l} \right\}
+                                                  \tag{118.5}\]
+Output written on ch16.xdv (8 pages, 276356 bytes).
+Transcript written on ch16.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+erref Warning: Rerun to get /PageLabels entry.
+
+(chapter17.tex
+Chapter XVII.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3] [4] [5] [6] [7] [8] [9] [10]
+[11] [12] [13] [14] [15] [16] [17] [18] [19] [20] [21] [22] [23]
+! ! LaTeX Error: File `figures/fig046.tex' not found..
+\@missingfileerror ...or: File `#1.#2' not found.}
+                                                  
+\reserved@a ...se \filename@ext \fi }}\reserved@a 
+                                                  \edef \reserved@a {\noexpa...
+l.606   \centering\input{figures/fig046}
+                                        
+Output written on ch17.xdv (23 pages, 627532 bytes).
+Transcript written on ch17.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter18.tex
+Chapter XVIII.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3] [4] [5] [6] [7] [8] [9] [10]
+[11] [12] [13] [14] [15] [16] [17] [18] [19]
+! ! LaTeX Error: File `figures/fig050.tex' not found..
+\@missingfileerror ...or: File `#1.#2' not found.}
+                                                  
+\reserved@a ...se \filename@ext \fi }}\reserved@a 
+                                                  \edef \reserved@a {\noexpa...
+l.429   \centering\input{figures/fig050}
+                                        
+Output written on ch18.xdv (19 pages, 584168 bytes).
+Transcript written on ch18.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+d with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(ltcaption.sty) (nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(appendix.tex
+Chapter XIX.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd)
+! ! LaTeX Error: File `figures/fig052.tex' not found..
+\@missingfileerror ...or: File `#1.#2' not found.}
+                                                  
+\reserved@a ...se \filename@ext \fi }}\reserved@a 
+                                                  \edef \reserved@a {\noexpa...
+l.28   \centering\input{figures/fig052}
+                                       
+No pages of output.
+Transcript written on ch19.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+

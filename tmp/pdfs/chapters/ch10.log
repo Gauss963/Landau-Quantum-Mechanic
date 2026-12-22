@@ -921,7 +921,7 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \c@problem=\count365
 
-No file ch10.aux.
+(ch10.aux)
 \openout1 = `ch10.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 182.
@@ -935,7 +935,7 @@ LaTeX Font Info:    ... okay on input line 182.
 LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 182.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 1
 82.
-(ts1cmr.fd
+ (ts1cmr.fd
 File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
 )
 LaTeX Font Info:    ... okay on input line 182.
@@ -1022,14 +1022,12 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 LaTeX Info: Redefining \ref on input line 182.
 LaTeX Info: Redefining \pageref on input line 182.
 LaTeX Info: Redefining \nameref on input line 182.
+ (ch10.out)
+(ch10.out)
 \@outlinefile=\write4
 \openout4 = `ch10.out'.
 
-
-
-Package hyperref Warning: Rerun to get /PageLabels entry.
-
-(chapter10
+ (chapter10.tex
 Chapter X.
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 6
 .
@@ -1083,11 +1081,26 @@ File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 
 
 ]
-Runaway argument?
-{cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\ETC.
-! Paragraph ended before \@@array was complete.
-<to be read again> 
-                   \par 
-l.24 
-     
-Output written on ch10.xdv (1 page, 38204 bytes).
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <9> on input line 24.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5> on input line 24.
+ [2] [3] [4] [5] [6] [7] [8] [9]
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 251.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 251.
+ [10]
+[11] (figures/fig023) [12] [13] [14] [15] [16] [17] (figures/fig024
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmss' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+) [18]
+[19] [20] [21] [22] [23] [24] [25] [26] [27] [28] [29] [30] [31] [32] [33]
+[34] [35] (figures/fig025) (figures/fig026) [36] [37] [38] [39] [40]) [41]
+(ch10.aux)
+Package rerunfilecheck Info: File `ch10.out' has not changed.
+(rerunfilecheck)             Checksum: 2CBE5C9B46CA880297567AEA4F67E675;2548.
+ )
+Output written on ch10.xdv (41 pages, 1289068 bytes).

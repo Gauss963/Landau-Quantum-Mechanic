@@ -98,12 +98,12 @@
 \renewcommand*\l@section[2]{%
   \begingroup
   \def\numberline##1{\hb@xt@\@tempdima{\S##1.\hfil}}%
-  \@dottedtocline{1}{3.55em}{3.65em}{#1}{#2}%
+  \@dottedtocline{1}{4.2em}{3.2em}{#1}{#2}%
   \endgroup}
 \let\bookchapterentry\l@chapter
 \renewcommand*\l@chapter[2]{%
   \begingroup
-  \def\numberline##1{\hb@xt@3.55em{##1.\hfil}}%
+  \def\numberline##1{\hb@xt@4.2em{##1.\hfil}}%
   \bookchapterentry{#1}{#2}%
   \endgroup}
 \makeatother
@@ -192,7 +192,7 @@
 \input{publication}
 \begingroup
 \titlespacing*{\chapter}{0pt}{12pt}{18pt}
-\linespread{0.974}\selectfont
+\linespread{0.982}\selectfont
 \tableofcontents
 \clearpage
 \endgroup

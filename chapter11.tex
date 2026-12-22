@@ -109,60 +109,26 @@ This relation is not one-to-one; if we bring together two atoms in given states,
 
 Let us first suppose that the molecule consists of two different atoms. Let the isolated atoms be in states with orbital angular momenta $L_1$, $L_2$ and spins $S_1$, $S_2$, and let $L_1 \geq L_2$. The projections of the angular momenta on the line joining the nuclei take the values $M_1 = -L_1, -L_1+1, \dots, L_1$ and $M_2 = -L_2, -L_2+1, \dots, L_2$. The absolute value of the sum $M_1 + M_2$ determines the angular momentum $\Lambda$ obtained on bringing the atoms together. On combining all possible values of $M_1$ and $M_2$, we find the following values for the numbers of times that we obtain the various values of $\Lambda = |M_1 + M_2|$:
 
-$\Lambda = L_1 + L_2$
-twice
-
-
-$L_1 + L_2 - 1$
-four times
-
-
-...
-...
-
-
-$L_1 - L_2$
-$2(2L_2+1)$ times
-
-
-$L_1 - L_2 - 1$
-$2(2L_2+1)$ times
-
-
-...
-...
-
-
-1
-$2(2L_2+1)$ times
-
-
-0
-$2L_2+1$ times.
-
-Remembering that all terms with $\Lambda \neq 0$ are doubly degenerate, while those with $\Lambda = 0$ are not degenerate, we find that there will be
-
-1 term with $\Lambda = L_1 + L_2$,
-}
-
-
-2 terms with $\Lambda = L_1 + L_2 - 1$,
-
-
-.....
-
-
-$2L_2+1$ terms with $\Lambda = L_1 - L_2$
-(80.1)
-
-
-$2L_2+1$ terms with $\Lambda = L_1 - L_2 - 1$,
-
-
-.....
-
-
-$2L_2+1$ terms with $\Lambda = 0$;
+\[\begin{array}{ll}
+\Lambda=L_1+L_2 & \text{twice}\\
+\phantom{\Lambda={}}L_1+L_2-1 &\text{four times}\\
+\hfill\vdots\hfill &\quad\vdots\\
+\phantom{\Lambda={}}L_1-L_2 &2(2L_2+1)\text{ times}\\
+\phantom{\Lambda={}}L_1-L_2-1 &2(2L_2+1)\text{ times}\\
+\hfill\vdots\hfill &\quad\vdots\\
+\phantom{\Lambda={}}1 &2(2L_2+1)\text{ times}\\
+\phantom{\Lambda={}}0 &2L_2+1\text{ times}.
+\end{array}\]
+Remembering that all terms with $\Lambda\ne0$ are doubly degenerate, while those with $\Lambda=0$ are not degenerate, we find that there will be
+\[\left.\begin{aligned}
+1&\text{ term with }\Lambda=L_1+L_2,\\
+2&\text{ terms with }\Lambda=L_1+L_2-1,\\
+&\qquad\vdots\\
+2L_2+1&\text{ terms with }\Lambda=L_1-L_2,\\
+2L_2+1&\text{ terms with }\Lambda=L_1-L_2-1,\\
+&\qquad\vdots\\
+2L_2+1&\text{ terms with }\Lambda=0;
+\end{aligned}\right\}\tag{80.1}\]
 % Source PDF 324
 \origpage{307}%
 in all, $(2L_2+1)(L_1+1)$ terms with values of $\Lambda$ from 0 to $L_1+L_2$.
@@ -426,7 +392,7 @@ $10^2 \times B_e$
 approximations, we should obtain the levels $E$ as an expansion in powers of the quantum numbers $K$ and $v$.
 
 We shall calculate here the next approximation after (82.8). To do this, we must continue the expansion of $U(r)$ in powers of $\xi$ up to terms of the fourth order (cf.~the problem of an anharmonic oscillator in \S{}38). Similarly, the expansion of the centrifugal energy is extended as far as the terms in $\xi^2$. We then obtain
-\[U_K(r) = U_e + \frac{1}{2}M\omega_e^2\xi^2 + (\hbar^2/2Mr_e^2)K(K+1) - a\xi^3 + b\xi^4 - (\hbar^2/Mr_e^3)K(K+1)\xi + (3\hbar^2/2Mr_e^4)K(K+1)\xi^2.\tag{82.13}\]
+\[\begin{gathered}U_K(r) = U_e + \frac{1}{2}M\omega_e^2\xi^2 + (\hbar^2/2Mr_e^2)K(K+1) \\ \quad{}- a\xi^3 + b\xi^4 - (\hbar^2/Mr_e^3)K(K+1)\xi + (3\hbar^2/2Mr_e^4)K(K+1)\xi^2.\end{gathered}\tag{82.13}\]
 Let us now calculate the correction to the eigenvalues (82.8), regarding the last four terms in (82.13) as the perturbation operator. Here it is sufficient, for the terms in $\xi^2$ and $\xi^4$, to take the first approximation of perturbation theory, but for those in $\xi$ and $\xi^3$ we must calculate the second approximation, since the diagonal matrix elements of $\xi$ and $\xi^3$ vanish identically. All the matrix elements needed for the calculation are derived in \S{}23 and in \S{}38, Problem 3. As a result, we obtain an expression which is usually written in the form
 \[E = E_e + \hbar\omega_e(v + \frac{1}{2}) - x_e\hbar\omega_e(v + \frac{1}{2})^2 + B_vK(K+1) - D_eK^2(K+1)^2,\tag{82.14}\]
 where
@@ -587,7 +553,7 @@ a constant $\frac{1}{2}B_e$ is included in $U_e$. The inequality $A_e \gg B_e J$
 As wave functions in the zero-order approximation we use those of case $b$. The matrix elements $\langle K | \mathbf{n} \cdot \hat{\mathbf{S}} | K' \rangle$ (we omit all suffixes with respect to which the matrix is diagonal) are again calculated from (109.5) and (87.4), this time with $\Lambda = 0, S = 1$. The non-zero elements are of the form
 \[\langle J | \mathbf{n} \cdot \hat{\mathbf{S}} | J-1 \rangle = \sqrt{[(J+1)/(2J+1)]}, \quad \langle J | \mathbf{n} \cdot \hat{\mathbf{S}} | J+1 \rangle = \sqrt{[J/(2J+1)]}.\]
 For a given $J$, the number $K$ can take the values $K = J, J \pm 1$. For the matrix elements $\langle K | V | K' \rangle$ we find
-\[\begin{aligned} \langle J | V | J \rangle &= B_e J(J+1) + \alpha_e, & \langle J-1 | V | J-1 \rangle &= B_e (J-1) J + \alpha_e (J+1)/(2J+1), \\ \langle J+1 | V | J+1 \rangle &= B_e (J+1)(J+2) + \alpha_e J/(2J+1), \\ \langle J-1 | V | J+1 \rangle &= \langle J+1 | V | J-1 \rangle = \alpha_e \sqrt{[J(J+1)/(2J+1)]}. \end{aligned}\]
+\[\begin{aligned} \langle J | V | J \rangle &= B_e J(J+1) + \alpha_e, \\ \langle J-1 | V | J-1 \rangle &= B_e (J-1) J + \alpha_e (J+1)/(2J+1), \\ \langle J+1 | V | J+1 \rangle &= B_e (J+1)(J+2) + \alpha_e J/(2J+1), \\ \langle J-1 | V | J+1 \rangle &= \langle J+1 | V | J-1 \rangle = \alpha_e \sqrt{J(J+1)}/(2J+1). \end{aligned}\]
 % Source PDF 346
 \origpage{329}%
 We see that there are no transitions between states with $K = J$ and those with $K = J \pm 1$. Hence one of the levels is simply $E_1 = \langle J|V|J \rangle$. The other two ($E_1, E_3$) are obtained by solving the quadratic secular equation formed from the matrix elements for transitions between states $J \pm 1$. Since we are here interested only in the relative position of the components of the triplet, we subtract the constant $\alpha_e$ from all three energies $E_1, E_2, E_3$. As a result we obtain

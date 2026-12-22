@@ -1,0 +1,176 @@
+numbering 134 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17]
+521 xvii | 
+522 general theory aettr particie crosssection nsin nike welt | 
+523 elastic collisions sale syet etkz crosssection | aligned cross section
+math 523 R_{n0} \approx (a_n/r)e^{-\kappa_n r}
+524 general theory sind sins fipr vtion | solution
+math 524 f_l = \frac{1}{2ik} (S_l - 1) = \frac{1}{2ik} (e^{2i\vartheta_l} - 1),\tag{123.15}
+525 elastic collisions | 
+math 525 f(\phi) = \frac{1}{\ii \sqrt{(2\pi k)_m} \sum_{m=-\infty}^{\infty} (e^{2i\delta_m} - 
+526 investigation general formula crosssection | 
+527 elastic collisions mvap | 
+math 527 f(\theta) = \frac{1}{2ik} \sum_{l=0}^{\infty} (2l+1)P_l(\cos \theta)e^{2il\delta_l}.\
+math 527 e^{-2i\delta_l}
+528 crea othr faye givest etkr gtkr fasn efkr | gives
+math 528 f(\theta) = \frac{1}{2ik} \sum_{l=0}^{\infty} (2l+1) P_l(\cos \theta) e^{2il(\delta_l
+529 collisions were rikf aeon | where ikff
+530 unitarity pspain etkr pspo fons | 
+531 elastic collisions root smatrix sipi | 
+math 531 e^{2i\delta_l}
+532 hvja | 
+533 elastic etkr etek uertar ksin fucters reiated | determined related
+534 born atime norm iize | normalize
+535 elastic collisions otnn etar dsdgdr acordance | 
+math 535 \iint_0^\infty \int_0^{2\pi} \int_0^\pi U(r) e^{iqr} e^{-iqr} \sin \vartheta \, d\var
+536 problems forr oforr sotvtion singa conga ksin muoa sinha mupat sotution emey | solution
+math 536 U = U_0 e^{-r^2/a^2}
+math 536 \dd \sigma = \frac{1}{2}\pi a^2 \left( \frac{mU_0a^2}{\hbar^2} \right)^2 e^{-q^2 a^2/
+math 536 \sigma = \frac{\pi^2}{2k^2} \left( \frac{mU_0a^2}{\hbar^2} \right)^2 (1 - e^{-2k^2 a^
+537 elastic collisions prosem gane lbrat prostem sotution fujeno sinds jierre proplem | 
+math 537 U = (\alpha/r)e^{-r/a}
+538 atyre prepe tppun kipam proslem twodimensional foresee dxdz | problem known
+math 538 f(\phi) = -\frac{m}{\hbar^2\sqrt{(2\pi k)}} \e^{in/4} \int U(\rho) e^{-n/4} \dd^2\rho
+math 538 f(\theta) = (1/2ik) \sum_{l=0}^{\infty} (2l+1) P_l(\cos \theta) e^{2il\theta}.\tag{12
+539 elastic collisions tarim vene trom | from
+540 quasi case jeto msin | aligned
+541 elastic collisions alpmo mopv vand | 
+542 problems proslem ution usin prosie | aligned
+543 elastic collisions sectiont prosiem loth joit | problem
+544 analytical eetr | 
+545 elastic collisions zezos ellkrtde tckr syle | 
+math 545 e^{-\sigma}\tag{128.6a}
+math 545 -A(E)/B(E) = e^{2i\delta_0(E)}.\tag{128.8}
+math 545 f_0 = \frac{1}{2\ii \hbar}(e^{2i\delta_0} - 1) = \frac{\hbar}{2\sqrt{(-2mE)}} \left( 
+546 fxte righthand aghn vinita | right
+547 elastic collisions andr whenr alonga conditiont satistied | along
+548 argr expli | 
+math 548 U = \text{constant} \times r^n e^{-r/a}\tag{128.14}
+549 elastic collisions fipi rrag efkre epee involvcs | aligned involves
+550 dispersion relation oeverywhere byler | everywhere
+551 elastic collisions imfoe aaon remainmaen | remain
+552 integral must taken principal value result povip alae femauinay mrye utrye | aligned
+553 elastic collisions utne gran harari | 
+554 momentum representation eler deler andg etkr flan | 
+math 554 e^{-r im q}
+555 elastic collisions flan uccur hola repres firstapproximation | representation occur
+556 high energies soit etkzs expl | aligned
+557 elastic collisions finallyt crosssection quasiclassical ulva | finally quasi classical
+558 high energies strat jolge crosssection satished | aligned cross section satisfied
+559 elastic collisions equations sinjo | 
+560 high energies ugertria problems prosiem soluution usaliv naif prosem solvtion | solution aligned
+math 560 U = U_0 e^{-(r/a)^2}
+math 560 \begin{aligned} f(0) &= -\frac{\ii \hbar}{2\pi} \int_0^1 \left[ \exp \left( \frac{2iU
+561 elastic collisions duju usin vnec prostem aiso potenti dedz iedg formula | aligned also formulas
+math 561 (1 - e^{-\lambda u} \cos u)/u
+562 obtainingt explied sint aoyor mkhtc rifr | obtaining important aligned
+math 562 f = \frac{1}{i} \sqrt{\frac{k}{2\pi}} \left\{ \exp\left(-\frac{ie\Phi}{2\hbar c}\righ
+math 562 e^{-\lambda x}
+math 562 \dd \sigma = \frac{e^2\Phi^2}{2\pi k \hbar^2 c^2} \frac{\dd \theta}{\theta^2}.
+563 elastic collisions ralth cose tand | 
+math 563 f_l = \frac{1}{2ik} (e^{2i\delta_l} - 1) \approx \delta_l / k,
+564 slow particles czar ucir | 
+math 564 \hbar^3/me^3
+math 564 e^{-r/a}
+565 elastic collisions binge sime forn | 
+566 ntegrated problems prostem oforr asiner bsin amplitudet solvtion tanh | integrated
+567 elastic collisions prosiem sotution fxlp qyiln epree solz prostem wiech virmb ttaataesded quer | problem
+math 567 H_p(z) = i[e^{-ipn} J_p(z) - J_{-p}(z)] / \sin pn,
+math 567 x = 2a\kappa e^{-r/2a}, \quad \kappa = \sqrt{(2mU_0)/h},
+568 mitre bnofx prostem sowution freer uoue ferrges prose | aligned
+569 elastic collisions glog ykro | 
+570 resonance energies tothe agenri miei mlel cotso | aligned
+math 570 \chi = A_0 e^{-r\sqrt{(2m|\varepsilon|)/\hbar}},\tag{133.4}
+571 elastic collisions mole | 
+math 571 f \approx \frac{1}{2ik} (e^{2ik} - 1)
+572 resonance energies trok | aligned
+573 elastic collisions vokjem | 
+math 573 \chi = \sqrt{(2\kappa)e^{-\kappa r}}, \quad \psi = \frac{\chi}{\sqrt{(4\pi)r}} = \sqr
+574 resonance vhere boxe approxintation problems propiem fone evaries | approximation varies problem
+575 elastic collisions sovvtion bxebut raee prosiem thet | 
+576 prostem liiders souution irwa discr syin quasidiscrete | problem ders solution
+577 elastic collisions cbtain ehimet expliry paul | obtain
+math 577 e^{-(t/\hbar)Et} = e^{-(t/\hbar)E_0t} e^{-(\Gamma/\hbar)t/2}.
+math 577 e^{-(\Gamma/\hbar)t/2}
+578 resonance eexp bier meya htyypettt | aligned
+math 578 \begin{aligned} e^{2i\delta_l} &= e^{2i\delta_l,(0)} \frac{E - E_0 - \frac{1}{2}i\Gam
+579 collisions etttan efaa distintegration cose | distinguishing
+math 579 e^{2i\delta_l(^{(0)})} = (-1)^{l+1}b_l^*/b_l.\tag{134.9}
+math 579 e^{2i\tan^{-1}\lambda} = \frac{\e^{\ii \tan^{-1}\lambda}}{\e^{-\ii \tan^{-1}\lambda}}
+math 579 f(\theta) = f^{(0)}(\theta) - \frac{2l+1}{k} \cdot \frac{\frac{1}{2}\Gamma}{E - E_0 +
+math 579 e^{2i\delta_l(^{(0)})} \approx 1
+580 itis | 
+math 580 e^{2i\delta_0(0)}
+581 elastic collisions quantummechanical aofeln | quantum mechanical
+582 rutherford formula obtaint bite filg efte foln forn sair soln | obtain aligned
+583 elastic collisions etkle fformula enti logtk loge logtkr saree eter sing | formula aligned
+math 583 \psi = e^{-\pi/2k} \Gamma(1+i/k) \e^{\ii k(\xi-\eta)/2} F(-i/k, 1, ik\eta).\tag{135.7
+math 583 \begin{aligned} F(-i/k, 1, ik\eta) &\approx \frac{(-ik\eta)^{1/k}}{\Gamma(1+i/k)} \le
+math 583 f(\theta) = -\frac{1}{2k^2 \sin^2 \frac{1}{2}\theta} e^{-(2i/k) \log \sin \theta / 2}
+584 zeroasr pico | coul
+585 elastic collisions ypoyr directiuns pike upryr yets revrer | directions
+586 continuous spectrum wpryr fieldt | aligned
+math 586 \psi_k^{(-)} = \frac{1}{2k} \sum_{l=0}^{\infty} \ii ^l (2l+1) e^{-ikl} R_{kl}(r) P_l(
+math 586 \psi_k^{(+)} = e^{-\pi/2k} \Gamma(1 + i/k) \e^{\ii k \cdot r} F(-i/k, 1, \ii kr - ik 
+math 586 \psi_k^{(-)} = e^{-\pi/2k} \Gamma(1 - i/k) \e^{\ii k \cdot r} F(i/k, 1, -\ii kr - ik 
+587 elastic collisions sinh ykov vero lente dstpue | aligned
+math 587 \psi_k^{(+)} = e^{\pi/2k} \Gamma(1-i/k) \e^{\ii k \cdot r} F(i/k, 1, \ii kr - ik \cdo
+math 587 \psi_k^{(-)} = e^{\pi/2k} \Gamma(1+i/k) \e^{\ii k \cdot r} F(-i/k, 1, -\ii kr - ik \c
+math 587 \frac{|\psi_k^{(+)}(0)|^2}{|\psi_k|^2} = \frac{|\psi_k^{(-)}(0)|^2}{|\psi_k|^2} = \fr
+math 587 \frac{|\psi_k^{(+)}(0)|^2}{|\psi_k|^2} = \frac{|\psi_k^{(-)}(0)|^2}{|\psi_k|^2} = \fr
+588 view uren hake | 
+589 elastic collisions ethers ifop | 
+590 collisions like withs sintyo gale | with
+math 590 U = e^2/r
+math 590 \dd \sigma = \left( \frac{e^2}{m_0 v^2} \right)^2 \left[ \frac{1}{\sin^4 \frac{1}{2}\
+math 590 e^2 \ll v\hbar
+math 590 \dd \sigma = \left( \frac{2e^2}{m_0 v^2} \right)^2 \frac{4-3 \sin^2 \theta}{\sin^4 \t
+math 590 e^2 \gg v\hbar
+math 590 e^2 \gg v\hbar
+591 elastic collisions tanto sints | 
+math 591 \dd \sigma = \left( \frac{2e^2}{m_0 v^2} \right)^2 \left[ \frac{1}{\sin^4 \vartheta} 
+math 591 a_c = \hbar^2/mZ_1 Z_2 e^2
+592 resonance scattering charged particles aettthkrf argl formt ihurg cout gill rlloger | array coul
+math 592 F_0 = Ae^{\ii kr} kr F(i/k+1, 2, -2\ii kr), \quad \left. \begin{array}{l} A^2 = \frac
+math 592 G_0 = 2 \operatorname{im} \frac{Ae^{-\ii kr} kr}{\Gamma(1+i/k)} (-2\ii kr)^{-1+i/k} G
+593 elastic collisions logk shortrange | coul short range
+594 scattering charged cotsy eantt cotdo logk nina logh | 
+math 594 \cot \delta_0 = -\frac{1}{\pi}(e^{2\pi/ka_c} - 1)[h(ka_c) + \frac{1}{2}\kappa a_c];\t
+math 594 \frac{2\pi \cot \delta_0}{a_c(e^{2\pi/ka_c} - 1)} + \frac{2}{a_c}h(ka_c) = -\kappa.\t
+595 elastic collisions drok iexcout coui seoul ocoa fema ksperimental teoretichdskoi | eksperimental teoreticheskoi aligned
+math 595 f(\theta) = \frac{1}{2ik} \sum_{l=0}^{\infty} (2l+1)[e^{2i(\delta_l,\text{Coul}-\delt
+math 595 \begin{aligned} e^{2i(\delta_l,\text{Coul}+\delta_l)} - 1 &= [e^{2i\delta_l,\text{Cou
+math 595 f(\theta) = f_{\text{Coul}}(\theta) + \frac{1}{2ik}(e^{2i\delta_l} - 1)e^{2i\delta_0,
+596 laws sity geld npgele | aligned
+math 596 e^{-2\pi/ka_c}
+math 596 \begin{aligned}\frac{\dd \sigma}{\dd o} = |f(\theta)|^2 &= \left( \frac{Z_1 Z_2 e^2}{
+597 collisions jdeter tnlgt perta feted annee nerdy mied bags sndv | 
+math 597 \int \rho \e^{-iq \cdot r} \dd V = -e \int ne^{-iq \cdot r} \dd V + Ze.
+math 597 \int Ue^{-iq \cdot r} \dd V = \frac{4\pi e^2}{q^2} [Z - F(q)],\tag{139.2}
+math 597 F(q) = \int ne^{-iq \cdot r} \dd V\tag{139.3}
+math 597 \dd \sigma = \frac{4m^2 e^4}{\hbar^4 q^4} [Z - F(q)]^2 \dd o, \quad q = \frac{2mv}{\h
+math 597 \int ndV
+598 elastic collisions between fast | 
+math 598 \dd \sigma = \left| \frac{me^2}{3\hbar^2} \int nr^2 \dd V \right|^2 \dd o.\tag{139.5}
+math 598 e^{-iqa_0}
+math 598 \dd \sigma = \left( \frac{Ze^2}{2mv^2} \right)^2 \frac{\dd o}{\sin^{4\frac{1}{2}}\var
+math 598 e^2/\gamma\hbar v
+math 598 \sigma_{tr} = 4\pi(Ze^2/mv^2)^2 \log(\gamma\hbar v/e^2).\tag{139.8}
+math 598 \hbar v/e^2
+599 elastic collisions valaes | values tabular
+600 singr nsindd loge | 
+math 600 \psi = \pi^{-1/2} e^{-r}
+math 600 n = e^{-2r}/\pi
+601 elastic collisions forgiven andj llyjrhs | aligned
+math 601 \left. \begin{aligned} a_l + \frac{1}{2}b_l &= \frac{1}{2ik}(e^{2\ii \theta_l^+} - 1)
+602 orbit interaction fonl mand | aligned
+math 602 \left. \begin{aligned} A &= \frac{1}{2ik} \sum_{l=0}^{\infty} [(l+1)(e^{2i\delta_l} -
+603 elastic collisions | 
+604 orbit interaction ncomplex | complex
+605 elastic collisions problems propiem sotution prostem | aligned
+606  | aligned
+607 elastic collisions bare | 
+608 arden ditferentiate dala | differentiate
+609 elastic collisions asan sivie divj | 
+610 poles quasistationary | 
+611 elastic collisions sails sotvtion form | 
+17 611 259 tags 19 sections 25 problems 29 solutions

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Rebuild a single chapter with its full-book section and figure numbers."""
+"""Rebuild a single chapter (19 for the appendix) with its full-book section and figure numbers."""
 import argparse
 from pathlib import Path
 import re
 import subprocess
 
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('chapter', type=int, choices=range(1, 19))
+parser.add_argument('chapter', type=int, choices=range(1, 20))
 n = parser.parse_args().chapter
 root = Path(__file__).resolve().parents[1]
 out = root / 'build'
@@ -19,9 +19,10 @@ driver.write_text(preamble + r'''\begin{document}
 \setcounter{chapter}{%d}
 \setcounter{section}{%d}
 \setcounter{figure}{%d}
-\input{chapter%d}
+\setcounter{table}{%d}
+\input{%s}
 \end{document}
-''' % (n-1, len(re.findall(r'^\\section(?:\[|\{)', before, re.M)), before.count(r'\label{fig:'), n), encoding='utf-8')
+''' % (n-1, len(re.findall(r'^\\section(?:\[|\{)', before, re.M)), before.count(r'\label{fig:'), before.count(r'\label{tab:'), 'appendix' if n==19 else f'chapter{n}'), encoding='utf-8')
 subprocess.run(['tectonic', '-Z', f'search-path={root}', '--keep-logs', str(driver)],
                cwd=root, check=True)
 print(driver.with_suffix('.pdf'))

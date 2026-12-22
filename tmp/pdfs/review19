@@ -1,0 +1,56 @@
+668 emtbne eantm bttm zgerdr nonzero qynrt fenen | section appendix integrals containing confluent hypergeometric functions zero
+math 668 Z(t) = (1/Q) e^{\int (P/Q) \dd t},
+math 668 y = \int_C Z(t) e^{xt} \dd t,
+math 668 V = e^{xt} Q Z
+math 668 P = t^2 + 2n, \quad Q = -2t, \quad Z = -\frac{1}{2t^{n+1}} e^{-t^{1/4}}, \quad V = \f
+math 668 y = \int e^{xt - t^{1/4}} \dd t / t^{n+1}. \tag{a.2}
+669 mathematical appendices conditionsf | conditions
+math 669 y = e^{x'} \int_{C_1'} e^{-u'} \dd u / (u-x)^{n+1}, \tag{a.3}
+math 669 e^{-x'}
+math 669 e^{x'}
+670 etme haas fern | aligned
+math 670 y(x) = e^{x'} \oint e^{-u'} \dd u / (u-x)^{n+1},
+math 670 H_n(x) = (-1)^n e^{x'} \frac{d^n}{\dd x^n} e^{-x'}. \tag{a.4}
+math 670 e^{-x'} H_n
+math 670 \begin{aligned} \int_{-\infty}^{\infty} e^{-x'} H_n^2(x) \dd x &= \int_{-\infty}^{\in
+math 670 \int_{-\infty}^{\infty} e^{-x'} H_n^2(x) \dd x = 2^n n! \sqrt{\pi}. \tag{a.7}
+671 mathematical appendices | 
+math 671 P = t^2, \quad Q = -1, \quad Z = -e^{-t^2/3}, \quad V = e^{xt - t^3/3},
+math 671 y(x) = \text{constant} \times \int_C e^{xt - t^3/3} \dd t. \tag{b.2}
+672 frame angies vezip tablitsy funktsit tunction | tabletsy funktsii angles aligned
+math 672 \Phi(x) \approx \frac{1}{2}\sqrt{\pi} \int_{-\infty}^{\infty} e^{-(2/3)x^{3/2} - u^2 
+math 672 \Phi(x) \approx \frac{1}{2}x^{-1/4}e^{-(2/3)x^{3/2}}. \tag{b.4}
+673 appendices keale sary polynomialst | 
+674 sali sintm ginm teos byram trae | aligned
+675 mathematical appendices cero geet pian paces bust | aligned
+676 bust pils sind faye atiean | aligned
+math 676 \begin{aligned} Y_{00} &= 1/\sqrt{4\pi}; \\ Y_{10} &= \ii \sqrt{(3/4\pi)} \cos \theta
+677 mathematical appendices etter etete ette | 
+math 677 u = \int e^{tz} t^{\alpha-1}(t-1)^{\gamma-\alpha-1} \dd t. \tag{d.5}
+math 677 V(t) = e^{tz} t^{\alpha}(t-1)^{\gamma-\alpha}
+math 677 u = z^{1-\gamma} \int e^{tz} t^{\alpha-\gamma}(t-1)^{-\alpha} \dd t.
+math 677 V(t) = e^{tt^{\alpha-\gamma+1}(t-z)^{1-\alpha}}.
+math 677 \frac{1}{2mi} \int_{C} e^{tt^{-\gamma}} \dd t = 1/\Gamma(\gamma). \tag{d.7}
+678 confluent hypergeometric oand play andt | 
+math 678 F(\alpha, \gamma, z) = \frac{\Gamma(\gamma)}{2\pi i} \int_C e^{t(t-z)-\alpha t^{\alph
+math 678 F(\alpha, \gamma, z) = -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha)\Gamma(\gamma)}{\Gamma
+math 678 F(-n, \gamma, z) = \frac{1}{\gamma(\gamma+1) \dots (\gamma+n-1)} z^{1-\gamma} e^z \fr
+math 678 F(-n, m, z) = \frac{(-1)^{m-1}}{m(m+1) \dots (m+n-1)} e^z \frac{d^{m+n-1}}{\dd z^{m+n
+679 mathematical appendices lytm goat qanlt gare andt flat retae daehd | aligned
+math 679 \begin{aligned} L_n^m(z) &= (-1)^m \frac{(n!)^2}{m!(n-m)!} F(-[n-m], m+1, z) \\ &= \f
+math 679 L_n(z) = e^z \frac{d^n}{\dd z^n} (e^{-zz^n}).
+680 sinza ipat emart logs yyth | gathered
+681 mathematical appendices flabir tergaa feet | gathered
+682 porat opeteti tear flesy tero fein tomaigaayt inet ition etatof bytina aiid enal pyterd otme maya sayer tayron | gathered
+683 mathematical appendices atzf arnt kbegy didz aeay olena aone aesy evktay | aligned
+math 683 J_{\alpha\gamma}^\nu = \int_0^\infty e^{-\lambda z z^\nu} F(\alpha, \gamma, kz) \dd z
+math 683 \begin{aligned} J_{\alpha\gamma}^\nu &= -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha)\Gamm
+math 683 J_\nu = \int_0^\infty e^{-kz z^\nu-1} [F(-n, \gamma, kz)]^2 \dd z, \tag{f.6}
+684 calculation containing confluent hypergeometric ascoe mert mysha didz lporry corre orees jeet keytl | aligned
+math 684 e^{-\lambda s}
+math 684 e^{-k s}
+685 mathematical appendices doemrgaay moto arre ectkek | aligned findly
+math 685 \begin{aligned} J &= -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha')\Gamma(\gamma)}{\Gamma(
+math 685 J_{\gamma^{sp}}(\alpha, \alpha') = \int_0^\infty e^{-(k+k'z)/2z} \gamma^{-1+s} F(\alp
+686 calculation containing confluent hypergeometric functions withs jost papa llinh | aligned
+19 687 0 tags 5 sections 0 problems 0 solutions
