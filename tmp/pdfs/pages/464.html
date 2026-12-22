@@ -1,0 +1,33 @@
+<div data-bbox="135 63 183 82" data-label="Page-Header">§108</div>
+<div data-bbox="445 63 548 81" data-label="Page-Header">6j-symbols</div>
+<div data-bbox="817 63 858 79" data-label="Page-Header">447</div>
+<div data-bbox="134 87 863 263" data-label="Text">
+<p>angular momenta <math>j_2</math> and <math>j_3</math> are added to give <math>j_{23}</math>, and then <math>j_{23}</math> and <math>j_1</math> to give <math>J</math>. The former scheme corresponds to states in which the quantity <math>j_{12}</math> (as well as <math>j_1, j_2, j_3, J, M</math>) has a definite value; their wave functions will be denoted by <math>\psi_{j_1, JM}</math> (omitting for brevity the repeated suffixes <math>j_1, j_2, j_3</math>). Similarly, the wave functions of the second coupling scheme are denoted by <math>\psi_{j_1, JM}</math>. In both cases the values of the "intermediate" angular momentum (<math>j_{12}</math> or <math>j_{23}</math>) are in general not unique, so that (for given <math>J</math> and <math>M</math>) we have two different sets of states differing in the values of <math>j_{12}</math> or <math>j_{23}</math>. According to the general rules, functions of these two sets are related by a certain unitary transformation:</p>
+</div>
+<div data-bbox="356 271 862 297" data-label="Equation-Block">
+<math display="block">\psi_{j_1, JM} = \sum_{j_1} \langle j_{12} | j_{23} \rangle \psi_{j_1, JM}. \quad (108.5)</math>
+</div>
+<div data-bbox="135 314 863 422" data-label="Text">
+<p>It is evident from physical considerations that the coefficients in this transformation are independent of the number <math>M</math>: they must be independent of the orientation of the whole system in space. Thus they depend only on the values of the six angular momenta <math>j_1, j_2, j_3, j_{12}, j_{23}, J</math>, not on their components, i.e. are scalar quantities (in the sense defined above). The actual calculation of these coefficients is easily effected as follows.</p>
+</div>
+<div data-bbox="159 422 658 440" data-label="Text">
+<p>By a repeated application of formula (106.9) we find</p>
+</div>
+<div data-bbox="181 451 719 553" data-label="Equation-Block">
+<math display="block">\begin{aligned} \psi_{j_1, JM} &amp;= \sum_{(m)} \langle m_1 m_{23} | JM \rangle \psi_{j_1, m_1} \psi_{j_1, m_1} \\ &amp;= \sum_{(m)} \langle m_1 m_{23} | JM \rangle \langle m_2 m_3 | j_{23} m_{23} \rangle \psi_{j_1, m_1} \psi_{j_1, m_1} \psi_{j_1, m_1}, \\ \psi_{j_1, JM} &amp;= \sum_{(m)} \langle m_3 m_{12} | JM \rangle \langle m_1 m_2 | j_{12} m_{12} \rangle \psi_{j_1, m_1} \psi_{j_1, m_1} \psi_{j_1, m_1}, \end{aligned}</math>
+</div>
+<div data-bbox="136 568 868 622" data-label="Text">
+<p>where <math>(m)</math> denotes that the summation is over all numbers <math>m_1, m_2, \dots</math> that appear in the expression. From the orthonormality of the functions <math>\psi_{j_m}</math> we have</p>
+</div>
+<div data-bbox="181 633 866 685" data-label="Equation-Block">
+<math display="block">\begin{aligned} \langle j_{12} | j_{23} \rangle &amp;\equiv \int \psi_{j_1, JM}^* \psi_{j_1, JM} dq \\ &amp;= \sum_{(m)} \langle m_3 m_{12} | JM \rangle \langle m_1 m_{23} | JM \rangle \langle m_1 m_2 | j_{12} m_{12} \rangle \langle m_2 m_3 | j_{23} m_{23} \rangle. \end{aligned}</math>
+</div>
+<div data-bbox="139 698 871 788" data-label="Text">
+<p>The sum on the right-hand side is taken for a fixed <math>M</math>, but the result is actually independent of <math>M</math> (for the reason already mentioned). The summation can therefore be extended over the values of <math>M</math> if the sum is multiplied by a factor <math>1/(2J+1)</math>. Expressing the coefficients <math>\langle m_1 m_2 | jm \rangle</math> in terms of 3j-symbols by (106.10), we obtain the following expression:</p>
+</div>
+<div data-bbox="230 793 868 832" data-label="Equation-Block">
+<math display="block">\langle j_{12} | j_{23} \rangle = (-1)^{j_1+j_1+j_1+J} \sqrt{[(2j_{12}+1)(2j_{23}+1)]} \binom{j_1 j_2 j_{12}}{j_3 J j_{23}}. \quad (108.6)</math>
+</div>
+<div data-bbox="139 850 866 905" data-label="Text">
+<p>The relation between the 6j-symbols and the transformation coefficients in (108.5) makes it easy to derive some useful formulae for the sums of products of 6j-symbols.</p>
+</div>

@@ -1,0 +1,63 @@
+<div data-bbox="129 63 180 82" data-label="Page-Header">§112</div>
+<div data-bbox="331 63 661 81" data-label="Page-Header">Motion in a uniform magnetic field</div>
+<div data-bbox="820 63 860 80" data-label="Page-Header">461</div>
+<div data-bbox="128 89 860 105" data-label="Text">
+<p>Defining a new independent variable <math>\xi = (M\omega_H/2\hbar)\rho^2</math>, we can write this equation in the form</p>
+</div>
+<div data-bbox="369 113 617 145" data-label="Equation-Block">
+<math display="block">\xi R' + R' + \left(-\frac{1}{4}\xi + \beta - \frac{m^2}{4\xi}\right)R = 0,</math>
+</div>
+<div data-bbox="398 156 588 186" data-label="Equation-Block">
+<math display="block">\beta = \frac{1}{\hbar\omega_H} \left( E - \frac{p_z^2}{2M} \right) - \frac{1}{2}m.</math>
+</div>
+<div data-bbox="129 197 859 226" data-label="Text">
+<p>As <math>\xi \rightarrow \infty</math> the required function behaves as <math>e^{-i\xi}</math>, and for <math>\xi \rightarrow 0</math> as <math>\xi^{1/m+1/2}</math>. Accordingly we seek a solution in the form</p>
+</div>
+<div data-bbox="403 235 578 250" data-label="Equation-Block">
+<math display="block">R(\xi) = e^{-\xi/2} \xi^{1/m+1/2} w(\xi);</math>
+</div>
+<div data-bbox="131 265 727 280" data-label="Text">
+<p>the equation for <math>w(\xi)</math> is satisfied by the confluent hypergeometric function</p>
+</div>
+<div data-bbox="369 292 616 308" data-label="Equation-Block">
+<math display="block">w = F(-(\beta - \frac{1}{2}|m| - \frac{1}{2}), |m| + 1, \xi).</math>
+</div>
+<div data-bbox="129 318 860 349" data-label="Text">
+<p>If the wave function is everywhere finite, the quantity <math>\beta - \frac{1}{2}|m| - \frac{1}{2}</math> must be a non-negative integer <math>n_p</math>. The energy levels are then given by the formula</p>
+</div>
+<div data-bbox="363 357 624 385" data-label="Equation-Block">
+<math display="block">E = \hbar\omega_H(n_p + \frac{1}{2}|m| + \frac{1}{2}m + \frac{1}{2}) + \frac{p_z^2}{2M},</math>
+</div>
+<div data-bbox="129 398 730 414" data-label="Text">
+<p>which is equivalent to (112.7). The corresponding radial wave functions are</p>
+</div>
+<div data-bbox="263 420 862 473" data-label="Equation-Block">
+<math display="block">R_{n_p,m}(\rho) = \frac{1}{a_H^{1-1/m+1}|m|^{1/2}} \left[ \frac{(|m| + n_p)!}{2^{1/m+1}n_p!} \right]^{1/2} \exp \left( -\frac{\rho^2}{4a_H^2} \right) \rho^{1/m+1} \times F(-n_p, |m| + 1, \rho^2 2a_H^2), \quad (2)</math>
+</div>
+<div data-bbox="130 485 635 501" data-label="Text">
+<p>where <math>a_H = \sqrt{(\hbar/M\omega_H)}</math>; these are normalized by the condition</p>
+</div>
+<div data-bbox="439 511 553 545" data-label="Equation-Block">
+<math display="block">\int_0^\infty R^2 \rho \, d\rho = 1.</math>
+</div>
+<div data-bbox="131 555 704 570" data-label="Text">
+<p>The hypergeometric function is here a generalized Laguerre polynomial.</p>
+</div>
+<div data-bbox="131 578 863 621" data-label="Text">
+<p><b>PROBLEM 2.</b> Find the lowest energy level corresponding to a bound state of an electron in a potential well <math>U(r)</math> of small depth (<math>|U| \ll \hbar^2/ma^2</math>, where <math>a</math> is the range of the forces in the well), with a uniform magnetic field superimposed (Yu. A. Bychkov 1960).</p>
+</div>
+<div data-bbox="131 626 864 736" data-label="Text">
+<p><b>SOLUTION.</b> The condition stated for the field <math>U(r)</math> ensures (in the absence of the magnetic field) that perturbation theory is applicable to it, and there are no bound states in the well (§45). When the magnetic field also is present, <math>U(r)</math> can be regarded as a perturbation only for the motion in the plane transverse to H; the (discrete) nature of the energy spectrum of this motion is unaltered when <math>U</math> is applied. The nature of the motion in the direction of H is altered, however, becoming (as we shall see) finite instead of infinite, i.e. the spectrum becomes discrete instead of continuous. Thus for this motion the field of the well cannot be treated by perturbation theory.</p>
+</div>
+<div data-bbox="131 732 866 802" data-label="Text">
+<p>Accordingly, when the variables are separated in Schrödinger's equation (equation (1) of Problem 1, with the added term <math>U\psi</math> on the left), the radial functions <math>R(\rho)</math> are taken i.e. the previous form (2); the lowest level corresponds to the values <math>n_p = m = 0</math> of the quantum numbers. Substituting in Schrödinger's equation <math>\psi = R_{00}(\rho)\chi(z)</math>, multiplying by <math>R_{00}(\rho)</math> and integrating over <math>\rho \, d\rho</math>, we obtain for <math>\chi(z)</math> the equation</p>
+</div>
+<div data-bbox="409 813 864 841" data-label="Equation-Block">
+<math display="block">-\frac{\hbar^2}{2m} \chi'' + \bar{U}(z)\chi = \epsilon\chi, \quad (3)</math>
+</div>
+<div data-bbox="132 853 294 867" data-label="Text">
+<p>where <math>\epsilon = E - \frac{1}{2}\hbar\omega</math>,</p>
+</div>
+<div data-bbox="368 873 629 905" data-label="Equation-Block">
+<math display="block">\bar{U}(z) = \int_0^\infty L(\sqrt{z^2 + \rho^2}) R_{00}^2(\rho) \rho \, d\rho,</math>
+</div>

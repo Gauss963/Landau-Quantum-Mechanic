@@ -1,0 +1,45 @@
+<div data-bbox="134 63 161 82" data-label="Page-Header">
+<p>§e</p>
+</div>
+<div data-bbox="361 63 624 82" data-label="Page-Header">
+<p>The hypergeometric function</p>
+</div>
+<div data-bbox="823 63 863 79" data-label="Page-Header">
+<p>665</p>
+</div>
+<div data-bbox="134 86 859 123" data-label="Text">
+<p>This formula expresses <math>F(\alpha, \beta, \gamma, z)</math> as a series which converges for <math>|z| &gt; 1</math>, i.e. it is the analytical continuation of the original series (e.1).</p>
+</div>
+<div data-bbox="157 123 281 138" data-label="Text">
+<p>The formula</p>
+</div>
+<div data-bbox="134 155 860 256" data-label="Equation-Block">
+<math display="block">F(\alpha, \beta, \gamma, z) = \frac{\Gamma(\gamma)\Gamma(\gamma-\alpha-\beta)}{\Gamma(\gamma-\alpha)\Gamma(\gamma-\beta)} F(\alpha, \beta, \alpha+\beta+1-\gamma, 1-z) + \frac{\Gamma(\gamma)\Gamma(\alpha+\beta-\gamma)}{\Gamma(\alpha)\Gamma(\beta)} (1-z)^{\gamma-\alpha-\beta} F(\gamma-\alpha, \gamma-\beta, \gamma+1-\alpha-\beta, 1-z) \quad (\text{e.7})</math>
+</div>
+<div data-bbox="134 269 860 306" data-label="Text">
+<p>relates hypergeometric functions of <math>z</math> and <math>1-z</math>; again, the proof will not be given here. Combining (e.7) with (e.6), we obtain the relations</p>
+</div>
+<div data-bbox="134 320 860 409" data-label="Equation-Block">
+<math display="block">F(\alpha, \beta, \gamma, z) = \frac{\Gamma(\gamma)\Gamma(\beta-\alpha)}{\Gamma(\beta)\Gamma(\gamma-\alpha)} (1-z)^{-\alpha} F(\alpha, \gamma-\beta, \alpha+1-\beta, 1/(1-z)) + \frac{\Gamma(\gamma)\Gamma(\alpha-\beta)}{\Gamma(\alpha)\Gamma(\gamma-\beta)} (1-z)^{-\beta} F(\beta, \gamma-\alpha, \beta+1-\alpha, 1/(1-z)), \quad (\text{e.8})</math>
+</div>
+<div data-bbox="147 426 860 514" data-label="Equation-Block">
+<math display="block">F(\alpha, \beta, \gamma, z) = \frac{\Gamma(\gamma)\Gamma(\gamma-\alpha-\beta)}{\Gamma(\gamma-\beta)\Gamma(\gamma-\alpha)} z^{-\alpha} F\left(\alpha, \alpha+1-\gamma, \alpha+\beta+1-\gamma, \frac{z-1}{z}\right) + \frac{\Gamma(\gamma)\Gamma(\alpha+\beta-\gamma)}{\Gamma(\alpha)\Gamma(\beta)} (1-z)^{\gamma-\alpha-\beta} z^{\beta-\gamma} F\left(1-\beta, \gamma-\beta, \gamma+1-\alpha-\beta, \frac{z-1}{z}\right). \quad (\text{e.9})</math>
+</div>
+<div data-bbox="134 529 862 566" data-label="Text">
+<p>Each of the terms in the sums on the right of equations (e.6)–(e.9) is itself a solution of the hypergeometric equation.</p>
+</div>
+<div data-bbox="134 565 862 617" data-label="Text">
+<p>If <math>\alpha</math> (or <math>\beta</math>) is a negative integer or zero, <math>\alpha = -n</math>, the hypergeometric function reduces to a polynomial of the <math>n</math>th degree, and can be represented in the form</p>
+</div>
+<div data-bbox="239 633 866 675" data-label="Equation-Block">
+<math display="block">F(-n, \beta, \gamma, z) = \frac{z^{1-\gamma}(1-z)^{\gamma+n-\beta}}{\gamma(\gamma+1)\dots(\gamma+n-1)} \frac{d^n}{dz^n} [z^{\gamma+n-1}(1-z)^{\beta-\gamma}]. \quad (\text{e.10})</math>
+</div>
+<div data-bbox="134 695 863 734" data-label="Text">
+<p>These polynomials are the same, apart from a constant factor, as the <i>Jacobi polynomials</i>, defined by</p>
+</div>
+<div data-bbox="134 756 863 839" data-label="Equation-Block">
+<math display="block">P_n^{(a,b)}(z) = \frac{(a+1)(a+2)\dots(a+n)}{n!} F(-n, a+b+n+1, a+1, \frac{1}{2}-\frac{1}{2}z) = \frac{(-1)^n}{2^n n!} (1-z)^{-a} (1+z)^{-b} \frac{d^n}{dz^n} [(1-z)^{a+n}(1+z)^{b+n}]. \quad (\text{e.11})</math>
+</div>
+<div data-bbox="134 866 868 903" data-label="Text">
+<p>For <math>a = b = 0</math>, the Jacobi polynomials are the Legendre polynomials. For <math>n = 0</math>, <math>P_0^{(a,b)} = 1</math>.</p>
+</div>

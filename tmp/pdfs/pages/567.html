@@ -1,0 +1,79 @@
+<div data-bbox="135 63 173 80" data-label="Page-Header">550</div>
+<div data-bbox="417 63 575 80" data-label="Page-Header">Elastic Collisions</div>
+<div data-bbox="810 63 862 80" data-label="Page-Header">§132</div>
+<div data-bbox="137 87 863 114" data-label="Text">
+<p>This corresponds to scattering from an impenetrable sphere of radius <math>a</math>; we note that classical mechanics would give a result four times smaller (<math>\sigma = \pi a^2</math>).</p>
+</div>
+<div data-bbox="137 117 862 145" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the scattering cross-section for particles of low energy in a field <math>U = \alpha/r^n</math>, <math>\alpha &gt; 0</math>, <math>n &gt; 3</math>.</p>
+</div>
+<div data-bbox="154 149 496 164" data-label="Text">
+<p><b>SOLUTION.</b> Equation (132.1) with <math>l = 0</math> is</p>
+</div>
+<div data-bbox="369 173 626 188" data-label="Equation-Block">
+<math display="block">\chi^* - \gamma^2 \chi / r^n = 0, \quad \gamma = \sqrt{(2mx)/h}.</math>
+</div>
+<div data-bbox="139 198 300 212" data-label="Text">
+<p>By the substitutions</p>
+</div>
+<div data-bbox="369 215 637 230" data-label="Equation-Block">
+<math display="block">\chi = \phi \sqrt{r}, \quad r = [2\gamma/(n-2)x]^{2/(n-2)}</math>
+</div>
+<div data-bbox="139 242 372 257" data-label="Text">
+<p>it can be brought to the form</p>
+</div>
+<div data-bbox="365 262 628 294" data-label="Equation-Block">
+<math display="block">\frac{d^2\phi}{dx^2} + \frac{1}{x} \frac{d\phi}{dx} \left( 1 + \frac{1}{(n-2)^2 x^2} \right) \phi = 0,</math>
+</div>
+<div data-bbox="137 309 863 337" data-label="Text">
+<p>i.e. Bessel's equation of order <math>1/(n-2)</math>, with imaginary argument <math>ix</math>. The solution which vanishes at <math>r = 0</math> (i.e. <math>x = \infty</math>) is, apart from a constant factor,</p>
+</div>
+<div data-bbox="363 345 636 360" data-label="Equation-Block">
+<math display="block">\chi = \sqrt{r} H_{1/(n-2)}(1) (2i\gamma r^{-(n-2)/2}) / (n-2).</math>
+</div>
+<div data-bbox="137 372 390 387" data-label="Text">
+<p>Using the well-known formulae</p>
+</div>
+<div data-bbox="360 395 636 433" data-label="Equation-Block">
+<math display="block">H_p(z) = i[e^{-ipn} J_p(z) - J_{-p}(z)] / \sin pn,</math>
+<math display="block">J_p(z) \approx z^p / 2^p \Gamma(p+1) \quad (z \ll 1),</math>
+</div>
+<div data-bbox="139 447 864 476" data-label="Text">
+<p>we obtain for the function <math>\chi</math> at large distances (<math>\gamma \ll r \ll 1/k</math>) the expression <math>\chi = \text{constant} \times (c_1 r + c_2)</math>, and from the ratio <math>c_2/c_1</math> we find the scattering amplitude</p>
+</div>
+<div data-bbox="362 486 634 520" data-label="Equation-Block">
+<math display="block">f = - \left( \frac{\gamma}{n-2} \right)^{2/(n-2)} \frac{\Gamma[r-3]/(n-2)}{\Gamma[(n-1)/(n-2)]}</math>
+</div>
+<div data-bbox="139 529 865 558" data-label="Text">
+<p><b>PROBLEM 4.</b> Determine the scattering amplitude for slow particles in a field which decreases at large distances as <math>U \approx \beta r^{-n}</math> with <math>2 &lt; n \leq 3</math>.</p>
+</div>
+<div data-bbox="139 560 864 601" data-label="Text">
+<p><b>SOLUTION.</b> The principal term in the scattering amplitude is given by the expression (132.14), in which the lower limit in the integral can be replaced by zero. The calculation of the integral leads to the result</p>
+</div>
+<div data-bbox="348 611 866 644" data-label="Equation-Block">
+<math display="block">f = \frac{\pi m \beta}{h^2} \frac{q^{n-3}}{\Gamma(n-1) \cos \frac{1}{2} \pi n}, \quad 2 &lt; n &lt; 3, \quad (1)</math>
+</div>
+<div data-bbox="139 644 254 657" data-label="Text">
+<p>and for <math>n = 3</math></p>
+</div>
+<div data-bbox="402 658 866 689" data-label="Equation-Block">
+<math display="block">f = - \frac{2m\beta}{h^2} \frac{\log \text{constant}}{q}. \quad (2)</math>
+</div>
+<div data-bbox="141 703 867 732" data-label="Text">
+<p>Expanding (1) in Legendre polynomials, we obtain the partial scattering amplitudes (defined in accordance with (123.14)):</p>
+</div>
+<div data-bbox="355 740 864 773" data-label="Equation-Block">
+<math display="block">f_l = - \frac{\sqrt{\pi m \beta}}{2h^2} \frac{\Gamma(\frac{1}{2}n - \frac{1}{2}) \Gamma(l - \frac{1}{2}n + \frac{1}{2})}{\Gamma(\frac{1}{2}n) \Gamma(\frac{1}{2}n + \frac{1}{2} + l)} h^{n-3}. \quad (3)</math>
+</div>
+<div data-bbox="139 788 864 829" data-label="Text">
+<p>For <math>n &gt; 3</math> the same formula (1) determines the "anomalous" part of the scattering amplitude. In the partial amplitudes the quantity (3) is always the principal part for values of <math>l</math> such that <math>2l &gt; n - 3</math>, and instead of (132.8) we then have <math>f_l \sim h^{n-3}</math>.</p>
+</div>
+<div data-bbox="141 833 860 861" data-label="Text">
+<p><b>PROBLEM 5.</b> Determine the scattering amplitude for slow particles in a field <math>U(r) = -U_0 \exp(-r/a)</math>, <math>U_0 &gt; 0</math>.</p>
+</div>
+<div data-bbox="158 867 480 881" data-label="Text">
+<p><b>SOLUTION.</b> After the change of variable</p>
+</div>
+<div data-bbox="374 888 634 902" data-label="Equation-Block">
+<math display="block">x = 2a\kappa e^{-r/2a}, \quad \kappa = \sqrt{(2mU_0)/h},</math>
+</div>

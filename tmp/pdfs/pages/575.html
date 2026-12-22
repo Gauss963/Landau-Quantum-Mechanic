@@ -1,0 +1,69 @@
+<div data-bbox="134 62 172 79" data-label="Page-Header">558</div>
+<div data-bbox="416 59 574 75" data-label="Page-Header">Elastic Collisions</div>
+<div data-bbox="809 57 859 74" data-label="Page-Header">§133</div>
+<div data-bbox="153 79 806 96" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the change in the phases <math>\delta_i</math> when the field <math>U(r)</math> is varied.</p>
+</div>
+<div data-bbox="153 101 568 116" data-label="Text">
+<p><b>SOLUTION.</b> Varying <math>U(r)</math> in Schrödinger's equation</p>
+</div>
+<div data-bbox="336 126 635 156" data-label="Equation-Block">
+<math display="block">\chi_i'' + \frac{2m}{\hbar^2} \left[ E - \frac{\hbar^2 l(l+1)}{2mr^2} - U \right] \chi_i = 0,</math>
+</div>
+<div data-bbox="138 158 219 172" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="329 178 709 209" data-label="Equation-Block">
+<math display="block">\delta \chi_i'' + \frac{2m}{\hbar^2} \left[ E - \frac{\hbar^2 l(l+1)}{2mr^2} - U \right] \delta \chi_i = \frac{2m}{\hbar^2} \chi_i \delta U.</math>
+</div>
+<div data-bbox="136 224 863 253" data-label="Text">
+<p>Multiplying the first equation by <math>\delta \chi_i</math>, the second by <math>\chi_i</math>, subtracting, and integrating with respect to <math>r</math>, we find</p>
+</div>
+<div data-bbox="361 256 631 299" data-label="Equation-Block">
+<math display="block">[\chi_i \delta \chi_i' - \chi_i' \delta \chi_i]_{r \rightarrow \infty} = \frac{2m}{\hbar^2} \int_0^\infty \chi_i^2 \delta U \, dr.</math>
+</div>
+<div data-bbox="136 311 621 326" data-label="Text">
+<p>Substituting on the left-hand side the asymptotic expressions</p>
+</div>
+<div data-bbox="412 336 570 351" data-label="Equation-Block">
+<math display="block">\chi_i = \sin(kr - \frac{1}{2}l\pi - \delta_i),</math>
+</div>
+<div data-bbox="404 358 594 374" data-label="Equation-Block">
+<math display="block">\delta \chi_i = \delta(\delta_i) \cos(kr - \frac{1}{2}l\pi + \delta_i)</math>
+</div>
+<div data-bbox="136 389 863 415" data-label="Text">
+<p>(the choice of the coefficient 1 in this expression determining the normalization used), we obtain</p>
+</div>
+<div data-bbox="404 419 598 462" data-label="Equation-Block">
+<math display="block">\delta(\delta_i) = -\frac{2m}{\hbar^2 h^2} \int_0^\infty \chi_i^2 \delta U \, dr.</math>
+</div>
+<div data-bbox="138 474 865 527" data-label="Text">
+<p>From this formula we can draw certain conclusions regarding the sign of the phases <math>\delta_i</math>, considered as continuous functions of energy. To avoid the ambiguity in the definition of these functions (an additive multiple of <math>\pi</math>) we shall normalize them by the condition <math>\delta_i(\infty) = 0</math>.</p>
+</div>
+<div data-bbox="138 526 865 621" data-label="Text">
+<p>Starting from <math>U = 0</math>, when all the <math>\delta_i</math> are zero, and gradually increasing <math>|U|</math>, we find that in a repulsive field (<math>U &gt; 0</math>) all the <math>\delta_i &lt; 0</math>, and in an attractive field (<math>U &lt; 0</math>) <math>\delta_i &gt; 0</math>. In a repulsive field <math>\delta_i(0) = 0</math> and therefore, for small energies, the <math>\delta_i</math> are small; the scattering amplitude is therefore negative: <math>f \approx \delta_0/k &lt; 0</math>. In an attractive field the corresponding deduction that <math>f</math> is positive can be made only if there are no discrete levels. Otherwise, when <math>E</math> is small, the phases <math>\delta_i</math> are close to <math>\pi\pi</math>, not to zero (see (133.17)), and no conclusion can be drawn concerning the sign of <math>f</math>.</p>
+</div>
+<div data-bbox="138 628 865 669" data-label="Text">
+<p><b>PROBLEM 3.</b> Find the scattering length <math>\alpha</math> and the effective range of interaction <math>r_0</math> for a spherical square potential well of radius <math>a</math> and depth <math>U_0</math> containing a single discrete energy level near zero.</p>
+</div>
+<div data-bbox="138 673 866 714" data-label="Text">
+<p><b>SOLUTION.</b> We proceed as in §132, Problem 1, except that in the region within the well we do not neglect the particle energy <math>E = \hbar^2 k^2 / 2m</math> in comparison with <math>U_0</math>. The equation to determine the phase <math>\delta_0</math> is found to be</p>
+</div>
+<div data-bbox="298 720 707 747" data-label="Equation-Block">
+<math display="block">k \cot(\delta_0 + ak) = K \cot aK, K = \frac{1}{\hbar} \sqrt{[2m(U_0 + E)]}.</math>
+</div>
+<div data-bbox="138 756 810 771" data-label="Text">
+<p>In order that the well should contain only one level, close to zero, it is necessary that</p>
+</div>
+<div data-bbox="403 779 588 795" data-label="Equation-Block">
+<math display="block">U_0 = (\pi^2 \hbar^2 / 8ma^2)(1 + \Delta)</math>
+</div>
+<div data-bbox="138 807 867 834" data-label="Text">
+<p>with <math>\Delta \ll 1</math>; see §33, Problem 1. Expanding the above equation in powers of <math>ka</math> and <math>\Delta</math>, we find that</p>
+</div>
+<div data-bbox="407 836 597 863" data-label="Equation-Block">
+<math display="block">k \cot \delta_0 \approx -\frac{\pi^2}{8a} \Delta + \frac{1}{2} ak^2,</math>
+</div>
+<div data-bbox="138 865 868 895" data-label="Text">
+<p>whence <math>\alpha = 1/\kappa_0 = 8a/\pi^2 \Delta</math>, <math>r_0 = a</math>. The value of <math>\kappa_0</math> coincides, as it should, with that of <math>\sqrt{(2m|E_1|)/\hbar}</math>, where <math>E_1</math> is the energy of the level in the well; see §33, Problem 1.</p>
+</div>

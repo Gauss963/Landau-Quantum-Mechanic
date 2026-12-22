@@ -1,0 +1,45 @@
+<div data-bbox="135 63 173 80" data-label="Page-Header">568</div>
+<div data-bbox="415 64 576 81" data-label="Page-Header">Elastic Collisions</div>
+<div data-bbox="809 64 862 83" data-label="Page-Header">§136</div>
+<div data-bbox="132 88 860 196" data-label="Text">
+<p>may be expanded. Such a set of functions is, however, not appropriate for problems in scattering theory. Here another set is convenient, in which the wave functions of the continuous spectrum are described by a particular asymptotic behaviour: at infinity there is a plane wave and an outgoing spherical wave. In these states the particle has a definite energy, but no definite angular momentum magnitude or component.</p>
+</div>
+<div data-bbox="132 195 860 232" data-label="Text">
+<p>According to (123.6) and (123.7), such wave functions, here denoted by <math>\psi_{\mathbf{k}}^{(+)}</math>, are given by</p>
+</div>
+<div data-bbox="276 237 862 285" data-label="Equation-Block">
+<math display="block">\psi_{\mathbf{k}}^{(+)} = \frac{1}{2k} \sum_{l=0}^{\infty} i^l (2l+1) e^{i\theta_l} R_{kl}(\mathbf{r}) P_l(\mathbf{k} \cdot \mathbf{r}/kr). \quad (136.1)</math>
+</div>
+<div data-bbox="132 301 863 410" data-label="Text">
+<p>The argument of the Legendre polynomials is written as <math>\cos \theta = \mathbf{k} \cdot \mathbf{r}/kr</math>, and the expression therefore does not involve any particular choice of the coordinate axes as it did in (123.6) (where the <math>z</math>-axis was the direction of propagation of the plane wave). By giving the vector <math>\mathbf{k}</math> all possible values, we obtain a set of wave functions, which, as we shall now show, are orthogonal and normalized by the usual rule for the continuous spectrum:</p>
+</div>
+<div data-bbox="330 424 860 452" data-label="Equation-Block">
+<math display="block">\int \psi_{\mathbf{k}}^{(+)} * \psi_{\mathbf{k}}^{(+)} dV = (2\pi)^3 \delta(\mathbf{k}' - \mathbf{k}). \quad (136.2)</math>
+</div>
+<div data-bbox="132 468 860 506" data-label="Text">
+<p>To prove this, † we note that the product <math>\psi_{\mathbf{k}}^{(+)} * \psi_{\mathbf{k}}^{(+)}</math> is expressed by a double sum over <math>l</math> and <math>l'</math> of terms containing the products</p>
+</div>
+<div data-bbox="371 513 617 532" data-label="Equation-Block">
+<math display="block">P_l(\mathbf{k} \cdot \mathbf{r}/kr) P_{l'}(\mathbf{k}' \cdot \mathbf{r}/k'r).</math>
+</div>
+<div data-bbox="132 540 860 560" data-label="Text">
+<p>The integration over the directions of <math>\mathbf{r}</math> is effected by means of the formula</p>
+</div>
+<div data-bbox="222 574 862 610" data-label="Equation-Block">
+<math display="block">\int P_l(\mathbf{k} \cdot \mathbf{r}/kr) P_{l'}(\mathbf{k}' \cdot \mathbf{r}/k'r) do = \delta_{ll'} \frac{4\pi}{2l+1} P_l(\mathbf{k} \cdot \mathbf{k}'/kk'); \quad (136.3)</math>
+</div>
+<div data-bbox="132 628 665 648" data-label="Text">
+<p>cf. (c.12) in the Mathematical Appendices. This leaves</p>
+</div>
+<div data-bbox="163 656 820 708" data-label="Equation-Block">
+<math display="block">\int \psi_{\mathbf{k}}^{(+)} * \psi_{\mathbf{k}}^{(+)} dV = \frac{\pi}{kk'} \sum_{l=0}^{\infty} (2l+1) e^{i(\theta_l/kk' - \theta_l/k')} P_l(\cos \gamma) \int_0^\infty R_{kl}(\mathbf{r}) R_{kl}(\mathbf{r}) r^2 dr,</math>
+</div>
+<div data-bbox="132 724 859 761" data-label="Text">
+<p>where <math>\gamma</math> is the angle between <math>\mathbf{k}</math> and <math>\mathbf{k}'</math>. The radial functions <math>R_{kl}</math> are orthogonal, however, and are normalized by</p>
+</div>
+<div data-bbox="381 779 657 830" data-label="Equation-Block">
+<math display="block">\int_0^\infty R_{kl} R_{kl} r^2 dr = 2\pi \delta(k' - k).</math>
+</div>
+<div data-bbox="130 841 858 905" data-label="Footnote">
+<p>† Essentially, only the orthogonality of the <math>\psi_{\mathbf{k}}^{(+)}</math> needs to be proved separately; the normalization could be derived directly from the asymptotic form of the functions (cf. §21). In this sense, the validity of (136.2) is evident from the fact that, as <math>r \rightarrow \infty</math>, the only non-decreasing term in these functions is <math>\psi_{\mathbf{k}}^{(+)} \approx e^{i\mathbf{k} \cdot \mathbf{r}}</math>.</p>
+</div>

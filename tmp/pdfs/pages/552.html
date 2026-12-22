@@ -1,0 +1,46 @@
+<div data-bbox="129 61 857 105" data-label="Page-Header">
+<p>§130 <i>The scattering amplitude in the momentum representation</i> 535<br/>
+    ing integral from 0 to <math>\infty</math> must be taken as a principal value. The result is</p>
+</div>
+<div data-bbox="267 120 863 172" data-label="Equation-Block">
+<math display="block">\text{re } f(0, E) = f_B + \frac{1}{\pi} \int_0^\infty \frac{\text{im } f(0, E')}{E' - E} dE' + \sum_n \frac{d_n}{E - E_n}, \quad (129.7)</math>
+</div>
+<div data-bbox="132 183 863 254" data-label="Text">
+<p>which, for <math>E &gt; 0</math>, determines the real part of the scattering amplitude for scattering through angle zero from its imaginary part. It may be recalled that the latter, according to (125.9), is directly related to the total scattering cross-section.</p>
+</div>
+<div data-bbox="134 298 843 319" data-label="Section-Header">
+<p>§130. <b>The scattering amplitude in the momentum representation</b></p>
+</div>
+<div data-bbox="134 322 865 413" data-label="Text">
+<p>The concept of the scattering amplitude involves only the directions of the initial and final momenta of the particle undergoing scattering. It can therefore naturally be approached also by formulating the scattering problem in the momentum representation, where there is no question of the spatial distribution of the process. We shall now show how this may be done.</p>
+</div>
+<div data-bbox="136 411 865 449" data-label="Text">
+<p>First of all, let us transform to the momentum representation the original Schrödinger's equation</p>
+</div>
+<div data-bbox="319 465 867 502" data-label="Equation-Block">
+<math display="block">-\frac{\hbar^2}{2m} \Delta \psi(\mathbf{r}) + [U(\mathbf{r}) - E] \psi(\mathbf{r}) = 0, \quad (130.1)</math>
+</div>
+<div data-bbox="136 519 867 559" data-label="Text">
+<p>changing from coordinate to momentum wave functions, i.e. to the Fourier components</p>
+</div>
+<div data-bbox="374 564 867 592" data-label="Equation-Block">
+<math display="block">a(\mathbf{q}) = \int \psi(\mathbf{r}) e^{-i\mathbf{q} \cdot \mathbf{r}} dV. \quad (130.2)</math>
+</div>
+<div data-bbox="136 604 254 624" data-label="Text">
+<p>Conversely,</p>
+</div>
+<div data-bbox="354 633 867 660" data-label="Equation-Block">
+<math display="block">\psi(\mathbf{r}) = \int a(\mathbf{q}) e^{i\mathbf{q} \cdot \mathbf{r}} d^3q / (2\pi)^3. \quad (130.3)</math>
+</div>
+<div data-bbox="136 686 868 728" data-label="Text">
+<p>We multiply equation (130.1) by <math>e^{-i\mathbf{q} \cdot \mathbf{r}}</math> and integrate over <math>dV</math>. In the first term, a repeated integration by parts gives</p>
+</div>
+<div data-bbox="263 749 747 778" data-label="Equation-Block">
+<math display="block">\int e^{-i\mathbf{q} \cdot \mathbf{r}} \Delta \psi(\mathbf{r}) dV = \int \psi(\mathbf{r}) \Delta e^{-i\mathbf{q} \cdot \mathbf{r}} dV = -\mathbf{q}^2 a(\mathbf{q}).</math>
+</div>
+<div data-bbox="140 798 712 820" data-label="Text">
+<p>In the second term, substituting (130.3) for <math>\psi(\mathbf{r})</math>, we obtain</p>
+</div>
+<div data-bbox="223 841 801 903" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int U(\mathbf{r}) \psi(\mathbf{r}) e^{-i\mathbf{q} \cdot \mathbf{r}} dV &amp;= \int \int U(\mathbf{r}) e^{-i\mathbf{q} \cdot \mathbf{r}} a(\mathbf{q}') e^{i\mathbf{q}' \cdot \mathbf{r}} dV d^3q' / (2\pi)^3 \\ &amp;= \int U(\mathbf{q} - \mathbf{q}') a(\mathbf{q}') d^3q' / (2\pi)^3, \end{aligned}</math>
+</div>

@@ -1,0 +1,33 @@
+<div data-bbox="139 64 178 83" data-label="Page-Header">
+<p>§92</p>
+</div>
+<div data-bbox="394 64 607 83" data-label="Page-Header">
+<p><i>Transformation groups</i></p>
+</div>
+<div data-bbox="824 63 863 80" data-label="Page-Header">
+<p>361</p>
+</div>
+<div data-bbox="139 88 864 124" data-label="Text">
+<p>which is the inverse of <math>A</math> (since <math>A^{n-1} A = A^n = E</math>); and there will obviously be a unit element.</p>
+</div>
+<div data-bbox="136 125 864 373" data-label="Text">
+<p>The total number of elements in a group is called its <i>order</i>. It is easy to see that the order of a sub-group is a factor of the order of the whole group. To show this, let us consider a sub-group <math>H</math> of a group <math>G</math>, and let <math>G_1</math> be some element of <math>G</math> which does not belong to <math>H</math>. Multiplying all the elements of <math>H</math> (on the right, say) by <math>G_1</math>, we obtain a set (or <i>complex</i>, as it is called) of elements, denoted by <math>HG_1</math>. All the elements of this complex clearly belong to the group <math>G</math>. However, none of them belongs to <math>H</math>; for, if for any two elements <math>H_a, H_b</math> belonging to <math>H</math> we had <math>H_a G_1 = H_b</math>, it would follow that <math>G_1 = H_a^{-1} H_b</math>, i.e. <math>G_1</math> would also belong to the sub-group <math>H</math>, which is contrary to hypothesis. Similarly we can show that, if <math>G_2</math> is an element of <math>G</math> not belonging to <math>H</math> or to <math>HG_1</math>, none of the elements of the complex <math>HG_2</math> will belong to <math>H</math> or to <math>HG_1</math>. Continuing this process, we finally exhaust all the elements contained in the finite group <math>G</math>. Thus all the elements are divided among the complexes (called the <i>cosets</i> of <math>H</math> in <math>G</math>)</p>
+</div>
+<div data-bbox="389 381 606 399" data-label="Equation-Block">
+<math display="block">H, HG_1, HG_2, \dots, HG_m</math>
+</div>
+<div data-bbox="134 407 863 478" data-label="Text">
+<p>each of which contains <math>h</math> elements, <math>h</math> being the order of the sub-group <math>H</math>. Hence it follows that the order <math>g</math> of the group <math>G</math> is <math>g = hm</math>, and this proves the theorem. The integer <math>m = g/h</math> is called the <i>index</i> of the sub-group <math>H</math> in the group <math>G</math>.</p>
+</div>
+<div data-bbox="134 478 861 568" data-label="Text">
+<p>If the order of a group is a prime number, it follows at once from the above that the group has no sub-groups (except itself and <math>E</math>). The converse theorem is also valid: a group having no sub-groups is of prime order and in addition must be cyclic (since otherwise it would contain elements whose period would form a sub-group).</p>
+</div>
+<div data-bbox="134 567 860 603" data-label="Text">
+<p>We shall now introduce the important concept of <i>conjugate elements</i>. Two elements <math>A</math> and <math>B</math> are said to be conjugate if</p>
+</div>
+<div data-bbox="435 611 554 628" data-label="Equation-Block">
+<math display="block">A = CBC^{-1},</math>
+</div>
+<div data-bbox="130 639 860 905" data-label="Text">
+<p>where <math>C</math> is also an element of the group; multiplying this equation on the right by <math>C</math> and on the left by <math>C^{-1}</math>, we have the converse equation <math>B = C^{-1}AC</math>. An important property of conjugate elements is that, if <math>A</math> is conjugate to <math>B</math>, and <math>B</math> to <math>C</math>, then <math>A</math> is conjugate to <math>C</math>; for, if <math>B = P^{-1}AP</math>, <math>C = Q^{-1}BQ</math> (<math>P</math> and <math>Q</math> being elements of the group), it follows that <math>C = (PQ)^{-1}A(PQ)</math>. For this reason we can speak of sets of conjugate elements of a group. Such sets are called <i>classes of conjugate elements</i>, or simply <i>classes</i>, of the group. Each class is completely determined by any one element <math>A</math> of it; for, given <math>A</math>, we obtain the whole class by forming the products <math>GAG^{-1}</math>, where <math>G</math> is successively every element of the group (of course, this may give each element of the class several times). Thus we can divide the whole group into classes; each element of the group can clearly appear in only one class. The unit element of the group is a class by itself, since for every element of the group <math>GEG^{-1} = E</math>. If the group is Abelian, each of its elements is a class by itself; since all the elements, by definition, commute,</p>
+</div>

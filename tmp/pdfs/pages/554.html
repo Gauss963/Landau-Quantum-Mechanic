@@ -1,0 +1,43 @@
+<div data-bbox="142 63 863 83" data-label="Page-Header">
+<p>§130 <i>The scattering amplitude in the momentum representation</i> 537</p>
+</div>
+<div data-bbox="142 89 867 144" data-label="Text">
+<p>since it establishes the manner of passage round the pole <math>q'^2 = k^2</math> (cf. §43). We shall show that this manner of passage in fact corresponds to the required asymptotic form of the function</p>
+</div>
+<div data-bbox="361 159 868 200" data-label="Equation-Block">
+<math display="block">\chi_{\mathbf{k}}(\mathbf{r}) = \frac{2m}{\hbar^2} \int \frac{F(\mathbf{k}, \mathbf{q}) e^{i\mathbf{q} \cdot \mathbf{r}}}{q^2 - k^2 - i0} \frac{d^3q}{(2\pi)^3}. \quad (130.10)</math>
+</div>
+<div data-bbox="140 215 869 289" data-label="Text">
+<p>To do so, we write <math>d^3q = q^2 dq do_{\mathbf{q}}</math> and first integrate over <math>do_{\mathbf{q}}</math>, i.e. over the directions of the vector <math>\mathbf{q}</math> relative to <math>\mathbf{r}</math>. An integration of this type has already been effected in transforming the first term in (125.2); in the region of large <math>\mathbf{r}</math>, the result is</p>
+</div>
+<div data-bbox="227 300 784 355" data-label="Equation-Block">
+<math display="block">\chi_{\mathbf{k}}(\mathbf{r}) = -\frac{2m}{\hbar^2} \frac{2\pi i}{r} \int_0^\infty \frac{F(\mathbf{k}, \mathbf{q}\mathbf{n}') e^{i\mathbf{q}\mathbf{r}} - F(\mathbf{k}, -\mathbf{q}\mathbf{n}') e^{-i\mathbf{q}\mathbf{r}}}{q^2 - k^2 - i0} \frac{q dq}{(2\pi)^3},</math>
+</div>
+<div data-bbox="140 366 323 385" data-label="Text">
+<p>where <math>\mathbf{n}' = \mathbf{r}/r</math>, or</p>
+</div>
+<div data-bbox="317 389 693 442" data-label="Equation-Block">
+<math display="block">\chi_{\mathbf{k}}(\mathbf{r}) = -\frac{im}{2\pi^2\hbar^2 r} \int_{-\infty}^{\infty} \frac{F(\mathbf{k}, \mathbf{q}\mathbf{n}') e^{i\mathbf{q}\mathbf{r}} q dq}{q^2 - k^2 - i0}.</math>
+</div>
+<div data-bbox="140 468 869 522" data-label="Text">
+<p>The integrand has poles at the points <math>q = k + i0</math> and <math>q = -k - i0</math>; the path of integration in the complex <math>q</math>-plane passes respectively below and above these (Fig. 48a). The path can be moved slightly into the upper half-plane</p>
+</div>
+<div data-bbox="227 528 780 590" data-label="Image"><img/></div>
+<div data-bbox="468 595 528 608" data-label="Caption">
+<p>FIG. 48</p>
+</div>
+<div data-bbox="140 608 869 698" data-label="Text">
+<p>and replaced by a straight line parallel to the real axis together with a closed loop round the pole <math>q = k</math> (Fig. 48b). The integral along the straight line tends to zero as <math>r \rightarrow \infty</math> (because the integrand contains the factor <math>e^{-r im q}</math>), and the integral round the loop is given by <math>2\pi i</math> times the residue of the integrand at the pole <math>q = k</math>. The final result is</p>
+</div>
+<div data-bbox="360 715 868 752" data-label="Equation-Block">
+<math display="block">\chi_{\mathbf{k}}(\mathbf{r}) = \frac{m}{2\pi\hbar^2} \frac{e^{ikr}}{r} F(k\mathbf{n}, k\mathbf{n}'), \quad (130.11)</math>
+</div>
+<div data-bbox="140 765 867 803" data-label="Text">
+<p>where <math>\mathbf{n}</math> is a unit vector in the direction of <math>\mathbf{k}</math>. We have derived the required asymptotic form of the wave function; and the scattering amplitude is</p>
+</div>
+<div data-bbox="356 818 865 852" data-label="Equation-Block">
+<math display="block">f(\mathbf{n}, \mathbf{n}') = \frac{m}{2\pi\hbar^2} F(k\mathbf{n}, k\mathbf{n}'). \quad (130.12)</math>
+</div>
+<div data-bbox="140 868 865 906" data-label="Text">
+<p>Thus the scattering amplitude is determined by the value at <math>q = k</math> of the function <math>F(\mathbf{k}, \mathbf{q})</math> which satisfies the integral equation (130.9).</p>
+</div>

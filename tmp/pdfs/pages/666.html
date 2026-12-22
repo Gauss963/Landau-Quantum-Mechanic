@@ -1,0 +1,60 @@
+<div data-bbox="134 67 184 86" data-label="Page-Header">§152</div>
+<div data-bbox="337 66 660 85" data-label="Page-Header">Inelastic scattering at high energies</div>
+<div data-bbox="822 63 863 80" data-label="Page-Header">649</div>
+<div data-bbox="134 91 864 134" data-label="Text">
+<p>without the factor <math>\psi_d</math>, corresponds to the expression for the incident wave in the form (131.5) (it neglects the curvature of the rays by diffraction), and the factor <math>S</math> therefore has the same significance as in §131 and 152.</p>
+</div>
+<div data-bbox="134 131 865 160" data-label="Text">
+<p>Analogously to (152.13) and (152.14), the total deuteron scattering cross-section <math>\sigma_t</math> (including all inelastic processes) and the elastic scattering cross-section <math>\sigma_e</math> are</p>
+</div>
+<div data-bbox="329 170 665 190" data-label="Equation-Block">
+<math display="block">\sigma_t = 2 \int (1 - \bar{S}) d^2\rho, \quad \sigma_e = \int (\bar{S} - 1)^2 d^2\rho,</math>
+</div>
+<div data-bbox="134 202 864 232" data-label="Text">
+<p>where <math>\rho = \frac{1}{2}(\rho_n + \rho_p)</math> and we have used the fact that <math>S</math> is real; the averaging of <math>S</math> is with respect to the ground state of the deuteron,</p>
+</div>
+<div data-bbox="419 246 573 267" data-label="Equation-Block">
+<math display="block">\bar{S}(\rho) = \int S \psi_d^2 d^3R.</math>
+</div>
+<div data-bbox="136 277 465 293" data-label="Text">
+<p>For <math>\psi_d</math>, it is sufficient to use the function</p>
+</div>
+<div data-bbox="433 300 566 332" data-label="Equation-Block">
+<math display="block">\psi_d = \sqrt{\frac{\kappa}{2\pi}} \frac{e^{-\kappa R}}{R},</math>
+</div>
+<div data-bbox="136 345 866 403" data-label="Text">
+<p>which is valid for distances <math>R</math> beyond the range of the nuclear forces between the neutron and the proton (cf. (133.14); <math>\kappa = \sqrt{(m|\epsilon|)/\hbar}</math>, where <math>|\epsilon|</math> is the deuteron binding energy and <math>m</math> the nucleon mass). From the definition of <math>S</math>, <math>1 - \bar{S}</math> is not zero if one or both of the nucleons come within the circle of radius <math>R_0</math> and are absorbed by the nucleus; hence</p>
+</div>
+<div data-bbox="395 413 866 435" data-label="Equation-Block">
+<math display="block">\sigma_{\text{capt}} = \int (1 - \bar{S}) d^2\rho = \frac{1}{2} \sigma_t \quad (1)</math>
+</div>
+<div data-bbox="138 449 867 493" data-label="Text">
+<p>is the cross-section for the capture of one or both nucleons. On the other hand, <math>\sigma_t = \sigma_{\text{capt}} + \sigma_e + \sigma_{\text{dis}}</math>, where <math>\sigma_{\text{dis}}</math> is the required cross-section for "diffractive" disintegration of the deuteron. Hence</p>
+</div>
+<div data-bbox="376 494 868 515" data-label="Equation-Block">
+<math display="block">\sigma_{\text{dis}} = \frac{1}{2} \sigma_t - \sigma_e = \int \bar{S}(1 - \bar{S}) d^2\rho. \quad (2)</math>
+</div>
+<div data-bbox="139 527 871 598" data-label="Text">
+<p>When <math>R_0 \kappa \gg 1</math>, the important distances from the edge of the nucleus are those which are small and <math>\sim 1/\kappa</math>; then the integration along the edge gives a factor <math>2\pi R_0</math>, and the integration in the perpendicular direction can be carried out as if the shadow region were bounded by a straight line. Taking the latter as the <math>y</math>-axis, and the <math>x</math>-axis outwards from the shadow, we have</p>
+</div>
+<div data-bbox="380 600 622 634" data-label="Equation-Block">
+<math display="block">\sigma_{\text{dis}} = 2\pi R_0 \int_0^\infty \bar{S}(x) [1 - \bar{S}(x)] dx,</math>
+</div>
+<div data-bbox="141 646 275 661" data-label="Text">
+<p>with the integral</p>
+</div>
+<div data-bbox="270 665 732 702" data-label="Equation-Block">
+<math display="block">\bar{S}(x) = \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \int_{-\frac{1}{2}x}^{\frac{1}{2}x} \psi_d^2(R) dX dY dZ, \quad R = \sqrt{X^2 + Y^2 + Z^2},</math>
+</div>
+<div data-bbox="141 713 871 758" data-label="Text">
+<p>taken over the region <math>X_n, X_p \geq 0</math> for a given <math>x = \frac{1}{2}(X_n + X_p)</math> or, what is the same thing, over the region <math>|X| = |X_n - X_p| \leq 2x</math>. The integral is transformed by changing to the variables <math>X</math> and <math>R</math> and to the polar angle in the <math>YZ</math>-plane (with <math>dY dZ \rightarrow 2\pi R dR</math>), becoming</p>
+</div>
+<div data-bbox="381 769 868 812" data-label="Equation-Block">
+<math display="block">\bar{S}(x) = 1 - e^{-4\pi x} + 4\pi x \int_{-\frac{1}{2}x}^{\frac{1}{2}x} \frac{e^{-\frac{1}{2}x}}{\xi} d\xi. \quad (3)</math>
+</div>
+<div data-bbox="143 826 872 857" data-label="Text">
+<p>The integral (2) with this function <math>\bar{S}(x)</math> is calculated by repeated integration by parts, using the formula</p>
+</div>
+<div data-bbox="409 863 603 905" data-label="Equation-Block">
+<math display="block">\int_0^\infty (e^{-t} - e^{-2t}) \frac{d\xi}{\xi} = \log 2.</math>
+</div>

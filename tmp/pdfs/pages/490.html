@@ -1,0 +1,51 @@
+<div data-bbox="140 62 189 81" data-label="Page-Header">§115</div>
+<div data-bbox="327 62 683 81" data-label="Page-Header">The current density in a magnetic field</div>
+<div data-bbox="823 62 864 79" data-label="Page-Header">473</div>
+<div data-bbox="140 85 866 140" data-label="Text">
+<p>(the integral over an infinitely distant surface vanishing in the usual way). The integration by parts is also used in the last term in (115.3), together with the well-known formula of vector analysis</p>
+</div>
+<div data-bbox="334 148 664 166" data-label="Equation-Block">
+<math display="block">\mathbf{a} \cdot \mathbf{curl} \mathbf{b} = -\text{div}(\mathbf{a} \times \mathbf{b}) + \mathbf{b} \cdot \mathbf{curl} \mathbf{a}.</math>
+</div>
+<div data-bbox="140 178 655 196" data-label="Text">
+<p>The integral of the div term vanishes, so that we have</p>
+</div>
+<div data-bbox="289 212 720 239" data-label="Equation-Block">
+<math display="block">\int \Psi^* \hat{\mathbf{s}} \Psi \cdot \mathbf{curl} \delta \mathbf{A} \, dV = \int \delta \mathbf{A} \cdot \mathbf{curl}(\Psi^* \hat{\mathbf{s}} \Psi) \, dV.</math>
+</div>
+<div data-bbox="140 248 312 265" data-label="Text">
+<p>The final result is</p>
+</div>
+<div data-bbox="200 274 785 355" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta \hat{\mathbf{H}} = &amp; -\frac{ie\hbar}{2mc} \int \delta \mathbf{A} \cdot (\Psi \nabla \Psi^* - \Psi^* \nabla \Psi) \, dV + \frac{e^2}{mc^2} \int \mathbf{A} \cdot \delta \mathbf{A} \Psi \Psi^* \, dV - \\ &amp; -(\mu/s) \int \delta \mathbf{A} \cdot \mathbf{curl}(\Psi^* \hat{\mathbf{s}} \Psi) \, dV. \end{aligned}</math>
+</div>
+<div data-bbox="140 365 869 401" data-label="Text">
+<p>Comparing this expression with (115.1), we find the following expression for the current density:</p>
+</div>
+<div data-bbox="202 404 869 439" data-label="Equation-Block">
+<math display="block">\mathbf{j} = \frac{ie\hbar}{2m} [(\nabla \Psi^*) \Psi - \Psi^* \nabla \Psi] - \frac{e^2}{mc} \mathbf{A} \Psi^* \Psi + (\mu/s) c \mathbf{curl}(\Psi^* \hat{\mathbf{s}} \Psi). \quad (115.4)</math>
+</div>
+<div data-bbox="138 457 868 545" data-label="Text">
+<p>We emphasize that, though this expression contains the vector potential explicitly, it is nevertheless one-valued, as it should be. This is easily seen by direct calculation, recalling that the transformation (111.8) of the vector potential must be accompanied by the transformation (111.9) of the wave function.</p>
+</div>
+<div data-bbox="140 546 866 582" data-label="Text">
+<p>It is also easy to verify that the current (115.4) and the charge density <math>\rho = e|\Psi|^2</math> satisfy, as they should, the continuity equation</p>
+</div>
+<div data-bbox="416 598 588 616" data-label="Equation-Block">
+<math display="block">\partial \rho / \partial t + \text{div} \mathbf{j} = 0.</math>
+</div>
+<div data-bbox="140 624 868 661" data-label="Text">
+<p>The last term in (115.4) gives the contribution of the magnetic moment of the particle to the current density. It is <math>c \mathbf{curl} \mathbf{m}</math>, where</p>
+</div>
+<div data-bbox="371 677 867 696" data-label="Equation-Block">
+<math display="block">\mathbf{m} = (\mu/s) \Psi^* \hat{\mathbf{s}} \Psi = \Psi^* \hat{\mathbf{\mu}} \Psi \quad (115.5)</math>
+</div>
+<div data-bbox="138 714 582 732" data-label="Text">
+<p>is the spatial density of the magnetic moment.</p>
+</div>
+<div data-bbox="138 731 868 837" data-label="Text">
+<p>The expression (115.4) is the mean value of the current. It may be regarded as a diagonal matrix element of the current density operator <math>\hat{\mathbf{j}}</math>. This operator is most simply written in the second quantization form, with <math>\Psi</math> and <math>\Psi^*</math> replaced by operators <math>\Psi</math> and <math>\Psi^+</math> (and, according to the general rule, with <math>\Psi^+</math> on the left of <math>\Psi</math> in each term). The non-diagonal matrix elements of this operator can be determined also:</p>
+</div>
+<div data-bbox="246 837 868 901" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{j}_{nm} = &amp; \frac{ie\hbar}{2m} [(\nabla \Psi_n^*) \Psi_m - \Psi_n^* \nabla \Psi_m] - \frac{e^2}{mc} \mathbf{A} \Psi_n^* \Psi_m + \\ &amp; + (\mu/s) c \mathbf{curl}(\Psi_n^* \hat{\mathbf{s}} \Psi_m) \quad (115.6) \end{aligned}</math>
+</div>

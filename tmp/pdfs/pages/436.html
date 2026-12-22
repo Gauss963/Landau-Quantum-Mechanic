@@ -1,0 +1,66 @@
+<div data-bbox="134 63 183 82" data-label="Page-Header">§103</div>
+<div data-bbox="326 63 668 83" data-label="Page-Header">Quantization of the rotation of a top</div>
+<div data-bbox="822 63 863 80" data-label="Page-Header">419</div>
+<div data-bbox="134 89 863 106" data-label="Text">
+<p>dence of the wave function on the angles <math>x</math> and <math>\gamma</math> is given by the factor <math>\exp(ixM + i\gamma k)</math>. Then</p>
+</div>
+<div data-bbox="319 114 673 180" data-label="Equation-Block">
+<math display="block">\begin{aligned} J &amp;= J_+ + iJ_y = e^{i\gamma} \left( \frac{\hat{c}}{\hat{c}\beta} - M \cot \beta + \frac{k}{\sin \beta} \right), \\ J &amp;= J_- - iJ_y = e^{-i\gamma} \left( -\frac{\hat{c}}{\hat{c}\beta} - M \cot \beta + \frac{k}{\sin \beta} \right). \end{aligned}</math>
+</div>
+<div data-bbox="131 190 864 219" data-label="Text">
+<p>The rest of the derivation is exactly as at the end of §28. We start from the equation <math>J_+ \psi_{JJk} = 0</math>, which is valid for the wave function with <math>M = J</math>. Hence</p>
+</div>
+<div data-bbox="376 230 616 260" data-label="Equation-Block">
+<math display="block">\left( \frac{\hat{c}}{\hat{c}\beta} - J \cot \beta + \frac{k}{\sin \beta} \right) \psi_{JJk} = 0.</math>
+</div>
+<div data-bbox="133 273 479 289" data-label="Text">
+<p>The normalized solution of this equation is</p>
+</div>
+<div data-bbox="250 298 741 362" data-label="Equation-Block">
+<math display="block">\begin{aligned} \psi_{JJk} &amp;= i^J (-1)^J \left[ \frac{(2J+1)!}{2(J+k)!(J-k)!} \right]^{1/2} (\cos \frac{1}{2}\beta)^{J+k} (\sin \frac{1}{2}\beta)^{J-k} \times \\ &amp;\quad \times \frac{e^{i(J_a+k\gamma)}}{2\pi}; \end{aligned}</math>
+</div>
+<div data-bbox="131 374 863 402" data-label="Text">
+<p>the normalization integral is an Euler beta function. This expression is in fact the same, apart from a phase factor, as</p>
+</div>
+<div data-bbox="416 410 576 439" data-label="Equation-Block">
+<math display="block">\sqrt{\frac{2J+1}{8\pi^2}} D_{k'}^J(\alpha, \beta, \gamma);</math>
+</div>
+<div data-bbox="131 452 789 468" data-label="Text">
+<p>cf. (58.26). The phase factor is chosen in accordance with the definition in (103.7).</p>
+</div>
+<div data-bbox="131 466 864 493" data-label="Text">
+<p>The wave functions with <math>M &lt; J</math> are then calculated by repeated application to <math>\psi_{JJk}</math> of the formula</p>
+</div>
+<div data-bbox="327 495 654 512" data-label="Equation-Block">
+<math display="block">J \psi_{J,M+1,k} = \sqrt{[J-M](J+M+1)} \psi_{JMk}.</math>
+</div>
+<div data-bbox="133 522 865 556" data-label="Text">
+<p>The final result is the same as (103.8), where the functions <math>D_{kM}^J</math> are (58.10) and (58.11), and the symmetry properties (58.18) of these functions are to be taken into account.</p>
+</div>
+<div data-bbox="147 564 784 581" data-label="Text">
+<p><b>PROBLEM 2.</b> Calculate the matrix elements <math>\langle Jk'|H|Jk \rangle</math> for an asymmetrical top.</p>
+</div>
+<div data-bbox="147 585 494 600" data-label="Text">
+<p><b>SOLUTION.</b> From formulae (27.13) we find</p>
+</div>
+<div data-bbox="237 605 723 662" data-label="Equation-Block">
+<math display="block">\begin{aligned} \langle k|J_\epsilon^2|k \rangle &amp;= \langle k|J_\epsilon^2|k \rangle = \frac{1}{2}[J(J+1)-k^2], \\ \langle k|J_\epsilon^2|k+2 \rangle &amp;= \langle k+2|J_\epsilon^2|k \rangle = -\langle k|J_\epsilon^2|k+2 \rangle = -\langle k+2|J_\epsilon^2|k \rangle \\ &amp;= \frac{1}{2}\sqrt{[J-k](J-k-1)(J+k+1)(J+k+2)}; \end{aligned}</math>
+</div>
+<div data-bbox="130 670 862 699" data-label="Text">
+<p>for brevity, we everywhere omit the diagonal suffixes <math>J, J</math> of the matrix elements. Hence we have for the required matrix elements of the Hamiltonian†</p>
+</div>
+<div data-bbox="300 702 866 763" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \langle k|H|k \rangle &amp;= \frac{1}{2}h^2(a+b)[J(J+1)-k^2] + \frac{1}{2}h^2ck^2, \\ \langle k|H|k+2 \rangle &amp;= \langle k+2|H|k \rangle \\ &amp;= \frac{1}{2}h^2(a-b)\sqrt{[J-k](J-k-1)(J+k+1)(J+k+2)}. \end{aligned} \right\} \quad (1)</math>
+</div>
+<div data-bbox="130 773 861 802" data-label="Text">
+<p>The matrix elements with respect to the functions (103.12) are expressed in terms of the elements in formulae (1) by</p>
+</div>
+<div data-bbox="227 807 866 852" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \langle k \pm |H|k \pm \rangle &amp;= \langle k|H|k \rangle (k \neq 1), \quad \langle 1 \pm |H|1 \pm \rangle = \langle 1|H|1 \rangle \pm \langle 1|H|-1 \rangle, \\ \langle k \pm |H|k+2, \pm \rangle &amp;= \langle k|H|k+2 \rangle (k \neq 0), \quad \langle 0 \pm |H|2 \pm \rangle = \sqrt{2}\langle 0|H|2 \rangle. \end{aligned} \right\} \quad (2)</math>
+</div>
+<div data-bbox="147 869 703 886" data-label="Footnote">
+<p>† In Problems 2-5, the formulae are simplified by using the notation</p>
+</div>
+<div data-bbox="373 890 620 905" data-label="Footnote">
+<p><math>a = 1/I_A, \quad b = 1/I_B, \quad c = 1/I_C.</math></p>
+</div>

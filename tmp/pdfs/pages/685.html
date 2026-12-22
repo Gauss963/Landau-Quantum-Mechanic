@@ -1,0 +1,42 @@
+<div data-bbox="135 63 173 80" data-label="Page-Header">668</div>
+<div data-bbox="383 65 623 84" data-label="Page-Header">Mathematical Appendices</div>
+<div data-bbox="843 66 868 84" data-label="Page-Header">§f</div>
+<div data-bbox="142 88 869 125" data-label="Text">
+<p>We represent the function <math>F(\alpha', \gamma, k'z)</math> as a contour integral (d.9), and integrate over <math>z</math>, using formula (f.3) with <math>n = 0</math>:</p>
+</div>
+<div data-bbox="156 139 869 258" data-label="Equation-Block">
+<math display="block">\begin{aligned} J &amp;= -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha')\Gamma(\gamma)}{\Gamma(\gamma-\alpha')} \oint_{C'} \int_0^\infty (-t)^{\alpha'-1} (1-t)^{\gamma-\alpha'-1} z^{\gamma-1} e^{-z(\lambda-k't)} F(\alpha, \gamma, kz) \, dz \, dt \\ &amp;= -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha')\Gamma^2(\gamma)}{\Gamma(\gamma-\alpha')} \oint_{C'} (-t)^{\alpha'-1} (1-t)^{\gamma-\alpha'-1} (\lambda-k't)^{\alpha-\gamma} (\lambda-k't-k)^{-\alpha} \, dt. \end{aligned}</math>
+</div>
+<div data-bbox="142 272 869 310" data-label="Text">
+<p>By the substitution <math>t \rightarrow \lambda t/(k't + \lambda - k')</math>, this integral is brought to the form (e.3), giving</p>
+</div>
+<div data-bbox="238 318 869 358" data-label="Equation-Block">
+<math display="block">J = \Gamma(\gamma) \lambda^{\alpha+\alpha'-\gamma} (\lambda-k)^{-\alpha} (\lambda-k')^{-\alpha'} F\left(\alpha, \alpha', \gamma, \frac{kk'}{(\lambda-k)(\lambda-k')}\right). \quad (f.10)</math>
+</div>
+<div data-bbox="142 375 869 413" data-label="Text">
+<p>If <math>\alpha</math> (or <math>\alpha'</math>) is a negative integer, <math>\alpha = -n</math>, this expression can be rewritten, using (e.7), as</p>
+</div>
+<div data-bbox="138 429 869 518" data-label="Equation-Block">
+<math display="block">\begin{aligned} J &amp;= \frac{\Gamma^2(\gamma)\Gamma(\gamma+n-\alpha')}{\Gamma(\gamma+n)\Gamma(\gamma-\alpha')} \lambda^{-n+\alpha'-\gamma} (\lambda-k)^n (\lambda-k')^{-\alpha'} \times \\ &amp;\quad \times F\left(-n, \alpha', -n+\alpha'+1-\gamma, \frac{\lambda(\lambda-k-k')}{(\lambda-k)(\lambda-k')}\right). \quad (f.11) \end{aligned}</math>
+</div>
+<div data-bbox="164 534 593 554" data-label="Text">
+<p>Findly, let us consider integrals of the form</p>
+</div>
+<div data-bbox="254 568 869 625" data-label="Equation-Block">
+<math display="block">J_{\gamma^{sp}}(\alpha, \alpha') = \int_0^\infty e^{-(k+k'z)/2z} \gamma^{-1+s} F(\alpha, \gamma, kz) F(\alpha', \gamma-p, k'z) \, dz. \quad (f.12)</math>
+</div>
+<div data-bbox="142 640 869 679" data-label="Text">
+<p>The values of the parameters are supposed such that the integral converges absolutely; <math>s</math> and <math>p</math> are positive integers. The simplest of these integrals,</p>
+</div>
+<div data-bbox="142 687 373 708" data-label="Text">
+<p><math>J_{\gamma^{00}}(\alpha, \alpha')</math>, is, by (f.10),</p>
+</div>
+<div data-bbox="154 717 869 756" data-label="Equation-Block">
+<math display="block">J_{\gamma^{00}}(\alpha, \alpha') = 2\gamma\Gamma(\gamma)(k+k')^{\alpha+\alpha'-\gamma} (k'-k)^{-\alpha} (k-k')^{-\alpha'} F\left(\alpha, \alpha', \gamma, -\frac{4kk'}{(k'-k)^2}\right); \quad (f.13)</math>
+</div>
+<div data-bbox="142 775 779 797" data-label="Text">
+<p>if <math>\alpha</math> (or <math>\alpha'</math>) is a negative integer, <math>\alpha = -n</math>, we can also write, by (f.11),</p>
+</div>
+<div data-bbox="139 812 869 900" data-label="Equation-Block">
+<math display="block">\begin{aligned} J_{\gamma^{00}}(-n, \alpha') &amp;= 2\gamma \frac{\Gamma(\gamma)(\gamma-\alpha')(\gamma-\alpha'+1) \dots (\gamma-\alpha'+n-1)}{\gamma(\gamma+1) \dots (\gamma+n-1)} \times \\ &amp;\quad \times (-1)^n (k+k')^{-n+\alpha'-\gamma} (k-k')^n - \alpha' F\left[-n, \alpha', \alpha'+1-n-\gamma, \left(\frac{k+k'}{k-k'}\right)^2\right]. \quad (f.14) \end{aligned}</math>
+</div>

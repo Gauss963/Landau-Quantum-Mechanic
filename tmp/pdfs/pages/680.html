@@ -1,0 +1,36 @@
+<div data-bbox="134 67 160 85" data-label="Page-Header">
+<p>§e</p>
+</div>
+<div data-bbox="360 66 623 85" data-label="Page-Header">
+<p><i>The hypergeometric function</i></p>
+</div>
+<div data-bbox="822 64 863 80" data-label="Page-Header">
+<p>663</p>
+</div>
+<div data-bbox="134 90 864 338" data-label="Text">
+<p>For positive integral <math>\gamma</math>, the second term in the general solution (d.4) of equation (d.2) is either the same as the first term (if <math>\gamma = 1</math>) or meaningless (if <math>\gamma &gt; 1</math>). In this case we can take, as a set of two linearly independent solutions, the two terms in formula (d.14), i.e. the integrals (d.8) taken along the contours <math>C_1</math> and <math>C_2</math> (these contours, like <math>C</math>, satisfy the required conditions, so that the integrals along them are solutions of equation (d.2)). The asymptotic form of these solutions is given by the formulae already obtained; it remains for us to find their expansion in ascending powers of <math>z</math>. To do this, we start from equation (d.14) and the analogous equation for the function <math>z^{1-\gamma} F(\alpha-\gamma+1, 2-\gamma, z)</math>. From these two equations we express <math>G(\alpha, \alpha-\gamma+1, -z)</math> in terms of <math>F(\alpha, \gamma, z)</math> and <math>F(\alpha-\gamma+1, 2-\gamma, z)</math>; we then put <math>\gamma = p + \epsilon</math> (<math>p</math> being a positive integer), and pass to the limit <math>\epsilon \rightarrow 0</math>, resolving the indeterminacy by L'Hospital's rule. A fairly lengthy calculation gives the following expansion:</p>
+</div>
+<div data-bbox="134 358 864 540" data-label="Equation-Block">
+<math display="block">G(\alpha, \alpha-p+1, -z) = -\frac{\sin \pi \alpha \cdot \Gamma(p-\alpha)}{\pi \Gamma(p)} z^\alpha \times \\ \times \left\{ \log z \cdot F(\alpha, p, z) + \sum_{s=0}^{\infty} \frac{\Gamma(p) \Gamma(\alpha+s) [\psi(\alpha+s) - \psi(p+s) - \psi(s+1)]}{\Gamma(\alpha) \Gamma(s+p) \Gamma(s+1)} z^s + \right. \\ \left. + \sum_{s=1}^{p-1} (-1)^{s+1} \frac{\Gamma(s) \Gamma(\alpha-s) \Gamma(p)}{\Gamma(\alpha) \Gamma(p-s)} z^{-s} \right\}, \quad (\text{d.17})</math>
+</div>
+<div data-bbox="134 560 864 600" data-label="Text">
+<p>where <math>\psi</math> denotes the logarithmic derivative of the gamma function: <math>\psi(\alpha) = \Gamma'(\alpha)/\Gamma(\alpha)</math>.</p>
+</div>
+<div data-bbox="320 640 680 660" data-label="Section-Header">
+<p>§e. The hypergeometric function</p>
+</div>
+<div data-bbox="160 660 850 680" data-label="Text">
+<p>The <i>hypergeometric function</i> is defined in the circle <math>|z| &lt; 1</math> by the series</p>
+</div>
+<div data-bbox="280 700 864 740" data-label="Equation-Block">
+<math display="block">F(\alpha, \beta, \gamma, z) = 1 + \frac{\alpha\beta}{\gamma} \frac{z}{1!} + \frac{\alpha(\alpha+1)\beta(\beta+1)}{\gamma(\gamma+1)} \frac{z^2}{2!} + \dots, \quad (\text{e.1})</math>
+</div>
+<div data-bbox="134 760 864 815" data-label="Text">
+<p>and for <math>|z| &gt; 1</math> it is obtained by analytical continuation of this series (see (e.6)). The hypergeometric function is a particular integral of the differential equation</p>
+</div>
+<div data-bbox="320 830 864 850" data-label="Equation-Block">
+<math display="block">z(1-z)u'' + [\gamma - (\alpha + \beta + 1)z]u' - \alpha\beta u = 0. \quad (\text{e.2})</math>
+</div>
+<div data-bbox="134 870 864 910" data-label="Text">
+<p>The parameters <math>\alpha</math> and <math>\beta</math> are arbitrary, while <math>\gamma \neq 0, -1, -2, \dots</math>. The function <math>F(\alpha, \beta, \gamma, z)</math> is evidently symmetrical with respect to the parameters</p>
+</div>

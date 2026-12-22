@@ -1,0 +1,57 @@
+<div data-bbox="137 65 163 84" data-label="Page-Header">
+<p>§c</p>
+</div>
+<div data-bbox="412 65 614 85" data-label="Page-Header">
+<p>Legendre polynomials</p>
+</div>
+<div data-bbox="822 63 863 81" data-label="Page-Header">
+<p>657</p>
+</div>
+<div data-bbox="134 88 491 107" data-label="Text">
+<p>They satisfy the differential equation</p>
+</div>
+<div data-bbox="312 124 863 162" data-label="Equation-Block">
+<math display="block">\frac{1}{\sin \theta} \frac{d}{d\theta} \left( \sin \theta \frac{dP_l}{d\theta} \right) + l(l+1)P_l = 0. \quad (c.2)</math>
+</div>
+<div data-bbox="134 175 620 194" data-label="Text">
+<p>The associated Legendre polynomials are defined by</p>
+</div>
+<div data-bbox="242 202 863 287" data-label="Equation-Block">
+<math display="block">\begin{aligned} P_l^m(\cos \theta) &amp;= \sin^m \theta \frac{d^m P_l(\cos \theta)}{(d \cos \theta)^m} \\ &amp;= \frac{1}{2^l l!} \sin^m \theta \frac{d^{l+m}}{(d \cos \theta)^{l+m}} (\cos^2 \theta - 1)^l, \end{aligned} \quad (c.3)</math>
+</div>
+<div data-bbox="134 303 292 322" data-label="Text">
+<p>or, equivalently,</p>
+</div>
+<div data-bbox="176 330 863 369" data-label="Equation-Block">
+<math display="block">P_l^m(\cos \theta) = (-1)^m \frac{(l+m)!}{(l-m)! 2^l l!} \sin^{-m} \theta \frac{d^{l-m}}{(d \cos \theta)^{l-m}} (\cos^2 \theta - 1)^l, \quad (c.4)</math>
+</div>
+<div data-bbox="134 386 793 406" data-label="Text">
+<p>with <math>m = 0, 1, \dots, l</math>. The associated polynomials satisfy the equation</p>
+</div>
+<div data-bbox="253 421 863 460" data-label="Equation-Block">
+<math display="block">\frac{1}{\sin \theta} \frac{d}{d\theta} \left( \sin \theta \frac{dP_l^m}{d\theta} \right) + \left[ l(l+1) - \frac{m^2}{\sin^2 \theta} \right] P_l^m = 0. \quad (c.5)</math>
+</div>
+<div data-bbox="156 478 418 497" data-label="Text">
+<p>The normalization integral</p>
+</div>
+<div data-bbox="428 507 564 552" data-label="Equation-Block">
+<math display="block">\int_{-1}^1 [P_l(\mu)]^2 d\mu</math>
+</div>
+<div data-bbox="134 570 865 608" data-label="Text">
+<p>(<math>\mu = \cos \theta</math>) for the Legendre polynomials is calculated by substituting (c.1) and integrating <math>l</math> times by parts, which gives</p>
+</div>
+<div data-bbox="211 622 779 678" data-label="Equation-Block">
+<math display="block">\frac{(-1)^l}{2^{2l}(l!)^2} \int_{-1}^1 (\mu^2 - 1)^l \frac{d^{2l}}{d\mu^{2l}} (\mu^2 - 1)^l d\mu = \frac{(2l)!}{2^{2l}(l!)^2} \int_{-1}^1 (1 - \mu^2)^l d\mu.</math>
+</div>
+<div data-bbox="134 700 866 737" data-label="Text">
+<p>Substitution of <math>u = \frac{1}{2}(1 - \mu)</math> reduces this integral to Euler's beta function, and the result is</p>
+</div>
+<div data-bbox="381 748 868 803" data-label="Equation-Block">
+<math display="block">\int_{-1}^1 [P_l(\mu)]^2 d\mu = \frac{2}{2l+1}. \quad (c.6)</math>
+</div>
+<div data-bbox="138 816 869 854" data-label="Text">
+<p>Similarly, it is easily seen that the functions <math>P_l(\mu)</math> with different <math>l</math> are orthogonal:</p>
+</div>
+<div data-bbox="336 858 868 901" data-label="Equation-Block">
+<math display="block">\int_{-1}^1 P_l(\mu) P_{l'}(\mu) d\mu = 0, \quad l \neq l'. \quad (c.7)</math>
+</div>

@@ -1,0 +1,34 @@
+<div data-bbox="132 61 861 83" data-label="Page-Header">§f Calculation of integrals containing confluent hypergeometric functions 667</div>
+<div data-bbox="130 85 860 158" data-label="Text">
+<p>where <math>n</math> is an integer and <math>\text{re } \nu &gt; 0</math>. To calculate this, we begin with a more general integral having <math>e^{-\lambda s}</math> instead of <math>e^{-k s}</math> in the integrand. We write one of the functions <math>F(-n, \gamma, kz)</math> as a contour integral (d.9), and then integrate over <math>z</math>, using formula (f.3):</p>
+</div>
+<div data-bbox="128 166 859 382" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_0^\infty e^{-\lambda z z^\nu - 1} [F(-n, \gamma, kz)]^2 dz &amp;= -\frac{1}{2\pi i} \frac{\Gamma(1+n)\Gamma(\gamma)}{\Gamma(\gamma+n)} \times \\ &amp;\times \int_0^\infty \oint_{C'} (-t)^{-n-1} (1-t)^{\gamma+n-1} e^{-(\lambda-kt)z z^\nu - 1} F(-n, \gamma, kz) dt dz \\ &amp;= -\frac{1}{2\pi i} (-1)^n \frac{\Gamma(1+n)\Gamma^2(\gamma)\Gamma(\nu)}{\Gamma^2(\gamma+n)} \times \\ &amp;\times \oint_{C'} (\lambda-kt-k)^{\gamma+n-\nu} (-t)^{-n-1} (1-t)^{\gamma+n-1} \frac{d^n}{d\lambda^n} [(\lambda-kt)^{-\nu} (\lambda-kt-k)^{\nu-\gamma}] dt. \end{aligned}</math>
+</div>
+<div data-bbox="132 390 860 445" data-label="Text">
+<p>The <math>n</math>th derivative with respect to <math>\lambda</math> can evidently be replaced by a derivative of the same order with respect to <math>t</math>; we then put <math>\lambda = k</math>, and thereby return to the integral <math>J_\nu</math>:</p>
+</div>
+<div data-bbox="128 452 852 501" data-label="Equation-Block">
+<math display="block">J_\nu = -\frac{1}{2\pi i} \frac{\Gamma(n+1)\Gamma(\nu)\Gamma^2(\gamma)}{\Gamma^2(\gamma+n)k^\nu} \times \oint_{C'} (-t)^{\gamma-\nu-1} (1-t)^{\gamma+n-1} \frac{d^n}{dt^n} [(1-t)^{-\nu} (-t)^{\nu-\gamma}] dt.</math>
+</div>
+<div data-bbox="132 513 863 603" data-label="Text">
+<p>By integrating <math>n</math> times by parts, we transfer the operator <math>d^n/dt^n</math> to the expression <math>(-t)^{\gamma-\nu-1} (1-t)^{\gamma+n-1}</math>, and then expand the derivative by Leibniz' formula. As a result, we obtain a sum of integrals, each of which reduces to Euler's well-known integral. We finally have the following expression for the integral required:</p>
+</div>
+<div data-bbox="128 610 864 715" data-label="Equation-Block">
+<math display="block">\begin{aligned} J_\nu &amp;= \frac{\Gamma(\nu)n!}{k^\nu \gamma(\gamma+1) \dots (\gamma+n-1)} \times \\ &amp;\times \left\{ 1 + \sum_{s=0}^{n-1} \frac{n(n-1) \dots (n-s)(\gamma-\nu-s-1)(\gamma-\nu-s) \dots (\gamma-\nu+s)}{[(s+1)!]^2 \gamma(\gamma+1) \dots (\gamma+s)} \right\}. \quad (\text{f.7}) \end{aligned}</math>
+</div>
+<div data-bbox="132 723 637 743" data-label="Text">
+<p>It is easy to see that the integrals <math>J_\nu</math> are related by</p>
+</div>
+<div data-bbox="290 752 863 790" data-label="Equation-Block">
+<math display="block">J_{\gamma+p} = \frac{(\gamma-p-1)(\gamma-p) \dots (\gamma+p-1)}{k^{2p+1}} J_{\gamma-1-p}, \quad (\text{f.8})</math>
+</div>
+<div data-bbox="136 799 356 818" data-label="Text">
+<p>where <math>p</math> is any integer.</p>
+</div>
+<div data-bbox="158 815 492 835" data-label="Text">
+<p>We similarly calculate the integral</p>
+</div>
+<div data-bbox="319 843 865 900" data-label="Equation-Block">
+<math display="block">J = \int_0^\infty e^{-\lambda z z^\nu - 1} F(\alpha, \gamma, kz) F(\alpha', \gamma, k'z) dz. \quad (\text{f.9})</math>
+</div>

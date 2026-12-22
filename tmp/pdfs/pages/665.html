@@ -1,0 +1,72 @@
+<div data-bbox="134 63 173 80" data-label="Page-Header">
+<p>648</p>
+</div>
+<div data-bbox="408 63 581 80" data-label="Page-Header">
+<p><i>Inelastic Collisions</i></p>
+</div>
+<div data-bbox="808 63 860 81" data-label="Page-Header">
+<p>§152</p>
+</div>
+<div data-bbox="131 86 856 157" data-label="Text">
+<p>Note that (152.13)–(152.15) are in agreement with the general formulae (142.3)–(142.5): on changing, in the latter, from summation (over large <math>l</math>) to integration over <math>d^2\rho</math> with <math>\rho = l/k</math>, and replacing <math>S_l</math> by the function <math>\bar{S}(\rho)</math>, we obtain (152.13)–(152.15).</p>
+</div>
+<div data-bbox="429 186 550 198" data-label="Section-Header">
+<p><b>PROBLEMS</b></p>
+</div>
+<div data-bbox="129 204 856 232" data-label="Text">
+<p><b>PROBLEM 1.</b> Express the amplitude for elastic scattering of a fast particle by a deuteron in terms of those for the proton and the neutron (R. J. Glauber 1955).</p>
+</div>
+<div data-bbox="148 234 838 250" data-label="Text">
+<p><b>SOLUTION.</b> According to (152.11), the amplitude for elastic scattering by a deuteron is</p>
+</div>
+<div data-bbox="203 257 856 286" data-label="Equation-Block">
+<math display="block">f^{(d)}(\mathbf{q}) = \frac{k}{2\pi i} \int |\psi_d(\mathbf{R})|^2 \{ \exp[2i\delta_n(\rho - \frac{1}{2}\mathbf{R}_\perp) + 2i\delta_p(\rho + \frac{1}{2}\mathbf{R}_\perp)] - 1 \} \times e^{-i\mathbf{q} \cdot \sigma} d^3R d^2\rho \quad (1)</math>
+</div>
+<div data-bbox="128 297 856 340" data-label="Text">
+<p>Here <math>\psi_d(\mathbf{R})</math> is the wave function of the relative motion of the neutron (<math>n</math>) and the proton (<math>p</math>) in the deuteron; <math>\mathbf{R} = \mathbf{R}_n - \mathbf{R}_p</math>, and <math>\mathbf{R}_\perp</math> is the component of <math>\mathbf{R}</math> in the plane perpendicular to the wave vector <math>\mathbf{k}</math> of the incident particle. The difference in the braces in (1) may be written</p>
+</div>
+<div data-bbox="256 350 736 367" data-label="Equation-Block">
+<math display="block">\exp(2i\delta_n + 2i\delta_p) - 1 = (e^{2i\delta_n} - 1) + (e^{2i\delta_p} - 1) + (e^{2i\delta_n} - 1)(e^{2i\delta_p} - 1).</math>
+</div>
+<div data-bbox="130 377 856 406" data-label="Text">
+<p>The integrals can then be transformed, using the definition of the scattering amplitudes for the neutron <math>f^{(n)}</math> and the proton <math>f^{(p)}</math>, according to (152.10) and the converse formulae</p>
+</div>
+<div data-bbox="322 415 662 445" data-label="Equation-Block">
+<math display="block">\exp[2i\delta_n(\rho)] - 1 = \frac{2\pi i}{k} \int f^{(n)}(\mathbf{q}) e^{i\mathbf{q} \cdot \sigma} d^2q / (2\pi)^2.</math>
+</div>
+<div data-bbox="130 448 235 462" data-label="Text">
+<p>The result is</p>
+</div>
+<div data-bbox="290 467 856 518" data-label="Equation-Block">
+<math display="block">f^{(d)}(\mathbf{q}) = f^{(n)}(\mathbf{q}) F(\mathbf{q}) + f^{(p)}(\mathbf{q}) F(-\mathbf{q}) - \frac{1}{2\pi i k} \int F(2\mathbf{q}') f^{(n)}(\frac{1}{2}\mathbf{q} + \mathbf{q}') f^{(p)}(\frac{1}{2}\mathbf{q} - \mathbf{q}') d^2q'. \quad (2)</math>
+</div>
+<div data-bbox="130 521 183 534" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="376 538 606 558" data-label="Equation-Block">
+<math display="block">F(\mathbf{q}) = \int |\psi_d(\mathbf{R})|^2 e^{-i\mathbf{q} \cdot \mathbf{R}/2} d^3R</math>
+</div>
+<div data-bbox="130 566 350 580" data-label="Text">
+<p>is the deuteron form factor.</p>
+</div>
+<div data-bbox="130 580 856 608" data-label="Text">
+<p>Putting in (2) <math>\mathbf{q} = 0</math> (with <math>F(0) = 1</math>) and using the optical theorem (142.10), we find the total deuteron scattering cross-section:</p>
+</div>
+<div data-bbox="283 619 856 650" data-label="Equation-Block">
+<math display="block">\sigma_t^{(d)} = \sigma_t^{(n)} + \sigma_t^{(p)} + \frac{2}{k^2} \text{re} \int F(2\mathbf{q}) f^{(n)}(\mathbf{q}) f^{(p)}(-\mathbf{q}) d^2q. \quad (3)</math>
+</div>
+<div data-bbox="130 660 856 727" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the cross-section for disintegration of a fast deuteron into a separate neutron and proton in scattering by a heavy absorbing nucleus whose radius <math>R_0</math> is large compared with the deuteron wavelength (<math>kR_0 \gg 1</math>, where <math>\hbar \mathbf{k}</math> is the deuteron momentum) and the deuteron radius (E. L. Feinberg 1954; R. J. Glauber 1955; A. I. Akhiezer and A. G. Sitenko 1955).</p>
+</div>
+<div data-bbox="130 730 856 837" data-label="Text">
+<p><b>SOLUTION.</b> With regard to the incident deuteron plane wave, the large (<math>kR_0 \gg 1</math>) absorbing nucleus acts as an opaque screen at which the wave is diffracted. The wave function of the incident deuterons is <math>e^{i\mathbf{k} \cdot \mathbf{r}} \psi_d(\mathbf{R})</math>, where <math>\psi_d(\mathbf{R})</math> is the internal wave function of the deuteron (<math>\mathbf{R} = \mathbf{R}_n - \mathbf{R}_p</math> is the radius vector between the neutron and the proton in it, <math>\mathbf{r} = \frac{1}{2}(\mathbf{R}_n + \mathbf{R}_p)</math> that of their centre of mass). The presence of the absorbing nucleus ‘‘removes’’ a part of this function corresponding to transverse coordinates of the neutron and the proton (<math>\rho_n</math> and <math>\rho_p</math>) that lie in the ‘‘shadow’’ of the nucleus, i.e. within a circle of radius <math>R_n</math>. Thus the wave function becomes</p>
+</div>
+<div data-bbox="400 840 580 855" data-label="Equation-Block">
+<math display="block">\psi = e^{i\mathbf{k} \cdot \mathbf{r}} S(\rho_n, \rho_p) \psi_d(\mathbf{R}),</math>
+</div>
+<div data-bbox="130 865 856 880" data-label="Text">
+<p>where <math>S = 1</math> for <math>\rho_n, \rho_p \geq R_0</math> and <math>S = 0</math> if either <math>\rho_n</math> or <math>\rho_p</math> is less than <math>R_0</math>.† This function,</p>
+</div>
+<div data-bbox="150 885 720 905" data-label="Footnote">
+<p>† The Coulomb interaction of the deuteron with the nucleus is neglected.</p>
+</div>

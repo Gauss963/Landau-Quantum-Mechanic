@@ -1,0 +1,66 @@
+<div data-bbox="132 63 182 82" data-label="Page-Header">§132</div>
+<div data-bbox="353 63 640 82" data-label="Page-Header">The scattering of slow particles</div>
+<div data-bbox="819 63 859 79" data-label="Page-Header">549</div>
+<div data-bbox="131 88 861 195" data-label="Text">
+<p>decreases sufficiently rapidly is that <math>f(k)</math> can be expanded in integral powers of <math>k</math>, and all the real terms in the expansion are proportional to even powers of <math>k</math>. When the integral (132.14) is integrated several times by parts (lowering the power of <math>\xi</math> in the denominator), we can separate from it a part containing even powers of <math>k</math> and leave an integral convergent as <math>qr_0 \rightarrow 0</math> and proportional to <math>k^{n-3}</math>, which is not in general an even power. <math>\dagger</math></p>
+</div>
+<div data-bbox="434 239 556 253" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="134 259 866 287" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the scattering cross-section for slow particles in a spherical square potential well of depth <math>U_0</math> and radius <math>a</math>.</p>
+</div>
+<div data-bbox="133 288 864 331" data-label="Text">
+<p><b>SOLUTION.</b> The wave number of the particle is assumed to satisfy the conditions <math>ka \ll 1</math> and <math>k \ll \kappa</math>, where <math>\kappa = \sqrt{(2mU_0)/\hbar}</math>. We are interested only in the phase <math>\delta_0</math>. Hence we put <math>l = 0</math> in equation (132.1), and obtain for the function <math>\chi(r) = rR_0(r)</math> the equation</p>
+</div>
+<div data-bbox="403 346 592 361" data-label="Equation-Block">
+<math display="block">\chi'' + \kappa^2\chi = 0 \text{ for } r &lt; a.</math>
+</div>
+<div data-bbox="134 378 679 394" data-label="Text">
+<p>The solution which vanishes at <math>r = 0</math> (<math>\chi/r</math> must be finite at <math>r = 0</math>) is</p>
+</div>
+<div data-bbox="402 408 589 423" data-label="Equation-Block">
+<math display="block">\chi = A \sin \kappa r \quad (r &lt; a).</math>
+</div>
+<div data-bbox="136 436 867 467" data-label="Text">
+<p>For <math>r &gt; a</math>, the function <math>\chi</math> satisfies the equation <math>\chi'' + k^2\chi = 0</math> (i.e. equation (132.4) with <math>l = 0</math>), whence</p>
+</div>
+<div data-bbox="389 471 609 485" data-label="Equation-Block">
+<math display="block">\chi = B \sin(kr + \delta_0) \quad (r &gt; a).</math>
+</div>
+<div data-bbox="136 501 626 517" data-label="Text">
+<p>From the continuity of <math>\chi'/\chi</math> at <math>r = a</math>, we obtain the equation</p>
+</div>
+<div data-bbox="345 530 653 545" data-label="Equation-Block">
+<math display="block">\kappa \cot \kappa a = k \cot(ka + \delta_0) \approx k/(ka + \delta_0),</math>
+</div>
+<div data-bbox="135 561 772 577" data-label="Text">
+<p>from which we determine <math>\delta_0</math>. As a result, we have for the scattering amplitude <math>\dagger</math></p>
+</div>
+<div data-bbox="434 585 569 614" data-label="Equation-Block">
+<math display="block">f = \frac{\tan \kappa a - \kappa a}{\kappa}.</math>
+</div>
+<div data-bbox="135 625 866 657" data-label="Text">
+<p>For <math>\kappa a \ll 1</math> (i.e. <math>U_0 \ll \hbar^2/ma^2</math>) this formula gives <math>\sigma = (4\pi a^2/9)(\kappa a)^4</math>, in accordance with the result of the Born approximation (see §126, Problem 1).</p>
+</div>
+<div data-bbox="136 657 867 688" data-label="Text">
+<p><b>PROBLEM 2.</b> The same as Problem 1, but for scattering by a spherical "potential hump" of height <math>U_0</math>.</p>
+</div>
+<div data-bbox="136 687 868 719" data-label="Text">
+<p><b>SOLUTION.</b> The solution is obtained from that of Problem 1 if we change the sign of <math>U_0</math> (which means replacing <math>\kappa</math> by <math>i\kappa</math>), and obtain for the scattering amplitude</p>
+</div>
+<div data-bbox="431 727 574 757" data-label="Equation-Block">
+<math display="block">f = \frac{\tanh \kappa a - \kappa a}{\kappa}.</math>
+</div>
+<div data-bbox="138 761 362 776" data-label="Text">
+<p>In the limit <math>\kappa a \gg 1</math> we have</p>
+</div>
+<div data-bbox="427 781 581 796" data-label="Equation-Block">
+<math display="block">f = -a, \quad \sigma = 4\pi a^2.</math>
+</div>
+<div data-bbox="138 808 869 852" data-label="Footnote">
+<p><math>\dagger</math> If <math>n</math> is an odd integer <math>2p+1</math>, then <math>n-3 = 2p-2</math> is an even number. In this case also, however, the integral (132.14) has an "anomalous" part, which gives a contribution to the scattering amplitude proportional to <math>q^{2p-2} \log q</math>.</p>
+</div>
+<div data-bbox="138 848 869 905" data-label="Footnote">
+<p><math>\dagger</math> This formula becomes inapplicable if the width and depth of the well are such that <math>\kappa a</math> is close to an odd multiple of <math>1/\pi</math>. For such values of <math>\kappa a</math> the discrete spectrum of negative energy levels includes one which is close to zero (see §33, Problem 1), and the scattering is described by formulae which we shall derive in the next section.</p>
+</div>

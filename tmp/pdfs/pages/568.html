@@ -1,0 +1,72 @@
+<div data-bbox="136 61 190 78" data-label="Page-Header">§ 132</div>
+<div data-bbox="360 61 638 80" data-label="Page-Header">The scattering of slow particles</div>
+<div data-bbox="820 63 862 79" data-label="Page-Header">551</div>
+<div data-bbox="135 79 539 95" data-label="Text">
+<p>equation (132.1) for the function <math>\chi = rR_0</math> becomes</p>
+</div>
+<div data-bbox="422 105 571 134" data-label="Equation-Block">
+<math display="block">\frac{d^2\chi}{dx^2} + \frac{1}{x} \frac{d\chi}{dx} + \chi = 0.</math>
+</div>
+<div data-bbox="135 143 450 158" data-label="Text">
+<p>The general solution of this equation is</p>
+</div>
+<div data-bbox="418 165 583 180" data-label="Equation-Block">
+<math display="block">\chi = AJ_0(x) + BN_0(x),</math>
+</div>
+<div data-bbox="134 188 866 217" data-label="Text">
+<p>where <math>J_0</math> and <math>N_0</math> are the Bessel functions of the first and second kinds. The condition <math>\chi = 0</math> for <math>r = 0</math> gives</p>
+</div>
+<div data-bbox="395 221 598 236" data-label="Equation-Block">
+<math display="block">A/B = -N_0(2\kappa a)/J_0(2\kappa a).</math>
+</div>
+<div data-bbox="134 245 866 273" data-label="Text">
+<p>The region <math>a \ll r \ll 1/k</math> corresponds to <math>x \ll 1</math> (it is assumed, of course, that <math>a\kappa \exp(-1/ak) \ll 1</math>; here</p>
+</div>
+<div data-bbox="328 277 666 305" data-label="Equation-Block">
+<math display="block">\chi \approx A + \frac{B^2}{\pi} \log \frac{1}{2} \gamma x = A + \frac{2B}{\pi} \log \kappa a \gamma - \frac{Br}{\pi a},</math>
+</div>
+<div data-bbox="134 314 866 345" data-label="Text">
+<p>where <math>\gamma = e^C = 1.78 \dots</math> (<math>C</math> is Euler's constant). This expression corresponds to formula (132.3), and from the values of <math>c_1</math> and <math>c_2</math> thus obtained we find the scattering amplitude</p>
+</div>
+<div data-bbox="335 350 658 422" data-label="Equation-Block">
+<math display="block">\begin{aligned} f &amp;= -a \left( \frac{\pi A}{B} + 2 \log \kappa a \gamma \right) \\ &amp;= \frac{a\pi}{J_0(2\kappa a)} \left[ N_0(2\kappa a) - \frac{2}{\pi} \log \kappa a \gamma J_0(2\kappa a) \right]. \end{aligned}</math>
+</div>
+<div data-bbox="134 430 866 459" data-label="Text">
+<p>In the limit <math>\kappa a \ll 1</math>, <math>f = 2a^3\kappa^3</math>, in accordance with the Born approximation (126.14). For <math>\kappa a \gg 1</math> we have <math>f = -2a \log \kappa a \gamma</math>.</p>
+</div>
+<div data-bbox="134 461 866 490" data-label="Text">
+<p><b>PROBLEM 6.</b> Determine, in the second approximation of perturbation theory, the scattering amplitude in the limit of low energies (I. Ya Pomeranchuk 1948).</p>
+</div>
+<div data-bbox="152 492 737 508" data-label="Text">
+<p><b>SOLUTION.</b> For <math>k \rightarrow 0</math> the integral in the second term of (130.13) becomes</p>
+</div>
+<div data-bbox="256 515 732 589" data-label="Equation-Block">
+<math display="block">\begin{aligned} - \int \frac{U_{-k''} U_{k''}}{k''^2} d^3k'' &amp;= - \int \int U(r) U(r') e^{ik'' \cdot r - r'} \frac{d^3k''}{k''^2} dV dV' \\ &amp;= -2\pi^2 \int \int \frac{U(r) U(r')}{|r - r'|} dV dV'; \end{aligned}</math>
+</div>
+<div data-bbox="135 595 380 609" data-label="Text">
+<p>here we have used the formula</p>
+</div>
+<div data-bbox="387 616 627 649" data-label="Equation-Block">
+<math display="block">\int e^{ik' \cdot (r - r')} \frac{4\pi}{k^2} \frac{d^3k}{(2\pi)^3} = \frac{1}{|r - r'|};</math>
+</div>
+<div data-bbox="134 656 523 672" data-label="Text">
+<p>see <i>Fields</i>, §51. Thus the scattering amplitude is</p>
+</div>
+<div data-bbox="300 678 863 709" data-label="Equation-Block">
+<math display="block">f = -\frac{m}{2\pi\hbar^2} \int U dV + \left( \frac{m}{2\pi\hbar} \right)^2 \int \int \frac{U(r) U(r')}{|r - r'|} dV dV'. \quad (1)</math>
+</div>
+<div data-bbox="134 718 430 733" data-label="Text">
+<p>For a central field, this formula gives</p>
+</div>
+<div data-bbox="308 739 696 770" data-label="Equation-Block">
+<math display="block">f = -\frac{2m}{\hbar^2} \int U r^2 dr + \frac{8m^2}{\hbar^4} \int \int U(r) U(r') r^2 dr \cdot r' dr'.</math>
+</div>
+<div data-bbox="134 774 864 829" data-label="Text">
+<p>The second term in (1) is always positive (as is clear from the original form of the integral in <math>k</math>-space). In a repulsive field (<math>U &gt; 0</math>), the first Born approximation therefore always gives too high a value, and in an attractive field (<math>U &lt; 0</math>) too low a value, for the scattering cross-section at low energies.</p>
+</div>
+<div data-bbox="135 836 863 863" data-label="Text">
+<p><b>PROBLEM 7.</b> Determine the energy dependence of the scattering amplitude for slow particles in the two-dimensional case.</p>
+</div>
+<div data-bbox="135 862 863 903" data-label="Text">
+<p><b>SOLUTION.</b> The wave function at large distances in the two-dimensional case is given by (1) in §124, Problem. Arguments similar to those for the three-dimensional case show that the main contribution to the scattering at low energies comes from the state with <math>m = 0</math>, so that the scattering</p>
+</div>

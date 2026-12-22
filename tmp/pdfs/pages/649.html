@@ -1,0 +1,69 @@
+<div data-bbox="134 63 173 79" data-label="Page-Header">632</div>
+<div data-bbox="410 61 584 78" data-label="Page-Header">Inelastic Collisions</div>
+<div data-bbox="811 60 862 78" data-label="Page-Header">§148</div>
+<div data-bbox="140 85 463 100" data-label="Text">
+<p>The wave function of the normal state is</p>
+</div>
+<div data-bbox="431 109 561 124" data-label="Equation-Block">
+<math display="block">\psi_{000} = \pi^{-1} e^{-i(\xi + \eta)}</math>
+</div>
+<div data-bbox="138 137 862 166" data-label="Text">
+<p>The matrix elements are non-zero only for transitions to states with <math>m = 0</math>. The wave functions of these states are the functions</p>
+</div>
+<div data-bbox="299 176 691 192" data-label="Equation-Block">
+<math display="block">\psi_{n_1, n_2, 0} = (1/\sqrt{\pi n^2}) e^{-i(\xi + \eta) \cdot n} F(-n_1, 1, \xi/n) F(-n_2, 1, \eta/n)</math>
+</div>
+<div data-bbox="139 206 664 223" data-label="Text">
+<p>(<math>n = n_1 + n_2 + 1</math>). The required matrix elements are the integrals</p>
+</div>
+<div data-bbox="294 233 709 268" data-label="Equation-Block">
+<math display="block">\langle n_1 n_2 0 | e^{i \pi \epsilon \cdot r} | 000 \rangle = \int_0^\infty \int_0^\infty e^{i q(\xi - n)/2} \psi_{000} \psi_{n_1, n_2, 0} \frac{\xi + \eta}{4} 2\pi d\xi d\eta</math>
+</div>
+<div data-bbox="139 279 869 308" data-label="Text">
+<p>The integration is effected by means of the formulae of §f in the Mathematical Appendices. The result is</p>
+</div>
+<div data-bbox="260 316 738 348" data-label="Equation-Block">
+<math display="block">|\langle n_1 n_2 0 | e^{i \pi \epsilon \cdot r} | 000 \rangle|^2 = 2^8 n^6 q^2 \frac{[(n-1)^2 + (qn)^2]^{n-3}}{[(n+1)^2 + (qn)^2]^{n-3}} [(n_1 - n_2)^2 + (qn)^2]</math>
+</div>
+<div data-bbox="139 359 866 402" data-label="Text">
+<p>All states with the same <math>n_1 + n_2 = n-1</math> have the same energy. Summing over all possible values of <math>n_1 - n_2</math> for the given <math>n</math>, and substituting the result in (148.9), we obtain the required cross-section:</p>
+</div>
+<div data-bbox="307 409 695 443" data-label="Equation-Block">
+<math display="block">d\sigma_n = 2^{1-1} \pi \frac{1}{v^2} n^2 \left[ \frac{1}{2} (n^2 - 1) + (qn)^2 \right] \frac{[(n-1)^2 + (qn)^2]^{n-3}}{[(n+1)^2 + (qn)^2]^{n+3}} \frac{dq}{q}</math>
+</div>
+<div data-bbox="140 455 866 483" data-label="Text">
+<p>PROBLEM 3. Determine the total cross-section for the excitation of the first excited state of the hydrogen atom.</p>
+</div>
+<div data-bbox="160 484 427 499" data-label="Text">
+<p>SOLUTION. We have to integrate</p>
+</div>
+<div data-bbox="413 503 590 536" data-label="Equation-Block">
+<math display="block">d\sigma_2 = 2^8 \pi \frac{1}{v^2} \frac{dq}{q(q^2 + 9/4)^3}</math>
+</div>
+<div data-bbox="140 547 866 577" data-label="Text">
+<p>over all <math>q</math> from <math>q_{\min} = (E_s - E_1)/v = 3/8v</math> to <math>q_{\max} = 2v</math>, only the terms of the highest degree in <math>v</math> being retained. The integration is elementary, and the result is <math>\dagger</math></p>
+</div>
+<div data-bbox="323 587 686 617" data-label="Equation-Block">
+<math display="block">\sigma_2 = \frac{2^{18} \pi}{3! 0 v^2} \left[ \log(4v) - \frac{25}{24} \right] = \frac{4\pi}{v^2} 0.555 \log \frac{v^2}{0.50}</math>
+</div>
+<div data-bbox="140 628 868 683" data-label="Text">
+<p>PROBLEM 4. Determine the cross-section for the ionization of a hydrogen atom (in the normal state), with the emission of a secondary electron in a given direction; the energy of the secondary electron is small in comparison with that of the primary, and so exchange effects are unimportant (H. S. W. Massey and C. B. O. Mohr 1933).</p>
+</div>
+<div data-bbox="140 685 870 728" data-label="Text">
+<p>SOLUTION. The wave function of the atom in the initial state is <math>\psi_0 = e^{-r}/\sqrt{\pi}</math>. In the final state, the atom is ionized, and the secondary electron emitted from it has a wave vector which we denote by <math>\kappa</math> (and energy <math>\epsilon = \frac{1}{2} \kappa^2</math>). This state is described by a function <math>\psi(\vec{r})</math>.</p>
+</div>
+<div data-bbox="140 737 868 766" data-label="Text">
+<p><math>\dagger</math> The cross-section can also be calculated for arbitrary <math>n</math>. By numerical calculation, we can obtain also the total cross-section for inelastic scattering by a hydrogen atom:</p>
+</div>
+<div data-bbox="417 770 589 797" data-label="Equation-Block">
+<math display="block">\sigma_r = \frac{4\pi}{v^2} \log(v^2/0.160)</math>
+</div>
+<div data-bbox="142 804 869 833" data-label="Text">
+<p>This includes the following contributions from collisions in which states of the discrete spectrum are excited, and from those in which the atom is ionized:</p>
+</div>
+<div data-bbox="407 842 576 868" data-label="Equation-Block">
+<math display="block">\sigma_r = \frac{4\pi}{v^2} \log(v^2/0.160)</math>
+</div>
+<div data-bbox="389 877 614 903" data-label="Equation-Block">
+<math display="block">\sigma_{io} = \frac{4\pi}{v^2} \times 0.285 \log(v^2/0.012)</math>
+</div>

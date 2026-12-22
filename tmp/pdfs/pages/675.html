@@ -1,0 +1,39 @@
+<div data-bbox="135 64 174 81" data-label="Page-Header">658</div>
+<div data-bbox="377 64 618 83" data-label="Page-Header">Mathematical Appendices</div>
+<div data-bbox="835 64 863 83" data-label="Page-Header">§c</div>
+<div data-bbox="136 88 863 159" data-label="Text">
+<p>The calculation of the normalization integral for the associated Legendre polynomials is easily effected by a similar method. We write <math>[P_l^m(\mu)]^2</math> as a product of the expressions (c.3) and (c.4), and integrate <math>l-m</math> times by parts; the result is</p>
+</div>
+<div data-bbox="340 175 865 230" data-label="Equation-Block">
+<math display="block">\int_{-1}^1 [P_l^m(\mu)]^2 d\mu = \frac{2}{2l+1} \frac{(l+m)!}{(l-m)!}. \quad (c.8)</math>
+</div>
+<div data-bbox="136 253 866 290" data-label="Text">
+<p>It is also easily seen that the functions <math>P_l^m</math> with different <math>l</math> (and the same <math>m</math>) are orthogonal:</p>
+</div>
+<div data-bbox="339 304 866 348" data-label="Equation-Block">
+<math display="block">\int_{-1}^1 P_l^m(\mu) P_l^m(\mu) d\mu = 0, \quad l \neq l'. \quad (c.9)</math>
+</div>
+<div data-bbox="136 371 866 407" data-label="Text">
+<p>The calculation of the integrals of products of three Legendre polynomials is discussed in §107.</p>
+</div>
+<div data-bbox="136 406 866 462" data-label="Text">
+<p>The following <i>addition theorem</i> holds for Legendre polynomials. Let <math>\gamma</math> be the angle between two directions defined by the spherical angles <math>\theta</math>, <math>\phi</math> and <math>\theta'</math>, <math>\phi'</math>: <math>\cos \gamma = \cos \theta \cos \theta' + \sin \theta \sin \theta' \cos(\phi - \phi')</math>. Then</p>
+</div>
+<div data-bbox="178 494 866 576" data-label="Equation-Block">
+<math display="block">\begin{aligned} P_l(\cos \gamma) &amp;= P_l(\cos \theta) P_l(\cos \theta') \\ &amp;+ \sum_{m=1}^l 2 \frac{(l-m)!}{(l+m)!} P_l^m(\cos \theta) P_l^m(\cos \theta') \cos m(\phi - \phi'). \end{aligned} \quad (c.10)</math>
+</div>
+<div data-bbox="136 599 866 635" data-label="Text">
+<p>This theorem can also be written in terms of the spherical harmonic functions defined by (28.7):</p>
+</div>
+<div data-bbox="308 659 866 708" data-label="Equation-Block">
+<math display="block">P_l(\mathbf{n} \cdot \mathbf{n}') = \frac{4\pi}{2l+1} \sum_{m=-l}^l Y_{lm}^*(\mathbf{n}') Y_{lm}(\mathbf{n}). \quad (c.11)</math>
+</div>
+<div data-bbox="136 730 866 784" data-label="Text">
+<p>Here <math>\mathbf{n}</math> and <math>\mathbf{n}'</math> are two unit vectors, and <math>Y_{lm}(\mathbf{n})</math> denotes the spherical harmonic function of the polar angle and azimuth of the direction of <math>\mathbf{n}</math> relative to a fixed system of coordinates.</p>
+</div>
+<div data-bbox="136 784 866 838" data-label="Text">
+<p>If equation (c. 10) is multiplied by <math>P_l(\cos \theta)</math> and integrated over <math>do = \sin \theta d\theta d\phi</math>, the integration with respect to <math>\phi</math> gives zero for all terms on the right that contain factors <math>\cos m(\phi - \phi')</math>; using (c.6) and (c.7), we obtain</p>
+</div>
+<div data-bbox="279 852 723 891" data-label="Equation-Block">
+<math display="block">\int P_l(\cos \gamma) P_l(\cos \theta) do = \delta_{ll'} \frac{4\pi}{2l+1} P_l(\cos \theta').</math>
+</div>

@@ -1,0 +1,47 @@
+<div data-bbox="135 63 163 82" data-label="Page-Header">§d</div>
+<div data-bbox="322 63 673 83" data-label="Page-Header">The confluent hypergeometric function</div>
+<div data-bbox="826 63 866 80" data-label="Page-Header">661</div>
+<div data-bbox="134 87 498 106" data-label="Text">
+<p>Since <math>F(\alpha, \gamma, 0) = 1</math>, it is evident that</p>
+</div>
+<div data-bbox="322 115 862 164" data-label="Equation-Block">
+<math display="block">F(\alpha, \gamma, z) = \frac{\Gamma(\gamma)}{2\pi i} \int_C e^{t(t-z)-\alpha t^{\alpha-\gamma}} dt. \quad (\text{d.8})</math>
+</div>
+<div data-bbox="132 179 863 251" data-label="Text">
+<p>The integrand in (d.5) has singular points at <math>t = 0</math> and <math>t = 1</math>. If <math>\text{re}(\gamma - \alpha) &gt; 0</math>, and <math>\gamma</math> is not a positive integer, the path of integration can be taken as a contour <math>C'</math> starting from the point <math>t = 1</math>, passing round the point <math>t = 0</math> in the positive direction, and returning to <math>t = 1</math> (Fig. 57); for <math>\text{re}(\gamma - \alpha) &gt; 0</math>,</p>
+</div>
+<div data-bbox="364 269 627 323" data-label="Image"><img/></div>
+<div data-bbox="468 327 531 342" data-label="Caption">FIG. 57</div>
+<div data-bbox="132 357 863 412" data-label="Text">
+<p>the function <math>V(t)</math> returns to its original value of zero on passing round such a contour.† The integral thus defined again has no singularity for <math>z = 0</math>, and is related to <math>F(\alpha, \gamma, z)</math> by</p>
+</div>
+<div data-bbox="231 420 862 469" data-label="Equation-Block">
+<math display="block">F(\alpha, \gamma, z) = -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha)\Gamma(\gamma)}{\Gamma(\gamma-\alpha)} \oint_{C'} e^{tz} (-t)^{\alpha-1} (1-t)^{\gamma-\alpha-1} dt. \quad (\text{d.9})</math>
+</div>
+<div data-bbox="134 480 863 570" data-label="Text">
+<p>The following remark should be made concerning the integrals (d.8), (d.9). For non-integral <math>\alpha</math> and <math>\gamma</math>, the integrands are not one-valued functions. Their values at each point are supposed chosen in accordance with the condition that the complex quantity which is raised to a power is taken with the argument whose absolute value is least.</p>
+</div>
+<div data-bbox="157 570 481 588" data-label="Text">
+<p>We may notice the useful relation</p>
+</div>
+<div data-bbox="365 597 864 614" data-label="Equation-Block">
+<math display="block">F(\alpha, \gamma, z) = e^z F(\gamma - \alpha, \gamma, -z), \quad (\text{d.10})</math>
+</div>
+<div data-bbox="135 625 818 644" data-label="Text">
+<p>which is obtained at once by substituting <math>t \rightarrow t + z</math> in the integral (d.8).</p>
+</div>
+<div data-bbox="135 643 870 715" data-label="Text">
+<p>We have already remarked that, if <math>\alpha = -n</math>, where <math>n</math> is a positive integer, the function <math>F(\alpha, \gamma, z)</math> reduces to a polynomial. A concise formula can be obtained for these polynomials. Making in the integral (d.9) the substitution <math>t \rightarrow 1 - t/z</math> and applying Cauchy's formula to the resulting integral, we find</p>
+</div>
+<div data-bbox="235 729 865 770" data-label="Equation-Block">
+<math display="block">F(-n, \gamma, z) = \frac{1}{\gamma(\gamma+1) \dots (\gamma+n-1)} z^{1-\gamma} e^z \frac{d^n}{dz^n} (e^{-z} z^{\gamma+n-1}). \quad (\text{d.11})</math>
+</div>
+<div data-bbox="137 787 640 806" data-label="Text">
+<p>If also <math>\gamma = a</math> positive integer <math>m</math>, we have the formula</p>
+</div>
+<div data-bbox="253 820 866 862" data-label="Equation-Block">
+<math display="block">F(-n, m, z) = \frac{(-1)^{m-1}}{m(m+1) \dots (m+n-1)} e^z \frac{d^{m+n-1}}{dz^{m+n-1}} (e^{-z} z^n). \quad (\text{d.12})</math>
+</div>
+<div data-bbox="137 875 867 905" data-label="Footnote">
+<p>† If <math>\gamma</math> is a positive integer, <math>C'</math> can be any contour which passes round both the points <math>t = 0</math> and <math>t = 1</math>.</p>
+</div>

@@ -1,0 +1,57 @@
+<div data-bbox="134 63 173 80" data-label="Page-Header">536</div>
+<div data-bbox="415 62 574 79" data-label="Page-Header">Elastic Collisions</div>
+<div data-bbox="807 62 859 81" data-label="Page-Header">§130</div>
+<div data-bbox="134 90 677 109" data-label="Text">
+<p>where <math>U(\mathbf{q})</math> is the Fourier component of the field <math>U(\mathbf{r})</math>:†</p>
+</div>
+<div data-bbox="374 125 614 151" data-label="Equation-Block">
+<math display="block">U(\mathbf{q}) = \int U(\mathbf{r}) e^{-i\mathbf{q} \cdot \mathbf{r}} dV.</math>
+</div>
+<div data-bbox="134 169 824 188" data-label="Text">
+<p>Thus Schrödinger's equation in the momentum representation becomes</p>
+</div>
+<div data-bbox="289 213 862 253" data-label="Equation-Block">
+<math display="block">\left(\frac{\hbar^2 q^2}{2m} - E\right) a(\mathbf{q}) + \int U(\mathbf{q} - \mathbf{q}') a(\mathbf{q}') \frac{d^3 q'}{(2\pi)^3} = 0. \quad (130.4)</math>
+</div>
+<div data-bbox="134 270 670 288" data-label="Text">
+<p>Note that this is an integral, not a differential, equation.</p>
+</div>
+<div data-bbox="134 288 862 322" data-label="Text">
+<p>The wave function describing the scattering of particles with momentum <math>\hbar\mathbf{k}</math> has the form</p>
+</div>
+<div data-bbox="394 339 862 359" data-label="Equation-Block">
+<math display="block">\psi_{\mathbf{k}}(\mathbf{r}) = e^{i\mathbf{k} \cdot \mathbf{r}} + \chi_{\mathbf{k}}(\mathbf{r}), \quad (130.5)</math>
+</div>
+<div data-bbox="134 376 862 412" data-label="Text">
+<p>where <math>\chi_{\mathbf{k}}(\mathbf{r})</math> is a function whose asymptotic form (as <math>\mathbf{r} \rightarrow \infty</math>) is that of an outgoing spherical wave. Its Fourier component is</p>
+</div>
+<div data-bbox="352 428 862 447" data-label="Equation-Block">
+<math display="block">a_{\mathbf{k}}(\mathbf{q}) = (2\pi)^3 \delta(\mathbf{q} - \mathbf{k}) + \chi_{\mathbf{k}}(\mathbf{q}), \quad (130.6)</math>
+</div>
+<div data-bbox="134 464 862 501" data-label="Text">
+<p>and substitution in (130.4) gives the following equation for the function <math>\chi_{\mathbf{k}}(\mathbf{q})</math>:†</p>
+</div>
+<div data-bbox="201 518 862 554" data-label="Equation-Block">
+<math display="block">\frac{\hbar^2}{2m}(k^2 - q^2) \chi_{\mathbf{k}}(\mathbf{q}) = U(\mathbf{q} - \mathbf{k}) + \int U(\mathbf{q} - \mathbf{q}') \chi_{\mathbf{k}}(\mathbf{q}') d^3 q' / (2\pi)^3. \quad (130.7)</math>
+</div>
+<div data-bbox="134 573 862 610" data-label="Text">
+<p>This equation may conveniently be transformed by using instead of <math>\chi_{\mathbf{k}}(\mathbf{q})</math> another unknown function defined by</p>
+</div>
+<div data-bbox="378 626 862 664" data-label="Equation-Block">
+<math display="block">\chi_{\mathbf{k}}(\mathbf{q}) = \frac{2m}{\hbar^2} \frac{F(\mathbf{k}, \mathbf{q})}{q^2 - k^2 - i0}. \quad (130.8)</math>
+</div>
+<div data-bbox="134 681 860 717" data-label="Text">
+<p>This eliminates the singularity at <math>q^2 = k^2</math> in the coefficients of equation (130.7), which becomes</p>
+</div>
+<div data-bbox="228 727 862 767" data-label="Equation-Block">
+<math display="block">F(\mathbf{k}, \mathbf{q}) = -U(\mathbf{q} - \mathbf{k}) - \frac{2m}{\hbar^2} \int \frac{U(\mathbf{q} - \mathbf{q}') F(\mathbf{k}, \mathbf{q}')}{q'^2 - k^2 - i0} \frac{d^3 q'}{(2\pi)^3}. \quad (130.9)</math>
+</div>
+<div data-bbox="134 782 862 820" data-label="Text">
+<p>The term <math>i0</math>, which denotes the limit of <math>\delta</math> as <math>\delta \rightarrow +0</math>, is included in the definition (130.8) in order to give a definite sense to the integral in (130.9),</p>
+</div>
+<div data-bbox="131 835 860 863" data-label="Footnote">
+<p>† For convenience of notation, we write <math>\mathbf{q}</math> as an argument of the Fourier component instead of as a subscript.</p>
+</div>
+<div data-bbox="131 861 857 903" data-label="Footnote">
+<p>† According to the properties of the delta function, the product <math>(q^2 - k^2) \delta(\mathbf{q} - \mathbf{k})</math> gives zero when multiplied by any function <math>f(\mathbf{q})</math> (not having a singularity at <math>\mathbf{q} = \mathbf{k}</math>) and integrated over <math>d^3 \mathbf{q}</math>. In this sense, <math>(q^2 - k^2) \delta(\mathbf{q} - \mathbf{k}) \equiv 0</math>.</p>
+</div>

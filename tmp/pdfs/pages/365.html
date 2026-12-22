@@ -1,0 +1,39 @@
+<div data-bbox="134 63 172 80" data-label="Page-Header">348</div>
+<div data-bbox="388 63 607 81" data-label="Page-Header">The Diatomic Molecule</div>
+<div data-bbox="819 63 860 82" data-label="Page-Header">§90</div>
+<div data-bbox="134 88 862 195" data-label="Text">
+<p>these functions in (90.3), we obtain the dimensionless transition probability <math>w</math>. It can be regarded as the transition probability for the nuclei to pass twice the point <math>r = r_0</math> (the point of intersection of the levels). It must be borne in mind that the wave function (90.5) corresponds, in a certain sense, to a double passage through this point, since it contains both the incident and the reflected travelling waves.</p>
+</div>
+<div data-bbox="134 194 860 281" data-label="Text">
+<p>The matrix element of <math>V(r)</math>, calculated with respect to the functions (90.4), (90.5), contains in the integrand a product of cosines, which can be written in terms of the cosines of the sum and difference of the arguments. On integrating near the point <math>r = r_0</math>, only the second cosine is important, so that</p>
+</div>
+<div data-bbox="291 293 732 350" data-label="Equation-Block">
+<math display="block">w = \frac{4}{\hbar^2} \left| \int \cos \left[ \frac{1}{\hbar} \int_{a_1}^r p_1 dr - \frac{1}{\hbar} \int_{a_1}^r p_2 dr \right] \frac{V(r) dr}{\sqrt{(v_1 v_2)}} \right|^2.</math>
+</div>
+<div data-bbox="134 363 859 455" data-label="Text">
+<p>The integral rapidly converges as we move away from the point of intersection. Hence we can expand the argument of the cosine in powers of <math>\xi = r - r_0</math> and integrate over <math>\xi</math> from <math>-\infty</math> to <math>+\infty</math> (replacing the slowly varying coefficient of the cosine by its value at <math>r = r_0</math>). Bearing in mind that, at the point of intersection, <math>p_1 = p_2</math>, we find</p>
+</div>
+<div data-bbox="301 463 678 520" data-label="Equation-Block">
+<math display="block">\int_{a_1}^r p_1 dr - \int_{a_1}^r p_2 dr \approx S_0 + \frac{1}{2} \left( \frac{dp_1}{dr_0} - \frac{dp_2}{dr_0} \right) \xi^2,</math>
+</div>
+<div data-bbox="131 537 856 626" data-label="Text">
+<p>where <math>S_0</math> is the value of the difference of the integrals at the point <math>r = r_0</math>. The derivative of the momentum can be expressed in terms of the force <math>F = -dU/dr</math>: differentiating the equation <math>p_1^2/2\mu + U_1 = p_2^2/2\mu + U_2</math> (where <math>\mu</math> is the reduced mass of the nuclei), we have <math>v_1 dp_1/dr - v_2 dp_2/dr = F_1 - F_2</math>. Thus</p>
+</div>
+<div data-bbox="329 632 644 690" data-label="Equation-Block">
+<math display="block">\int_{a_1}^r p_1 dr - \int_{a_1}^r p_2 dr \approx S_0 + \frac{F_1 - F_2}{2v} \xi^2,</math>
+</div>
+<div data-bbox="131 706 856 743" data-label="Text">
+<p>where <math>v</math> is the common value of <math>v_1</math> and <math>v_2</math> at the point of intersection. The integration is effected by means of the well-known formula</p>
+</div>
+<div data-bbox="328 750 653 802" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \cos(\alpha + \beta \xi^2) d\xi = \sqrt{\frac{\pi}{\beta}} \cos(\alpha + \frac{1}{2}\pi),</math>
+</div>
+<div data-bbox="132 811 357 829" data-label="Text">
+<p>and as a result we have</p>
+</div>
+<div data-bbox="349 830 857 872" data-label="Equation-Block">
+<math display="block">w = \frac{8\pi V^2}{\hbar v |F_2 - F_1|} \cos^2 \left( \frac{S_0}{\hbar} + \frac{1}{2}\pi \right). \quad (90.6)</math>
+</div>
+<div data-bbox="154 882 856 903" data-label="Text">
+<p>The quantity <math>S_0/\hbar</math> is large and varies rapidly with the energy <math>E</math>. Hence,</p>
+</div>

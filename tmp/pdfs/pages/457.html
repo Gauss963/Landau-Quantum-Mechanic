@@ -1,0 +1,52 @@
+<div data-bbox="136 64 174 80" data-label="Page-Header">
+<p>440</p>
+</div>
+<div data-bbox="354 63 640 82" data-label="Page-Header">
+<p>Addition of Angular Momenta</p>
+</div>
+<div data-bbox="811 63 866 81" data-label="Page-Header">
+<p>§106</p>
+</div>
+<div data-bbox="250 87 743 642" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ &amp; \frac{j}{j+\frac{m_3}{2}} - \left[ \frac{3(j-m-\frac{1}{2})(j-m+\frac{1}{2})(j+m+\frac{3}{2})}{2j(2j+1)(2j+2)(2j+3)} \right]^{1/2} \\
+ &amp; j+\frac{3}{2} - \left[ \frac{(j-m-\frac{1}{2})(j-m+\frac{1}{2})(j-m+\frac{3}{2})}{(2j+1)(2j+2)(2j+3)(2j+4)} \right]^{1/2} \\
+ &amp; (-1)^{j-m} \binom{j}{m-m-m_3-m_3} \binom{2}{m_3} \\
+ &amp; \frac{j}{j+\frac{m_3}{2}} - \frac{0}{[(2j-1)2j(2j+1)(2j+2)(2j+3)]^{1/2}} \\
+ &amp; j+1 - 2m \left[ \frac{6(j+m+1)(j-m+1)}{2j(2j+1)(2j+2)(2j+3)(2j+4)} \right]^{1/2} \\
+ &amp; j+2 - \left[ \frac{6(j+m+2)(j+m+1)(j-m+2)(j-m+1)}{(2j+1)(2j+2)(2j+3)(2j+4)(2j+5)} \right]^{1/2} \\
+ &amp; \frac{j}{j+\frac{m_3}{2}} - \frac{1}{(1+2m) \left[ \frac{6(j+m+1)(j-m)}{(2j-1)2j(2j+1)(2j+2)(2j+3)} \right]^{1/2}} \\
+ &amp; j+1 - 2(j+2m+2) \left[ \frac{(j-m+1)(j-m)}{2j(2j+1)(2j+2)(2j+3)(2j+4)} \right]^{1/2} \\
+ &amp; j+2 - 2 \left[ \frac{(j+m+2)(j-m+2)(j-m+1)(j-m)}{(2j+1)(2j+2)(2j+3)(2j+4)(2j+5)} \right]^{1/2} \\
+ &amp; \frac{j}{j+\frac{m_3}{2}} - \frac{2}{\left[ \frac{6(j-m-1)(j-m)(j+m+1)(j+m+2)}{(2j-1)2j(2j+1)(2j+2)(2j+3)} \right]^{1/2}} \\
+ &amp; j+1 - 2 \left[ \frac{(j-m-1)(j-m)(j-m+1)(j+m+2)}{2j(2j+1)(2j+2)(2j+3)(2j+4)} \right]^{1/2} \\
+ &amp; j+2 - \left[ \frac{(j-m-1)(j-m)(j-m+1)(j-m+2)}{(2j+1)(2j+2)(2j+3)(2j+4)(2j+5)} \right]^{1/2}
+ \end{aligned}
+ </math>
+</div>
+<div data-bbox="443 655 550 669" data-label="Section-Header">
+<p><b>PROBLEM</b></p>
+</div>
+<div data-bbox="141 672 863 712" data-label="Text">
+<p>Determine the angle dependence of the wave functions of a particle with spin <math>\frac{1}{2}</math> in states with given values of the orbital angular momentum <math>l</math>, the total angular momentum <math>j</math> and component thereof <math>m</math>.</p>
+</div>
+<div data-bbox="141 716 863 758" data-label="Text">
+<p>SOLUTION. The problem is solved by the general formula (106.8), in which <math>\psi^{(1)}</math> must be taken as the eigenfunctions of the orbital angular momentum (i.e. the spherical harmonic functions <math>Y_{lm}</math>), and <math>\psi^{(2)}</math> as the spin wave function <math>\chi(\sigma)</math> (where <math>\sigma = \pm \frac{1}{2}</math>):</p>
+</div>
+<div data-bbox="288 766 712 800" data-label="Equation-Block">
+<math display="block">
+ \psi_{jm} = (-1)^{l+m-1/2} \sqrt{(2j+1)} \sum_{\sigma} \binom{l}{m-\sigma} \binom{\frac{1}{2}}{\sigma} \binom{j}{-m} Y_{l,m-\sigma} \chi(\sigma).
+ </math>
+</div>
+<div data-bbox="141 808 550 823" data-label="Text">
+<p>Substituting the values of the 3j-symbols, we obtain</p>
+</div>
+<div data-bbox="268 831 728 900" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ \psi_{l+1/2,m} &amp;= \sqrt{\frac{j+m}{2j}} \chi^{(\frac{1}{2})} Y_{l,m-1/2} + \sqrt{\frac{j-m}{2j}} \chi^{(-\frac{1}{2})} Y_{l,m+1/2}, \\
+ \psi_{l-1/2,m} &amp;= -\sqrt{\frac{j-m+1}{2j+2}} \chi^{(\frac{1}{2})} Y_{l,m-1/2} + \sqrt{\frac{j+m+1}{2j+2}} \chi^{(-\frac{1}{2})} Y_{l,m+1/2}.
+ \end{aligned}
+ </math>
+</div>

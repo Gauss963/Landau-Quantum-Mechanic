@@ -1,0 +1,78 @@
+<div data-bbox="135 63 173 80" data-label="Page-Header">
+<p>472</p>
+</div>
+<div data-bbox="371 61 629 81" data-label="Page-Header">
+<p>Motion in a Magnetic Field</p>
+</div>
+<div data-bbox="811 61 863 81" data-label="Page-Header">
+<p>§115</p>
+</div>
+<div data-bbox="139 87 438 103" data-label="Text">
+<p>and from (1) we obtain the equations</p>
+</div>
+<div data-bbox="381 107 620 125" data-label="Equation-Block">
+<math display="block">\dot{\psi}^1 = i\omega_H(\psi^1 \cos \theta + \psi^2 e^{-i\omega_H t} \sin \theta),</math>
+</div>
+<div data-bbox="381 130 613 147" data-label="Equation-Block">
+<math display="block">\dot{\psi}^2 = i\omega_H(\psi^1 e^{i\omega_H t} \sin \theta - \psi^2 \cos \theta),</math>
+</div>
+<div data-bbox="139 164 867 194" data-label="Text">
+<p>where <math>\omega_H = \mu H/\hbar</math>. The substitution <math>\psi^1 = e^{-i\omega_H t} \phi^1</math>, <math>\psi^2 = e^{i\omega_H t} \phi^2</math> converts these equations into linear equations with constant coefficients, whose solution gives</p>
+</div>
+<div data-bbox="353 202 580 218" data-label="Equation-Block">
+<math display="block">\psi^1 = e^{-i\omega_H/2} (c_1 e^{i\Omega_H/2} + c_2 e^{-i\Omega_H/2}),</math>
+</div>
+<div data-bbox="224 227 775 258" data-label="Equation-Block">
+<math display="block">\psi^2 = 2\omega_H e^{i\omega_H/2} \sin \theta \left[ \frac{c_1}{\Omega + \omega + 2\omega_H \cos \theta} e^{i\Omega_H/2} - \frac{c_2}{\Omega - \omega - 2\omega_H \cos \theta} e^{-i\Omega_H/2} \right],</math>
+</div>
+<div data-bbox="139 264 192 278" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="354 278 633 294" data-label="Equation-Block">
+<math display="block">\Omega = \sqrt{(\omega + 2\omega_H \cos \theta)^2 + 4\omega_H^2 \sin^2 \theta}.</math>
+</div>
+<div data-bbox="139 325 643 345" data-label="Section-Header">
+<h3>§115. The current density in a magnetic field</h3>
+</div>
+<div data-bbox="139 348 866 385" data-label="Text">
+<p>We shall now derive the quantum-mechanical expression for the current density when a charged particle moves in a magnetic field.</p>
+</div>
+<div data-bbox="161 385 426 402" data-label="Text">
+<p>We start from the formula†</p>
+</div>
+<div data-bbox="379 410 864 436" data-label="Equation-Block">
+<math display="block">\delta H = -(1/c) \int \mathbf{j} \cdot \delta \mathbf{A} dV; \quad (115.1)</math>
+</div>
+<div data-bbox="139 447 867 519" data-label="Text">
+<p>this determines the change in the Hamilton's function of charges distributed in space when the vector potential is varied.† In quantum mechanics this formula must be applied to the mean value of the Hamiltonian of the charged particle:</p>
+</div>
+<div data-bbox="324 521 867 549" data-label="Equation-Block">
+<math display="block">H = \int \Psi^* [(\hat{\mathbf{p}} - e\mathbf{A}/c)^2/2m - (\mu/s)H \cdot \hat{\mathbf{s}}] \Psi dV. \quad (115.2)</math>
+</div>
+<div data-bbox="163 563 866 583" data-label="Text">
+<p>Effecting the variation and bearing in mind that <math>\delta H = \text{curl } \delta \mathbf{A}</math>, we find</p>
+</div>
+<div data-bbox="149 596 866 660" data-label="Equation-Block">
+<math display="block">\delta H = \int \Psi^* \left[ -\frac{e}{2mc} (\hat{\mathbf{p}} \cdot \delta \mathbf{A} + \delta \mathbf{A} \cdot \hat{\mathbf{p}}) + \frac{e^2}{mc^2} \mathbf{A} \cdot \delta \mathbf{A} \right] \Psi dV - (\mu/s) \int \text{curl } \delta \mathbf{A} \cdot \Psi^* \hat{\mathbf{s}} \Psi dV. \quad (115.3)</math>
+</div>
+<div data-bbox="139 664 702 684" data-label="Text">
+<p>The term in <math>\hat{\mathbf{p}} \cdot \delta \mathbf{A}</math> is transformed by integration by parts:</p>
+</div>
+<div data-bbox="319 697 713 760" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int \Psi^* \hat{\mathbf{p}} \cdot \delta \mathbf{A} \Psi dV &amp;= -i\hbar \int \Psi^* \nabla (\delta \mathbf{A} \cdot \Psi) dV \\ &amp;= i\hbar \int \delta \mathbf{A} \cdot \Psi \nabla \Psi^* dV \end{aligned}</math>
+</div>
+<div data-bbox="139 774 866 804" data-label="Footnote">
+<p>† In this section, <math>\mathbf{j}</math> denotes the electric current density, i.e. the particle flux density multiplied by the particle charge <math>e</math>.</p>
+</div>
+<div data-bbox="139 801 868 830" data-label="Footnote">
+<p>† Lagrange's function for a charge in a magnetic field contains a term <math>e\mathbf{v} \cdot \mathbf{A}/c</math>, or, if the charge is distributed in space, <math>(1/c) \int \mathbf{j} \cdot \mathbf{A} dV</math>.</p>
+</div>
+<div data-bbox="159 827 700 843" data-label="Footnote">
+<p>The change in the Lagrange's function when <math>\mathbf{A}</math> is varied is therefore</p>
+</div>
+<div data-bbox="417 846 583 866" data-label="Equation-Block">
+<math display="block">\delta L = (1/c) \int \mathbf{j} \cdot \delta \mathbf{A} dV.</math>
+</div>
+<div data-bbox="139 873 862 902" data-label="Footnote">
+<p>An infinitely small change in Hamilton's function is, however, equal to the change in Lagrange's function, taken with the opposite sign (see <i>Mechanics</i>, §40).</p>
+</div>

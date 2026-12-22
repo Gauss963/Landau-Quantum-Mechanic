@@ -1,0 +1,63 @@
+<div data-bbox="256 144 730 163" data-label="Section-Header">
+<h1 style="text-align: center;">MATHEMATICAL APPENDICES</h1>
+</div>
+<div data-bbox="364 175 636 193" data-label="Section-Header">
+<h2 style="text-align: center;">§a. Hermite polynomials</h2>
+</div>
+<div data-bbox="159 210 292 228" data-label="Text">
+<p>The equation</p>
+</div>
+<div data-bbox="393 228 863 247" data-label="Equation-Block">
+<math display="block">y'' - 2xy' + 2ny = 0 \quad (a.1)</math>
+</div>
+<div data-bbox="137 254 863 292" data-label="Text">
+<p>belongs to a class which can be solved by what is called <i>Laplace's method</i>. †<br/>This method is applicable to any linear equation of the form</p>
+</div>
+<div data-bbox="385 304 602 355" data-label="Equation-Block">
+<math display="block">\sum_{m=0}^n (a_m + b_m x) \frac{d^m y}{dx^m} = 0,</math>
+</div>
+<div data-bbox="136 368 862 406" data-label="Text">
+<p>whose coefficients are of degree in <math>x</math> not higher than the first, and consists in the following procedure. We form the polynomials</p>
+</div>
+<div data-bbox="316 420 678 455" data-label="Equation-Block">
+<math display="block">P(t) = \sum_{m=0}^n a_m t^m, \quad Q(t) = \sum_{m=0}^n b_m t^m,</math>
+</div>
+<div data-bbox="136 469 410 486" data-label="Text">
+<p>and from them the function</p>
+</div>
+<div data-bbox="400 494 596 514" data-label="Equation-Block">
+<math display="block">Z(t) = (1/Q) e^{\int (P/Q) dt},</math>
+</div>
+<div data-bbox="136 523 863 561" data-label="Text">
+<p>which is determined to within a constant factor. Then the solution of the equation under consideration can be expressed as a complex integral:</p>
+</div>
+<div data-bbox="417 576 575 616" data-label="Equation-Block">
+<math display="block">y = \int_C Z(t) e^{xt} dt,</math>
+</div>
+<div data-bbox="136 629 862 666" data-label="Text">
+<p>where the path of integration <math>C</math> is taken so that the integral is finite and non-zero, and the function</p>
+</div>
+<div data-bbox="444 667 550 685" data-label="Equation-Block">
+<math display="block">V = e^{xt} Q Z</math>
+</div>
+<div data-bbox="136 695 863 732" data-label="Text">
+<p>returns to its original value when <math>t</math> describes the contour <math>C</math> (which may be either closed or open).</p>
+</div>
+<div data-bbox="159 731 508 750" data-label="Text">
+<p>In the case of equation (a.1) we have</p>
+</div>
+<div data-bbox="170 747 804 784" data-label="Equation-Block">
+<math display="block">P = t^2 + 2n, \quad Q = -2t, \quad Z = -\frac{1}{2t^{n+1}} e^{-t^{1/4}}, \quad V = \frac{1}{t^n} e^{xt - t^{1/4}},</math>
+</div>
+<div data-bbox="136 796 338 812" data-label="Text">
+<p>so that its solution is</p>
+</div>
+<div data-bbox="396 821 864 849" data-label="Equation-Block">
+<math display="block">y = \int e^{xt - t^{1/4}} dt / t^{n+1}. \quad (a.2)</math>
+</div>
+<div data-bbox="136 860 864 892" data-label="Footnote">
+<p>† See, for instance, E. Goursat, <i>Cours d'Analyse Mathématique</i>, Vol. II, Gauthier-Villars, Paris; V. I. Smirnov, <i>Course of Higher Mathematics</i>, Vol. III, Part 2, Pergamon, Oxford, 1964.</p>
+</div>
+<div data-bbox="482 895 521 910" data-label="Page-Footer">
+<p style="text-align: center;">651</p>
+</div>

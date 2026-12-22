@@ -1,0 +1,45 @@
+<div data-bbox="137 65 162 84" data-label="Page-Header">§a</div>
+<div data-bbox="400 65 596 84" data-label="Page-Header">Hermite polynomials</div>
+<div data-bbox="822 64 863 80" data-label="Page-Header">653</div>
+<div data-bbox="136 90 864 162" data-label="Text">
+<p>For positive integral <math>n</math> (including zero), on the other hand, the integrals along the straight parts of the path of integration cancel, and the two integrals (a.3), along <math>C_1'</math> and <math>C_2'</math>, reduce to an integral along a closed path round the point <math>u = x</math>. Thus we have the solution</p>
+</div>
+<div data-bbox="354 178 630 205" data-label="Equation-Block">
+<math display="block">y(x) = e^{x'} \oint e^{-u'} du / (u-x)^{n+1},</math>
+</div>
+<div data-bbox="135 225 861 262" data-label="Text">
+<p>which satisfies the conditions stated. According to Cauchy's well-known formula for the derivatives of an analytic function,</p>
+</div>
+<div data-bbox="371 273 636 312" data-label="Equation-Block">
+<math display="block">f^{(n)}(x) = \frac{n!}{2^n n!} \oint \frac{f(t)}{(t-x)^{n+1}} dt,</math>
+</div>
+<div data-bbox="138 330 711 352" data-label="Text">
+<p><math>y(x)</math> is, apart from a constant factor, an <i>Hermite polynomial</i>:</p>
+</div>
+<div data-bbox="380 362 869 399" data-label="Equation-Block">
+<math display="block">H_n(x) = (-1)^n e^{x'} \frac{d^n}{dx^n} e^{-x'}. \quad (a.4)</math>
+</div>
+<div data-bbox="139 419 868 456" data-label="Text">
+<p>The polynomial <math>H_n</math>, expanded in decreasing powers of <math>x</math>, has the open form</p>
+</div>
+<div data-bbox="198 465 869 503" data-label="Equation-Block">
+<math display="block">H_n(x) = (2x)^n - \frac{n(n-1)}{1} (2x)^{n-2} + \frac{n(n-1)(n-2)(n-3)}{1.2} (2x)^{n-4} - \dots \quad (a.5)</math>
+</div>
+<div data-bbox="139 521 869 559" data-label="Text">
+<p>It contains only powers of <math>x</math> which are of the same parity as <math>n</math>. We may write out here the first few Hermite polynomials:</p>
+</div>
+<div data-bbox="154 571 871 605" data-label="Equation-Block">
+<math display="block">H_0 = 1, \quad H_1 = 2x, \quad H_2 = 4x^2 - 2, \quad H_3 = 8x^3 - 12x, \quad H_4 = 16x^4 - 48x^2 + 12. \quad (a.6)</math>
+</div>
+<div data-bbox="142 618 871 656" data-label="Text">
+<p>To calculate the normalization integral, we replace <math>e^{-x'} H_n</math> by its expression in (a.4) and integrate <math>n</math> times by parts:</p>
+</div>
+<div data-bbox="297 670 703 797" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_{-\infty}^{\infty} e^{-x'} H_n^2(x) dx &amp;= \int_{-\infty}^{\infty} (-1)^n H_n(x) \frac{d^n}{dx^n} e^{-x'} dx \\ &amp;= \int_{-\infty}^{\infty} e^{-x'} \frac{d^n}{dx^n} H_n dx. \end{aligned}</math>
+</div>
+<div data-bbox="164 816 554 837" data-label="Text">
+<p>But <math>d^n H_n / dx^n</math> is a constant, <math>2^n n!</math>. Thus</p>
+</div>
+<div data-bbox="369 852 874 902" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} e^{-x'} H_n^2(x) dx = 2^n n! \sqrt{\pi}. \quad (a.7)</math>
+</div>

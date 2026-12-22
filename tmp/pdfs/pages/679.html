@@ -1,0 +1,39 @@
+<div data-bbox="134 63 173 80" data-label="Page-Header">662</div>
+<div data-bbox="378 63 618 82" data-label="Page-Header">Mathematical Appendices</div>
+<div data-bbox="832 63 862 82" data-label="Page-Header">§d</div>
+<div data-bbox="137 86 863 121" data-label="Text">
+<p>This formula is obtained by applying Cauchy's formula to the integral derived from (d.8) by the substitution <math>t \rightarrow z - t</math>.</p>
+</div>
+<div data-bbox="137 121 862 157" data-label="Text">
+<p>The polynomials <math>F(-n, m, z)</math>, <math>0 &lt; m &lt; n</math>, are (apart from a constant factor) the generalized Laguerre polynomials</p>
+</div>
+<div data-bbox="287 166 863 299" data-label="Equation-Block">
+<math display="block">\begin{aligned} L_n^m(z) &amp;= (-1)^m \frac{(n!)^2}{m!(n-m)!} F(-[n-m], m+1, z) \\ &amp;= \frac{n!}{(n-m)!} e^z \frac{d^n}{dz^n} (e^{-zz^n-m}) \\ &amp;= (-1)^m \frac{n!}{(n-m)!} e^z z^{-m} \frac{d^{n-m}}{dz^{n-m}} (e^{-zz^n}). \end{aligned} \quad (\text{d.13})</math>
+</div>
+<div data-bbox="139 308 863 345" data-label="Text">
+<p>The polynomials <math>L_n^m</math> for <math>m = 0</math> are denoted by <math>L_n(z)</math> and are called simply <i>Laguerre polynomials</i>; from (d.13) we have</p>
+</div>
+<div data-bbox="399 354 600 392" data-label="Equation-Block">
+<math display="block">L_n(z) = e^z \frac{d^n}{dz^n} (e^{-zz^n}).</math>
+</div>
+<div data-bbox="139 402 865 546" data-label="Text">
+<p>The integral representation (d.8) is convenient for obtaining the asymptotic expansion of the confluent hypergeometric function for large <math>z</math>. We deform the contour into two contours <math>C_1</math> and <math>C_2</math> (Fig. 56), which pass round the points <math>t = 0</math> and <math>t = z</math> respectively; the lower branch of <math>C_2</math> and the upper branch of <math>C_1</math> are supposed to join at infinity. To obtain an expansion in inverse powers of <math>z</math>, we take <math>(-z)^{-\alpha}</math> outside the parenthesis in the integrand. In the integral along the contour <math>C_2</math>, we make the substitution <math>t \rightarrow t + z</math>; the contour <math>C_2</math> is thereby transformed into <math>C_1</math>. We thus represent the formula (d.8) as</p>
+</div>
+<div data-bbox="286 557 862 644" data-label="Equation-Block">
+<math display="block">\begin{aligned} F(\alpha, \gamma, z) &amp;= \frac{\Gamma(\gamma)}{\Gamma(\gamma - \alpha)} (-z)^{-\alpha} G(\alpha, \alpha - \gamma + 1, -z) + \\ &amp;\quad + \frac{\Gamma(\gamma)}{\Gamma(\alpha)} e^z z^{\alpha - \gamma} G(\gamma - \alpha, 1 - \alpha, z), \end{aligned} \quad (\text{d.14})</math>
+</div>
+<div data-bbox="139 641 200 657" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="307 661 862 711" data-label="Equation-Block">
+<math display="block">G(\alpha, \beta, z) = \frac{\Gamma(1 - \beta)}{2\pi i} \int_{C_1} \left(1 + \frac{t}{z}\right)^{-\alpha} t^{\beta - 1} e^t dt. \quad (\text{d.15})</math>
+</div>
+<div data-bbox="137 728 862 800" data-label="Text">
+<p>In raising <math>-z</math> and <math>z</math> to powers in the formula (d.14) we must take the arguments which have the smallest absolute value. Finally, expanding <math>(1 + t/z)^{-\alpha}</math> in the integrand in powers of <math>t/z</math> and applying formula (d.7), we have for <math>G(\alpha, \beta, z)</math> the asymptotic series</p>
+</div>
+<div data-bbox="317 809 862 847" data-label="Equation-Block">
+<math display="block">G(\alpha, \beta, z) = 1 + \frac{\alpha\beta}{1!z} + \frac{\alpha(\alpha+1)\beta(\beta+1)}{2!z^2} + \dots \quad (\text{d.16})</math>
+</div>
+<div data-bbox="137 862 862 898" data-label="Text">
+<p>Formulae (d.14) and (d.16) give the asymptotic expansion of the function <math>F(\alpha, \gamma, z)</math>.</p>
+</div>

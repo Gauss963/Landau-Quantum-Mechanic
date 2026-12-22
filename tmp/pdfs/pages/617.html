@@ -1,0 +1,42 @@
+<div data-bbox="135 63 173 79" data-label="Page-Header">600</div>
+<div data-bbox="413 65 587 82" data-label="Page-Header">Inelastic Collisions</div>
+<div data-bbox="812 65 866 83" data-label="Page-Header">§142</div>
+<div data-bbox="139 89 866 142" data-label="Text">
+<p>where <math>\sigma_l</math> is the total scattering cross-section, and we have used the optical theorem (142.10). This expression corresponds to the obvious result that the intensity of the wave is damped according to the law</p>
+</div>
+<div data-bbox="423 152 579 170" data-label="Equation-Block">
+<math display="block">|e^{ikz}|^2 \sim e^{-N\sigma_l/V}.</math>
+</div>
+<div data-bbox="139 184 868 236" data-label="Text">
+<p>As well as the absorption, the refractive index (142.18) also determines (by its real part) the law of refraction of the beam on entering and leaving the scattering medium.†</p>
+</div>
+<div data-bbox="443 264 553 277" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="136 282 865 351" data-label="Text">
+<p>Neutrons are scattered by a heavy nucleus whose radius <math>a</math> is large compared with the wavelength of the neutrons (<math>ka \gg 1</math>). It is assumed that all neutrons incident with orbital angular momentum <math>l &lt; ka \equiv l_0</math> (i.e. with impact parameter <math>\rho = \hbar l/mv = l/k &lt; a</math>) are absorbed by the nucleus, while those with <math>l &gt; l_0</math> do not interact with it at all. Determine the cross-section for elastic scattering through small angles.</p>
+</div>
+<div data-bbox="136 353 865 408" data-label="Text">
+<p><b>SOLUTION.</b> Under the conditions stated, the motion of the neutrons is mainly quasi-classical, and elastic scattering results from a slight deflection entirely analogous to Fraunhofer diffraction of light by a black sphere. The required cross-section can therefore be written immediately from the known solution of the diffraction problem:†</p>
+</div>
+<div data-bbox="418 422 582 454" data-label="Equation-Block">
+<math display="block">d\sigma_e = \pi a^2 \frac{J_1^2(ka\theta)}{\pi\theta^2} do.</math>
+</div>
+<div data-bbox="136 470 865 511" data-label="Text">
+<p>The same result can also be derived from (142.3). According to the conditions of the problem, we have <math>S_l = 0</math> for <math>l &lt; l_0</math> and <math>S_l = 1</math> for <math>l &gt; l_0</math>. The elastic scattering amplitude is therefore</p>
+</div>
+<div data-bbox="375 520 625 562" data-label="Equation-Block">
+<math display="block">f(\theta) = - \frac{1}{2ik} \sum_{l=0}^{l_0} (2l+1) P_l(\cos\theta).</math>
+</div>
+<div data-bbox="136 581 866 622" data-label="Text">
+<p>The chief part in the sum is played by the terms with large <math>l</math>. We therefore write <math>2l</math> in place of <math>2l+1</math>, use the approximate expression (49.6) for <math>P_l(\cos\theta)</math> with <math>\theta</math> small, and change from summation to integration:</p>
+</div>
+<div data-bbox="428 632 574 718" data-label="Equation-Block">
+<math display="block">\begin{aligned} f(\theta) &amp;= \frac{i}{k} \int_0^{l_0} L_0(\theta l) dl \\ &amp;= \frac{i}{k\theta} l_0 J_1(\theta l_0) \end{aligned}</math>
+</div>
+<div data-bbox="136 740 867 863" data-label="Footnote">
+<p>† An interesting example of the application of (142.17) is the displacement of the higher levels of an alkali-metal atom in a gas. In a highly excited state, the valency electron is at a mean distance <math>\bar{r}</math> from the centre of the atom that is large compared with the dimensions <math>a</math> of both the rest of the atom and the neutral gas atoms. The latter atoms within a sphere of radius <math>\sim \bar{r}</math> act as scattering centres for the valency electron and shift its energy level by an amount (142.17). Since the de Broglie wavelength of the excited valency electron is also large in comparison with <math>a</math>, the amplitude <math>f(0, E) \approx -\alpha</math>, where <math>\alpha</math> is the scattering length; cf. (132.9). Thus this effect displaces the levels by a constant amount <math>2\pi h^2 a v/m</math>, where <math>m</math> is the electron mass and <math>v</math> the number density of the gas particles (E. Fermi 1934).</p>
+</div>
+<div data-bbox="136 861 866 904" data-label="Footnote">
+<p>† See <i>Fields</i>, §61, Problem 3 (the problem of diffraction from a black sphere is equivalent to that of diffraction from a circular aperture cut in an opaque screen). The cross-section is obtained by dividing the intensity of the diffracted waves by the incident flux density.</p>
+</div>

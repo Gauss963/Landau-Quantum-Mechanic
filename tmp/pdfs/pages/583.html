@@ -1,0 +1,48 @@
+<div data-bbox="134 63 172 80" data-label="Page-Header">
+<p>566</p>
+</div>
+<div data-bbox="415 63 575 81" data-label="Page-Header">
+<p><i>Elastic Collisions</i></p>
+</div>
+<div data-bbox="811 63 862 82" data-label="Page-Header">
+<p>§135</p>
+</div>
+<div data-bbox="134 86 866 176" data-label="Text">
+<p>which, by introducing the new variable <math>\eta_1 = ik\eta</math>, can be reduced to the equation for a confluent hypergeometric function with parameters <math>\alpha = -i/k</math>, <math>\gamma = 1</math>. We have to choose that solution of equation (135.6) which, on being multiplied by <math>f_1(\xi)</math>, contains only an outgoing (i.e. scattered) and not an ingoing spherical wave. This solution is the function</p>
+</div>
+<div data-bbox="357 188 636 206" data-label="Equation-Block">
+<math display="block">w = \text{constant} \times F(-i/k, 1, ik\eta).</math>
+</div>
+<div data-bbox="134 219 862 255" data-label="Text">
+<p>Thus, on assembling the expressions obtained, we find the following exact solution of Schrödinger's equation, describing the scattering:</p>
+</div>
+<div data-bbox="307 267 866 286" data-label="Equation-Block">
+<math display="block">\psi = e^{-\pi/2k} \Gamma(1+i/k) e^{ik(\xi-\eta)/2} F(-i/k, 1, ik\eta). \quad (135.7)</math>
+</div>
+<div data-bbox="134 299 866 335" data-label="Text">
+<p>We have chosen the normalization constant in <math>\psi</math> such that the incident plane wave has unit amplitude (see below).</p>
+</div>
+<div data-bbox="134 334 863 406" data-label="Text">
+<p>In order to separate the incident and scattered waves in this function, we must consider its form at large distances from the scattering centre. Using the first two terms of the asymptotic expansion (formula (d.14)) for the confluent hypergeometric function, we have for large <math>\eta</math></p>
+</div>
+<div data-bbox="131 418 794 519" data-label="Equation-Block">
+<math display="block">\begin{aligned} F(-i/k, 1, ik\eta) &amp;\approx \frac{(-ik\eta)^{1/k}}{\Gamma(1+i/k)} \left( 1 + \frac{1}{ik^3\eta} \right) + \frac{(ik\eta)^{-1/k}}{\Gamma(-i/k)} \frac{e^{ik\eta}}{ik\eta} \\ &amp;= \frac{e^{\pi/2k}}{\Gamma(1+i/k)} \left( 1 + \frac{1}{ik^3\eta} \right) e^{(i/k) \log(k\eta)} \frac{(i/k)e^{\pi/2k}}{\Gamma(1-i/k)} \frac{e^{ik\eta}}{ik\eta} e^{-(i/k) \log(k\eta)}. \end{aligned}</math>
+</div>
+<div data-bbox="131 536 862 589" data-label="Text">
+<p>Substituting this in (135.7) and changing to spherical polar coordinates (<math>\xi - \eta = 2z</math>, <math>\eta = r - z = r(1 - \cos \theta)</math>), we have the following final asymptotic expression for the wave function:</p>
+</div>
+<div data-bbox="169 601 863 642" data-label="Equation-Block">
+<math display="block">\psi = \left[ 1 + \frac{1}{ik^3r(1 - \cos \theta)} \right] e^{ikz + (i/k) \log(kr - kr \cos \theta)} + \frac{f(\theta)}{r} e^{ikr - (i/k) \log(2kr)}, \quad (135.8)</math>
+</div>
+<div data-bbox="134 652 196 668" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="291 675 863 716" data-label="Equation-Block">
+<math display="block">f(\theta) = -\frac{1}{2k^2 \sin^2 \frac{1}{2}\theta} e^{-(2i/k) \log \sin \theta / 2} \frac{\Gamma(1+i/k)}{\Gamma(1-i/k)}. \quad (135.9)</math>
+</div>
+<div data-bbox="134 737 863 827" data-label="Text">
+<p>The first term in (135.8) represents the incident wave. We see that, in consequence of the slow decrease of the Coulomb field, the plane wave is distorted even at large distances from the centre, as is shown by the presence of the logarithmic term in the phase and of the <math>1/r</math> term in the amplitude. The distorting logarithmic term in the phase is found also in the scattered</p>
+</div>
+<div data-bbox="134 837 866 905" data-label="Footnote">
+<p>† The origin of this distortion may be elucidated classically. If we consider a family of classical Coulomb hyperbolic paths with the same direction of incidence (parallel to the <math>z</math>-axis), the equation of the surface normal to them at large distances from the scattering centre (<math>z \rightarrow -\infty</math>) is easily shown to tend to <math>z + k^{-2} \log k(r-z) = \text{constant}</math>, not <math>z = \text{constant}</math>. This is the surface of constant phase of the incident wave in (135.8).</p>
+</div>

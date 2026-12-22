@@ -1,0 +1,67 @@
+<div data-bbox="131 63 182 82" data-label="Page-Header">§127</div>
+<div data-bbox="384 63 602 82" data-label="Page-Header">The quasi-classical case</div>
+<div data-bbox="820 63 860 79" data-label="Page-Header">525</div>
+<div data-bbox="434 93 557 107" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="132 112 862 142" data-label="Text">
+<p><b>PROBLEM 1.</b> Find the total cross-section for quasi-classical scattering in a field which has the form <math>U = \alpha/r^n</math> (<math>n &gt; 2</math>) at sufficiently large distances.</p>
+</div>
+<div data-bbox="134 144 859 173" data-label="Text">
+<p><b>SOLUTION.</b> Bearing in mind that the phases <math>\delta_l</math> with large <math>l</math> are the most important, we calculate them from (124.1):</p>
+</div>
+<div data-bbox="386 182 867 278" data-label="Equation-Block">
+<math display="block">\begin{aligned}\delta_l &amp;= -\frac{mx}{\hbar^2} \int_{l/k}^{\infty} \frac{dr}{r^n \sqrt{(k^2 - l^2/r^2)}} \\ &amp;= -\frac{mxk^{n-2}}{2\hbar^2 l^{n-1}} \frac{\Gamma(\frac{1}{2})\Gamma(\frac{1}{2}n-\frac{1}{2})}{\Gamma(\frac{1}{2}n)}.\end{aligned}\quad (1)</math>
+</div>
+<div data-bbox="133 291 569 307" data-label="Text">
+<p>see §126, Problem 5, for the calculation of the integral.</p>
+</div>
+<div data-bbox="151 304 664 320" data-label="Text">
+<p>Replacing the summation in (123.12) by an integration, we write</p>
+</div>
+<div data-bbox="415 331 575 377" data-label="Equation-Block">
+<math display="block">\sigma = \frac{4\pi}{\hbar^2} \int_0^{\infty} 2l \sin^2 \delta_l dl.</math>
+</div>
+<div data-bbox="134 389 864 418" data-label="Text">
+<p>We substitute <math>\delta_l = u</math> and integrate by parts with respect to <math>u</math>, reducing the integral to a gamma function. The result is</p>
+</div>
+<div data-bbox="249 429 865 463" data-label="Equation-Block">
+<math display="block">\sigma = 2\pi^{n/(n-1)} \sin\left[\frac{1}{2}\pi \cdot \frac{n-3}{n-1}\right] \Gamma\left(\frac{n-3}{n-1}\right) \left[ \frac{\Gamma(\frac{1}{2}n-\frac{1}{2})}{\Gamma(\frac{1}{2}n)} \right]^{2/(n-1)} \left(\frac{\alpha}{\hbar v}\right)^{2/(n-1)} \quad (2)</math>
+</div>
+<div data-bbox="133 480 654 496" data-label="Text">
+<p>For <math>n = 3</math>, the indeterminacy can be resolved to give <math>\sigma = 2\pi^2 \alpha / \hbar v</math>.</p>
+</div>
+<div data-bbox="133 493 864 522" data-label="Text">
+<p>The chief condition for the applicability of this result is that <math>l \gg 1</math> for <math>\delta_l \sim 1</math>; this gives the inequality</p>
+</div>
+<div data-bbox="437 529 551 544" data-label="Equation-Block">
+<math display="block">mxk^{n-2}/\hbar^2 \gg 1.</math>
+</div>
+<div data-bbox="133 556 864 585" data-label="Text">
+<p>A further condition arises from the requirement that the field <math>U(r)</math> should have the form in question from distances</p>
+</div>
+<div data-bbox="403 596 586 612" data-label="Equation-Block">
+<math display="block">r \sim l/k \sim (m\alpha/\hbar^2 k)^{1/(n-1)}</math>
+</div>
+<div data-bbox="134 623 866 666" data-label="Text">
+<p>outwards (<math>l</math> being obtained from <math>\delta_l \sim 1</math>), these distances playing the principal part in the integral (1). If this form is reached only at distances <math>r \gg a</math>, where <math>a</math> represents the characteristic dimensions of the field, we have the condition</p>
+</div>
+<div data-bbox="437 678 558 693" data-label="Equation-Block">
+<math display="block">m\alpha/\hbar^2 k a^{n-1} \gg 1,</math>
+</div>
+<div data-bbox="134 704 867 734" data-label="Text">
+<p>which places an upper limit on the permissible velocities. In this case, for sufficiently high velocities (<math>m\alpha/\hbar^2 k a^{n-1} \ll 1</math>), <math>\sigma \sim k^{-2}</math> (cf. §126, Problem 5).</p>
+</div>
+<div data-bbox="134 736 867 767" data-label="Text">
+<p><b>PROBLEM 2.</b> Find the angular distribution of scattering near an extremum of the classical scattering angle <math>\theta(\rho)</math> as a function of the impact parameter <math>\rho = l/k</math>.</p>
+</div>
+<div data-bbox="134 769 867 799" data-label="Text">
+<p><b>SOLUTION.</b> The presence of an extremum of <math>\theta(l)</math> for some <math>l = l_0</math> implies, according to (127.3), that the phase <math>\delta_l</math> near this point has the form</p>
+</div>
+<div data-bbox="412 806 590 822" data-label="Equation-Block">
+<math display="block">2\delta_l \approx 2\delta_{l'} + \theta_0 l' + \frac{1}{2}\alpha l'^3,</math>
+</div>
+<div data-bbox="133 826 865 871" data-label="Text">
+<p>where <math>\theta_0 = \theta(l_0)</math>, <math>l' = l = l_0</math>; here we again take the particular case of the lower sign in (127.3). The constant <math>\alpha</math> is negative and positive respectively for a maximum or minimum of the function <math>\theta(l)</math>. For the scattering amplitude we have instead of (127.6)</p>
+</div>
+<div data-bbox="282 875 711 919" data-label="Equation-Block">
+<math display="block">|f(\theta)| = \frac{1}{k} \left( \frac{l_0}{2\pi \sin \theta_0} \right)^{1/2} \int_{-\infty}^{\infty} \exp \{i(-l'\theta' + \frac{1}{2}\alpha l'^3)\} dl',</math>
+</div>

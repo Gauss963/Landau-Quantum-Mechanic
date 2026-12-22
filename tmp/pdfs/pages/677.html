@@ -1,0 +1,49 @@
+<div data-bbox="133 63 172 80" data-label="Page-Header">660</div>
+<div data-bbox="376 63 618 81" data-label="Page-Header">Mathematical Appendices</div>
+<div data-bbox="833 63 863 81" data-label="Page-Header">§d</div>
+<div data-bbox="135 86 751 104" data-label="Text">
+<p>The second term, unlike the first, has a singular point at <math>z = 0</math>.</p>
+</div>
+<div data-bbox="135 103 863 139" data-label="Text">
+<p>Equation (d.2) is of Laplace's type, and its solutions can be represented as contour integrals. Following the general method, we form the functions</p>
+</div>
+<div data-bbox="247 150 750 169" data-label="Equation-Block">
+<math display="block">P(t) = \gamma t - \alpha, \quad Q(t) = t(t-1), \quad Z(t) = t^{\alpha-1}(t-1)^{\gamma-\alpha-1},</math>
+</div>
+<div data-bbox="134 178 204 193" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="376 208 863 235" data-label="Equation-Block">
+<math display="block">u = \int e^{tz} t^{\alpha-1}(t-1)^{\gamma-\alpha-1} dt. \quad (d.5)</math>
+</div>
+<div data-bbox="135 250 863 319" data-label="Text">
+<p>The path of integration must be chosen so that the function <math>V(t) = e^{tz} t^{\alpha}(t-1)^{\gamma-\alpha}</math> returns to its original value on traversing the path. Applying the same method to equation (d.3), we can obtain for <math>u</math> a contour integral of another form:</p>
+</div>
+<div data-bbox="377 337 640 364" data-label="Equation-Block">
+<math display="block">u = z^{1-\gamma} \int e^{tz} t^{\alpha-\gamma}(t-1)^{-\alpha} dt.</math>
+</div>
+<div data-bbox="137 379 797 398" data-label="Text">
+<p>The substitution <math>tz \rightarrow t</math> reduces this integral to the convenient form</p>
+</div>
+<div data-bbox="377 414 863 440" data-label="Equation-Block">
+<math display="block">u(z) = \int e^t(t-z)^{-\alpha} t^{\alpha-\gamma} dt, \quad (d.6)</math>
+</div>
+<div data-bbox="136 453 508 472" data-label="Text">
+<p>and the corresponding function <math>V</math> to</p>
+</div>
+<div data-bbox="390 482 598 500" data-label="Equation-Block">
+<math display="block">V(t) = e^{tt^{\alpha-\gamma+1}(t-z)^{1-\alpha}}.</math>
+</div>
+<div data-bbox="136 508 866 616" data-label="Text">
+<p>The integrand in (d.6) has in general two singular points, at <math>t = z</math> and <math>t = 0</math>. We take a contour of integration <math>C</math> which passes from infinity (re <math>t \rightarrow -\infty</math>) round the two singular points in the positive direction and back to infinity (Fig. 56). This contour satisfies the required conditions, since <math>V(t)</math> vanishes at its ends. The integral (d.6), taken along the contour <math>C</math>, has no singular point for <math>z = 0</math>; hence it must be the same, apart from a</p>
+</div>
+<div data-bbox="343 633 676 750" data-label="Image"><img/></div>
+<div data-bbox="466 757 530 771" data-label="Caption">
+<p>FIG. 56</p>
+</div>
+<div data-bbox="137 788 862 843" data-label="Text">
+<p>constant factor, as the function <math>F(\alpha, \gamma, z)</math>, which also has no singularity. For <math>z = 0</math> the two singular points of the integrand coincide; according to a well-known formula in the theory of the gamma function,</p>
+</div>
+<div data-bbox="386 851 863 895" data-label="Equation-Block">
+<math display="block">\frac{1}{2mi} \int_{C} e^{tt^{-\gamma}} dt = 1/\Gamma(\gamma). \quad (d.7)</math>
+</div>

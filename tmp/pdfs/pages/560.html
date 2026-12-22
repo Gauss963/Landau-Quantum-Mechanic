@@ -1,0 +1,60 @@
+<div data-bbox="137 63 184 82" data-label="Page-Header">§131</div>
+<div data-bbox="418 63 663 82" data-label="Page-Header">Scattering at high energies</div>
+<div data-bbox="820 63 861 80" data-label="Page-Header">543</div>
+<div data-bbox="136 88 863 140" data-label="Text">
+<p>If, however, <math>r_0</math> has to be taken as a root of equation (131.12), the form of the exponent depends on the particular properties of the field. For example, with the function</p>
+</div>
+<div data-bbox="431 138 574 154" data-label="Equation-Block">
+<math display="block">U = U_0 e^{-(r/a)^2}</math>
+</div>
+<div data-bbox="136 167 863 187" data-label="Text">
+<p>(which has no singularity at a finite distance) we obtain from the equation</p>
+</div>
+<div data-bbox="375 197 628 216" data-label="Equation-Block">
+<math display="block">U/E = 1 - \rho^2/r^2 \approx \sin^2 \frac{1}{2}\theta</math>
+</div>
+<div data-bbox="136 216 231 231" data-label="Text">
+<p>the result</p>
+</div>
+<div data-bbox="370 232 863 252" data-label="Equation-Block">
+<math display="block">r_0 = ia\sqrt{\log([E/U_0] \sin^2 \frac{1}{2}\theta)}. \quad (131.17)</math>
+</div>
+<div data-bbox="136 262 863 316" data-label="Text">
+<p>Owing to the very slight dependence on <math>\theta</math>, <math>r_0</math> may be regarded as constant in the integration in (131.13), and we find for the scattering amplitude the formula (131.16) with <math>r_0</math> given by (131.17).</p>
+</div>
+<div data-bbox="437 347 557 360" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="136 365 863 395" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the total scattering cross-section for a spherical square potential well of radius <math>a</math> and depth <math>U_0</math> with the condition (131.1): <math>U_0 \ll \hbar^2 k^2/m</math>.</p>
+</div>
+<div data-bbox="155 399 327 413" data-label="Text">
+<p>SOLUTION. We have</p>
+</div>
+<div data-bbox="389 425 610 459" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} U \, dz = -2U_0\sqrt{(a^2 - \rho^2)}.</math>
+</div>
+<div data-bbox="134 473 643 488" data-label="Text">
+<p>According to (131.7), the forward-scattering amplitude (<math>q = 0</math>) is</p>
+</div>
+<div data-bbox="297 498 701 643" data-label="Equation-Block">
+<math display="block">\begin{aligned} f(0) &amp;= -\frac{i\hbar}{2\pi} \int_0^1 \left[ \exp \left( \frac{2iU_0}{\hbar v} \sqrt{(a^2 - \rho^2)} \right) - 1 \right] \cdot 2\pi\rho \, d\rho \\ &amp;= -i\hbar a^2 \int_0^1 (e^{2ivx} - 1)x \, dx \\ &amp;= \frac{1}{2}\hbar a^2 \left[ i - \frac{e^{2iv}}{v} - \frac{i}{2v^2} (e^{2iv} - 1) \right], \end{aligned}</math>
+</div>
+<div data-bbox="136 656 863 685" data-label="Text">
+<p>where <math>v = U_0 a/\hbar v</math> is the "Born parameter". By means of the optical theorem (125.9), we hence find the total cross-section:</p>
+</div>
+<div data-bbox="356 696 642 727" data-label="Equation-Block">
+<math display="block">\sigma = 2\pi a^2 \left[ 1 + \frac{1}{2v^2} - \frac{\sin 2v}{v} - \frac{\cos 2v}{2v^2} \right]</math>
+</div>
+<div data-bbox="136 740 863 823" data-label="Text">
+<p>In the limiting (Born) case <math>v \ll 1</math>, this gives <math>\sigma = 2\pi a^2 v^2</math>, in agreement with §126, Problem 1. In the opposite limiting case <math>v \gg 1</math>, we have simply <math>\sigma = 2\pi a^2</math>, i.e. twice the geometrical cross-section. The latter result has a simple significance. For <math>v \gg 1</math>, all particles with impact parameter <math>\rho &lt; a</math> are scattered, i.e. are removed from the incident beam. In this sense the well behaves as an "absorbing" sphere; and, according to Babinet's principle (see <i>Fields</i>, end of §61), the total cross-section is twice the "absorption" cross-section.</p>
+</div>
+<div data-bbox="157 826 747 843" data-label="Text">
+<p><b>PROBLEM 2.</b> The same as Problem 1, but for a field <math>U = U_0 \exp(-r^2/a^2)</math>.</p>
+</div>
+<div data-bbox="157 847 353 861" data-label="Text">
+<p>SOLUTION. In this case</p>
+</div>
+<div data-bbox="375 870 631 903" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} U \, dz = a\sqrt{\pi U_0} \exp(-\rho^2/a^2).</math>
+</div>

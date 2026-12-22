@@ -1,0 +1,51 @@
+<div data-bbox="140 63 167 82" data-label="Page-Header">§b</div>
+<div data-bbox="417 63 587 82" data-label="Page-Header">The Airy function</div>
+<div data-bbox="824 63 863 80" data-label="Page-Header">655</div>
+<div data-bbox="139 88 863 125" data-label="Text">
+<p>The constant in (b.2) has been put equal to <math>-i/2\sqrt{\pi}</math>, and we have denoted the function thus obtained by <math>\Phi(x)</math>; it is called the <i>Airy function</i>.†</p>
+</div>
+<div data-bbox="139 124 864 267" data-label="Text">
+<p>The asymptotic expression for <math>\Phi(x)</math> for large values of <math>x</math> is obtained by calculating the integral (b.2) by the <i>saddle-point method</i>. For <math>x &gt; 0</math>, the exponent in the integrand has an extremum for <math>t = \pm\sqrt{x}</math>, and the "direction of steepest descent" of the integrand is parallel to the imaginary axis. Accordingly, to obtain the asymptotic expression for large positive <math>x</math>, we expand the exponent in powers of <math>t + \sqrt{x}</math> and integrate along the line <math>C_1</math> (Fig. 54), which is parallel to the imaginary axis; the distance <math>O.A = \sqrt{x}</math>. Making the substitution <math>t = -\sqrt{x+iu}</math>, we have</p>
+</div>
+<div data-bbox="339 275 666 332" data-label="Equation-Block">
+<math display="block">\Phi(x) \approx \frac{1}{2}\sqrt{\pi} \int_{-\infty}^{\infty} e^{-(2/3)x^{3/2} - u^2 \sqrt{x}} du,</math>
+</div>
+<div data-bbox="140 337 213 353" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="409 351 867 369" data-label="Equation-Block">
+<math display="block">\Phi(x) \approx \frac{1}{2}x^{-1/4}e^{-(2/3)x^{3/2}}. \quad (b.4)</math>
+</div>
+<div data-bbox="140 377 822 396" data-label="Text">
+<p>Thus, for large positive <math>x</math>, the function <math>\Phi(x)</math> diminishes exponentially.</p>
+</div>
+<div data-bbox="139 395 868 502" data-label="Text">
+<p>To obtain the asymptotic expression for large negative values of <math>x</math>, we notice that, for <math>x &lt; 0</math>, the exponent has an extremum for <math>t = i\sqrt{|x|}</math> and <math>t = -i\sqrt{|x|}</math>, and the direction of steepest descent at these points is along lines at angles <math>-\frac{1}{2}\pi</math> and <math>\frac{1}{2}\pi</math> respectively to the real axis. Taking as the path of integration the broken line <math>C_3</math> (the distance <math>OB = \sqrt{|x|}</math>), we have, after some simple transformations,</p>
+</div>
+<div data-bbox="364 510 868 529" data-label="Equation-Block">
+<math display="block">\Phi(x) = |x|^{-1/4} \sin(\frac{1}{2}|x|^{3/2} + \frac{1}{2}\pi). \quad (b.5)</math>
+</div>
+<div data-bbox="139 537 868 591" data-label="Text">
+<p>Thus, in the region of large negative <math>x</math>, the function <math>\Phi(x)</math> is oscillatory. We may mention that the first (and highest) maximum of the function <math>\Phi(x)</math> is <math>\Phi(-1.02) = 0.95</math>.</p>
+</div>
+<div data-bbox="140 590 868 627" data-label="Text">
+<p>The Airy function can be expressed in terms of Bessel functions of order <math>\frac{1}{2}</math>. The equation (b.1), as can easily be seen, has the solution</p>
+</div>
+<div data-bbox="438 635 572 653" data-label="Equation-Block">
+<math display="block">\sqrt{x}Z_{1/3}(\frac{1}{2}x^{3/2}),</math>
+</div>
+<div data-bbox="140 661 868 698" data-label="Text">
+<p>where <math>Z_{1/3}(x)</math> is any solution of Bessel's equation of order <math>\frac{1}{2}</math>. The solution which is the same as (b.3) is</p>
+</div>
+<div data-bbox="272 711 867 781" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \Phi(x) &amp;= \frac{1}{2}\sqrt{(\pi x)[I_{-1/3}(\frac{1}{2}x^{3/2}) - I_{1/3}(\frac{1}{2}x^{3/2})]} \\ &amp;\equiv \sqrt{(x/3\pi)K_{1/3}(\frac{1}{2}x^{3/2})} \text{ for } x &gt; 0, \\ \Phi(x) &amp;= \frac{1}{2}\sqrt{(\pi|x|)[J_{-1/3}(\frac{1}{2}|x|^{3/2}) + J_{1/3}(\frac{1}{2}|x|^{3/2})]} \text{ for } x &lt; 0, \end{aligned} \right\} \quad (b.6)</math>
+</div>
+<div data-bbox="142 788 204 804" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="251 808 735 840" data-label="Equation-Block">
+<math display="block">I_{\nu}(x) = i^{-\nu}J_{\nu}(ix), \quad K_{\nu}(x) = \frac{\pi}{2 \sin \nu \pi} [I_{-\nu}(x) - I_{\nu}(x)].</math>
+</div>
+<div data-bbox="142 851 871 908" data-label="Footnote">
+<p>† We follow the definition proposed by V. A. Fok; see G. D. Yakovleva, <i>Tabletsy funktsii Etri</i> (<i>Tables of Airy Functions</i>), Nauka, Moscow, 1969. The function <math>\Phi(x)</math> is one of two defined by Fok, who denotes it by <math>V(x)</math>. In the literature, another definition of the Airy function is also found, which differs from (b.3) by a constant factor: <math>Ai(x) = \Phi(x)/\sqrt{\pi}</math>.</p>
+</div>

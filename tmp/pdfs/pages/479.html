@@ -1,0 +1,48 @@
+<div data-bbox="136 64 174 80" data-label="Page-Header">462</div>
+<div data-bbox="368 63 627 81" data-label="Page-Header">Motion in a Magnetic Field</div>
+<div data-bbox="811 61 864 79" data-label="Page-Header">§112</div>
+<div data-bbox="138 87 866 142" data-label="Text">
+<p>and <math>m</math> is again the mass of the particle. This equation has the same form as Schrödinger's equation for one-dimensional motion in a potential well <math>U(z)</math>, with <math>\epsilon</math> the energy of this motion. We can therefore simply use the result of §45, Problem 1, according to which the discrete level is</p>
+</div>
+<div data-bbox="314 147 865 247" data-label="Equation-Block">
+<math display="block">\begin{aligned}\epsilon &amp;= -\frac{m}{2h^2} \left[ \int_{-\infty}^{\infty} \bar{U}(z) dz \right]^2 \\ &amp;= -\frac{m}{2h^2} \left[ \int_{-\infty}^{\infty} \int_0^{\infty} U(\sqrt{z^2 + \rho^2}) R_{00}^2(\rho) \rho d\rho dz \right]^2.\end{aligned}\quad (4)</math>
+</div>
+<div data-bbox="138 259 865 302" data-label="Text">
+<p>The wave function <math>R_{00}(\rho)</math> is damped at distances <math>\rho \sim a_H</math>. If the magnetic field is so weak that <math>a_H \gg a</math>, the integral over <math>\rho</math> is governed by the range <math>\rho \leq a</math>, in which we can take <math>R_{00}(\rho) \approx R_{00}(0) = 1/a_H</math>. Then</p>
+</div>
+<div data-bbox="377 307 865 337" data-label="Equation-Block">
+<math display="block">\epsilon = -\frac{m\epsilon^2 H^2}{8\pi^2 h^4 c^2} \left( \int U(r) dI \right)^2;\quad (5)</math>
+</div>
+<div data-bbox="139 350 867 405" data-label="Text">
+<p>here <math>dV = 2\pi\rho d\rho dz \rightarrow 4\pi r^2 dr</math>. In the opposite case of a strong magnetic field, when <math>a_H \ll a</math>, the integral in (4) is governed by the range <math>\rho \leq a_H</math>, in which we can put <math>U(\sqrt{z^2 + \rho^2}) \approx U(z)</math>. Then the integral over <math>\rho</math> reduces to the normalization integral of the function <math>R_{00}</math> and is equal to unity, so that</p>
+</div>
+<div data-bbox="404 412 867 453" data-label="Equation-Block">
+<math display="block">\epsilon = -\frac{2m}{h^2} \left( \int_0^{\infty} U(z) dz \right)^2.\quad (6)</math>
+</div>
+<div data-bbox="139 463 622 478" data-label="Text">
+<p>In either case, an estimate of the integral shows that <math>\epsilon \ll \hbar\omega_H</math>.</p>
+</div>
+<div data-bbox="139 482 866 511" data-label="Text">
+<p><b>PROBLEM 3.</b> Find the energy levels of a hydrogen atom in a magnetic field that is so strong that <math>a_H \ll a_B</math>, where <math>a_B</math> is the Bohr radius (R. J. Elliott and R. Loudon 1960).</p>
+</div>
+<div data-bbox="139 514 867 570" data-label="Text">
+<p><b>SOLUTION.</b> With the condition stated, <math>\hbar\omega_H \gg m\epsilon^4/\hbar^4</math>, the influence of the Coulomb field of the nucleus on the motion of the electron in the plane transverse to <math>H</math> may be regarded as a small perturbation. We thus return to the situation considered in Problem 2, and equation (3) may be used, with</p>
+</div>
+<div data-bbox="394 578 865 619" data-label="Equation-Block">
+<math display="block">\bar{U}(z) = -\epsilon^2 \int_0^{\infty} \frac{R_{00}^2(\rho)\rho}{\sqrt{(\rho^2 + z^2)}} d\rho.\quad (7)</math>
+</div>
+<div data-bbox="139 634 867 663" data-label="Text">
+<p>By writing the radial function <math>R_{00}</math> in this expression, we take only the energy levels of the longitudinal motion, pertaining to the zero Landau level (<math>\frac{1}{2}\hbar\omega_H</math>) of the transverse motion.</p>
+</div>
+<div data-bbox="139 661 870 741" data-label="Text">
+<p>The ground-state wave function <math>\chi_0(z)</math> extends to a distance <math>|z| \leq a_B</math> and varies slowly over this distance (without zeros, so that it does not vanish at <math>z = 0</math>). Hence the ground level satisfies the conditions used in §45, Problem 1, and we can use formula (6), which is based on the solution of that problem. The logarithmically divergent integral is "cut off" at an upper limit of distance <math>|z| \sim a_B</math> and at a lower limit <math>|z| \sim a_H</math> (where <math>|z| \sim \rho</math> and it is not permissible to replace <math>\sqrt{(\rho^2 + z^2)}</math> by <math>|z|</math> in (7)). The result is</p>
+</div>
+<div data-bbox="415 753 867 817" data-label="Equation-Block">
+<math display="block">\begin{aligned}\epsilon_0 &amp;= -\frac{2m\epsilon^4}{h^2} \log z \frac{a_B}{a_H} \\ &amp;= -\frac{m\epsilon^4}{2h^2} \log^2 \frac{\hbar^3 H}{m^2 c |\epsilon|^3}.\end{aligned}\quad (8)</math>
+</div>
+<div data-bbox="139 832 867 874" data-label="Text">
+<p>This formula has what is called logarithmic accuracy. The assumption made is that not only the ratio <math>a_B/a_H</math> but also its logarithm is large. A numerical factor in the argument of the logarithm remains undetermined.</p>
+</div>
+<div data-bbox="139 872 867 901" data-label="Text">
+<p>The excited states of the discrete spectrum are obtained as solutions of Schrödinger's equation (3) with the field <math>\bar{U}(z) \approx -\epsilon^2/z</math> (obtained from (7) with <math>z \sim a_B \gg \rho</math>). But this equation</p>
+</div>

@@ -1,0 +1,54 @@
+<div data-bbox="139 64 188 83" data-label="Page-Header">§114</div>
+<div data-bbox="353 62 654 81" data-label="Page-Header">Spin in a variable magnetic field</div>
+<div data-bbox="823 62 863 79" data-label="Page-Header">471</div>
+<div data-bbox="139 89 860 107" data-label="Text">
+<p>here we write out only the part of the Hamiltonian that depends on the spin.</p>
+</div>
+<div data-bbox="139 107 863 318" data-label="Text">
+<p>In a uniform field, this operator does not contain the coordinates explicitly†. Hence the wave function of the particle falls into a product of a coordinate and a spin function. Of these, the former is simply the wave function of free motion; in what follows, we shall be interested only in the spin part. We shall show that the problem of a particle with any angular momentum <math>s</math> can be reduced to the simpler problem of the motion of a particle of spin <math>\frac{1}{2}</math> (E. Majorana). To do this, it is sufficient to use the method which we have already employed in §57. That is, instead of one particle of spin <math>s</math>, we can formally introduce a system of <math>2s</math> "particles" of spin <math>\frac{1}{2}</math>. The operator <math>\hat{s}</math> is then represented as a sum <math>\sum \hat{s}_a</math> of the spin operators of these "particles", and the wave function as a product of <math>2s</math> spinors of rank one. The Hamiltonian (114.1) then falls into the sum of <math>2s</math> independent Hamiltonians:</p>
+</div>
+<div data-bbox="313 332 863 356" data-label="Equation-Block">
+<math display="block">\hat{H} = \sum_a \hat{H}_a, \quad \hat{H}_a = -(\mu/s) \hat{H} \cdot \hat{s}_a, \quad (114.2)</math>
+</div>
+<div data-bbox="139 367 863 439" data-label="Text">
+<p>so that the motion of each of the <math>2s</math> "particles" is determined independently of the others. When this has been done, we need only reintroduce the components of an arbitrary symmetrical spinor of rank <math>2s</math> in place of the products of components of <math>2s</math> spinors of rank one.</p>
+</div>
+<div data-bbox="437 468 560 481" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="139 484 863 526" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the spin wave function for a neutral particle of spin <math>\frac{1}{2}</math>, in a uniform magnetic field which is constant in direction but varies in absolute magnitude according to an arbitrary law <math>H = H(t)</math>.</p>
+</div>
+<div data-bbox="156 528 753 544" data-label="Text">
+<p><b>SOLUTION.</b> The wave function is a spinor <math>\psi^\mu</math> satisfying the wave equation</p>
+</div>
+<div data-bbox="424 555 863 570" data-label="Equation-Block">
+<math display="block">i\hbar \partial \psi_i / \partial t = -2\mu H \cdot \hat{s} \psi_i. \quad (1)</math>
+</div>
+<div data-bbox="139 583 862 611" data-label="Text">
+<p>Taking the direction of the field as the <math>z</math>-axis, we can write this equation in spinor components:</p>
+</div>
+<div data-bbox="336 620 665 638" data-label="Equation-Block">
+<math display="block">i\hbar \partial \psi_1 / \partial t = -\mu H \psi_1, \quad i\hbar \partial \psi_2 / \partial t = \mu H \psi_2.</math>
+</div>
+<div data-bbox="139 648 193 662" data-label="Text">
+<p>Hence</p>
+</div>
+<div data-bbox="334 668 683 686" data-label="Equation-Block">
+<math display="block">\psi^1 = c_1 e^{i(\mu/\hbar) \int H a t}, \quad \psi^2 = c_2 e^{-i(\mu/\hbar) \int H a t}.</math>
+</div>
+<div data-bbox="139 698 860 728" data-label="Text">
+<p>The constants <math>c_1, c_2</math> must be determined from the initial conditions and from the normalization condition <math>|\psi^1|^2 + |\psi^2|^2 = 1</math>.</p>
+</div>
+<div data-bbox="139 741 862 784" data-label="Text">
+<p><b>PROBLEM 2.</b> The same as Problem 1, but for a uniform magnetic field constant in absolute magnitude, whose direction rotates uniformly, with angular velocity <math>\omega</math>, around the <math>z</math>-axis and at an angle <math>\theta</math> to it.</p>
+</div>
+<div data-bbox="156 786 571 801" data-label="Text">
+<p><b>SOLUTION.</b> The magnetic field has the components</p>
+</div>
+<div data-bbox="257 808 750 824" data-label="Equation-Block">
+<math display="block">H_z = H \sin \theta \cos \omega t, \quad H_y = H \sin \theta \sin \omega t, \quad H_z = H \cos \theta,</math>
+</div>
+<div data-bbox="139 836 864 906" data-label="Footnote">
+<p>† These arguments can also be applied to the case where any particle (charged or not) moves in a non-uniform magnetic field, if its motion can be regarded as quasi-classical. The magnetic field, which varies as the particle moves along its path, can then be regarded simply as a function of time, and we can apply the same equations to the variation of the spin wave function.</p>
+</div>

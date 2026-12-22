@@ -1,0 +1,67 @@
+<div data-bbox="135 63 173 80" data-label="Page-Header">594</div>
+<div data-bbox="417 61 576 78" data-label="Page-Header">Elastic Collisions</div>
+<div data-bbox="810 61 861 78" data-label="Page-Header">§141</div>
+<div data-bbox="241 80 866 130" data-label="Equation-Block">
+<math display="block">f(\mu) = \frac{1}{2ik} \sum_{l=0}^{\infty} (2l+1)[S(l, E) - 1]P_l(\mu), \mu = \cos \theta. \quad (141.14)</math>
+</div>
+<div data-bbox="134 136 864 192" data-label="Text">
+<p>To obtain this, we must first define the functions <math>P_l(\mu)</math> not only for integral <math>l \geq 0</math> but also for complex <math>l</math>. This can be done by taking <math>P_l(\mu)</math> as the solution of equation (c.2):</p>
+</div>
+<div data-bbox="290 192 866 212" data-label="Equation-Block">
+<math display="block">(1 - \mu^2)P_l''(\mu) - 2\mu P_l'(\mu) + l(l+1)P_l(\mu) = 0 \quad (141.15)</math>
+</div>
+<div data-bbox="137 217 866 253" data-label="Text">
+<p>with the boundary condition <math>P_l(1) = 1</math>. The <math>P_l(\mu)</math> thus defined as a function of <math>l</math> has no singularities for finite values of <math>l</math>. <math>\dagger</math></p>
+</div>
+<div data-bbox="160 253 753 271" data-label="Text">
+<p>It is easily seen that the series (141.14) is equal to the integral</p>
+</div>
+<div data-bbox="299 274 868 322" data-label="Equation-Block">
+<math display="block">f(\mu) = \frac{1}{4k} \int_{\mathcal{C}} \frac{2l+1}{\sin \pi l} [S(l, E) - 1]P_l(-\mu) dl, \quad (141.16)</math>
+</div>
+<div data-bbox="139 326 868 363" data-label="Text">
+<p>taken along a contour <math>C</math> that passes in a negative direction (clockwise) round all the points <math>l = 0, 1, 2, \dots</math> on the real axis and is closed at infinity:</p>
+</div>
+<div data-bbox="179 368 832 412" data-label="Image"><img/></div>
+<div data-bbox="139 423 870 531" data-label="Text">
+<p>All the poles <math>l = \alpha_1, \alpha_2, \dots</math> of the function <math>S(l, E)</math> (which are not on the real axis if <math>E &gt; 0</math>) must remain outside the contour <math>C</math>. The integral (141.16) reduces to <math>-2\pi i</math> times the sum of the residues of the integrand at the points <math>l = 0, 1, 2, \dots</math>, which are poles of the function <math>1/\sin \pi l</math>, and the residues of this function itself are <math>(-1)^l/\pi</math>. Since for integral <math>l</math> we have <math>P_l(-\mu) = (-1)^l P_l(\mu)</math>, we arrive at (141.14) from (141.16). <math>\ddagger</math></p>
+</div>
+<div data-bbox="449 546 555 560" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="159 563 866 579" data-label="Text">
+<p>Show that the phase shifts corresponding to successive integral values of <math>l</math> satisfy the inequality</p>
+</div>
+<div data-bbox="420 580 583 597" data-label="Equation-Block">
+<math display="block">\delta_{l+1}(E) - \delta_l(E) &lt; \frac{1}{2}\pi.</math>
+</div>
+<div data-bbox="143 600 867 627" data-label="Text">
+<p><b>SOLUTION.</b> We will regard <math>l</math> as a continuous real variable, and differentiate (32.10) with respect to it:</p>
+</div>
+<div data-bbox="315 628 688 662" data-label="Equation-Block">
+<math display="block">\frac{\partial \chi''}{\partial l} + \left[ \frac{2m}{\hbar^2} (E - U) - \frac{l(l+1)}{r^2} \right] \frac{\partial \chi}{\partial l} = (2l+1)\chi/r^2.</math>
+</div>
+<div data-bbox="143 666 780 682" data-label="Text">
+<p>Multiplication of this by <math>\chi</math> and the original equation by <math>\partial\chi/\partial l</math>, and subtraction, gives</p>
+</div>
+<div data-bbox="368 682 637 697" data-label="Equation-Block">
+<math display="block">[\chi\partial\chi'/\partial l - \chi'\partial\chi/\partial l]' = (2l+1)\chi^2/r^2.</math>
+</div>
+<div data-bbox="143 698 866 728" data-label="Text">
+<p>We integrate this over <math>r</math> from 0 to <math>\infty</math>. For <math>r = 0</math> the expression in the square brackets is zero, and for <math>r \rightarrow \infty</math> we can use for <math>\chi</math> the asymptotic expression (33.20). The result is</p>
+</div>
+<div data-bbox="342 728 663 775" data-label="Equation-Block">
+<math display="block">4k \left( \frac{1}{2}\pi - \partial\delta_l/\partial l \right) = (2l+1) \int_0^{\infty} (\chi^2/r^2) dr &gt; 0,</math>
+</div>
+<div data-bbox="143 775 866 819" data-label="Text">
+<p>so that <math>\partial\delta_l/\partial l &lt; \frac{1}{2}\pi</math>. Integration over <math>l</math> from <math>l</math> to <math>l+1</math> gives the required inequality. Together with (133.17), it shows that the number <math>n_l</math> of discrete levels does not increase with <math>l</math>. As <math>E \rightarrow \infty</math> and the Born approximation becomes valid, the scattering phases tend to zero, so that <math>\delta_l(\infty) = 0</math>. Then</p>
+</div>
+<div data-bbox="313 820 702 837" data-label="Equation-Block">
+<math display="block">n_{l+1} - n_l = (1/\pi) [\delta_{l+1}(0) - \delta_l(0)] &lt; \frac{1}{2}, \quad n_{l+1} - n_l \leq 0.</math>
+</div>
+<div data-bbox="165 852 874 882" data-label="Footnote">
+<p><math>\dagger</math> By comparison of (141.15) with (e.2) we can express <math>P_l(\mu)</math> as a hypergeometric function: <math>P_l(\mu) = F(-l, l+1, 1; \frac{1}{2} - \frac{1}{2}\mu)</math>.</p>
+</div>
+<div data-bbox="147 879 874 907" data-label="Footnote">
+<p><math>\ddagger</math> A more detailed account of the ideas discussed in this section (for non-relativistic theory) is given in the book by de Alfaro and Regge quoted in §123.</p>
+</div>

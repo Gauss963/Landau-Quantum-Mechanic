@@ -1,0 +1,57 @@
+<div data-bbox="135 63 173 80" data-label="Page-Header">544</div>
+<div data-bbox="414 63 574 80" data-label="Page-Header">Elastic Collisions</div>
+<div data-bbox="805 63 856 81" data-label="Page-Header">§131</div>
+<div data-bbox="134 88 858 117" data-label="Text">
+<p>Substituting in (131.7) and making an obvious change of variable in the integral, we obtain for the scattering amplitude at zero angle</p>
+</div>
+<div data-bbox="368 131 627 167" data-label="Equation-Block">
+<math display="block">f(0) = -\frac{1}{2} i k a^2 \int_0^{\infty} (e^{-iu} - 1) du/u,</math>
+</div>
+<div data-bbox="134 180 588 196" data-label="Text">
+<p>where again <math>\nu = U_{\sigma a}/\hbar \nu</math>. Hence the total cross-section is</p>
+</div>
+<div data-bbox="388 211 607 247" data-label="Equation-Block">
+<math display="block">\sigma = 2\pi a^2 \int_0^{\infty} (1 - \cos u) du/u.</math>
+</div>
+<div data-bbox="133 268 858 323" data-label="Text">
+<p>For <math>\nu \ll 1</math> the integrand is <math>\frac{1}{2}u</math> and the cross-section <math>\sigma = \frac{1}{2}\pi a^2 \nu^2</math>, in accordance with the result of §126, Problem 2 (for <math>ka \gg 1</math>). For <math>\nu \gg 1</math>, we write the integrand as <math>(1 - e^{-\lambda u} \cos u)/u</math> with a small parameter <math>\lambda</math>, which afterwards is made to tend to zero. Integration by parts then gives</p>
+</div>
+<div data-bbox="305 327 683 402" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_0^{\infty} (1 - \cos u) du/u &amp;\approx \log(\nu \sqrt{\pi}) - \int_0^{\infty} \log u \sin u du \\ &amp;= \log(\nu \sqrt{\pi}) + C, \end{aligned}</math>
+</div>
+<div data-bbox="134 415 410 430" data-label="Text">
+<p>where <math>C</math> is Euler's constant. Thus</p>
+</div>
+<div data-bbox="377 445 613 461" data-label="Equation-Block">
+<math display="block">\sigma = 2\pi a^2 \log(\nu \sqrt{\pi e C}) \text{ for } \nu \gg 1.</math>
+</div>
+<div data-bbox="134 479 860 521" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the cross-section for small-angle scattering of electrons in a magnetic field concentrated in a cylindrical region of radius <math>a</math> (Y. Aharonov and D. Bohm 1959).</p>
+</div>
+<div data-bbox="134 525 860 581" data-label="Text">
+<p><b>SOLUTION.</b> Let the magnetic field be along the <math>y</math>-axis, which is also the axis of the cylindrical region, and let the direction of incidence of the electrons be taken as the <math>x</math>-axis. Then the scattering is independent of the coordinate <math>y</math>, and we can consider a two-dimensional problem in the <math>xz</math>-plane.</p>
+</div>
+<div data-bbox="153 580 804 595" data-label="Text">
+<p>Outside the cylindrical region, the field <math>H = 0</math>, but the vector potential is not zero:</p>
+</div>
+<div data-bbox="438 612 860 629" data-label="Equation-Block">
+<math display="block">\mathbf{A} = (\Phi/2\pi) \nabla \phi, \quad (1)</math>
+</div>
+<div data-bbox="134 645 860 674" data-label="Text">
+<p>where <math>\phi</math> is the polar angle in the <math>xz</math>-plane and <math>\Phi</math> the magnetic flux; for, integrating over the area of a circle (with radius <math>r &gt; a</math>) in this plane, we have</p>
+</div>
+<div data-bbox="332 690 647 708" data-label="Equation-Block">
+<math display="block">\int H dx dz = \oint \mathbf{A} \cdot d\mathbf{l} = [\Phi \phi/2\pi] \frac{\partial^2 \pi}{\partial z^2} = \Phi.</math>
+</div>
+<div data-bbox="134 723 858 751" data-label="Text">
+<p>The potential (1) changes the phase of the electron wave function (plane wave); according to (111.9), we have</p>
+</div>
+<div data-bbox="399 766 862 783" data-label="Equation-Block">
+<math display="block">\psi = e^{ikz} \exp(ie\Phi\phi/2\pi kc). \quad (2)</math>
+</div>
+<div data-bbox="134 796 864 877" data-label="Text">
+<p>This expression, however, is inapplicable in a narrow region along the half-axis <math>z &gt; 0</math>, since the motion of the particles that have passed through the field region is perturbed by the field. This explains the apparent non-uniqueness of the function (2) when the angle <math>\phi</math> increases by <math>2\pi</math> as we pass round the origin. In reality, there is a cut (of finite width) near the half-axis <math>z &gt; 0</math>, resulting from the invalidity of formulas (2); on the two sides of the cut, <math>\phi</math> has values differing by <math>2\pi</math>, for example <math>\mp\pi</math>.</p>
+</div>
+<div data-bbox="134 876 860 906" data-label="Text">
+<p>For scattering at small angles <math>\theta</math> with a small momentum transfer <math>q \approx k\theta</math> (<math>qa \ll 1</math>, <math>\theta \ll 1</math>), transverse distances <math>x \sim 1/q \gg a</math> are important, and the width of the cut may be neglected.</p>
+</div>

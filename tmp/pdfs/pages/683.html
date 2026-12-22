@@ -1,0 +1,45 @@
+<div data-bbox="134 62 173 79" data-label="Page-Header">666</div>
+<div data-bbox="379 62 620 81" data-label="Page-Header">Mathematical Appendices</div>
+<div data-bbox="839 62 865 80" data-label="Page-Header">§f</div>
+<div data-bbox="140 86 864 121" data-label="Section-Header">
+<h3>§f. The calculation of integrals containing confluent hypergeometric functions</h3>
+</div>
+<div data-bbox="162 127 530 145" data-label="Text">
+<p>Let us consider an integral of the form</p>
+</div>
+<div data-bbox="356 153 866 210" data-label="Equation-Block">
+<math display="block">J_{\alpha\gamma}^\nu = \int_0^\infty e^{-\lambda z z^\nu} F(\alpha, \gamma, kz) dz. \quad (\text{f.1})</math>
+</div>
+<div data-bbox="142 222 869 294" data-label="Text">
+<p>We assume that it converges. If this is so we must have <math>\text{re } \nu &gt; -1</math> and <math>\text{re } \lambda &gt; |\text{re } k|</math>; if <math>\alpha</math> is a negative integer, the latter condition can be replaced by <math>\text{re } \lambda &gt; 0</math>. Using for <math>F(\alpha, \gamma, kz)</math> the integral representation (d.9) and effecting the integration over <math>z</math> under the contour integral, we have</p>
+</div>
+<div data-bbox="204 310 787 469" data-label="Equation-Block">
+<math display="block">\begin{aligned} J_{\alpha\gamma}^\nu &amp;= -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha)\Gamma(\gamma)}{\Gamma(\gamma-\alpha)} \oint_{C'} \int_0^\infty e^{-(\lambda-kt)z} z^\nu (-t)^{\alpha-1} (1-t)^{\gamma-\alpha-1} dt dz \\ &amp;= -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha)\Gamma(\gamma)}{\Gamma(\gamma-\alpha)} \lambda^{-\nu-1} \Gamma(\nu+1) \times \\ &amp;\quad \times \oint_{C'} (-t)^{\alpha-1} (1-t)^{\gamma-\alpha-1} (1-kt/\lambda)^{-\nu-1} dt. \end{aligned}</math>
+</div>
+<div data-bbox="142 479 412 500" data-label="Text">
+<p>Using (e.3), we have finally</p>
+</div>
+<div data-bbox="340 506 866 526" data-label="Equation-Block">
+<math display="block">J_{\alpha\gamma}^\nu = \Gamma(\nu+1) \lambda^{-\nu-1} F(\alpha, \nu+1, \gamma, k/\lambda). \quad (\text{f.2})</math>
+</div>
+<div data-bbox="142 531 867 571" data-label="Text">
+<p>In the cases where the function <math>F(\alpha, \nu+1, \gamma, k/\lambda)</math> reduces to a polynomial, we have for the integral <math>J_{\alpha\gamma}^\nu</math> an expression in terms of elementary functions:</p>
+</div>
+<div data-bbox="309 578 867 615" data-label="Equation-Block">
+<math display="block">J_{\alpha\gamma}^{\gamma+n-1} = (-1)^n \Gamma(\gamma) \frac{d^n}{d\lambda^n} [\lambda^{\alpha-\gamma} (\lambda-k)^{-\alpha}], \quad (\text{f.3})</math>
+</div>
+<div data-bbox="240 635 867 678" data-label="Equation-Block">
+<math display="block">J_{-n,\gamma}^\nu = (-1)^n \frac{\Gamma(\nu+1)(\lambda-k)^{\gamma+n-\nu-1}}{\gamma(\gamma+1) \dots (\gamma+n-1)} \frac{d^n}{d\lambda^n} [\lambda^{-\nu-1} (\lambda-k)^{\nu-\gamma+1}], \quad (\text{f.4})</math>
+</div>
+<div data-bbox="142 693 867 781" data-label="Equation-Block">
+<math display="block">\begin{aligned} J_{\alpha m}^n &amp;= \frac{(-1)^{m-n}}{k^{m-1}(1-\alpha)(2-\alpha) \dots (m-1-\alpha)} \left\{ -(m-1)! \frac{d^n}{d\lambda^n} [\lambda^{\alpha-1} (\lambda-k)^{m-\alpha-1}] + \right. \\ &amp;\quad \left. + n! (m-n-1) \dots (m-1) \lambda^{\alpha-n-1} (\lambda-k)^{-1+m-n-\alpha} \frac{d^{m-n-2}}{d\lambda^{m-n-2}} [\lambda^{m-\alpha-1} (\lambda-k)^{\alpha-1}] \right\}; \quad (\text{f.5}) \end{aligned}</math>
+</div>
+<div data-bbox="142 794 553 813" data-label="Text">
+<p>here <math>m, n</math> are integers, with <math>0 \leq n &lt; m-2</math>.</p>
+</div>
+<div data-bbox="164 811 482 830" data-label="Text">
+<p>Next, let us calculate the integral</p>
+</div>
+<div data-bbox="347 841 866 897" data-label="Equation-Block">
+<math display="block">J_\nu = \int_0^\infty e^{-kz z^\nu-1} [F(-n, \gamma, kz)]^2 dz, \quad (\text{f.6})</math>
+</div>
