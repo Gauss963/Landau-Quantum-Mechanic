@@ -48,4 +48,29 @@ edit(109,(r'\underline{l} \cdot',r'\hat l_-'),(r'\underline{l}',r'\hat l_-'),(r'
 edit(110,(r'operators $f$ and $L_+$',r'operators $\hat f$ and $\hat L_+$'),(r'fL_+ - L_+f',r'\hat f\hat L_+ - \hat L_+\hat f'),('operators $L_i',r'operators $\hat L_i'),(r'\{L_i',r'\{\hat L_i'),(r'\hat{A}_i$, we',r'\hat{A}_k$, we'),(r'\hat{A}_i$. The',r'\hat{A}_l$. The'))
 edit(117,(r'\left.\vphantom{\begin{matrix}1\\2\\3\end{matrix}}\right\}',r'\Bigg\}'))
 
+
+edit(111,('operator $A_z$',r'operator $\hat A_z$'),(r'\begin{array}{ll}',r'\begin{array}{ll}'),(r'\rangle, \\',r'\rangle, \\[5pt]'),(r'& = \sqrt',r'& = \displaystyle\sqrt'),(r'& = \frac',r'& = \displaystyle\frac'))
+line(257,r'\[\hat{\mathbf A}\cdot\hat{\mathbf B}=\tfrac12(\hat A_+\hat B_-+\hat A_-\hat B_+)+\hat A_z\hat B_z.\tag{29.11}\]')
+edit(112,(r"\sum_{n,L'}",r"\sum_{n'',L''}"),(r'A \cdot B',r'\mathbf A\cdot\mathbf B'),(r'quantities $A$ and $B$',r'quantities $\mathbf A$ and $\mathbf B$'),(r'\hat{A} \cdot \hat{B}',r'\hat{\mathbf A}\cdot\hat{\mathbf B}'),('vector $L$ itself',r'vector $\mathbf L$ itself'),('unit vector $n$',r'unit vector $\mathbf n$'))
+for n in (111,112,113):pages[n]=re.sub(r'\| ([ABLn]) \|',r'\\Vert \1 \\Vert',pages[n])
+line(278,r'\[\overline{n_i n_k} - \tfrac13 \delta_{ik} = a[\hat l_i\hat l_k + \hat l_k\hat l_i-\tfrac23\delta_{ik}\,l(l+1)];\]')
+line(280,r'''\[\begin{aligned}
+\hat l_i\hat l_k\hat l_i\hat l_k &= \hat l_i\hat l_i\hat l_k\hat l_k -\ii e_{ikl}\hat l_i\hat l_l\hat l_k\\
+&=(\hat{\mathbf l}^2)^2-\tfrac12\ii e_{ikl}\hat l_i(\hat l_l\hat l_k-\hat l_k\hat l_l)\\
+&=(\hat{\mathbf l}^2)^2+\tfrac12 e_{ikl}e_{lkm}\hat l_i\hat l_m\\
+&=(\hat{\mathbf l}^2)^2-\hat{\mathbf l}^2\\
+&=l^2(l+1)^2-l(l+1)
+\end{aligned}\]''')
+edit(113,('= il/',r'= \ii l/'),(r'\frac{1}{2} \delta_{ik}',r'\frac{1}{3} \delta_{ik}'),('where $n$',r'where $\mathbf n$'),('vector $l$',r'vector $\mathbf l$'),(r'vector $n$ is perpendicular to the vector $\hat{l}$ in $\hat{l} = \hat{l} \times \hat{p}$',r'vector $\mathbf n$ is perpendicular to the vector $\hbar\hat{\mathbf l}=\mathbf r\times\hat{\mathbf p}$'),(r'$l_i l_k l_k =',r'$l_i l_i l_k l_k ='),(r'\hat{l}',r'\hat{\mathbf l}'),('e_{ik} i e_{mk}',r'e_{ikl}e_{mkl}'))
+pages[113]=re.sub(r'(?<![\w\\ ])l_([ik])',r'\\hat l_\1',pages[113])
+pages[113]=pages[113].replace(' l_k l_i l_k',r' \hat l_k \hat l_i \hat l_k').replace(' l_i l_k l_k',r' \hat l_i \hat l_k \hat l_k').replace('n_i l_i',r'n_i \hat l_i')
+pages[113]=movenote(pages[113],'evaluation of the integral','By $l-1')
+edit(115,(r'L, \hat{P} - \hat{P}L,',r'\hat L_+ \hat{P} - \hat{P}\hat L_+'),(r'\hat{P}f = -f\hat{P}',r'\hat{P}\hat f = -\hat f\hat{P}'),(r'and $f$ \emph',r'and $\hat f$ \emph'),('scalar $f$ commutes',r'scalar $\hat f$ commutes'),(r'\psi_u^* f \psi_g',r'\psi_u^* \hat f \psi_g'))
+edit(116,(r'\dot{L}',r'\hat{L}'),('$L^2$',r'$\mathbf L^2$'))
+edit(118,(r'\{(L(L+1)',r'\{L(L+1)'),(r'L_2+1))\}',r'L_2+1)\}'))
+
+
+edit(112,(r'\rangle \\ =',r'\rangle &='),(r'\rangle, \\ \langle',r'\rangle, \\[4pt] \langle'))
+edit(117,(r'\Bigg\}',r'\left.\rule[-1.31em]{0pt}{3.22em}\right\}'))
+
 save()

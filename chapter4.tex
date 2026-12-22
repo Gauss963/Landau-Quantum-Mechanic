@@ -243,49 +243,55 @@ The selection rules for the angular momentum component $M$ are different for the
 Moreover, it is possible to determine a general form for the matrix elements of a vector as functions of the number $M$. These important and frequently used formulae are given here, also without proof, since they are actually a particular case of more general relations derived in \S{}107 for any tensor quantities.
 
 The non-zero matrix elements of the quantity $A_z$ are given by the formulae
-\[\left. \begin{array}{ll} \langle n' L M | A_z | n L M \rangle & = \frac{M}{\sqrt{[L(L+1)(2L+1)]}} \langle n' L | A | n L \rangle, \\ \langle n' L M | A_z | n, L-1, M \rangle & = \sqrt{\frac{L^2 - M^2}{L(2L-1)(2L+1)}} \langle n' L | A | n, L-1 \rangle, \\ \langle n', L-1, M | A_z | n L M \rangle & = \sqrt{\frac{L^2 - M^2}{L(2L-1)(2L+1)}} \langle n', L-1 | A | n L \rangle. \end{array} \right\}\tag{29.7}\]
-Here the symbol $\langle n' L | A | n L \rangle$ denotes a \emph{reduced matrix element}, a quantity independent of the quantum number $M$.\fn{The appearance in formulae (29.7) and (29.9) of denominators which depend on $L$ is in accordance with the general notation used in \S{}107. The convenience of these denominators is shown, in particular, by the simple form of equation (29.12) for the matrix elements of the scalar product of two vectors.
+\[\left. \begin{array}{ll} \langle n' L M | A_z | n L M \rangle & = \displaystyle\frac{M}{\sqrt{[L(L+1)(2L+1)]}} \langle n' L \Vert A \Vert n L \rangle, \\[5pt] \langle n' L M | A_z | n, L-1, M \rangle & = \displaystyle\sqrt{\frac{L^2 - M^2}{L(2L-1)(2L+1)}} \langle n' L \Vert A \Vert n, L-1 \rangle, \\[5pt] \langle n', L-1, M | A_z | n L M \rangle & = \displaystyle\sqrt{\frac{L^2 - M^2}{L(2L-1)(2L+1)}} \langle n', L-1 \Vert A \Vert n L \rangle. \end{array} \right\}\tag{29.7}\]
+Here the symbol $\langle n' L \Vert A \Vert n L \rangle$ denotes a \emph{reduced matrix element}, a quantity independent of the quantum number $M$.\fn{The appearance in formulae (29.7) and (29.9) of denominators which depend on $L$ is in accordance with the general notation used in \S{}107. The convenience of these denominators is shown, in particular, by the simple form of equation (29.12) for the matrix elements of the scalar product of two vectors.
 The symbol for the reduced matrix element is to be taken as a whole, in contrast to the matrix element symbol (see the comments following (11.17)).} These matrix elements are related by
-\[\langle n' L | A | n L \rangle = \langle n L | A | n' L \rangle^*,\tag{29.8}\]
-which follows directly from the fact that the operator $A_z$ is Hermitian.
+\[\langle n' L \Vert A \Vert n L \rangle = \langle n L \Vert A \Vert n' L \rangle^*,\tag{29.8}\]
+which follows directly from the fact that the operator $\hat A_z$ is Hermitian.
 
 The matrix elements of the quantities $A_-$ and $A_+$ are also determined by
 % Source PDF 112
 \origpage{95}%
 the reduced matrix elements. The non-zero matrix elements of $A_-$ are
-\[\left. \begin{aligned} \langle n', L, M-1 | A_- | nLM \rangle \\ = \sqrt{\frac{(L-M+1)(L+M)}{L(L+1)(2L+1)}} \langle n'L | A | nL \rangle, \\ \langle n', L, M-1 | A_- | n, L-1, M \rangle \\ = \sqrt{\frac{(L-M+1)(L-M)}{L(2L-1)(2L+1)}} \langle n'L | A | n, L-1 \rangle, \\ \langle n', L-1, M-1 | A_- | nLM \rangle \\ = -\sqrt{\frac{(L+M-1)(L+M)}{L(2L-1)(2L+1)}} \langle n', L-1 | A | nL \rangle. \end{aligned} \right\}\tag{29.9}\]
+\[\left. \begin{aligned} \langle n', L, M-1 | A_- | nLM \rangle &= \sqrt{\frac{(L-M+1)(L+M)}{L(L+1)(2L+1)}} \langle n'L \Vert A \Vert nL \rangle, \\[4pt] \langle n', L, M-1 | A_- | n, L-1, M \rangle &= \sqrt{\frac{(L-M+1)(L-M)}{L(2L-1)(2L+1)}} \langle n'L \Vert A \Vert n, L-1 \rangle, \\[4pt] \langle n', L-1, M-1 | A_- | nLM \rangle &= -\sqrt{\frac{(L+M-1)(L+M)}{L(2L-1)(2L+1)}} \langle n', L-1 \Vert A \Vert nL \rangle. \end{aligned} \right\}\tag{29.9}\]
 The matrix elements of $A_+$ need not be written out separately: since $A_x$ and $A_y$ are real we have
 \[\langle n'L'M' | A_+ | nLM \rangle = \langle nLM | A_- | n'L'M' \rangle^*.\tag{29.10}\]
-There is a formula which expresses the matrix elements of the scalar $A \cdot B$ in terms of the reduced matrix elements of the two vector quantities $A$ and $B$. The calculation is conveniently carried out by writing the operator $\hat{A} \cdot \hat{B}$ in the form
-\[\hat{A} \cdot \hat{B} = \frac{1}{2}(A_+ \hat{B}_- + A_- \hat{B}_+) + A_z \hat{B}_z.\tag{29.11}\]
-The matrix of $A \cdot B$ (like that of any scalar) is diagonal with respect to $L$ and $M$. A calculation by means of formulae (29.7)--(29.9) gives the result
-\[\langle n'LM | A \cdot B | nLM \rangle = \frac{1}{2L+1} \sum_{n,L'} \langle n'L | A | n''L'' \rangle \langle n''L'' | B | nL \rangle,\tag{29.12}\]
+There is a formula which expresses the matrix elements of the scalar $\mathbf A\cdot\mathbf B$ in terms of the reduced matrix elements of the two vector quantities $\mathbf A$ and $\mathbf B$. The calculation is conveniently carried out by writing the operator $\hat{\mathbf A}\cdot\hat{\mathbf B}$ in the form
+\[\hat{\mathbf A}\cdot\hat{\mathbf B}=\tfrac12(\hat A_+\hat B_-+\hat A_-\hat B_+)+\hat A_z\hat B_z.\tag{29.11}\]
+The matrix of $\mathbf A\cdot\mathbf B$ (like that of any scalar) is diagonal with respect to $L$ and $M$. A calculation by means of formulae (29.7)--(29.9) gives the result
+\[\langle n'LM | \mathbf A\cdot\mathbf B | nLM \rangle = \frac{1}{2L+1} \sum_{n'',L''} \langle n'L \Vert A \Vert n''L'' \rangle \langle n''L'' \Vert B \Vert nL \rangle,\tag{29.12}\]
 where $L''$ takes the values $L, L \pm 1$.
 
-For reference, we shall give the reduced matrix elements for the vector $L$ itself. A comparison of (29.9) and (27.12) shows that
-\[\left. \begin{aligned} \langle L | L | L \rangle &= \sqrt{[L(L+1)(2L+1)]}, \\ \langle L-1 | L | L \rangle &= \langle L | L | L-1 \rangle = 0. \end{aligned} \right\}\tag{29.13}\]
-A quantity that often occurs in applications is the unit vector $n$ along the radius vector of the particle. Its reduced matrix elements can be calculated
+For reference, we shall give the reduced matrix elements for the vector $\mathbf L$ itself. A comparison of (29.9) and (27.12) shows that
+\[\left. \begin{aligned} \langle L \Vert L \Vert L \rangle &= \sqrt{[L(L+1)(2L+1)]}, \\ \langle L-1 \Vert L \Vert L \rangle &= \langle L \Vert L \Vert L-1 \rangle = 0. \end{aligned} \right\}\tag{29.13}\]
+A quantity that often occurs in applications is the unit vector $\mathbf n$ along the radius vector of the particle. Its reduced matrix elements can be calculated
 % Source PDF 113
 \origpage{96}%
 by finding, for example, the matrix elements of $n_z = \cos \theta$ for a zero angular-momentum component, $m = 0$;
 \[\langle l-1, 0 | n_z | l0 \rangle = \int_0^\pi \Theta_{l-1,0}^* \cos \theta \cdot \Theta_{l0} \sin \theta \dd \theta,\]
-with the functions $\Theta_{l0}$ given by (28.11). The evaluation of the integral gives
-\[\langle l-1, 0 | n_z | l0 \rangle = il/\sqrt{[(2l-1)(2l+1)]}.\]
+with the functions $\Theta_{l0}$ given by (28.11). The evaluation of the integral\fn{By $l-1$ times integrating by parts with $\dd \cos \theta$; the general formula for integrals of this type is (107.14).} gives
+\[\langle l-1, 0 | n_z | l0 \rangle = \ii l/\sqrt{[(2l-1)(2l+1)]}.\]
 The matrix elements for transitions $l \rightarrow l$ are zero (as for any polar vector of an individual particle; see (30.8) below). Comparison with (29.7) then gives
-\[\left. \begin{aligned} \langle l-1 | n | l \rangle &= -\langle l | n | l-1 \rangle = \ii \sqrt{l}, \\ \langle l | n | l \rangle &= 0. \end{aligned} \right\}\tag{29.14}\]
+\[\left. \begin{aligned} \langle l-1 \Vert n \Vert l \rangle &= -\langle l \Vert n \Vert l-1 \rangle = \ii \sqrt{l}, \\ \langle l \Vert n \Vert l \rangle &= 0. \end{aligned} \right\}\tag{29.14}\]
 \par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
 
-Average the tensor $n_i n_k - \frac{1}{2} \delta_{ik}$ (where $n$ is a unit vector along the radius vector of a particle) over a state where the magnitude but not the direction of the vector $l$ is given (i.e.~$l_z$ is indeterminate).
+Average the tensor $n_i n_k - \frac{1}{3} \delta_{ik}$ (where $\mathbf n$ is a unit vector along the radius vector of a particle) over a state where the magnitude but not the direction of the vector $\mathbf l$ is given (i.e.~$l_z$ is indeterminate).
 
-\solution The required mean value is an operator which can be expressed in terms of the operator $\hat{l}$ alone. We seek it in the form
-\[\bar{n}_i \bar{n}_k - \frac{1}{2} \delta_{ik} = a[l_i l_k + l_k l_i - \frac{1}{2} \delta_{ik} l(l+1)];\]
-this is the most general symmetrical tensor of rank two with zero trace that can be formed from the components of $\hat{l}$. To determine the constant $a$ we multiply this equation on the left by $l_i$ and on the right by $l_k$ (summing over $i$ and $k$). Since the vector $n$ is perpendicular to the vector $\hat{l}$ in $\hat{l} = \hat{l} \times \hat{p}$, we have $n_i l_i = 0$. The product $l_i l_k l_k = (\hat{l}^2)^2$ is replaced by its eigenvalue $l^2(l+1)^2$, and the product $l_i l_k l_i l_k$ is transformed by means of the commutation relations (26.7) as follows:
-\[\begin{aligned} l_i l_k l_i l_k &= l_i l_k l_k - i e_{ik} l_i l_k l_k \\ &= (\hat{l}^2)^2 - \frac{1}{2} i e_{ik} l_i (l_i l_k - l_k l_i) \\ &= (\hat{l}^2)^2 + \frac{1}{2} e_{ik} i e_{ik} l_i l_k \\ &= (\hat{l}^2)^2 - \hat{l}^2 \\ &= l^2(l+1)^2 - l(l+1) \end{aligned}\]
-(using the fact that $e_{ik} i e_{mk} = 2\delta_{im}$). After a simple reduction we obtain the result
+\solution The required mean value is an operator which can be expressed in terms of the operator $\hat{\mathbf l}$ alone. We seek it in the form
+\[\overline{n_i n_k} - \tfrac13 \delta_{ik} = a[\hat l_i\hat l_k + \hat l_k\hat l_i-\tfrac23\delta_{ik}\,l(l+1)];\]
+this is the most general symmetrical tensor of rank two with zero trace that can be formed from the components of $\hat{\mathbf l}$. To determine the constant $a$ we multiply this equation on the left by $\hat l_i$ and on the right by $\hat l_k$ (summing over $i$ and $k$). Since the vector $\mathbf n$ is perpendicular to the vector $\hbar\hat{\mathbf l}=\mathbf r\times\hat{\mathbf p}$, we have $n_i \hat l_i = 0$. The product $\hat l_i \hat l_i \hat l_k \hat l_k = (\hat{\mathbf l}^2)^2$ is replaced by its eigenvalue $l^2(l+1)^2$, and the product $\hat l_i \hat l_k \hat l_i \hat l_k$ is transformed by means of the commutation relations (26.7) as follows:
+\[\begin{aligned}
+\hat l_i\hat l_k\hat l_i\hat l_k &= \hat l_i\hat l_i\hat l_k\hat l_k -\ii e_{ikl}\hat l_i\hat l_l\hat l_k\\
+&=(\hat{\mathbf l}^2)^2-\tfrac12\ii e_{ikl}\hat l_i(\hat l_l\hat l_k-\hat l_k\hat l_l)\\
+&=(\hat{\mathbf l}^2)^2+\tfrac12 e_{ikl}e_{lkm}\hat l_i\hat l_m\\
+&=(\hat{\mathbf l}^2)^2-\hat{\mathbf l}^2\\
+&=l^2(l+1)^2-l(l+1)
+\end{aligned}\]
+(using the fact that $e_{ikl}e_{mkl} = 2\delta_{im}$). After a simple reduction we obtain the result
 \[a = -1/(2l-1)(2l+3).\]
 \section{Parity of a state}
 
-Besides the parallel displacements and rotations of the coordinate system, the invariance under which represents the homogeneity and isotropy of space\fn{By $l-1$ times integrating by parts with $\dd \cos \theta$; the general formula for integrals of this type is (107.14).}
+Besides the parallel displacements and rotations of the coordinate system, the invariance under which represents the homogeneity and isotropy of space
 
 % Source PDF 114
 \origpage{97}%
@@ -304,11 +310,11 @@ The invariance of the Hamiltonian under inversion (i.e.~the fact that the operat
 The angular momentum operator also is invariant under inversion, which changes the sign of the coordinates and of the operators of differentiation with respect to them; the operator (26.2) thus remains unaltered. In other words, the inversion operator commutes with the angular momentum operator, and this means that the system can have a definite parity simultaneously with definite values of the angular momentum $L$ and its component $M$. All states that differ only in the value of $M$ have the same parity; this is evident because the properties of a closed system are independent of its orientation in space,
 % Source PDF 115
 \origpage{98}%
-and it can be formally demonstrated from the commutation rule $L, \hat{P} - \hat{P}L, = 0$ by the same method as in deriving (29.3) from (29.2).
+and it can be formally demonstrated from the commutation rule $\hat L_+ \hat{P} - \hat{P}\hat L_+ = 0$ by the same method as in deriving (29.3) from (29.2).
 
-There are specific \emph{parity selection rules} for the matrix elements of various physical quantities. Let us first consider scalars. Here we must distinguish \emph{true scalars}, which are unchanged by inversion, from \emph{pseudoscalars}, which change sign, for instance the scalar product of an axial and a polar vector. The operator of a true scalar $f$ commutes with $\hat{P}$; hence it follows that, if the matrix of $P$ is diagonal, then the matrix of $f$ is diagonal also as regards the parity suffix, i.e.~the matrix elements are zero except for transitions $g \rightarrow g$ and $u \rightarrow u$ (where $g$ and $u$ denote even and odd states respectively). For the operator of a pseudoscalar quantity, we have $\hat{P}f = -f\hat{P}$; the operators $\hat{P}$ and $f$ \emph{anticommute}. The matrix element of this equation for a transition $g \rightarrow g$ is $P_{gg}f_{gg} = -f_{gg}P_{gg}$, and so $f_{gg} = 0$ since $P_{gg} = 1$. Similarly we find that $f_{uu} = 0$. Thus, in the matrix of a pseudoscalar quantity, only those elements can be different from zero which correspond to transitions with change of parity. The selection rules for the matrix elements of scalars are therefore:
+There are specific \emph{parity selection rules} for the matrix elements of various physical quantities. Let us first consider scalars. Here we must distinguish \emph{true scalars}, which are unchanged by inversion, from \emph{pseudoscalars}, which change sign, for instance the scalar product of an axial and a polar vector. The operator of a true scalar $\hat f$ commutes with $\hat{P}$; hence it follows that, if the matrix of $P$ is diagonal, then the matrix of $f$ is diagonal also as regards the parity suffix, i.e.~the matrix elements are zero except for transitions $g \rightarrow g$ and $u \rightarrow u$ (where $g$ and $u$ denote even and odd states respectively). For the operator of a pseudoscalar quantity, we have $\hat{P}\hat f = -\hat f\hat{P}$; the operators $\hat{P}$ and $\hat f$ \emph{anticommute}. The matrix element of this equation for a transition $g \rightarrow g$ is $P_{gg}f_{gg} = -f_{gg}P_{gg}$, and so $f_{gg} = 0$ since $P_{gg} = 1$. Similarly we find that $f_{uu} = 0$. Thus, in the matrix of a pseudoscalar quantity, only those elements can be different from zero which correspond to transitions with change of parity. The selection rules for the matrix elements of scalars are therefore:
 \[\left. \begin{array}{ll} \text{true scalars} & g \rightarrow g, u \rightarrow u; \\ \text{pseudoscalars} & g \rightarrow u, u \rightarrow g. \end{array} \right\}\tag{30.4}\]
-These rules can also be obtained directly from the definition of the matrix elements. Let us consider, for example, the integral $f_{ug} = \int \psi_u^* f \psi_g \dd q$, where the function $\psi_g$ is even and $\psi_u$ odd. When all the coordinates change sign, the integrand does so if $f$ is a true scalar; on the other hand, the integral taken over all space cannot change when the variables of integration are renamed. Hence it follows that $f_{ug} = -f_{ug}$, i.e.~$f_{ug} \equiv 0$.
+These rules can also be obtained directly from the definition of the matrix elements. Let us consider, for example, the integral $f_{ug} = \int \psi_u^* \hat f \psi_g \dd q$, where the function $\psi_g$ is even and $\psi_u$ odd. When all the coordinates change sign, the integrand does so if $f$ is a true scalar; on the other hand, the integral taken over all space cannot change when the variables of integration are renamed. Hence it follows that $f_{ug} = -f_{ug}$, i.e.~$f_{ug} \equiv 0$.
 
 We can similarly derive selection rules for vector quantities. Here it must be recalled that ordinary (polar) vectors change sign on inversion, while axial vectors (such as the angular momentum vector, which is the vector product of the two polar vectors $\mathbf{p}$ and $\mathbf{r}$) are unchanged by inversion. The selection rules are found to be:
 \[\left. \begin{array}{ll} \text{polar vectors} & g \rightarrow u, u \rightarrow g; \\ \text{axial vectors} & g \rightarrow g, u \rightarrow u. \end{array} \right\}\tag{30.5}\]
@@ -327,13 +333,13 @@ A vector physical quantity relating to an individual particle can have non-zero 
 
 Let us consider a system composed of two parts whose interaction is weak. If the interaction is entirely neglected, then for each part the law of conservation of angular momentum holds. The angular momentum $\mathbf{L}$ of the whole system can be regarded as the sum of the angular momenta $\mathbf{L}_1$ and $\mathbf{L}_2$ of its parts. In the next approximation, when the weak interaction is taken into account, $\mathbf{L}_1$ and $\mathbf{L}_2$ are not exactly conserved, but the numbers $L_1$ and $L_2$ which determine their squares remain ``good'' quantum numbers suitable for an approximate description of the state of the system. Regarding the angular momenta in a classical manner, we can say that in this approximation $\mathbf{L}_1$ and $\mathbf{L}_2$ rotate round the direction of $\mathbf{L}$ while remaining unchanged in magnitude.
 
-For such systems the question arises regarding the ``law of addition'' of angular momenta: what are the possible values of $L$ for given values of $L_1$ and $L_2$? The law of addition for the components of angular momentum is evident: since $\dot{L}_z = \dot{L}_{1z} + \dot{L}_{2z}$, it follows that
+For such systems the question arises regarding the ``law of addition'' of angular momenta: what are the possible values of $L$ for given values of $L_1$ and $L_2$? The law of addition for the components of angular momentum is evident: since $\hat{L}_z = \hat{L}_{1z} + \hat{L}_{2z}$, it follows that
 \[M = M_1 + M_2.\tag{31.1}\]
 There is no such simple relation for the operators of the squared angular momenta, however, and to derive their ``law of addition'' we reason as follows.
 
 If we take the quantities $\mathbf{L}_1^2$, $\mathbf{L}_2^2$, $L_{1z}$, $L_{2z}$ as a complete set of physical quantities,\fn{Together with such other quantities as form a complete set when combined with these four. These other quantities play no part in the subsequent discussion, and for brevity we shall ignore them entirely, and conventionally call the above four quantities a complete set.} every state will be determined by the values of the numbers $L_1$, $L_2$, $M_1$, $M_2$. For given $L_1$ and $L_2$, the numbers $M_1$ and $M_2$ take $(2L_1 + 1)$ and $(2L_2 + 1)$ different values respectively, so that there are altogether $(2L_1 + 1)(2L_2 + 1)$ different states with the same $L_1$ and $L_2$. We denote the wave functions of the states for this representation by $\phi_{L_1, L_2, M_1, M_2}$.
 
-Instead of the above four quantities, we can take the four quantities $\mathbf{L}_1^2$, $\mathbf{L}_2^2$, $L^2$, $L_z$ as a complete set. Then every state is characterized by
+Instead of the above four quantities, we can take the four quantities $\mathbf{L}_1^2$, $\mathbf{L}_2^2$, $\mathbf L^2$, $L_z$ as a complete set. Then every state is characterized by
 % Source PDF 117
 \origpage{100}%
 the values of the numbers $L_1, L_2, L, M$ (we denote the corresponding wave functions by $\psi_{L_1, L_2, LM}$). For given $L_1$ and $L_2$, there must of course be $(2L_1+1)(2L_2+1)$ different states as before, i.e.~for given $L_1$ and $L_2$ the pair of numbers $L$ and $M$ must take $(2L_1+1)(2L_2+1)$ pairs of values. These values can be determined as follows.
@@ -347,7 +353,7 @@ By adding the various possible values of $M_1$ and $M_2$, we get the correspondi
  L_1 & L_2 && L_1+L_2\\
  L_1 & L_2-1 &\multirow{2}{*}{$\bigg\}$}&\multirow{2}{*}{$L_1+L_2-1$}\\
  L_1-1 &L_2\\
- L_1 &L_2-2 &\multirow{3}{*}{$\Bigg\}$}&\multirow{3}{*}{$L_1+L_2-2$}\\
+ L_1 &L_2-2 &\multirow{3}{*}{$\left.\rule[-1.31em]{0pt}{3.22em}\right\}$}&\multirow{3}{*}{$L_1+L_2-2$}\\
  L_1-1 &L_2-1\\
  L_1-2 &L_2\\
  \vdots&\vdots&&\vdots
@@ -366,9 +372,9 @@ In states with definite values of the angular momenta $L_1, L_2$ and of the
 total angular momentum $L$, the scalar products $\mathbf{L}_1 \cdot \mathbf{L}_2$, $\mathbf{L} \cdot \mathbf{L}_1$ and $\mathbf{L} \cdot \mathbf{L}_2$ also have definite values. These values are easily found. To calculate $\mathbf{L}_1 \cdot \mathbf{L}_2$, we write $\mathbf{L} = \mathbf{L}_1 + \mathbf{L}_2$ or, squaring and transposing,
 \[2\mathbf{L}_1 \cdot \mathbf{L}_2 = \mathbf{L}^2 - \mathbf{L}_1^2 - \mathbf{L}_2^2.\]
 Replacing the operators on the right-hand side of this equation by their eigenvalues, we obtain the eigenvalue of the operator on the left-hand side:
-\[\mathbf{L}_1 \cdot \mathbf{L}_2 = \frac{1}{2}\{(L(L+1) - L_1(L_1+1) - L_2(L_2+1))\}.\tag{31.3}\]
+\[\mathbf{L}_1 \cdot \mathbf{L}_2 = \frac{1}{2}\{L(L+1) - L_1(L_1+1) - L_2(L_2+1)\}.\tag{31.3}\]
 Similarly we find
-\[\mathbf{L} \cdot \mathbf{L}_1 = \frac{1}{2}\{(L(L+1) + L_1(L_1+1) - L_2(L_2+1))\}.\tag{31.4}\]
+\[\mathbf{L} \cdot \mathbf{L}_1 = \frac{1}{2}\{L(L+1) + L_1(L_1+1) - L_2(L_2+1)\}.\tag{31.4}\]
 Let us now determine the ``addition rule for parities''. The wave function $\Psi$ of a system consisting of two independent parts is the product of the wave functions $\Psi_1$ and $\Psi_2$ of these parts. Hence it is clear that if the latter are of the same parity (i.e.~both change sign, or both do not change sign, when the sign of all the coordinates is reversed), then the wave function of the whole system is even. On the other hand, if $\Psi_1$ and $\Psi_2$ are of opposite parity, then the function $\Psi$ is odd. These statements may be written
 \[P = P_1P_2,\tag{31.5}\]
 where $P$ is the parity of the whole system and $P_1, P_2$ those of its parts. This rule can, of course, be generalized at once to the case of a system composed of any number of non-interacting parts.
