@@ -3,7 +3,7 @@
 \origpage{227}%
 \section{The principle of indistinguishability of similar particles}
 
-In classical mechanics, identical particles (electrons, say) do not lose their ``individuality'', despite the identity of their physical properties. For we can imagine the particles at some instant to be ``numbered'', and follow the subsequent motion of each of these in its path; then at any instant the particles can be identified.
+\lead{In} classical mechanics, identical particles (electrons, say) do not lose their ``individuality'', despite the identity of their physical properties. For we can imagine the particles at some instant to be ``numbered'', and follow the subsequent motion of each of these in its path; then at any instant the particles can be identified.
 
 In quantum mechanics the situation is entirely different. We have already mentioned several times that, by virtue of the uncertainty principle, the concept of the path of an electron ceases to have any meaning. If the position of an electron is exactly known at a given instant, its coordinates have no definite values even at the next instant. Hence, by localizing and numbering the electrons at some instant, we make no progress towards identifying them at subsequent instants; if we localize one of the electrons, at some other instant, at some point in space, we cannot say which of the electrons has arrived at this point.
 
@@ -11,7 +11,7 @@ Thus, in quantum mechanics, there is in principle no possibility of separately f
 
 This principle of the \emph{indistinguishability of similar particles}, as it is called, plays a fundamental part in the quantum theory of systems composed of identical particles. Let us start by considering a system of only two particles. Because of the identity of the particles, the states of the system obtained from each other by merely interchanging the two particles must be completely equivalent physically. This means that, as a result of this interchange, the wave function of the system can change only by an unimportant phase factor. Let $\psi(\xi_1, \xi_2)$ be the wave function of the system, $\xi_1$ and $\xi_2$ conventionally denoting the three coordinates and the spin projection for each particle. Then we must have
 \[\psi(\xi_1, \xi_2) = \e^{\ii \alpha} \psi(\xi_2, \xi_1),\]
-where $\alpha$ is some real constant. By repeating the interchange, we return to the original state, while the function $\psi$ is multiplied by $e^{2\ii \alpha}$. Hence it follows that $e^{2\ii \alpha} = 1$, or $\e^{\ii \alpha} = \pm 1$. Thus
+where $\alpha$ is some real constant. By repeating the interchange, we return to the original state, while the function $\psi$ is multiplied by $\e^{2\ii \alpha}$. Hence it follows that $\e^{2\ii \alpha} = 1$, or $\e^{\ii \alpha} = \pm 1$. Thus
 \[\psi(\xi_1, \xi_2) = \pm \psi(\xi_2, \xi_1).\]
 
 % Source PDF 245
@@ -39,8 +39,8 @@ with all possible permutations of the different suffixes $p_1, p_2, \dots$; this
 The factor $1/\sqrt{2}$ is introduced for normalization purposes; all the functions $\psi_1, \psi_2, \dots$ are orthogonal and are supposed normalized.
 
 In the general case of a system containing an arbitrary number $N$ of particles, the normalized wave function is
-\[\psi_{N_1N_2}\dots = \left(\frac{N_1!N_2!\dots}{N!}\right)^{1/2} \Sigma \psi_{p_1}(\xi_1)\psi_{p_2}(\xi_2)\dots\psi_{p_N}(\xi_N),\tag{61.3}\]
-where the sum is taken over all permutations of the different suffixes $p_1, p_2, \dots, p_N$ and the numbers $N_i$ show how many of these suffixes have the same value $i$ (with $\Sigma N_i = N$). In the integration of $|\psi|^2$ over $\xi_1, \xi_2, \dots, \xi_N$, all terms vanish except the squared modulus of each term of the sum;\fn{The integration over $\xi$ is conventionally understood in \S{}63--65 as including integration over the coordinates and summation over $\sigma$.} since the total number of terms in the sum (61.3) is evidently $N!/N_1!N_2!\dots$, the normalization factor in (61.3) is obtained.
+\[\psi_{N_1N_2\dots} = \left(\frac{N_1!N_2!\dots}{N!}\right)^{1/2} \sum \psi_{p_1}(\xi_1)\psi_{p_2}(\xi_2)\dots\psi_{p_N}(\xi_N),\tag{61.3}\]
+where the sum is taken over all permutations of the different suffixes $p_1, p_2, \dots, p_N$ and the numbers $N_i$ show how many of these suffixes have the same value $i$ (with $\sum N_i = N$). In the integration of $|\psi|^2$ over $\xi_1, \xi_2, \dots, \xi_N$, all terms vanish except the squared modulus of each term of the sum;\fn{The integration over $\xi$ is conventionally understood in \S{}63--65 as including integration over the coordinates and summation over $\sigma$.} since the total number of terms in the sum (61.3) is evidently $N!/N_1!N_2!\dots$, the normalization factor in (61.3) is obtained.
 
 For a system of fermions, the wave function $\psi$ is an antisymmetrical combination of the products (61.1). For a system of two particles we have
 \[\psi(\xi_1, \xi_2) = [\psi_{p_1}(\xi_1)\psi_{p_2}(\xi_2) - \psi_{p_1}(\xi_2)\psi_{p_2}(\xi_1)]/\sqrt{2}.\tag{61.4}\]
@@ -48,7 +48,7 @@ For the general case of $N$ particles, the wave function can be written in the
 % Source PDF 247
 \origpage{230}%
 form of a determinant
-\[\psi_{N_1N_2} \dots = \frac{1}{\sqrt{N!}} \begin{vmatrix} \psi_{p_1}(\xi_1) & \psi_{p_1}(\xi_2) & \dots & \psi_{p_1}(\xi_N) \\ \psi_{p_2}(\xi_1) & \psi_{p_2}(\xi_2) & \dots & \psi_{p_2}(\xi_N) \\ \dots & \dots & \dots & \dots \\ \psi_{p_N}(\xi_1) & \psi_{p_N}(\xi_2) & \dots & \psi_{p_N}(\xi_N) \end{vmatrix}\tag{61.5}\]
+\[\psi_{N_1N_2\dots} = \frac{1}{\sqrt{N!}} \begin{vmatrix} \psi_{p_1}(\xi_1) & \psi_{p_1}(\xi_2) & \dots & \psi_{p_1}(\xi_N) \\ \psi_{p_2}(\xi_1) & \psi_{p_2}(\xi_2) & \dots & \psi_{p_2}(\xi_N) \\ \dots & \dots & \dots & \dots \\ \psi_{p_N}(\xi_1) & \psi_{p_N}(\xi_2) & \dots & \psi_{p_N}(\xi_N) \end{vmatrix}\tag{61.5}\]
 Here an interchange of two particles corresponds to an interchange of two columns of the determinant, as a result of which the latter changes sign.
 
 The following important result is a consequence of the expression (61.5). If among the numbers $p_1, p_2, \dots$ two are the same, two rows of the determinant are the same, and it therefore vanishes identically. It will be different from zero only when all the numbers $p_1, p_2, \dots$ are different. Thus, in a system consisting of identical fermions, no two (or more) particles can be in the same state at the same time. This is called \emph{Pauli's principle} (1925).
@@ -64,7 +64,7 @@ However, despite the fact that the electrical interaction of the particles is in
 \origpage{231}%
 of the system on its total spin, arising ultimately from the principle of indistinguishability of similar particles.
 
-Let us consider a system consisting of only two identical particles. By solving Schrödinger's equation we find a series of energy levels, to each of which there corresponds a definite symmetrical or antisymmetrical coordinate wave function $\phi(\mathbf{r}_1, \mathbf{r}_2)$. For, by virtue of the identity of the particles, the Hamiltonian (and therefore the Schrödinger's equation) of the system is invariant with respect to interchange of the particles. If the energy levels are not degenerate, the function $\phi(\mathbf{r}_1, \mathbf{r}_2)$ can change only by a constant factor when the coordinates $\mathbf{r}_1$ and $\mathbf{r}_2$ are interchanged; repeating this interchange, we see that this factor can only be $\pm 1$.
+Let us consider a system consisting of only two identical particles. By solving Schrödinger's equation we find a series of energy levels, to each of which there corresponds a definite symmetrical or antisymmetrical coordinate wave function $\phi(\mathbf{r}_1, \mathbf{r}_2)$. For, by virtue of the identity of the particles, the Hamiltonian (and therefore the Schrödinger's equation) of the system is invariant with respect to interchange of the particles. If the energy levels are not degenerate, the function $\phi(\mathbf{r}_1, \mathbf{r}_2)$ can change only by a constant factor when the coordinates $\mathbf{r}_1$ and $\mathbf{r}_2$ are interchanged; repeating this interchange, we see that this factor can only be\fn{When there is degeneracy we can always choose linear combinations of the functions belonging to a given level, such that this condition is again satisfied.} $\pm 1$.
 
 Let us first suppose that the particles have zero spin. The spin factor for such particles is absent altogether, and the wave function reduces to the coordinate function $\phi(\mathbf{r}_1, \mathbf{r}_2)$, which must be symmetrical (since particles with zero spin obey Bose statistics). Thus not all the energy levels obtained by a formal solution of Schrödinger's equation can actually exist; those to which antisymmetrical functions $\phi$ correspond are not possible for the system under consideration.
 
@@ -72,7 +72,7 @@ The interchange of two similar particles is equivalent to the operation of inver
 
 Next, let the system consist of two particles with spin $\frac{1}{2}$ (say, electrons). Then the complete wave function of the system (i.e.~the product of the function $\phi(\mathbf{r}_1, \mathbf{r}_2)$ and the spin function $\chi(\sigma_1, \sigma_2)$) must certainly be antisymmetrical with respect to an interchange of the two particles. Hence, if the coordinate function is symmetrical, the spin function must be antisymmetrical, and \emph{vice versa}. We shall write the spin function in spinor form, i.e.~as a spinor $\chi^{\lambda\mu}$ of rank two, each of whose indices corresponds to the spin of one of the electrons. A symmetrical spinor ($\chi^{\lambda\mu} = \chi^{\mu\lambda}$) corresponds to a function symmetrical with respect to the spins of the two particles, and an antisymmetrical spinor ($\chi^{\lambda\mu} = -\chi^{\mu\lambda}$) to an antisymmetrical function. We know, however, that a symmetrical spinor of rank two describes a system with total spin unity, while an antisymmetrical spinor reduces to a scalar, corresponding to zero spin.
 
-Thus we reach the following conclusion. The energy levels to which there correspond symmetrical solutions $\phi(\mathbf{r}_1, \mathbf{r}_2)$ of Schrödinger's equation can actually occur when the total spin of the system is zero, i.e.~when the spins of the two electrons are ``antiparallel'', giving a sum of zero. The values of the energy belonging to antisymmetrical functions $\phi(\mathbf{r}_1, \mathbf{r}_2)$, on the other hand,\fn{When there is degeneracy we can always choose linear combinations of the functions belonging to a given level, such that this condition is again satisfied.}
+Thus we reach the following conclusion. The energy levels to which there correspond symmetrical solutions $\phi(\mathbf{r}_1, \mathbf{r}_2)$ of Schrödinger's equation can actually occur when the total spin of the system is zero, i.e.~when the spins of the two electrons are ``antiparallel'', giving a sum of zero. The values of the energy belonging to antisymmetrical functions $\phi(\mathbf{r}_1, \mathbf{r}_2)$, on the other hand,
 
 % Source PDF 249
 \origpage{232}%
@@ -82,11 +82,11 @@ In other words, the possible values of the energy of a system of electrons depen
 
 The following situation is characteristic of the case of a system of two electrons which we have discussed. To each energy level there corresponds one definite value of the total spin, 0 or 1. This one-to-one correspondence between the spin values and the energy levels is preserved, as we shall see below (\S{}63), in systems containing any number of electrons. It does not hold, however, for systems composed of particles whose spin exceeds $\frac{1}{2}$.
 
-Let us consider a system of two particles, each with arbitrary spin $s$. Its spin wave function is a spinor of rank 4:
-\[\chi_{2s}^{A\mu\dots \rho\sigma\dots},\]
-half (2$s$) of whose indices correspond to the spin of one particle, and the other half to that of the other particle. The spinor is symmetrical with respect to the indices in each group. An interchange of the two particles corresponds to an interchange of all the indices $\lambda, \mu, \dots$ of the first group with the indices $\rho, \sigma, \dots$ of the second group. In order to obtain the spin function of a state of the system with total spin $S$, we must contract this spinor with respect to $2s-S$ pairs of indices (each pair containing one index from $\lambda, \mu, \dots$ and one from $\rho, \sigma, \dots$), and symmetrize it with respect to the remainder; as a result we obtain a symmetrical spinor of rank 2$S$. However, the contraction of a spinor with respect to a pair of indices means, as we know, the construction of a combination antisymmetrical with respect to these indices. Hence, when the particles are interchanged, the spin wave function is multiplied by $(-1)^{2s-S}$.
+Let us consider a system of two particles, each with arbitrary spin $s$. Its spin wave function is a spinor of rank $4s$:
+\[\chi\tfrac{\lambda\mu\ldots}{2s}\;\tfrac{\rho\sigma\ldots}{2s},\]
+half ($2s$) of whose indices correspond to the spin of one particle, and the other half to that of the other particle. The spinor is symmetrical with respect to the indices in each group. An interchange of the two particles corresponds to an interchange of all the indices $\lambda, \mu, \dots$ of the first group with the indices $\rho, \sigma, \dots$ of the second group. In order to obtain the spin function of a state of the system with total spin $S$, we must contract this spinor with respect to $2s-S$ pairs of indices (each pair containing one index from $\lambda, \mu, \dots$ and one from $\rho, \sigma, \dots$), and symmetrize it with respect to the remainder; as a result we obtain a symmetrical spinor of rank $2S$. However, the contraction of a spinor with respect to a pair of indices means, as we know, the construction of a combination antisymmetrical with respect to these indices. Hence, when the particles are interchanged, the spin wave function is multiplied by $(-1)^{2s-S}$.
 
-On the other hand, the complete wave function of a system of two particles must be multiplied by $(-1)^{2s}$ when they are interchanged (i.e.~by $+1$ for integral $s$ and by $-1$ for half-integral $s$). Hence it follows that the symmetry of the coordinate wave function with respect to an interchange of the particles is given by the factor $(-1)^s$, which depends only on $S$. Thus we reach the result that the coordinate wave function of a system of two identical particles is symmetrical when the total spin is even, and antisymmetrical when it is odd.
+On the other hand, the complete wave function of a system of two particles must be multiplied by $(-1)^{2s}$ when they are interchanged (i.e.~by $+1$ for integral $s$ and by $-1$ for half-integral $s$). Hence it follows that the symmetry of the coordinate wave function with respect to an interchange of the particles is given by the factor $(-1)^S$, which depends only on $S$. Thus we reach the result that the coordinate wave function of a system of two identical particles is symmetrical when the total spin is even, and antisymmetrical when it is odd.
 
 Recalling what was said above concerning the relation between interchange of the particles and inversion of the coordinate system, we conclude also that, when the spin $S$ is even (odd), the system can have only an even (odd) orbital angular momentum.
 
@@ -95,7 +95,7 @@ We see that here also a certain dependence is revealed between the possible valu
 \origpage{233}%
 symmetrical (antisymmetrical) coordinate wave functions can occur for any even (odd) value of $S$.
 
-Let us calculate how many different states of the system there are with even and odd $S$. The quantity $S$ takes $2s+1$ values: $2s, 2s-1, \dots, 0$. For any given $S$ there are $2S+1$ states differing in the value of the $x$-component of the spin $((2s+1)^2$ different states altogether). Let $s$ be integral. Then, among the $2s+1$ values of $S$, $s+1$ are even and $s$ odd. The total number of states with even $S$ is equal to the sum
+Let us calculate how many different states of the system there are with even and odd $S$. The quantity $S$ takes $2s+1$ values: $2s, 2s-1, \dots, 0$. For any given $S$ there are $2S+1$ states differing in the value of the $z$-component of the spin $((2s+1)^2$ different states altogether). Let $s$ be integral. Then, among the $2s+1$ values of $S$, $s+1$ are even and $s$ odd. The total number of states with even $S$ is equal to the sum
 \[\sum_{S=0, 2, \dots, 2s} (2S+1) = (2s+1)(s+1);\]
 the remaining $s(2s+1)$ states have odd $S$. Similarly, we find that, when $s$ is half-integral, there are $s(2s+1)$ states with even values of $S$ and $(s+1)(2s+1)$ with odd values.
 
@@ -109,17 +109,17 @@ The mean value of the operator of the interaction $U(\mathbf{r}_2 - \mathbf{r}_1
 \[A = \int \int U |\phi_1(\mathbf{r}_1)|^2 |\phi_2(\mathbf{r}_2)|^2 \dd V_1 \dd V_2,\]
 \[J = \int \int U \phi_1(\mathbf{r}_1) \phi_1^*(\mathbf{r}_2) \phi_2(\mathbf{r}_2) \phi_2^*(\mathbf{r}_1) \dd V_1 \dd V_2,\]
 the latter being called the \emph{exchange integral}. Omitting the additive constant $A$, which is not an exchange term, we therefore find the level shifts $\Delta E_0 = J$, $\Delta E_1 = -J$ (where the suffix indicates the value of $S$). These quantities can be represented as the eigenvalues of the spin \emph{exchange operator}\fn{First used by Dirac.}
-\[\mathcal{V}_{\text{exch}} = -\frac{1}{2}J(1+4\hbar_1 \cdot \hbar_2);\tag{1}\]
-the eigenvalues of the product $\hbar_1 \cdot \hbar_2$ are derived in \S{}55, Problem 2.
+\[\hat V_{\text{exch}} = -\frac{1}{2}J(1+4\hat{\mathbf s}_1 \cdot \hat{\mathbf s}_2);\tag{1}\]
+the eigenvalues of the product $\hat{\mathbf s}_1 \cdot \hat{\mathbf s}_2$ are derived in \S{}55, Problem 2.
 
 If the electrons belong to different atoms, for example, the exchange integral decreases exponentially with increasing distance $R$ between the atoms. It is clear from the form of the integrand that this integral is determined by the `overlap' of the wave functions of the states $\phi_1(\mathbf{r}_1)$ and $\phi_2(\mathbf{r}_2)$; using the asymptotic law of decrease of the wave functions of states of a discrete spectrum (cf.~(21.6)), we find that
-\[J \sim e^{-(r_1+r_2)R}, \quad \kappa_1 = \sqrt{(2m|E_1|)/\hbar}, \quad \kappa_2 = \sqrt{(2m|E_2|)/\hbar},\]
+\[J\sim\e^{-(\kappa_1+\kappa_2)R},\qquad\kappa_1=\sqrt{2m|E_1|}/\hbar,\qquad\kappa_2=\sqrt{2m|E_2|}/\hbar,\]
 where $E_1$ and $E_2$ are the energy levels of the electron in the two atoms.
 
 \problem The same as Problem 1, but for a system of three electrons.
 
 \solution Using formula (1), Problem 1, we can write the operator of pairwise exchange interaction in a system of three electrons as
-\[\mathcal{V}_{\text{exch}} = - \sum J_{ab}(\frac{1}{2} + 2\hbar_a \cdot \hbar_b),\tag{1}\]
+\[\hat V_{\text{exch}} = - \sum J_{ab}(\frac{1}{2} + 2\hat{\mathbf s}_a \cdot \hat{\mathbf s}_b),\tag{1}\]
 % Source PDF 251
 \origpage{234}%
 where the summation is over pairs of particles 12, 13 and 23. The matrix elements of the operators $\hat{\mathbf{s}}_a \cdot \hat{\mathbf{s}}_b$ between states with different values of the pair of numbers $\sigma_a, \sigma_b$ are given by formulae (55.6) as
@@ -134,9 +134,9 @@ Dividing by $\Delta E + J_{12} + J_{13} + J_{23}$, we find the two energy levels
 \[\Delta E_{1/2} = \pm [(J_{12}^2 + J_{13}^2 + J_{23}^2) - J_{12}J_{13} - J_{12}J_{23} - J_{13}J_{23}]^{1/2}.\]
 Thus there are three energy levels, in accordance with the calculation in \S{}63, Problem 1
 
-\problem In which states can the *Be nucleus decay into two $\alpha$-particles?
+\problem In which states can the $^8\mathrm{Be}$ nucleus decay into two $\alpha$-particles?
 
-\solution Since the $\alpha$-particle has no spin, a system of two $\alpha$-particles can only have an even orbital angular momentum (equal to the total angular momentum), and its states are even. The decay in question is therefore possible only from even states of the *Be nucleus with even total angular momentum.
+\solution Since the $\alpha$-particle has no spin, a system of two $\alpha$-particles can only have an even orbital angular momentum (equal to the total angular momentum), and its states are even. The decay in question is therefore possible only from even states of the $^8\mathrm{Be}$ nucleus with even total angular momentum.
 
 \section{Symmetry with respect to interchange}
 
@@ -170,9 +170,9 @@ We divide the set of all the $N$ variables $\mathbf{r}_1, \mathbf{r}_2, \dots, \
 \end{figure}
 Let us symmetrize an arbitrary function $\phi(\mathbf{r}_1, \mathbf{r}_2, \dots, \mathbf{r}_N)$ with respect to the variables in each row. The alternation operation can then be performed only with respect to the variables in different rows; alternation with respect to a pair of variables in the same row clearly gives zero identically.
 
-Having chosen one variable from each row, we can, without loss of generality, regard them as being in the first cells in each row (after symmetrization, the order of the variables among the cells in each row is immaterial); let us alternate with respect to these variables. Having then deleted the first column, we alternate with respect to variables chosen one from each row in the thus ``curtailed'' diagram; these variables can again be regarded as being in the first cells of the ``curtailed'' rows. Continuing this process, we finally have the function first symmetrized with respect to the variables in each row and then alternated with respect to the variables in each column. After alternation, of course, the function in general ceases to be symmetrical with respect to the variables in each row. The symmetry is preserved only with respect to the variables in the cells of the first row which project beyond the other rows.
+Having chosen one variable from each row, we can, without loss of generality, regard them as being in the first cells in each row (after symmetrization, the order of the variables among the cells in each row is immaterial); let us alternate with respect to these variables. Having then deleted the first column, we alternate with respect to variables chosen one from each row in the thus ``curtailed'' diagram; these variables can again be regarded as being in the first cells of the ``curtailed'' rows. Continuing this process, we finally have the function first symmetrized with respect to the variables in each row and then alternated with respect to the variables in each column. After alternation, of course, the function in general ceases to be symmetrical with respect to the variables in each row. The symmetry is preserved only with respect to the variables in the cells of the first row which project beyond the other rows.\fn{It would be possible to perform the symmetrization and alternation in the reverse order: to alternate with respect to the variables in each column, and then to symmetrize with respect to those in the rows. This, however, would give effectively the same thing, since the functions obtained by the two methods are linear combinations of one another.}
 
-Having distributed the $N$ variables in various ways among the rows of a Young diagram (the distribution among the cells in each row is immaterial), we thus obtain a series of functions, which are transformed linearly into one another when the variables are permuted in any manner.\fn{It would be possible to perform the symmetrization and alternation in the reverse order: to alternate with respect to the variables in each column, and then to symmetrize with respect to those in the rows. This, however, would give effectively the same thing, since the functions obtained by the two methods are linear combinations of one another.} However, it must
+Having distributed the $N$ variables in various ways among the rows of a Young diagram (the distribution among the cells in each row is immaterial), we thus obtain a series of functions, which are transformed linearly into one another when the variables are permuted in any manner. However, it must
 % Source PDF 254
 \origpage{237}%
 be emphasized that not all these functions are linearly independent; the number of independent functions is in general less than the number of possible distributions of the variables among the rows of the diagram. We shall not pause here, however, to discuss this more closely.\fn{The independent functions that are transformed into linear combinations of one another form the basis of an irreducible representation of the permutation group. Their number is the dimension of the representation. For particles with spin $\frac{1}{2}$ the number is derived in Problem 1 below.}
@@ -206,7 +206,9 @@ diagrams and the total spin holds only for systems of particles with spin $\frac
 
 In the same way as the Young diagram for the spin functions of particles with spin $\frac{1}{2}$ cannot contain columns of more than two cells, so for particles with any spin $s$ the columns cannot contain more than $2s + 1$ cells.
 
-If the number $N$ of particles in the system is an integral multiple of $2s + 1$, the possible Young diagrams include a rectangle with $2s + 1$ cells in each column. This corresponds to one definite value of the total spin, $S = 0$. Hence we can conclude that the same value of $S$ corresponds to any two (spin) Young diagrams which can be fitted together to form a rectangle of height $2s + 1$. This is a simple consequence of the fact that the addition of two angular momenta can give zero only if they have the same absolute magnitude.
+If the number $N$ of particles in the system is an integral multiple of $2s + 1$, the possible Young diagrams include a rectangle with $2s + 1$ cells in each column. This corresponds to one definite value of the total spin, $S = 0$. Hence we can conclude that the same value of $S$ corresponds to any two (spin) Young diagrams which can be fitted together to form a rectangle of height $2s + 1$.\fn{For example, the two diagrams (for $s = 1$)
+\[\vcenter{\hbox{\input{figures/young-complement}}}\]
+The continuous and broken lines show the complementary diagrams.} This is a simple consequence of the fact that the addition of two angular momenta can give zero only if they have the same absolute magnitude.
 
 To conclude this section, let us return to the fact already mentioned in the footnote at the end of \S{}20 that, for a system of several identical particles, we cannot assert that the wave function of the stationary state of lowest energy is without nodes. We can now amplify this statement and elucidate its origin.
 
@@ -214,8 +216,7 @@ The wave function (that is, the coordinate function), if it has no nodes, must c
 
 \problems
 
-\problem Determine the number of energy levels with different values of the total spin $S$, for a system of $N$ particles with spin $\frac{1}{2}$.\fn{For example, the two diagrams (for $s = 1$)
-The continuous and broken lines show the complementary diagrams.}
+\problem Determine the number of energy levels with different values of the total spin $S$, for a system of $N$ particles with spin $\frac{1}{2}$.
 
 % Source PDF 257
 \origpage{240}%
@@ -231,20 +232,24 @@ for odd $N$.
 
 \problem Find the values of the total spin $S$ that occur for various types of symmetry of the spin functions of a system of two, three or four particles with spin 1.
 
-\solution For two particles, the correspondence is established by the fact that the factor by which the spin function is multiplied when the particles are interchanged must be $(-1)^{2s-s}$ (see the end of \S{}62). For particles with spin $s = 1$ this gives
+\solution For two particles, the correspondence is established by the fact that the factor by which the spin function is multiplied when the particles are interchanged must be $(-1)^{2s-S}$ (see the end of \S{}62). For particles with spin $s = 1$ this gives
+\[\vcenter{\hbox{\input{figures/young-two}}}\tag{1}\]
 
 The Young diagrams for a system of three particles are obtained by adding to the diagrams (1) one cell in every possible way. The result may be written as the symbolic equations
+\[\vcenter{\hbox{\input{figures/young-add-three}}}\]
 
 The values of $S$ are shown beneath each diagram, and the values of the total spin of the system of three particles (the diagrams on the right) are found from the spins of the two-particle and one-particle systems (the diagrams on the left) by the rule of addition of angular momenta.\fn{The repetition of 1 beneath the right-hand diagrams occurs because this value of the angular momentum comes firstly from adding the angular momenta 0 and 1, and secondly from adding 2 and 1.} The distribution of the resulting values of $S$ among the diagrams on the right is established by noting that diagram (c) (a column of three cells) corresponds to $S = 0$, and (b) therefore to the remaining values 1 and 2 in the second equation, while (a) belongs to the
 % Source PDF 258
 \origpage{241}%
 values 1 and 3 that are left after (b) has been labelled in the first equation:
 
-(2)
+\[\vcenter{\hbox{\input{figures/young-three}}}\tag{2}\]
 
-The Y-ung diagrams for a system of four particles are obtained by adding one cell to the diagrams (2), with the condition that no column should contain more than three cells:
+The Young diagrams for a system of four particles are obtained by adding one cell to the diagrams (2), with the condition that no column should contain more than three cells:
+\[\vcenter{\hbox{\input{figures/young-add-four}}}\]
 
 Diagram (c) can be added to (a) in (1) to form a rectangle with three-cell columns, and therefore corresponds to the same values $S = 0, 2$. The values of $S$ for diagram (b) are found from the remainder of the second equation, and then those for (a) from the remainder of the first equation:
+\[\vcenter{\hbox{\input{figures/young-four}}}\]
 
 \section{Second quantization. The case of Bose statistics}
 
@@ -260,19 +265,19 @@ In this formalism, it is convenient to use the Dirac notation (see the end of \S
 
 In accordance with this choice of the independent variables, the operators of the various physical quantities (including the Hamiltonian of the system) must be formulated in terms of their action on functions of the occupation numbers. Such a formulation can be obtained on the basis of the usual matrix representation of operators. The operator matrix elements must be considered in relation to the wave functions of the stationary states of a system of non-interacting particles. Since these states can be described by specifying definite values of the occupation numbers, this will also show the nature of the action of the operators on these variables.
 
-Let us first consider systems of particles obeying Bose statistics. Let $f^{(1)_a}$ be the operator of some quantity pertaining to the $a$th particle, i.e.~acting only on functions of the variables $\xi_a$. We introduce the operator
-\[\hat{F}^{(1)} = \sum_a f^{(1)_a},\tag{64.1}\]
+Let us first consider systems of particles obeying Bose statistics. Let $\hat f^{(1)}_a$ be the operator of some quantity pertaining to the $a$th particle, i.e.~acting only on functions of the variables $\xi_a$. We introduce the operator
+\[\hat{F}^{(1)} = \sum_a \hat f^{(1)}_a,\tag{64.1}\]
 which is symmetrical with respect to all the particles (the summation being over all particles), and determine its matrix elements with respect to the wave functions (61.3). First of all, it is easy to see that the matrix elements will
 % Source PDF 260
 \origpage{243}%
-be different from zero only for transitions which leave the numbers $N_1, N_2, \dots$ unchanged (diagonal elements) and for transitions where one of these numbers is increased, and another decreased, by unity. For, since each of the operators $f^{(1)}_a$ acts only on one function in the product $\psi_{p_1}(\xi_1)\psi_{p_2}(\xi_2)\dots\psi_{p_y}(\xi_N)$, its matrix elements can be different from zero only for transitions whereby the state of a single particle is changed; this, however, means that the number of particles in one state is diminished by unity, while the number in another state is correspondingly increased. The calculation of these matrix elements is in principle very simple; it is easier to do it oneself than to follow an account of it. Hence we shall give only the result of this calculation. The non-diagonal elements are
-\[\langle N_i, N_k - 1 | F^{(1)} | N_i - 1, N_k \rangle = f^{(1)}_{ik} \sqrt{N_i N_k}.\tag{64.2}\]
+be different from zero only for transitions which leave the numbers $N_1, N_2, \dots$ unchanged (diagonal elements) and for transitions where one of these numbers is increased, and another decreased, by unity. For, since each of the operators $\hat f^{(1)}_a$ acts only on one function in the product $\psi_{p_1}(\xi_1)\psi_{p_2}(\xi_2)\dots\psi_{p_N}(\xi_N)$, its matrix elements can be different from zero only for transitions whereby the state of a single particle is changed; this, however, means that the number of particles in one state is diminished by unity, while the number in another state is correspondingly increased. The calculation of these matrix elements is in principle very simple; it is easier to do it oneself than to follow an account of it. Hence we shall give only the result of this calculation. The non-diagonal elements are
+\[\langle N_i, N_k - 1 | \hat F^{(1)} | N_i - 1, N_k \rangle = f^{(1)}_{ik} \sqrt{N_i N_k}.\tag{64.2}\]
 We shall indicate only those suffixes with respect to which the matrix element is non-diagonal, omitting the remainder for brevity. Here $f^{(1)}_{ik}$ is the matrix element
-\[f^{(1)}_{ik} = \int \psi_i^*(\xi) f^{(1)}(\xi) \psi_k(\xi) \dd \xi;\tag{64.3}\]
-since the operators $f^{(1)}_a$ differ only in the naming of the variables on which they act, the integrals (64.3) are independent of $a$, which is therefore omitted. The diagonal matrix elements of $F^{(1)}$ are the mean values of the quantity $F^{(1)}$ in the states $\psi_{N_1, N_2, \dots}$. Calculation gives
+\[f^{(1)}_{ik} = \int \psi_i^*(\xi) \hat f^{(1)}(\xi) \psi_k(\xi) \dd \xi;\tag{64.3}\]
+since the operators $\hat f^{(1)}_a$ differ only in the naming of the variables on which they act, the integrals (64.3) are independent of $a$, which is therefore omitted. The diagonal matrix elements of $F^{(1)}$ are the mean values of the quantity $F^{(1)}$ in the states $\psi_{N_1, N_2, \dots}$. Calculation gives
 \[\overline{F^{(1)}} = \sum_i f^{(1)}_{ii} N_i.\tag{64.4}\]
 We now introduce the operators $\hat{a}_i$, which play a leading part in the method of second quantization; they act, not on functions of the coordinates, but on functions of the occupation numbers. By definition, the operator $\hat{a}_i$ acting on the function $|N_1, N_2, \dots\rangle$ decreases the value of the variable $N_i$ by unity, and at the same time it multiplies the function by $\sqrt{N_i}$:\fn{Here we use the notation $\hat{a}_i | m \rangle$ with the natural sense of the result of the operator $\hat{a}$ acting on the state wave function $|m\rangle$}
-\[\hat{a}_i |N_1, N_2, \dots, N_i, \dots\rangle = \sqrt{|N_1, N_2, \dots, N_i-1, \dots\rangle}.\tag{64.5}\]
+\[\hat{a}_i |N_1, N_2, \dots, N_i, \dots\rangle = \sqrt{N_i}\,|N_1, N_2, \dots, N_i-1, \dots\rangle.\tag{64.5}\]
 We can say that the operator $\hat{a}_i$ diminishes by one the number of particles in the $i$th state; it is therefore called a particle \emph{annihilation operator}. It can be represented in the form of a matrix whose only non-zero element is
 \[\langle N_i - 1 | \hat{a}_i | N_i \rangle = \sqrt{N_i}.\tag{64.6}\]
 The operator $\hat{a}_i^+$ which is the Hermitian conjugate of $\hat{a}_i$ is, by definition (see (11.9)), represented by a matrix whose only non-zero element is
@@ -280,7 +285,7 @@ The operator $\hat{a}_i^+$ which is the Hermitian conjugate of $\hat{a}_i$ is, b
 % Source PDF 261
 \origpage{244}%
 This means that, when acting on the function $\Phi(N_1, N_2, \dots)$, it increases the number $N_i$ by unity:
-\[\hat{a}_i |N_1, N_2, \dots, N_i, \dots\rangle = \sqrt{(N_i+1)} |N_1, N_2, \dots, N_i+1, \dots\rangle.\tag{64.8}\]
+\[\hat{a}_i^+ |N_1, N_2, \dots, N_i, \dots\rangle = \sqrt{(N_i+1)} |N_1, N_2, \dots, N_i+1, \dots\rangle.\tag{64.8}\]
 In other words, the operator $\hat{a}_i^+$ increases by one the number of particles in the $i$th state, and is therefore called a particle \emph{creation operator}.
 
 The product of the operators $\hat{a}_i^+ \hat{a}_i$, acting on the wave function, must multiply it by a constant simply, leaving unchanged all the variables $N_1, N_2, \dots$: the operator $\hat{a}_i$ diminishes $N_i$ by unity, and $\hat{a}_i^+$ then restores it to its original value. Direct multiplication of the matrices (64.6) and (64.7) shows that $\hat{a}_i^+ \hat{a}_i$ is represented, as we should expect, by a diagonal matrix whose diagonal elements are $N_i$. We can write
@@ -292,19 +297,19 @@ The difference of these equations gives the commutation rule for the operators $
 The operators with $i$ and $k$ different act on different variables ($N_i$ and $N_k$), and commute:
 \[\hat{a}_i \hat{a}_k - \hat{a}_k \hat{a}_i = 0, \quad \hat{a}_i \hat{a}_k^+ - \hat{a}_k^+ \hat{a}_i = 0 \quad (i \neq k).\tag{64.12}\]
 From the above properties of the operators $\hat{a}_i$, $\hat{a}_i^+$ it is easy to see that the operator
-\[\hat{f}^{(1)} = \sum_{i,k} f^{(1)}_{ik} \hat{a}_i^+ \hat{a}_k\tag{64.13}\]
+\[\hat F^{(1)} = \sum_{i,k} f^{(1)}_{ik} \hat{a}_i^+ \hat{a}_k\tag{64.13}\]
 is the same as the operator (64.1). For all the matrix elements calculated from (64.6), (64.7) are the same as the elements (64.2), (64.4). This is a very important result. In formula (64.13), the quantities $f^{(1)}_{ik}$ are simply numbers. Thus we have been able to express an ordinary operator, acting on functions of the coordinates, in the form of an operator acting on functions of new variables, the occupation numbers $N_i$.
 
 The result which we have obtained is easily generalized to operators of other forms. Let
-\[\hat{f}^{(2)} = \sum_{a > b} f^{(2)}_{ab},\tag{64.14}\]
-where $f^{(2)}_{ab}$ is the operator of a physical quantity pertaining to two particles
+\[\hat F^{(2)} = \sum_{a > b} \hat f^{(2)}_{ab},\tag{64.14}\]
+where $\hat f^{(2)}_{ab}$ is the operator of a physical quantity pertaining to two particles
 % Source PDF 262
 \origpage{245}%
 at once, and hence acts on functions of $\xi_a$ and $\xi_b$. Similar calculations show that this operator can be expressed in terms of the operators $\hat{a}_i$, $\hat{a}_i^+$ by
 \[\hat{F}^{(2)} = \frac{1}{2} \sum_{i,k,l,m} \langle ik | f^{(2)} | lm \rangle \hat{a}_i^+ \hat{a}_k^+ \hat{a}_m \hat{a}_l,\tag{64.15}\]
 where
-\[\langle ik | f^{(2)} | lm \rangle = \iint \psi_i^*(\xi_1) \psi_k^*(\xi_2) f^{(2)} \psi_i(\xi_1) \psi_m(\xi_2) \dd \xi_1 \dd \xi_2.\]
-The generalization of these formulae to operators of any other form symmetrical with respect to all the particles (of the form $\hat{F}^{(3)} = \sum f^{(3)}_{abc}$, etc.) is obvious.
+\[\langle ik | f^{(2)} | lm \rangle = \iint \psi_i^*(\xi_1) \psi_k^*(\xi_2) \hat f^{(2)} \psi_l(\xi_1) \psi_m(\xi_2) \dd \xi_1 \dd \xi_2.\]
+The generalization of these formulae to operators of any other form symmetrical with respect to all the particles (of the form $\hat{F}^{(3)} = \sum \hat f^{(3)}_{abc}$, etc.) is obvious.
 
 These formulae can be used to express, in terms of the operators $\hat{a}_i$ and $\hat{a}_i^+$, the Hamiltonian of the physical system of $N$ identical interacting particles that is being considered. The Hamiltonian of such a system is, of course, symmetrical with respect to all the particles. In the non-relativistic approximation,\fn{In the absence of a magnetic field.} it is independent of the spins of the particles, and can be represented in a general form as follows:
 \[\hat{H} = \sum_a \hat{H}^{(1)}_a + \sum_{a>b} U^{(2)}(\mathbf{r}_a, \mathbf{r}_b) + \sum_{a>b>c} U^{(3)}(\mathbf{r}_a, \mathbf{r}_b, \mathbf{r}_c) + \dots\tag{64.16}\]
@@ -313,13 +318,13 @@ Here $\hat{H}^{(1)}_a$ is the part of the Hamiltonian which depends on the coord
 where $U^{(1)}(\mathbf{r}_a)$ is the potential energy of a single particle in the external field. The remaining terms in (64.16) correspond to the mutual interaction energy of the particles; the terms depending on the coordinates of two, three, etc. particles have been separated.
 
 This representation of the Hamiltonian enables us to apply formulae (64.13), (64.15) and their analogues directly. Thus
-\[\hat{H} = \sum_{i,k} H^{(1)}_{ik} \hat{a}_i^+ \hat{a}_k^+ + \frac{1}{2} \sum_{i,k,l,m} \langle ik | U^{(2)} | lm \rangle \hat{a}_i^+ \hat{a}_k^+ \hat{a}_m \hat{a}_l + \dots\tag{64.18}\]
+\[\hat{H} = \sum_{i,k} H^{(1)}_{ik} \hat{a}_i^+ \hat{a}_k + \frac{1}{2} \sum_{i,k,l,m} \langle ik | U^{(2)} | lm \rangle \hat{a}_i^+ \hat{a}_k^+ \hat{a}_m \hat{a}_l + \dots\tag{64.18}\]
 This gives the required expression for the Hamiltonian in the form of an operator acting on functions of the occupation numbers.
 
 For a system of non-interacting particles, only the first term in the expression (64.18) remains:
-\[\hat{H} = \sum_{i,k} H^{(1)}_{ik} \hat{a}_i^+ \hat{a}_k^+\tag{64.19}\]
+\[\hat{H} = \sum_{i,k} H^{(1)}_{ik} \hat{a}_i^+ \hat{a}_k\tag{64.19}\]
 If the functions $\psi_i$ are taken to be the eigenfunctions of the Hamiltonian $\hat{H}^{(1)}$ of an individual particle, the matrix $H^{(1)}_{ik}$ is diagonal, and its diagonal elements are the eigenvalues $\varepsilon_i$ of the energy of the particle. Thus
-\[\hat{H} = \sum_i \varepsilon_i \hat{a}_i^+ \hat{a}_i^+;\]
+\[\hat H=\sum_i\varepsilon_i\hat a_i^+\hat a_i;\]
 % Source PDF 263
 \origpage{246}%
 replacing the operator $\hat{a}_i^+ \hat{a}_i$ by its eigenvalues (64.9), we have for the energy levels of the system the expression
@@ -333,7 +338,7 @@ of any wave function in terms of a complete set of functions. Here it is ``re-qu
 where the variables $\xi$ are regarded as parameters. By what has been said above concerning the operators $\hat{a}_i$, $\hat{a}_i^+$, it is clear that the operator $\hat{\psi}$ decreases the total number of particles in the system by one, while $\hat{\psi}^+$ increases it by one.
 
 It is easy to see that the operator $\hat{\psi}^+(\xi_0)$ creates a particle at the point $\xi_0$. For the result of the action of the operator $\hat{a}_i^+$ is to create a particle in a state with wave function $\psi_i(\xi)$. Hence it follows that the result of the action of the operator $\hat{\psi}^+(\xi_0)$ is to create a particle in a state with wave function $\sum \psi_i^*(\xi) \psi_i(\xi_0) = \delta(\xi - \xi_0)$, which corresponds to a particle with definite values of the coordinates (and spin). Here we have used formula (5.12).\fn{$\delta(\xi - \xi_0)$ conventionally denotes the product
-\[\delta(x - x_0) \delta(y - y_0) \delta(z - z_0) \delta_{xyz}.\]}
+\[\delta(x - x_0) \delta(y - y_0) \delta(z - z_0) \delta_{\sigma\sigma_0}.\]}
 
 The commutative rules for the $\psi$ operators are obtained at once from those for the operators $\hat{a}_i$, $\hat{a}_i^+$:
 \[\hat{\psi}(\xi) \hat{\psi}(\xi') - \hat{\psi}(\xi') \hat{\psi}(\xi) = 0,\tag{64.21}\]
@@ -349,7 +354,7 @@ In particular, the Hamiltonian of the system, expressed in terms of the $\psi$ o
 The operator $\hat{\psi}^+(\xi) \hat{\psi}(\xi)$, constructed from the $\psi$ operators by analogy with the product $\psi^* \psi$ which determines the probability density for a particle in a state with wave function $\psi$, is called the \emph{particle density operator}. The integral
 \[\hat{N} = \int \hat{\psi}^+ \hat{\psi} \dd \xi\tag{64.26}\]
 represents in the second-quantization formalism the operator of the total number of particles in the system. For, substituting the $\psi$ operators in the form (64.20) and using the normalization and the orthogonality of the wave functions, we have
-\[\hat{N} = \sum \hat{a}_i + \hat{a}_i^+.\]
+\[\hat N=\sum_i\hat a_i^+\hat a_i.\]
 Each term in this sum is the operator of the number of particles in the $i$th state; according to (64.9), its eigenvalues are equal to the occupation numbers $N_i$, and the sum of all these numbers is the total number of particles in the system.\fn{For systems containing a specified number of particles these statements are trivial, as are the properties of the Hamiltonian (64.19) of a system of free particles. Their generalization in the relativistic theory, however, yields new results that are by no means trivial (cf.~\emph{RQT}, \S{}11).}
 
 Lastly, if the system consists of bosons of various kinds, operators $\hat{a}$ and $\hat{a}^+$ for each kind of particle must be defined in the second quantization method. It is evident that operators pertaining to particles of different kinds commute.
@@ -365,28 +370,31 @@ of the determinant (61.5) so that always
 \[p_1 < p_2 < p_3 < \dots < p_N,\tag{65.1}\]
 whilst in the successive columns we have functions of the different variables in the order $\xi_1, \xi_2, \dots, \xi_N$. No two of the numbers $p_1, p_2, \dots$ can be equal, since otherwise the determinant would vanish. In other words, the occupation numbers $N_i$ can take only the values 0 and 1.
 
-Let us again consider an operator of the form (64.1), $\hat{F}^{(1)} = \Sigma f^{(1)} a$. As in \S{}64, its matrix elements will be non-zero only for transitions where all the occupation numbers remain unchanged and for those where one occupation number ($N_i$) is diminished by unity (becoming zero instead of one) and another ($N_k$) is increased by unity (becoming one instead of zero). We easily find that, for $i < k$,
-\[\langle 1_i, 0_k | F^{(1)} | 0_i, 1_k \rangle = f^{(1)} a_i (-1)^{\sum_{i+1} k-1},\tag{65.2}\]
+Let us again consider an operator of the form (64.1), $\hat{F}^{(1)} = \sum_a\hat f^{(1)}_a$. As in \S{}64, its matrix elements will be non-zero only for transitions where all the occupation numbers remain unchanged and for those where one occupation number ($N_i$) is diminished by unity (becoming zero instead of one) and another ($N_k$) is increased by unity (becoming one instead of zero). We easily find that, for $i < k$,
+\[\langle1_i,0_k|F^{(1)}|0_i,1_k\rangle=f^{(1)}_{ik}(-1)^{\Sigma(i+1,k-1)},\tag{65.2}\]
 where by $0_i, 1_i$ we signify $N_i = 0, N_i = 1$ and the symbol $\Sigma(k, l)$ denotes the sum of the occupation numbers of all states from the $k$th to the $l$th:\fn{For $i > k$ the exponent in (65.2) becomes $\Sigma(k+1, i-1)$. The sum must be taken as zero when $i = k \pm 1$.}
 \[\Sigma(k, l) = \sum_{n=k}^l N_n.\]
 For the diagonal elements we obtain our previous formula (64.4):
-\[\overline{F^{(1)}} = \sum_i f^{(1)} a_i N_i.\tag{65.3}\]
-In order to represent the operator $h^{(1)}$ in the form (64.13), the operators $\hat{a}_i$ must be defined as matrices whose elements are
-\[\langle 0_i | a_i | 1_i \rangle = \langle 1_i | a_i + | 0_i \rangle = (-1)^{\sum_{i+1} i-1}.\tag{65.4}\]
+\[\overline{F^{(1)}}=\sum_i f^{(1)}_{ii}N_i.\tag{65.3}\]
+In order to represent the operator $\hat F^{(1)}$ in the form (64.13), the operators $\hat{a}_i$ must be defined as matrices whose elements are
+\[\langle0_i|a_i|1_i\rangle=\langle1_i|a_i^+|0_i\rangle=(-1)^{\Sigma(1,i-1)}.\tag{65.4}\]
 On multiplying these matrices, we find, for $k > i$,
-\[\begin{aligned} \langle 1_i, 0_k | a_i + a_k | 0_i, 1_k \rangle &= \langle 1_i, 0_k | a_i + | 0_i, 0_k \rangle \langle 0_i, 0_k | a_k | 0_i, 1_k \rangle \\ &= (-1)^{\sum_{i+1} i-1} (-1)^{\sum_{i+1} (i-1) + \sum_{i+1} (i+1, k-1)}, \end{aligned}\]
+\[\begin{aligned}
+\langle1_i,0_k|a_i^+a_k|0_i,1_k\rangle&=\langle1_i,0_k|a_i^+|0_i,0_k\rangle\langle0_i,0_k|a_k|0_i,1_k\rangle\\
+&=(-1)^{\Sigma(1,i-1)}(-1)^{\Sigma(1,i-1)+\Sigma(i+1,k-1)},
+\end{aligned}\]
 or
-\[\langle 1_i, 0_k | a_i + a_k | 0_i, 1_k \rangle = (-1)^{\sum_{i+1} i-1}.\tag{65.5}\]
-If $i = k$, the matrix of $\hat{a}_i + \hat{a}_i$ is diagonal, and its elements are unity for $N_i = 1$, and zero for $N_i = 0$; this can be written
-\[\hat{a}_i + \hat{a}_i = N_i.\tag{65.6}\]
+\[\langle1_i,0_k|a_i^+a_k|0_i,1_k\rangle=(-1)^{\Sigma(i+1,k-1)}.\tag{65.5}\]
+If $i = k$, the matrix of $\hat a_i^+\hat a_i$ is diagonal, and its elements are unity for $N_i = 1$, and zero for $N_i = 0$; this can be written
+\[\hat a_i^+\hat a_i = N_i.\tag{65.6}\]
 % Source PDF 266
 \origpage{249}%
 On substituting these expressions in (64.13), we in fact obtain (65.2), (65.3).
 
 Multiplying $\hat{a}_i^+$, $\hat{a}_k$ in the opposite order, we have
-\[\begin{aligned} \langle 1_i, 0_k | a_k a_i^+ | 0_i, 1_k \rangle &= \langle 1_i, 0_k | a_k | 1_i, 1_k \rangle \langle 1_i, 1_k | a_i^+ | 0_i, 1_k \rangle \\ &= (-1)^{\sum(1, i-1)+\sum(i+1, k-1)+\sum(1, i-1)+1}, \end{aligned}\]
+\[\begin{aligned} \langle 1_i, 0_k | a_k a_i^+ | 0_i, 1_k \rangle &= \langle 1_i, 0_k | a_k | 1_i, 1_k \rangle \langle 1_i, 1_k | a_i^+ | 0_i, 1_k \rangle \\ &= (-1)^{\Sigma(1, i-1)+\Sigma(i+1, k-1)+\Sigma(1, i-1)+1}, \end{aligned}\]
 or
-\[\langle 1_i, 0_k | a_k a_i^+ | 0_i, 1_k \rangle = -(-1)^{\sum(i+1, k-1)}.\tag{65.7}\]
+\[\langle 1_i, 0_k | a_k a_i^+ | 0_i, 1_k \rangle = -(-1)^{\Sigma(i+1, k-1)}.\tag{65.7}\]
 Comparing (65.7) with (65.5), we see that these quantities have opposite signs, i.e.
 \[\hat{a}_i^+ \hat{a}_k + \hat{a}_k \hat{a}_i^+ = 0 \quad (i \neq k).\]
 For the diagonal matrix $\hat{a}_i \hat{a}_i^+$, we find

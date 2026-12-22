@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics]
+\begin{scope}[x=3.7mm,y=3.7mm]
+\foreach \x in {0,6}{\foreach \a in {0,...,4} \draw[FieldTeal,dashed] (\x+\a,.5)--++(0,-3);
+\foreach \b in {0,...,3} \draw[FieldTeal,dashed] (\x,.5-\b)--++(4,0);}
+\youngat{2}{0}{4}{4,2,1}{BodyBlue}
+\youngat{8}{0}{4}{4,3,1}{BodyBlue}
+\end{scope}
+\end{tikzpicture}%

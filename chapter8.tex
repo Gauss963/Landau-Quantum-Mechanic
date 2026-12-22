@@ -194,7 +194,7 @@ According to the foregoing discussion, the quantities $\psi_1$ and $\psi_2$ are 
 \[\psi'_\lambda = (\hat U^* \psi)_\lambda.\tag{56.12}\]
 The product $\hat U^* \psi$ may also be written as $\psi \tilde{\hat U}^*$, with the transposed matrix $\tilde{\hat U}^*$. Since $\hat U$ is unitary, we have $\tilde{\hat U}^* = \hat U^{-1}$, so that $\psi'_\lambda = (\psi \hat U^{-1})_\lambda$ or\fn{The notation $\psi \hat U$ (with $\psi$ to the left of $\hat U$) denotes that the components $(\psi_i \psi_i)$ as a row are multiplied by the columns of the matrix $\hat U$.}
 \[\psi_\lambda = (\psi' \hat U)_\lambda.\tag{56.13}\]
-Analogously to the transition from vectors to tensors in ordinary tensor algebra, we can introduce the idea of spinors of higher rank. Thus, a quantity $\psi^{\lambda\mu}$, having four components which are transformed as the products $\psi^\lambda \phi^\mu$ of the components of two spinors of rank one, is called a spinor of rank two. Besides the contravariant components $\psi^{\lambda\mu}$ we can consider the covariant components $\psi_{\lambda\mu}$ and the mixed components $\psi_{\lambda\mu}$ which are transformed as the products $\psi_\lambda \phi_\mu$ and $\psi_\lambda \phi^\mu$ respectively. Spinors of any rank are similarly defined.
+Analogously to the transition from vectors to tensors in ordinary tensor algebra, we can introduce the idea of spinors of higher rank. Thus, a quantity $\psi^{\lambda\mu}$, having four components which are transformed as the products $\psi^\lambda \phi^\mu$ of the components of two spinors of rank one, is called a spinor of rank two. Besides the contravariant components $\psi^{\lambda\mu}$ we can consider the covariant components $\psi_{\lambda\mu}$ and the mixed components $\psi_\lambda{}^\mu$ which are transformed as the products $\psi_\lambda \phi_\mu$ and $\psi_\lambda \phi^\mu$ respectively. Spinors of any rank are similarly defined.
 
 The transition from contravariant to covariant spinor components and \emph{vice versa} may be written
 \[\psi_\lambda = g_{\lambda\mu} \psi^\mu, \quad \psi^\lambda = g^{\mu\lambda} \psi_\mu,\tag{56.14}\]
@@ -242,20 +242,19 @@ It is easy to see that the number of independent components of a symmetrical spi
 Mathematically, the symmetrical spinors provide a classification of the possible types of transformation of quantities when the coordinate system is rotated. If there are $2s+1$ different quantities which are transformed linearly into one another (and which cannot be reduced in number by any
 % Source PDF 228
 \origpage{211}%
-choice of linear combinations of them), then we can assert that their law of transformation is equivalent to that of the components of a symmetrical spinor of rank 2s. Any set of any number of functions which are transformed linearly into one another when the coordinate system is rotated can be reduced (by an appropriate linear transformation) to one or more symmetrical spinors.\fn{In other words, the symmetrical spinors form what are called irreducible representations of the rotation group (see \S{}98).}
+choice of linear combinations of them), then we can assert that their law of transformation is equivalent to that of the components of a symmetrical spinor of rank $2s$. Any set of any number of functions which are transformed linearly into one another when the coordinate system is rotated can be reduced (by an appropriate linear transformation) to one or more symmetrical spinors.\fn{In other words, the symmetrical spinors form what are called irreducible representations of the rotation group (see \S{}98).}
 
 Thus an arbitrary spinor $\psi_{\lambda\mu\nu\dots}$ of rank $n$ can be reduced to symmetrical spinors of ranks $n, n-2, n-4, \dots$. In practice, such a reduction can be made as follows. By symmetrizing the spinor $\psi_{\lambda\mu\nu\dots}$ with respect to all its indices, we form a symmetrical spinor of the same rank $n$. Next, by contracting the original spinor $\psi_{\lambda\mu\nu\dots}$ with respect to various pairs of indices, we obtain spinors of rank $n-2$, of the form $\psi^{\lambda}_{\lambda\nu\dots}$, which, in turn, we symmetrize, so that symmetrical spinors of rank $n-2$ are obtained. By symmetrizing the spinors obtained by contracting $\psi_{\lambda\mu\dots}$ with respect to two pairs of indices, we obtain symmetrical spinors of rank $n-4$, and so on.
 
-We have still to establish the relation between the components of a symmetrical spinor of rank 2s and the 2s+1 functions $\psi(\sigma)$, where $\sigma = s, s-1, \dots, -s$. The component
-\[\psi \frac{^{11\dots 1}_{s+\sigma} 22\dots 2}{s-\sigma},\]
-in whose indices 1 occurs $s+\sigma$ times and 2 $s-\sigma$ times, corresponds to a value $\sigma$ of the projection of the spin on the $z$-axis. For, if we again consider a system of $n = 2s$ particles with spin $\frac{1}{2}$, instead of one particle with spin $s$, the product $\psi^1 \phi^1 \dots \chi^2 \rho^2 \dots$ corresponds to the above component; this product belongs to a
-
-state in which $s+\sigma$ particles have a projection of the spin equal to $\frac{1}{2}$, and $s-\sigma$ a projection of $-\frac{1}{2}$, so that the total projection is $\frac{1}{2}(s+\sigma) - \frac{1}{2}(s-\sigma) = \sigma$. Finally, the proportionality coefficient between the above component of the spinor and $\psi(\sigma)$ is chosen so that the equation
-\[\sum_{\sigma=-s}^{\frac{s}{2}} |\psi(\sigma)|^2 = \sum_{\lambda, \mu\dots =1}^{\frac{s}{2}} |\psi^{\lambda\mu}|^2\tag{57.1}\]
+We have still to establish the relation between the components of a symmetrical spinor of rank $2s$ and the $2s+1$ functions $\psi(\sigma)$, where $\sigma = s, s-1, \dots, -s$. The component
+\newcommand{\spinindices}[2]{\genfrac{}{}{.35pt}{1}{11\cdots}{#1}\,\genfrac{}{}{.35pt}{1}{22\cdots}{#2}}
+\[\psi\spinindices{s+\sigma}{s-\sigma},\]
+in whose indices 1 occurs $s+\sigma$ times and 2 $s-\sigma$ times, corresponds to a value $\sigma$ of the projection of the spin on the $z$-axis. For, if we again consider a system of $n = 2s$ particles with spin $\frac{1}{2}$, instead of one particle with spin $s$, the product $\psi^1 \phi^1 \dots \chi^2 \rho^2 \dots$ corresponds to the above component; this product belongs to a state in which $s+\sigma$ particles have a projection of the spin equal to $\frac{1}{2}$, and $s-\sigma$ a projection of $-\frac{1}{2}$, so that the total projection is $\frac{1}{2}(s+\sigma) - \frac{1}{2}(s-\sigma) = \sigma$. Finally, the proportionality coefficient between the above component of the spinor and $\psi(\sigma)$ is chosen so that the equation
+\[\sum_{\sigma=-s}^s|\psi(\sigma)|^2=\sum_{\lambda,\mu,\dots=1}^2|\psi^{\lambda\mu\dots}|^2\tag{57.1}\]
 holds; this sum is a scalar, as it should be, since it determines the probability of finding the particle at a given point in space. In the sum on the right-hand side, the components with $(s+\sigma)$ indices 1 occur
 \[\frac{(2s)!}{(s+\sigma)!(s-\sigma)!}\]
 times. Hence it is clear that the relation between the functions $\psi(\sigma)$ and the components of the spinor is given by the formula
-\[\psi(\sigma) = \sqrt{\left[ \frac{(2s)!}{(s+\sigma)!(s-\sigma)!} \right]} \psi \frac{^{11\dots 1}_{s+\sigma} 22\dots 2}{s-\sigma}.\tag{57.2}\]
+\[\psi(\sigma)=\sqrt{\frac{(2s)!}{(s+\sigma)!(s-\sigma)!}}\,\psi\spinindices{s+\sigma}{s-\sigma}.\tag{57.2}\]
 % Source PDF 229
 \origpage{212}%
 The relation (57.2) ensures the fulfilment not only of the condition (57.1), but also, as we easily see, of the more general condition
@@ -263,41 +262,50 @@ The relation (57.2) ensures the fulfilment not only of the condition (57.1), but
 where $\psi^{\lambda\mu\dots}$ and $\phi_{\lambda\mu\dots}$ are two different spinors of the same rank, while $\psi(\sigma), \phi(\sigma)$ are functions derived from these spinors by formula (57.2); the factor $(-1)^{s-\sigma}$ is due to the fact that, when all the indices of the spinor components are raised, the sign changes as many times as there are twos among the indices.
 
 Formulae (55.5) determine the result of the action of the spin operator on the wave functions $\psi(\sigma)$. It is not difficult to find how these operators act on a wave function written in the form of a spinor of rank $2s$. For a spin $\frac{1}{2}$, the functions $\psi(\frac{1}{2}), \psi(-\frac{1}{2})$ are the same as the components $\psi^1, \psi^2$ of the spinor. According to (55.6) and (55.7), the result of the spin operators' acting on them will be
-\[\left. \begin{aligned} (f_x \psi)^1 &= \frac{1}{2} \psi^2, & (f_y \psi)^1 &= -\frac{1}{2} \ii  \psi^2, & (f_z \psi)^1 &= \frac{1}{2} \psi^1, \\ (f_x \psi)^2 &= \frac{1}{2} \psi^1, & (f_y \psi)^2 &= \frac{1}{2} \ii  \psi^1, & (f_z \psi)^2 &= -\frac{1}{2} \psi^2. \end{aligned} \right\}\tag{57.4}\]
+\[\left. \begin{aligned} (\hat s_x \psi)^1 &= \frac{1}{2} \psi^2, & (\hat s_y \psi)^1 &= -\frac{1}{2} \ii  \psi^2, & (\hat s_z \psi)^1 &= \frac{1}{2} \psi^1, \\ (\hat s_x \psi)^2 &= \frac{1}{2} \psi^1, & (\hat s_y \psi)^2 &= \frac{1}{2} \ii  \psi^1, & (\hat s_z \psi)^2 &= -\frac{1}{2} \psi^2. \end{aligned} \right\}\tag{57.4}\]
 To pass to the general case of arbitrary spin, we again consider a system of $2s$ particles with spin $\frac{1}{2}$, and write its wave function as a product of $2s$ spinors. The spin operator of the system is the sum of the spin operators of each particle, acting only on the corresponding spinor, the result of this action being given by formulae (57.4). Next, returning to arbitrary symmetrical spinors, i.e.~to the wave functions of a particle with spin $s$, we obtain
-\[\left. \begin{aligned} (f_x \psi)_{\frac{s+\sigma}{2}}^{\frac{s+\sigma}{2}\dots} &= \frac{1}{2}(s+\sigma) \psi_{\frac{s+\sigma-1}{2}}^{\frac{s+\sigma}{2}\dots} + \frac{1}{2}(s-\sigma) \psi_{\frac{s+\sigma+1}{2}}^{\frac{s+\sigma}{2}\dots}, \\ (f_y \psi)_{\frac{s+\sigma}{2}}^{\frac{s+\sigma}{2}\dots} &= -\frac{1}{2}i(s+\sigma) \psi_{\frac{s+\sigma-1}{2}}^{\frac{s+\sigma}{2}\dots} + \frac{1}{2}i(s-\sigma) \psi_{\frac{s+\sigma+1}{2}}^{\frac{s+\sigma}{2}\dots}, \\ (f_z \psi)_{\frac{s+\sigma}{2}}^{\frac{s+\sigma}{2}\dots} &= \sigma \psi_{\frac{s+\sigma}{2}}^{\frac{s+\sigma}{2}\dots}. \end{aligned} \right\}\tag{57.5}\]
+\[\left.\begin{aligned}
+(\hat s_x\psi)\spinindices{s+\sigma}{s-\sigma}
+ &=\tfrac12(s+\sigma)\psi\spinindices{s+\sigma-1}{s-\sigma+1}
+ +\tfrac12(s-\sigma)\psi\spinindices{s+\sigma+1}{s-\sigma-1},\\[5pt]
+(\hat s_y\psi)\spinindices{s+\sigma}{s-\sigma}
+ &=-\tfrac12\ii(s+\sigma)\psi\spinindices{s+\sigma-1}{s-\sigma+1}
+ +\tfrac12\ii(s-\sigma)\psi\spinindices{s+\sigma+1}{s-\sigma-1},\\[5pt]
+(\hat s_z\psi)\spinindices{s+\sigma}{s-\sigma}
+ &=\sigma\psi\spinindices{s+\sigma}{s-\sigma}.
+\end{aligned}\right\}\tag{57.5}\]
 Hitherto we have spoken of spinors as wave functions of the intrinsic angular momentum of elementary particles. Formally, however, there is no difference between the spin of a single particle and the total angular momentum of any system regarded as a whole, neglecting its internal structure. It is therefore evident that the transformation properties of spinors apply equally to the behaviour, with respect to rotations in space, of the wave functions $\psi_{jm}$ of any particle or system of particles with total angular momentum $j$, independent of whether orbital or spin angular momentum is concerned. There must therefore be some definite relation between the laws of transformation for the eigenfunctions $\psi_{jm}$ under rotations of the coordinate system and those for the components of a symmetrical spinor of rank $2j$.
 
 % Source PDF 230
 \origpage{213}%
 In establishing this relation we must, however, make a clear distinction between two aspects of the dependence of the wave functions on the component $m$ (for a given value of $j$). The wave function may be regarded as the probability amplitude for various values of $m$, or may be considered for a given value of $m$.
 
-These two aspects have already been discussed at the beginning of \S{}55, where we dealt with the eigenfunction $\delta_{\sigma\sigma}$ of the operator $s_z$ which corresponds to $s_z = \sigma_0$. The mathematical difference between them is especially clear for a particle of spin $s = \frac{1}{2}$. In this case the spin function is, with respect to the variable $\sigma$, a contravariant spinor of rank 1, i.e.~must be written in spinor notation as $\delta_{\sigma\sigma}^s$. With respect to $\sigma_0$ it is therefore a covariant spinor.
+These two aspects have already been discussed at the beginning of \S{}55, where we dealt with the eigenfunction $\delta_{\sigma\sigma_0}$ of the operator $\hat s_z$ which corresponds to $s_z = \sigma_0$. The mathematical difference between them is especially clear for a particle of spin $s = \frac{1}{2}$. In this case the spin function is, with respect to the variable $\sigma$, a contravariant spinor of rank 1, i.e.~must be written in spinor notation as $\delta^\sigma{}_{\sigma_0}$. With respect to $\sigma_0$ it is therefore a covariant spinor.
 
 This is evidently a general result: the eigenfunctions $\psi_{jm}$ can be put in correspondence with the components of a covariant symmetrical spinor of rank $2j$ by means of formulae analogous to (57.2):\fn{This result can also be regarded somewhat differently. If the wave function $\psi$ of a particle in a state with angular momentum $j$ is expanded in terms of the eigenfunctions $\psi_{jm}$:
 \[\psi = \sum_m a_m \psi_{jm},\]
 then the coefficients $a_m$ are the probability amplitudes for various values of $m$. In this sense they correspond to the `components' $\psi(m)$ of a spin wave function, and this gives their law of transformation. On the other hand, the value of $\psi$ at a given point in space cannot depend on the choice of the coordinate system, i.e.~the sum $\sum a_m \psi_{jm}$ must be a scalar. Comparing with the scalar (57.3), we see that $a_m$ must transform as $(-1)^{j-m} \psi_{j,-m}$.}
-\[\psi_{jm} = \sqrt{\frac{(2j)!}{(j+m)!(j-m)!}} \frac{\psi_{11\dots 22\dots}}{{}_{j+m}^{j-m}}\tag{57.6}\]
+\[\psi_{jm}=\sqrt{\frac{(2j)!}{(j+m)!(j-m)!}}\,\psi_{\underbrace{11\ldots}_{j+m}\,\underbrace{22\ldots}_{j-m}}.\tag{57.6}\]
 The eigenfunctions of integral angular momentum $j$ are spherical harmonics $Y_{jm}$. The case $j = 1$ is of particular importance. The three spherical harmonics $Y_{1m}$ are
-\[Y_{10} = i \sqrt{\frac{3}{4\pi}} \cos \theta = i \sqrt{\frac{3}{4\pi}} n_z,\]
-\[Y_{1,+1} = \mp i \sqrt{\frac{3}{8\pi}} \sin \theta \e^{\pm \ii \phi} = \mp i \sqrt{\frac{3}{8\pi}} (n_z \pm in_y),\]
-where $n$ is a unit vector along the radius vector. It is seen that these three functions are equivalent, as regards their transformation properties, to the components of a vector $\mathbf{a}$, with the relations
-\[\psi_{10} = ia_z, \quad \psi_{11} = -\frac{\ii}{\sqrt{2}}(a_z + ia_y), \quad \psi_{1,-1} = \frac{\ii}{\sqrt{2}}(a_z - ia_y).\tag{57.7}\]
+\[Y_{10} = \ii \sqrt{\frac{3}{4\pi}} \cos \theta = \ii \sqrt{\frac{3}{4\pi}} n_z,\]
+\[Y_{1,\pm1} = \mp \ii \sqrt{\frac{3}{8\pi}} \sin \theta \e^{\pm \ii \phi} = \mp \ii \sqrt{\frac{3}{8\pi}} (n_x \pm \ii n_y),\]
+where $\mathbf n$ is a unit vector along the radius vector. It is seen that these three functions are equivalent, as regards their transformation properties, to the components of a vector $\mathbf{a}$, with the relations
+\[\psi_{10} = \ii a_z, \quad \psi_{11} = -\frac{\ii}{\sqrt{2}}(a_x+\ii a_y), \quad \psi_{1,-1} = \frac{\ii}{\sqrt{2}}(a_x-\ii a_y).\tag{57.7}\]
 Comparing with (57.6), we see that the components of a symmetrical spinor of rank two can be brought into correspondence with the components of the
 % Source PDF 231
 \origpage{214}%
 vector by the formulae
-\[\psi_{12} = \frac{\ii}{\sqrt{2}}a_z, \quad \psi_{11} = -\frac{\ii}{\sqrt{2}}(a_z + ia_y), \quad \psi_{22} = \frac{\ii}{\sqrt{2}}(a_z - ia_y),\tag{57.8}\]
-\[\psi_{12}^2 = -\frac{\ii}{\sqrt{2}}a_z, \quad \psi_{11}^2 = \frac{\ii}{\sqrt{2}}(a_z - ia_y), \quad \psi_{22}^2 = -\frac{\ii}{\sqrt{2}}(a_z + ia_y).\tag{57.9}\]
+\[\psi_{12} = \frac{\ii}{\sqrt{2}}a_z, \quad \psi_{11} = -\frac{\ii}{\sqrt{2}}(a_x+\ii a_y), \quad \psi_{22} = \frac{\ii}{\sqrt{2}}(a_x-\ii a_y),\tag{57.8}\]
+\[\psi^{12} = -\frac{\ii}{\sqrt{2}}a_z, \quad \psi^{11} = \frac{\ii}{\sqrt{2}}(a_x-\ii a_y), \quad \psi^{22} = -\frac{\ii}{\sqrt{2}}(a_x+\ii a_y).\tag{57.9}\]
 Conversely
-\[a_z = \ii \sqrt{2}\psi_{12}^2, \quad a_z = \frac{\ii}{\sqrt{2}}(\psi_{22}^2 - \psi_{11}^2), \quad a_y = \frac{1}{\sqrt{2}}(\psi_{11}^2 + \psi_{22}^2).\tag{57.10}\]
+\[a_z=\ii\sqrt2\psi^{12},\quad a_x=\frac{\ii}{\sqrt2}(\psi^{22}-\psi^{11}),\quad a_y=\frac1{\sqrt2}(\psi^{11}+\psi^{22}).\tag{57.10}\]
 It is easily verified that with these definitions we have
-\[\psi_{\lambda\mu}\phi^{\lambda\mu} = \mathbf{a}.\mathbf{b},\tag{57.11}\]
-where $\mathbf{a}$ and $\mathbf{b}$ are vectors corresponding to the symmetrical spinors $\psi^{\lambda\mu}$ and $\phi^{\lambda\mu}$. It is also not difficult to see that there is a correspondence between the spinor and the vector\fn{The mixed components of a symmetrical spinor may be written in the form $\psi_{\mu}^{\lambda}$, without distinction between $\psi_{\mu}^{\lambda}$ and $\psi_{\mu}^{\lambda}$.}
-\[\psi_{\lambda}^{\lambda}\phi^{\mu\nu} + \psi_{\mu}^{\mu}\phi^{\lambda\nu} \text{ and } \sqrt{2}\mathbf{a} \times \mathbf{b}.\tag{57.12}\]
+\[\psi_{\lambda\mu}\phi^{\lambda\mu} = \mathbf{a}\cdot\mathbf{b},\tag{57.11}\]
+where $\mathbf{a}$ and $\mathbf{b}$ are vectors corresponding to the symmetrical spinors $\psi^{\lambda\mu}$ and $\phi^{\lambda\mu}$. It is also not difficult to see that there is a correspondence between the spinor and the vector\fn{The mixed components of a symmetrical spinor may be written in the form $\psi_{\mu}^{\lambda}$, without distinction between $\psi^\lambda{}_\mu$ and $\psi_\mu{}^\lambda$.}
+\[\psi^\lambda_\nu\phi^{\mu\nu}+\psi^\mu_\nu\phi^{\lambda\nu}\qquad\text{and}\qquad\sqrt2\,\mathbf a\times\mathbf b.\tag{57.12}\]
 Formulae (57.10) may be compactly written by means of the Pauli matrices:
-\[\mathbf{a} = \frac{\ii}{\sqrt{2}}\sigma^{\lambda}_{\mu}\psi_{\lambda}^{\mu}, \quad \psi_{\lambda}^{\mu} = -\frac{\ii}{\sqrt{2}}\mathbf{a} \cdot \sigma^{\mu}_{\lambda};\tag{57.13}\]
-the matrix indices of $\theta$ are written as superscript and subscript in correspondence with the position of the spinor indices in $\psi_{\lambda}^{\mu}$. The origin of this formula is easily understood by considering the particular case where the spinor of rank two $\psi_{\lambda}^{\mu}$ reduces to a product of a spinor of rank one $\psi^{\mu}$ and its complex conjugate $\psi^{\lambda*}$. Then the quantity $\frac{1}{2}\psi^{\lambda*}\sigma^{\lambda}_{\mu}\psi^{\mu}$ is the mean value of the spin (for a particle with wave function $\psi^{\mu}$) and it is therefore evidently a vector.
+\[\mathbf{a} = \frac{\ii}{\sqrt{2}}\bm\sigma^{\lambda}_{\mu}\psi_{\lambda}^{\mu}, \quad \psi_{\lambda}^{\mu} = -\frac{\ii}{\sqrt{2}}\mathbf{a} \cdot \bm\sigma^{\mu}_{\lambda};\tag{57.13}\]
+the matrix indices of $\hat{\bm\sigma}$ are written as superscript and subscript in correspondence with the position of the spinor indices in $\psi_{\lambda}^{\mu}$. The origin of this formula is easily understood by considering the particular case where the spinor of rank two $\psi_{\lambda}^{\mu}$ reduces to a product of a spinor of rank one $\psi^{\mu}$ and its complex conjugate $\psi^{\lambda*}$. Then the quantity $\frac{1}{2}\psi^{\lambda*}\bm\sigma^{\lambda}_{\mu}\psi^{\mu}$ is the mean value of the spin (for a particle with wave function $\psi^{\mu}$) and it is therefore evidently a vector.
 
 The relations (57.8) or (57.9) are a particular case of a general rule: any symmetrical spinor of even rank $2j$, where $j$ is integral, can be correlated with a symmetrical tensor of half the rank ($j$) which gives zero on contraction with respect to any pair of indices; we call this an \emph{irreducible} tensor.
 
@@ -309,26 +317,26 @@ This follows from the fact that the numbers of independent components of the spi
 
 \problem Rewrite the definition (57.4) of the operator of spin $\frac{1}{2}$ in terms of the spinor components of the vector $\hat{\mathbf{s}}$.
 
-\solution By means of formulae (57.9), which give the relation between the vector $\hat{\mathbf{s}}$ and the spinor $\hat{\mathbf{s}}^{\lambda\mu}$, the definition (57.4) can be written as
-\[\hat{\mathbf{s}}^{\lambda\mu}\psi^\nu = \frac{\ii}{2\sqrt{2}}(\psi^\lambda g^{\mu\nu} + \psi^\mu g^{\lambda\nu}).\]
+\solution By means of formulae (57.9), which give the relation between the vector $\hat{\mathbf{s}}$ and the spinor $\hat s^{\lambda\mu}$, the definition (57.4) can be written as
+\[\hat s^{\lambda\mu}\psi^\nu = \frac{\ii}{2\sqrt{2}}(\psi^\lambda g^{\mu\nu} + \psi^\mu g^{\lambda\nu}).\]
 \problem Derive formulae which determine the effect of the spin operator on a vector wave function of a particle with spin 1.
 
-\solution The relation between the components of the vector function $\psi$ and the components of the spinor $\psi^{\lambda\mu}$ is given by formulae (57.9), and from (57.5) we have
-\[\hat{\mathbf{s}}_z\psi_+ = -\psi_+, \quad \hat{\mathbf{s}}_z\psi_- = \psi_-, \quad \hat{\mathbf{s}}_z\psi_z = 0\]
-(where $\psi_{\pm} = \psi_z \pm i\psi_y$) or
-\[\hat{\mathbf{s}}_z\psi_z = -i\psi_y, \quad \hat{\mathbf{s}}_z\psi_y = i\psi_z, \quad \hat{\mathbf{s}}_z\psi_z = 0.\]
+\solution The relation between the components of the vector function $\bm\psi$ and the components of the spinor $\psi^{\lambda\mu}$ is given by formulae (57.9), and from (57.5) we have
+\[\hat s_z\psi_+ = -\psi_+, \quad \hat s_z\psi_- = \psi_-, \quad \hat s_z\psi_z = 0\]
+(where $\psi_{\pm} = \psi_x \pm i\psi_y$) or
+\[\hat s_z\psi_x=-\ii\psi_y,\qquad\hat s_z\psi_y=\ii\psi_x,\qquad\hat s_z\psi_z=0.\]
 The remaining formulae are derived from these by cyclic permutation of the suffixes $x, y, z$. They can be written together as
-\[\hat{\mathbf{s}}_i\psi_k = -\ii e_{ik}\psi_i.\]
-The complex vector $\psi$ can be put in the form $\psi = \e^{\ii \alpha}(\mathbf{u} + \ii \mathbf{v})$, where $\mathbf{u}$ and $\mathbf{v}$ are real vectors, which can be taken to be mutually perpendicular if the common phase $\alpha$ is suitably chosen. The two vectors $\mathbf{u}$ and $\mathbf{v}$ determine a plane which has the property that the spin component perpendicular to it can take only the values $\pm 1$.
+\[\hat s_i\psi_k=-\ii e_{ikl}\psi_l.\]
+The complex vector $\bm\psi$ can be put in the form $\bm\psi = \e^{\ii \alpha}(\mathbf{u} + \ii \mathbf{v})$, where $\mathbf{u}$ and $\mathbf{v}$ are real vectors, which can be taken to be mutually perpendicular if the common phase $\alpha$ is suitably chosen. The two vectors $\mathbf{u}$ and $\mathbf{v}$ determine a plane which has the property that the spin component perpendicular to it can take only the values $\pm 1$.
 
 \section{The operator of finite rotations}
 
 Let us now return to the transformation of spinors, and show how the coefficients of this transformation can in fact be expressed in terms of the angles of rotation of the coordinate axes.
 
-By the definition of the angular momentum operator (in this case, the spin operator), $1 + \ii \delta\phi \cdot \mathbf{n} \cdot \hat{\mathbf{s}}$ is the operator of a rotation through an angle $\delta\phi$ about a direction specified by the unit vector $\mathbf{n}$; for application to the wave function of a particle with spin $\frac{1}{2}$, i.e.~a spinor of rank one, we must take $\hat{\mathbf{s}} = \frac{1}{2}\hat{\bm{\sigma}}$ in this operator. The operator of a rotation through a finite angle $\phi$ about the same direction will be correspondingly given by
-\[\hat{\mathcal{U}}_{\mathbf{n}} = \exp(\frac{1}{2}\ii \phi\mathbf{n} \cdot \hat{\bm{\sigma}});\tag{58.1}\]
+By the definition of the angular momentum operator (in this case, the spin operator), $1 + \ii \delta\phi\, \mathbf{n} \cdot \hat{\mathbf{s}}$ is the operator of a rotation through an angle $\delta\phi$ about a direction specified by the unit vector $\mathbf{n}$; for application to the wave function of a particle with spin $\frac{1}{2}$, i.e.~a spinor of rank one, we must take $\hat{\mathbf{s}} = \frac{1}{2}\hat{\bm{\sigma}}$ in this operator. The operator of a rotation through a finite angle $\phi$ about the same direction will be correspondingly given by
+\[\hat U_{\mathbf{n}} = \exp(\frac{1}{2}\ii \phi\mathbf{n} \cdot \hat{\bm{\sigma}});\tag{58.1}\]
 cf.~(15.13). Like any function of the Pauli matrices (see \S{}55, Problem 1), this expression reduces to one that is linear in these matrices:
-\[\hat{\mathcal{U}}_{\mathbf{n}} = \cos \frac{1}{2}\phi + \ii \mathbf{n} \cdot \hat{\bm{\sigma}} \sin \frac{1}{2}\phi.\tag{58.2}\]
+\[\hat U_{\mathbf{n}} = \cos \frac{1}{2}\phi + \ii \mathbf{n} \cdot \hat{\bm{\sigma}} \sin \frac{1}{2}\phi.\tag{58.2}\]
 % Source PDF 233
 \origpage{216}%
 For example, with a rotation about the $z$-axis,
@@ -338,7 +346,7 @@ This means that the components of the spinor are transformed in such a rotation 
 In particular, in a rotation through an angle $2\pi$ the spinor components change sign; spinors of any odd rank must therefore have the same property (cf.~the end of \S{}55).
 
 Similarly, we can find the matrices of transformations consisting of a rotation through an angle $\phi$ about the $x$-axis or the $y$-axis:
-\[\left. \begin{aligned} \hat{U}_x(\phi) &= \begin{pmatrix} \cos \frac{1}{2}\phi & i \sin \frac{1}{2}\phi \\ i \sin \frac{1}{2}\phi & \cos \frac{1}{2}\phi \end{pmatrix}, \\ \hat{U}_y(\phi) &= \begin{pmatrix} \cos \frac{1}{2}\phi & \sin \frac{1}{2}\phi \\ -\sin \frac{1}{2}\phi & \cos \frac{1}{2}\phi \end{pmatrix} \end{aligned} \right\}\tag{58.4}\]
+\[\left. \begin{aligned} \hat{U}_x(\phi) &= \begin{pmatrix} \cos \frac{1}{2}\phi & \ii \sin \frac{1}{2}\phi \\ \ii \sin \frac{1}{2}\phi & \cos \frac{1}{2}\phi \end{pmatrix}, \\ \hat{U}_y(\phi) &= \begin{pmatrix} \cos \frac{1}{2}\phi & \sin \frac{1}{2}\phi \\ -\sin \frac{1}{2}\phi & \cos \frac{1}{2}\phi \end{pmatrix} \end{aligned} \right\}\tag{58.4}\]
 We may note the particular case of a rotation through an angle $\pi$ about the $y$-axis, for which
 \[\psi^{1'} = \psi^2, \quad \psi^{2'} = -\psi^1,\]
 i.e.
@@ -348,39 +356,43 @@ It is now easy to write down the transformation matrix for any rotation of the c
 A rotation of the axes, defined by the Eulerian angles $\alpha, \beta, \gamma$, is carried out in three stages: (1) a rotation through the angle $\alpha$ ($0 \leq \alpha \leq 2\pi$) about the $z$-axis, (2) a rotation through the angle $\beta$ ($0 \leq \beta \leq \pi$) about the new position of the $y$-axis ($ON$ in Fig.~20, called the \emph{line of nodes}), (3) a rotation through the angle $\gamma$ ($0 \leq \gamma \leq 2\pi$) about the resulting final position $z'$ of the $z$-axis.\fn{The systems $xyz$ and $x'y'z'$ are, as always, right-handed, and a positive angle corresponds to the movement of a corkscrew advanced in the positive direction of the axis of rotation.
 The definition of the Eulerian angles given here (and usual in quantum mechanics) differs from that in \emph{Mechanics}, \S{}35, in that the second rotation is about the $y$-axis and not the $x$-axis. The angles $\alpha, \beta, \gamma$ are related to the angles $\phi, \theta, \psi$ used in \emph{Mechanics} (not the spherical polar angles $\phi$ and $\theta$) by $\phi = \alpha + \frac{1}{2}\pi, \theta = \beta, \psi = \gamma - \frac{1}{2}\pi$.}
 
+\begin{figure}[htbp]
+  \centering\input{figures/fig020}
+  \caption{}\label{fig:20}
+\end{figure}
 It is evident that the angles $\alpha$ and $\beta$ are the spherical polar angles $\phi$ and $\theta$ of the new $z'$-axis with respect to the $xyz$ axes: $\alpha = \phi, \beta = \theta$.
 
 In accordance with this manner of rotating the axes, the matrix of the
 % Source PDF 234
 \origpage{217}%
-\begin{figure}[htbp]
-  \centering\input{figures/fig020}
-  \caption{}\label{fig:20}
-\end{figure}
 complete transformation is equal to the product of three matrices (58.3) and (58.4):
-\[\mathcal{U}(\alpha, \beta, \gamma) = \mathcal{U}_z(\gamma) \mathcal{U}_y(\beta) \mathcal{U}_z(\alpha).\]
+\[\hat U(\alpha, \beta, \gamma) = \hat U_z(\gamma) \hat U_y(\beta) \hat U_z(\alpha).\]
 By direct multiplication of the matrices we finally obtain
-\[\mathcal{U}(\alpha, \beta, \gamma) = \begin{pmatrix} \cos \frac{1}{2}\beta \cdot \e^{\ii (\alpha+\gamma)/2} & \sin \frac{1}{2}\beta \cdot \e^{-\ii (\alpha-\gamma)/2} \\ -\sin \frac{1}{2}\beta \cdot \e^{\ii (\alpha-\gamma)/2} & \cos \frac{1}{2}\beta \cdot \e^{-\ii (\alpha+\gamma)/2} \end{pmatrix}.\tag{58.6}\]
+\[\hat U(\alpha, \beta, \gamma) = \begin{pmatrix} \cos \frac{1}{2}\beta \cdot \e^{\ii (\alpha+\gamma)/2} & \sin \frac{1}{2}\beta \cdot \e^{-\ii (\alpha-\gamma)/2} \\ -\sin \frac{1}{2}\beta \cdot \e^{\ii (\alpha-\gamma)/2} & \cos \frac{1}{2}\beta \cdot \e^{-\ii (\alpha+\gamma)/2} \end{pmatrix}.\tag{58.6}\]
 Spinors of higher ranks are, by definition, transformed as products of components of a spinor of rank one. In physical applications, however, we are interested in the wave functions $\psi_{jm}$ rather than the transformation laws of the spinors themselves.
 
-Let the functions $\psi_{jm}$ ($m = j, j-1, \dots, -j$) describe, in a coordinate system $xyz$, a state having a definite value of the angular momentum $j$, and $\psi_{jm}$ the same state for the axes $x'y'z'$; in the first case $m$ is the value of $j_z$, and in the second case $m'$ is the value of $j_z'$. The two sets of functions are connected by linear relations, which we write in the form
-\[\psi_{jm} = \sum_m D^{(j)} m' m(\alpha, \beta, \gamma) \psi_{jm'}.\tag{58.7}\]
-The coefficients $D^{(j)} m \cdot m$ form a matrix of order $2j+1$ with respect to $m'$ and $m$, called the \emph{finite-rotation matrix} $D^{(j)}$; its elements are functions of the
+Let the functions $\psi_{jm}$ ($m = j, j-1, \dots, -j$) describe, in a coordinate system $xyz$, a state having a definite value of the angular momentum $j$, and $\psi_{jm'}$ the same state for the axes $x'y'z'$; in the first case $m$ is the value of $j_z$, and in the second case $m'$ is the value of $j_{z'}$. The two sets of functions are connected by linear relations, which we write in the form
+\[\psi_{jm}=\sum_{m'}D^{(j)}_{m'm}(\alpha,\beta,\gamma)\psi_{jm'}.\tag{58.7}\]
+The coefficients $D^{(j)}_{m'm}$ form a matrix of order $2j+1$ with respect to $m'$ and $m$, called the \emph{finite-rotation matrix} $\hat D^{(j)}$; its elements are functions of the
 % Source PDF 235
 \origpage{218}%
 angles $\alpha, \beta, \gamma$ of rotation of the system $x'y'z'$ relative to $xyz$.
 
-The finite-rotation matrix can be built up by means of the spinor representation of the functions $\psi_{jm}$. For $j = \frac{1}{2}$, the two functions $\psi_{\gamma_j m}(m = \pm \frac{1}{2})$ form a covariant spinor of rank 1. According to (56.13), its transformation from $x'y'z'$ to $xyz$ is effected by the matrix $\hat{U}$ (58.6), so that $\hat{D}^{(1/2)} = \hat{U}$. Its elements may be written
-\[D_{m'm}^{(1/2)} = \e^{\ii m'\gamma} d_{m'm}^{(1/2)}(\beta) \e^{\ii m_z},\]
+The finite-rotation matrix can be built up by means of the spinor representation of the functions $\psi_{jm}$. For $j = \frac{1}{2}$, the two functions $\psi_{\frac12,m}(m = \pm \frac{1}{2})$ form a covariant spinor of rank 1. According to (56.13), its transformation from $x'y'z'$ to $xyz$ is effected by the matrix $\hat{U}$ (58.6), so that $\hat{D}^{(1/2)} = \hat{U}$.\fn{Note that the matrix indices in (58.7) are placed in the order that corresponds to multiplying the columns of the matrix $\hat{D}^{(j)}$ by the functions $\psi_{jm'}$ arranged in a row. In the symbolic notation, (58.7) would have to be written $\psi_{jm} = (\psi_j' D^{(j)})_m$ in accordance with (56.13).} Its elements may be written
+\[D_{m'm}^{(1/2)} = \e^{\ii m'\gamma} d_{m'm}^{(1/2)}(\beta) \e^{\ii m\alpha},\]
 where
-\[\begin{aligned} m' &= m = \frac{1}{2} & & -\frac{1}{2} \\ d_{m'm}^{(1/2)} &= \frac{1}{2} & \cos \frac{1}{2}\beta & \sin \frac{1}{2}\beta \\ & -\frac{1}{2} & -\sin \frac{1}{2}\beta & \cos \frac{1}{2}\beta \end{aligned}\tag{58.8}\]
+\[d^{(1/2)}_{m'm}=
+\renewcommand{\arraystretch}{1.55}\begin{array}{c|cc}
+m'\backslash m & \tfrac12 &-\tfrac12\\\hline
+\tfrac12 &\cos\tfrac12\beta&\sin\tfrac12\beta\\
+-\tfrac12&-\sin\tfrac12\beta&\cos\tfrac12\beta
+\end{array}\tag{58.8}\]
 For any value of $j$, the functions $\psi_{jm}$ are related to the components of a symmetrical covariant spinor of rank $2j$ by (57.6). The transformation matrix for the components of a spinor of rank $2j$ is the product of $2j$ matrices $\hat{D}^{(1/2)}$, each acting on one of the spinor indices. Carrying out the multiplication and returning to the functions $\psi_{jm}$, we find their transformation matrix:
-\[D_{m'm}^{(j)}(\alpha, \beta, \gamma) = \e^{\ii m'\gamma} d_{m'm}^{(j)}(\beta) \e^{\ii m_z},\tag{58.9}\]
-the functions $d_{m'm}^{(j)}(\beta)$ being given by\fn{Note that the matrix indices in (58.7) are placed in the order that corresponds to multiplying the columns of the matrix $\hat{D}^{(j)}$ by the functions $\psi_{jm'}$ arranged in a row. In the symbolic notation, (58.7) would have to be written $\psi_{jm} = (\psi_j' D^{(j)})_m$ in accordance with (56.13).}
-\[\begin{aligned} d_{m'm}^{(j)}(\beta) &= \left[ \frac{(j+m')!(j-m')!}{(j+m)!(j-m)!} \right]^{1/2} (\cos \frac{1}{2}\beta)^{m'+m} \\ &{}\times (\sin \frac{1}{2}\beta)^{m'-m} P_{j-m}^{(m'-m, m'+m)}(\cos \beta), \end{aligned}\tag{58.10}\]
+\[D_{m'm}^{(j)}(\alpha, \beta, \gamma) = \e^{\ii m'\gamma} d_{m'm}^{(j)}(\beta) \e^{\ii m\alpha},\tag{58.9}\]
+the functions $d_{m'm}^{(j)}(\beta)$ being given by\fn{The calculations are described by A. R. Edmonds, \emph{Angular Momentum in Quantum Mechanics}, Princeton, 1957. The definition of the functions $D_{m'm}^{(j)}$ by (58.9) differs from that used in Edmonds's book by the interchange of $\alpha$ and $\gamma$, this being the more natural treatment in the approach given here.}
+\[\begin{aligned} d_{m'm}^{(j)}(\beta) &= \left[ \frac{(j+m')!(j-m')!}{(j+m)!(j-m)!} \right]^{1/2} (\cos \frac{1}{2}\beta)^{m'+m} \\ &{}\times (\sin \frac{1}{2}\beta)^{m'-m} P_{j-m'}^{(m'-m, m'+m)}(\cos \beta), \end{aligned}\tag{58.10}\]
 where
-\[\begin{aligned} P_n^{(a, b)}(\cos \beta) &= \frac{(-1)^n}{2^n n!} (1 - \cos \beta)^{-a} (1 + \cos \beta)^{-b} \\ &{}\times \left( \frac{\dd }{\dd \cos \beta} \right)^n [(1 - \cos \beta)^{a+n} (1 + \cos \beta)^{b+n}] \end{aligned}\tag{58.11}\]\fn{The calculations are described by A. R. Edmonds, \emph{Angular Momentum in Quantum Mechanics}, Princeton, 1957. The definition of the functions $D_{m'm}^{(j)}$ by (58.9) differs from that used in Edmonds's book by the interchange of $\alpha$ and $\gamma$, this being the more natural treatment in the approach given here.}
-
+\[\begin{aligned} P_n^{(a, b)}(\cos \beta) &= \frac{(-1)^n}{2^n n!} (1 - \cos \beta)^{-a} (1 + \cos \beta)^{-b} \\ &{}\times \left( \frac{\dd }{\dd \cos \beta} \right)^n [(1 - \cos \beta)^{a+n} (1 + \cos \beta)^{b+n}] \end{aligned}\tag{58.11}\]
 % Source PDF 236
 \origpage{219}%
 are called \emph{Jacobi polynomials}.\fn{See \S{}e of the Mathematical Appendices, formula (e.11), for the relation between these polynomials and the hypergeometric series.} We may note that
@@ -388,32 +400,38 @@ are called \emph{Jacobi polynomials}.\fn{See \S{}e of the Mathematical Appendice
 The functions $d_{m'm}^{(j)}$ possess a number of symmetry properties which might be derived from the expressions (58.11) and (58.12), but it is simpler to obtain them directly from the definition as coefficients in the rotational transformation.
 
 The matrix $\hat{D}^{(j)}$ is unitary, being the matrix of a rotational transformation. Since the transformation inverse to the rotation $(\alpha, \beta, \gamma)$ is the rotation $(-\gamma, -\beta, -\alpha)$, we have for the real matrix $d^{(j)}$ the relations
-\[d_{m'm}^{(j)}(-\beta) = d_{m'm}^{(j)}(\beta).\tag{58.13}\]
+\[d_{m'm}^{(j)}(-\beta) = d_{mm'}^{(j)}(\beta).\tag{58.13}\]
 The following equations are also valid:
-\[d_{m'm}^{(j)}(\beta) = d_{-m, -m}^{(j)}(\beta),\tag{58.14}\]
+\[d_{m'm}^{(j)}(\beta) = d_{-m,-m'}^{(j)}(\beta),\tag{58.14}\]
 \[\left. \begin{aligned} d_{m'm}^{(j)}(\pi) &= (-1)^{j+m} \delta_{m', -m}, \\ d_{m'm}^{(j)}(-\pi) &= (-1)^{j-m} \delta_{m', -m}, \\ d_{m'm}^{(j)}(0) &= \delta_{m', m}. \end{aligned} \right\}\tag{58.15}\]
 When $j = \frac{1}{2}$ these are evident from (58.8); the generalization to arbitrary $j$ is evident from the manner of construction of the transformation matrix, described above.
 
 A rotation through an angle $\pi - \beta$ can be carried out as two successive rotations through $\pi$ and $-\beta$:
-\[\begin{aligned} d_{m'm}^{(j)}(\pi - \beta) &= \sum_{m''} d_{m'm'}^{(j)}(\pi) d_{m''m''}^{(j)}(-\beta) \\ &= (-1)^{j-m'} d_{-m'm'}^{(j)}(-\beta), \end{aligned}\]
+\[\begin{aligned} d_{m'm}^{(j)}(\pi - \beta) &= \sum_{m''} d_{m'm''}^{(j)}(\pi) d_{m''m}^{(j)}(-\beta) \\ &= (-1)^{j-m'} d_{-m',m}^{(j)}(-\beta), \end{aligned}\]
 or, using (58.13),
-\[d_{m'm}^{(j)}(\pi - \beta) = (-1)^{j-m'} d_{m', -m'}^{(j)}(\beta).\tag{58.16}\]
+\[d_{m'm}^{(j)}(\pi - \beta) = (-1)^{j-m'} d_{m,-m'}^{(j)}(\beta).\tag{58.16}\]
 The result of two rotations about the same axis is independent of the sequence in which they occur. We must therefore arrive at the same result by carrying out the rotations through $-\beta$ and $\pi$ in the opposite order. Comparison of the result with (58.16) gives the relation
 \[d_{m'm}^{(j)}(\beta) = (-1)^{m'-m} d_{-m', -m}^{(j)}(\beta).\tag{58.17}\]
 From (58.17), (58.14) and (58.13), it follows that
-\[d_{m'm}^{(j)}(\beta) = (-1)^{m'-m} d_{m'm'}^{(j)}(\beta) = (-1)^{m'-m} d_{m'm'}^{(j)}(-\beta).\tag{58.18}\]
+\[d_{m'm}^{(j)}(\beta) = (-1)^{m'-m} d_{mm'}^{(j)}(\beta) = (-1)^{m'-m} d_{m'm}^{(j)}(-\beta).\tag{58.18}\]
 % Source PDF 237
 \origpage{220}%
 Using (58.13)--(58.18), we can deduce various symmetry properties of the complete matrix elements $D_{m'm}^{(j)}$. In particular, the complex conjugate function is given by
 \[\begin{aligned} D_{m'm}^{(j)*}(\alpha, \beta, \gamma) &= D_{m'm}^{(j)}(-\alpha, \beta, -\gamma) \\ &= (-1)^{m'-m} D_{-m', -m}^{(j)}(\alpha, \beta, \gamma). \end{aligned}\tag{58.19}\]
 Mathematically, the matrices $\hat{D}^{(j)}$ give the unitary irreducible representations of the rotation group having dimension $2j+1$ (see \S{}98 below). Hence we have immediately the orthonormality relation
-\[\int D_{m'm_1}^{(j)*}(\alpha, \beta, \gamma) D_{m'm_1}^{(j)}(\alpha, \beta, \gamma) \frac{\dd \omega}{8\pi^2} = \frac{1}{2j_1+1} \delta_{j,j} \delta_{m,m} \delta_{m',m'},\tag{58.20}\]
+\[\int D^{(j_1)*}_{m'_1m_1}(\alpha,\beta,\gamma)D^{(j_2)}_{m'_2m_2}(\alpha,\beta,\gamma)\frac{\dd\omega}{8\pi^2}=\frac1{2j_1+1}\delta_{j_1j_2}\delta_{m_1m_2}\delta_{m'_1m'_2},\tag{58.20}\]
 where $\dd \omega = \sin \beta \dd \alpha \dd \beta \dd \gamma$.
 
-The orthogonality of the functions with respect to the suffixes $m$ and $m'$ is ensured by the factor $\e^{\ii (m_z+m'\gamma)}$; that with respect to the index $j$ arises from the functions $d_{m'm}^{(j)}$, for which we have
-\[\int_0^\pi d_{m'm}^{(j)}(\beta) d_{m'm}^{(j)}(\beta) \cdot \frac{1}{2} \sin \beta \dd \beta = \frac{1}{2j_1+1} \delta_{j,j}.\tag{58.21}\]
+The orthogonality of the functions with respect to the suffixes $m$ and $m'$ is ensured by the factor $\e^{\ii (m\alpha+m'\gamma)}$; that with respect to the index $j$ arises from the functions $d_{m'm}^{(j)}$, for which we have
+\[\int_0^\pi d_{m'm}^{(j_1)}(\beta)d_{m'm}^{(j_2)}(\beta)\cdot\tfrac12\sin\beta\,\dd\beta=\frac1{2j_1+1}\delta_{j_1j_2}.\tag{58.21}\]
 Lastly, we shall give for reference the expressions for the functions $d_{m'm}^{(j)}$ for various particular values of the parameters. For $j = 1$, we have
-\[\begin{aligned} m &= 1 & 0 & -1 \\ m' &= & & \\ 1 & \frac{1}{2}(1 + \cos \beta) & \frac{1}{\sqrt{2}} \sin \beta & \frac{1}{2}(1 - \cos \beta) \\ d_{m'm}^{(1)}(\beta) &= 0 & -\frac{1}{\sqrt{2}} \sin \beta & \cos \beta & \frac{1}{\sqrt{2}} \sin \beta \\ & & & & \\ -1 & \frac{1}{2}(1 - \cos \beta) & -\frac{1}{\sqrt{2}} \sin \beta & \frac{1}{2}(1 + \cos \beta) & \end{aligned}\tag{58.22}\]
+\[d^{(1)}_{m'm}(\beta)=
+\renewcommand{\arraystretch}{1.55}\begin{array}{c|ccc}
+m'\backslash m &1&0&-1\\\hline
+1&\tfrac12(1+\cos\beta)&\tfrac1{\sqrt2}\sin\beta&\tfrac12(1-\cos\beta)\\[4pt]
+0&-\tfrac1{\sqrt2}\sin\beta&\cos\beta&\tfrac1{\sqrt2}\sin\beta\\[4pt]
+-1&\tfrac12(1-\cos\beta)&-\tfrac1{\sqrt2}\sin\beta&\tfrac12(1+\cos\beta)
+\end{array}\tag{58.22}\]
 For integral $j = l$ and $m' = 0$, formulae (58.10) and (58.11) give
 \[d_{0m}^{(l)}(\beta) = (-1)^m d_{m0}^{(l)}(\beta) = (-1)^m \sqrt{\frac{(l-m)!}{(l+m)!}} P_l^m(\cos \beta).\tag{58.23}\]
 The derivation of this formula is easily seen from the original definition (58.7).
@@ -436,7 +454,7 @@ Physically this means that, if a particle with spin $\frac{1}{2}$ (for definiten
 
 There are also, however, states of an electron which may be said to be \emph{partially polarized}. Such states are not described by wave functions but only by density matrices, i.e.~they are mixed states (with respect to spin) (see \S{}14).
 
-The spin or \emph{polarization} density matrix of an electron is a spinor $\rho^\lambda$ of rank two normalized by the condition
+The spin or \emph{polarization} density matrix of an electron is a spinor $\rho^\lambda{}_\mu$ of rank two normalized by the condition
 \[\rho^\lambda_\lambda = \rho^1_1 + \rho^2_2 = 1,\tag{59.1}\]
 and satisfying the ``Hermitian'' condition
 \[(\rho^\lambda_\mu)^* = \rho^\mu_\lambda.\tag{59.2}\]
@@ -448,43 +466,43 @@ The diagonal components of the density matrix determine the probabilities of the
 \[\bar{s}_z = \frac{1}{2}(\rho^1_1 - \rho^2_2),\]
 or, using (59.1),
 \[\rho^1_1 = \frac{1}{2} + \bar{s}_z, \quad \rho^2_2 = \frac{1}{2} - \bar{s}_z.\tag{59.4}\]
-In a pure state the mean value of the quantities $s_\pm = s_x \pm is_y$ is calculated as
-\[\bar{s}_+ = \psi^{1*} \bar{s}_+ \psi^\lambda,\]
-\[\bar{s}_- = \psi^{1*} \bar{s}_- \psi^\lambda.\]
-Since, according to (55.6) and (55.7), the operators $\bar{s}_\pm$ are given by the matrices
-\[\bar{s}_+ = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}, \quad \bar{s}_- = \begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix},\]
+In a pure state the mean value of the quantities $s_\pm = s_x \pm \ii s_y$ is calculated as
+\[\bar{s}_+ = \psi^{\lambda*}\hat s_+ \psi^\lambda,\]
+\[\bar{s}_- = \psi^{\lambda*}\hat s_- \psi^\lambda.\]
+Since, according to (55.6) and (55.7), the operators $\hat s_\pm$ are given by the matrices
+\[\hat s_+ = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}, \quad \hat s_- = \begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix},\]
 we find that
 \[\bar{s}_+ = \psi^{1*} \psi^2, \quad \bar{s}_- = \psi^{2*} \psi^1.\]
 Accordingly we have in a mixed state
 \[\rho^1_2 = \bar{s}_-, \quad \rho^2_1 = \bar{s}_+.\tag{59.5}\]
 Using the Pauli matrices, formulae (59.4) and (59.5) can be combined as
-\[\rho^\lambda_\mu = \frac{1}{2}(\delta^\lambda_\mu + 2\hat{\sigma}^\lambda_\mu \cdot \bar{s}).\tag{59.6}\]
-Thus all the components of the polarization density matrix of the electron are expressed in terms of the mean values of components of its spin vector. In other words, the real vector $\bar{s}$ entirely determines the polarization properties of a particle with spin $\frac{1}{2}$. In the limit of complete polarization one of the components of this vector (with an appropriate choice of the directions of the axes) is $\frac{1}{2}$ and the other two are zero. In the opposite case of an unpolarized state all three components are zero. In the general case of an arbitrary partial polarization and any choice of the coordinate system we have $0 \leq \rho \leq 1$, where
+\[\rho^\lambda_\mu = \frac{1}{2}(\delta^\lambda_\mu + 2\hat{\bm\sigma}^\lambda{}_\mu \cdot \bar{\mathbf s}).\tag{59.6}\]
+Thus all the components of the polarization density matrix of the electron are expressed in terms of the mean values of components of its spin vector. In other words, the real vector $\bar{\mathbf s}$ entirely determines the polarization properties of a particle with spin $\frac{1}{2}$. In the limit of complete polarization one of the components of this vector (with an appropriate choice of the directions of the axes) is $\frac{1}{2}$ and the other two are zero. In the opposite case of an unpolarized state all three components are zero. In the general case of an arbitrary partial polarization and any choice of the coordinate system we have $0 \leq \rho \leq 1$, where
 \[\rho = 2(\bar{s}_x^2 + \bar{s}_y^2 + \bar{s}_z^2)^{1/2}\]
 is a quantity which may be called the \emph{degree of polarization} of the electron.
 
 % Source PDF 240
 \origpage{223}%
-For a particle of arbitrary spin $s$, the density matrix is a spinor $\rho^{\lambda\mu\dots\rho\sigma\dots}$ of rank $4s$, symmetrical in the first $2s$ and the last $2s$ indices and satisfying the conditions
-\[\rho^{\lambda\mu\dots\lambda\mu\dots} = 1, \tag{59.7}\]
-\[(\rho^{\lambda\mu\dots\rho\sigma\dots})^* = \rho^{\rho\sigma\dots\lambda\mu\dots} \tag{59.8}\]
-To calculate the number of independent components of the density matrix, we note that, among the possible sets of values of the indices $\lambda, \mu, \dots$ (or $\rho, \sigma, \dots$) there are only $2s+1$ which are essentially different. Using also the fact that the components of the spinor $\rho^{\lambda\mu\dots\rho\sigma\dots}$ are related by (59.7), we find that the number of different components is $(2s+1)^2 - 1 = 4s(s+1)$. Although these components are complex, the relation (59.8) shows that this does not increase the total number of independent quantities describing the state of partial polarization of the particle, which is therefore $4s(s+1)$. For comparison, it may be remarked that the state of complete polarization of the particle is described by only $4s$ quantities (the $2s+1$ complex components of the wave function $\psi^{\lambda\mu\dots}$, related by one normalization condition and containing one common phase which is unimportant in the description of the state).
+For a particle of arbitrary spin $s$, the density matrix is a spinor $\rho^{\lambda\mu\dots}{}_{\rho\sigma\dots}$ of rank $4s$, symmetrical in the first $2s$ and the last $2s$ indices and satisfying the conditions
+\[\rho^{\lambda\mu\dots}{}_{\lambda\mu\dots} = 1, \tag{59.7}\]
+\[(\rho^{\lambda\mu\dots}{}_{\rho\sigma\dots})^* = \rho^{\rho\sigma\dots}{}_{\lambda\mu\dots} \tag{59.8}\]
+To calculate the number of independent components of the density matrix, we note that, among the possible sets of values of the indices $\lambda, \mu, \dots$ (or $\rho, \sigma, \dots$) there are only $2s+1$ which are essentially different. Using also the fact that the components of the spinor $\rho^{\lambda\mu\dots}{}_{\rho\sigma\dots}$ are related by (59.7), we find that the number of different components is $(2s+1)^2 - 1 = 4s(s+1)$. Although these components are complex, the relation (59.8) shows that this does not increase the total number of independent quantities describing the state of partial polarization of the particle, which is therefore $4s(s+1)$.\fn{When these quantities are given, so are the mean values of the components of the vector $\mathbf{s}$ and all their powers and products 2, 3, ..., $2s$ at a time, which do not reduce to lower powers (see \S{}55, Problem 3).} For comparison, it may be remarked that the state of complete polarization of the particle is described by only $4s$ quantities (the $2s+1$ complex components of the wave function $\psi^{\lambda\mu\dots}$, related by one normalization condition and containing one common phase which is unimportant in the description of the state).
 
-Like any spinor of rank $4s$, the spinor $\rho^{\lambda\mu\dots\rho\sigma\dots}$ is equivalent to a set of irreducible tensors of ranks $4s, 4s-2, \dots, 0$. In the present case there is only one tensor of each rank, since, on account of the symmetry properties of the spinor $\rho^{\lambda\mu\dots\rho\sigma\dots}$, each contraction of it can be carried out in only one way: with respect to any one of the indices $\lambda, \mu, \dots$, and one of $\rho, \sigma, \dots$. In addition, the scalar (tensor of rank 0) does not appear, reducing to unity by virtue of the condition (59.7).
+Like any spinor of rank $4s$, the spinor $\rho^{\lambda\mu\dots}{}_{\rho\sigma\dots}$ is equivalent to a set of irreducible tensors of ranks $4s, 4s-2, \dots, 0$. In the present case there is only one tensor of each rank, since, on account of the symmetry properties of the spinor $\rho^{\lambda\mu\dots}{}_{\rho\sigma\dots}$, each contraction of it can be carried out in only one way: with respect to any one of the indices $\lambda, \mu, \dots$, and one of $\rho, \sigma, \dots$. In addition, the scalar (tensor of rank 0) does not appear, reducing to unity by virtue of the condition (59.7).
 
 \section{Time reversal and Kramers' theorem}
 
 The symmetry of motion with respect to a change in the sign of the time is expressed in quantum mechanics by the fact that, if $\psi$ is the wave function of a stationary state of the system, the ``time-reversed'' wave function (which we denote by $\psi^{\text{rev}}$) describes a possible state with the same energy. At the end of \S{}18 it has been pointed out that $\psi^{\text{rev}}$ is the same as the complex conjugate function $\psi^*$. In this simple form the statement applies to wave functions where the spin of particles is neglected. When spin is present, a refinement is necessary.
 
 Let us take the wave function of a particle of spin $s$ in the form of the contravariant spinor $\psi^{\lambda\mu\dots}$ (of rank $2s$). On taking the complex conjugate function $\psi^{\lambda\mu\dots*}$ we obtain a set of quantities which are transformed as components of a covariant spinor. Hence the operation of time reversal corresponds to a change from the wave function $\psi^{\lambda\mu\dots}$ to a new wave function whose covariant components are given by
-\[\psi^{\text{rev}}_{\lambda\mu\dots} = \psi^{\lambda\mu\dots*}. \tag{60.1}\]\fn{When these quantities are given, so are the mean values of the components of the vector $\mathbf{s}$ and all their powers and products 2, 3, ..., $2s$ at a time, which do not reduce to lower powers (see \S{}55, Problem 3).}
+\[\psi^{\text{rev}}_{\lambda\mu\dots} = \psi^{\lambda\mu\dots*}. \tag{60.1}\]
 
 % Source PDF 241
 \origpage{224}%
 For a given set of values of the indices $\lambda, \mu, \dots$, the components of covariant and contravariant spinors correspond to values of the angular-momentum component which differ in sign. In terms of the functions $\psi_{s,\sigma}$, therefore, time reversal corresponds to a change from $\psi_{s,\sigma}$ to $\psi_{s,-\sigma}$, as it should, since a change in the sign of the time changes the direction of the angular momentum. The exact relation is given by (60.1):
-\[\psi_{s,-\sigma}^{rev} = \psi_{s,\sigma}^*(-1)^{s-\sigma}.\tag{60.2}\]
+\[\psi_{s,-\sigma}^{\mathrm{rev}} = \psi_{s,\sigma}^*(-1)^{s-\sigma}.\tag{60.2}\]
 Thus the change $\psi_{s,\sigma} \rightarrow \psi_{s,\sigma}^*$ required by the operation of time reversal signifies the change\fn{Note that the rule for the complex conjugate of a spherical harmonic function, according to (28.9), coincides with the general rule (60.3).}
-\[\psi_{s,-\sigma}^{rev} = \psi_{s,\sigma}^*(-1)^{s-\sigma}.\tag{60.3}\]
+\[\psi_{s,-\sigma}^{\mathrm{rev}} = \psi_{s,\sigma}^*(-1)^{s-\sigma}.\tag{60.3}\]
 When this operation is repeated, we have
 \[\psi_{s,\sigma} \rightarrow \psi_{s,-\sigma}(-1)^{s-\sigma} \rightarrow \psi_{s,\sigma}(-1)^{s-\sigma}(-1)^{s+\sigma} = \psi_{s,\sigma}(-1)^{2s}.\]
 Thus a twofold time reversal restores the wave function to its original value only if the spin is integral; if the spin is half-integral, the sign of the wave function is changed.
@@ -500,14 +518,14 @@ According to what was said above, we can assert that, in any electric field, the
 \origpage{225}%
 constant factor (both, of course, being expressed as similar (covariant or contravariant) spinors).
 
-We write $\psi_{\lambda\mu\dots}^{rev} = C\psi_{\lambda\mu\dots}$ or, by (60.1),
+We write $\psi_{\lambda\mu\dots}^{\mathrm{rev}} = C\psi_{\lambda\mu\dots}$ or, by (60.1),
 \[\psi^{\lambda\mu\dots*} = C\psi_{\lambda\mu\dots},\tag{60.4}\]
 where $C$ is a constant.
 
 Taking the complex conjugate of both sides of this equation, we obtain
 \[\psi^{\lambda\mu\dots} = C^*\psi_{\lambda\mu\dots}^*.\]
-We lower the indices on the left-hand side of the equation and correspondingly raise them on the right. This means that we multiply both sides of the equation by $g_{\alpha\lambda}g_{\beta\mu\dots}$ and sum over the indices $\lambda, \mu, \dots$; on the right-hand side we must use the fact that
-\[g_{\alpha\lambda}g_{\beta\mu\dots} = (-1)^n g^{\lambda\alpha}g^{\mu\beta\dots}.\]
+We lower the indices on the left-hand side of the equation and correspondingly raise them on the right. This means that we multiply both sides of the equation by $g_{\alpha\lambda}g_{\beta\mu}\dots$ and sum over the indices $\lambda, \mu, \dots$; on the right-hand side we must use the fact that
+\[g_{\alpha\lambda}g_{\beta\mu}\dots = (-1)^n g^{\lambda\alpha}g^{\mu\beta}\dots.\]
 As a result we have
 \[\psi_{\lambda\mu\dots} = C^*(-1)^n\psi^{\lambda\mu\dots*}\]
 Substituting $\psi^{\lambda\mu\dots*}$ from (60.4), we find
@@ -521,5 +539,5 @@ One further, mathematical, comment may be made. A relation of the form (60.4) wi
 % Source PDF 243
 \origpage{226}%
 real vector can correspond to a symmetrical spinor of rank two if the condition (60.4) is satisfied with $C = 1$:
-\[\psi^{\lambda\mu} = \psi_{\lambda\mu}\]
+\[\psi^{\lambda\mu *}=\psi_{\lambda\mu}\]
 (as is easily seen by means of (57.8) and (57.9)). The condition (60.4) with $C = 1$ is in fact the condition for a symmetrical spinor of any even rank to be ``real''.
