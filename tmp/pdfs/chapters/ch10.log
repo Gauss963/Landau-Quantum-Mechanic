@@ -580,28 +580,30 @@ File: tikzlibrary3d.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 (tikzlibraryintersections.code.tex (pgflibraryintersections.code.tex
 (pgflibraryfpu.code.tex)
 \pgf@intersect@solutions=\count319
-))) (pgfplots.sty (pgfplots.revision.tex)
+)) (tikzlibrarydecorations.pathreplacing.code.tex
+(pgflibrarydecorations.pathreplacing.code.tex))) (pgfplots.sty
+(pgfplots.revision.tex)
 Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
-
-(pgfplots.code.tex (pgfplotscore.code.tex
+ (pgfplots.code.tex (pgfplotscore.code.tex
 \t@pgfplots@toka=\toks42
 \t@pgfplots@tokb=\toks43
 \t@pgfplots@tokc=\toks44
 \pgfplots@tmpa=\dimen289
 \c@pgfplots@coordindex=\count320
 \c@pgfplots@scanlineindex=\count321
- (pgfplotssysgeneric.code.tex))
-(pgfplotslibrary.code.tex) (pgfplotsoldpgfsupp_loader.code.tex)
-(pgfplotsutil.code.tex (pgfplotsliststructure.code.tex)
-(pgfplotsliststructureext.code.tex) (pgfplotsarray.code.tex
+
+(pgfplotssysgeneric.code.tex)) (pgfplotslibrary.code.tex)
+(pgfplotsoldpgfsupp_loader.code.tex) (pgfplotsutil.code.tex
+(pgfplotsliststructure.code.tex) (pgfplotsliststructureext.code.tex)
+(pgfplotsarray.code.tex
 \c@pgfplotsarray@tmp=\count322
-)
-(pgfplotsmatrix.code.tex) (pgfplotstableshared.code.tex
+) (pgfplotsmatrix.code.tex)
+(pgfplotstableshared.code.tex
 \c@pgfplotstable@counta=\count323
 \t@pgfplotstable@a=\toks45
-)
-(pgfplotsdeque.code.tex) (pgfplotsbinary.code.tex (pgfplotsbinary.data.code.tex
-)) (pgfplotsutil.verb.code.tex) (pgflibrarypgfplots.surfshading.code.tex
+) (pgfplotsdeque.code.tex)
+(pgfplotsbinary.code.tex (pgfplotsbinary.data.code.tex))
+(pgfplotsutil.verb.code.tex) (pgflibrarypgfplots.surfshading.code.tex
 \c@pgfplotslibrarysurf@no=\count324
 
 (pgflibrarypgfplots.surfshading.pgfsys-xetex.def
@@ -614,8 +616,6 @@ Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
 (pgfplots.scaling.code.tex) (pgfplotscoordprocessing.code.tex)
 (pgfplots.errorbars.code.tex) (pgfplots.markers.code.tex)
 (pgfplotsticks.code.tex) (pgfplots.paths.code.tex)
-(tikzlibrarydecorations.pathreplacing.code.tex
-(pgflibrarydecorations.pathreplacing.code.tex))
 (tikzlibrarypgfplots.contourlua.code.tex)
 \pgfplots@numplots=\count326
 \pgfplots@xmin@reg=\dimen290
@@ -1087,20 +1087,23 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <5> on input line 24.
  [2] [3] [4] [5] [6] [7] [8] [9]
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 251.
+(Font)              <10> on input line 250.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 251.
+(Font)              <7> on input line 250.
  [10]
-[11] (figures/fig023) [12] [13] [14] [15] [16] [17] (figures/fig024
+[11] (figures/fig023) [12] [13] [14] [15] [16] [17] [18] (figures/fig024
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmss' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-) [18]
-[19] [20] [21] [22] [23] [24] [25] [26] [27] [28] [29] [30] [31] [32] [33]
+)
+[19] [20
+
+
+] [21] [22] [23] [24] [25] [26] [27] [28] [29] [30] [31] [32] [33]
 [34] [35] (figures/fig025) (figures/fig026) [36] [37] [38] [39] [40]) [41]
 (ch10.aux)
 Package rerunfilecheck Info: File `ch10.out' has not changed.
 (rerunfilecheck)             Checksum: 2CBE5C9B46CA880297567AEA4F67E675;2548.
  )
-Output written on ch10.xdv (41 pages, 1289068 bytes).
+Output written on ch10.xdv (41 pages, 1290800 bytes).

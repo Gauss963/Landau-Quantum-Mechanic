@@ -60,21 +60,21 @@
 \contentsline {section}{\numberline {48}Bohr and Sommerfeld's quantization rule}{139}{section.7.48}%
 \contentsline {section}{\numberline {49}Quasi-classical motion in a centrally symmetric field}{143}{section.7.49}%
 \contentsline {section}{\numberline {50}Penetration through a potential barrier}{146}{section.7.50}%
-\contentsline {section}{\numberline {51}Calculation of the quasi-classical matrix elements}{152}{section.7.51}%
+\contentsline {section}{\numberline {51}Calculation of the quasi-classical matrix elements}{151}{section.7.51}%
 \contentsline {section}{\numberline {52}The transition probability in the quasi-classical case}{156}{section.7.52}%
 \contentsline {section}{\numberline {53}Transitions under the action of adiabatic perturbations}{160}{section.7.53}%
-\contentsline {chapter}{\numberline {VIII}Spin}{164}{chapter.8}%
-\contentsline {section}{\numberline {54}Spin}{164}{section.8.54}%
-\contentsline {section}{\numberline {55}The spin operator}{167}{section.8.55}%
-\contentsline {section}{\numberline {56}Spinors}{169}{section.8.56}%
-\contentsline {section}{\numberline {57}The wave functions of particles with arbitrary spin}{173}{section.8.57}%
-\contentsline {section}{\numberline {58}The operator of finite rotations}{177}{section.8.58}%
-\contentsline {section}{\numberline {59}Partial polarization of particles}{181}{section.8.59}%
-\contentsline {section}{\numberline {60}Time reversal and Kramers' theorem}{183}{section.8.60}%
-\contentsline {chapter}{\numberline {IX}Identity of Particles}{185}{chapter.9}%
-\contentsline {section}{\numberline {61}The principle of indistinguishability of similar particles}{185}{section.9.61}%
-\contentsline {section}{\numberline {62}Exchange interaction}{187}{section.9.62}%
-\contentsline {section}{\numberline {63}Symmetry with respect to interchange}{191}{section.9.63}%
+\contentsline {chapter}{\numberline {VIII}Spin}{163}{chapter.8}%
+\contentsline {section}{\numberline {54}Spin}{163}{section.8.54}%
+\contentsline {section}{\numberline {55}The spin operator}{166}{section.8.55}%
+\contentsline {section}{\numberline {56}Spinors}{168}{section.8.56}%
+\contentsline {section}{\numberline {57}The wave functions of particles with arbitrary spin}{172}{section.8.57}%
+\contentsline {section}{\numberline {58}The operator of finite rotations}{176}{section.8.58}%
+\contentsline {section}{\numberline {59}Partial polarization of particles}{180}{section.8.59}%
+\contentsline {section}{\numberline {60}Time reversal and Kramers' theorem}{182}{section.8.60}%
+\contentsline {chapter}{\numberline {IX}Identity of Particles}{184}{chapter.9}%
+\contentsline {section}{\numberline {61}The principle of indistinguishability of similar particles}{184}{section.9.61}%
+\contentsline {section}{\numberline {62}Exchange interaction}{186}{section.9.62}%
+\contentsline {section}{\numberline {63}Symmetry with respect to interchange}{190}{section.9.63}%
 \contentsline {section}{\numberline {64}Second quantization. The case of Bose statistics}{195}{section.9.64}%
 \contentsline {section}{\numberline {65}Second quantization. The case of Fermi statistics}{200}{section.9.65}%
 \contentsline {chapter}{\numberline {X}The Atom}{203}{chapter.10}%
@@ -173,11 +173,11 @@
 \contentsline {section}{\numberline {150}Inelastic collisions between heavy particles and atoms}{514}{section.18.150}%
 \contentsline {section}{\numberline {151}Scattering of neutrons}{516}{section.18.151}%
 \contentsline {section}{\numberline {152}Inelastic scattering at high energies}{520}{section.18.152}%
-\contentsline {chapter}{Mathematical Appendices}{525}{chapter*.1656}%
+\contentsline {chapter}{Mathematical Appendices}{525}{chapter*.1657}%
 \contentsline {section}{\numberline {a}Hermite polynomials}{525}{section.appendix.a}%
 \contentsline {section}{\numberline {b}The Airy function}{527}{section.appendix.b}%
 \contentsline {section}{\numberline {c}Legendre polynomials}{529}{section.appendix.c}%
 \contentsline {section}{\numberline {d}The confluent hypergeometric function}{531}{section.appendix.d}%
 \contentsline {section}{\numberline {e}The hypergeometric function}{535}{section.appendix.e}%
 \contentsline {section}{\numberline {f}The calculation of integrals containing confluent hypergeometric functions}{537}{section.appendix.f}%
-\contentsline {chapter}{Index}{540}{chapter*.1733}%
+\contentsline {chapter}{Index}{540}{chapter*.1734}%
