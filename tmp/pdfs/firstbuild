@@ -1,0 +1,129 @@
+t (\pgfplotsset{compat=1.18}).
+
+(ltcaption.sty) (nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter4
+Chapter IV.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3] [4] [5] [6] [7] [8] [9]
+! Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+<template> ... \hfil \hskip \col@sep \endtemplate 
+                                                  
+l.239 ...ray}{ll} \text{for} & A_+ = A_z + iA_y, &
+                                                   M \rightarrow M + 1, \\ \...
+Output written on ch4.xdv (9 pages, 236504 bytes).
+Transcript written on ch4.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+5 26 pages 6 sections 31 anchors
+at/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(ltcaption.sty) (nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter6
+Chapter VI.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3] [4] [5] [6]
+! Extra \right.
+\rbrace ->\delimiter "5267309 
+                              
+\}->\ifmmode \rbrace 
+                     \else \textbraceright \fi 
+l.180 ...d} \quad \left. \begin{array}{l} \right\}
+                                                  \tag{2}\]
+Output written on ch6.xdv (6 pages, 138544 bytes).
+Transcript written on ch6.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+nerated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(ltcaption.sty) (nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter7
+Chapter VII.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3] [4] [5] [6] [7] [8] [9] [10]
+[11] (figures/fig013) [12] [13] (figures/fig014) (figures/fig015) [14] [15]
+! Missing } inserted.
+<inserted text> 
+                }
+<to be read again> 
+                   \right 
+l.368 ...- \frac{Er_0}{\alpha}\right)\right)\right
+                                                  ]\right\}.\]
+Output written on ch7.xdv (15 pages, 395464 bytes).
+Transcript written on ch7.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+8 21 pages 7 sections 28 anchors
+9 18 pages 5 sections 24 anchors
+Overfull \hbox (8.5677pt too wide) detected at line 132
+Overfull \hbox (30.4684pt too wide) detected at line 348
+ected driver: xetex
+(mt-LatinModernRoman.cfg)
+Package pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(ltcaption.sty) (nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter10
+Chapter X.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1]
+Runaway argument?
+{cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\ETC.
+! Paragraph ended before \@@array was complete.
+<to be read again> 
+                   \par 
+l.24 
+     
+Output written on ch10.xdv (1 page, 38204 bytes).
+Transcript written on ch10.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+end-ltx.sty) (uniquecounter.sty)))
+No file ch11.aux.
+(ts1cmr.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(mt-LatinModernRoman.cfg)
+Package pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(ltcaption.sty) (nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter11
+Chapter XI.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3] (figures/fig027) [4]
+(figures/fig028) [5]
+! Too many }'s.
+l.146 }
+       
+Output written on ch11.xdv (5 pages, 173832 bytes).
+Transcript written on ch11.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+

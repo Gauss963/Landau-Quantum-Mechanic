@@ -719,16 +719,16 @@ In the limiting case of classical mechanics, $R$ becomes zero, as it should.
 % Source PDF 98
 \origpage{81}%
 \solution The Schrödinger's equation is the same as that obtained in the solution of Problem 5, \S{}23; it is necessary merely to alter the sign of $U_0$ and to regard the energy $E$ now as positive. A similar calculation gives the solution
-\[\psi = (1 - \xi^2)^{-ik/2a} F[-ik/a - s, -ik/a + s + 1, -ik/a + 1, \frac{1}{2}(1 - \xi)],\]
+\[\psi = (1 - \xi^2)^{-\ii k/2\alpha} F[-\ii k/\alpha - s, -\ii k/\alpha + s + 1, -\ii k/\alpha + 1, \frac{1}{2}(1 - \xi)],\]
 where
-\[\xi = \tanh \alpha x, \quad k = \sqrt{(2mE)/\hbar},\]
-\[s = \frac{1}{2} \left( -1 + \sqrt{\left[ 1 - \frac{8mU_0}{x^2 \hbar^2} \right]} \right).\]
-This solution satisfies the condition that, as $x \rightarrow \infty$ (i.e.~as $\xi \rightarrow 1$, $(1 - \xi) \approx 2e^{-2ax}$), the wave function should include only the transmitted wave ($\sim \e^{\ii kx}$). The asymptotic form of the wave function as $x \rightarrow -\infty$ ($\xi \rightarrow -1$) is found by transforming the hypergeometric function with the rid of formula (e.7):
-\[\psi \sim \e^{-\ii kx} \frac{\Gamma(ik/a) \Gamma(1 - ik/a)}{\Gamma(-s) \Gamma(1 + s)} + \e^{\ii kx} \frac{\Gamma(-ik/a) \Gamma(1 - ik/a)}{\Gamma(-ik/a - s) \Gamma(-ik/a + s + 1)},\tag{2}\]
+\[\xi = \tanh \alpha x, \quad k = \sqrt{2mE}/\hbar,\]
+\[s = \frac{1}{2} \left( -1 + \sqrt{\left[ 1 - \frac{8mU_0}{\alpha^2 \hbar^2} \right]} \right).\]
+This solution satisfies the condition that, as $x \rightarrow \infty$ (i.e.~as $\xi \rightarrow 1$, $(1 - \xi) \approx 2\e^{-2\alpha x}$), the wave function should include only the transmitted wave ($\sim \e^{\ii kx}$). The asymptotic form of the wave function as $x \rightarrow -\infty$ ($\xi \rightarrow -1$) is found by transforming the hypergeometric function with the aid of formula (e.7):
+\[\psi \sim \e^{-\ii kx} \frac{\Gamma(\ii k/\alpha) \Gamma(1 - \ii k/\alpha)}{\Gamma(-s) \Gamma(1 + s)} + \e^{\ii kx} \frac{\Gamma(-\ii k/\alpha) \Gamma(1 - \ii k/\alpha)}{\Gamma(-\ii k/\alpha - s) \Gamma(-\ii k/\alpha + s + 1)},\tag{2}\]
 Taking the squared modulus of the ratio of coefficients in this function, we obtain the following expression for the transmission coefficient $D = 1 - R$:
-\[D = \frac{\sinh^2(\pi k/a)}{\sinh^2(\pi k/a) + \cos^2\left[\frac{1}{2}\pi \sqrt{(1 - 8mU_0/\hbar^2 x^2)}\right]}\]
+\[D = \frac{\sinh^2(\pi k/\alpha)}{\sinh^2(\pi k/\alpha) + \cos^2\left[\frac{1}{2}\pi \sqrt{(1 - 8mU_0/\hbar^2 \alpha^2)}\right]}\]
 (if $8mU_0/\hbar^2 \alpha^2 < 1$), or
-\[D = \frac{\sinh^2(\pi k/a)}{\sinh^2(\pi k/a) + \cosh^2\left[\frac{1}{2}\pi \sqrt{(8mU_0/\hbar^2 \alpha^2 - 1)}\right]}\]
+\[D = \frac{\sinh^2(\pi k/\alpha)}{\sinh^2(\pi k/\alpha) + \cosh^2\left[\frac{1}{2}\pi \sqrt{(8mU_0/\hbar^2 \alpha^2 - 1)}\right]}\]
 (if $8mU_0/\hbar^2 \alpha^2 > 1$). The first of these formulae holds also for the case $U_0 < 0$, i.e.~when the particle is passing over a potential well instead of a potential barrier. It is interesting to note that in that case $D = 1$ if $1 + 8m|U_0|/\hbar^2 \alpha^2 = (2n + 1)^2$; thus, for certain values of the depth $|U_0|$ of the well, particles passing over it are not reflected. This is evident from equation (2), where the term in $\e^{-\ii kx}$ vanishes for positive integral $s$.
 
 \problem Determine how the transmission coefficient tends to zero as $E \rightarrow 0$, assuming that the potential energy $U(x)$ decreases rapidly at distances $|x| \gg a$, where $a$ is the dimension of the interaction region.
@@ -736,7 +736,7 @@ Taking the squared modulus of the ratio of coefficients in this function, we obt
 \solution For distances $k|x| \ll 1$, $E$ can be neglected in Schrödinger's equation. If also $|x| \gg a$, the potential energy can also be neglected, and the equation becomes $-(\hbar^2/2m) \dd^2\psi/\dd x^2 = 0$; the solution of this may be written as
 \[\psi = a_1 + b_1 x \quad \text{for } x < 0, \quad \psi = a_2 + b_2 x \quad \text{for } x > 0.\tag{1}\]
 The relation between $a_1$, $b_1$ and $a_2$, $b_2$ can be found by solving the equation at distances $|x| \sim a$. It is linear:
-\[a_1 = \rho a_2 + \mu b_2, \quad b_1 = v a_2 + \tau b_2.\tag{2}\]
-The coefficients $\rho$, $\mu$, $v$ and $\tau$ are real and independent of the energy, which does not appear in the equation.\fn{Since the flux is constant, $\rho\tau - \mu\nu = 1$.} The solution (1) must be the same as the first two terms in the expansion of (25.1) and (25.2) in powers of $x$, so that
-\[a_1 = 1 + B, \quad b_1 = ik(1 - B), \quad a_2 = A, \quad b_2 = ikA.\]
-Substituting these in (2) and solving for $A$, we get, for small $k$, $A \approx 2ik/v$, whence $D \approx 4k^2/v^2 \sim E$. The transmission coefficient thus tends to zero in proportion to the particle energy. This is of course true for the examples in Problems 2 and 4.
+\[a_1 = \rho a_2 + \mu b_2, \quad b_1 = \nu a_2 + \tau b_2.\tag{2}\]
+The coefficients $\rho$, $\mu$, $\nu$ and $\tau$ are real and independent of the energy, which does not appear in the equation.\fn{Since the flux is constant, $\rho\tau - \mu\nu = 1$.} The solution (1) must be the same as the first two terms in the expansion of (25.1) and (25.2) in powers of $x$, so that
+\[a_1 = 1 + B, \quad b_1 = \ii k(1 - B), \quad a_2 = A, \quad b_2 = \ii kA.\]
+Substituting these in (2) and solving for $A$, we get, for small $k$, $A \approx 2\ii k/\nu$, whence $D \approx 4k^2/\nu^2 \sim E$. The transmission coefficient thus tends to zero in proportion to the particle energy. This is of course true for the examples in Problems 2 and 4.

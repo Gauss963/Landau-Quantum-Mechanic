@@ -61,4 +61,7 @@ line(698,r'''\[\begin{aligned}
 &= (-1)^{-\ii k_2/\alpha} [C_1 \e^{\ii k_1x} + C_2 \e^{-\ii k_1x}],\end{aligned}\]''')
 edit(97,(r'e^{-4\pi\sqrt{(3mE)/\alpha \hbar}}',r'\e^{-4\pi\sqrt{2mE}/\alpha \hbar}'),('2ik_',r'2\ii k_'),('(-i(',r'(-\ii('),('(i(',r'(\ii('),('i[k',r'\ii[k'))
 
+
+edit(98,('the rid of','the aid of'),('k/2a',r'k/2\alpha'),('k/a',r'k/\alpha'),(r'\sqrt{(2mE)/\hbar}',r'\sqrt{2mE}/\hbar'),(r'x^2 \hbar',r'\alpha^2 \hbar'),(r'\hbar^2 x^2',r'\hbar^2 \alpha^2'),(r'e^{-2ax}',r'\e^{-2\alpha x}'),(r'v a_2',r'\nu a_2'),('$v$',r'$\nu$'),('/v',r'/\nu'),('ik',r'\ii k'))
+
 save()

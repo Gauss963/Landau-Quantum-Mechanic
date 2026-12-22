@@ -1,0 +1,53 @@
+numbering 43 [1, 2, 3, 5, 6, 7, 8, 9, 10]
+151 theory tunction zena viemem patie | 
+152 perturbations independent time vinal vamemtm vannl vaiue mete | 
+153 theory varfem fami problems prosiem voanl bonwnn tuna prostem vamvnavn pumaren asin bases acim pasar oncillator paint ments yortnti | problem
+154 perturbations time propuem band xtyyt ahto benim entm cnlm pipe rors calo vint paim | aligned pmatrix
+155 theory yate srat aman rurni senm lien enim opin | aligned
+156 vane vrnws onthe forall vamen vanen | 
+157 perturbation theory withk vnnen vamvinnvan problems prosiem sotution aval hashes larval prostem | problem vmatrix aligned array
+158 inthe cull vinca views vani vigra verne peet prostem syatem bmcdbiteden tety converzely | conversely
+math 158 \Psi_1 = \frac{e^{-(t/\lambda)Et}}{c_1 c_2' - c_1' c_2} [c_2' \psi e^{-(t/\lambda)Et}
+159 perturbation theory trane asum valen | 
+160 perturbations depending vine vmngeiontt came prot vinx baen vynetent geiot getot pretuty finn vinelornt fynetlorn fyytellon | aligned
+math 160 \mathcal{V} = Fe^{-\ii \omega t} + Ge^{\ii \omega t},\tag{40.6}
+math 160 Fe^{-\ii \omega t} + Ge^{\ii \omega t} = F + \e^{\ii \omega t} + G + \e^{-\ii \omega 
+161 theory fyqeirn selly tort samlt famx meant fame hamid dent sasofam ertoly hort muna | aligned
+162 perturbations depending sotution iven thdag fage fase imda fyyte fanby itbat frmal alize bhage tesinl fanlh | solution aligned
+math 162 \begin{aligned} \ii \hbar \dd a_m/\dd t &= F_{mn} \e^{\ii (\omega_{mn} - \omega)t} a_
+math 162 a_n e^{itt} = b_n
+math 162 \Psi = e^{itt/2} \left( \cos \Omega t - \frac{\ii \varepsilon}{2\pi} \sin \Omega t \r
+163 theory tunction atany danke vypeies fara | aligned
+164 acting fret vyelont vyetonty thug nelont | 
+165 theory vyil hpwy eyyis | 
+166 acting finite time problems prostem sotution amat lnas dole tight mhud funetion yoesp mvilt probabili | problem solution aligned find right
+math 166 \int_{-\infty}^{\infty} \psi_0^{(0)} \psi_k \dd x = \frac{(-1)^k}{\sqrt{(2^k \pi k!)}
+math 166 \xi_0^k \int_{-\infty}^{\infty} e^{-\xi_0^2 - \xi_0^2} \dd \xi = \xi_0^k \sqrt{\pi k^
+math 166 w_{0k} = \frac{\bar{k}^k}{k!} e^{-\bar{k}}, \bar{k} = \frac{1}{2} \xi_0^2 = F^2/2m\hb
+math 166 w_{00} = e^{-\bar{k}}
+167 theory proslem yoteser deing parti kelectrons elemerit findt wane tanta prostem | where being element find pmatrix
+math 167 \psi_0 = (\pi a^2)^{-1/2} e^{-r/a}
+math 167 \begin{pmatrix} 1 \\ r \end{pmatrix}_{0k} = \frac{4\sqrt{(2\pi k)}}{\sqrt{(1 - e^{-2\
+math 167 f(\alpha) = \frac{1}{1 - e^{-2\pi/\alpha}} \exp[-(4/\alpha) \tan^{-1} \alpha].
+math 167 e^{-4}
+168 sovution sdiabaticity reduces voue rcus nonzero soel siroel jatz | solution adiabaticity aligned zero
+math 168 e^{-\lambda t}
+169 theory emin senorita lays sintat peek sint lagi | 
+170 under action atime initiat fyetep mtrat lanl gpnayea djay alays | initial aligned
+math 170 e^{\lambda t}
+math 170 |a_{fi}|^2 = \frac{1}{\hbar^2} |F_{fi}|^2 \frac{e^{2\lambda t}}{(\omega_{fi} - \omega
+172 transitions vivi peta | aligned
+missing tag? 172 (43.4)
+math 172 \begin{aligned} \Psi_i = & \left\{ \psi_i^{(0)} + \int \left[ V_{fi} + \int \frac{V_{
+173 perturbation theory ties vevi feats | 
+174 apax amee hjat | 
+175 perturbation theory ayat | 
+177 formt poul eter ularyoyht threedimensional | three
+178 potential ethty imphphet hvja alhv twodimensional inhy | 
+math 178 2mie^{\ii kr} \dd x'/k
+math 178 \Delta\psi^{(1)} + k^2\psi^{(1)} = (2m/\hbar^2)Ue^{\ii kx}
+179 etktf etkte nuliudz problems prosiem sowution welland | problem solution
+math 179 \psi = \e^{\ii kz}F = \text{constant} \times \e^{\ii kz}e^{-(i/\hbar\omega) U \dd z}.
+math 179 \psi = e^{\pm \kappa x}
+180 perturbation wiann prosuem sotution onstant | 
+6 180 67 tags 8 sections 14 problems 15 solutions

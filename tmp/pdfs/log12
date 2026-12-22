@@ -1,0 +1,142 @@
+376 List-Group (1) Two rotations about the same axis.
+(2) Two ref
+381 header? I. $C_n$ groups
+381 header? II. $S_{2n}$ groups
+381 header? III. $C_{n,h}$ groups
+381 header? IV. $C_{n,v}$ groups
+381 note count 0 1
+382 header? V. $D_n$ groups
+383 header? VI. $D_{n,h}$ groups
+383 header? VII. $D_{n,d}$ groups
+384 header? VIII. \emph{The group T (the tetrahedron group)}
+385 header? IX. The group $T_d$
+386 header? X. \emph{The group $T_h$}
+386 header? XI. \emph{The group $O$ (the octahedron group)}
+386 header? XII. \emph{The group $O_h$}
+387 header? XIII, XIV. The groups $Y$, $Y_h$ (the icosahedron groups)
+396 Table $C_1$
+
+$E$
+$I$
+$C_1$
+$E$
+$C_2$
+$C_3^a$
+
+
+
+$C_1$
+$E
+396 Table $C_{1a}$
+
+$E$
+$C_2$
+$\sigma_a$
+$I$
+$C_{1a}$
+$E$
+$2
+397 Table $C_4$
+
+$E$
+$C_1$
+$2C_4$
+$2\sigma_*$
+$2\sigma'_*$
+
+
+397 Table $D_4$
+
+$E$
+$C_1$
+$2C_4$
+$2C_6$
+$3U_1$
+$3U'_1$
+
+
+
+$
+397 Table $T$
+$O$
+$T_4$
+$E$
+
+
+$E$
+$3C_2$
+$4C_3$
+$4C_3^*$
+$T_
+399 Table $D_{3d}$
+$E$
+$2C_3$
+$3U_2$
+$I$
+$2S_6$
+$3\sigma_d$
+
+401 Table $E$
+$8C_3$
+$3C_2$
+$6\sigma_d$
+$6S_4$
+
+
+
+
+3
+0
+-1
+1
+
+401 Table $E$
+$2C_3$
+$3\sigma_v$
+
+
+
+
+3
+0
+1
+401 note count 2 3
+402 Table $E$
+$C_2$
+$\sigma_v$
+$\sigma'_v$
+
+
+3
+-1
+1
+1
+402 note count 0 1
+409 Table $C_{\infty v}$
+$E$
+$2C(\phi)$
+$\infty \sigma_v$
+
+
+
+411 note count 1 2
+412 Table $D_1'$
+$E$
+$Q$
+$C_1^{(z)}$ $C_1^{(z)}Q$
+$C_1^{(v)}
+414 Table $J = 0$
+$A_1$
+
+
+$1/2$
+$E_1'$
+
+
+$1$
+$F_1$
+
+
+$3/2$
+$
+414 note count 0 1

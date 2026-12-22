@@ -1,0 +1,408 @@
+% Source PDF 99
+\chapter{Angular Momentum}
+\origpage{82}%
+\section{Angular momentum}
+
+In \S{}15, to derive the law of conservation of momentum, we have made use of the homogeneity of space relative to a closed system of particles. Besides its homogeneity, space has also the property of isotropy: all directions in it are equivalent. Hence the Hamiltonian of a closed system cannot change when the system rotates as a whole through an arbitrary angle about an arbitrary axis. It is sufficient to require the fulfilment of this condition for an infinitely small rotation.
+
+Let $\delta\varphi$ be the vector of an infinitely small rotation, equal in magnitude to the angle $\delta\phi$ of the rotation and directed along the axis about which the rotation takes place. The changes $\delta r_a$ (in the radius vectors $r_a$ of the particles) in such a rotation are
+\[\delta r_a = \delta\varphi \times r_a.\]
+An arbitrary function $\psi(r_1, r_2, \dots)$ is thereby transformed into the function
+\[\begin{aligned} \psi(r_1 + \delta r_1, r_2 + \delta r_2, \dots) &= \psi(r_1, r_2, \dots) + \sum_a \delta r_a \cdot \nabla_a \psi \\ &= \psi(r_1, r_2, \dots) + \sum_a \delta\varphi \times r_a \cdot \nabla_a \psi \\ &= (1 + \delta\varphi \cdot \sum_a r_a \times \nabla_a) \psi(r_1, r_2, \dots). \end{aligned}\]
+The expression
+\[1 + \delta\varphi \cdot \sum_a r_a \times \nabla_a\]
+is the operator of an infinitely small rotation. The fact that an infinitely small rotation does not alter the Hamiltonian of the system is expressed (cf.~\S{}15) by the commutability of the ``rotation operator'' with the operator $\hat{H}$. Since $\delta\varphi$ is a constant vector, this condition reduces to the relation
+\[(\sum_a r_a \times \nabla_a) \hat{H} - \hat{H}(\sum_a r_a \times \nabla_a) = 0,\tag{26.1}\]
+which expresses a certain law of conservation.
+
+The quantity whose conservation for a closed system follows from the property of isotropy of space is the \emph{angular momentum} of the system (cf.~\emph{Mechanics}, \S{}9). Thus the operator $\sum r_a \times \nabla_a$ must correspond exactly, apart from a constant factor, to the total angular momentum of the system, and each of the terms $r_a \times \nabla_a$ of this sum corresponds to the angular momentum of an individual particle.
+
+% Source PDF 100
+\origpage{83}%
+The coefficient of proportionality must be put equal to $-i\hbar$; then the expression for the angular momentum operator of a particle is $-i\hbar\mathbf{r} \times \nabla = \mathbf{r} \times \hat{\mathbf{p}}$ and corresponds exactly to the classical expression $\mathbf{r} \times \mathbf{p}$. Henceforward we shall always use the angular momentum measured in units of $\hbar$. The angular momentum operator of a particle, so defined, will be denoted by $\hat{\mathbf{l}}$, and that of the whole system by $\hat{\mathbf{L}}$. Thus the angular momentum operator of a particle is
+\[\hbar\hat{\mathbf{l}} = \mathbf{r} \times \hat{\mathbf{p}} = -i\hbar\mathbf{r} \times \nabla,\tag{26.2}\]
+or, in components,
+\[\hbar l_z = y\hat{p}_z - z\hat{p}_y, \quad \hbar l_y = z\hat{p}_z - x\hat{p}_x, \quad \hbar l_z = x\hat{p}_y - y\hat{p}_z.\]
+For a system which is in an external field, the angular momentum is in general not conserved. However, it may still be conserved if the field has a certain symmetry. Thus, if the system is in a centrally symmetric field, all directions in space at the centre are equivalent, and hence the angular momentum about this centre will be conserved. Similarly, in an axially symmetric field, the component of angular momentum along the axis of symmetry is conserved. All these conservation laws holding in classical mechanics are valid in quantum mechanics also.
+
+In a system where angular momentum is not conserved, it does not have definite values in the stationary states. In such cases the mean value of the angular momentum in a given stationary state is sometimes of interest. It is easily seen that, in any non-degenerate stationary state, the mean value of the angular momentum is zero. For, when the sign of the time is changed, the energy does not alter, and, since only one stationary state corresponds to a given energy level, it follows that when $t$ is changed into $-t$ the state of the system must remain the same. This means that the mean values of all quantities, and in particular that of the angular momentum, must remain unchanged. But when the sign of the time is changed, so is that of the angular momentum, and we have $\mathbf{L} = -\mathbf{L}$, whence it follows that $\mathbf{L} = 0$. The same result can be obtained by starting from the mathematical definition of the mean value $\mathbf{L}$ as being the integral of $\psi^* \mathbf{L} \psi$. The wave functions of non-degenerate states are real (see the end of \S{}18). Hence the expression
+\[\mathbf{L} = -i\hbar \int \psi^* (\sum_a \mathbf{r}_a \times \nabla_a) \psi \dd q\]
+is purely imaginary, and since $\mathbf{L}$ must, of course, be real, it is evident that $\mathbf{L} = 0$.
+
+Let us derive the rules for commutation of the angular momentum operators with those of coordinates and linear momenta. By means of the relations (16.2) we easily find
+\[\left. \begin{aligned} \{l_z, x\} &= 0, & \{l_z, y\} &= iz, & \{l_z, z\} &= -iy, \\ \{l_y, y\} &= 0, & \{l_y, z\} &= ix, & \{l_y, x\} &= -iz, \\ \{l_z, z\} &= 0, & \{l_z, x\} &= iy, & \{l_z, y\} &= -ix. \end{aligned} \right\}\tag{26.3}\]
+% Source PDF 101
+\origpage{84}%
+For instance,
+\[\begin{aligned} l_z y - y l_z &= (1/\hbar)(y \hat{p}_z - z \hat{p}_y) y - y(y \hat{p}_z - z \hat{p}_y)(1/\hbar) \\ &= -(z/\hbar)\{\hat{p}_y, y\} = iz. \end{aligned}\]
+All the relations (26.3) can be written in tensor form as follows:
+\[\{l_i, x_k\} = i e_{ikl} x_l,\tag{26.4}\]
+where $e_{ikl}$ is the antisymmetric unit tensor of rank three,\fn{The \emph{antisymmetric unit tensor} of rank three, $e_{ikl}$ (also called the \emph{unit axial tensor}), is defined as a tensor antisymmetric in all three suffixes, with $e_{ijk} = 1$. It is evident that, of its 27 components, only 6 are not zero, namely those in which the suffixes $i$, $k$, $l$ form some permutation of 1, 2, 3. Such a component is +1 if the permutation $i$, $k$, $l$ is obtained from 1, 2, 3 by an even number of transpositions of pairs of figures, and is -1 if the number of transpositions is odd. Clearly $e_{ikl} e_{ikm} = 2\delta_{im}$, $e_{ikl} e_{ikl} = 6$. The components of the vector $\mathbf{C} = \mathbf{A} \times \mathbf{B}$ which is the vector product of the two vectors $\mathbf{A}$ and $\mathbf{B}$ can be written by means of the tensor $e_{ikl}$ in the form
+\[C_i = e_{ikl} A_k B_l.\]} and summation is implied over those suffixes which appear twice (called \emph{dummy suffixes}).
+
+It is easily seen that a similar commutation rule holds for the angular momentum and linear momentum operators:
+\[\{l_i, \hat{p}_k\} = i e_{ikl} \hat{p}_l.\tag{26.5}\]
+By means of these formulae, it is easy to find the rules for commutation of the operators $l_z$, $l_y$, $l_z$ with one another. We have
+\[\begin{aligned} \hbar(l_z l_y - l_y l_z) &= l_z(z \hat{p}_z - x \hat{p}_z) - (z \hat{p}_z - x \hat{p}_z) l_z \\ &= (l_z z - z l_z) \hat{p}_z - x(l_z \hat{p}_z - \hat{p}_z l_z) \\ &= -iy \hat{p}_z + ix \hat{p}_y = i\hbar l_z. \end{aligned}\]
+Thus
+\[\{l_y, l_z\} = i l_z, \quad \{l_z, l_z\} = i l_y, \quad \{l_z, l_y\} = i l_z,\tag{26.6}\]
+or
+\[\{l_i, l_k\} = i e_{ikl} l_l.\tag{26.7}\]
+Exactly the same relations hold for the operators $L_z$, $L_y$, $L_z$ of the total angular momentum of the system. For, since the angular momentum operators of different individual particles commute, we have, for instance,
+\[\sum_a l_{ay} \sum_a l_{az} - \sum_a l_{az} \sum_a l_{ay} = \sum_a (l_{ay} l_{az} - l_{az} l_{ay}) = i \sum_a l_{az}.\]
+Thus
+\[\{L_y, L_z\} = i L_z, \quad \{L_z, L_z\} = i L_y, \quad \{L_z, L_y\} = i L_z.\tag{26.8}\]
+The relations (26.8) show that the three components of the angular momentum cannot simultaneously have definite values (except in the case where all three components simultaneously vanish: see below). In this respect the angular momentum is fundamentally different from the linear momentum, whose three components are simultaneously measurable.
+
+% Source PDF 102
+\origpage{85}%
+From the operators $L_x, L_y, L_z$ we can form the operator of the square of the modulus of the angular momentum vector, and which we denote by $\hat{L}^2$:
+\[\hat{L}^2 = L_x^2 + L_y^2 + L_z^2.\tag{26.9}\]
+This operator commutes with each of the operators $L_x, L_y, L_z$:
+\[\{L^2, L_z\} = 0, \quad \{L^2, L_y\} = 0, \quad \{L^2, L_z\} = 0.\tag{26.10}\]
+Using (26.8), we have
+\[\begin{aligned} \{L_x^2, L_z\} &= L_x\{L_z, L_z\} + \{L_z, L_z\}L_z \\ &= -i(L_x L_y + L_y L_z), \\ \{L_y^2, L_z\} &= i(L_x L_y + L_y L_z), \\ \{L_z^2, L_z\} &= 0. \end{aligned}\]
+Adding these equations, we have $\{L^2, L_z\} = 0$. Physically, the relations (26.10) mean that the square of the angular momentum, i.e.~its modulus, can have a definite value at the same time as one of its components.
+
+Instead of the operators $L_x, L_y$ it is often more convenient to use the complex combinations
+\[L_+ = L_x + iL_y, \quad L_- = L_x - iL_y.\tag{26.11}\]
+It is easily verified by direct calculation using (26.8) that the following commutation rules hold:
+\[\begin{aligned} \{L_+, L_-\} &= 2L_z, \quad \{L_z, L_+\} = L_+, \\ \{L_z, L_-\} &= -L_-, \end{aligned} \quad \left. \right\}\tag{26.12}\]
+and it is also not difficult to see that
+\[\begin{aligned} \hat{L}^2 &= L_+ L_- + L_z^2 - L_z \\ &= L_- L_+ + L_z^2 + L_z. \end{aligned}\tag{26.13}\]
+Finally, we shall give some frequently used expressions for the angular momentum operator of a single particle in spherical polar coordinates. Defining the latter by means of the usual relations
+\[x = r \sin \theta \cos \phi, \quad y = r \sin \theta \sin \phi, \quad z = r \cos \theta,\]
+we have after a simple calculation
+\[l_z = -i \frac{\partial}{\partial \phi},\tag{26.14}\]
+\[l_{\pm} = e^{\pm \ii \phi} \left( \pm \frac{\partial}{\partial \theta} + i \cot \theta \frac{\partial}{\partial \phi} \right).\tag{26.15}\]
+% Source PDF 103
+\origpage{86}%
+Substitution in (26.13) gives the squared angular momentum operator of the particle:
+\[l^2 = - \left[ \frac{1}{\sin^2 \theta} \frac{\partial^2}{\partial \phi^2} + \frac{1}{\sin \theta} \frac{\partial}{\partial \theta} \left( \sin \theta \frac{\partial}{\partial \theta} \right) \right].\tag{26.16}\]
+It should be noticed that this is, apart from a factor, the angular part of the Laplacian operator.
+
+\section{Eigenvalues of the angular momentum}
+
+In order to determine the eigenvalues of the component, in some direction, of the angular momentum of a particle, it is convenient to use the expression for its operator in spherical polar coordinates, taking the direction in question as the polar axis. According to formula (26.14), the equation $l_z \psi = l_z \psi$ can be written in the form
+\[-i \partial \psi / \partial \phi = l_z \psi.\tag{27.1}\]
+Its solution is
+\[\psi = f(r, \theta) \e^{i l_z \phi},\]
+where $f(r, \theta)$ is an arbitrary function of $r$ and $\theta$. If the function $\psi$ is to be singlevalued, it must be periodic in $\phi$, with period $2\pi$. Hence we find\fn{The customary notation for the eigenvalues of the angular momentum component is $m$, which also denotes the mass of a particle, but this should not lead to any confusion.}
+\[l_z = m, \quad \text{where } m = 0, \pm 1, \pm 2, \dots\tag{27.2}\]
+Thus the eigenvalues $l_z$ are the positive and negative integers, including zero. The factor depending on $\phi$, which characterizes the eigenfunctions of the operator $l_z$, is denoted by
+\[\Phi_m(\phi) = (2\pi)^{-1/2} \e^{i m \phi}.\tag{27.3}\]
+These functions are normalized so that
+\[\int_0^{2\pi} \Phi_m^*(\phi) \Phi_m(\phi) \dd \phi = \delta_{mm'}.\tag{27.4}\]
+The eigenvalues of the $z$-component of the total angular momentum of the system are evidently also equal to the positive and negative integers:
+\[L_z = M, \quad \text{where } M = 0, \pm 1, \pm 2, \dots\tag{27.5}\]
+(this follows at once from the fact that the operator $L_z$ is equal to the sum of the commuting operators $l_z$ for the individual particles).
+
+Since the direction of the $z$-axis is in no way distinctive, it is clear that the same result is obtained for $L_z$, $L_y$ and in general for the component of the angular momentum in any direction: they can all take integral values only. At first sight this result may appear paradoxical, particularly if we apply it to two directions infinitely close to each other. In fact, however, it must
+% Source PDF 104
+\origpage{87}%
+be remembered that the only common eigenfunction of the operators $L_x, L_y, L_z$ corresponds to the simultaneous values
+\[L_z = L_y = L_z = 0;\]
+in this case the angular momentum vector is zero, and consequently so is its projection upon any direction. If even one of the eigenvalues $L_x, L_y, L_z$ is not zero, the operators $L_x, L_y, L_z$ have no common eigenfunctions. In other words, there is no state in which two or three of the angular momentum components in different directions simultaneously have definite values different from zero, so that we can say only that one of them is integral.
+
+The stationary states of a system which differ only in the value of $M$ have the same energy; this follows from general considerations, based on the fact that the direction of the $z$-axis is in no way distinctive. Thus the energy levels of a system whose angular momentum is conserved (and is not zero) are always degenerate.\fn{This is a particular case of the general theorem, mentioned in \S{}10, which states that the levels are degenerate when two or more conserved quantities exist whose operators do not commute. Here the components of the angular momentum are such quantities.}
+
+Let us now look for the eigenvalues of the square of the angular momentum. We shall show how these values may be found, starting from the commutation rules (26.8) only. We denote by $\psi_M$ the wave functions of the stationary states with the same value of $L^2$, belonging to one degenerate energy level, and distinguished by the value of $M$.\fn{Here it is supposed that there is no additional degeneracy leading to the same value of the energy for different values of the squared angular momentum. This is true for a discrete spectrum (except for the case of what is called \emph{accidental degeneracy} in a Coulomb field; see \S{}36) and in general untrue for the energy levels of a continuous spectrum. However, even when such additional degeneracy is present, we can always choose the eigenfunctions so that they correspond to states with definite values of $L^2$, and then we can choose from these the states with the same values of $E$ and $L^2$. This is mathematically expressed by the fact that the matrices of commuting operators can always be simultaneously brought into diagonal form. In what follows we shall, in such cases, speak, for the sake of brevity, as if there were no additional degeneracy, bearing in mind that the results obtained do not in fact depend on this assumption, by what we have just said.}
+
+First of all we note that, since the two directions of the $z$-axis are physically equivalent, for every possible positive value $M = |M|$ there is a corresponding negative value $M = -|M|$. Let $L$ (a positive integer or zero) denote the greatest possible value of $|M|$ for a given $L^2$. The existence of this upper limit follows because $L^2 - L_z^2 = L_x^2 + L_y^2$ is the operator of the essentially positive physical quantity $L_x^2 + L_y^2$, and its eigenvalues therefore cannot be negative.
+
+Applying the operator $L_z L_\pm$ to the eigenfunction $\psi_M$ of the operator $L_z$ and using the commutation rule $\{L_z, L_\pm\} = \pm L_\pm$ (26.12), we obtain
+\[L_z L_\pm \psi_M = (M \pm 1) L_\pm \psi_M.\tag{27.6}\]
+Hence we see that the function $L_\pm \psi_M$ is (apart from a normalization constant) the eigenfunction corresponding to the value $M \pm 1$ of the quantity $L_z$:
+\[\psi_{M+1} = \text{constant} \times L_+ \psi_M, \quad \psi_{M-1} = \text{constant} \times L_- \psi_M.\tag{27.7}\]
+% Source PDF 105
+\origpage{88}%
+If we put $M = L$ in the first of these equations, we must have identically
+\[\hat{L}_+ \psi_L = 0,\tag{27.8}\]
+since there is by definition no state with $M > L$. Applying the operator $\hat{L}_-$ to this equation and using the relation (26.13), we obtain
+\[\hat{L}_- \hat{L}_+ \psi_L = (\hat{L}^2 - \hat{L}_z^2 - \hat{L}_z) \psi_L = 0.\]
+Since, however, the $\psi_M$ are common eigenfunctions of the operators $\hat{L}^2$ and $\hat{L}_z$, we have
+\[\hat{L}^2 \psi_L = \hat{L}^2 \psi_L, \quad \hat{L}_z^2 \psi_L = L^2 \psi_L, \quad \hat{L}_z \psi_L = L \psi_L,\]
+so that the equation found above gives
+\[\hat{L}^2 = L(L+1).\tag{27.9}\]
+Formula (27.9) determines the required eigenvalues of the square of the angular momentum; the number $L$ takes all positive integral values, including zero. For a given value of $L$, the component $L_z = M$ of the angular momentum can take the values
+\[M = L, L-1, \dots, -L,\tag{27.10}\]
+i.e.~$2L+1$ different values in all. The energy level corresponding to the angular momentum $L$ thus has $(2L+1)$-fold degeneracy; this is usually called degeneracy with respect to the direction of the angular momentum. A state with angular momentum $L = 0$ (when all three components are also zero) is not degenerate. The wave function of such a state is spherically symmetric, as is evident from the fact that the change in it under any infinitesimal rotation, given by $\hat{L} \psi$, is in this case zero.
+
+We shall often, for the sake of brevity, and in accordance with custom, speak of the ``angular momentum'' $L$ of a system, understanding by this an angular momentum whose square is $L(L+1)$; the $z$-component of the angular momentum is usually called just the ``angular momentum component''.
+
+The angular momentum of a single particle is denoted by the small letter $l$, for which formula (27.9) becomes
+\[l^2 = l(l+1).\tag{27.11}\]
+Let us calculate the matrix elements of the quantities $L_z$ and $L_y$ in a representation in which $L_z$ and $L^2$, as well as the energy, are diagonal (M. Born, W. Heisenberg and P. Jordan 1926). First of all, we note that, since the operators $\hat{L}_z$ and $\hat{L}_y$ commute with the Hamiltonian, their matrices are diagonal with respect to the energy, i.e.~all matrix elements for transitions between states of different energy (and different angular momentum $L$) are zero. Thus it is sufficient to consider the matrix elements for transitions within a group of states with different values of $M$, corresponding to a single degenerate energy level.
+
+It is seen from formulae (27.7) that, in the matrices of the operators $\hat{L}_+$ and $\hat{L}_-$, only those elements are different from zero which correspond
+% Source PDF 106
+\origpage{89}%
+to transitions $M-1 \rightarrow M$ and $M \rightarrow M-1$ respectively. Taking this into account, we find the diagonal matrix elements on both sides of the equation (26.13), obtaining\fn{In the symbols for the matrix elements, we omit for brevity all suffixes with respect to which they are diagonal (including $L$).}
+\[L(L+1) = \langle M|L_+|M-1\rangle\langle M-1|L_-|M\rangle + M^2 - M.\]
+Noticing that, since the operators $L_x$ and $L_y$ are Hermitian,
+\[\langle M-1|L_-|M\rangle = \langle M|L_+|M-1\rangle^*,\]
+we can rewrite this equation in the form
+\[\begin{aligned} |\langle M|L_+|M-1\rangle|^2 &= L(L+1) - M(M-1) \\ &= (L-M+1)(L+M), \end{aligned}\]
+whence\fn{The choice of sign in this formula corresponds to the choice of the phase factors in the eigenfunctions of the angular momentum.}
+\[\begin{aligned} \langle M|L_+|M-1\rangle &= \langle M-1|L_-|M\rangle \\ &= \sqrt{[(L+M)(L-M+1)]}. \end{aligned}\tag{27.12}\]
+Hence we have for the non-zero matrix elements of the quantities $L_x$ and $L_y$ themselves
+\[\begin{aligned} \langle M|L_x|M-1\rangle &= \langle M-1|L_x|M\rangle = \frac{1}{2}\sqrt{[(L+M)(L-M+1)]}, \\ \langle M|L_y|M-1\rangle &= -\langle M-1|L_y|M\rangle = -\frac{1}{2}i\sqrt{[(L+M)(L-M+1)]}. \end{aligned}\tag{27.13}\]
+The diagonal elements in the matrices of the quantities $L_x$ and $L_y$ are zero. Since a diagonal matrix element gives the mean value of the quantity in the corresponding state, it follows that the mean values $\bar{L}_x$ and $\bar{L}_y$ are zero in states having definite values of $L_x$. Thus, if the angular-momentum component in a given direction in space has a definite value, the vector $\bar{L}$ itself is in that direction.
+
+\section{Eigenfunctions of the angular momentum}
+
+The wave function of a particle is not completely determined when the values of $l$ and $m$ are prescribed. This is seen from the fact that the expressions for the operators of these quantities in spherical polar coordinates contain only the angles $\theta$ and $\phi$, so that their eigenfunctions can contain an arbitrary factor depending on $r$. We shall here consider only the angular part of the wave function which characterizes the eigenfunctions of the angular momentum, and denote this by $Y_{lm}(\theta, \phi)$, with the normalization condition
+\[\int |Y_{lm}|^2 \dd o = 1,\]
+where $\dd o = \sin \theta \dd \theta \dd \phi$ is an element of solid angle.
+
+% Source PDF 107
+\origpage{90}%
+We shall see that the problem of determining the common eigenfunctions of the operators $\hat{l}^2$ and $\hat{l}_*$ admits of separation of the variables $\theta$ and $\phi$, and these functions can be sought in the form
+\[Y_{lm} = \Phi_m(\phi)\Theta_{lm}(\theta),\tag{28.1}\]
+where $\Phi_m(\phi)$ are the eigenfunctions of the operator $\hat{l}_*$, which are given by formula (27.3). Since the functions $\Phi_m$ are already normalized by the condition (27.4), the $\Theta_{lm}$ must be normalized by the condition
+\[\int_0^\infty |\Theta_{lm}|^2 \sin \theta \, \dd \theta = 1.\tag{28.2}\]
+The functions $Y_{lm}$ with different $l$ or $m$ are automatically orthogonal:
+\[\int_0^{2\pi} \int_0^\infty Y_{l'm'} * Y_{lm} \sin \theta \, \dd \theta \dd \phi = \delta_{ll'} \delta_{mm'},\tag{28.3}\]
+as being the eigenfunctions of angular momentum operators corresponding to different eigenvalues. The functions $\Phi_m(\phi)$ separately are themselves orthogonal (see (27.4)), as being the eigenfunctions of the operator $\hat{l}_*$ corresponding to different eigenvalues $m$ of this operator. The functions $\Theta_{lm}(\theta)$ are not themselves eigenfunctions of any of the angular momentum operators; they are mutually orthogonal for different $l$, but not for different $m$.
+
+The most direct method of calculating the required functions is by directly solving the problem of finding the eigenfunctions of the operator $\hat{l}^2$ written in spherical polar coordinates (formula (26.16)). The equation $\hat{l}^2 \psi = \hat{l}^2 \psi$ is
+\[\frac{1}{\sin \theta} \frac{\partial}{\partial \theta} \left( \sin \theta \frac{\partial \psi}{\partial \theta} \right) + \frac{1}{\sin^2 \theta} \frac{\partial^2 \psi}{\partial \phi^2} + l(l+1)\psi = 0.\]
+Substituting in this equation the form (28.1) for $\psi$, we obtain for the function $\Theta_{lm}$ the equation
+\[\frac{1}{\sin \theta} \frac{\dd }{\dd \theta} \left( \sin \theta \frac{d\Theta_{lm}}{\dd \theta} \right) - \frac{m^2}{\sin^2 \theta} \Theta_{lm} + l(l+1)\Theta_{lm} = 0.\tag{28.4}\]
+This equation is well known in the theory of spherical harmonics. It has solutions satisfying the conditions of finiteness and single-valuedness for positive integral values of $l \geq |m|$, in agreement with the eigenvalues of the angular momentum obtained above by the matrix method. The corresponding solutions are what are called \emph{associated Legendre polynomials} $P_l^m(\cos \theta)$ (see \S{}c of the Mathematical Appendices). Using the normalization condition (28.2), we find\fn{The choice of the phase factor is not, of course, determined by the normalization condition. The definition (28.5) used in this book is the most natural from the viewpoint of the theory of addition of angular momenta. It differs by a factor $i^l$ from the one usually adopted. The advantages of this choice will be clear from the footnotes in \S{}60, 106 and 107.}
+\[\Theta_{lm}(\theta) = (-1)^m i^l \sqrt{[\frac{1}{2}(2l+1)(l-m)!/(l+m)!]} P_l^m(\cos \theta).\tag{28.5}\]
+% Source PDF 108
+\origpage{91}%
+Here it is supposed that $m \geq 0$. For negative $m$, we use the definition
+\[\Theta_{l,-|m|} = (-1)^m \Theta_{l|m|}.\tag{28.6}\]
+In other words, $\Theta_{lm}$ for $m < 0$ is given by (28.5) with $|m|$ instead of $m$ and the factor $(-1)^m$ omitted.
+
+Thus the angular momentum eigenfunctions are mathematically just spherical harmonic functions normalized in a particular way. For reference, the complete expression embodying the above definitions is
+\[Y_{lm}(\theta, \phi) = (-1)^{(m+|m|)/2} i^l \left[ \frac{2l+1}{4\pi} \frac{(l-|m|)!}{(l+|m|)!} \right]^{1/2} P_l^{l+m}(\cos \theta) \e^{im\phi}.\tag{28.7}\]
+In particular,
+\[Y_{l0} = i^l \sqrt{\frac{2l+1}{4\pi}} P_l(\cos \theta).\tag{28.8}\]
+It is evident that the functions differing in the sign of $m$ are related by
+\[(-1)^{l-m} Y_{l,-m} = Y_{lm}^*.\tag{28.9}\]
+For $l = 0$ (so that $m = 0$ also) the spherical harmonic function reduces to a constant. In other words, the wave functions of the states of a particle with zero angular momentum depend only on $r$, i.e.~they have complete spherical symmetry, in agreement with the general statement in \S{}27.
+
+For a given $m$, the values of $l$ starting from $|m|$ denumerate the successive eigenvalues of the quantity $l^2$ in order of increasing magnitude. Hence, from the general theory of the zeros of eigenfunctions (\S{}21), we can deduce that the function $\Theta_{lm}$ becomes zero for $l-|m|$ different values of the angle $\theta$; in other words, it has as nodal lines $l-|m|$ ``lines of latitude'' on the sphere. If the complete angular functions are taken with the real factors $\cos m\phi$ or $\sin m\phi$ instead of $e^{\pm i|m|\phi}$, they have as further nodal lines $|m|$ ``lines of longitude''; the total number of nodal lines is thus $l$.
+
+Finally, we shall show how the functions $\Theta_{lm}$ may be calculated by the matrix method. This is done similarly to the calculation of the wave functions of an oscillator in \S{}23. We start from the equation (27.8):
+\[l_+ Y_{ll} = 0.\]
+Using the expression (26.15) for the operator $l_+$ and substituting $Y_{ll} = (2\pi)^{-l} \e^{il\phi} \Theta_{ll}(\theta)$, we obtain for $\Theta_{ll}$ the equation
+\[d\Theta_{ll}/\dd \theta - l \cot \theta \Theta_{ll} = 0,\]
+whence $\Theta_{ll} = \text{constant} \times \sin^l \theta$. Determining the constant from the normalization condition, we find
+\[\Theta_{ll} = (-i)^l \sqrt{[\frac{1}{2}(2l+1)!]2^{-l}(1/l!)} \sin^l \theta.\tag{28.10}\]\fn{Each such function corresponds to a state in which $l_z$ does not have a definite value, but can have the values $\pm m$ with equal probability.}
+
+% Source PDF 109
+\origpage{92}%
+Next, using (27.12), we write
+\[\begin{aligned} \underline{l} \cdot Y_{l,m+1} &= (\underline{l})_{m,m+1} Y_{lm} \\ &= \sqrt{[(l-m)(l+m+1)]} Y_{lm}. \end{aligned}\]
+A repeated application of this formula gives
+\[\sqrt{[(l-m)!/(l+m)!]} Y_{lm} = [(2l)!]^{-1/2} (\underline{l})^{l-m} Y_{ll}.\]
+The right-hand side of this equation is easily calculated by means of the expression (26.15) for the operator $\underline{l}$. We have
+\[\underline{l} \cdot [f(\theta) \e^{im\theta}] = \e^{i(m-1)\theta} \sin^{1-m}\theta \dd (f \sin^m\theta)/\dd (\cos\theta).\]
+A repeated application of this formula gives
+\[(\underline{l})^{l-m} \e^{i\underline{m}\theta} \Theta_{ll} = \e^{im\theta} \sin^{-m}\theta d^{l-m}(\sin^l\theta \cdot \Theta_{ll})/\dd (\cos\theta)^{l-m}.\]
+Finally, using these relations and the expression (28.10) for $\Theta_{ll}$, we obtain the formula
+\[\Theta_{lm}(\theta) = (-i)^l \sqrt{\left[ \frac{(2l+1)(l+m)!}{2(l-m)!} \right]} \frac{1}{2l! \sin^m\theta} \frac{d^{l-m}}{\dd (\cos\theta)^{l-m}} \sin^{2l}\theta,\tag{28.11}\]
+which is the same as (28.5).
+
+\section{Matrix elements of vectors}
+
+Let us again consider a closed system of particles;\fn{All the results in this section are valid also for a particle in a centrally symmetric field (and in general whenever the total angular momentum of the system is conserved).} let $f$ be any scalar physical quantity characterizing the system, and $f$ the operator corresponding to this quantity. Every scalar is invariant with respect to rotation of the coordinate system. Hence the scalar operator $f$ does not vary when acted on by a rotation operator, i.e.~it commutes with a rotation operator. We know, however, that the operator of an infinitely small rotation is the same, apart from a constant factor, as the angular momentum operator, so that
+\[\{f, \hat{\mathbf{L}}\} = 0.\tag{29.1}\]
+From the commutability of $f$ with the angular momentum operator it follows that the matrix of $f$ with respect to transitions between states with definite values of $L$ and $M$ is diagonal with respect to these suffixes. Moreover, since the specification of $M$ defines only the orientation of the system relative to the axes of coordinates, and the value of a scalar is independent of this orientation, we can say that the matrix elements $\langle n'LM | f | nLM \rangle$ are independent of the value of $M$; $n$ conventionally denotes all the quantum numbers other than $L$ and $M$ which define the state of the system. A formal
+% Source PDF 110
+\origpage{93}%
+proof of this assertion can be obtained from the commutativity of the operators $f$ and $L_+$:
+\[fL_+ - L_+f = 0.\tag{29.2}\]
+Let us write down the matrix element of this equation corresponding to the transition $n, L, M \rightarrow n', L, M+1$. Taking into account the fact that the matrix of the quantity $L_+$ has only elements with $n, L, M \rightarrow n, L, M+1$, we obtain
+\[\begin{aligned} \langle n', L, M+1 | f | n, L, M+1 \rangle \langle n, L, M+1 | L_+ | n, L, M \rangle &= \\ \langle n', L, M+1 | L_+ | n', L, M \rangle \langle n', L, M | f | n, L, M \rangle, \end{aligned}\]
+and since the matrix elements of the quantity $L_+$ are independent of the suffix $n$, we find
+\[\langle n', L, M+1 | f | n, L, M+1 \rangle = \langle n', L, M | f | n, L, M \rangle,\tag{29.3}\]
+whence it follows that all the quantities $\langle n', L, M | f | n, L, M \rangle$ for different $M$ (the other suffixes being the same) are equal.
+
+If we apply this result to the Hamiltonian itself, we obtain our previous result that the energy of the stationary states is independent of $M$, i.e.~that the energy levels have $(2L+1)$-fold degeneracy.
+
+Next, let $\mathbf{A}$ be some vector physical quantity characterizing a closed system. When the system of coordinates is rotated (and, in particular, in an infinitely small rotation, i.e.~when the angular momentum operator is applied), the components of a vector are transformed into linear functions of one another. Hence, as a result of the commutation of the operators $L_i$ with the operators $\hat{A}_i$, we must again obtain components of the same vector, $\hat{A}_i$. The exact form can be found by noticing that, in the particular case where $\mathbf{A}$ is the radius vector of the particle, the formulae (26.4) must be obtained. Thus we find the commutation rules
+\[\{L_i, \hat{A}_k\} = ie_{ikl}\hat{A}_l.\tag{29.4}\]
+These relations enable us to obtain several results concerning the form of the matrices of the components of the vector $\mathbf{A}$ (M. Born, W. Heisenberg and P. Jordan 1926). First of all, it is possible to derive \emph{selection rules} which determine the transitions for which the matrix elements can be different from zero. We shall not go through the fairly lengthy calculations here, however, since it will appear later (\S{}107) that these rules are actually a direct consequence of the general transformation properties of vector quantities and can be derived from the latter with hardly any calculation at all. Here we shall merely give the rules, without proof.
+
+% Source PDF 111
+\origpage{94}%
+The matrix elements of all the components of a vector can be different from zero only for transitions in which the angular momentum $L$ changes by not more than one unit:
+\[L \rightarrow L \text{ or } L \pm 1.\tag{29.5}\]
+There is a further selection rule which forbids transitions between any two states with $L = 0$. This rule is an obvious consequence of the complete spherical symmetry of states with angular momentum zero.
+
+The selection rules for the angular momentum component $M$ are different for the different components of a vector: the matrix elements can be different from zero for transitions where $M$ changes as follows:
+\[\left. \begin{array}{ll} \text{for} & A_+ = A_z + iA_y, & M \rightarrow M + 1, \\ \text{for} & A_- = A_z - iA_y, & M \rightarrow M - 1, \\ \text{for} & A_z, & M \rightarrow M. \end{array} \right\}\tag{29.6}\]
+Moreover, it is possible to determine a general form for the matrix elements of a vector as functions of the number $M$. These important and frequently used formulae are given here, also without proof, since they are actually a particular case of more general relations derived in \S{}107 for any tensor quantities.
+
+The non-zero matrix elements of the quantity $A_z$ are given by the formulae
+\[\left. \begin{array}{ll} \langle n' L M | A_z | n L M \rangle & = \frac{M}{\sqrt{[L(L+1)(2L+1)]}} \langle n' L | A | n L \rangle, \\ \langle n' L M | A_z | n, L-1, M \rangle & = \sqrt{\frac{L^2 - M^2}{L(2L-1)(2L+1)}} \langle n' L | A | n, L-1 \rangle, \\ \langle n', L-1, M | A_z | n L M \rangle & = \sqrt{\frac{L^2 - M^2}{L(2L-1)(2L+1)}} \langle n', L-1 | A | n L \rangle. \end{array} \right\}\tag{29.7}\]
+Here the symbol $\langle n' L | A | n L \rangle$ denotes a \emph{reduced matrix element}, a quantity independent of the quantum number $M$.\fn{The appearance in formulae (29.7) and (29.9) of denominators which depend on $L$ is in accordance with the general notation used in \S{}107. The convenience of these denominators is shown, in particular, by the simple form of equation (29.12) for the matrix elements of the scalar product of two vectors.
+The symbol for the reduced matrix element is to be taken as a whole, in contrast to the matrix element symbol (see the comments following (11.17)).} These matrix elements are related by
+\[\langle n' L | A | n L \rangle = \langle n L | A | n' L \rangle^*,\tag{29.8}\]
+which follows directly from the fact that the operator $A_z$ is Hermitian.
+
+The matrix elements of the quantities $A_-$ and $A_+$ are also determined by
+% Source PDF 112
+\origpage{95}%
+the reduced matrix elements. The non-zero matrix elements of $A_-$ are
+\[\left. \begin{aligned} \langle n', L, M-1 | A_- | nLM \rangle \\ = \sqrt{\frac{(L-M+1)(L+M)}{L(L+1)(2L+1)}} \langle n'L | A | nL \rangle, \\ \langle n', L, M-1 | A_- | n, L-1, M \rangle \\ = \sqrt{\frac{(L-M+1)(L-M)}{L(2L-1)(2L+1)}} \langle n'L | A | n, L-1 \rangle, \\ \langle n', L-1, M-1 | A_- | nLM \rangle \\ = -\sqrt{\frac{(L+M-1)(L+M)}{L(2L-1)(2L+1)}} \langle n', L-1 | A | nL \rangle. \end{aligned} \right\}\tag{29.9}\]
+The matrix elements of $A_+$ need not be written out separately: since $A_x$ and $A_y$ are real we have
+\[\langle n'L'M' | A_+ | nLM \rangle = \langle nLM | A_- | n'L'M' \rangle^*.\tag{29.10}\]
+There is a formula which expresses the matrix elements of the scalar $A \cdot B$ in terms of the reduced matrix elements of the two vector quantities $A$ and $B$. The calculation is conveniently carried out by writing the operator $\hat{A} \cdot \hat{B}$ in the form
+\[\hat{A} \cdot \hat{B} = \frac{1}{2}(A_+ \hat{B}_- + A_- \hat{B}_+) + A_z \hat{B}_z.\tag{29.11}\]
+The matrix of $A \cdot B$ (like that of any scalar) is diagonal with respect to $L$ and $M$. A calculation by means of formulae (29.7)--(29.9) gives the result
+\[\langle n'LM | A \cdot B | nLM \rangle = \frac{1}{2L+1} \sum_{n,L'} \langle n'L | A | n''L'' \rangle \langle n''L'' | B | nL \rangle,\tag{29.12}\]
+where $L''$ takes the values $L, L \pm 1$.
+
+For reference, we shall give the reduced matrix elements for the vector $L$ itself. A comparison of (29.9) and (27.12) shows that
+\[\left. \begin{aligned} \langle L | L | L \rangle &= \sqrt{[L(L+1)(2L+1)]}, \\ \langle L-1 | L | L \rangle &= \langle L | L | L-1 \rangle = 0. \end{aligned} \right\}\tag{29.13}\]
+A quantity that often occurs in applications is the unit vector $n$ along the radius vector of the particle. Its reduced matrix elements can be calculated
+% Source PDF 113
+\origpage{96}%
+by finding, for example, the matrix elements of $n_z = \cos \theta$ for a zero angular-momentum component, $m = 0$;
+\[\langle l-1, 0 | n_z | l0 \rangle = \int_0^\pi \Theta_{l-1,0}^* \cos \theta \cdot \Theta_{l0} \sin \theta \dd \theta,\]
+with the functions $\Theta_{l0}$ given by (28.11). The evaluation of the integral gives
+\[\langle l-1, 0 | n_z | l0 \rangle = il/\sqrt{[(2l-1)(2l+1)]}.\]
+The matrix elements for transitions $l \rightarrow l$ are zero (as for any polar vector of an individual particle; see (30.8) below). Comparison with (29.7) then gives
+\[\left. \begin{aligned} \langle l-1 | n | l \rangle &= -\langle l | n | l-1 \rangle = i\sqrt{l}, \\ \langle l | n | l \rangle &= 0. \end{aligned} \right\}\tag{29.14}\]
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Average the tensor $n_i n_k - \frac{1}{2} \delta_{ik}$ (where $n$ is a unit vector along the radius vector of a particle) over a state where the magnitude but not the direction of the vector $l$ is given (i.e.~$l_z$ is indeterminate).
+
+\solution The required mean value is an operator which can be expressed in terms of the operator $\hat{l}$ alone. We seek it in the form
+\[\bar{n}_i \bar{n}_k - \frac{1}{2} \delta_{ik} = a[l_i l_k + l_k l_i - \frac{1}{2} \delta_{ik} l(l+1)];\]
+this is the most general symmetrical tensor of rank two with zero trace that can be formed from the components of $\hat{l}$. To determine the constant $a$ we multiply this equation on the left by $l_i$ and on the right by $l_k$ (summing over $i$ and $k$). Since the vector $n$ is perpendicular to the vector $\hat{l}$ in $\hat{l} = \hat{l} \times \hat{p}$, we have $n_i l_i = 0$. The product $l_i l_k l_k = (\hat{l}^2)^2$ is replaced by its eigenvalue $l^2(l+1)^2$, and the product $l_i l_k l_i l_k$ is transformed by means of the commutation relations (26.7) as follows:
+\[\begin{aligned} l_i l_k l_i l_k &= l_i l_k l_k - i e_{ik} l_i l_k l_k \\ &= (\hat{l}^2)^2 - \frac{1}{2} i e_{ik} l_i (l_i l_k - l_k l_i) \\ &= (\hat{l}^2)^2 + \frac{1}{2} e_{ik} i e_{ik} l_i l_k \\ &= (\hat{l}^2)^2 - \hat{l}^2 \\ &= l^2(l+1)^2 - l(l+1) \end{aligned}\]
+(using the fact that $e_{ik} i e_{mk} = 2\delta_{im}$). After a simple reduction we obtain the result
+\[a = -1/(2l-1)(2l+3).\]
+\section{Parity of a state}
+
+Besides the parallel displacements and rotations of the coordinate system, the invariance under which represents the homogeneity and isotropy of space\fn{By $l-1$ times integrating by parts with $\dd \cos \theta$; the general formula for integrals of this type is (107.14).}
+
+% Source PDF 114
+\origpage{97}%
+respectively, there is another transformation which leaves unaltered the Hamiltonian of a closed system. This is what is called the \emph{inversion transformation}, which consists in simultaneously changing the sign of all the coordinates, i.e.~a reversal of the direction of each coordinate axis; a right-handed coordinate system then becomes left-handed, and vice versa. The invariance of the Hamiltonian under this transformation expresses the symmetry of space under mirror reflections.\fn{Invariance under inversion exists also for the Hamiltonian of a system of particles in a centrally symmetric field with the centre at the origin.} In classical mechanics, the invariance of Hamilton's function with respect to inversion does not lead to a conservation law, but the situation is different in quantum mechanics.
+
+Let us denote by $\hat{P}$ (for 'parity') an inversion operator whose effect on a wave function $\psi(\mathbf{r})$ is to change the sign of the coordinates:
+\[\hat{P}\psi(\mathbf{r}) = \psi(-\mathbf{r}).\tag{30.1}\]
+It is easy to find the eigenvalues $P$ of this operator, which are determined by the equation
+\[\hat{P}\psi(\mathbf{r}) = P\psi(\mathbf{r}).\tag{30.2}\]
+To do so, we notice that a double application of the inversion operator amounts to identity: the argument of the function is unchanged. In other words, we have $\hat{P}^2\psi = P^2\psi = \psi$, i.e.~$P^2 = 1$, whence
+\[P = \pm 1.\tag{30.3}\]
+Thus the eigenfunctions of the inversion operator are either unchanged or change in sign when acted upon by this operator. In the first case, the wave function (and the corresponding state) is said to be \emph{even}, and in the second it is said to be \emph{odd}.
+
+The invariance of the Hamiltonian under inversion (i.e.~the fact that the operators $\hat{H}$ and $\hat{P}$ commute) thus expresses the \emph{law of conservation of parity}: if the state of a closed system has a definite parity (i.e.~if it is even, or odd) then this parity is conserved in the course of time.\fn{To avoid misunderstanding, it should be mentioned that this refers to the non-relativistic theory. There exist interactions in Nature, falling in the realm of relativistic theory, which violate the conservation of parity.}
+
+The angular momentum operator also is invariant under inversion, which changes the sign of the coordinates and of the operators of differentiation with respect to them; the operator (26.2) thus remains unaltered. In other words, the inversion operator commutes with the angular momentum operator, and this means that the system can have a definite parity simultaneously with definite values of the angular momentum $L$ and its component $M$. All states that differ only in the value of $M$ have the same parity; this is evident because the properties of a closed system are independent of its orientation in space,
+% Source PDF 115
+\origpage{98}%
+and it can be formally demonstrated from the commutation rule $L, \hat{P} - \hat{P}L, = 0$ by the same method as in deriving (29.3) from (29.2).
+
+There are specific \emph{parity selection rules} for the matrix elements of various physical quantities. Let us first consider scalars. Here we must distinguish \emph{true scalars}, which are unchanged by inversion, from \emph{pseudoscalars}, which change sign, for instance the scalar product of an axial and a polar vector. The operator of a true scalar $f$ commutes with $\hat{P}$; hence it follows that, if the matrix of $P$ is diagonal, then the matrix of $f$ is diagonal also as regards the parity suffix, i.e.~the matrix elements are zero except for transitions $g \rightarrow g$ and $u \rightarrow u$ (where $g$ and $u$ denote even and odd states respectively). For the operator of a pseudoscalar quantity, we have $\hat{P}f = -f\hat{P}$; the operators $\hat{P}$ and $f$ \emph{anticommute}. The matrix element of this equation for a transition $g \rightarrow g$ is $P_{gg}f_{gg} = -f_{gg}P_{gg}$, and so $f_{gg} = 0$ since $P_{gg} = 1$. Similarly we find that $f_{uu} = 0$. Thus, in the matrix of a pseudoscalar quantity, only those elements can be different from zero which correspond to transitions with change of parity. The selection rules for the matrix elements of scalars are therefore:
+\[\left. \begin{array}{ll} \text{true scalars} & g \rightarrow g, u \rightarrow u; \\ \text{pseudoscalars} & g \rightarrow u, u \rightarrow g. \end{array} \right\}\tag{30.4}\]
+These rules can also be obtained directly from the definition of the matrix elements. Let us consider, for example, the integral $f_{ug} = \int \psi_u^* f \psi_g \dd q$, where the function $\psi_g$ is even and $\psi_u$ odd. When all the coordinates change sign, the integrand does so if $f$ is a true scalar; on the other hand, the integral taken over all space cannot change when the variables of integration are renamed. Hence it follows that $f_{ug} = -f_{ug}$, i.e.~$f_{ug} \equiv 0$.
+
+We can similarly derive selection rules for vector quantities. Here it must be recalled that ordinary (polar) vectors change sign on inversion, while axial vectors (such as the angular momentum vector, which is the vector product of the two polar vectors $\mathbf{p}$ and $\mathbf{r}$) are unchanged by inversion. The selection rules are found to be:
+\[\left. \begin{array}{ll} \text{polar vectors} & g \rightarrow u, u \rightarrow g; \\ \text{axial vectors} & g \rightarrow g, u \rightarrow u. \end{array} \right\}\tag{30.5}\]
+Let us determine the parity of the state of a single particle with angular momentum $l$. The inversion transformation ($x \rightarrow -x, y \rightarrow -y, z \rightarrow -z$) is, in spherical polar coordinates, the transformation
+\[r \rightarrow r, \quad \theta \rightarrow \pi - \theta, \quad \phi \rightarrow \pi + \phi.\tag{30.6}\]
+The dependence of the wave function of the particle on the angle is given by the spherical harmonic $Y_{lm}$, which, apart from a constant that is here unimportant, has the form $P_l^m(\cos \theta)\e^{im\phi}$. When $\phi$ is replaced by $\pi + \phi$, the factor $\e^{im\phi}$ is multiplied by $(-1)^m$, and when $\theta$ is replaced by $\pi - \theta$, $P_l^m(\cos \theta)$ becomes $P_l^m(-\cos \theta) = (-1)^{l-m}P_l^m(\cos \theta)$. Thus the whole
+% Source PDF 116
+\origpage{99}%
+function is multiplied by $(-1)^l$ (independent of $m$, in agreement with what was said above), i.e.~the parity of a state with a given value of $l$ is
+\[P = (-1)^l.\tag{30.7}\]
+We see that all states with even $l$ are even, and all those with odd $l$ are odd.
+
+A vector physical quantity relating to an individual particle can have non-zero matrix elements only for transitions with $l \rightarrow l$ or $l \pm 1$ (\S{}29). Remembering this, and comparing formula (30.7) with what was said above regarding the change of parity in the matrix elements of vectors, we reach the result that the matrix elements of vectors relating to an individual particle are zero except for the transitions:
+\[\left. \begin{array}{ll} \text{polar vectors} & l \rightarrow l \pm 1; \\ \text{axial vectors} & l \rightarrow l. \end{array} \right\}\tag{30.8}\]
+\section{Addition of angular momenta}
+
+Let us consider a system composed of two parts whose interaction is weak. If the interaction is entirely neglected, then for each part the law of conservation of angular momentum holds. The angular momentum $\mathbf{L}$ of the whole system can be regarded as the sum of the angular momenta $\mathbf{L}_1$ and $\mathbf{L}_2$ of its parts. In the next approximation, when the weak interaction is taken into account, $\mathbf{L}_1$ and $\mathbf{L}_2$ are not exactly conserved, but the numbers $L_1$ and $L_2$ which determine their squares remain ``good'' quantum numbers suitable for an approximate description of the state of the system. Regarding the angular momenta in a classical manner, we can say that in this approximation $\mathbf{L}_1$ and $\mathbf{L}_2$ rotate round the direction of $\mathbf{L}$ while remaining unchanged in magnitude.
+
+For such systems the question arises regarding the ``law of addition'' of angular momenta: what are the possible values of $L$ for given values of $L_1$ and $L_2$? The law of addition for the components of angular momentum is evident: since $\dot{L}_z = \dot{L}_{1z} + \dot{L}_{2z}$, it follows that
+\[M = M_1 + M_2.\tag{31.1}\]
+There is no such simple relation for the operators of the squared angular momenta, however, and to derive their ``law of addition'' we reason as follows.
+
+If we take the quantities $\mathbf{L}_1^2$, $\mathbf{L}_2^2$, $L_{1z}$, $L_{2z}$ as a complete set of physical quantities,\fn{Together with such other quantities as form a complete set when combined with these four. These other quantities play no part in the subsequent discussion, and for brevity we shall ignore them entirely, and conventionally call the above four quantities a complete set.} every state will be determined by the values of the numbers $L_1$, $L_2$, $M_1$, $M_2$. For given $L_1$ and $L_2$, the numbers $M_1$ and $M_2$ take $(2L_1 + 1)$ and $(2L_2 + 1)$ different values respectively, so that there are altogether $(2L_1 + 1)(2L_2 + 1)$ different states with the same $L_1$ and $L_2$. We denote the wave functions of the states for this representation by $\phi_{L_1, L_2, M_1, M_2}$.
+
+Instead of the above four quantities, we can take the four quantities $\mathbf{L}_1^2$, $\mathbf{L}_2^2$, $L^2$, $L_z$ as a complete set. Then every state is characterized by
+% Source PDF 117
+\origpage{100}%
+the values of the numbers $L_1, L_2, L, M$ (we denote the corresponding wave functions by $\psi_{L_1, L_2, LM}$). For given $L_1$ and $L_2$, there must of course be $(2L_1+1)(2L_2+1)$ different states as before, i.e.~for given $L_1$ and $L_2$ the pair of numbers $L$ and $M$ must take $(2L_1+1)(2L_2+1)$ pairs of values. These values can be determined as follows.
+
+By adding the various possible values of $M_1$ and $M_2$, we get the corresponding values of $M$, as shown below:
+
+$M_1$
+$M_2$
+$M$
+
+
+
+
+$L_1$
+$L_2$
+$L_1 + L_2$
+
+
+$L_1$
+$L_2 - 1$
+$L_1 + L_2 - 1$
+
+
+$L_1 - 1$
+$L_2$
+
+
+
+$L_1$
+$L_2 - 2$
+
+
+
+$L_1 - 1$
+$L_2 - 1$
+$L_1 + L_2 - 2$
+
+
+$L_1 - 2$
+$L_2$
+
+
+
+...
+...
+...
+
+We see that the greatest possible value of $M$ is $M = L_1 + L_2$, corresponding to one state $\phi$ (one pair of values of $M_1$ and $M_2$). The greatest possible value of $M$ in the states $\psi$, and hence the greatest possible value of $L$ also, is therefore $L_1 + L_2$. Next, there are two states $\phi$ with $M = L_1 + L_2 - 1$. Consequently, there must also be two states $\psi$ with this value of $M$; one of them is the state with $L = L_1 + L_2$ (and $M = L - 1$), and the other is that with $L = L_1 + L_2 - 1$ (and $M = L$). For the value $M = L_1 + L_2 - 2$ there are three different states $\phi$. This means that, besides the values $L = L_1 + L_2$, $L = L_1 + L_2 - 1$, the value $L = L_1 + L_2 - 2$ can occur.
+
+The argument can be continued in this way so long as a decrease of $M$ by 1 increases by 1 the number of states with a given $M$. It is easily seen that this is so until $M$ reaches the value $|L_1 - L_2|$. When $M$ decreases further, the number of states no longer increases, remaining equal to $2L_2 + 1$ (if $L_2 \leq L_1$). Thus $|L_1 - L_2|$ is the least possible value of $L$, and we arrive at the result that, for given $L_1$ and $L_2$, the number $L$ can take the values
+\[L = L_1 + L_2, L_1 + L_2 - 1, \dots, |L_1 - L_2|,\tag{31.2}\]
+that is $2L_2 + 1$ different values altogether (supposing that $L_2 < L_1$). It is easy to verify that we do in fact obtain $(2L_1 + 1)(2L_2 + 1)$ different values of the pair of numbers $M, L$. Here it is important to note that, if we ignore the $2L + 1$ values of $M$ for a given $L$, then only one state will correspond to each of the possible values (31.2) of $L$.
+
+This result can be illustrated by means of what is called the \emph{vector model}. If we take two vectors $\mathbf{L}_1, \mathbf{L}_2$ of lengths $L_1$ and $L_2$, then the values of $L$ are represented by the integral lengths of the vectors $\mathbf{L}$ which are obtained by vector addition of $\mathbf{L}_1$ and $\mathbf{L}_2$; the greatest value of $L$ is $L_1 + L_2$, which is obtained when $\mathbf{L}_1$ and $\mathbf{L}_2$ are parallel, and the least value is $|L_1 - L_2|$, when $\mathbf{L}_1$ and $\mathbf{L}_2$ are antiparallel.
+
+In states with definite values of the angular momenta $L_1, L_2$ and of the
+% Source PDF 118
+\origpage{101}%
+total angular momentum $L$, the scalar products $\mathbf{L}_1 \cdot \mathbf{L}_2$, $\mathbf{L} \cdot \mathbf{L}_1$ and $\mathbf{L} \cdot \mathbf{L}_2$ also have definite values. These values are easily found. To calculate $\mathbf{L}_1 \cdot \mathbf{L}_2$, we write $\mathbf{L} = \mathbf{L}_1 + \mathbf{L}_2$ or, squaring and transposing,
+\[2\mathbf{L}_1 \cdot \mathbf{L}_2 = \mathbf{L}^2 - \mathbf{L}_1^2 - \mathbf{L}_2^2.\]
+Replacing the operators on the right-hand side of this equation by their eigenvalues, we obtain the eigenvalue of the operator on the left-hand side:
+\[\mathbf{L}_1 \cdot \mathbf{L}_2 = \frac{1}{2}\{(L(L+1) - L_1(L_1+1) - L_2(L_2+1))\}.\tag{31.3}\]
+Similarly we find
+\[\mathbf{L} \cdot \mathbf{L}_1 = \frac{1}{2}\{(L(L+1) + L_1(L_1+1) - L_2(L_2+1))\}.\tag{31.4}\]
+Let us now determine the ``addition rule for parities''. The wave function $\Psi$ of a system consisting of two independent parts is the product of the wave functions $\Psi_1$ and $\Psi_2$ of these parts. Hence it is clear that if the latter are of the same parity (i.e.~both change sign, or both do not change sign, when the sign of all the coordinates is reversed), then the wave function of the whole system is even. On the other hand, if $\Psi_1$ and $\Psi_2$ are of opposite parity, then the function $\Psi$ is odd. These statements may be written
+\[P = P_1P_2,\tag{31.5}\]
+where $P$ is the parity of the whole system and $P_1, P_2$ those of its parts. This rule can, of course, be generalized at once to the case of a system composed of any number of non-interacting parts.
+
+In particular, if we are concerned with a system of particles in a centrally symmetric field (the mutual interaction of the particles being supposed weak), then the parity of the state of the whole system is given by
+\[P = (-1)^{l_1+l_2+\dots};\tag{31.6}\]
+see (30.7). We emphasize that the exponent here contains the algebraic sum of the angular momenta $l_i$, and this is not in general the same as their ``vector sum'', i.e.~the angular momentum $L$ of the system.
+
+If a closed system disintegrates (under the action of internal forces), the total angular momentum and parity must be conserved. This circumstance may render it impossible for a system to disintegrate, even if this is energetically possible.
+
+For instance, let us consider an atom in an even state with angular momentum $L = 0$, which is able, so far as energy considerations go, to disintegrate into a free electron and an ion in an odd state with the same angular momentum $L = 0$. It is easy to see that in fact no such disintegration can occur (it is, as we say, \emph{forbidden}). For, by virtue of the law of conservation of angular momentum, the free electron would also have to have zero angular momentum, and therefore be in an even state ($P = (-1)^0 = +1$); the state of the system ion + electron would then be odd, however, whereas the original state of the atom was even.

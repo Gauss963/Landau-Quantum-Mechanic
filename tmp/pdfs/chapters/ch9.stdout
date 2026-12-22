@@ -1,0 +1,11 @@
+note: Running TeX ...
+note: Rerunning TeX because "ch9.out" changed ...
+note: Running xdvipdfmx ...
+note: Writing `tmp/pdfs/chapters/ch9.log` (36.736328125 KiB)
+note: Writing `tmp/pdfs/chapters/ch9.pdf` (164.1787109375 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+warning: chapter9:132: Overfull \hbox (8.5677pt too wide) detected at line 132
+warning: chapter9:348: Overfull \hbox (30.4684pt too wide) detected at line 348
+warning: chapter9:132: Overfull \hbox (8.5677pt too wide) detected at line 132
+warning: chapter9:348: Overfull \hbox (30.4684pt too wide) detected at line 348
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.

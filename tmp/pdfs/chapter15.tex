@@ -1,0 +1,387 @@
+% Source PDF 472
+\chapter{Motion in a Magnetic Field}
+\origpage{455}%
+\section{Schrödinger's equation in a magnetic field}
+
+A PARTICLE that has a spin also has a certain ``intrinsic'' magnetic moment $\mu$. The corresponding quantum-mechanical operator is proportional to the spin operator $\hat{s}$, and can therefore be written as
+\[\hat{\mu} = \mu \hat{s}/s,\tag{111.1}\]
+where $s$ is the magnitude of the particle spin and $\mu$ a constant characterizing the particle. The eigenvalues of the magnetic moment component are $\mu_z = \mu\sigma/s$. Hence we see that the coefficient $\mu$ (which is usually called just the magnitude of the magnetic moment) is the maximum possible value of $\mu_z$, reached when the spin component $\sigma = s$.
+
+The ratio $\mu/\hbar s$ gives the ratio of the intrinsic magnetic moment and the intrinsic angular momentum of the particle (when both are along the $z$-axis). For the ordinary (orbital) angular momentum, this ratio is $e/2mc$ (see \emph{Fields}, \S{}44). The coefficient of proportionality between the intrinsic magnetic moment and the spin of the particle is not the same. For an electron it is $-|e|/mc$, i.e.~twice the usual value, as is found theoretically from Dirac's relativistic wave equation (see \emph{RQT}, \S{}33). The intrinsic magnetic moment of the electron (spin $\frac{1}{2}$) is consequently $-\mu_B$, where
+\[\mu_B = |e|\hbar/2mc = 0.927 \times 10^{-20} \text{ erg/gauss.}\tag{111.2}\]
+This quantity is called the \emph{Bohr magneton}.
+
+The magnetic moment of heavy particles is customarily measured in \emph{nuclear magnetons}, defined as $e\hbar/2m_p c$, with $m_p$ the mass of the proton. The intrinsic magnetic moment of the proton is found by experiment to be 2.79 nuclear magnetons, the moment being parallel to the spin. The magnetic moment of the neutron is opposite to the spin, and is 1.91 nuclear magneton.
+
+It should be noted that the quantities $\mu$ and $s$ on the two sides of (111.1) are the same type of vector, as they should be: both are axial vectors. A similar equation for the electric dipole moment $\mathbf{d}$ ($= \text{constant} \times \mathbf{s}$) would contradict the symmetry under inversion of the coordinates: the relative sign of the two sides would be changed by inversion.\fn{Such an equation (and therefore the existence of an electric moment of an elementary particle) would also contradict the symmetry under time reversal: a change in the sign of the time does not alter $\mathbf{d}$, but does change the sign of the spin (as is evident, for example, from the definitions of these quantities in orbital motion, that of $\mathbf{d}$ involving only the coordinates, whereas that of the angular momentum also involves the velocity of the particle).}
+
+% Source PDF 473
+\origpage{456}%
+In non-relativistic quantum mechanics, the magnetic field may be regarded as an external field only. The magnetic interaction between the particles is a relativistic effect, and a consistent relativistic theory is needed to take it into account.
+
+In the classical theory, the Hamilton's function of a charged particle in an electromagnetic field is
+\[H = \frac{1}{2m} \left( \mathbf{p} - \frac{e}{c} \mathbf{A} \right)^2 + e\phi,\]
+where $\phi$ is the scalar and $\mathbf{A}$ the vector potential of the field, and $\mathbf{p}$ the generalized momentum of the particle; see \emph{Fields}, \S{}16. If the particle has no spin, the transition to quantum mechanics can be made in the usual manner: the generalized momentum must be replaced by the operator $\hat{\mathbf{p}} = -i\hbar \nabla$, and we obtain the Hamiltonian\fn{The generalized momentum is here denoted by the same letter $\mathbf{p}$ as the ordinary momentum (and not by $\mathbf{P}$ as in \emph{Fields}, \S{}16), in order to emphasize that it corresponds to the same operator.}
+\[\hat{H} = \frac{1}{2m} \left( \hat{\mathbf{p}} - \frac{e}{c} \mathbf{A} \right)^2 + e\phi.\tag{111.3}\]
+If, on the other hand, the particle has a spin, this procedure does not suffice. This is because the intrinsic magnetic moment of the particle interacts directly with the magnetic field. In the classical Hamilton's function, this interaction does not appear, since the spin, which is a purely quantum effect, vanishes in the limit of classical mechanics. The correct expression for the Hamiltonian is obtained by including in (111.3) an extra term---$\hat{\mu} \cdot \mathbf{H}$ corresponding to the energy of the magnetic moment $\mu$ in the field $\mathbf{H}$. Thus the Hamiltonian of a particle having a spin is\fn{There should be no misunderstanding here caused by the use of the same letter for the field and the Hamiltonian, since the latter always has a circumflex over it.}
+\[\hat{H} = \frac{1}{2m} \left( \hat{\mathbf{p}} - \frac{e}{c} \mathbf{A} \right)^2 - \hat{\mu} \cdot \mathbf{H} + e\phi.\tag{111.4}\]
+In expanding the square $(\hat{\mathbf{p}} - e\mathbf{A}/c)^2$, we must bear in mind that $\hat{\mathbf{p}}$ does not in general commute with the vector $\mathbf{A}$, which is a function of the coordinates. Hence we must write
+\[\hat{H} = \hat{\mathbf{p}}^2/2m - (e/2mc)(\mathbf{A} \cdot \hat{\mathbf{p}} + \hat{\mathbf{p}} \cdot \mathbf{A}) + e^2 \mathbf{A}^2/2mc^2 - (\mu/s) \hat{\mathbf{s}} \cdot \mathbf{H} + U.\tag{111.5}\]
+According to the rule (16.4) for the commutation of the momentum operator with any function of the coordinates, we have
+\[\hat{\mathbf{p}} \cdot \mathbf{A} - \mathbf{A} \cdot \hat{\mathbf{p}} = -i\hbar \nabla\cdot \mathbf{A}.\tag{111.6}\]
+% Source PDF 474
+\origpage{457}%
+Thus $\hat{p}$ and $\mathbf{A}$ commute if $\nabla\cdot \mathbf{A} \equiv 0$. This holds, in particular, for a uniform field, if its vector potential is expressed in the form
+\[\mathbf{A} = \frac{1}{2} \mathbf{H} \times \mathbf{r}.\tag{111.7}\]
+The equation $i\hbar\partial\Psi/\partial t = \hat{H}\Psi$ with the Hamiltonian (111.4) is a generalization of Schrödinger's equation to the case where a magnetic field is present. The wave functions on which the Hamiltonian acts in this equation are symmetrical spinors of rank 2s.
+
+The wave functions of a particle in an electromagnetic field are not uniquely defined, because the choice of the field potentials is not unique: they are defined (see \emph{Fields}, \S{}18) only to within a gauge transformation
+\[\mathbf{A} \rightarrow \mathbf{A} + \nabla f, \quad \phi \rightarrow \phi - \frac{1}{c} \frac{\partial f}{\partial t},\tag{111.8}\]
+where $f$ is an arbitrary function of the coordinates and the time. This transformation does not affect the values of the field strengths, and it is therefore clear that it cannot essentially alter the solutions of the wave equation; in particular, it must leave $|\Psi|^2$ unchanged, since it is easy to see that the original equation is restored if we make the changes (111.8) in the Hamiltonian and at the same time change the wave function according to
+\[\Psi \rightarrow \Psi \exp(ief/\hbar c).\tag{111.9}\]
+This non-uniqueness of the wave function does not affect any quantity having a physical significance (in whose definition the potentials do not appear explicitly).
+
+In classical mechanics, the generalized momentum of a particle is related to its velocity by
+\[m\mathbf{v} = \mathbf{p} - e\mathbf{A}/c.\]
+In order to find the operator $\hat{\Phi}$ in quantum mechanics, we have to commute the vector $\mathbf{r}$ with the Hamiltonian. A simple calculation gives the result
+\[m\hat{\Phi} = \hat{\mathbf{p}} - e\mathbf{A}/c,\tag{111.10}\]
+which is exactly analogous to the classical expression. For the operators of the velocity components we have the commutation rules
+\[\left. \begin{aligned} \{\hat{v}_x, \hat{v}_y\} &= i(e\hbar/m^2c)H_z, \\ \{\hat{v}_y, \hat{v}_z\} &= i(e\hbar/m^2c)H_x, \\ \{\hat{v}_z, \hat{v}_x\} &= i(e\hbar/m^2c)H_y, \end{aligned} \right\}\tag{111.11}\]
+which are easily verified directly. We see that, in a magnetic field, the operators of the three velocity components of a (charged) particle do not commute. This means that the particle cannot simultaneously have definite values of the velocity components in all three directions.
+
+% Source PDF 475
+\origpage{458}%
+In motion in a magnetic field, the symmetry with respect to time reversal occurs only if the sign of the field $\mathbf{H}$ (and of the vector potential $\mathbf{A}$) is changed. This means (see \S{}\S{}18 and 60) that Schrödinger's equation $\hat{H}\psi = E\psi$ must keep the same form when we take complex conjugates and change the sign of $\mathbf{H}$. This is immediately evident for all terms in the Hamiltonian (111.4) except $-\hat{s} \cdot \mathbf{H}$. The term $-\hat{s} \cdot \mathbf{H}\psi$ in Schrödinger's equation becomes $\hat{s}^* \cdot \mathbf{H}\psi^*$ under the transformation in question, and at first sight this destroys the required invariance, since the operator $\hat{s}^*$ is not the same as $-\hat{s}$. It must be remembered, however, that the wave function is in reality a contravariant spinor $\psi^{\lambda\mu\dots}$, which has the complex conjugate $\psi^{\lambda\mu\dots*}$ transformed as a covariant spinor (see \S{}60). The spinor $\psi_{x\mu\dots}^*$ is contravariant. Using (57.4) and (57.5) to find the components $(\hat{s} \cdot \mathbf{H}\psi)^*$ and expressing them in terms of $\psi_{x\mu\dots}^*$, we can see that under time reversal a Schrödinger's equation for the $\psi_{x\mu\dots}^*$ is obtained which has the same form as the original equation for the $\psi^{\lambda\mu\dots}$.
+
+\section{Motion in a uniform magnetic field}
+
+Let us determine the energy levels of a particle in a constant uniform magnetic field (L. D. Landau 1930). The vector potential of the uniform field is conveniently taken here not in the form (111.7), but as
+\[A_x = -Hy, \quad A_y = A_z = 0\tag{112.1}\]
+(the $z$-axis being taken in the direction of the field)
+
+The Hamiltonian then becomes
+\[\hat{H} = \frac{1}{2m} (\hat{p}_x + eHy/c)^2 + \frac{\hat{p}_y^2}{2m} + \frac{\hat{p}_z^2}{2m} - (\mu/s)\hat{s}_z H.\tag{112.2}\]
+First of all, we notice that the operator $\hat{s}_z$ commutes with the Hamiltonian, since the latter does not contain the operators of the other components of the spin. This means that the $z$-component of the spin is conserved, and therefore that $\hat{s}_z$ can be replaced by the eigenvalue $s_z = \sigma$. Then the spin dependence of the wave function becomes unimportant, and $\psi$ in Schrödinger's equation can be taken as the ordinary coordinate function. For this function we have the equation
+\[\frac{1}{2m} \left[ \left( \hat{p}_x + \frac{eH}{c} y \right)^2 + \hat{p}_y^2 + \hat{p}_z^2 \right] \psi - \frac{\mu}{s} \sigma H \psi = E\psi.\tag{112.3}\]
+The Hamiltonian of this equation does not contain the coordinates $x$ and $z$ explicitly. The operators $\hat{p}_x$ and $\hat{p}_z$ (of differentiation with respect to $x$ and $z$) therefore also commute with the Hamiltonian, i.e.~the $x$ and $z$ components of the generalized momentum are conserved. We accordingly seek $\psi$ in the form
+\[\psi = \e^{i(\frac{1}{2}m\omega^2 x^2 + \frac{1}{2}m\omega^2 y^2)} \chi(y).\tag{112.4}\]
+% Source PDF 476
+\origpage{459}%
+The eigenvalues $p_z$ and $p_z$ take all values from $-\infty$ to $+\infty$. Since $A_z = 0$, the $z$-component of the generalized momentum is equal to the ordinary momentum component $mv_z$. Thus the velocity of the particle in the direction of the field can take any value; we can say that the motion along the field is ``not quantized''.
+
+Substituting (112.4) in (112.3), we obtain the following equation for the function $\chi(y)$:
+\[\chi'' + \frac{2m}{\hbar^2} \left[ \left( E + \frac{\mu\sigma}{s} H - \frac{\dot{p}_z^2}{2m} \right) - \frac{1}{2} m \omega_H^2 (y - y_0)^2 \right] \chi = 0,\tag{112.5}\]
+with the notation $y_0 = -cp_z/eH$ and
+\[\omega_H = |e|H/mc.\tag{112.6}\]
+Equation (112.5) is formally identical with Schrödinger's equation (23.6) for a linear oscillator, oscillating with frequency $\omega_H$. Hence we can conclude immediately that the expression in round brackets in (112.5), which takes the part of the oscillator energy, can have the values $(n + \frac{1}{2})\hbar\omega_H$, where $n = 0, 1, 2, \dots$.
+
+Thus we obtain the following expression for the energy levels of a particle in a uniform magnetic field:
+\[E = (n + \frac{1}{2})\hbar\omega_H + p_z^2/2m - \mu\sigma H/s.\tag{112.7}\]
+The first term here gives the discrete energy values corresponding to motion in a plane perpendicular to the field; they are called \emph{Landau levels}. For an electron, $\mu/s = -|e|\hbar/mc$, and formula (112.7) becomes
+\[E = (n + \frac{1}{2} + \sigma)\hbar\omega_H + p_z^2/2m.\tag{112.8}\]
+The eigenfunctions $\chi_n(y)$ corresponding to the energy levels (112.7) are given by (23.12) with the appropriate changes of notation:
+\[\chi_n(y) = \frac{1}{\pi^{1/4} a_H^{1/2} \sqrt{(2nn!)}} \exp \left[ -\frac{(y - y_0)^2}{2a_H^2} \right] H_n \left( \frac{y - y_0}{a_H} \right),\tag{112.9}\]
+where $a_H = \sqrt{(\hbar/m\omega_H)}$.
+
+In classical mechanics, the motion of particles in a plane perpendicular to the field $\mathbf{H}$ (the $xy$-plane) takes place in a circle about a fixed centre. The quantity $y_0$, which is conserved in the quantum case, corresponds to the classical $y$ coordinate of the centre of the circle. The quantity $x_0 = cp_y eH + x$ is also conserved; it is easy to see that its operator commutes with the Hamiltonian (112.2). This quantity $x_0$ corresponds to the classical $x$ co%
+% Source PDF 477
+\origpage{460}%
+ordinate of the centre of the circle.\fn{For, in classical motion in a circle of radius $cmv_t/eH$ (where $v_t$ is the projection of the velocity on the $xy$-plane; see \emph{Fields}, \S{}21), we have
+\[y_0 = -cp_z/eH = -cmv_z/eH + y.\]
+It is evident from this that $y_0$ is the $y$ coordinate of the centre of the circle. The other coordinate is
+\[x_0 = cmv_y/eH + x = cp_y/eH + x.\]} The operators $x_0$ and $y_0$, however, do not commute. In other words, the coordinates $x_0$ and $y_0$ cannot take definite values simultaneously.
+
+Since (112.7) does not contain the quantity $p_z$, which assumes a continuous sequence of values, the energy levels are continuously degenerate. However, the degree of degeneracy becomes finite if the motion in the $xy$-plane is restricted to a large, but finite, area $S = L_x L_y$. The number of (now discrete) possible values of $p_z$ in an interval $\Delta p_z$ is $(L_x/2\pi\hbar)\Delta p_z$. All values of $p_z$ are admissible for which the orbit centre is inside $S$ (we neglect the radius of the orbit in comparison with the large quantity $L_y$). From the condition $0 < y_0 < L_y$ we have $\Delta p_z = eHL_y/c$. Hence the number of states (for given $n, p_z$) is $eHS/2\pi\hbar c$. If the region of motion is bounded in the $z$-direction also (dimension $L_z$), the number of possible values of $p_z$ in an interval $\Delta p_z$ is $(L_z/2\pi\hbar)\Delta p_z$ and the number of states in this interval is
+\[\frac{eHS}{2\pi\hbar c} \frac{L_z}{2\pi\hbar} \Delta p_z = \frac{eHV\Delta p_z}{4\pi^2\hbar^2 c}.\tag{112.10}\]
+For an electron there is an additional degeneracy: the levels (112.8) with $n, \sigma = \frac{1}{2}$ and $n+1, \sigma = -\frac{1}{2}$ are the same.
+
+\problems
+
+\problem Find the wave functions of an electron in a uniform magnetic field in states in which it has definite values of the momentum and angular momentum in the direction of the field.
+
+\solution In cylindrical polar coordinates $\rho, \phi, z$ with the $z$-axis in the direction of the field, the vector potential has components $A_\phi = \frac{1}{2}H\rho$, $A_z = A_\phi = 0$, and Schrödinger's equation is $\frac{1}{2}$
+\[-\frac{\hbar^2}{2M} \left[ \frac{1}{\rho} \frac{\partial}{\partial \rho} \left( \frac{\partial \psi}{\partial \rho} \right) + \frac{\partial^2 \psi}{\partial z^2} + \frac{1}{\rho^2} \frac{\partial^2 \psi}{\partial \phi^2} \right] - \frac{1}{2} i\hbar\omega_H \frac{\partial \psi}{\partial \phi} + \frac{1}{4} M \omega_H^2 \rho^2 \psi = F \psi.\tag{1}\]
+We seek a solution in the form
+\[\psi = \frac{1}{\sqrt{(2\pi)}} R(\rho) \e^{im\phi} \e^{ip_z/\hbar},\]
+obtaining for the radial function the equation
+\[\frac{\hbar^2}{2M} \left( R'' + \frac{R'}{\rho} - \frac{m^2 R}{\rho^2} \right) + \left[ E - \frac{p_z^2}{2M} - \frac{1}{4} M \omega_H^2 \rho^2 - \frac{1}{2} \hbar \omega_H m \right] R = 0.\]\fn{The electron charge is written as $e = -|e|$, and the electron mass is denoted by $M$ to distinguish it from the angular momentum $m$. The spin term is unimportant in this problem, and is omitted.}
+
+% Source PDF 478
+\origpage{461}%
+Defining a new independent variable $\xi = (M\omega_H/2\hbar)\rho^2$, we can write this equation in the form
+\[\xi R' + R' + \left(-\frac{1}{4}\xi + \beta - \frac{m^2}{4\xi}\right)R = 0,\]
+\[\beta = \frac{1}{\hbar\omega_H} \left( E - \frac{p_z^2}{2M} \right) - \frac{1}{2}m.\]
+As $\xi \rightarrow \infty$ the required function behaves as $\e^{-i\xi}$, and for $\xi \rightarrow 0$ as $\xi^{1/m+1/2}$. Accordingly we seek a solution in the form
+\[R(\xi) = e^{-\xi/2} \xi^{1/m+1/2} w(\xi);\]
+the equation for $w(\xi)$ is satisfied by the confluent hypergeometric function
+\[w = F(-(\beta - \frac{1}{2}|m| - \frac{1}{2}), |m| + 1, \xi).\]
+If the wave function is everywhere finite, the quantity $\beta - \frac{1}{2}|m| - \frac{1}{2}$ must be a non-negative integer $n_p$. The energy levels are then given by the formula
+\[E = \hbar\omega_H(n_p + \frac{1}{2}|m| + \frac{1}{2}m + \frac{1}{2}) + \frac{p_z^2}{2M},\]
+which is equivalent to (112.7). The corresponding radial wave functions are
+\[R_{n_p,m}(\rho) = \frac{1}{a_H^{1-1/m+1}|m|^{1/2}} \left[ \frac{(|m| + n_p)!}{2^{1/m+1}n_p!} \right]^{1/2} \exp \left( -\frac{\rho^2}{4a_H^2} \right) \rho^{1/m+1} \times F(-n_p, |m| + 1, \rho^2 2a_H^2),\tag{2}\]
+where $a_H = \sqrt{(\hbar/M\omega_H)}$; these are normalized by the condition
+\[\int_0^\infty R^2 \rho \, \dd \rho = 1.\]
+The hypergeometric function is here a generalized Laguerre polynomial.
+
+\problem Find the lowest energy level corresponding to a bound state of an electron in a potential well $U(r)$ of small depth ($|U| \ll \hbar^2/ma^2$, where $a$ is the range of the forces in the well), with a uniform magnetic field superimposed (Yu. A. Bychkov 1960).
+
+\solution The condition stated for the field $U(r)$ ensures (in the absence of the magnetic field) that perturbation theory is applicable to it, and there are no bound states in the well (\S{}45). When the magnetic field also is present, $U(r)$ can be regarded as a perturbation only for the motion in the plane transverse to H; the (discrete) nature of the energy spectrum of this motion is unaltered when $U$ is applied. The nature of the motion in the direction of H is altered, however, becoming (as we shall see) finite instead of infinite, i.e.~the spectrum becomes discrete instead of continuous. Thus for this motion the field of the well cannot be treated by perturbation theory.
+
+Accordingly, when the variables are separated in Schrödinger's equation (equation (1) of Problem 1, with the added term $U\psi$ on the left), the radial functions $R(\rho)$ are taken i.e.~the previous form (2); the lowest level corresponds to the values $n_p = m = 0$ of the quantum numbers. Substituting in Schrödinger's equation $\psi = R_{00}(\rho)\chi(z)$, multiplying by $R_{00}(\rho)$ and integrating over $\rho \, \dd \rho$, we obtain for $\chi(z)$ the equation
+\[-\frac{\hbar^2}{2m} \chi'' + \bar{U}(z)\chi = \epsilon\chi,\tag{3}\]
+where $\epsilon = E - \frac{1}{2}\hbar\omega$,
+\[\bar{U}(z) = \int_0^\infty L(\sqrt{z^2 + \rho^2}) R_{00}^2(\rho) \rho \, \dd \rho,\]
+% Source PDF 479
+\origpage{462}%
+and $m$ is again the mass of the particle. This equation has the same form as Schrödinger's equation for one-dimensional motion in a potential well $U(z)$, with $\epsilon$ the energy of this motion. We can therefore simply use the result of \S{}45, Problem 1, according to which the discrete level is
+\[\begin{aligned}\epsilon &= -\frac{m}{2h^2} \left[ \int_{-\infty}^{\infty} \bar{U}(z) \dd z \right]^2 \\ &= -\frac{m}{2h^2} \left[ \int_{-\infty}^{\infty} \int_0^{\infty} U(\sqrt{z^2 + \rho^2}) R_{00}^2(\rho) \rho \dd \rho \dd z \right]^2.\end{aligned}\tag{4}\]
+The wave function $R_{00}(\rho)$ is damped at distances $\rho \sim a_H$. If the magnetic field is so weak that $a_H \gg a$, the integral over $\rho$ is governed by the range $\rho \leq a$, in which we can take $R_{00}(\rho) \approx R_{00}(0) = 1/a_H$. Then
+\[\epsilon = -\frac{m\epsilon^2 H^2}{8\pi^2 h^4 c^2} \left( \int U(r) \dd I \right)^2;\tag{5}\]
+here $\dd V = 2\pi\rho \dd \rho \dd z \rightarrow 4\pi r^2 \dd r$. In the opposite case of a strong magnetic field, when $a_H \ll a$, the integral in (4) is governed by the range $\rho \leq a_H$, in which we can put $U(\sqrt{z^2 + \rho^2}) \approx U(z)$. Then the integral over $\rho$ reduces to the normalization integral of the function $R_{00}$ and is equal to unity, so that
+\[\epsilon = -\frac{2m}{h^2} \left( \int_0^{\infty} U(z) \dd z \right)^2.\tag{6}\]
+In either case, an estimate of the integral shows that $\epsilon \ll \hbar\omega_H$.
+
+\problem Find the energy levels of a hydrogen atom in a magnetic field that is so strong that $a_H \ll a_B$, where $a_B$ is the Bohr radius (R. J. Elliott and R. Loudon 1960).
+
+\solution With the condition stated, $\hbar\omega_H \gg m\epsilon^4/\hbar^4$, the influence of the Coulomb field of the nucleus on the motion of the electron in the plane transverse to $H$ may be regarded as a small perturbation. We thus return to the situation considered in Problem 2, and equation (3) may be used, with
+\[\bar{U}(z) = -\epsilon^2 \int_0^{\infty} \frac{R_{00}^2(\rho)\rho}{\sqrt{(\rho^2 + z^2)}} \dd \rho.\tag{7}\]
+By writing the radial function $R_{00}$ in this expression, we take only the energy levels of the longitudinal motion, pertaining to the zero Landau level ($\frac{1}{2}\hbar\omega_H$) of the transverse motion.
+
+The ground-state wave function $\chi_0(z)$ extends to a distance $|z| \leq a_B$ and varies slowly over this distance (without zeros, so that it does not vanish at $z = 0$). Hence the ground level satisfies the conditions used in \S{}45, Problem 1, and we can use formula (6), which is based on the solution of that problem. The logarithmically divergent integral is ``cut off'' at an upper limit of distance $|z| \sim a_B$ and at a lower limit $|z| \sim a_H$ (where $|z| \sim \rho$ and it is not permissible to replace $\sqrt{(\rho^2 + z^2)}$ by $|z|$ in (7)). The result is
+\[\begin{aligned}\epsilon_0 &= -\frac{2m\epsilon^4}{h^2} \log z \frac{a_B}{a_H} \\ &= -\frac{m\epsilon^4}{2h^2} \log^2 \frac{\hbar^3 H}{m^2 c |\epsilon|^3}.\end{aligned}\tag{8}\]
+This formula has what is called logarithmic accuracy. The assumption made is that not only the ratio $a_B/a_H$ but also its logarithm is large. A numerical factor in the argument of the logarithm remains undetermined.
+
+The excited states of the discrete spectrum are obtained as solutions of Schrödinger's equation (3) with the field $\bar{U}(z) \approx -\epsilon^2/z$ (obtained from (7) with $z \sim a_B \gg \rho$). But this equation
+% Source PDF 480
+\origpage{463}%
+can be brought, by the substitution $\chi = z\phi(z)$, to the form
+\[-\frac{\hbar^2}{2m} \frac{1}{z^2} \frac{\dd }{\dd z} \left( z^2 \frac{\dd \phi}{\dd z} \right) - \frac{e^2 \phi}{z} = e\phi,\tag{9}\]
+which is the same as the equation for the radial wave functions of $s$ states in the three-dimensional Coulomb problem. The required levels are therefore given by (36.10):
+\[\epsilon_n = -me^{4/2} \hbar^2 n^2,\tag{10}\]
+with $n = 1, 2, 3, \dots$. This expression too has only logarithmic accuracy; the next correction term would be small in comparison with the principal term, but only in the ratio $1/\log(a_B/a_H)$.
+
+Equation (9) gives the wave function only for $z > 0$. It can be continued into the region $z < 0$ as $\chi(z) = \chi(z)$ or as $\chi(-z) = -\chi(z)$. Accordingly, in this approximation the levels (10) are doubly degenerate. This degeneracy is, however, removed in higher approximations with respect to $a_H/a_B$.
+
+\section{An atom in a magnetic field}
+
+Let us consider an atom in a uniform magnetic field $\mathbf{H}$. Its Hamiltonian is
+\[\hat{H} = \frac{1}{2m} \sum_a \left[ \hat{\mathbf{p}}_a + \frac{|e|}{c} \mathbf{A}(\mathbf{r}_a) \right]^2 + U + \frac{|e|\hbar}{mc} \mathbf{H} \cdot \hat{\mathbf{S}},\tag{113.1}\]
+where the summation is taken over all the electrons (the electron charge being written as $-|e|$); $U$ is the energy of interaction of the electrons with the nucleus and with one another, and $\hat{\mathbf{S}} = \Sigma \hat{\mathbf{S}}_a$ is the operator of the total (electron) spin of the atom.
+
+If the vector potential of the field is taken in the form (111.7), then, as already noted, the operator $\hat{\mathbf{p}}$ commutes with $\mathbf{A}$. Expanding the bracket in (113.1) and denoting by $\hat{H}_0$ the Hamiltonian of the atom in the absence of the field, we find
+\[\hat{H} = \hat{H}_0 + \frac{|e|}{mc} \sum_a \mathbf{A}_a \cdot \hat{\mathbf{p}}_a + \frac{e^2}{2mc^2} \sum_a \mathbf{A}_a^2 + \frac{|e|\hbar}{mc} \mathbf{H} \cdot \hat{\mathbf{S}}.\]
+Substituting $\mathbf{A}$ from (111.7), we obtain
+\[\hat{H} = \hat{H}_0 + \frac{|e|}{2mc} \mathbf{H} \cdot \sum_a \mathbf{r}_a \times \hat{\mathbf{p}}_a + \frac{e^2}{8mc^2} \sum_a (\mathbf{H} \times \mathbf{r}_a)^2 + \frac{|e|\hbar}{mc} \mathbf{H} \cdot \hat{\mathbf{S}}.\]
+The vector $\mathbf{r}_a \times \hat{\mathbf{p}}_a$, however, is the operator of the orbital angular momentum of the electron, and the summation over all the electrons gives the operator $\hat{\mathbf{h}}\mathbf{L}$ of the total orbital angular momentum of the atom. Thus
+\[\hat{H} = \hat{H}_0 + \mu_B(\hat{\mathbf{L}} + 2\hat{\mathbf{S}}) \cdot \mathbf{H} + (e^2/8mc^2) \sum_a (\mathbf{H} \times \mathbf{r}_a)^2,\tag{113.2}\]
+where $\mu_B$ is the Bohr magneton. The operator
+\[\hat{\mu}_{\mathbf{a}\mathbf{r}} = -\mu_B(\hat{\mathbf{L}} + 2\hat{\mathbf{S}})\tag{113.3}\]
+% Source PDF 481
+\origpage{464}%
+may be regarded as the operator of the ``intrinsic'' magnetic moment of the atom, which it possesses in the absence of the field.
+
+The external magnetic field splits the atomic levels and removes the degeneracy with respect to the directions of the total angular momentum (the \emph{Zeeman effect}). Let us determine the amount of this splitting for atomic levels having definite values of the quantum numbers $J$, $L$ and $S$ (i.e.~assuming the case of $LS$ coupling for the levels; see \S{}72).
+
+We shall assume that the magnetic field is so weak that $\mu_B H$ is small compared with the distances between the energy levels of the atom, including the fine-structure intervals. Then the second and third terms in (113.2) can be regarded as a perturbation, the unperturbed levels being the separate components of the multiplets. In the first approximation we can neglect the third term, which is quadratic with respect to the field, in comparison with the second term, which is linear.
+
+In this approximation, the energy $\Delta E$ of the splitting is determined by the mean values of the perturbation in the (unperturbed) states which have different values of the projection of the total angular momentum on the direction of the field. Taking this direction as the $z$-axis, we have
+\[\Delta E = \mu_B H(\bar{L}_z + 2\bar{S}_z) = \mu_B H(\bar{J}_z + \bar{S}_z).\tag{113.4}\]
+The mean value $\bar{J}_z$ is just the given eigenvalue of $J_z = M_J$. The mean value $\bar{S}_z$ can be found as follows, using stepwise averaging (cf.~\S{}72).
+
+We first average the operator $\hat{S}$ over a state of the atom with fixed values of $S$, $L$ and $J$, but not of $M_J$. The operator $\hat{S}$ thus averaged must be ``parallel'' to $\hat{J}$, the only conserved ``vector'' characterizing a free atom. We can therefore write
+\[\hat{S} = \text{constant} \times J.\]
+In this form, however, the equation is purely conventional, since the three components of the vector $J$ cannot simultaneously have definite values. Its $z$-component can be taken literally:
+\[\bar{S}_z = \text{constant} \times J_z = \text{constant} \times M_J,\]
+as can the equation
+\[\hat{S} \cdot J = \text{constant} \times J^2 = \text{constant} \times J(J+1),\]
+which is obtained on multiplying both sides by $J$. Taking the conserved vector $J$ under the averaging sign gives $\hat{S} \cdot J = \hat{S} \cdot J$. The mean value $\hat{S} \cdot J$ is the same as the eigenvalue
+\[\hat{S} \cdot J = \frac{1}{2}[J(J+1) - L(L+1) + S(S+1)],\]
+to which it is equal in a state having definite values of $L^2$, $S^2$ and $J^2$; cf.
+
+% Source PDF 482
+\origpage{465}%
+formula (31.4). Determining the constant from the second equation and substituting in the first equation, we therefore have
+\[\bar{S}_z = M_J J \cdot S/J^2.\tag{113.5}\]
+Collecting the above expressions and substituting in (113.4), we find the following final expression for the amount of the splitting:
+\[\Delta E = \mu_B g M_J / H,\tag{113.6}\]
+where
+\[g = 1 + \frac{J(J+1) - L(L+1) + S(S+1)}{2J(J+1)}\tag{113.7}\]
+is called the \emph{Landé factor} or the \emph{gyromagnetic factor}. If there is no spin ($S = 0$, and so $J = L$), $g = 1$; if $L = 0$ (and so $J = S$), $g = 2$.\fn{The splitting is described by the general formulae (113.6) and (113.7) is often called the \emph{anomalous Zeeman effect}. This unfortunate name arose because, before the spin of the electron was discovered, the effect described by (113.6) with $g = 1$ was regarded as normal.}
+
+Formulae (113.6) gives different values of the energy for all the $2J+1$ values $M_J = -J, -J+1, \dots, J$. Thus the magnetic field completely removes the degeneracy of the levels with respect to directions of the angular momentum, unlike the electric field, which leaves the levels with $M_J = \pm|M_J|$ unsplit (\S{}76).\fn{The arguments applied to the electric-field case in \S{}76 are not valid for a magnetic field. The reason is that $\mathbf{H}$ is an axial vector and therefore changes sign on reflection in any plane containing it. Hence the states obtained from each other by this operation belong to atoms in different fields, not in the same field.} However, the linear splitting described by (113.6) does not occur if $g = 0$; this can refer even to states for which $J \neq 0$, such as ${}^4D_{1/2}$.
+
+We have seen in \S{}76 that there is a relation between the displacement of an energy level of an atom in an electric field and its mean electric dipole moment. A similar relation exists in the magnetic case. The potential energy of a system of charges is given, in classical theory, by $-\mu \cdot \mathbf{H}$, where $\mu$ is the magnetic moment of the system. In the quantum theory, it is replaced by the corresponding operator, so that the Hamiltonian of the system is
+\[\hat{H} = \hat{H}_0 - \hat{\mu} \cdot \mathbf{H} = \hat{H}_0 - \hat{\mu}_z H.\]
+Now, applying (11.16), with the field $H$ as the parameter $\lambda$, we find that the mean value of the magnetic moment is
+\[\tilde{\mu}_z = -\partial \Delta E / \partial H,\tag{113.8}\]
+where $\Delta E$ is the displacement of the energy level for the given state of the atom. Substituting (113.6), we see that an atom in a state with a definite
+% Source PDF 483
+\origpage{466}%
+value $M_J$ of the projection of the angular momentum on some direction $z$ has a mean magnetic moment in that direction
+\[\bar{\mu}_z = -\mu_{Bg}M_J.\tag{113.9}\]
+If the atom has neither spin nor orbital angular momentum ($S = L = 0$), the second term in (113.2) gives no displacement of the level, either in the first approximation or in any higher one (since the matrix elements of $\mathbf{L}$ and $\mathbf{S}$ vanish). Hence, in this case, the whole effect arises from the third term in (113.2), and in the first approximation of perturbation theory the displacement of the level is equal to the mean value
+\[\Delta E = \frac{e^2}{8mc^2} \sum_a \overline{(\mathbf{H} \times \mathbf{r}_a)^2}.\tag{113.10}\]
+Putting $(\mathbf{H} \times \mathbf{r}_a)^2 = H^2 r_a^2 \sin^2 \theta$, where $\theta$ is the angle between $\mathbf{r}_a$ and $\mathbf{H}$, and averaging with respect to the directions of $\mathbf{r}_a$, we have $\overline{\sin^2 \theta} = 1 - \cos^2 \theta = 2/3$ (the wave function of a state with $L = S = 0$ is spherically symmetrical, and so the averaging over directions is independent of that over distances $r_a$). Thus
+\[\Delta E = \frac{e^2}{12mc^2} H^2 \sum_a \overline{r_a^2}.\tag{113.11}\]
+The magnetic moment calculated from (113.8) is then proportional to the magnitude of the field (an atom with $L = S = 0$ has, of course, no magnetic moment in the absence of a field). Writing it in the form $\chi H$, we can regard the coefficient $\chi$ as the magnetic susceptibility of the atom, given by \emph{Langevin's formula} (P. Langevin 1905):
+\[\chi = -\frac{e^2}{6mc^2} \sum_a \overline{r_a^2}.\tag{113.12}\]
+It is negative, i.e.~the atom is diamagnetic.\fn{The Thomas-Fermi model cannot be used to calculate the mean square distance of the electrons from the nucleus. Although the integral $\int nr^2 \dd r$ with the Thomas-Fermi density $n(r)$ converges, it does so too slowly, and therefore the results are quite different from those given by experiment.}
+
+If $J = 0$, but $S = L \neq 0$, the displacement linear with respect to the field again vanishes, but the quadratic effect from the perturbation $-\mu_{at} \cdot \mathbf{H}$ in the second approximation exceeds the effect (113.11).\fn{For $S = L \neq 0$, the non-diagonal matrix elements of $L_z$, $S_z$ for the transitions $S, L, J \rightarrow S, L, J \pm 1$ are not in general zero.} This is because, according to the general formula (38.10), the correction to the eigenvalue of the energy in the second approximation is given by a sum of expressions whose denominators contain the differences between the unperturbed
+% Source PDF 484
+\origpage{467}%
+energy levels, in this case the fine-structure intervals of the level, which are small quantities. We have remarked in \S{}38 that the correctión to the normal level in the second approximation is always negative. Hence the magnetic moment in the normal state is positive, i.e.~an atom in the normal state with $J = 0$, $L = S \neq 0$ is paramagnetic.
+
+In strong magnetic fields, where $\mu_0 H$ is comparable with or greater than the intervals in the fine structure, the splitting of the levels differs from that predicted by formulae (113.6), (113.7); this phenomenon is called the \emph{Paschen-Back effect}.
+
+The calculation of the energy of the splitting is very simple in the case where the Zeeman splitting is large in comparison with the intervals in the fine structure but still, of course, small compared with the distances between the different multiplets (when it may be shown that we can, as before, neglect the third term of the Hamiltonian (113.2) in comparison with the second). In other words, the energy in the magnetic field considerably exceeds the spin-orbit interaction.\fn{For intermediate cases, where the effect of the magnetic field is comparable with the spin-orbit interaction, the splitting cannot be calculated in a general form; the calculation for $S = \frac{1}{2}$ is given in Problem 1.} Hence we can neglect this interaction in the first approximation. The projections $M_L$ and $M_S$ of the orbital angular momentum and spin are then conserved, as well as the projection of the total angular momentum, so that the splitting is given by the formula
+\[\Delta E = \mu_B H(M_L + 2M_S).\tag{113.13}\]
+The multiplet splitting is superposed on the splitting in the magnetic field. It is determined by the mean value of the operator $AL \cdot \hat{S}$ (72.4) with respect to the state with the given $M_L$, $M_S$ (we are considering the multiplet splitting due to the spin-orbit interaction). For a given value of one of the angular momentum components, the mean values of the other two are zero. Hence $\overline{L \cdot \hat{S}} = M_L M_S$, so that the energy of the levels is given in the next approximation by the formula
+\[\Delta E = \mu_B H(M_L + 2M_S) + AM_L M_S.\tag{113.14}\]
+The calculation of the Zeeman effect in the general case of any type of coupling (not $LS$) is not possible. We can say only that the splitting (in a weak field) is linear with respect to the field and proportional to the projection $M_J$ of the total angular momentum, i.e.~it has the form
+\[\Delta E = \mu_B g_{nJ} H M_J,\tag{113.15}\]
+where the $g_{nJ}$ are some coefficients characterizing the term in question; $n$ denotes the assembly of all the quantum numbers, except $J$, which characterize the term. Though these coefficients cannot be calculated separately, it is possible to obtain a formula, useful in applications, which gives their sum taken over all possible states of the atom with the given electron configuration and total angular momentum.
+
+% Source PDF 485
+\origpage{468}%
+By definition,
+\[g_{nJ}M_J = \langle nJM_J | L_z + 2S_z | nJM_J \rangle.\]
+The quantities $g_{SLJ}M_J$, where $g_{SLJ}$ is the Landé factor (113.7) corresponding to $LS$ coupling, are the diagonal matrix elements
+\[g_{SLJ}M_J = \langle SLJM_J | L_z + 2S_z | SLJM_J \rangle,\]
+calculated with a different complete set of wave functions. The functions in each set are obtained from the other set by a linear unitary transformation. But this transformation leaves unchanged the sum of the diagonal matrix elements (\S{}12). Hence we conclude that
+\[\sum_n g_{nJ}M_J = \sum_{S,L} g_{SLJ}M_J,\]
+or, since $g_{nJ}$ and $g_{SLJ}$ do not depend on $M$,
+\[\sum_n g_{nJ} = \sum_{S,L} g_{SLJ}.\tag{113.16}\]
+The summation is taken over all states with the given value of $J$ which are possible for the given electron configuration. This is the required relation.
+
+\problems
+
+\problem Determine the splitting of a term with $S = \frac{1}{2}$ by the Paschen-Back effect.
+
+\solution The magnetic field and the spin-orbit interaction have to be taken into account simultaneously by perturbation theory, i.e.~the perturbation operator is\fn{We do not include in $\hat{\mathcal{V}}$ the term proportional to $(L \cdot \hat{S})^2$ (the spin-spin interaction). It must be borne in mind, however, that, for a spin $S = \frac{1}{2}$, the expression $(L \cdot \hat{S})^2$ reduces by virtue of the properties of the Pauli matrices (see \S{}55) to $L \cdot \hat{S}$, and is therefore included in the formula as written here.}
+\[\hat{r} = AL \cdot \hat{S} + \mu_B(L_z + 2S_z)H.\]
+As the initial wave functions for the zero-order approximation, we take functions corresponding to states with definite values of $L$, $S = \frac{1}{2}$, $M_L$, $M_S$ ($L$ given; $M_L = -L, \dots, L$; $M_S = \pm \frac{1}{2}$). In the perturbed states, only the sum $M \equiv M_J = M_L + M_S$ is conserved ($\hat{\mathcal{V}}$ commutes with $\hat{J}_z$), so that we can ascribe definite values of $M$ to the components of the split term.
+
+The values $M = \pm(L + \frac{1}{2})$ can occur in only one way each: with $|M_L M_S\rangle = |L \frac{1}{2}\rangle$ and $|-L, -\frac{1}{2}\rangle$. Hence the corrections to the energy of the states with these $M$ are simply equal to the diagonal matrix elements $\langle M_L M_S | V | M_L M_S \rangle$ with the indicated values of $|M_L M_S\rangle$. The remaining values of $M$ can occur in two ways each: $|M - \frac{1}{2}, \frac{1}{2}\rangle$ and $|M + \frac{1}{2}, -\frac{1}{2}\rangle$. Here two different values of the energy correspond to each $M$; they are determined from the secular equation formed from the matrix elements for transitions between these two states. The matrix elements of $L$. $S$ are calculated by directly multiplying the matrices $\langle M_L | L | M'_L \rangle$ and $\langle M_S | S | M'_S \rangle$, and are
+\[\begin{aligned} \langle M_L M_S | L \cdot S | M_L M_S \rangle &= M_L M_S, \\ \langle M + \frac{1}{2}, -\frac{1}{2} | L \cdot S | M - \frac{1}{2}, \frac{1}{2} \rangle &= \langle M - \frac{1}{2}, \frac{1}{2} | L \cdot S | M + \frac{1}{2}, -\frac{1}{2} \rangle \\ &= \frac{1}{2} \sqrt{\langle L + M + \frac{1}{2} \rangle \langle L - M + \frac{1}{2} \rangle}. \end{aligned}\]
+% Source PDF 486
+\origpage{469}%
+In the absence of a magnetic field, the term is a doublet, the distance between the components being $\epsilon = A(L + \frac{1}{2})$; see (72.6). We take the lower of these levels as the origin of energy. Then the final formulae for the levels in the magnetic field are
+\[E = \epsilon \pm \mu_B H(L + 1) \text{ for } M = \pm(L + \frac{1}{2}),\]
+\[E^\pm = \frac{1}{2}\epsilon + \mu_B H M \pm \sqrt{[(\epsilon^2 + \mu_B^2 H^2) + \mu_B H M \epsilon](2L + 1)},\]
+\[M = L - \frac{1}{2}, \dots, -L + \frac{1}{2}.\]
+For $\mu_B H / \epsilon \ll 1$ we have
+\[E^- = \epsilon + \mu_B H M \cdot 2(L + 1)/(2L + 1), \quad E^+ = \mu_B H M \cdot 2L/(2L + 1),\]
+in accordance with formulae (113.6), (113.7) (in which we must put $S = \frac{1}{2}$, $J = L \pm \frac{1}{2}$). For $\mu_B H / \epsilon \gg 1$ we have
+\[E^\pm = \mu_B H (M \pm \frac{1}{2}) + \frac{1}{2}\epsilon \pm \frac{M\epsilon}{2L + 1},\]
+in accordance with (113.14).
+
+\problem Determine the Zeeman splitting for the terms of a diatomic molecule in case \emph{a}.
+
+\solution The magnetic moment arising from the motion of the nuclei is very small in comparison with the magnetic moment of the electrons. Hence the perturbation due to the magnetic field can be written for the molecule as for a system of electrons, i.e.~in the form used previously: $\hat{V} = \mu_B H \cdot (\hat{L} + 2\hat{S})$, where $L$, $S$ are the electron orbital and spin angular momenta.
+
+Averaging the perturbation with respect to the electron state, we have in case \emph{a}
+\[\mu_B H n_z(\Lambda + 2\Sigma) = \mu_B H n_z(2\Omega - \Lambda).\]
+The mean value of $n_z$ with respect to the rotation of the molecule is the $d$-agonal matrix element
+\[\langle JM | n_z | JM \rangle = \Omega M / J(J + 1),\]
+where $M \equiv M_J$; the matrix element is calculated from the reduced matrix element given by (87.4) with $J$ and $\Omega$ in place of $K$ and $\Lambda$. Thus the required splitting is
+\[\Delta E = \mu_B H M \frac{\Omega(2\Omega - \Lambda)}{J(J + 1)}.\]
+\problem The same as Problem 2, but for case \emph{b}.
+
+\solution The diagonal matrix elements $\langle \Lambda K J | V | \Lambda K J \rangle$ which determine the required splitting could be calculated from the general rules given in \S{}87. However, it is simpler and more comprehensible to perform the calculation as follows. Averaging the perturbation operator with respect to the orbital and electron states, we obtain
+\[\mu_B H (\Lambda n_z + 2\hat{S}_z)\]
+(the spin operator is unaffected by this averaging). Next, we average with respect to rotation of the molecule; the mean value of $n_z$ is given by formula (87.4), and so we have
+\[\mu_B H [(\Lambda^2 / K(K + 1)) \hat{K}_z + 2\hat{S}_z].\]
+Lastly, we average with respect to the spin wave function; after the whole averaging, the mean values of the vectors must be directed parallel to the total angular momentum $J$, which is the only conserved vector. Hence we have (cf.~(113.5))
+\[\frac{\mu_B H}{J(J + 1)} \left[ \frac{\Lambda^2}{K(K + 1)} K \cdot J + 2S \cdot J \right] M\]
+% Source PDF 487
+\origpage{470}%
+($M \equiv M_J$), or finally
+\[\begin{gathered} \Delta E = \frac{\mu_B}{J(J+1)} \left\{ \frac{\Lambda^2}{2K(K+1)} [J(J+1) + K(K+1) - S(S+1)] + \right. \\ \left. + [J(J+1) - K(K+1) + S(S+1)] \right\} H.H. \end{gathered}\]
+\problem A diamagnetic atom is in an external magnetic field. Determine the strength of the induced magnetic field at the centre of the atom.
+
+\solution For $S = L = 0$ the Hamiltonian contains no perturbation linear in the field, and so the wave function of the atom involves no correction of the first order with respect to the magnetic field. The change $j'$ in the electron current in the atom induced by the external magnetic field is due (again in the first approximation with respect to $H$) only to the addition of the term ($|e|/mc$) $\mathbf{A}$ to the electron velocity operator. We therefore have\fn{This expression corresponds to the Larmor precession of the electron envelope of the atom round the direction of the external magnetic field; see \emph{Fields}, \S{}45.}
+\[j' = -\rho(e^2/mc)\mathbf{A} = -\rho(e^2/2mc)\mathbf{H} \times \mathbf{r},\tag{1}\]
+where $\rho$ is the electron density in the atom. The magnetic field produced at the centre of the atom by this additional current is
+\[H_{\text{ind}} = -\frac{1}{c} \int \frac{j' \times \mathbf{r}}{r^3} \dd V;\]
+cf.~(121.8). Substituting (1) and averaging in the integrand over the directions of $\mathbf{r}$, we obtain
+\[\begin{gathered} H_{\text{ind}} = -\frac{e^2}{3mc^2} H \int \frac{\rho}{r} \dd V \\ = \frac{e}{3mc^2} \phi_e(0) H, \end{gathered}\tag{2}\]
+where $\phi_e(0)$ is the potential of the field at the centre of the atom due to its electron envelope.
+
+In the Thomas-Fermi model $\phi_e(0) = -1.80 Z^{4/3} me^3 / \hbar^2$ (see (70.8)), so that
+\[\begin{gathered} H_{\text{ind}} = -0.60(e^2/\hbar c)^2 Z^{4/3} H \\ = -3.2 \times 10^{-5} Z^{4/3} H, \end{gathered}\]
+\section{Spin in a variable magnetic field}
+
+Let us consider an electrically neutral particle having a magnetic moment, and situated in a magnetic field which is uniform but varies with time. We may have in mind either an elementary particle (a neutron) or a complex one (an atom). The magnetic field is supposed so weak that the magnetic energy of the particle in the field is small compared with the intervals between its energy levels. Then we can consider the motion of the particle as a whole, its internal state being given.
+
+Let $\hat{s}$ be the operator of the ``intrinsic'' angular momentum of the particle---the spin of an elementary particle, or the total angular momentum $\mathbf{J}$ for an atom. The magnetic moment operator can be represented in the form (111.1). The Hamiltonian for the motion of a neutral particle as a whole can be written
+\[\hat{H} = -(\mu/s)\hat{s} \cdot \mathbf{H};\tag{114.1}\]
+% Source PDF 488
+\origpage{471}%
+here we write out only the part of the Hamiltonian that depends on the spin.
+
+In a uniform field, this operator does not contain the coordinates explicitly\fn{These arguments can also be applied to the case where any particle (charged or not) moves in a non-uniform magnetic field, if its motion can be regarded as quasi-classical. The magnetic field, which varies as the particle moves along its path, can then be regarded simply as a function of time, and we can apply the same equations to the variation of the spin wave function.}. Hence the wave function of the particle falls into a product of a coordinate and a spin function. Of these, the former is simply the wave function of free motion; in what follows, we shall be interested only in the spin part. We shall show that the problem of a particle with any angular momentum $s$ can be reduced to the simpler problem of the motion of a particle of spin $\frac{1}{2}$ (E. Majorana). To do this, it is sufficient to use the method which we have already employed in \S{}57. That is, instead of one particle of spin $s$, we can formally introduce a system of $2s$ ``particles'' of spin $\frac{1}{2}$. The operator $\hat{s}$ is then represented as a sum $\sum \hat{s}_a$ of the spin operators of these ``particles'', and the wave function as a product of $2s$ spinors of rank one. The Hamiltonian (114.1) then falls into the sum of $2s$ independent Hamiltonians:
+\[\hat{H} = \sum_a \hat{H}_a, \quad \hat{H}_a = -(\mu/s) \hat{H} \cdot \hat{s}_a,\tag{114.2}\]
+so that the motion of each of the $2s$ ``particles'' is determined independently of the others. When this has been done, we need only reintroduce the components of an arbitrary symmetrical spinor of rank $2s$ in place of the products of components of $2s$ spinors of rank one.
+
+\problems
+
+\problem Determine the spin wave function for a neutral particle of spin $\frac{1}{2}$, in a uniform magnetic field which is constant in direction but varies in absolute magnitude according to an arbitrary law $H = H(t)$.
+
+\solution The wave function is a spinor $\psi^\mu$ satisfying the wave equation
+\[i\hbar \partial \psi_i / \partial t = -2\mu H \cdot \hat{s} \psi_i.\tag{1}\]
+Taking the direction of the field as the $z$-axis, we can write this equation in spinor components:
+\[i\hbar \partial \psi_1 / \partial t = -\mu H \psi_1, \quad i\hbar \partial \psi_2 / \partial t = \mu H \psi_2.\]
+Hence
+\[\psi^1 = c_1 \e^{i(\mu/\hbar) \int H a t}, \quad \psi^2 = c_2 \e^{-i(\mu/\hbar) \int H a t}.\]
+The constants $c_1, c_2$ must be determined from the initial conditions and from the normalization condition $|\psi^1|^2 + |\psi^2|^2 = 1$.
+
+\problem The same as Problem 1, but for a uniform magnetic field constant in absolute magnitude, whose direction rotates uniformly, with angular velocity $\omega$, around the $z$-axis and at an angle $\theta$ to it.
+
+\solution The magnetic field has the components
+\[H_z = H \sin \theta \cos \omega t, \quad H_y = H \sin \theta \sin \omega t, \quad H_z = H \cos \theta,\]
+% Source PDF 489
+\origpage{472}%
+and from (1) we obtain the equations
+\[\dot{\psi}^1 = \ii \omega_H(\psi^1 \cos \theta + \psi^2 \e^{-\ii \omega_H t} \sin \theta),\]
+\[\dot{\psi}^2 = \ii \omega_H(\psi^1 \e^{\ii \omega_H t} \sin \theta - \psi^2 \cos \theta),\]
+where $\omega_H = \mu H/\hbar$. The substitution $\psi^1 = \e^{-\ii \omega_H t} \phi^1$, $\psi^2 = \e^{\ii \omega_H t} \phi^2$ converts these equations into linear equations with constant coefficients, whose solution gives
+\[\psi^1 = \e^{-\ii \omega_H/2} (c_1 \e^{i\Omega_H/2} + c_2 \e^{-i\Omega_H/2}),\]
+\[\psi^2 = 2\omega_H \e^{\ii \omega_H/2} \sin \theta \left[ \frac{c_1}{\Omega + \omega + 2\omega_H \cos \theta} \e^{i\Omega_H/2} - \frac{c_2}{\Omega - \omega - 2\omega_H \cos \theta} \e^{-i\Omega_H/2} \right],\]
+where
+\[\Omega = \sqrt{(\omega + 2\omega_H \cos \theta)^2 + 4\omega_H^2 \sin^2 \theta}.\]
+\section{The current density in a magnetic field}
+
+We shall now derive the quantum-mechanical expression for the current density when a charged particle moves in a magnetic field.
+
+We start from the formula\fn{In this section, $\mathbf{j}$ denotes the electric current density, i.e.~the particle flux density multiplied by the particle charge $e$.}
+\[\delta H = -(1/c) \int \mathbf{j} \cdot \delta \mathbf{A} \dd V;\tag{115.1}\]
+this determines the change in the Hamilton's function of charges distributed in space when the vector potential is varied.\fn{Lagrange's function for a charge in a magnetic field contains a term $e\mathbf{v} \cdot \mathbf{A}/c$, or, if the charge is distributed in space, $(1/c) \int \mathbf{j} \cdot \mathbf{A} \dd V$.
+The change in the Lagrange's function when $\mathbf{A}$ is varied is therefore
+\[\delta L = (1/c) \int \mathbf{j} \cdot \delta \mathbf{A} \dd V.\]
+An infinitely small change in Hamilton's function is, however, equal to the change in Lagrange's function, taken with the opposite sign (see \emph{Mechanics}, \S{}40).} In quantum mechanics this formula must be applied to the mean value of the Hamiltonian of the charged particle:
+\[H = \int \Psi^* [(\hat{\mathbf{p}} - e\mathbf{A}/c)^2/2m - (\mu/s)H \cdot \hat{\mathbf{s}}] \Psi \dd V.\tag{115.2}\]
+Effecting the variation and bearing in mind that $\delta H = \nabla\times  \delta \mathbf{A}$, we find
+\[\delta H = \int \Psi^* \left[ -\frac{e}{2mc} (\hat{\mathbf{p}} \cdot \delta \mathbf{A} + \delta \mathbf{A} \cdot \hat{\mathbf{p}}) + \frac{e^2}{mc^2} \mathbf{A} \cdot \delta \mathbf{A} \right] \Psi \dd V - (\mu/s) \int \nabla\times  \delta \mathbf{A} \cdot \Psi^* \hat{\mathbf{s}} \Psi \dd V.\tag{115.3}\]
+The term in $\hat{\mathbf{p}} \cdot \delta \mathbf{A}$ is transformed by integration by parts:
+\[\begin{aligned} \int \Psi^* \hat{\mathbf{p}} \cdot \delta \mathbf{A} \Psi \dd V &= -i\hbar \int \Psi^* \nabla (\delta \mathbf{A} \cdot \Psi) \dd V \\ &= i\hbar \int \delta \mathbf{A} \cdot \Psi \nabla \Psi^* \dd V \end{aligned}\]
+% Source PDF 490
+\origpage{473}%
+(the integral over an infinitely distant surface vanishing in the usual way). The integration by parts is also used in the last term in (115.3), together with the well-known formula of vector analysis
+\[\mathbf{a} \cdot \nabla\times  \mathbf{b} = -\nabla\cdot (\mathbf{a} \times \mathbf{b}) + \mathbf{b} \cdot \nabla\times  \mathbf{a}.\]
+The integral of the div term vanishes, so that we have
+\[\int \Psi^* \hat{\mathbf{s}} \Psi \cdot \nabla\times  \delta \mathbf{A} \, \dd V = \int \delta \mathbf{A} \cdot \nabla\times (\Psi^* \hat{\mathbf{s}} \Psi) \, \dd V.\]
+The final result is
+\[\begin{aligned} \delta \hat{\mathbf{H}} = & -\frac{ie\hbar}{2mc} \int \delta \mathbf{A} \cdot (\Psi \nabla \Psi^* - \Psi^* \nabla \Psi) \, \dd V + \frac{e^2}{mc^2} \int \mathbf{A} \cdot \delta \mathbf{A} \Psi \Psi^* \, \dd V - \\ & -(\mu/s) \int \delta \mathbf{A} \cdot \nabla\times (\Psi^* \hat{\mathbf{s}} \Psi) \, \dd V. \end{aligned}\]
+Comparing this expression with (115.1), we find the following expression for the current density:
+\[\mathbf{j} = \frac{ie\hbar}{2m} [(\nabla \Psi^*) \Psi - \Psi^* \nabla \Psi] - \frac{e^2}{mc} \mathbf{A} \Psi^* \Psi + (\mu/s) c \nabla\times (\Psi^* \hat{\mathbf{s}} \Psi).\tag{115.4}\]
+We emphasize that, though this expression contains the vector potential explicitly, it is nevertheless one-valued, as it should be. This is easily seen by direct calculation, recalling that the transformation (111.8) of the vector potential must be accompanied by the transformation (111.9) of the wave function.
+
+It is also easy to verify that the current (115.4) and the charge density $\rho = e|\Psi|^2$ satisfy, as they should, the continuity equation
+\[\partial \rho / \partial t + \nabla\cdot \mathbf{j} = 0.\]
+The last term in (115.4) gives the contribution of the magnetic moment of the particle to the current density. It is $c \nabla\times  \mathbf{m}$, where
+\[\mathbf{m} = (\mu/s) \Psi^* \hat{\mathbf{s}} \Psi = \Psi^* \hat{\bm{\mu}} \Psi\tag{115.5}\]
+is the spatial density of the magnetic moment.
+
+The expression (115.4) is the mean value of the current. It may be regarded as a diagonal matrix element of the current density operator $\hat{\mathbf{j}}$. This operator is most simply written in the second quantization form, with $\Psi$ and $\Psi^*$ replaced by operators $\Psi$ and $\Psi^+$ (and, according to the general rule, with $\Psi^+$ on the left of $\Psi$ in each term). The non-diagonal matrix elements of this operator can be determined also:
+\[\begin{aligned} \mathbf{j}_{nm} = & \frac{ie\hbar}{2m} [(\nabla \Psi_n^*) \Psi_m - \Psi_n^* \nabla \Psi_m] - \frac{e^2}{mc} \mathbf{A} \Psi_n^* \Psi_m + \\ & + (\mu/s) c \nabla\times (\Psi_n^* \hat{\mathbf{s}} \Psi_m) \quad (115.6) \end{aligned}\]
