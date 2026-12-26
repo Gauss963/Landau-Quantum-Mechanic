@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (0,4.3)--(0,0)--(8.34,0)node[right] {$E$};
+\node[left] at (0,2.12) {$\sigma_e$};
+\draw[track] (1.4,3.95)..controls (1.48,4.03) and (1.56,4.05)..(1.66,4.05);
+\foreach \a/\b in {1.66/3.43,3.43/4.7,4.7/5.52,5.52/5.98,5.98/6.23,6.23/6.39,6.39/6.5}{
+ \draw[track] (\a,4.05)..controls ({.78*\a+.22*\b},4.05) and ({.72*\a+.28*\b},0)..({.5*(\a+\b)},0)
+ ..controls ({.28*\a+.72*\b},0) and ({.22*\a+.78*\b},4.05)..(\b,4.05);}
+\draw[FieldTeal,thick] (6.53,1.63)--(8.23,1.63);
+\draw[guide,ForceRed] (6.53,4.22)--(6.53,0) node[below] {$E_t$};
+\end{tikzpicture}%

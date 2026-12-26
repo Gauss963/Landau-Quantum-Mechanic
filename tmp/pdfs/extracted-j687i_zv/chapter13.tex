@@ -1,0 +1,702 @@
+% Source PDF 415
+\chapter{Polyatomic Molecules}
+\origpage{398}%
+\section{The classification of molecular vibrations}
+
+In its applications to polyatomic molecules, group theory first of all resolves the problem of the classification of their electron terms, i.e.~of the energy levels for a given situation of the nuclei. They are classified according to the irreducible representations of the point symmetry group appropriate to the configuration of the nuclei. Here, however, we must emphasize what is really obvious, that the classification thus obtained belongs to the definite nuclear configuration considered, since the symmetry is in general destroyed when the nuclei are displaced. We usually discuss the configuration corresponding to the equilibrium position of the nuclei. In this case the classification continues to possess a certain amount of meaning even when the nuclei execute small vibrations, but of course becomes meaningless when the vibrations can no longer be regarded as small.
+
+In the diatomic molecule this question did not arise, since its axial symmetry is of course preserved under any displacement of the nuclei. A similar situation occurs for triatomic molecules also. The three nuclei always lie in a plane, which is a plane of symmetry of the molecule. Hence the classification of the electron terms of the triatomic molecule with respect to this plane (wave functions symmetric or antisymmetric with respect to reflection in the plane) is always possible.
+
+For the normal electron terms of polyatomic molecules there is an empirical rule according to which, in the great majority of molecules, the wave function of the normal electron state is completely symmetrical (this rule, for diatomic molecules, has already been mentioned in \S{}78). Thus, the wave function is invariant with respect to all the elements of the symmetry group of the molecule, i.e.~it belongs to the unit irreducible representation of the group.
+
+The application of the methods of group theory is particularly significant in the investigation of molecular vibrations (E. P. Wigner 1930). Before beginning a quantum-mechanical investigation of this problem, a purely classical discussion of the vibrations of the molecule is necessary, in which it is regarded as a system of several interacting particles (the nuclei).
+
+A system of $N$ particles (not lying in a straight line) has $3N-6$ vibrational degrees of freedom; of the total number of degrees of freedom $3N$, three correspond to translational and three to rotational motion of the system as a whole (see \emph{Mechanics}, \S{}\S{}23, 24).\fn{If all the particles lie in a straight line, the number of vibrational degrees of freedom is $3N-5$; in this case, only two coordinates correspond to rotation, since it is meaningless to speak of the rotation of a linear molecule about its axis.} The energy of a system of particles
+% Source PDF 416
+\origpage{399}%
+executing small vibrations can be written
+\[E = \frac{1}{2} \sum_{i,k} m_{ik} \dot{u}_i \dot{u}_k + \frac{1}{2} \sum_{i,k} k_{ik} u_i u_k,\tag{100.1}\]
+where $m_{ik}$, $k_{ik}$ are constant coefficients, and the $u_i$ are the components of the vector displacements of the particles from their equilibrium positions (the suffixes $i$, $k$ denumerate both the components of the vector and the particles). By a suitable linear transformation of the quantities $u_i$, we can eliminate from (100.1) the coordinates corresponding to translational motion and rotation of the system, and take the vibrational coordinates in such a way that both the quadratic forms in (100.1) are transformed into sums of squares. Normalizing these coordinates so as to make all the coefficients in the expression for the kinetic energy unity, we obtain the vibrational energy in the form
+\[E = \frac{1}{2} \sum_{i,\alpha} \dot{Q}_{\alpha i}^2 + \frac{1}{2} \sum_{\alpha} \omega_{\alpha}^2 \sum_i Q_{\alpha i}^2.\tag{100.2}\]
+The vibrational coordinates $Q_{\alpha i}$ are said to be \emph{normal}; the $\omega_{\alpha}$ are the frequencies of the corresponding independent vibrations. It may happen that the same frequency (which is then said to be \emph{multiple}) corresponds to several normal coordinates; the suffix $\alpha$ to the normal coordinate gives the number of the frequency, and the suffix $i = 1, 2, \dots, f_{\alpha}$ numbers the coordinates belonging to a given frequency ($f_{\alpha}$ being the \emph{multiplicity} of the frequency).
+
+The expression (100.2) for the energy of the molecule must be invariant with respect to symmetry transformations. This means that, under any transformation belonging to the point symmetry group of the molecule, the normal coordinates $Q_{\alpha i}$, $i = 1, 2, \dots, f_{\alpha}$ (for any given $\alpha$) are transformed into linear combinations of themselves, in such a way that the sum of the squares $\sum_i Q_{\alpha i}^2$ remains unchanged. In other words, the normal coordinates belonging to any particular eigenfrequency of the vibrations of the molecule give some irreducible representation of its symmetry group; the multiplicity of the frequency determines the dimension of the representation. The irreducibility follows from the same considerations as were given in \S{}96 for the solutions of Schrödinger's equation. The equality of the frequencies corresponding to two different irreducible representations would be an improbable coincidence. A reservation is again necessary: since the normal coordinates are by their physical nature real quantities, two complex conjugate representations correspond physically to one eigenfrequency of twice the multiplicity.
+
+These considerations enable us to carry out a classification of the eigenvibrations of a molecule without solving the complex problem of actually determining its normal coordinates. To do so, we must first find (by the method described below) the representation given by all the vibrational coordinates together, which we shall call the \emph{total vibrational} representation; this representation is reducible, and on decomposing it into irreducible parts we determine the multiplicities of the eigenfrequencies and the symmetry
+% Source PDF 417
+\origpage{400}%
+properties of the corresponding vibrations. Here it may happen that the same irreducible representation appears several times in the total representation; this means that there are several different frequencies of the same multiplicity and with vibrations of the same symmetry.
+
+To find the total vibrational representation, we start from the fact that the characters of a representation are invariant with respect to a linear transformation of the base functions. Hence they can be calculated by using as base functions not the normal coordinates, but simply the components $u_i$ of the vectors of the displacements of the nuclei from their equilibrium positions.
+
+First of all, it is evident that, to calculate the character of some element $G$ of a point group, we need consider only those nuclei which (or, more exactly, whose equilibrium positions) remain fixed under the given symmetry transformation. For if, under the rotation or reflection $G$ in question, nucleus 1 is moved to a new position, previously occupied by a similar nucleus 2, this means that under the operation $G$ a displacement of nucleus 1 is transformed into a displacement of nucleus 2. In other words, there will be no diagonal elements in the rows of the matrix $G_{ik}$ which correspond to this nucleus (i.e.~to its displacement $u_i$). The components of the displacement vector of a nucleus whose equilibrium position is not affected by the operation $G$, on the other hand, are evidently transformed into combinations of themselves, so that they may be considered independently of the displacement vectors of the remaining nuclei.
+
+Let us first consider a rotation $C(\phi)$ through an angle $\phi$ about some symmetry axis. Let $u_x, u_y, u_z$ be the components of the displacement vector of some nucleus, whose equilibrium position is on the axis, and hence is unaffected by the rotation. Under the rotation these components are transformed, like those of any ordinary (polar) vector, according to the formulae (the $x$-axis being the axis of symmetry)
+\[\begin{aligned}u'_x &= u_x \cos \phi + u_y \sin \phi, \\ u'_y &= -u_x \sin \phi + u_y \cos \phi, \\ u'_z &= u_z.\end{aligned}\]
+The character, i.e.~the sum of the diagonal terms of the transformation matrix, is $1 + 2 \cos \phi$. If altogether $N_C$ nuclei lie on the axis in question, the total character is
+\[N_C(1 + 2 \cos \phi).\tag{100.3}\]
+However, this character corresponds to the transformation of all the $3N$ displacements $u_i$; hence it is necessary to separate the part corresponding to the transformations of translation and (small) rotation of the molecule as a whole. The translation is determined by the displacement vector $U$ of the centre of mass of the molecule; the corresponding part of the character is therefore $1 + 2 \cos \phi$. The rotation of the molecule as a whole is determined
+% Source PDF 418
+\origpage{401}%
+by the vector $\delta\bm{\Omega}$ of the angle of rotation.\fn{As is well known, the angle of a small rotation can be regarded as a vector $\delta\bm{\Omega}$, whose modulus is equal to the angle of rotation and which is directed along the axis of rotation in the direction determined by the corkscrew rule. The vector $\delta\bm{\Omega}$ so defined is clearly axial.} The vector $\delta\bm{\Omega}$ is axial, but with respect to rotations of the coordinate system an axial vector behaves like a polar vector. Hence a character of $1+2 \cos \phi$ also corresponds to the vector $\delta\bm{\Omega}$. Altogether, therefore, we must subtract from (100.3) a quantity $2(1+2 \cos \phi)$. Thus we finally have the character $\chi(C)$ of the rotation $C(\phi)$ in the total vibrational representation:
+\[\chi(C) = (N_C - 2)(1+2 \cos \phi).\tag{100.4}\]
+The character of the unit element is evidently just the total number of vibrational degrees of freedom: $\chi(E) = 3N - 6$ (as is obtained from (100.4) when $N_C = N$, $\phi = 0$).
+
+In a similar manner, we calculate the character of the rotary-reflection transformation $S(\phi)$ (a rotation through an angle $\phi$ about the $z$-axis and a reflection in the $xy$-plane). Here a vector is transformed according to the formulae
+\[\begin{aligned} u'_x &= u_x \cos \phi + u_y \sin \phi, \\ u'_y &= -u_x \sin \phi + u_y \cos \phi, \\ u'_z &= -u_z, \end{aligned}\]
+to which there corresponds a character $-1+2 \cos \phi$. Hence the character of the representation given by all the $3N$ displacements $u_i$ is
+\[N_S(-1+2 \cos \phi),\tag{100.5}\]
+where $N_S$ is the number of nuclei left unmoved by the operation $S(\phi)$; this number is evidently either none or one. To the vector $\mathbf{U}$ of the displacement of the centre of mass there corresponds a character $-1+2 \cos \phi$. The vector $\delta\bm{\Omega}$ being an axial vector, is unchanged by an inversion of the coordinate system; on the other hand, the rotary-reflection transformation $S(\phi)$ can be represented in the form
+\[S(\phi) = C(\phi)\sigma_h = C(\phi)C_2I = C(\pi+\phi)I,\]
+i.e.~as a rotation through an angle $\pi+\phi$, followed by an inversion. Hence the character of the transformation $S(\phi)$ applied to the vector $\delta\bm{\Omega}$ is equal to the character of the transformation $C(\pi+\phi)$ applied to an ordinary vector, i.e.~it is $1+2 \cos(\pi+\phi) = 1-2 \cos \phi$. The sum $(-1+2 \cos \phi) + (1-2 \cos \phi) = 0$, so that we reach the conclusion that the expression (100.5) is equal to the required character $\chi(S)$ of the rotary-reflection transformation $S(\phi)$ in the total vibrational representation:
+\[\chi(S) = N_S(-1+2 \cos \phi).\tag{100.6}\]
+In particular, the character of reflection in a plane ($\phi = 0$) is $\chi(\sigma) = N_\sigma$, while that of an inversion ($\phi = \pi$) is $\chi(I) = -3N_I$.
+
+% Source PDF 419
+\origpage{402}%
+Having thus determined the characters $\chi$ of the total vibrational representation, we have only to decompose it into irreducible representations, which is done by formula (94.16) and the character tables given in \S{}95 (see the Problems at the end of the present section).
+
+To classify the vibrations of a linear molecule there is no need to have recourse to group theory. The total number of vibrational degrees of freedom is $3N-5$. Among the vibrations, we must distinguish those in which the atoms remain in a straight line, and those where this does not happen.\fn{If the molecule is symmetrical about its centre, a further characteristic of the vibrations appears; see Problem 10 at the end of this section.} The number of degrees of freedom in the motion of $N$ particles in a straight line is $N$; of these, one corresponds to the translational motion of the molecule as a whole. Hence the number of normal coordinates of the vibrations which leave the atoms in a straight line is $N-1$; in general, $N-1$ different eigenfrequencies correspond to them. The remaining $(3N-5)-(N-1) = 2N-4$ normal coordinates relate to vibrations which destroy the collinearity of the molecule; to these, there correspond $N-2$ different double frequencies (two normal coordinates, corresponding to the same vibrations in two mutually perpendicular planes, belong to each frequency).\fn{Using the notation for the irreducible representations of the group $\bm{C}_{\infty v}$ (see \S{}98), we can say that there are $N-1$ vibrations of the type $A_1$, and $N-2$ of the type $E_1$.}
+
+\problems
+
+\problem Classify the normal vibrations of the molecule $\text{NH}_3$ (an equilateral triangular pyramid, with the N atom at the vertex and the H atoms at the corners of the base; Fig.~41).
+\begin{figure}[htbp]
+  \centering\input{figures/fig041}
+  \caption{}\label{fig:41}
+\end{figure}
+\solution The point symmetry group of the molecule is $\bm{C}_{3v}$. Rotations about an axis of the third order leave only one atom (N) fixed, while reflections in planes each leave two atoms fixed (N and one H). From formulae (100.4), (100.6) we find the characters of the total vibrational representation:
+
+\[\begin{array}{ccc}\toprule
+E&2C_3&3\sigma_v\\\midrule 6&0&2\\\bottomrule\end{array}\]
+
+Decomposing this representation into irreducible parts, we find that it contains the representations $A_1$ and $E$ twice each. Thus there are two simple frequencies corresponding to vibrations of the type $A_1$, which conserve the complete symmetry of the molecule (what are called \emph{totally symmetric} vibrations), and two double frequencies with corresponding normal coordinates which are transformed into combinations of each other by the representation $E$.
+
+\problem The same as Problem 1, but for the molecule $\text{H}_2\text{O}$ (Fig.~42).
+
+\solution The symmetry group is $\bm{C}_{2v}$. The transformation $C_2$ leaves the O atom fixed; the transformation $\sigma_v$ (a reflection in the plane of the molecule) leaves all three atoms fixed;
+% Source PDF 420
+\origpage{403}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig042}
+  \caption{}\label{fig:42}
+\end{figure}
+the reflection $\sigma'_v$ leaves only the O atom fixed. The characters of the total vibrational representation are
+
+\[\begin{array}{cccc}\toprule
+E&C_2&\sigma_v&\sigma'_v\\\midrule 3&1&3&1\\\bottomrule\end{array}\]
+
+This representation divides into the irreducible representations $2A_1$, $1B_1$, i.e.~there are two totally symmetric vibrations and one with the symmetry given by the representation $B_1$; all the frequencies are simple. Fig.~42 shows the corresponding normal vibrations.
+
+\problem The same as Problem 1, but for the molecule $\text{CHCl}_3$ (Fig.~43a).
+
+\solution The symmetry group of the molecule is $\bm{C}_{3v}$. By the same method we find that there are three totally symmetric vibrations $A_1$ and three double vibrations of the type $E$.
+
+\problem The same as Problem 1, but for the molecule $\text{CH}_4$ (the C atom is at the centre of a tetrahedron with the H atoms at the vertices; Fig.~43b).
+
+\solution The symmetry of the molecule is $\bm{T}_d$. The vibrations are $1A_1$, $1E$, $2F_2$.
+
+\problem The same as Problem 1, but for the molecule $\text{C}_6\text{H}_6$ (Fig.~43c).
+
+\solution The symmetry of the molecule is $\bm{D}_{6h}$. The vibrations are $2A_{1g}$, $1A_{2g}$, $1A_{2u}$, $1B_{1g}$, $1B_{1u}$, $1B_{2g}$, $3B_{2u}$, $1E_{1g}$, $3E_{1u}$, $4E_{2g}$, $2E_{2u}$.
+
+\problem The same as Problem 1, but for the molecule $\text{OsF}_8$ (the Os atom is at the centre of a cube with the F atoms at the vertices; Fig.~43d).
+
+\solution The symmetry of the molecule is $\bm{O}_h$. The vibrations are $1A_{1g}$, $1A_{2u}$, $1E_g$, $1E_u$, $2F_{1u}$, $2F_{2g}$, $1F_{2u}$.
+
+\problem The same as Problem 1, but for the molecule $\text{UF}_6$ (the U atom is at the centre of an octahedron with the F atoms at the vertices; Fig.~43e).
+
+\solution The symmetry of the molecule is $\bm{O}_h$. The vibrations are $1A_{1g}$, $1E_g$, $2F_{1u}$, $1F_{2g}$, $1F_{2u}$.
+
+% Source PDF 421
+\origpage{404}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig043}
+  \caption{}\label{fig:43}
+\end{figure}
+\problem The same as Problem 1, but for the molecule $\mathrm{C}_2\mathrm{H}_6$ (Fig.~43f).
+
+\solution The symmetry of the molecule is $\bm{D}_{3d}$. The vibrations are $3A_{1g}$, $1A_{1u}$, $2A_{2u}$, $3E_g$, $3E_u$.
+
+\problem The same as Problem 1, but for the molecule $\mathrm{C}_2\mathrm{H}_4$ (Fig.~43g; all the atoms are coplanar).
+
+\solution The symmetry of the molecule is $\bm{D}_{2h}$. The vibrations are $3A_{1g}$, $1A_{1u}$, $2B_{1g}$, $1B_{1u}$, $2B_{3u}$, $1B_{2g}$, $2B_{2u}$; the axes of coordinates are taken as shown in the figure.
+
+\problem The same as Problem 1, but for a linear molecule of $N$ atoms symmetrical about its centre.
+
+\solution To the classification of the vibrations of a linear molecule considered in the text, we must add the classification from the behaviour with respect to inversion in the centre. There are two distinct cases, according as $N$ is even or odd.
+
+If $N$ is even ($N = 2p$), there is no atom at the centre of the molecule. On giving to the $p$ atoms in one half of the molecule independent displacements along the line, and to the remaining $p$ atoms equal and opposite displacements, we find that $p$ of the vibrations leaving the atoms in line are symmetrical with respect to the centre, while the remaining $(2p-1)-p = p-1$ vibrations of this type are antisymmetrical. Next, $p$ atoms have $2p$ degrees of freedom for motions in which the atoms do not remain in line. On giving equal and opposite displacements to symmetrically placed atoms, we should obtain $2p$ symmetrical vibrations; of these, however, the two corresponding to a rotation of the molecule must be removed. Thus there are $p-1$ double frequencies of vibrations which bring the atoms out of line and are symmetrical about the centre, and the same number $[(2p-2)-(p-1) = p-1]$ which are antisymmetrical. Using the notation for the irreducible representations of the group $\bm{D}_{\infty h}$ (see
+% Source PDF 422
+\origpage{405}%
+the end of \S{}98), we can say that there are $p$ vibrations of the type $A_{1g}$ and $p-1$ of the types $A_{1u}$, $E_{1g}$, $E_{1u}$.
+
+If $N$ is odd ($N = 2p+1$), similar arguments show that there are $p$ vibrations of each of the types $A_{1g}$, $A_{1u}$, $E_{1u}$ and $p-1$ of the type $E_{1g}$.
+
+\section{Vibrational energy levels}
+
+From the viewpoint of quantum mechanics, the vibrational energy of a molecule is determined by the eigenvalues of the Hamiltonian
+\[\hat H^{(v)} = \frac{1}{2} \sum_{\alpha} \sum_{i=1}^{f_{\alpha}} (\hat{P}_{\alpha i}^2 + \omega_{\alpha}^2 Q_{\alpha i}^2),\tag{101.1}\]
+where $\hat{P}_{\alpha i} = -\ii \hbar\partial/\partial Q_{\alpha i}$ are the momentum operators corresponding to the normal coordinates $Q_{\alpha i}$. Since this Hamiltonian falls into the sum of independent terms $(\hat{P}_{\alpha i}^2 + \omega_{\alpha}^2 Q_{\alpha i}^2)$, the energy levels are given by the sums
+\[E^{(v)} = \hbar \sum_{\alpha} \omega_{\alpha} \sum_i (v_{\alpha i} + \frac{1}{2}) = \sum_{\alpha} \hbar \omega_{\alpha} (v_{\alpha} + \frac{1}{2} f_{\alpha}),\tag{101.2}\]
+where $v_{\alpha} = \sum v_{\alpha i}$, and $f_{\alpha}$ is the multiplicity of the frequency $\omega_{\alpha}$. The wave functions are given by the products of the corresponding wave functions for linear harmonic oscillators:
+\[\psi = \prod_{\alpha} \psi_{\alpha},\tag{101.3}\]
+\[\text{where } \psi_{\alpha} = \text{constant} \times \exp\{-\frac{1}{2} c_{\alpha}^2 \sum_i Q_{\alpha i}^2\} \prod_i H_{v_{\alpha i}}(c_{\alpha} Q_{\alpha i}),\tag{101.4}\]
+where $H_v$ denotes the Hermite polynomial of order $v$, and $c_{\alpha} = \sqrt{(\omega_{\alpha}/\hbar)}$. If there are multiple frequencies among the $\omega_{\alpha}$, the vibrational energy levels are in general degenerate. The energy (101.2) depends only on the sums $v_{\alpha} = \sum v_{\alpha i}$. Hence the degree of degeneracy of the level is equal to the number of ways of forming the given set of numbers $v_{\alpha}$ from the $v_{\alpha i}$. For a single number $v_{\alpha}$ it is\fn{This is the number of ways in which $v_{\alpha}$ balls can be distributed among $f_{\alpha}$ urns.}
+\[(v_{\alpha} + f_{\alpha} - 1)! / v_{\alpha}! (f_{\alpha} - 1)!.\]
+Hence the total degree of degeneracy is
+\[\prod_{\alpha} \frac{(v_{\alpha} + f_{\alpha} - 1)!}{v_{\alpha}! (f_{\alpha} - 1)!}.\tag{101.5}\]
+For double frequencies, the factors in this product are $v_{\alpha} + 1$, while for triple frequencies they are $\frac{1}{2}(v_{\alpha} + 1)(v_{\alpha} + 2)$.
+
+It must be borne in mind that this degeneracy occurs only so long as we consider purely harmonic vibrations. When terms of higher order in the normal coordinates are taken into account in the Hamiltonian (\emph{anharmonic} vibrations), the degeneracy is in general removed, though not completely (see \S{}104 for a further discussion of this point).
+
+% Source PDF 423
+\origpage{406}%
+The wave functions (101.3) belonging to the same degenerate vibrational term give some representation (in general reducible) of the symmetry group of the molecule. The functions belonging to different frequencies are transformed independently of one another. Hence the representation given by all the functions (101.3) is the product of the representations given by the functions (101.4), so that we need consider only the latter.
+
+The exponential factor in (101.4) is invariant with respect to all the symmetry transformations. In the Hermite polynomials, the terms of any given degree are transformed only into similar terms; a symmetry transformation evidently does not change the degree of any term. Since, on the other hand, each Hermite polynomial is completely determined by its highest term, it follows that it is sufficient to consider only the highest term, writing
+\[\prod_{i=1}^{f_\alpha} H_{v_{\alpha i}}(c_\alpha Q_{\alpha i}) = \text{constant} \times Q_{\alpha 1}^{v_{\alpha 1}} Q_{\alpha 2}^{v_{\alpha 2}}\dots Q_{\alpha f_\alpha}^{v_{\alpha f_\alpha}} + \text{terms of lower degree.}\]
+The functions for which the sum $v_\alpha = \sum v_{\alpha i}$ has the same value belong to the same term. Thus we have a representation given by the products of $v_\alpha$ quantities $Q_{\alpha i}$; this is just the symmetric product (see \S{}94) of the irreducible representation given by the $Q_{\alpha i}$ with itself $v_\alpha$ times (L. Tisza 1933).
+
+For one-dimensional representations, the finding of the characters of their symmetric products with themselves $v$ times is trivial:\fn{We use the notation $\chi_v(G)$ in place of the cumbersome $[\chi^v](G)$.}
+\[\chi_v(G) = [\chi(G)]^v.\]
+For two- and three-dimensional representations it is convenient to use the following mathematical device.\fn{It was applied to this problem by A. S. Kompaneets (1940).} The sum of the squared base functions of an irreducible representation is invariant with respect to all symmetry transformations. Hence we can formally regard these functions as the components of a vector in two or three dimensions, and the symmetry transformations as some rotations (or reflections) applied to these vectors. We emphasize that there is in general no relation between these rotations and reflections and the actual symmetry transformations, the former depending (for any given element $G$ of the group) also on the particular representation considered.
+
+Let us consider two-dimensional representations more closely. Let $\chi(G)$ be the character of some element of the group in the two-dimensional representation concerned, with $\chi(G) \neq 0$. The sum of the diagonal elements of the transformation matrix for the components $x, y$ of a two-dimensional vector on rotation through an angle $\phi$ in a plane is $2 \cos \phi$. Putting
+\[2 \cos \phi = \chi(G),\tag{101.6}\]
+we find the angle of the rotation which formally corresponds to the element
+% Source PDF 424
+\origpage{407}%
+$G$ in the irreducible representation considered. The symmetric product of the representation with itself $v$ times is the representation whose basis is formed by the $v+1$ quantities $x^v$, $x^{v-1}y$, ..., $y^v$. The characters of this representation are\fn{For purposes of calculation it is convenient to take the base functions in the form
+\[(x+\ii y)^v, (x+\ii y)^{v-1}(x-\ii y), \dots, (x-\ii y)^v;\]
+the matrix of the rotation is then diagonal, and the sum of the diagonal elements takes the form
+\[\e^{\ii v\phi} + \e^{\ii (v-2)\phi} + \dots + \e^{-\ii v\phi}.\]}
+\[\chi_v(G) = \sin(v+1)\phi/\sin\phi.\tag{101.7}\]
+The case where $\chi(G) = 0$ requires special consideration, since a zero character corresponds both to a rotation through $\frac{1}{2}\pi$ and to a reflection. If $\chi(G^2) = -2$, we have a rotation through $\frac{1}{2}\pi$, and for $\chi_v(G)$ we obtain
+\[\chi_v(G) = -\frac{1}{2}(-1)^{v/2}[1 + (-1)^v].\tag{101.8}\]
+If $\chi(G^2) = 2$, on the other hand, $\chi(G)$ must be regarded as the character of a reflection (i.e.~a transformation $x \rightarrow x, y \rightarrow -y$); then
+\[\chi_v(G) = \frac{1}{2}[1 + (-1)^v].\tag{101.9}\]
+We can similarly obtain the formulae for the symmetric products of three-dimensional representations. The finding of the rotation or reflection which formally corresponds to an element of the group in a given representation is easily accomplished with the aid of Table 7 (\S{}95). This is the transformation which corresponds to the given $\chi(G)$ in that isomorphous group in which the coordinates are transformed by the representation in question. Thus, for the representation $F_1$ of the groups $\bm{O}$ and $\bm{T}_d$ we must take a transformation from the group $\bm{O}$, but for the representation $F_2$ we must take one from the group $\bm{T}_d$. We shall not pause here to derive the corresponding formulae for the characters $\chi_v(G)$.
+
+\section{Stability of symmetrical configurations of the molecule}
+
+For a symmetrical position of the nuclei, an electron term of the molecule may be degenerate, if there are among the irreducible representations of the symmetry group one or more whose dimensions exceed unity. We may ask whether such a symmetrical configuration is a stable equilibrium configuration of the molecule. Here we shall neglect the effect of spin (if any), which is usually insignificant in polyatomic molecules. The degeneracy of the electron terms of which we shall speak is therefore only the orbital degeneracy, and is unrelated to the spin.
+
+If the configuration in question is stable, the energy of the molecule as a function of the distances between the nuclei must be a minimum for the given position of the nuclei. This means that the change in the energy due to a small displacement of the nuclei must contain no terms linear in the displacements.
+
+% Source PDF 425
+\origpage{408}%
+Let $\hat{H}$ be the Hamiltonian of the electron state of the molecule, the distances between the nuclei being regarded as parameters. We denote by $\hat{H}_0$ the value of this Hamiltonian for the symmetrical configuration considered. The quantities defining the small displacements of the nuclei can be taken as the normal vibrational coordinates $Q_{\alpha i}$. The expansion of $\hat{H}$ in powers of the $Q_{\alpha i}$ is of the form
+\[\hat{H} = \hat{H}_0 + \sum_{\alpha, i} V_{\alpha i} Q_{\alpha i} + \sum_{\alpha, \beta, i, k} W_{\alpha i, \beta k} Q_{\alpha i} Q_{\beta k} + \dots\tag{102.1}\]
+The expansion coefficients $V$, $W$, ... are functions only of the coordinates of the electrons. Under a symmetry transformation, the quantities $Q_{\alpha i}$ are transformed into combinations of one another, and the sums in (102.1) are changed into other sums of the same form. Hence we can formally regard the symmetry transformation as a transformation of the coefficients in these sums, the $Q_{\alpha i}$ remaining unchanged. Here, in particular, the coefficients $V_{\alpha i}$ (for any given $\alpha$) will be transformed by the same representation of the symmetry group as the corresponding coordinates $Q_{\alpha i}$. This follows at once from the fact that, by virtue of the invariance of the Hamiltonian under all symmetry transformations, the group of terms of any given order in its expansion must be invariant also, and in particular the linear terms must be invariant.\fn{Strictly speaking, the quantities $V_{\alpha i}$ must be transformed by the representation which is the complex conjugate of that by which the $Q_{\alpha i}$ are transformed. However, as we have already pointed out, if two complex conjugate representations are not the same, they must physically be considered together as one representation of twice the dimension. The above remark is therefore unimportant.}
+
+Let us consider some electron term $E_0$ which is degenerate in the symmetrical configuration. A displacement of the nuclei which destroys the symmetry of the molecule generally results in a splitting of the term. The amount of the splitting is determined, as far as terms of the first order in the displacements of the nuclei, by the secular equation form.\textsuperscript{3}d from the matrix elements of the linear term in the expansion (102.1),
+\[V_{\rho\sigma} = \sum_{\alpha, i} Q_{\alpha i} \int \psi_{\rho} V_{\alpha i} \psi_{\sigma} \dd q,\tag{102.2}\]
+where $\psi_{\rho}$, $\psi_{\sigma}$ are the wave functions of electron states belonging to the degenerate term in question (and are chosen to be real). The stability of the symmetrical configuration requires that the splitting linear in $Q$ should be zero, i.e.~all the roots of the secular equation must vanish identically. This means that the matrix $V_{\rho\sigma}$ must itself be zero. Here, of course, we must consider only those normal vibrations which destroy the symmetry of the molecule, i.e.~we must omit the totally symmetric vibrations (which correspond to the unit representation of the group).
+
+Since the $Q_{\alpha i}$ are arbitrary, the matrix elements (102.2) vanish only if all the integrals
+\[\int \psi_{\rho} V_{\alpha i} \psi_{\sigma} \dd q\tag{102.3}\]
+% Source PDF 426
+\origpage{409}%
+vanish. Let $D^{(\mathrm{el})}$ be the irreducible representation by which the electron wave functions $\psi_\rho$ are transformed, and $D_\alpha$ the same for the quantities $V_{\alpha i}$; as we have already remarked, the representations $D_\alpha$ are those by which the corresponding normal coordinates $Q_{\alpha i}$ are transformed. According to the results of \S{}97, the integrals (102.3) will be non-zero if the product $[D^{(\mathrm{el})2}] \times D_\alpha$ contains the unit representation or, what is the same thing, if $[D^{(\mathrm{el})2}]$ contains $D_\alpha$. Otherwise all the integrals vanish.
+
+Thus a symmetrical configuration is stable if the representation $[D^{(\mathrm{el})2}]$ does not contain any (except the unit representation) of the irreducible representations $D_\alpha$ which characterize the vibrations of the molecule. This condition is always satisfied for non-degenerate electron states, since the symmetric product of a one-dimensional representation with itself is the unit representation.
+
+Let us consider, for instance, a molecule of the type $\text{CH}_4$, in which one atom (C) is at the centre of a tetrahedron, with four atoms (H) at the vertices. This configuration has the symmetry $\bm{T}_d$. The degenerate electron terms correspond to the representations $E, F_1, F_2$ of this group. The molecule has one normal vibration $A_1$ (a totally symmetric vibration), one double vibration $E$, and two triple vibrations $F_2$ (see \S{}100, Problem 4). The symmetric products of the representations $E, F_1, F_2$ with themselves are
+\[[E^2] = A_1 + E, \quad [F_1^2] = [F_2^2] = A_1 + E + F_2.\]
+We see that each of these contains at least one of the representations $E, F_2$, and hence the tetrahedral configuration considered is unstable when there are degenerate electron states.
+
+This result constitutes a general rule, the \emph{Jahn--Teller theorem} (H. A. Jahn and E. Teller 1937): when there is a degenerate electron state, any symmetrical position of the nuclei (except when they are collinear) is unstable. As a result of this instability, the nuclei move in such a way that the symmetry of their configuration is destroyed, the degeneracy of the term being completely removed. In particular, we can say that the normal electron term of a symmetrical (non-linear) molecule can only be non-degenerate.\fn{The physical idea of destruction of symmetry in an electron state that is degenerate because of the same symmetry is due to L. D. Landau (1934). Jahn and Teller proved the theorem by considering all possible types of symmetrical configuration of the nuclei in the molecule and examining each one by the method given above.}
+
+As we have just mentioned, the linear molecules alone form an exception. This is easily seen, without using group theory. A displacement of a nucleus whereby it moves off the axis of the molecule is an ordinary vector with $\xi$ and $\eta$ components (the $\xi$-axis being along the axis of the molecule). We have seen in \S{}87 that such vectors have matrix elements only for transitions in which the angular momentum $\Lambda$ about the axis changes by unity. On the other hand, to a degenerate term of a linear molecule there correspond states with angular momenta $\Lambda$ and $-\Lambda$ about the axis ($\Lambda \geq 1$). A transition between them changes the angular momentum by at least 2, and therefore the
+% Source PDF 427
+\origpage{410}%
+matrix elements always vanish. Thus the linear position of the nuclei in the molecule may be stable, even if the electron state is degenerate.
+
+A constructive general proof of the theorem is based on the following consideration (E. Ruch 1957). The degeneracy of electron states due to the symmetry of the configuration of the nuclei can exist only in point symmetry groups of the molecule which include at least one rotation ($C_n$) or rotary-reflection ($S_n$) axis of order $n > 2$. Then the wave functions of mutually degenerate states (i.e.~the base functions of the corresponding representation $D^{(\mathrm{el})}$) include at least one for which the electron density $\rho = |\psi|^2 = \psi^2$ is not invariant under rotations about this axis; the electric field due to the electrons, like the electron density, will not be symmetrical about the axis. In a (non-linear) molecule, there are equivalent nuclei, not on the axis, which move to one another's positions in the rotation $C_n$ or $S_n$. Thus equivalent nuclei lie at points that are not equivalent as regards the electric field. But an equivalence of the equilibrium positions of charged particles in a field that is not required by the symmetry of the field is impossible, in the sense that it can only result from an unlikely coincidence.
+
+The systematic proof is a mathematical embodiment of this physical situation. We shall indicate the structure of the proof (E. Ruch and A. Schönhofer 1965).
+
+Let us consider (in a non-linear molecule) some nucleus $a$ that is not at the ``centre'' of the molecule (i.e.~not at the fixed point for the transformations in its symmetry group) and not on the principal axis of symmetry, if any.\fn{By the principal axis we mean (in symmetry groups other than cubic and icosahedron) the axis $C_n$ or $S_n$ with $n > 2$.} Let $\bm{H}$ be the set of all symmetry transformations of the molecule that leave the nucleus $a$ fixed; $\bm{H}$ is a sub-group of the total symmetry group $\bm{G}$ of the molecule, and may be one of the point groups $\bm{C}_1, \bm{C}_s, \bm{C}_n, \bm{C}_{nv}$. The transformations in $\bm{G}$ that are not in $\bm{H}$ move the nucleus $a$ to the positions of other equivalent nuclei $a', a'', \dots$; let $s$ be the number of nuclei in this set. It is evident that the order of the sub-group $\bm{H}$ is $g/s$, where $g$ is the order of the whole group $\bm{G}$ (i.e.~$s$ is the index of the sub-group $\bm{H}$ in the group $\bm{G}$).\fn{All the elements of the group $\bm{G}$ can be divided into $s$ cosets $\bm{H}, G'\bm{H}, G''\bm{H}, \dots$, where $G', G'', \dots$ are the elements that move the nucleus $a$ to $a', a'', \dots$.}
+
+The number $s$ is certainly at least 3, since for the existence of an irreducible representation $D^{(\mathrm{el})}$ with dimension exceeding unity it is necessary (as already mentioned) that there should be at least one axis of symmetry of higher than the second order, and the nucleus $a$ is not on this axis, by the condition stated.
+
+The representation $D^{(\mathrm{el})}$ of the group $\bm{G}$ is in general reducible with respect to the group $\bm{H}$, which has a lower symmetry. Let us suppose that its decomposition into irreducible representations of $\bm{H}$ includes a representation $d^{(\mathrm{el})}$ of dimension unity. This is given by an electron wave function $\psi$, one of the base functions of the representation $D^{(\mathrm{el})}$. Since the dimension of $d^{(\mathrm{el})}$ is unity, $\rho = \psi^2$ is invariant under all transformations in $\bm{H}$, i.e.~it gives a unit irreducible representation of this group.
+
+% Source PDF 428
+\origpage{411}%
+Such a unit representation of $\bm{H}$ can also be obtained by taking as the basis one of the displacements $Q_a$ of the atom $a$: the displacement along the position vector of the nucleus $a$ from the centre of the molecule.
+
+By applying to this displacement all the operations in the group $\bm{G}$, we obtain the basis of a representation $D_Q$ (in general reducible) of this group. Since every transformation in $\bm{G}$ that is not in $\bm{H}$ changes the displacement $Q_a$ into a displacement of one of the other $s-1$ equivalent nuclei $a', a'', \dots$, and the displacements of different nuclei are of course linearly independent, the dimension of $D_Q$ is $s$. The displacements $Q_a, Q_{a'}, \dots$ which form the basis of $D_Q$ certainly cannot correspond to either pure translation or pure rotation of the molecule as a whole: if there are three or more equivalent nuclei, radial displacements of them cannot be combined to form such displacements of the molecule.
+
+In a similar way, we can find a representation $D_\rho$ of the group $\bm{G}$ by applying all its transformations to the function $\rho = \psi^2$. The dimension of $D_\rho$ may be $s$, but may also be less, since there is no reason to suppose that all the $s$ functions $\rho, G'\rho, G''\rho, \dots$ are linearly independent. We can, however, say that the representation $D_\rho$, if not the same as $D_Q$, will always be entirely contained in $D_Q$.\fn{The significance of this statement is as follows. Let one representation (dimension $f$) of the sub-group $\bm{H}$ be given by different sets of base functions, and let one set, when all the transformations in $\bm{G}$ are applied to it, give a representation of $\bm{G}$ with dimension $sf$, where $s$ is the index of the sub-group $\bm{H}$ in the group $\bm{G}$. Then we can say that the representation of the group $\bm{G}$ obtained by the same method from any other such set of functions is either the same as the first or entirely contained in it. A rigorous proof is given by E. Ruch and A. Schönhofer, \emph{Theoretica Chimica Acta} 3, 291, 1965.} Moreover, it is not the unit representation, since $\psi^2$ is certainly not invariant with respect to the whole group $\bm{G}$; only the sum of the squares of the base functions of the irreducible representation $D^{(\mathrm{el})}$, with dimension exceeding unity, is invariant.
+
+These properties of the representations $D_Q$ and $D_\rho$ give the required result immediately: $D_Q$ is part of the total vibrational representation, and $D_\rho$ is part of the representation $[D^{(\mathrm{el})2}]$, not containing the unit representation. The fact that $D_Q$ contains $D_\rho$ therefore means that $[D^{(\mathrm{el})2}]$ contains at least one of the non-unit vibrational representations $D_\alpha$, as was to be proved.
+
+In these arguments, however, it has also been assumed that the decomposition of $D^{(\mathrm{el})}$ into irreducible representations of the sub-group $\bm{H}$ includes a representation of dimension unity. This assumption is correct in the great majority of cases. For example, it is certainly correct if $\bm{H} = \bm{C}_1, \bm{C}_s, \bm{C}_2, \bm{C}_{2v}$ (since all irreducible representations of these groups have dimension unity). It is certainly correct also if $\bm{H} = \bm{C}_n, \bm{C}_{nv}$ with $n > 2$, provided that the dimension of $D^{(\mathrm{el})}$ is odd (since the groups $\bm{C}_n$ and $\bm{C}_{nv}$ have only irreducible representations of dimension 1 or 2). An examination of the character tables of the irreducible representations of point groups shows that an exception occurs for the two-dimensional representations of the cubic groups $\bm{G} = \bm{O}, \bm{T}_d, \bm{O}_h$, with respect to the sub-groups $\bm{H} = \bm{C}_3, \bm{C}_{3v}$.
+
+Let us take the particular case of $\bm{G} = \bm{O}$ and $\bm{H} = \bm{C}_3$; this affects only
+% Source PDF 429
+\origpage{412}%
+the naming of the representations. The two electron functions $\psi_1, \psi_2$ give the representation $D^{(\mathrm{el})} = E$ of the group $\bm{O}$, and the representation $d^{(\mathrm{el})} = E$ of the sub-group $\bm{C}_3$; the representation of the latter given by the products $\psi_1^2, \psi_2^2, \psi_1 \psi_2$, is $[E^2] = A + E$. A similar representation of $\bm{C}_3$ is obtained with the three components of the vectors of any displacement $Q_a$ of the nucleus $a$ as basis. The representation $D_\rho$ of $\bm{O}$ is in this case $[D^{(\mathrm{el})2}] = A_1 + E$, and does not contain the representation $F_2$ corresponding to the vector of translation or rotation of the molecule as a whole; it contains both the unit and a non-unit representation. Hence the fact that $D_\rho$ is (for the same reasons as previously) contained in $D_Q$ (whose dimension here is $3s$) proves that in this case also the molecule is unstable.\fn{One further exceptional case comprises the four-dimensional representations of the icosahedron groups. This is treated similarly, and gives the same result.}
+
+In accordance with the remark at the beginning of this section, the whole of the above discussion has regarded the degeneracy of the electron states as being purely orbital in origin. It may be mentioned, however, that the Jahn--Teller theorem remains valid even when the spin--orbit and spin--spin interactions are taken into account, the only difference being that in (non-linear) molecules with half-integral spin the Kramers double degeneracy does not cause instability, in accordance with the general theorem proved in \S{}60. The latter case corresponds to the two-dimensional two-valued irreducible representations of the double point groups. The absence of instability in this case may be seen by the following formal argument. To determine the selection rules for matrix elements (102.3) in the case of two-valued representations $D^{(\mathrm{el})}$, we must consider the antisymmetric products $\{D^{(\mathrm{el})2}\}$, not the symmetric ones (see \S{}99). But, for every two-valued irreducible representation with dimension 2, these products are the unit representation, i.e.~they certainly do not contain representations corresponding to any vibrations of the molecule that are not totally symmetrical.
+
+\section{Quantization of the rotation of a top}
+
+The investigation of the rotational levels of a polyatomic molecule is often hampered by the necessity of considering the rotation simultaneously with the vibrations. As a preliminary example, let us consider the rotation of a molecule as a solid body, i.e.~with the atoms ``rigidly fixed'' (a \emph{top}).
+
+Let $\xi, \eta, \zeta$ be a system of coordinates with axes along the three principal axes of inertia of a top, and rotating with it. The corresponding Hamiltonian is obtained by replacing the components $J_\xi, J_\eta, J_\zeta$ of the angular momentum of the rotation, in the classical expression for the energy, by the corresponding operators:
+\[\hat{H} = \frac{1}{2}\hbar^2 \left( \frac{\hat{J}_\xi^2}{I_A} + \frac{\hat{J}_\eta^2}{I_B} + \frac{\hat{J}_\zeta^2}{I_C} \right),\tag{103.1}\]
+where $I_A, I_B, I_C$ are the principal moments of inertia of the top.
+
+% Source PDF 430
+\origpage{413}%
+The commutation rules for the operators $\hat J_\xi, \hat J_\eta, \hat J_\zeta$ of the angular momentum components in a rotating system of coordinates are not obvious, since the usual derivation of the commutation rules relates to the components $\hat J_x, \hat J_y, \hat J_z$ in a fixed system of coordinates. They are, however, easily obtained by using the formula
+\[(\hat{\mathbf J}\cdot\mathbf a)(\hat{\mathbf J}\cdot\mathbf b)-(\hat{\mathbf J}\cdot\mathbf b)(\hat{\mathbf J}\cdot\mathbf a)=-\ii\hat{\mathbf J}\cdot\mathbf a\times\mathbf b,\tag{103.2}\]
+where $\mathbf a,\mathbf b$ are any two commuting vectors which characterize the body in question. This formula is easily verified by calculating the left-hand side of the equation in the fixed system of coordinates $x, y, z$, using the general rules for the commutation of angular momentum components with one another and with the components of an arbitrary vector.
+
+Let $\mathbf a$ and $\mathbf b$ be unit vectors along the $\xi$ and $\eta$ axes. Then $\mathbf a \times\mathbf b$ is a unit vector along the $\zeta$-axis, and (103.2) gives
+\[\hat J_\xi \hat J_\eta - \hat J_\eta \hat J_\xi = -\ii \hat J_\zeta.\tag{103.3}\]
+Two other relations are obtained similarly. Thus the commutation rules for the operators of the angular momentum components in the rotating system of coordinates differ from those in the fixed system only in the sign on the right-hand side of the equation.\fn{This expresses the fact that, as regards its effect on the wave function of the top, a rotation of the system $x, y, z$ is equivalent to an opposite rotation of the system $\xi, \eta, \zeta$.} Hence it follows that all the results which we have previously obtained from the commutation rules, relating to the eigenvalues and matrix elements, hold for $\hat J_\xi, \hat J_\eta, \hat J_\zeta$ also, with the difference that all expressions must be replaced by their complex conjugates. In particular, the eigenvalues of $\hat J_\zeta$ (which will be denoted in this section by $k$, whereas the eigenvalues of $\hat J_z$ are denoted by $M$) take the values $k = -J, \dots, +J$, where $J$, an integer, is the magnitude of the angular momentum of the top.
+
+\subsection*{The spherical top}
+
+The finding of the eigenvalues of the energy of a rotating top is simplest for the case where all three principal moments of inertia of the body are equal: $I_A = I_B = I_C \equiv I$. This holds for a molecule in cases where it has the symmetry of one of the cubic point groups. The Hamiltonian (103.1) takes the form
+\[\hat H = \hbar^2 \hat{\mathbf J}^2 / 2I,\]
+and its eigenvalues are
+\[E = \hbar^2 J(J+1)/2I.\tag{103.4}\]
+Each of these energy levels is degenerate with respect to the $2J+1$ directions of the angular momentum relative to the body itself (i.e.~with respect to the values of $J_\zeta = k$).\fn{Here and subsequently we ignore the $(2J+1)$-fold degeneracy with respect to the directions of the angular momentum relative to a fixed coordinate system. This degeneracy always occurs, and is not physically important. If it is included, the total degree of degeneracy of the energy levels of a spherical top is $(2J+1)^2$.}
+
+% Source PDF 431
+\origpage{414}%
+\subsection*{The symmetrical top}
+
+There is also no difficulty in calculating the energy levels in the case where only two of the moments of inertia of the top are the same: $I_A = I_B \neq I_C$. This holds for molecules having one axis of symmetry of order above the second. The Hamiltonian (103.1) takes the form
+\[\begin{aligned} \hat{H} &= \hbar^2(\hat{J}_{\xi}^2 + \hat{J}_{\eta}^2)/2I_A + \hbar^2\hat{J}_{\zeta}^2/2I_C \\ &= \hbar^2\hat{\mathbf J}^2/2I_A + \frac{1}{2}\hbar^2\left(\frac{1}{I_C} - \frac{1}{I_A}\right)\hat{J}_{\zeta}^2. \end{aligned}\tag{103.5}\]
+Hence we see that, in a state with given values of $J$ and $k$, the energy is
+\[E = \frac{\hbar^2}{2I_A}J(J+1) + \frac{1}{2}\hbar^2\left(\frac{1}{I_C} - \frac{1}{I_A}\right)k^2,\tag{103.6}\]
+which determines the energy levels of a symmetrical top.
+
+The degeneracy with respect to values of $k$ which occurred for a spherical top is here partly removed. The values of the energy are the same only for values of $k$ differing in sign alone, corresponding to opposite directions of the angular momentum relative to the axis of the top. Thus the energy levels of a symmetrical top are (for $k \neq 0$) doubly degenerate.
+
+The stationary states of a symmetrical top are thus described by three quantum numbers: the angular momentum $J$ and its components along the axis of the top ($J_{\zeta} = k$) and along the $z$-axis fixed in space ($J_z = M$); the energy of the top is independent of the last of these. The simultaneous measurability of the angular momentum and its components along an axis fixed in space and along an axis rigidly attached to a physical system\fn{Not to be confused with the components (not simultaneously measurable) along two axes fixed in space.} follows since the operators $\hat{\mathbf J}^2$ and $\hat{J}_z$ commute not only with each other but also with the operator $\hat{J}_{\zeta} = \hat{\mathbf J} \cdot \mathbf{n}$, where $\mathbf{n}$ is a unit vector along the $\zeta$-axis. This is easily shown by direct calculation, but is also obvious \emph{a priori}: the angular momentum operator is that of an infinitesimal rotation, and the scalar product $\mathbf{J} \cdot \mathbf{n}$ of two vectors fixed to the top is invariant under any rotation of the coordinate axes.
+
+The determination of the wave functions of the stationary states of a symmetrical top therefore amounts to finding the common eigenfunctions of the operators $\hat{\mathbf J}^2$, $\hat{J}_z$ and $\hat{J}_{\zeta}$. This is in turn mathematically dependent on the law of transformation of the angular momentum eigenfunctions under finite rotations. With a change in the notation for the quantum numbers, we can write this law (58.7) as
+\[\psi_{JM} = \sum_k D_{kM}^{(J)}(\alpha, \beta, \gamma) \psi_{Jk}.\tag{103.7}\]
+We shall take $\psi_{JM}$ to be the wave function of a state of the top described in terms of the fixed coordinates $x, y, z$, and the $\psi_{Jk}$ to be the wave functions of states described in terms of the axes $\xi, \eta, \zeta$ attached to the top. In coordinates
+
+% Source PDF 432
+\origpage{415}%
+rigidly attached to a physical system (such as the top), the $\psi_{Jk}$ have definite values $\psi_{Jk}^{(0)}$ independent of the spatial orientation of the system. Formula (103.7) gives the angle dependence of the $\psi_{JM}$. Let the state $|JM\rangle$ also have a definite value $k$ of the angular-momentum component along the $\zeta$-axis. This means that only the $\psi_{Jk}^{(0)}$ with that $k$ will be non-zero. Then the sum in (103.7) reduces to one term:
+\[\psi_{JMk} = \psi_{Jk}^{(0)} D_{kM}^{(J)}(\alpha, \beta, \gamma).\]
+This gives the dependence of the wave functions of the states $|JMk\rangle$ on the Eulerian angles, which define the rotation of the axes of the top with respect to the fixed axes. Normalizing the wave function by the condition
+\[\int |\psi_{JMk}|^2 \sin \beta \, \dd \alpha \, \dd \beta \, \dd \gamma = 1,\]
+we have
+\[\psi_{JMk} = \ii^J \sqrt{\frac{2J+1}{8\pi^2}} D_{kM}^{(J)}(\alpha, \beta, \gamma);\tag{103.8}\]
+the phase factor is chosen so that, for $k = 0$, the function (103.8) becomes the eigenfunction of the free (not attached to the $\zeta$-axis) integral angular momentum $J$ with component $M$, i.e.~the ordinary (spherical harmonic) function; cf.~(58.25).\fn{The direct derivation of (103.8) without the use of the theory of finite rotations is given in Problem 1. See \S{}110 and 87 for the calculation of the matrix elements of various quantities with respect to the wave functions (103.8); the corresponding formulae differ from those for a diatomic molecule (without spin) only in the nomenclature of the quantum numbers (see the second footnote to \S{}82).}
+
+\subsection*{The asymmetrical top}
+
+For $I_A \neq I_B \neq I_C$, the calculation of the energy levels in a general form is impossible. The degeneracy with respect to the directions of the angular momentum relative to the top is here removed completely, so that $2J+1$ different non-degenerate levels correspond to any given $J$. To calculate these levels (for a given $J$) we have to start from Schrödinger's equation written in matrix form (O. Klein 1929). This is done as follows.
+
+The wave functions $\psi_{Jk}$ of states of the top with definite values of $J$ and the $\zeta$-component of the angular momentum are the functions (103.8) derived above (we shall omit for brevity the suffix $M$ giving the $z$-component of the angular momentum, since the energy does not depend on this); in these states the energy of the asymmetrical top does not have definite values. In the stationary states, on the other hand, the component $J_\zeta$ does not have definite values, i.e.~no definite values of $k$ can be assigned to the energy levels. The wave functions of these states are sought as linear combinations
+\[\psi_J = \sum_k c_k \psi_{Jk};\tag{103.9}\]
+% Source PDF 433
+\origpage{416}%
+it is assumed that all functions have some common value of $M$. Substitution in Schrödinger's equation $\hat{H}\psi_J = E_J\psi_J$ leads to the equations
+\[\sum_{k'}(\langle Jk|H|Jk'\rangle-E\delta_{kk'})c_{k'}=0,\tag{103.10}\]
+and the condition for these to have a solution leads to the secular equation
+\[|\langle Jk|H|Jk'\rangle - E\delta_{kk'}| = 0.\tag{103.11}\]
+The roots of this equation give the energy levels of the top, and then the equations (103.10) give the linear combinations (103.9) which diagonalize the Hamiltonian, i.e.~the wave functions of the stationary states of the top with a given value of $J$ (and of $M$). The calculation of the matrix elements of any physical quantity with respect to these wave functions thus reduces to that of the matrix elements of the symmetrical top.
+
+The operators $\hat{J}_\xi, \hat{J}_\eta$ have matrix elements only for transitions in which $k$ changes by unity, while $\hat{J}_\zeta$ has only diagonal elements (see formulae (27.13), in which we must write $\hat{J}, k$ instead of $L, M$). Hence the operators $\hat{J}_\xi^2, \hat{J}_\eta^2, \hat{J}_\zeta^2$, and therefore $\hat{H}$, have matrix elements only for transitions with $k \rightarrow k$ or $k \pm 2$. The absence of matrix elements for transitions between states with even and odd $k$ has the result that the secular equation of degree $2J+1$ immediately falls into two independent equations of degrees $J$ and $J+1$. One of these contains matrix elements for transitions between states with even $k$, and the other contains those for transitions between states with odd $k$. Each of these equations, in turn, can be reduced to two equations of lower degree. To do this, we must use the matrix elements defined, not with respect to the functions $\psi_{Jk}$, but with respect to the functions
+\[\left. \begin{aligned} \psi_{Jk}^+ &= (\psi_{Jk} + \psi_{J,-k})/\sqrt{2}, & \psi_{J0}^+ &= \psi_{J0}, \\ \psi_{Jk}^- &= (\psi_{Jk} - \psi_{J,-k})/\sqrt{2} & (k \neq 0). \end{aligned} \right\}\tag{103.12}\]
+Functions differing in the index $+$ and $-$ are of different symmetry (with respect to a reflection in a plane passing through the $\zeta$-axis, which changes the sign of $k$), and hence the matrix elements for transitions between them vanish. Consequently we can form the secular equations separately for the $+$ and $-$ states.
+
+The Hamiltonian (103.1), with the commutation rules (103.3), has a particular symmetry: it is invariant with respect to a simultaneous change in sign of any two of the operators $\hat{J}_\xi, \hat{J}_\eta, \hat{J}_\zeta$. This symmetry formally corresponds to the group $\bm{D}_2$. Hence the levels of an asymmetrical top can be classified in accordance with the irreducible representations of this group. Thus there are four types of non-degenerate level, corresponding to the representations $A, B_1, B_2, B_3$ (see Table 7, \S{}95).
+
+It is easy to establish which states of the asymmetrical top belong to each of these types. To do so, we must find the symmetry properties of the $\psi_{Jk}$ and the functions (103.12). This could be done directly from (103.8),
+% Source PDF 434
+\origpage{417}%
+but it is simpler to begin from the more usual spherical harmonic functions, noting that, as regards their symmetry properties, the wave functions of states with definite values of the $\zeta$-component of the angular momentum are the same as the angular-momentum eigenfunctions
+\[\psi_{Jk} \sim Y_{Jk}^*(\theta, \phi) \sim \e^{-\ii k\phi} \Theta_{Jk}(\theta),\tag{103.13}\]
+where $\theta$ and $\phi$ are the spherical angles in the axes $\xi, \eta, \zeta$, and the symbol $\sim$ stands for the words ``is transformed as''; the complex conjugate is taken in (103.13) because of the change in sign on the right of the commutation relations (103.3).
+
+A rotation through an angle $\pi$ about the $\zeta$-axis (i.e.~the symmetry operation $C_2^{(\zeta)}$) multiplies the function (103.13) by $(-1)^k$:
+\[C_2^{(\zeta)}: \psi_{Jk} \rightarrow (-1)^k \psi_{Jk}.\]
+The operation $C_2^{(\eta)}$ may be regarded as the result of successively performing an inversion and a reflection in the $\xi\zeta$-plane; the first operation multiplies $\psi_{Jk}$ by $(-1)^J$, and the second (a change in sign of $\phi$) is equivalent to changing the sign of $k$. Using the definition (28.6) of the functions $\Theta_{J,-k}$, we therefore have
+\[C_2^{(\eta)}: \psi_{Jk} \rightarrow (-1)^{J+k} \psi_{J,-k}.\]
+Finally, the operation $C_2^{(\xi)} = C_2^{(\eta)} C_2^{(\zeta)}$ gives
+\[C_2^{(\xi)}: \psi_{Jk} \rightarrow (-1)^J \psi_{J,-k}.\]
+Using these transformation rules, we find that the states corresponding to the functions (103.12) belong to the following types of symmetry:
+\[\left.\begin{aligned}
+\psi_{Jk}^+&\begin{cases}
+J\text{ even},\ k\text{ even}&A\\
+J\text{ even},\ k\text{ odd}&B_3\\
+J\text{ odd},\ k\text{ even}&B_1\\
+J\text{ odd},\ k\text{ odd}&B_2
+\end{cases}\\[4pt]
+\psi_{Jk}^-&\begin{cases}
+J\text{ even},\ k\text{ even}&B_1\\
+J\text{ even},\ k\text{ odd}&B_2\\
+J\text{ odd},\ k\text{ even}&A\\
+J\text{ odd},\ k\text{ odd}&B_3
+\end{cases}
+\end{aligned}\right\}\tag{103.14}\]
+By simple counting it is easy to find the number of states of each type for a given value of $J$. The following numbers of states correspond to the types $A$ and each of $B_1, B_2, B_3$:
+
+\[\begin{array}{lcc}\toprule
+&A&B_1,B_2,B_3\\\midrule
+J\text{ even}&\tfrac12 J+1&\tfrac12 J\\
+J\text{ odd}&\tfrac12 J-\tfrac12&\tfrac12 J+\tfrac12\\\bottomrule
+\end{array}\tag{103.15}\]
+% Source PDF 435
+\origpage{418}%
+For the asymmetrical top there are selection rules for the matrix elements of transitions between states of the types $A$, $B_1$, $B_2$, $B_3$; these rules are easily obtained from symmetry considerations in the usual way. Thus, for the components of a vector physical quantity $\mathbf{A}$ we have the selection rules
+\[\left. \begin{array}{lll} \text{for } A_\xi : & A \leftrightarrow B_3^{(\xi)}, & B_1^{(\zeta)} \leftrightarrow B_2^{(\eta)}, \\ \text{for } A_\eta : & A \leftrightarrow B_2^{(\eta)}, & B_1^{(\zeta)} \leftrightarrow B_3^{(\xi)}, \\ \text{for } A_\zeta : & A \leftrightarrow B_1^{(\zeta)}, & B_2^{(\eta)} \leftrightarrow B_3^{(\xi)}. \end{array} \right\}\tag{103.16}\]
+For clarity we show, as an index to the symbol for the representation, the axis about which a rotation has the character $+1$ in the representation concerned.
+
+\problems
+
+\problem Find the wave functions of the states $|JMk\rangle$ of a symmetrical top by direct calculation as the eigenfunctions of the operators $\hat{\mathbf J}^2$, $\hat{J}_z$, $\hat{J}_\zeta$ (F. Reiche and H. Rademacher 1926).
+
+\solution In order to obtain the $\psi_{JMk}$ as functions of the Eulerian angles $\alpha$, $\beta$, $\gamma$, we must express in terms of them the operators of the angular momentum components along fixed axes $x$, $y$, $z$. Since the operator of such a component along any axis is $-\ii \partial/\partial\phi$, where $\phi$ is the angle of rotation about this axis, we can write
+\[\hat{J}_x = -\ii \partial/\partial\phi_x, \quad \hat{J}_y = -\ii \partial/\partial\phi_y, \quad \hat{J}_z = -\ii \partial/\partial\phi_z,\]
+where $\phi_x$, $\phi_y$, $\phi_z$ are the angles of rotation about the corresponding axes. The derivatives with respect to these angles can be expressed in terms of those with respect to $\alpha$, $\beta$, $\gamma$ by noting that infinitesimal rotations are added like vectors along the axes of rotation. Figure 20 (\S{}58) shows the directions of the vectors $\delta\alpha$, $\delta\beta$, $\delta\gamma$ of the infinitesimal rotations in terms of Eulerian angles. Taking components along the fixed axes $x$, $y$, $z$, we obtain for the angles of rotation about these axes
+\[\delta\phi_x = -\sin\alpha \delta\beta + \cos\alpha \sin\beta \delta\gamma,\]
+\[\delta\phi_y = \cos\alpha \delta\beta + \sin\alpha \sin\beta \delta\gamma,\]
+\[\delta\phi_z = \delta\alpha + \cos\beta \delta\gamma.\]
+Hence, conversely,
+\[\delta\alpha = -\cot\beta \cos\alpha \delta\phi_x - \cot\beta \sin\alpha \delta\phi_y + \delta\phi_z,\]
+\[\delta\beta = -\sin\alpha \delta\phi_x + \cos\alpha \delta\phi_y,\]
+\[\delta\gamma = \frac{\cos\alpha}{\sin\beta} \delta\phi_x + \frac{\sin\alpha}{\sin\beta} \delta\phi_y.\]
+From these expressions we find
+\[\begin{aligned} \hat{J}_x &= -\ii \left(-\cos\alpha \cot\beta \frac{\partial}{\partial\alpha} - \sin\alpha \frac{\partial}{\partial\beta} + \frac{\cos\alpha}{\sin\beta} \frac{\partial}{\partial\gamma}\right), \\ \hat{J}_y &= -\ii \left(-\sin\alpha \cot\beta \frac{\partial}{\partial\alpha} + \cos\alpha \frac{\partial}{\partial\beta} + \frac{\sin\alpha}{\sin\beta} \frac{\partial}{\partial\gamma}\right), \\ \hat{J}_z &= -\ii \frac{\partial}{\partial\alpha}. \end{aligned}\]
+When the operators $\hat{J}_z = -\ii \partial/\partial\alpha$ and $\hat{J}_\zeta = -\ii \partial/\partial\gamma$ ($\gamma$ being the angle of rotation about the $\zeta$-axis) act on the function $\psi_{JMk}$, they are replaced by $M$ and $k$ (the corresponding depen%
+% Source PDF 436
+\origpage{419}%
+dence of the wave function on the angles $\alpha$ and $\gamma$ is given by the factor $\exp(\ii\alpha M+\ii\gamma k)$). Then
+\[\begin{aligned}
+\hat J_+&=\hat J_x+\ii\hat J_y=\e^{\ii\alpha}\left(\frac{\partial}{\partial\beta}-M\cot\beta+\frac{k}{\sin\beta}\right),\\
+\hat J_-&=\hat J_x-\ii\hat J_y=\e^{-\ii\alpha}\left(-\frac{\partial}{\partial\beta}-M\cot\beta+\frac{k}{\sin\beta}\right).
+\end{aligned}\]
+The rest of the derivation is exactly as at the end of \S{}28. We start from the equation $\hat J_+ \psi_{JJk} = 0$, which is valid for the wave function with $M = J$. Hence
+\[\left( \frac{\partial}{\partial\beta} - J \cot \beta + \frac{k}{\sin \beta} \right) \psi_{JJk} = 0.\]
+The normalized solution of this equation is
+\[\begin{aligned} \psi_{JJk} &= \ii^J (-1)^{J-k} \left[ \frac{(2J+1)!}{2(J+k)!(J-k)!} \right]^{1/2} (\cos \frac{1}{2}\beta)^{J+k} (\sin \frac{1}{2}\beta)^{J-k} \\ &\quad{}\times \frac{\e^{\ii(J\alpha+k\gamma)}}{2\pi}; \end{aligned}\]
+the normalization integral is an Euler beta function. This expression is in fact the same, apart from a phase factor, as
+\[\sqrt{\frac{2J+1}{8\pi^2}} D_{kJ}^{(J)}(\alpha, \beta, \gamma);\]
+cf.~(58.26). The phase factor is chosen in accordance with the definition in (103.7).
+
+The wave functions with $M < J$ are then calculated by repeated application to $\psi_{JJk}$ of the formula
+\[\hat J_- \psi_{J,M+1,k} = \sqrt{[J-M](J+M+1)} \psi_{JMk}.\]
+The final result is the same as (103.8), where the functions $D_{kM}^{(J)}$ are (58.10) and (58.11), and the symmetry properties (58.18) of these functions are to be taken into account.
+
+\problem Calculate the matrix elements $\langle Jk'|H|Jk \rangle$ for an asymmetrical top.
+
+\solution From formulae (27.13) we find
+\[\begin{aligned}
+\langle k|J_\xi^2|k\rangle&=\langle k|J_\eta^2|k\rangle=\tfrac12[J(J+1)-k^2],\\
+\langle k|J_\xi^2|k+2\rangle&=\langle k+2|J_\xi^2|k\rangle=-\langle k|J_\eta^2|k+2\rangle=-\langle k+2|J_\eta^2|k\rangle\\
+&=\tfrac14\sqrt{(J-k)(J-k-1)(J+k+1)(J+k+2)}.
+\end{aligned}\]
+for brevity, we everywhere omit the diagonal suffixes $J, J$ of the matrix elements. Hence we have for the required matrix elements of the Hamiltonian\fn{In Problems 2-5, the formulae are simplified by using the notation
+$a = 1/I_A, \quad b = 1/I_B, \quad c = 1/I_C.$}
+\[\left. \begin{aligned} \langle k|H|k \rangle &= \frac{1}{4}\hbar^2(a+b)[J(J+1)-k^2] + \frac{1}{2}\hbar^2ck^2, \\ \langle k|H|k+2 \rangle &= \langle k+2|H|k \rangle \\ &= \frac{1}{8}\hbar^2(a-b)\sqrt{[J-k](J-k-1)(J+k+1)(J+k+2)}. \end{aligned} \right\}\tag{1}\]
+The matrix elements with respect to the functions (103.12) are expressed in terms of the elements in formulae (1) by
+\[\left. \begin{aligned} \langle k \pm |H|k \pm \rangle &= \langle k|H|k \rangle (k \neq 1), \quad \langle 1 \pm |H|1 \pm \rangle = \langle 1|H|1 \rangle \pm \langle 1|H|-1 \rangle, \\ \langle k \pm |H|k+2, \pm \rangle &= \langle k|H|k+2 \rangle (k \neq 0), \quad \langle 0 + |H|2 + \rangle = \sqrt{2}\langle 0|H|2 \rangle. \end{aligned} \right\}\tag{2}\]
+% Source PDF 437
+\origpage{420}%
+\problem Determine the energy levels for an asymmetrical top with $J = 1$.
+
+\solution The secular equation, of the third degree, falls into three linear equations. One of these gives
+\[E_1 = \langle 0 + |H|0 + \rangle = \frac{1}{2}\hbar^2(a + b)\tag{3}\]
+From this we can at once write down the other two energy levels, since it is obvious that the three parameters $a$, $b$, $c$ enter the problem in a symmetrical manner. Hence
+\[E_2 = \frac{1}{2}\hbar^2(a + c), \quad E_3 = \frac{1}{2}\hbar^2(b + c).\tag{4}\]
+The levels $E_1$, $E_2$, $E_3$ belong to the symmetry types $B_1$, $B_2$, $B_3$ respectively.\fn{This follows at once from considerations of symmetry. The energy $E_1$, for instance, is symmetrical with respect to the parameters $a$ and $b$, and this property belongs to the energy of a state whose symmetry about the $\xi$ and $\eta$ axes is the same, i.e.~a state of the type $B_1$.} The wave functions of these states are $\psi_1 = \psi_{10}^+$, $\psi_2 = \psi_{11}^+$, $\psi_3 = \psi_{11}^-$.
+
+\problem The same as Problem 2, but for $J = 2$.
+
+\solution The secular equation, of the fifth degree, falls into three linear equations and one quadratic. One of the linear equations gives
+\[E_1 = \langle 2 - |H|2 - \rangle = 2\hbar^2c + \frac{1}{2}\hbar^2(a + b),\tag{5}\]
+a level of the type $B_1$. Hence we at once conclude that there must be two other levels, of the types $B_2$ and $B_3$:
+\[E_2 = 2\hbar^2b + \frac{1}{2}\hbar^2(a + c), \quad E_3 = 2\hbar^2a + \frac{1}{2}\hbar^2(b + c)\]
+These three levels have the wave functions $\psi_1 = \psi_{22}^-$, $\psi_2 = \psi_{21}^-$, $\psi_3 = \psi_{21}^+$.
+
+The equation of the second degree is
+\[\begin{vmatrix}\langle0+|H|0+\rangle-E&\langle2+|H|0+\rangle\\\langle2+|H|0+\rangle&\langle2+|H|2+\rangle-E\end{vmatrix}=0.\tag{6}\]
+Solving this, we obtain
+\[E_{4,5} = \hbar^2(a + b + c) \pm \hbar^2[(a + b + c)^2 - 3(ab + bc + ac)]^{1/2}.\tag{7}\]
+These levels belong to the type $A$. The corresponding wave functions are linear combinations of $\psi_{20}^+$ and $\psi_{22}^+$.
+
+\problem The same as Problem 2, but for $J = 3$.
+
+\solution The secular equation, of the seventh degree, falls into one linear equation and three quadratic. The linear equation gives
+\[E_1 = \langle 2 - |H|2 - \rangle = 2\hbar^2(a + b + c),\tag{8}\]
+a level of the type $A$. One of the quadratic equations is equation (6) of Problem 3, with a different value of $J$. Its roots are
+\[E_{2,3} = \frac{5\hbar^2}{2}(a + b) + \hbar^2c \pm \hbar^2[4(a - b)^2 + c^2 + ab - ac - bc]^{1/2},\tag{9}\]
+levels of the type $B_1$. The remaining levels are obtained from these by permuting $a$, $b$ and $c$.
+
+\problem Determine the splitting of the levels of a system having a quadrupole moment, in an arbitrary external electric field.
+
+\solution Taking as coordinate axes the principal axes of the tensor $\partial^2\phi/\partial x_i\partial x_k$ (see \S{}76, Problem 3), we bring the quadrupole part of the Hamiltonian of the system to the form
+\[\hat H = A\hat J_x^2+B\hat J_y^2+C\hat J_z^2, \quad A + B + C = 0.\]
+
+% Source PDF 438
+\origpage{421}%
+Owing to the complete formal analogy between this expression and the Hamiltonian (103.1), the problem under consideration is equivalent to that of finding the energy levels of an asymmetrical top, the only difference being that here the sum of the coefficients $A + B + C = 0$, and the angular momentum can have half-integral values also. For these the calculations must be done afresh by the same method, but for integral $J$ we can use the results of Problems 3 to 5, obtaining the following values for the energy displacement $\Delta E$ for the first few values of $J$:
+\[\begin{aligned}
+J=1:\quad &\Delta E=-A,-B,-C;\\
+J=3/2:\quad &\Delta E=\pm\sqrt{3(A^2+B^2+C^2)/2};\\
+J=2:\quad &\Delta E=3A,3B,3C,\pm\sqrt{6(A^2+B^2+C^2)}.
+\end{aligned}\]
+For $J = 3/2$ the energy levels remain doubly degenerate, in accordance with Kramers' theorem (\S{}60).
+
+\section{The interaction between the vibrations and the rotation of the molecule}
+
+Hitherto we have regarded the rotation and the vibrations as independent motions of the molecule. In reality, however, the simultaneous presence of both motions results in a peculiar interaction between them (E. Teller, L. Tisza and G. Placzek 1932-33).
+
+Let us start by considering linear polyatomic molecules. A linear molecule can execute vibrations of two types (see the end of \S{}100): longitudinal vibrations with simple frequencies and transverse ones with double frequencies. We shall here be interested in the latter. A molecule executing transverse vibrations has in general some angular momentum. This is evident from simple mechanical considerations,\fn{For example, two mutually perpendicular transverse vibrations with a phase difference of $\frac{1}{2}\pi$ can be regarded as a pure rotation of a bent molecule about a longitudinal axis.} but it can also be shown by a quantum-mechanical discussion. The latter also enables us to determine the possible values of this angular momentum in a given vibrational state.
+
+Let us suppose that some one double frequency $\omega_\alpha$ has been excited in the molecule. The energy level with the vibrational quantum number $v_\alpha$ is $(v_\alpha + 1)$-fold degenerate. To this level there correspond the $v_\alpha + 1$ wave functions
+\[\psi_{v_{\alpha 1}v_{\alpha 2}}=\text{constant}\times\e^{-c_\alpha^2(Q_{\alpha1}^2+Q_{\alpha2}^2)/2}H_{v_{\alpha1}}(c_\alpha Q_{\alpha1})H_{v_{\alpha2}}(c_\alpha Q_{\alpha2}),\]
+where $v_{\alpha 1} + v_{\alpha 2} = v_\alpha$, or any independent linear combinations of them. The total degree (in $Q_{\alpha 1}$ and $Q_{\alpha 2}$ together) of the polynomial by which the exponential factor is multiplied is the same in all these functions, and is equal to $v_\alpha$. It is evident that we can always take, as the fundamental functions, linear combinations of the functions $\psi_{v_{\alpha1}v_{\alpha2}}$ of the form
+\[\begin{aligned}\psi_{v_\alpha l_\alpha}&=\text{constant}\times\e^{-c_\alpha^2(Q_{\alpha1}^2+Q_{\alpha2}^2)/2}\\&\quad{}\times[(Q_{\alpha1}+\ii Q_{\alpha2})^{(v_\alpha+l_\alpha)/2}(Q_{\alpha1}-\ii Q_{\alpha2})^{(v_\alpha-l_\alpha)/2}+\dots].\end{aligned}\tag{104.1}\]
+The square brackets contain a determinate polynomial, of which we have
+% Source PDF 439
+\origpage{422}%
+written out only the highest term. $l_\alpha$ is an integer, which can take the $v_\alpha + 1$ different values $v_\alpha, v_\alpha - 2, v_\alpha - 4, \dots, -v_\alpha$.
+
+The normal coordinates $Q_{\alpha 1}, Q_{\alpha 2}$ of the transverse vibration are two mutually perpendicular displacements off the axis of the molecule. Under a rotation through an angle $\phi$ about this axis, the highest term of the polynomial (and therefore the whole function $\psi_{v_\alpha l_\alpha}$) is multiplied by
+\[\e^{\ii \phi(v_\alpha + l_\alpha)/2} \e^{-\ii \phi(v_\alpha - l_\alpha)/2} = \e^{\ii l_\alpha\phi}.\]
+Hence we see that the function (104.1) corresponds to a state with angular momentum $l_\alpha$ about the axis.
+
+Thus we reach the result that, in a state where the double frequency $\omega_\alpha$ is excited (with quantum number $v_\alpha$), the molecule has an angular momentum (about its axis) which takes the values
+\[l_\alpha = v_\alpha, v_\alpha - 2, v_\alpha - 4, \dots, -v_\alpha.\tag{104.2}\]
+This is called the \emph{vibrational angular momentum} of the molecule. If several transverse vibrations are excited simultaneously, the total vibrational angular momentum is equal to the sum $\sum l_\alpha$. On being added to the electron orbital angular momentum, it gives the total angular momentum $l$ of the molecule about its axis.
+
+The total angular momentum $J$ of the molecule cannot be less than the angular momentum about the axis (just as in a diatomic molecule), i.e.~$J$ takes the values
+\[J = |l|, |l| + 1, \dots\]
+In other words, there are no states with $J = 0, 1, \dots, |l| - 1$.
+
+For harmonic vibrations, the energy depends only on the numbers $v_\alpha$, and not on $l_\alpha$. The degeneracy of the vibrational levels (with respect to the values of $l_\alpha$) is removed by the presence of anharmonic vibrations. The removal is not complete, however: the levels remain doubly degenerate, the same energy belonging to states differing by a simultaneous change of sign of all the $l_\alpha$ and of $l$. In the next approximation (after that of harmonic motion), a term quadratic in the angular momenta $l_\alpha$, of the form $\sum_{\alpha\beta} g_{\alpha\beta} l_\alpha l_\beta$ (the $g_{\alpha\beta}$ being constants), appears in the energy. This remaining double degeneracy is removed by an effect similar to the $\Lambda$-doubling in diatomic molecules.
+
+When we turn to non-linear molecules, we must first of all make the following remark, which has a purely mechanical significance. For an arbitrary (non-linear) system of particles, the question arises how we can at all separate the vibrational motion from the rotation; in other words, what we are to understand by a ``non-rotating system''. At first sight it might be thought that the vanishing of the angular momentum,
+\[\sum m\mathbf r\times\mathbf v = 0\tag{104.3}\]
+(the summation being over the particles in the system), could serve as a criterion of the absence of rotation. However, the expression on the left%
+% Source PDF 440
+\origpage{423}%
+hand side is not the complete derivative, with respect to time, of any function of the coordinates. Hence the above equation cannot be integrated with respect to time in such a way as to be formulated as the vanishing of some function of the coordinates. This, however, is necessary if a reasonable definition of the concepts of ``pure vibrations'' and ``pure rotation'' is to be possible.
+
+As a definition of the absence of rotation, we must therefore use the condition
+\[\sum m\mathbf{r}_0 \times \mathbf{v} = 0,\tag{104.4}\]
+where $\mathbf{r}_0$ are the radius vectors of the equilibrium positions of the particles. Putting $\mathbf{r} = \mathbf{r}_0 + \mathbf{u}$, where $\mathbf{u}$ are the displacements in small vibrations, we have $\mathbf{v} = \dot{\mathbf{r}} = \dot{\mathbf{u}}$. The equation (104.4) can be integrated with respect to time, giving
+\[\sum m\mathbf{r}_0 \times \mathbf{u} = 0.\tag{104.5}\]
+The motion of the molecule will be regarded as a combination of the purely vibrational motion, in which the condition (104.5) is satisfied, and the rotation of the molecule as a whole.\fn{The translational motion is supposed removed from the start, by choosing a system of coordinates in which the centre of mass of the molecule is at rest.}
+
+Writing the angular momentum in the form
+\[\sum m\mathbf{r} \times \mathbf{v} = \sum m\mathbf{r}_0 \times \mathbf{v} + \sum m\mathbf{u} \times \mathbf{v},\]
+we see that, in accordance with the definition (104.4) of the absence of rotation, the vibrational angular momentum must be understood as the sum $\sum m\mathbf{u} \times \mathbf{v}$. However, it must be borne in mind that this angular momentum, being only a part of the total angular momentum of the system, is not conserved. Hence only a mean value of the vibrational angular momentum can be ascribed to each vibrational state.
+
+Molecules having no axis of symmetry of order above the second belong to the asymmetrical-top type. In a molecule of this type, all the frequencies are simple (their symmetry groups have only one-dimensional irreducible representations). Hence none of the vibrational levels is degenerate. In any non-degenerate state, however, the mean angular momentum vanishes (see \S{}26). Thus, in a molecule of the asymmetrical-top type, the mean vibrational angular momentum vanishes in every state.
+
+If, among the symmetry elements of the molecule, there is one axis of order higher than the second, the molecule is of the symmetrical-top type. Such a molecule has vibrations with both simple and double frequencies. The mean vibrational angular momentum of the former again vanishes. To the double frequencies, however, there corresponds a non-zero mean angular momentum component along the axis of the molecule.
+
+It is easy to find an expression for the energy of the rotational motion of the molecule (of the symmetrical-top type), taking into account the vibrational angular momentum. The operator of this energy differs from (103.5) in that
+% Source PDF 441
+\origpage{424}%
+the rotational angular momentum of the top is replaced by the difference between the total (conserved) angular momentum $\mathbf{J}$ of the molecule and its vibrational angular momentum $\mathbf{J}^{(v)}$:
+\[\hat H_{\mathrm{rot}} = \frac{\hbar^2}{2I_A} (\hat{\mathbf J} - \hat{\mathbf J}^{(v)})^2 + \frac{1}{2} \hbar^2 \left( \frac{1}{I_C} - \frac{1}{I_A} \right) (\hat J_\zeta - \hat J_\zeta^{(v)})^2.\tag{104.6}\]
+The required energy is the mean value $\hat H_{\mathrm{rot}}$. The terms in (104.6) which contain the squared components of $\mathbf{J}$ give a purely rotational energy which is the same as (103.6). The terms which contain the squared components of $\mathbf{J}^{(v)}$ give constants independent of the rotational quantum numbers and may be omitted; the terms which contain products of components of $\mathbf{J}$ and $\mathbf{J}^{(v)}$ constitute the interaction here considered between the vibrations of the molecule and its rotation. This is called the \emph{Coriolis interaction} (since it corresponds to the Coriolis forces in classical mechanics). In averaging these terms it must be borne in mind that the mean values of the transverse $(\xi, \eta)$ components of the vibrational angular momentum are zero. The mean energy of the Coriolis interaction is therefore
+\[E_{\text{Cor}} = -\hbar^2 k k_v / I_C,\tag{104.7}\]
+where the integer $k$ is, as in \S{}103, the component of the total angular momentum along the axis of the molecule, and $k_v = \overline{J_\zeta^{(v)}}$ is the mean value of the component of the vibrational angular momentum for the vibrational state concerned; $k_v$, unlike $k$, is not an integer.
+
+Finally, let us consider molecules of the spherical-top type. These include molecules whose symmetry is that of any of the cubic groups. Such molecules have simple, double and triple frequencies (there being one-, two- and three-dimensional irreducible representations of the cubic groups). The degeneracy of the vibrational levels is, as usual, partly removed by the presence of anharmonic motion; when these effects have been taken into account there remain, apart from the non-degenerate levels, only doubly and triply degenerate levels. Here we shall discuss these levels that are split by the presence of anharmonic motion.
+
+It is easy to see that, for molecules of the spherical-top type, the mean vibrational angular momentum is zero not only in the non-degenerate vibrational states but also in the doubly degenerate ones. This follows from simple considerations based on symmetry properties. The mean angular momentum vectors in two states belonging to the same degenerate energy level must be transformed into each other in all possible symmetry transformations of the molecule. None of the cubic symmetry groups, however, allows the existence of two directions transformed only into each other; only sets of three or more directions are so transformed.
+
+From these arguments it follows that, in states corresponding to triply degenerate vibrational levels, the mean vibrational angular momentum is non-zero. After averaging over the vibrational state, this angular momentum is represented by an operator whose matrix elements correspond to transitions
+% Source PDF 442
+\origpage{425}%
+between three mutually degenerate states. In accordance with the number of these states, this operator must have the form $\zeta \hat{\mathbf{l}}$, where $\hat{\mathbf{l}}$ is the operator of an angular momentum of unity (for which $2l+1 = 3$) and $\zeta$ is a constant characterizing the vibrational level in question. The Hamiltonian of the rotational motion of the molecule is
+\[\hat{H}_{\mathrm{rot}} = (\hbar^2/2I)(\hat{\mathbf{J}} - \hat{\mathbf{J}}^{(v)})^2\]
+and, after averaging, becomes the operator
+\[\hat{H}_{\mathrm{rot}} = \frac{\hbar^2}{2I} \hat{\mathbf{J}}^2 + \frac{\hbar^2}{2I} \overline{\hat{\mathbf{J}}^{(v)2}} - \frac{\hbar^2}{I} \zeta^2 \hat{\mathbf{J}} \cdot \hat{\mathbf{l}}.\tag{104.8}\]
+The eigenvalues of the first term give the ordinary rotational energy (103.4); the second term gives an unimportant constant, which does not depend on the rotational quantum number. The last term in (104.8) gives the desired energy of the Coriolis splitting of the vibrational level. The eigenvalues of the quantity $\hat{\mathbf{J}} \cdot \hat{\mathbf{l}}$ are calculated in the usual way; it has (for a given $J$) three different values corresponding to the values $J+1$, $J-1$, $J$ of the vector $\hat{\mathbf{J}} + \hat{\mathbf{l}}$. The result is
+\[\left. \begin{aligned} E_{\text{Cor}}^{(J+1)} &= -\hbar^2 \zeta J / I, \\ E_{\text{Cor}}^{(J-1)} &= \hbar^2 \zeta (J+1) / I, \\ E_{\text{Cor}}^{(J)} &= \hbar^2 \zeta / I. \end{aligned} \right\}\tag{104.9}\]
+\section{The classification of molecular terms}
+
+The wave function of a molecule is the product of the electron wave function, the wave function of the vibrational motion of the nuclei, and the rotational wave function. We have already discussed the classification and types of symmetry of these functions separately. It now remains to examine the question of the classification of molecular terms as a whole, i.e.~of the possible symmetry of the total wave function.
+
+It is clear that, if the symmetry of all three factors with respect to some transformation is given, the symmetry of the product with respect to that transformation is determined. For a complete description of the symmetry of the state, we must also specify the behaviour of the total wave function when the coordinates of all the particles in the molecule (electrons and nuclei) are inverted simultaneously. The state is said to be \emph{negative} or \emph{positive}, according as the wave function does or does not change sign under this transformation.\fn{We use the same customary, though unfortunate, terminology as for diatomic molecules (\S{}86).}
+
+It must be remembered, however, that the characterization of the state with respect to inversion is significant only for molecules which do not
+% Source PDF 443
+\origpage{426}%
+possess stereoisomers. If stereoisomerism is present, the molecule assumes on inversion a configuration which can by no rotation in space be made to coincide with the original configuration; these are the ``right-hand'' and ``left-hand'' modifications of the substance.\fn{For stereoisomerism to be possible, the molecule must have no symmetry element pertaining to reflection (i.e.~no centre of symmetry, plane of symmetry, or rotary-reflection axis).} Hence, when stereoisomerism is present, the wave functions obtained from each other on inversion belong essentially to different molecules, and it is meaningless to compare them.\fn{Strictly speaking, quantum mechanics always gives a non-zero probability for the transition from one modification to the other. This probability, however, which relates to the passage of nuclei through a barrier, is extremely small.}
+
+We have seen in \S{}86 that, for diatomic molecules, the spin of the nuclei exerts an important indirect effect on the arrangement of the molecular terms by determining their degree of degeneracy, and in some cases entirely forbidding levels of a certain symmetry. The same is true for polyatomic molecules. Here, however, the investigation of the problem is considerably more complex, and requires the application of the methods of group theory to each particular case.
+
+The idea of the method is as follows. The total wave function must contain, besides the coordinate part (the only part we have considered so far), a spin factor, which is a function of the projections of the spins of all the nuclei on some chosen direction in space. The projection $\sigma$ of the spin of a nucleus takes $2i+1$ values (where $i$ is the spin of the nucleus); by giving to all the $\sigma_1, \sigma_2, \dots, \sigma_N$ (where $N$ is the number of atoms in the molecule) all possible values, we obtain altogether $(2i_1+1)(2i_2+1)\dots(2i_N+1)$ different values of the spin factor. In each symmetry transformation, certain nuclei (of the same kind) change places, and if we imagine the spin values to ``remain fixed'', the transformation is equivalent to an interchange of spin values among the nuclei. Accordingly, the various spin factors will be transformed into linear combinations of one another, thus giving some representation (in general reducible) of the symmetry group of the molecule. Decomposing this into irreducible parts, we find the possible types of symmetry for the spin wave function.
+
+A general formula can easily be written down for the characters $\chi_{\mathrm{sp}}(G)$ of the representation given by the spin factors. To do this, it is sufficient to notice that, in a transformation, only those spin factors are unchanged in which the nuclei changing places have the same $\sigma_a$; otherwise, one spin factor changes into another and contributes nothing to the character. Bearing in mind that $\sigma_a$ takes $2i_a+1$ values, we find that
+\[\chi_{\mathrm{sp}}(G) = \prod(2i_a+1),\tag{105.1}\]
+where the product is taken over the groups of atoms which change places under the transformation $G$ considered (there being one factor in the product from each group).
+
+We are, however, interested not so much in the symmetry of the spin function as in that of the coordinate wave function (by which we mean its
+% Source PDF 444
+\origpage{427}%
+symmetry with respect to interchanges of the coordinates of the nuclei, the coordinates of the electrons remaining unchanged). These two symmetries are directly related, however, since the total wave function must remain unchanged or change sign when any pair of nuclei are interchanged, according as they obey Bose statistics or Fermi statistics (in other words, it must be multiplied by $(-1)^{2i}$, where $i$ is the spin of the nuclei that are interchanged). Introducing the appropriate factor in the characters (105.1), we obtain the system of characters $\chi(G)$ for the representation containing all the irreducible representations by which the coordinate wave functions are transformed:
+\[\chi(G) = \prod(2i_a + 1)(-1)^{2i_a(n_a - 1)},\tag{105.2}\]
+where $n_a$ is the number of nuclei in each group which change places under the transformation in question. Decomposing this representation into irreducible parts, we obtain the possible types of symmetry of the coordinate wave functions of the molecule, together with the degrees of degeneracy of the corresponding energy levels (here and later we mean the degeneracy with respect to the different spin states of the system of nuclei).\fn{The degree of degeneracy of the level in this respect is often called its \emph{nuclear statistical weight}; see the last footnote to \S{}86.}
+
+Each type of symmetry of the states is related to definite values of the total spins of the groups of equivalent nuclei in the molecule (i.e.~groups of nuclei which change places under the various symmetry transformations of the molecule). This relation is not one-to-one; each type of symmetry of states can, in general, be brought about with various values of the spins of equivalent groups. The relation can also be established, in any particular case, by means of group theory.
+
+As an example, let us consider a molecule of the asymmetrical-top type, the ethylene molecule $\mathrm{C}^{12}_2\mathrm{H}^1_4$ (Fig.~43g), with the symmetry group $\bm{D_{2h}}$. The index to the chemical symbol indicates the isotope to which the nucleus belongs; this indication is necessary, since the nuclei of different isotopes may have different spins. In this case, the spin of the $\mathrm{H}^1$ nucleus is $\frac{1}{2}$, while the $\mathrm \mathrm{C}^{12}$ nucleus has no spin. Hence we need consider only the hydrogen atoms.
+
+We take the system of coordinates shown in Fig.~43g; the $z$-axis is perpendicular to the plane of the molecule, while the $x$-axis is along the axis of the molecule. A reflection in the $xy$-plane leaves all the atoms fixed, while other reflections and rotations interchange the hydrogen atoms in pairs. From formula (105.2) we have the following characters of the representation:
+
+\[\begin{array}{cccccccc}\toprule
+E&\sigma(xy)&\sigma(xz)&\sigma(yz)&I&C_2(x)&C_2(y)&C_2(z)\\\midrule 16&16&4&4&4&4&4&4\\\bottomrule\end{array}\]
+
+Decomposing this representation into irreducible parts, we find that it contains the following irreducible representations of the group $\bm{D_{2h}}$: $7A_g$, $3B_{1g}$, $3B_{2u}$, $3B_{3u}$. The figures show the number of times each irreducible represen%
+% Source PDF 445
+\origpage{428}%
+tation appears in the reducible one; these numbers are also the nuclear statistical weights of the levels with the corresponding symmetry.\fn{The relation between the symmetry of states and the values of the total spin of the four hydrogen nuclei in the ethylene molecule is derived in Problem 1.}
+
+The classification of the states of the ethylene molecule thus obtained relates to the symmetry of the total (coordinate) wave function, including the electron, vibrational and rotational parts. Usually, however, it is of interest to arrive at these results from a different point of view. Knowing the possible symmetries of the total wave function, we can find at once which rotational levels are possible (and with what statistical weights) for any prescribed electron and vibrational state.
+
+Let us consider, for instance, the rotational structure of the lowest vibrational level (that for which the vibrations are not excited at all) of the normal electron term, assuming that the electron wave function of the normal state is completely symmetrical (as is the case for practically all polyatomic molecules). Then the symmetry of the total wave function with respect to rotations about the axes of symmetry is the same as the symmetry of the rotational wave function. Comparing this with the results obtained above, we therefore conclude that in the ethylene molecule the rotational levels of the types $A$ and $B_1$ (see \S{}103) are positive with statistical weights 7 and 3, while those of the types $B_2$ and $B_3$ are negative with statistical weight 3.
+
+As with diatomic molecules (see the end of \S{}86), owing to the extreme weakness of the interaction between the nuclear spins and the electrons, transitions between states of different nuclear symmetry in the ethylene molecule do not occur in practice. Hence molecules in such states behave like different modifications of the substance. Thus ethylene $\mathrm{C}^{12}_2\mathrm{H}^1_4$ has four modifications, with nuclear statistical weights 7, 3, 3, 3.
+
+In reaching this conclusion it is important that states with different symmetry belong to different energy levels (the intervals between which are large compared with the interaction energy of nuclear spins). The conclusion is therefore invalid for molecules in which there exist states of different nuclear symmetry belonging to the same degenerate energy level.
+
+Let us consider another example, the ammonia molecule $\mathrm{N}^{14}\mathrm{H}^1_3$, of the symmetrical-top type (Fig.~41), whose symmetry group is $\bm{C_{3v}}$. The spin of the nucleus $\mathrm{N}^{14}$ is 1, and that of $\mathrm{H}^1$ is $\frac{1}{2}$. Using formula (105.2), we find the characters of the representation of the group $\bm{C_{3v}}$ in which we are interested:
+
+\[\begin{array}{ccc}\toprule
+E&2C_3&3\sigma_v\\\midrule 24&6&-12\\\bottomrule\end{array}\]
+
+It contains the following irreducible representations of the group $\bm{C_{3v}}$: $12A_2$, $6E$. Thus two types of level are possible; their nuclear statistical weights are\fn{A total spin of the hydrogen nuclei of $3/2$ corresponds to the terms of symmetry $A_2$, and one of $1/2$ to those of symmetry $E$.} 12 and 6.
+
+The rotational levels of a symmetrical top are classified (for a given $J$) according to the values of the quantum number $k$. Let us consider, as in the
+
+% Source PDF 446
+\origpage{429}%
+previous example, the rotational structure of the normal electron and vibrational state of the $\text{NH}_3$ molecule (i.e.~we suppose the electron and vibrational wave functions to be completely symmetrical). In determining the symmetry of the rotational wave function, we must bear in mind that it is meaningful to speak of its behaviour only with respect to rotations about axes. Hence we replace the planes of symmetry by axes of symmetry of the second order perpendicular to them, a reflection in a plane being equivalent to a rotation about such an axis, followed by an inversion. In the present case, therefore, instead of the group $\bm{C_{3v}}$ we have to consider the isomorphous point group $\bm{D_3}$.
+
+The rotational wave functions with $k = \pm |k|$ are multiplied by $\e^{\pm 2\pi\ii |k|/3}$ respectively under a rotation $C_3$ about a vertical axis of the third order, while under a rotation $U_2$ about a horizontal axis of the second order they change into each other, thus giving a two-dimensional representation of the group $\bm{D_3}$. If $|k|$ is not a multiple of three, this representation is irreducible; it is $E$. The representation of the group $\bm{C_{3v}}$ corresponding to the total wave function is obtained by multiplying the character $\chi(U_2)$ by 1 or $-1$, according as the term is positive or negative. Since, however, in the representation $E$ we have $\chi(U_2) = 0$, we obtain the same representation $E$ in either case (but this time as a representation of the group $\bm{C_{3v}}$, and not $\bm{D_3}$). Bearing in mind the results obtained above, we thus conclude that, when $|k|$ is not a multiple of three, both positive and negative levels are possible, with nuclear statistical weights of 6 (the symmetry of the total coordinate wave function being of the type $E$).
+
+When $|k|$ is a multiple of three (but not zero), the rotational functions give a representation (of the group $\bm{D_3}$) with characters
+
+\[\begin{array}{ccc}\toprule
+E&2C_3&3U_2\\\midrule 2&2&0\\\bottomrule\end{array}\]
+
+This representation is reducible, and divides into the representations $A_1$, $A_2$. In order that the total wave function should belong to the representation $A_2$ of the group $\bm{C_{3v}}$, the rotational level $A_1$ must be negative and $A_2$ positive. Thus, when $|k|$ is a multiple of three and not zero, both positive and negative levels are possible, with nuclear statistical weights of 12 (levels of the type $A_2$).
+
+Finally, only one rotational function corresponds to an angular momentum component $k = 0$; it gives a representation with characters\fn{On rotation through an angle $\pi$, the eigenfunction of the angular momentum with magnitude $J$ and component zero is multiplied by $(-1)^J$.}
+
+\[\begin{array}{ccc}\toprule
+E&2C_3&3U_2\\\midrule 1&1&(-1)^J\\\bottomrule\end{array}\]
+
+If the total wave function has the symmetry $A_2$, its behaviour with respect to inversion must therefore be given by the factor $(-1)^{J+1}$. Thus, for $k = 0$,
+% Source PDF 447
+\origpage{430}%
+levels with even and odd $J$ can only be negative and positive respectively; the statistical weight is 6 in either case (levels of the type $A_2$).
+
+Summarizing these results, we have the following table of possible states for various values of the quantum number $k$ for the normal electron and vibrational term of the molecule $\mathrm{N}^{14}\mathrm{H}^1_3$ (the symbols + and - denoting positive and negative states).
+
+\[\begin{array}{lcc}\toprule
+&+&-\\\midrule 
+|k|\text{ not a multiple of }3&6E&6E\\
+|k|\text{ a multiple of }3&12A_2&12A_2\\
+k=0,\quad J\text{ even}&-&6A_2\\
+k=0,\quad J\text{ odd}&6A_2&-\\\bottomrule\end{array}\]
+
+For given $J$ and $k$, the energy levels of the $\mathrm{NH}_3$ molecule are in general degenerate (see also the table for $\mathrm{ND}_3$ in Problem 3). This degeneracy is partly removed by a peculiar effect due to the flat shape of the ammonia molecule and the small mass of the hydrogen atoms. By a fairly small vertical displacement of the atoms in this molecule a transition can be brought about between two configurations obtained from one another by a reflection in a plane parallel to the base of the pyramid (Fig.~44). These transitions cause a splitting of the levels, separating positive and negative levels (an effect similar to the one-dimensional case considered in \S{}50, Problem 3). The magnitude of the splitting is proportional to the probability of passage of the atoms through the ``potential barrier'' separating the two configurations of the molecule. Although this probability is comparatively high in the ammonia molecule, owing to the above-mentioned properties, the splitting is still small ($1 \times 10^{-4}$ eV)
+
+An example of a molecule of the spherical-top type is discussed in Problem 5.
+\begin{figure}[htbp]
+  \centering\input{figures/fig044}
+  \caption{}\label{fig:44}
+\end{figure}
+\problems
+
+\problem Find the relation between the symmetry of the state of the $\mathrm{C}^{12}_2\mathrm{H}^1_4$ molecule and the total spin of the hydrogen nuclei in the molecule.
+
+\solution\fn{A method of solving problems of this kind, based on the theory of permutation groups, is given in Kaplan's book (quoted in \S{}63), ch. VI, \S{}2.} The total spin of the four $\mathrm{H}^1$ nuclei can take the values $I = 2, 1, 0$, and its component $M_I$ takes values from 2 to -2. Let us consider the representations given by the spin factors for each value of $M_I$, beginning with the largest.
+
+% Source PDF 448
+\origpage{431}%
+The value $M_I = 2$ corresponds to only one spin factor, in which all the nuclei have a spin component $+\frac{1}{2}$. The value $M_I = 1$ corresponds to four different spin factors differing as regards the nucleus which has spin component $-\frac{1}{2}$. Finally, the value $M_I = 0$ is given by six spin factors, depending on the pair of nuclei which have spin components $-\frac{1}{2}$. The characters of the three corresponding representations are as follows:
+
+\[\begin{array}{l|cccccccc}\toprule
+&E&\sigma(xy)&\sigma(xz)&\sigma(yz)&I&C_2(z)&C_2(y)&C_2(x)\\\midrule
+M_I=2&1&1&1&1&1&1&1&1\\
+M_I=1&4&4&0&0&0&0&0&0\\
+M_I=0&6&6&2&2&2&2&2&2\\\bottomrule\end{array}\]
+
+The first of these representations is the unit representation $A_g$; since the value $M_I = 2$ can occur only for $I = 2$, we conclude that a state with symmetry $A_g$ corresponds to spin $I = 2$.
+
+The value $M_I = 1$ can occur for both $I = 1$ and $I = 2$. Subtracting the first representation from the second and decomposing the result into irreducible parts, we find that states $B_{1g}$, $B_{2u}$, $B_{3u}$ correspond to spin $I = 1$.
+
+Finally, the value $M_I = 0$ can occur in all cases where $M_I = 1$ is possible, and also for $I = 0$. Subtracting the second representation from the third, we find two states $A_g$ corresponding to spin $I = 0$.
+
+\problem Determine the types of symmetry of the total (coordinate) wave functions, and the statistical weights of the corresponding levels, for the molecules $\mathrm{C}^{12}_2\mathrm{H}^2_4$, $\mathrm{C}^{13}_2\mathrm{H}^1_4$, $\mathrm{N}^{14}_2\mathrm{O}^{16}_4$ (all these molecules are of the same form; the spins are $i(\mathrm{H}^2)=1$, $i(\mathrm{C}^{13})=\frac12$, $i(\mathrm{N}^{14})=1$).
+
+\solution By the method shown in the text for the molecule $\mathrm{C}^{12}_2\mathrm{H}^1_4$, we find the following states (the axes of coordinates being taken the same as above):
+
+\[\begin{array}{lcc}\toprule
+\text{Molecule}&+&-\\\midrule
+\mathrm{C}^{12}_2\mathrm{H}^2_4&27A_g,18B_{1g}&18B_{2u},18B_{3u}\\
+\mathrm{C}^{13}_2\mathrm{H}^1_4&16A_g,12B_{1g}&12B_{2u},24B_{3u}\\
+\mathrm{N}^{14}_2\mathrm{O}^{16}_4&6A_g&3B_{3u}\\\bottomrule\end{array}\]
+
+\problem The same as Problem 2, but for the molecule $\mathrm{N}^{14}\mathrm{H}^2_3$.
+
+\solution In the way shown in the text for the molecule $\mathrm{N}^{14}\mathrm{H}^1_3$, we find the states $30A_1$, $3A_2$, $24E$.
+
+In the normal electron and vibrational term, the following states are possible for various values of the quantum number $k$:
+
+\[\begin{array}{lcc}\toprule
+&+&-\\\midrule 
+|k|\text{ not a multiple of }3&24E&24E\\
+|k|\text{ a multiple of }3&30A_1,3A_2&30A_1,3A_2\\
+k=0,\quad J\text{ even}&30A_1&3A_2\\
+k=0,\quad J\text{ odd}&3A_2&30A_1\\\bottomrule\end{array}\]
+
+\problem The same as Problem 2, but for the molecule $\mathrm{C}^{12}_2\mathrm{H}^1_6$ (see Fig.~43f; the symmetry is $\bm{D_{3d}}$).
+
+\solution The possible states are of the types $7A_{1g}$, $1A_{1u}$, $3A_{2g}$, $13A_{2u}$, $9E_g$, $11E_u$.
+
+In the normal electron and vibrational term, the following states are obtained:
+
+\[\begin{array}{lcc}\toprule
+&+&-\\\midrule 
+|k|\text{ not a multiple of }3&9E_g&11E_u\\
+|k|\text{ a multiple of }3&7A_{1g},3A_{2g}&1A_{1u},13A_{2u}\\
+k=0,\quad J\text{ even}&7A_{1g}&1A_{1u}\\
+k=0,\quad J\text{ odd}&3A_{2g}&13A_{2u}\\\bottomrule\end{array}\]
+
+\problem The same as Problem 2, but for the methane molecule $\mathrm{C}^{12}\mathrm{H}^1_4$ (the C atom is at the centre of a tetrahedron with the H atoms at the vertices).
+
+\solution The molecule is of the spherical-top type, and has the symmetry $\bm{T_d}$. Following the same method, we find that the possible states are of the types $5A_2$, $1E$, $3F_1$ (corresponding to a total spin of the molecule of 2, 0, 1 respectively).
+
+The rotational states of a spherical top are classified according to the values of the total angular momentum $J$. The $2J+1$ rotational functions belonging to a particular value of $J$ give a $(2J+1)$-dimensional representation of the group $\bm{O}$, which is isomorphous with the
+% Source PDF 449
+\origpage{432}%
+group $\bm{T_d}$; it is obtained from the latter by replacing all planes of symmetry by axes of the second order perpendicular to them. The characters in this representation are given by formula (98.3). Thus for example, for $J = 3$ we obtain a representation with characters
+
+\[\begin{array}{ccccc}\toprule
+E&8C_3&6C_2&6C_4&3C_4^2\\\midrule 7&1&-1&-1&-1\\\bottomrule\end{array}\]
+
+This contains the following irreducible representations of the group $\bm{O}$: $A_2$, $F_1$, $F_2$. Again considering the rotational structure of the normal electron and vibrational term, we therefore conclude that, for $J = 3$, the states with a symmetry $A_2$ of the total wave function can only be positive, while those of type $F_1$ can be either positive or negative. For the first few values of $J$ we thus obtain the following states (which we write together with their statistical weights):
+
+\[\begin{array}{lcc}\toprule
+&+&-\\\midrule
+J=0&-&5A_2\\
+J=1&3F_1&-\\
+J=2&1E&1E,3F_1\\
+J=3&5A_2,3F_1&3F_1\\
+J=4&1E,3F_1&5A_2,1E,3F_1\\\bottomrule\end{array}\]

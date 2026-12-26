@@ -1,0 +1,15 @@
+\begin{tikzpicture}[mechanics]
+\foreach \s/\j in {-1/2,1/1}{
+ \begin{scope}[yshift=-1.27*\s cm]
+ \draw[Guide,thin] (-3.1,0)--(3.45,0) (0,-.85)--(0,.85);
+ \begin{scope}[shift={(1.28,0)},scale=\s]
+ \draw[track,motion=.55] ({1.9-1.28*(\s-1)},.19)--(.32909,.19);
+ \draw[track] (30:.38) arc(30:330:.38);
+ \draw[track,motion=.54] (.32909,-.19)--({1.9-1.28*(\s-1)},-.19);
+ \end{scope}
+ \fill[ForceRed] (1.28,0) circle (1.7pt);
+ \node[above,BodyBlue] at (3.54,.26) {$C'_{\j}$};
+ \end{scope}}
+\node at (2.01,1.53) {$x$};\node at (1.28,-1.93) {$x$};
+\node at (3.5,0) {$u$};
+\end{tikzpicture}%

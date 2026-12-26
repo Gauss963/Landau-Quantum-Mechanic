@@ -1,0 +1,22 @@
+\begin{tikzpicture}[mechanics]
+% Sectors where Re(t^3)>0, with 45 degree rays from the real axis.
+\foreach \a in {0,120,240}{
+ \path[fill=BodyBlue!10] (0,0)--(\a-30:3.9) arc (\a-30:\a+30:3.9)--cycle;
+ \path[pattern=north east lines,pattern color=BodyBlue!35] (0,0)--(\a-30:3.9) arc (\a-30:\a+30:3.9)--cycle;
+ \draw[BodyBlue,thin] (\a-30:3.9)--(0,0)--(\a+30:3.9);}
+\draw[Guide,thin] (-4,0)--(4.14,0) (0,-4)--(0,4);
+\node at (-.24,.57) {$O$};
+\node at (-1.65,3.96) {I};\node[right] at (4.12,0) {II};\node at (-1.9,-3.73) {III};
+\foreach \s in {-1,1}{
+ \draw[ang] (0,\s*.99) arc ({\s*90}:{\s*30}:.99);
+ \node at (.65,\s*1.23) {$\pi/3$};}
+\draw[FieldTeal,thick,motion=.32] (-2.66,-3.26)node[below] {$C_1$}--(-2.66,0)node[below left] {$A$};
+\draw[FieldTeal,thick,motion=.44] (-2.66,0)--(-2.66,3.26);
+\draw[ForceRed,thick,motion=.44] (-1.36,-3.96)node[below] {$C$}..controls (-.60,-1.72) and (-.60,1.72)..(-1.36,3.96);
+\draw[ForceRed,thick,motion=.78] (-1.36,-3.96)..controls (-.60,-1.72) and (-.60,1.72)..(-1.36,3.96);
+\draw[BodyBlue,thick,motion=.56] (-1.36,-3.96)--(2.6,0);
+\draw[BodyBlue,thick,motion=.45] (2.6,0)--(-1.36,3.96);
+\node at (-.49,-3.68) {$C_3$};\node[below right] at (.02,2.13) {$B$};
+\draw[ang] (1.93,0) arc(180:135:.67);
+\node at (1.45,.32) {$\pi/4$};
+\end{tikzpicture}%

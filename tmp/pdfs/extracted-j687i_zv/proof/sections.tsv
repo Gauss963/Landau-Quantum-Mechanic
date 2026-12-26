@@ -1,0 +1,159 @@
+section	title	chapter	scan	folio	pdf	file	line
+1	The uncertainty principle	1	18	1	18	chapter1.tex	4
+2	The principle of superposition	1	23	6	21	chapter1.tex	61
+3	Operators	1	25	8	23	chapter1.tex	94
+4	Addition and multiplication of operators	1	30	13	27	chapter1.tex	194
+5	The continuous spectrum	1	32	15	29	chapter1.tex	244
+6	The passage to the limiting case of classical mechanics	1	36	19	32	chapter1.tex	331
+7	The wave function and measurements	1	38	21	33	chapter1.tex	359
+8	The Hamiltonian operator	2	42	25	37	chapter2.tex	4
+9	The differentiation of operators with respect to time	2	43	26	38	chapter2.tex	23
+10	Stationary states	2	44	27	39	chapter2.tex	54
+11	Matrices	2	47	30	41	chapter2.tex	108
+12	Transformation of matrices	2	52	35	45	chapter2.tex	204
+13	The Heisenberg representation of operators	2	54	37	47	chapter2.tex	258
+14	The density matrix	2	55	38	48	chapter2.tex	287
+15	Momentum	2	58	41	50	chapter2.tex	347
+16	Uncertainty relations	2	62	45	53	chapter2.tex	436
+17	Schrödinger's equation	3	67	50	57	chapter3.tex	4
+18	The fundamental properties of Schrödinger's equation	3	70	53	59	chapter3.tex	75
+19	The current density	3	72	55	61	chapter3.tex	116
+20	The variational principle	3	75	58	63	chapter3.tex	175
+21	General properties of motion in one dimension	3	77	60	65	chapter3.tex	215
+22	The potential well	3	80	63	68	chapter3.tex	283
+23	The linear oscillator	3	84	67	71	chapter3.tex	373
+24	Motion in a homogeneous field	3	91	74	78	chapter3.tex	558
+25	The transmission coefficient	3	93	76	79	chapter3.tex	606
+26	Angular momentum	4	99	82	85	chapter4.tex	4
+27	Eigenvalues of the angular momentum	4	103	86	88	chapter4.tex	87
+28	Eigenfunctions of the angular momentum	4	106	89	91	chapter4.tex	155
+29	Matrix elements of vectors	4	109	92	93	chapter4.tex	214
+30	Parity of a state	4	113	96	96	chapter4.tex	292
+31	Addition of angular momenta	4	116	99	98	chapter4.tex	332
+32	Motion in a centrally symmetric field	5	119	102	101	chapter5.tex	4
+33	Spherical waves	5	122	105	103	chapter5.tex	74
+34	Resolution of a plane wave	5	129	112	109	chapter5.tex	232
+35	Fall of a particle to the centre	5	131	114	111	chapter5.tex	280
+36	Motion in a Coulomb field (spherical polar coordinates)	5	134	117	113	chapter5.tex	336
+37	Motion in a Coulomb field (parabolic coordinates)	5	146	129	123	chapter5.tex	592
+38	Perturbations independent of time	6	150	133	126	chapter6.tex	4
+39	The secular equation	6	155	138	131	chapter6.tex	133
+40	Perturbations depending on time	6	159	142	134	chapter6.tex	220
+41	Transitions under a perturbation acting for a finite time	6	163	146	137	chapter6.tex	309
+42	Transitions under the action of a periodic perturbation	6	168	151	142	chapter6.tex	422
+43	Transitions in the continuous spectrum	6	171	154	144	chapter6.tex	468
+44	The uncertainty relation for energy	6	174	157	146	chapter6.tex	512
+45	Potential energy as a perturbation	6	176	159	148	chapter6.tex	550
+46	The wave function in the quasi-classical case	7	181	164	152	chapter7.tex	4
+47	Boundary conditions in the quasi-classical case	7	184	167	154	chapter7.tex	82
+48	Bohr and Sommerfeld's quantization rule	7	187	170	156	chapter7.tex	133
+49	Quasi-classical motion in a centrally symmetric field	7	192	175	160	chapter7.tex	231
+50	Penetration through a potential barrier	7	196	179	163	chapter7.tex	305
+51	Calculation of the quasi-classical matrix elements	7	202	185	168	chapter7.tex	434
+52	The transition probability in the quasi-classical case	7	208	191	173	chapter7.tex	543
+53	Transitions under the action of adiabatic perturbations	7	212	195	177	chapter7.tex	633
+54	Spin	8	216	199	180	chapter8.tex	4
+55	The spin operator	8	220	203	183	chapter8.tex	68
+56	Spinors	8	223	206	185	chapter8.tex	143
+57	The wave functions of particles with arbitrary spin	8	227	210	189	chapter8.tex	230
+58	The operator of finite rotations	8	232	215	193	chapter8.tex	332
+59	Partial polarization of particles	8	238	221	197	chapter8.tex	449
+60	Time reversal and Kramers' theorem	8	240	223	199	chapter8.tex	493
+61	The principle of indistinguishability of similar particles	9	244	227	201	chapter9.tex	4
+62	Exchange interaction	9	247	230	203	chapter9.tex	56
+63	Symmetry with respect to interchange	9	251	234	207	chapter9.tex	141
+64	Second quantization. The case of Bose statistics	9	258	241	212	chapter9.tex	254
+65	Second quantization. The case of Fermi statistics	9	264	247	217	chapter9.tex	362
+66	Atomic energy levels	10	268	251	220	chapter10.tex	4
+67	Electron states in the atom	10	269	252	221	chapter10.tex	26
+68	Hydrogen-like energy levels	10	273	256	224	chapter10.tex	108
+69	The self-consistent field	10	274	257	225	chapter10.tex	134
+70	The Thomas–Fermi equation	10	278	261	228	chapter10.tex	212
+71	Wave functions of the outer electrons near the nucleus	10	283	266	232	chapter10.tex	326
+72	Fine structure of atomic levels	10	284	267	233	chapter10.tex	346
+73	The Mendeleev periodic system	10	288	271	236	chapter10.tex	415
+74	X-ray terms	10	296	279	243	chapter10.tex	598
+75	Multipole moments	10	298	281	244	chapter10.tex	635
+76	An atom in an electric field	10	301	284	247	chapter10.tex	732
+77	A hydrogen atom in an electric field	10	306	289	251	chapter10.tex	835
+78	Electron terms in the diatomic molecule	11	317	300	261	chapter11.tex	4
+79	The intersection of electron terms	11	319	302	263	chapter11.tex	45
+80	The relation between molecular and atomic terms	11	322	305	265	chapter11.tex	98
+81	Valency	11	326	309	268	chapter11.tex	203
+82	Vibrational and rotational structures of singlet terms in the diatomic molecule	11	333	316	274	chapter11.tex	304
+83	Multiplet terms. Case a	11	338	321	278	chapter11.tex	413
+84	Multiplet terms. Case b	11	342	325	281	chapter11.tex	466
+85	Multiplet terms. Cases c and d	11	346	329	284	chapter11.tex	557
+86	Symmetry of molecular terms	11	348	331	286	chapter11.tex	591
+87	Matrix elements for the diatomic molecule	11	351	334	288	chapter11.tex	629
+88	Lambda-doubling	11	355	338	291	chapter11.tex	704
+89	The interaction of atoms at large distances	11	358	341	293	chapter11.tex	754
+90	Pre-dissociation	11	361	344	296	chapter11.tex	806
+91	Symmetry transformations	12	373	356	305	chapter12.tex	4
+92	Transformation groups	12	376	359	308	chapter12.tex	64
+93	Point groups	12	379	362	310	chapter12.tex	112
+94	Representations of groups	12	387	370	316	chapter12.tex	260
+95	Irreducible representations of point groups	12	395	378	322	chapter12.tex	402
+96	Irreducible representations and the classification of terms	12	399	382	326	chapter12.tex	528
+97	Selection rules for matrix elements	12	402	385	328	chapter12.tex	568
+98	Continuous groups	12	406	389	331	chapter12.tex	654
+99	Two-valued representations of finite point groups	12	410	393	334	chapter12.tex	719
+100	The classification of molecular vibrations	13	415	398	338	chapter13.tex	4
+101	Vibrational energy levels	13	422	405	344	chapter13.tex	136
+102	Stability of symmetrical configurations of the molecule	13	424	407	346	chapter13.tex	181
+103	Quantization of the rotation of a top	13	429	412	350	chapter13.tex	245
+104	The interaction between the vibrations and the rotation of the molecule	13	438	421	357	chapter13.tex	456
+105	The classification of molecular terms	13	442	425	360	chapter13.tex	528
+106	3j-symbols	14	450	433	367	chapter14.tex	4
+107	Matrix elements of tensors	14	458	441	374	chapter14.tex	172
+108	6j-symbols	14	461	444	376	chapter14.tex	235
+109	Matrix elements for addition of angular momenta	14	467	450	381	chapter14.tex	350
+110	Matrix elements for axially symmetric systems	14	469	452	383	chapter14.tex	377
+111	Schrödinger's equation in a magnetic field	15	472	455	385	chapter15.tex	4
+112	Motion in a uniform magnetic field	15	475	458	387	chapter15.tex	56
+113	An atom in a magnetic field	15	480	463	391	chapter15.tex	165
+114	Spin in a variable magnetic field	15	487	470	398	chapter15.tex	313
+115	The current density in a magnetic field	15	489	472	399	chapter15.tex	353
+116	Isotopic invariance	16	491	474	401	chapter16.tex	4
+117	Nuclear forces	16	495	478	404	chapter16.tex	73
+118	The shell model	16	499	482	408	chapter16.tex	157
+119	Non-spherical nuclei	16	508	491	415	chapter16.tex	350
+120	Isotopic shift	16	513	496	419	chapter16.tex	447
+121	Hyperfine structure of atomic levels	16	515	498	420	chapter16.tex	481
+122	Hyperfine structure of molecular levels	16	518	501	423	chapter16.tex	552
+123	The general theory of scattering	17	521	504	425	chapter17.tex	4
+124	An investigation of the general formula	17	525	508	428	chapter17.tex	92
+125	The unitarity condition for scattering	17	528	511	430	chapter17.tex	133
+126	Born's formula	17	532	515	433	chapter17.tex	214
+127	The quasi-classical case	17	538	521	439	chapter17.tex	363
+128	Analytical properties of the scattering amplitude	17	543	526	443	chapter17.tex	470
+129	The dispersion relation	17	549	532	447	chapter17.tex	570
+130	The scattering amplitude in the momentum representation	17	552	535	449	chapter17.tex	630
+131	Scattering at high energies	17	555	538	451	chapter17.tex	690
+132	The scattering of slow particles	17	562	545	457	chapter17.tex	839
+133	Resonance scattering at low energies	17	569	552	463	chapter17.tex	1018
+134	Resonance at a quasi-discrete level	17	576	559	469	chapter17.tex	1160
+135	Rutherford's formula	17	581	564	473	chapter17.tex	1259
+136	The system of wave functions of the continuous spectrum	17	584	567	475	chapter17.tex	1319
+137	Collisions of like particles	17	588	571	478	chapter17.tex	1383
+138	Resonance scattering of charged particles	17	591	574	480	chapter17.tex	1430
+139	Elastic collisions between fast electrons and atoms	17	596	579	483	chapter17.tex	1512
+140	Scattering with spin-orbit interaction	17	600	583	487	chapter17.tex	1618
+141	Regge poles	17	606	589	491	chapter17.tex	1724
+142	Elastic scattering in the presence of inelastic processes	18	612	595	497	chapter18.tex	4
+143	Inelastic scattering of slow particles	18	618	601	501	chapter18.tex	106
+144	The scattering matrix in the presence of reactions	18	620	603	503	chapter18.tex	151
+145	Breit and Wigner's formulae	18	624	607	506	chapter18.tex	227
+146	Interaction in the final state in reactions	18	632	615	512	chapter18.tex	358
+147	Behaviour of cross-sections near the reaction threshold	18	635	618	514	chapter18.tex	395
+148	Inelastic collisions between fast electrons and atoms	18	641	624	519	chapter18.tex	497
+149	The effective retardation	18	650	633	527	chapter18.tex	685
+150	Inelastic collisions between heavy particles and atoms	18	654	637	530	chapter18.tex	770
+151	Scattering of neutrons	18	657	640	532	chapter18.tex	822
+152	Inelastic scattering at high energies	18	661	644	536	chapter18.tex	921
+a	Hermite polynomials	19	668	651	542	appendix.tex	8
+b	The Airy function	19	671	654	544	appendix.tex	62
+c	Legendre polynomials	19	673	656	546	appendix.tex	119
+d	The confluent hypergeometric function	19	676	659	548	appendix.tex	166
+e	The hypergeometric function	19	680	663	552	appendix.tex	243
+f	The calculation of integrals containing confluent hypergeometric functions	19	683	666	554	appendix.tex	293

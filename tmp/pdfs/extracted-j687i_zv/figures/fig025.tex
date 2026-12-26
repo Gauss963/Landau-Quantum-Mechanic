@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,-1.33)--(0,3.05) node[left] {$U_1$};
+\draw[axisline] (0,0)--(5.96,0) node[right] {$\xi$};
+\draw[track,name path=curve] (.15,2.88) .. controls (.22,.95) and (.83,-.82) .. (2.13,-.82)
+ .. controls (3.37,-.82) and (4.31,1.53) .. (5.58,2.31);
+\path[name path=level] (0,-.54)--(5.72,-.54);
+\path[name intersections={of=curve and level,sort by=level,by={a,b}}];
+\draw[ForceRed,dashed] (0,-.54) node[left] {$E/4$} --(b);
+\foreach \p/\i in {a/1,b/2} {
+ \fill[ForceRed] (\p) circle(1.25pt);
+ \draw[guide] (\p)--(\p|-0,0) node[above,text=black] {$\xi_{\i}$};}
+\end{tikzpicture}%

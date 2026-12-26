@@ -1,0 +1,19 @@
+\begin{tikzpicture}[mechanics]
+\foreach \k in {0,1,2,3}{
+ \begin{scope}[yshift=-2.4*\k cm]
+ \coordinate (A) at (-1.92,0);\coordinate (B) at (1.92,0);\coordinate (O) at (0,1.35);
+ \draw[track] (A)--(O)--(B);\draw[Guide] (A)--(B);
+ \ifcase\k
+  \draw[vec] (O)--++(0,.52);\draw[vec] (A)--++(-.51,-.359);\draw[vec] (B)--++(.51,-.359);
+ \or
+  \draw[vec] (O)--++(0,-.58);\draw[vec] (A)--++(-.23,.55);\draw[vec] (B)--++(.23,.55);
+ \or
+  \draw[vec] (O)--++(.63,0);\draw[vec] (A)--++(-.51,-.359);\draw[vec] (B)--++(-.51,.359);
+ \else
+  \node[above] at (O) {O};\node[left] at (A) {H};\node[right] at (B) {H};
+ \fi
+ \ifnum\k<3\node at (2.7,.78) {\ifnum\k=2 $B_1$\else $A_1$\fi};\fi
+ \fill[BodyBlue] (A) circle (2pt) (B) circle (2pt);
+ \draw[FieldTeal,fill=white,thick] (O) circle (2.25pt);
+ \end{scope}}
+\end{tikzpicture}%

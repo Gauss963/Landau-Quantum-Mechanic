@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (-1.6,0)--(5.4,0) (0,-1.2)--(0,2.8);
+\draw[track,motion=.55] (-1.6,-.5)--(3.16,-.5);
+\draw[track,motion=.5] (3.16,-.5) arc (-90:90:1.35);
+\draw[track,motion=.38] (3.16,2.2)--(-1.6,2.2);
+\fill[ForceRed] (0,1.52) circle(1.7pt) node[right] {$\xi=2\ii kr$};
+\fill[ForceRed] (0,0) circle(1.7pt);
+\draw[->,ForceRed] (.42,.4) node[above right,inner sep=1pt] {$\xi=0$}--(.05,.05);
+\end{tikzpicture}%

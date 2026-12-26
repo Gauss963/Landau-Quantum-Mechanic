@@ -1,0 +1,5 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(0,4.2) node[above] {$U(r)$};
+\draw[axisline] (0,0)--(5.5,0) node[right] {$r$};
+\draw[profile,domain=.91:4.65,samples=120] plot (\x,{.78*((2/\x)^2+(\x/2)^2)});
+\end{tikzpicture}%

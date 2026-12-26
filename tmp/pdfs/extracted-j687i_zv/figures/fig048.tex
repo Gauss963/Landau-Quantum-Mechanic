@@ -1,0 +1,19 @@
+\begin{tikzpicture}[mechanics]
+\node[draw,circle,inner sep=2pt] at (-2.6,.92) {$q$};
+\draw[Guide,thin] (-2.7,0)--(2.7,0);
+\draw[track,motion=.42] (-2.7,0)--(-1.53,0);
+\draw[track] (-1.53,0) arc (180:0:.29);
+\draw[track,motion=.54] (-.95,0)--(.95,0);
+\draw[track] (.95,0) arc (180:360:.29);
+\draw[track,motion=.65] (1.53,0)--(2.7,0);
+\fill[ForceRed] (-1.24,0) circle (2pt) (1.24,0) circle (2pt);
+\node at (0,-.81) {(a)};
+\begin{scope}[xshift=6.51cm]
+\draw[Guide,thin] (-2.43,0)--(2.43,0);
+\foreach \x in {-2.43,-.81,.81}{\draw[track,motion=.58] (\x,.57)--++(1.62,0);}
+\draw[track,motion=.48] (.79,0) arc (0:180:.318);
+\draw[track,motion=.58] (.154,0) arc (180:360:.318);
+\fill[ForceRed] (.472,0) circle (2pt);
+\node at (0,-.81) {(b)};
+\end{scope}
+\end{tikzpicture}%

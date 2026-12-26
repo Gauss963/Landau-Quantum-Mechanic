@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,-2.4)--(0,3.05) node[left] {$U_2$};
+\draw[axisline] (0,0)--(5.96,0) node[right] {$\eta$};
+\draw[track,name path=curve] (.15,2.88) .. controls (.27,-.25) and (.84,-1.35) .. (1.78,-1.35)
+ .. controls (3.04,-1.35) and (2.89,.69) .. (3.78,.69)
+ .. controls (4.46,.69) and (4.74,-.83) .. (5.52,-1.93);
+\path[name path=level] (0,-.69)--(5.72,-.69);
+\path[name intersections={of=curve and level,sort by=level,by={a,b,c}}];
+\draw[ForceRed,dashed] (0,-.69) node[left] {$E/4$} --(c);
+\foreach \p/\i in {a/1,b/2} {
+ \fill[ForceRed] (\p) circle(1.25pt);
+ \draw[guide] (\p)--(\p|-0,0) node[above,text=black] {$\eta_{\i}$};}
+\end{tikzpicture}%
