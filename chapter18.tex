@@ -608,7 +608,7 @@ where $\langle \dots \rangle$ denotes averaging with respect to the normal state
 % Source PDF 648
 \origpage{631}%
 Thus we find the general formula
-\[\dd \sigma_r = \left(\frac{2e^2}{mv^2}\right)^2 \left\{ Z - F^2(q) + \left\langle \sum_{a,b} \e^{iq_a(r_a - r_b)} \right\rangle \right\} \frac{\dd o}{\vartheta^4}.\tag{148.23}\]
+\[\dd \sigma_r = \left(\frac{2e^2}{mv^2}\right)^2 \left\{ Z - F^2(q) + \left\langle \sum_{a\ne b}\e^{\ii\mathbf q\cdot(\mathbf r_a-\mathbf r_b)} \right\rangle \right\} \frac{\dd o}{\vartheta^4}.\tag{148.23}\]
 This formula is much simplified for small $q$, when we can expand in powers of $q$ ($v_0/v \ll qa_0 \ll 1$, corresponding to angles $(v_0/v)^{\vartheta} \ll \vartheta \ll v_0/v$). Instead of effecting the expansion from formula (148.23), it is more convenient to sum again over $n$, using for $\dd \sigma_n$ the expression (148.14). Summing with the aid of the relation (148.21) with $f = d_x$, and recalling that $\langle d_x \rangle = 0$, we have
 \[\dd \sigma_r = (2e/\hbar v)^2 \langle d_x^2 \rangle \dd o/\vartheta^2.\tag{148.24}\]
 It is of interest to compare this expression with the cross-section (139.5) for elastic scattering through small angles; whereas the latter is independent of $\vartheta$, the cross-section for inelastic scattering into the solid angle element do increases as $1/\vartheta^2$ when $\vartheta$ decreases.
@@ -619,7 +619,7 @@ i.e.~Rutherford scattering from the $Z$ atomic electrons (without allowance for 
 
 Finally, integrating over angles, we have the total cross-section $\sigma_r$ for inelastic scattering at all angles and with any excitation of the atom. In an exactly similar manner to the calculation of $\sigma_n$ (148.18), we obtain
 \[\sigma_r = 8\pi(e/\hbar v)^2 \langle d_x^2 \rangle \log(\beta v \hbar/e^2).\tag{148.26}\]
-\problems\fn{We use atomic units in all the Problems.}
+\problems\centerline{\small\itshape We use atomic units in all the Problems.}\smallskip
 
 \problem Determine the angular distribution for $1 \gg \vartheta \gg v^{-2}$ from the inelastic scattering of fast electrons by a hydrogen atom (in the normal state).
 
@@ -627,43 +627,43 @@ Finally, integrating over angles, we have the total cross-section $\sigma_r$ for
 \[\dd \sigma_r = \frac{4}{v^4 \vartheta^4} \frac{(1+v^2 \vartheta^2/4)^4 - 1}{(1+v^2 \vartheta^2/4)^4} \dd o.\]
 \problem Determine the differential cross-section for collisions of electrons with a hydrogen atom in the normal state, the latter being excited to the $n$th level of the discrete spectrum (where $n$ is the principal quantum number).
 
-\solution The matrix elements are conveniently calculated in parabolic coordinates. We take the $x$-axis in the direction of the vector $\mathbf q$; then
-\[\e^{iq_x \cdot r} = \e^{iq_x \cdot r} = \e^{\ii (q(\xi - \eta))}.\]
+\solution The matrix elements are conveniently calculated in parabolic coordinates. We take the $z$-axis in the direction of the vector $\mathbf q$; then
+\[\e^{\ii\mathbf q\cdot\mathbf r}=\e^{\ii qz}=\e^{\frac12\ii q(\xi-\eta)}.\]
 
 % Source PDF 649
 \origpage{632}%
 The wave function of the normal state is
-\[\psi_{000} = \pi^{-1} \e^{-\ii (\xi + \eta)}\]
+\[\psi_{000}=\pi^{-1/2}\e^{-(\xi+\eta)/2}\]
 The matrix elements are non-zero only for transitions to states with $m = 0$. The wave functions of these states are the functions
-\[\psi_{n_1, n_2, 0} = (1/\sqrt{\pi n^2}) \e^{-\ii (\xi + \eta) \cdot n} F(-n_1, 1, \xi/n) F(-n_2, 1, \eta/n)\]
+\[\psi_{n_1,n_2,0}=\frac1{\sqrt{\pi}\,n^2}\e^{-(\xi+\eta)/2n}F(-n_1,1,\xi/n)F(-n_2,1,\eta/n)\]
 ($n = n_1 + n_2 + 1$). The required matrix elements are the integrals
-\[\langle n_1 n_2 0 | \e^{\ii  \pi \varepsilon \cdot r} | 000 \rangle = \int_0^\infty \int_0^\infty \e^{i q(\xi - n)/2} \psi_{000} \psi_{n_1, n_2, 0} \frac{\xi + \eta}{4} 2\pi \dd \xi \dd \eta\]
+\[\langle n_1 n_2 0 | \e^{\ii\mathbf q\cdot\mathbf r} | 000 \rangle = \int_0^\infty \int_0^\infty \e^{\ii q(\xi - \eta)/2} \psi_{000} \psi_{n_1, n_2, 0} \frac{\xi + \eta}{4} 2\pi \dd \xi \dd \eta\]
 The integration is effected by means of the formulae of \S{}f in the Mathematical Appendices. The result is
-\[|\langle n_1 n_2 0 | \e^{\ii  \pi \varepsilon \cdot r} | 000 \rangle|^2 = 2^8 n^6 q^2 \frac{[(n-1)^2 + (qn)^2]^{n-3}}{[(n+1)^2 + (qn)^2]^{n-3}} [(n_1 - n_2)^2 + (qn)^2]\]
+\[|\langle n_1 n_2 0 | \e^{\ii\mathbf q\cdot\mathbf r} | 000 \rangle|^2 = 2^8 n^6 q^2 \frac{[(n-1)^2 + (qn)^2]^{n-3}}{[(n+1)^2 + (qn)^2]^{n+3}} [(n_1 - n_2)^2 + (qn)^2]\]
 All states with the same $n_1 + n_2 = n-1$ have the same energy. Summing over all possible values of $n_1 - n_2$ for the given $n$, and substituting the result in (148.9), we obtain the required cross-section:
-\[\dd \sigma_n = 2^{1-1} \pi \frac{1}{v^2} n^2 \left[ \frac{1}{2} (n^2 - 1) + (qn)^2 \right] \frac{[(n-1)^2 + (qn)^2]^{n-3}}{[(n+1)^2 + (qn)^2]^{n+3}} \frac{\dd q}{q}\]
+\[\dd \sigma_n = 2^{11} \pi \frac{1}{v^2} n^7 \left[ \frac{1}{3} (n^2 - 1) + (qn)^2 \right] \frac{[(n-1)^2 + (qn)^2]^{n-3}}{[(n+1)^2 + (qn)^2]^{n+3}} \frac{\dd q}{q}\]
 \problem Determine the total cross-section for the excitation of the first excited state of the hydrogen atom.
 
 \solution We have to integrate
-\[\dd \sigma_2 = 2^8 \pi \frac{1}{v^2} \frac{\dd q}{q(q^2 + 9/4)^3}\]
-over all $q$ from $q_{\min} = (E_s - E_1)/v = 3/8v$ to $q_{\max} = 2v$, only the terms of the highest degree in $v$ being retained. The integration is elementary, and the result is\fn{The cross-section can also be calculated for arbitrary $n$. By numerical calculation, we can obtain also the total cross-section for inelastic scattering by a hydrogen atom:
+\[\dd \sigma_2 = 2^8 \pi \frac{1}{v^2} \frac{\dd q}{q(q^2 + 9/4)^5}\]
+over all $q$ from $q_{\min} = (E_2 - E_1)/v = 3/8v$ to $q_{\max} = 2v$, only the terms of the highest degree in $v$ being retained. The integration is elementary, and the result is\fn{The cross-section can also be calculated for arbitrary $n$. By numerical calculation, we can obtain also the total cross-section for inelastic scattering by a hydrogen atom:
 \[\sigma_r = \frac{4\pi}{v^2} \log(v^2/0.160)\]
 This includes the following contributions from collisions in which states of the discrete spectrum are excited, and from those in which the atom is ionized:
 \[\sigma_r = \frac{4\pi}{v^2} \log(v^2/0.160)\]
 \[\sigma_{io} = \frac{4\pi}{v^2} \times 0.285 \log(v^2/0.012)\]}
-\[\sigma_2 = \frac{2^{18} \pi}{3! 0 v^2} \left[ \log(4v) - \frac{25}{24} \right] = \frac{4\pi}{v^2} 0.555 \log \frac{v^2}{0.50}\]
+\[\sigma_2 = \frac{2^{18} \pi}{3^{10} v^2} \left[ \log(4v) - \frac{25}{24} \right] = \frac{4\pi}{v^2} 0.555 \log \frac{v^2}{0.50}\]
 \problem Determine the cross-section for the ionization of a hydrogen atom (in the normal state), with the emission of a secondary electron in a given direction; the energy of the secondary electron is small in comparison with that of the primary, and so exchange effects are unimportant (H. S. W. Massey and C. B. O. Mohr 1933).
 
-\solution The wave function of the atom in the initial state is $\psi_0 = e^{-r}/\sqrt{\pi}$. In the final state, the atom is ionized, and the secondary electron emitted from it has a wave vector which we denote by $\kappa$ (and energy $\varepsilon = \frac{1}{2} \kappa^2$). This state is described by a function $\psi(\vec{r})$.
+\solution The wave function of the atom in the initial state is $\psi_0 = \e^{-r}/\sqrt{\pi}$. In the final state, the atom is ionized, and the secondary electron emitted from it has a wave vector which we denote by $\bm\kappa$ (and energy $\varepsilon = \frac{1}{2} \kappa^2$). This state is described by a function $\psi_{\bm\kappa}^{(-)}$
 
 % Source PDF 650
 \origpage{633}%
-(136.9), in which the outgoing part consists (at infinity) only of a plane wave propagated in the direction of $\kappa$. The function $\psi(\vec{r})$ is normalized by the delta function in $\pi/2\pi$-space; hence the cross-section calculated from it will relate to $\dd^3\kappa/(2\pi)^3$ or to $\kappa^2 \dd \kappa \dd o_\kappa/(2\pi)^3$, where $\dd o_\kappa$ is an element of solid angle about the direction of the secondary electron. Thus
-\[\dd \sigma = \frac{4k'\kappa^2}{(2\pi)^3 kq^4} |\langle \kappa | \e^{-iq\cdot r} | 0 \rangle|^2 \dd o \dd o_\kappa \dd \kappa,\]
+(136.9), in which the outgoing part consists (at infinity) only of a plane wave propagated in the direction of $\bm\kappa$. The function $\psi_{\bm\kappa}^{(-)}$ is normalized by the delta function in $\bm\kappa/2\pi$-space; hence the cross-section calculated from it will relate to $\dd^3\kappa/(2\pi)^3$ or to $\kappa^2 \dd \kappa \dd o_\kappa/(2\pi)^3$, where $\dd o_\kappa$ is an element of solid angle about the direction of the secondary electron. Thus
+\[\dd \sigma = \frac{4k'\kappa^2}{(2\pi)^3 kq^4} |\langle \bm\kappa | \e^{-\ii\mathbf q\cdot\mathbf r} | 0 \rangle|^2 \dd o \dd o_\kappa \dd \kappa,\]
 where $\dd o$ is an element of solid angle about the direction of the scattered electron, and
-\[\langle \kappa | \e^{-iq\cdot r} | 0 \rangle = \int \psi_\kappa^{(-)} * \e^{-iq\cdot r} \psi_0 \dd V = \frac{e^{-\pi/2\pi} \Gamma(1-i/\kappa)}{\pi^{1/2}} I,\]
-\[I = \left[ -\frac{\partial}{\partial \lambda} \int \e^{-iq \cdot r - i\kappa \cdot r - \lambda r} F(i/\kappa, 1, i(\kappa r + \kappa \cdot r)) \frac{\dd V}{r} \right]_{\lambda=1}.\]
-We effect the integration in parabolic coordinates, with the $z$-axis in the direction of $\kappa$ and the angle $\phi$ measured from the $(q, \kappa)$ plane:
+\[\langle \bm\kappa | \e^{-\ii\mathbf q\cdot\mathbf r} | 0 \rangle = \int \psi_{\bm\kappa}^{(-)*} \e^{-\ii\mathbf q\cdot\mathbf r} \psi_0 \dd V = \frac{e^{-\bm\kappa/2\pi} \Gamma(1-\ii/\kappa)}{\pi^{1/2}} I,\]
+\[I = \left[ -\frac{\partial}{\partial \lambda} \int \e^{-iq \cdot r -\ii\bm\kappa\cdot\mathbf r - \lambda r} F(\ii/\kappa, 1, \ii(\kappa r +\bm\kappa\cdot\mathbf r)) \frac{\dd V}{r} \right]_{\lambda=1}.\]
+We effect the integration in parabolic coordinates, with the $z$-axis in the direction of $\bm\kappa$ and the angle $\phi$ measured from the $(\mathbf q, \bm\kappa)$ plane:
 \[\begin{aligned}
 I={}&\biggl[-\frac12\frac{\partial}{\partial\lambda}
   \int_0^\infty\!\int_0^\infty\!\int_0^{2\pi}
@@ -672,15 +672,15 @@ I={}&\biggl[-\frac12\frac{\partial}{\partial\lambda}
 &\quad-\tfrac12\lambda(\xi+\eta)-\tfrac12\ii\kappa(\xi-\eta)\Bigr)
   F(\ii/\kappa,1,\ii\kappa\xi)\,\dd\phi\,\dd\xi\,\dd\eta\biggr]_{\lambda=1},
 \end{aligned}\]
-where $\gamma$ is the angle between $\kappa$ and $q$. The integration over $\phi$ and $\eta$ is easily performed by substituting $\sqrt{\eta} \cos \phi = u$, $\sqrt{\eta} \sin \phi = v$, which gives
-\[\frac{I}{2\pi} = \left[ \frac{\partial}{\partial \lambda} \int_0^\infty \exp \left( \frac{-q^2 \sin^2 \gamma + \lambda^2 + (\kappa + q \cos \gamma)^2}{2[i(\kappa + q \cos \gamma) - \lambda]} \xi \right) \times \frac{F(i/\kappa, 1, i\kappa\xi) \dd \xi}{i(\kappa + q \cos \gamma) - \lambda} \right]_{\lambda=1}.\]
+where $\gamma$ is the angle between $\bm\kappa$ and $\mathbf q$. The integration over $\phi$ and $\eta$ is easily performed by substituting $\sqrt{\eta} \cos \phi = u$, $\sqrt{\eta} \sin \phi = v$, which gives
+\[\frac{I}{2\pi} = \left[ \frac{\partial}{\partial \lambda} \int_0^\infty \exp \left( \frac{-q^2 \sin^2 \gamma + \lambda^2 + (\kappa + q \cos \gamma)^2}{2[\ii(\kappa + q \cos \gamma) - \lambda]} \xi \right) \times \frac{F(\ii/\kappa, 1, \ii\kappa\xi) \dd \xi}{\ii(\kappa + q \cos \gamma) - \lambda} \right]_{\lambda=1}.\]
 The integral here is found from the formula (f.3) with $\gamma = 1$, $n = 0$. The subsequent calculations, though lengthy, are elementary, and give as a result the following expression for the cross-section:
 \[\begin{gathered}\dd \sigma = \frac{2^8 k' \kappa [q^2 + 2q\kappa \cos \gamma + (\kappa^2 + 1) \cos^2 \gamma]}{\pi kq^2 [q^2 + 2q\kappa \cos \gamma + 1 + \kappa^2]^4 [(q + \kappa)^2 + 1] [(q - \kappa)^2 + 1] (1 - \e^{-2\pi/\kappa})} \\ \quad{}\times \e^{-(2/\kappa)\tan^{-1}(2\kappa/(q^2 - \kappa^2 + 1))} \dd o \dd o_\kappa \dd \kappa.\end{gathered}\]
 The integration over all angles of emission of the secondary electron is elementary, and gives the distribution of scattering over directions, for a given energy $\frac{1}{2}\kappa^2$ of the emitted electron:
 \[\dd \sigma = \frac{2^{10} k' \kappa [q^2 + \frac{1}{3}(1 + \kappa^2)] \e^{-(2/\kappa)\tan^{-1}(2\kappa/(q^2 - \kappa^2 + 1))}}{kq^2 [(q + \kappa)^2 + 1]^3 [(q - \kappa)^2 + 1]^3 (1 - \e^{-2\pi/\kappa})} \dd o \dd \kappa.\]
 For $q \gg 1$, this expression has a sharp maximum at $\kappa \approx q$; near the maximum,
 \[\dd \sigma = \frac{2^3}{3\pi\kappa^4} \frac{\dd \kappa \dd o}{[1 + (q - \kappa)^2]^3}.\]
-Integrating over $o$, with $\dd o = 2\pi q \dd q/k^3 \approx (2\pi\kappa/k^3)\dd (q - \kappa)$, we obtain the expression $8\pi \dd \kappa/k^3 \kappa^3$; this is the same as the first term in formula (148.17), as it should be.
+Integrating over $o$, with $\dd o = 2\pi q \dd q/k^2 \approx (2\pi\kappa/k^2)\dd (q - \kappa)$, we obtain the expression $8\pi \dd \kappa/k^2 \kappa^3$; this is the same as the first term in formula (148.17), as it should be.
 
 \section{The effective retardation}
 
@@ -689,37 +689,37 @@ In applications of collision theory, the calculation of the mean energy lost by 
 \origpage{634}%
 veniently characterized by the quantity
 \[\dd \kappa = \sum_n (E_n - E_0) \dd \sigma_n,\tag{149.1}\]
-which we shall call the (differential) \emph{effective retardation}; the summation is taken, of course, over states of both the discrete and the continuous spectrum. $\dd \kappa$ relates to scattering into a given element of solid angle.\fn{If an electron is passing through a gas, the scattering at various atoms is independent, and $Nd\kappa$ (where $N$ is the number of gas atoms per unit volume) is the energy lost by the electron in unit path by collisions in which it deviates into the given element of solid angle.}
+which we shall call the (differential) \emph{effective retardation}; the summation is taken, of course, over states of both the discrete and the continuous spectrum. $\dd \kappa$ relates to scattering into a given element of solid angle.\fn{If an electron is passing through a gas, the scattering at various atoms is independent, and $N\dd\kappa$ (where $N$ is the number of gas atoms per unit volume) is the energy lost by the electron in unit path by collisions in which it deviates into the given element of solid angle.}
 
 The general formula for the effective retardation of fast electrons is
-\[\dd \kappa = 8\pi \left( \frac{e^2}{\hbar v} \right)^2 \sum_n (E_n - E_0) |\langle n | \sum_a \e^{-iq_a \cdot r_a} | 0 \rangle|^2 \frac{\dd q}{q^3},\tag{149.2}\]
-where $\dd \sigma_n$ has been taken from (148.9). As in the derivation of (148.23), we exclude from consideration the region of very small angles, and suppose that $1 \gg \delta \gg (v_0/v)^2$. Then $q$ is independent of the amount of energy transferred, and the sum over $n$ can therefore be calculated in a general form.
+\[\dd \kappa = 8\pi \left( \frac{e^2}{\hbar v} \right)^2 \sum_n (E_n - E_0) |\langle n | \sum_a \e^{-\ii\mathbf q\cdot\mathbf r_a} | 0 \rangle|^2 \frac{\dd q}{q^3},\tag{149.2}\]
+where $\dd \sigma_n$ has been taken from (148.9). As in the derivation of (148.23), we exclude from consideration the region of very small angles, and suppose that $1 \gg \vartheta \gg (v_0/v)^2$. Then $q$ is independent of the amount of energy transferred, and the sum over $n$ can therefore be calculated in a general form.
 
-This is done by means of a \emph{summation theorem} derived as follows. The matrix elements of some quantity $f$, a function of the coordinates, and of its derivative $f$ with respect to time are related by
-\[(f)_{0n} = -(i/\hbar)(E_n - E_0) f_{0n}.\tag{149.3}\]
+This is done by means of a \emph{summation theorem} derived as follows. The matrix elements of some quantity $f$, a function of the coordinates, and of its derivative $\dot f$ with respect to time are related by
+\[(\dot f)_{0n} = -(\ii/\hbar)(E_n - E_0) f_{0n}.\tag{149.3}\]
 Hence we have
-\[\begin{aligned} \sum_n (E_n - E_0) |f_{0n}|^2 &= \sum_n (E_n - E_0) f_{0n} f_{0n}^* \\ &= \sum_n (E_n - E_0) f_{0n} (f^+)_{n0} = \ii \hbar \sum_n (f)_{0n} (f^+)_{n0} = \ii \hbar (ff^+)_{00}. \end{aligned}\]
-The wave functions of the stationary states of the atom can be taken real. Then the matrix elements of the function $f$ of the coordinates are related by $f_{0n} = f_{n0}$, and for the matrix elements (149.3) we accordingly have $(f)_{0n} = -(f)_{n0}$. Thus we can also write the sum in question as
-\[-\ii \hbar \sum_n (f^+)_{0n} (f)_{n0} = -\ii \hbar (f^+ f)_{00}.\]
+\[\begin{aligned} \sum_n (E_n - E_0) |f_{0n}|^2 &= \sum_n (E_n - E_0) f_{0n} f_{0n}^* \\ &= \sum_n (E_n - E_0) f_{0n} (f^+)_{n0} = \ii \hbar \sum_n (\dot f)_{0n} (f^+)_{n0} = \ii \hbar (\dot f f^+)_{00}. \end{aligned}\]
+The wave functions of the stationary states of the atom can be taken real. Then the matrix elements of the function $f$ of the coordinates are related by $f_{0n} = f_{n0}$, and for the matrix elements (149.3) we accordingly have $(\dot f)_{0n} = -(\dot f)_{n0}$. Thus we can also write the sum in question as
+\[-\ii \hbar \sum_n (f^+)_{0n} (\dot f)_{n0} = -\ii \hbar (f^+\dot f)_{00}.\]
 Taking half the sum of these two equations, we have the required theorem:
-\[\sum_n (E_n - E_0) |f_{0n}|^2 = \frac{1}{2} \ii \hbar (ff^+ - f^+ f)_{00}.\tag{149.4}\]
+\[\sum_n (E_n - E_0) |f_{0n}|^2 = \frac{1}{2} \ii \hbar (\dot f f^+ - f^+\dot f)_{00}.\tag{149.4}\]
 We apply it to the quantity
-\[f = \sum_a \e^{-iq_a \cdot r_a}.\]
+\[f = \sum_a \e^{-\ii\mathbf q\cdot\mathbf r_a}.\]
 According to (19.2), its derivative with respect to time is represented by the operator
-\[f = -(\hbar/2m) \sum_a [\e^{-iq_a \cdot r_a} (q \cdot \nabla_a) + (q \cdot \nabla_a) \e^{-iq_a \cdot r_a}].\]
+\[\dot f = -(\hbar/2m) \sum_a [\e^{-\ii\mathbf q\cdot\mathbf r_a} (\mathbf q \cdot \nabla_a) + (\mathbf q \cdot \nabla_a) \e^{-\ii\mathbf q\cdot\mathbf r_a}].\]
 A direct calculation gives
-\[ff^+ - f^+ f = -(\ii \hbar/m) q^2 Z.\]
+\[\dot f f^+ - f^+\dot f = -(\ii \hbar/m) q^2 Z.\]
 
 % Source PDF 652
 \origpage{635}%
 Substituting in (149.4), we obtain the formula
-\[\sum_n \frac{2m}{\hbar^2 q^2} (E_n - E_0) |\langle n | \sum_a \e^{-i a \cdot r_a} | 0 \rangle|^2 = Z,\tag{149.5}\]
+\[\sum_n \frac{2m}{\hbar^2 q^2} (E_n - E_0) |\langle n | \sum_a \e^{-\ii\mathbf q\cdot\mathbf r_a} | 0 \rangle|^2 = Z,\tag{149.5}\]
 which effects the summation required.\fn{In deriving this relation we have nowhere used the fact that the state denoted by the suffix 0 is the normal state of the atom. The relation therefore holds for any initial state.}
 
 Thus we find for the differential effective retardation the formula
-\[\dd \kappa = 4\pi \frac{Ze^4 \dd q}{mv^2 q} = \frac{2Ze^4 \dd o}{mv^2 \partial^2}\tag{149.6}\]
+\[\dd \kappa = 4\pi \frac{Ze^4 \dd q}{mv^2 q} = \frac{2Ze^4 \dd o}{mv^2 \vartheta^2}\tag{149.6}\]
 The range of applicability of this formula is given by the inequality
-\[(v_0/v)^2 \ll \partial \ll 1, \text{ i.e. } v_0/v \ll a_0 q \ll v/v_0.\]
+\[(v_0/v)^2 \ll \vartheta \ll 1, \text{ i.e. } v_0/v \ll a_0 q \ll v/v_0.\]
 Next, let us determine the total effective retardation $\kappa(q_1)$ for all collisions in which the transfer of momentum does not exceed some value $q_1$ such that $v_0/v \ll a_0 q_1 \ll v/v_0$:
 \[\kappa(q_1) = \sum_n \int_{q_{\min}}^{q_1} (E_n - E_0) \dd \sigma_n;\tag{149.7}\]
 $q_{\min}$ is given by (148.11). The integration and summation signs cannot be transposed, since $q_{\min}$ depends on $n$.
@@ -731,11 +731,11 @@ whence
 In the range from $q_0$ to $q_1$, on the other hand, we can first sum over $n$, which gives the expression (149.6) for $\dd \kappa$, and then on integrating over $q$ we have
 \[\kappa(q_1) - \kappa(q_0) = 4\pi (Ze^4/mv^2) \log(q_1/q_0).\tag{149.9}\]
 To transform the above expressions, we use the summation theorem obtained from formula (149.4) by putting there
-\[f = d_x/e = \sum_a x_a, \quad f = (1/m) \sum_a \hat{p}_{xa}.\]
+\[f = d_x/e = \sum_a x_a, \quad \dot f = (1/m) \sum_a \hat{p}_{xa}.\]
 
 % Source PDF 653
 \origpage{636}%
-Commuting $f^+$ and $f^-$ gives (in the present case, $f^-$ is the same as $f$) $f^+ - f^- f^- = -\ii \hbar Z/m$, so that\fn{The remark made concerning (149.5) applies to this relation also.}
+Commuting $f^+$ and $\dot f$ gives (in the present case, $f^+$ is the same as $f$) $\dot f f^+ - f^+\dot f = -\ii\hbar Z/m$, so that\fn{The remark made concerning (149.5) applies to this relation also.}
 \[\sum_n N_{0n} \equiv \sum_n (2m/e^2 \hbar^2)(E_n - E_0) |\langle n | d_x | 0 \rangle|^2 = Z.\tag{149.10}\]
 The quantities $N_{0n}$ are called the \emph{oscillator strengths} for the corresponding transitions.
 
@@ -745,9 +745,9 @@ Then, using (149.10), we can rewrite formula (149.8) in the form
 \[\kappa(q_0) = (4\pi Ze^4/mv^2) \log(q_0 \hbar v/I).\]
 Adding this to (149.9), we have finally
 \[\kappa(q_1) = (4\pi Ze^4/mv^2) \log(q_1 \hbar v/I).\tag{149.12}\]
-Only one constant characterizing the atom concerned appears in this formula.\fn{For hydrogen, $I = 0.55 me^4/\hbar^4 = 14.9 \text{ eV}$. For heavy atoms we should expect to get good accuracy on calculating the constant $I$ by the Thomas-Fermi method. It is easy to establish how the values of $I$ thus calculated will depend on $Z$. In the quasi-classical case, the eigenfrequencies of the system of particles correspond to the differences of the energy levels. The mean eigenfrequency of the atom is of the order of $v_0/a_0$; hence we can deduce that $I \sim \hbar v/a_0$. The velocities of the atomic electrons in the Thomas-Fermi model depend on $Z$ as $Z^{3/2}$, while the dimensions of the atom vary as $Z^{-1/3}$. Thus we find that $I$ should be proportional to $Z$: $I = \text{constant} \times Z$. From experimental results it can be found that the constant is of the order of magnitude of 10 eV.}
+Only one constant characterizing the atom concerned appears in this formula.\fn{For hydrogen, $I = 0.55 me^4/\hbar^2 = 14.9 \text{ eV}$. For heavy atoms we should expect to get good accuracy on calculating the constant $I$ by the Thomas-Fermi method. It is easy to establish how the values of $I$ thus calculated will depend on $Z$. In the quasi-classical case, the eigenfrequencies of the system of particles correspond to the differences of the energy levels. The mean eigenfrequency of the atom is of the order of $v_0/a_0$; hence we can deduce that $I \sim \hbar v/a_0$. The velocities of the atomic electrons in the Thomas-Fermi model depend on $Z$ as $Z^{2/3}$, while the dimensions of the atom vary as $Z^{-1/3}$. Thus we find that $I$ should be proportional to $Z$: $I = \text{constant} \times Z$. From experimental results it can be found that the constant is of the order of magnitude of 10 eV.}
 
-Expressing $q_1$ in terms of the scattering angle $\vartheta_1$ by means of $q_1 = 'mv\vartheta_1/\hbar$, we obtain the effective retardation in scattering through all angles $\vartheta \leq \vartheta_1$:
+Expressing $q_1$ in terms of the scattering angle $\vartheta_1$ by means of $q_1 = mv\vartheta_1/\hbar$, we obtain the effective retardation in scattering through all angles $\vartheta \leq \vartheta_1$:
 \[\kappa(\vartheta_1) = (4\pi Ze^4/mv^2) \log(mv^2\vartheta_1/I).\tag{149.13}\]
 If $q_1 a_0 \gg 1$ (i.e.~$\vartheta_1 \gg v_0/v$), we can express $\kappa$ as a function of the greatest amount of energy that can be transferred from the incident electron to the atom. We have shown in the previous section that, for $q a_0 \gg 1$, the atom is ionized, almost all the momentum $\hbar q$ and energy being given to one atomic electron. Hence $\hbar q$ and $\varepsilon$ are related by being the momentum and energy of an electron, i.e.~by $\varepsilon = \hbar^2 q^2/2m$. Substituting in (149.12) $q_1^2 = 2m\varepsilon_1/\hbar^2$, we obtain the effective retardation in collisions where the energy transfer is $\varepsilon \leq \varepsilon_1$:
 \[\kappa(\varepsilon_1) = (2\pi Ze^4/mv^2) \log(2m\varepsilon_1 v^2/I^2).\tag{149.14}\]

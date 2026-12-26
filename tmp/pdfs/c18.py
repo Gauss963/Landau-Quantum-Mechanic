@@ -83,4 +83,16 @@ line(598,r'\[\dd \sigma_r=\left(\frac{2e^2}{mv^2}\right)^2\biggl\{\Bigl\langle\B
 edit(647,(r'_{a=1}^{\infty}',r'_{a=1}^{Z}'),(r'iq \cdot (r_a - r_b)',r'\ii \mathbf q\cdot(\mathbf r_a-\mathbf r_b)'))
 for j in range(642,650):page(j,lambda s:s.replace(r'iq \cdot r',r'\ii\mathbf q\cdot\mathbf r').replace('iqx_a',r'\ii qx_a').replace('vector $q$',r'vector $\mathbf q$').replace(r' d\vartheta',r' \dd\vartheta'))
 
+
+edit(648,(r'\sum_{a,b} \e^{iq_a(r_a - r_b)}',r'\sum_{a\ne b}\e^{\ii\mathbf q\cdot(\mathbf r_a-\mathbf r_b)}'),('$x$-axis','$z$-axis'),(r'\problems\fn{We use atomic units in all the Problems.}',r'\problems\centerline{\small\itshape We use atomic units in all the Problems.}\smallskip'))
+line(625,r'\[\e^{\ii\mathbf q\cdot\mathbf r}=\e^{\ii qz}=\e^{\frac12\ii q(\xi-\eta)}.\]')
+line(630,r'\[\psi_{000}=\pi^{-1/2}\e^{-(\xi+\eta)/2}\]')
+line(632,r'\[\psi_{n_1,n_2,0}=\frac1{\sqrt{\pi}\,n^2}\e^{-(\xi+\eta)/2n}F(-n_1,1,\xi/n)F(-n_2,1,\eta/n)\]')
+edit(649,(r'i \pi \epsilon \cdot r',r'\ii\mathbf q\cdot\mathbf r'),(r'i q(\xi - n)',r'\ii q(\xi - \eta)'),(r']^{n-3}} [(n_1',r']^{n+3}} [(n_1'),('2^{1-1}','2^{11}'),(r'{v^2} n^2 \left[ \frac{1}{2}',r'{v^2} n^7 \left[ \frac{1}{3}'),('9/4)^3','9/4)^5'),('E_s','E_2'),('3! 0','3^{10}'),(r'by $\kappa$',r'by $\bm\kappa$'),(r'$\psi(\vec{r})$.',r'$\psi_{\bm\kappa}^{(-)}$'),(' = e^{-r}',r' = \e^{-r}'))
+edit(650,(r'$\psi(\vec{r})$',r'$\psi_{\bm\kappa}^{(-)}$'),(r'\pi/2\pi',r'\bm\kappa/2\pi'),(r'\langle \kappa',r'\langle \bm\kappa'),(r'-iq\cdot r',r'-\ii\mathbf q\cdot\mathbf r'),(r'\psi_\kappa^{(-)} *',r'\psi_{\bm\kappa}^{(-)*}'),(r'e^{-\pi/2\pi}',r'\e^{-\pi/2\kappa}'),('1-i/',r'1-\ii/'),(r'- i\kappa \cdot r',r'-\ii\bm\kappa\cdot\mathbf r'),(r'+ \kappa \cdot r',r'+\bm\kappa\cdot\mathbf r'),(r'$\kappa$',r'$\bm\kappa$'),(r'$(q, \kappa)',r'$(\mathbf q, \bm\kappa)'),('and $q$. The integration',r'and $\mathbf q$. The integration'),('F(i/',r'F(\ii/'),(' i(',r' \ii('),('[i(',r'[\ii('),(r'{i(',r'{\ii('),(r' i\kappa',r' \ii\kappa'),('k^3','k^2'))
+edit(651,(r'Nd\kappa',r'N\dd\kappa'),(r'\delta \gg',r'\vartheta \gg'),(r'iq_a \cdot r_a',r'\ii\mathbf q\cdot\mathbf r_a'),(r'derivative $f$',r'derivative $\dot f$'),('(f)_',r'(\dot f)_'),('ff^+',r'\dot f f^+'),('f^+ f',r'f^+\dot f'),(r'\[f = -',r'\[\dot f = -'),(r'q \cdot \nabla_a',r'\mathbf q \cdot \nabla_a'),('(i/',r'(\ii/'))
+edit(652,(r'i a \cdot r_a',r'\ii\mathbf q\cdot\mathbf r_a'),(r'\partial',r'\vartheta'),(r'\quad f =',r'\quad \dot f ='))
+line(725,lambda s:r'Commuting $f^+$ and $\dot f$ gives (in the present case, $f^+$ is the same as $f$) $\dot f f^+ - f^+\dot f = -\ii\hbar Z/m$, so that'+s[s.index(r'\fn'):])
+edit(653,(r'\hbar^4',r'\hbar^2'),('Z^{3/2}','Z^{2/3}'),("= 'mv","= mv"))
+
 save()

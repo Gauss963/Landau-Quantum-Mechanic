@@ -67,19 +67,18 @@ math 648 \dd \sigma_r = \left(\frac{2e^2}{mv^2}\right)^2 \left\{ Z - F^2(q) + \l
 math 648 \dd \sigma_r = Z(2e^2/mv^2)^2 \dd o/\vartheta^4,\tag{148.25}
 math 648 \sigma_r = 8\pi(e/\hbar v)^2 \langle d_x^2 \rangle \log(\beta v \hbar/e^2).\tag{148.2
 649 tube antehes nynzq cmins renege gape propem gmax sapa prostem sorution | problem
-math 649 \psi_0 = e^{-r}/\sqrt{\pi}
 650 dodow anegil miodie dodon kalertee tetandy fear erie jexo biet nbony tiny erin cong hiele lint edge sing ergo phils mind cosy costy eman idee dodo overall eran keser dedo sent | aligned gathered
-math 650 \langle \kappa | \e^{-iq\cdot r} | 0 \rangle = \int \psi_\kappa^{(-)} * \e^{-iq\cdot 
+math 650 \langle \bm\kappa | \e^{-\ii\mathbf q\cdot\mathbf r} | 0 \rangle = \int \psi_{\bm\kap
 651 inelastic cnle fonl fonfon haul teton pfft ihimgez ifan peth | path aligned
 math 651 \dd \kappa = 8\pi \left( \frac{e^2}{\hbar v} \right)^2 \sum_n (E_n - E_0) |\langle n 
 652 zadqg amin qmin gmin qoaq lldl fadle epse | 
-math 652 \dd \kappa = 4\pi \frac{Ze^4 \dd q}{mv^2 q} = \frac{2Ze^4 \dd o}{mv^2 \partial^2}\tag
+math 652 \dd \kappa = 4\pi \frac{Ze^4 \dd q}{mv^2 q} = \frac{2Ze^4 \dd o}{mv^2 \vartheta^2}\ta
 math 652 \kappa(q_1) - \kappa(q_0) = 4\pi (Ze^4/mv^2) \log(q_1/q_0).\tag{149.9}
 653 inelastic sameas thatt logi gohv qiho meyv smet hvlay | same aligned
 math 653 \sum_n N_{0n} \equiv \sum_n (2m/e^2 \hbar^2)(E_n - E_0) |\langle n | d_x | 0 \rangle|
 math 653 \kappa(q_0) = (4\pi Ze^4/mv^2) \log(q_0 \hbar v/I).
 math 653 \kappa(q_1) = (4\pi Ze^4/mv^2) \log(q_1 \hbar v/I).\tag{149.12}
-math 653 I = 0.55 me^4/\hbar^4 = 14.9 \text{ eV}
+math 653 I = 0.55 me^4/\hbar^2 = 14.9 \text{ eV}
 math 653 \kappa(\vartheta_1) = (4\pi Ze^4/mv^2) \log(mv^2\vartheta_1/I).\tag{149.13}
 math 653 \kappa(\varepsilon_1) = (2\pi Ze^4/mv^2) \log(2m\varepsilon_1 v^2/I^2).\tag{149.14}
 654 souution crosssection gana flog obtaint itis | solution aligned obtain
