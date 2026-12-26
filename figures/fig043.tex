@@ -40,8 +40,11 @@
 \draw[bond] (0,1.65)--(-1.52,.21)--(0,-1.65)--(1.52,-.21)--cycle
  (0,1.65)--(-.6,-.21)--(0,-1.65) (-1.52,.21)--(-.6,-.21)--(1.52,-.21);
 \foreach \x/\y/\p in {0/1.65/above,0/-1.65/below,-1.52/.21/left,1.52/-.21/right,-.6/-.21/below left,.6/.21/above right}
- \draw[light] (\x,\y) circle (2pt) node[\p=2pt,fill=white,inner sep=1.4pt] {F};
-\fill[dark] (0,0) circle (2.3pt) node[above=2.5pt,fill=white,inner sep=.8pt] {U};
+ \draw[light] (\x,\y) circle (2pt);
+\foreach \x/\y/\p in {0/1.65/above,0/-1.65/below,-1.52/.21/left,1.52/-.21/right,.6/.21/above right}
+ \node[\p=2pt] at (\x,\y) {F};
+\node at (-.26,-.49) {F};
+\fill[dark] (0,0) circle (2.3pt) node[above=9pt] {U};
 \end{scope}
 \begin{scope}[shift={(9,-4.75)}]
 \node at (-1.55,1.48) {(f)};
