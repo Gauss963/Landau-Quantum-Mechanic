@@ -73,4 +73,14 @@ for a,k in [('and $r$.','In what follows'),(r'\S{}138), we have','To simplify th
  pages[640]=movenote(pages[640],a,k)
 edit(641,(r'\frac{1}{2}(\sqrt{91/3}',r'\tfrac14(\sqrt{91/3}'))
 for j in range(636,642):page(j,lambda s:ops(s.replace(r'e^{2i',r'\e^{2\ii ').replace(r'e^{-2i',r'\e^{-2\ii ')))
+
+edit(642,(r"\psi_p, \psi_p'",r"\psi_{\mathbf p}, \psi_{\mathbf p'}"))
+edit(643,('prime to do.',r'prime to $\dd o$.'),('$p = p$',"$p' = p$"),('$m$th','$n$th'),('qdq',r'q\,\dd q'))
+pages[643]=movenote(pages[643],r'prime to $\dd o$.','In this form,')
+edit(645,(r'\text{ \dd o.}',r'\,\dd o.'),(r'\hbar q =',r'\hbar\mathbf q ='))
+edit(646,(r'\epsilon/e^2',r'\epsilon/\epsilon^2'))
+line(598,r'\[\dd \sigma_r=\left(\frac{2e^2}{mv^2}\right)^2\biggl\{\Bigl\langle\Bigl|\sum_a\e^{-iq \cdot r_a}\Bigr|^2\Bigr\rangle-\Bigl|\Bigl\langle\sum_a\e^{-iq \cdot r_a}\Bigr\rangle\Bigr|^2\biggr\}\frac{\dd o}{\vartheta^4}\tag{148.22}\]')
+edit(647,(r'_{a=1}^{\infty}',r'_{a=1}^{Z}'),(r'iq \cdot (r_a - r_b)',r'\ii \mathbf q\cdot(\mathbf r_a-\mathbf r_b)'))
+for j in range(642,650):page(j,lambda s:s.replace(r'iq \cdot r',r'\ii\mathbf q\cdot\mathbf r').replace('iqx_a',r'\ii qx_a').replace('vector $q$',r'vector $\mathbf q$').replace(r' d\vartheta',r' \dd\vartheta'))
+
 save()

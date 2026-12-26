@@ -50,7 +50,6 @@ math 642 U = Ze^2/r - \sum_{a=1}^Z e^2/|\mathbf{r} - \mathbf{r}_a|;
 math 643 Ze^2/r
 math 643 \dd \sigma_n = \frac{m^2}{4\pi^2\hbar^4} \frac{p'}{p} \left| \sum_a \iint \frac{e^2}{
 math 643 \dd \sigma_n = \left( \frac{e^2 m}{\hbar^2} \right)^2 \frac{4k'}{kq^4} |\langle n | \
-math 643 qdq = kk' \sin \vartheta d\vartheta = (kk'/2\pi) \dd o.\tag{148.8}
 644 inelastic fast atoms beni rain mvjh elte igxe aicnld lentes | 
 math 644 \dd \sigma_n = 8\pi \left( \frac{e^2}{\hbar v} \right)^2 \frac{\dd q}{q^3} |\langle n
 645 inelastic collisions asimilar sint como sink cost | axis similar
@@ -58,11 +57,11 @@ math 645 \dd \sigma_n = 2\pi \left( \frac{e^2}{\hbar v} \right)^2 |\langle n | (
 math 645 \dd \sigma = 4Z \left( \frac{e^2}{mv^2} \right)^2 \left[ \frac{1}{\sin^4 \vartheta} +
 646 inelastic collisions fast atoms esin ecos etfect acollisionin buvh | 
 math 646 \dd \sigma_\varepsilon = \pi Z e^4 \left[ \frac{1}{\varepsilon^2} + \frac{1}{(E-\vare
-math 646 \dd \sigma_\varepsilon = (\pi Z e^4/E) \dd \varepsilon/e^2
+math 646 \dd \sigma_\varepsilon = (\pi Z e^4/E) \dd \varepsilon/\varepsilon^2
 math 646 \sigma_n = 8\pi(e/\hbar v)^2 |\langle n|d_x|0\rangle|^2 \log(\beta_n v \hbar/e^2),\ta
 647 collisions kknl emrjore lead foal efonfon efonlf nzol fool ierey | aligned
 math 647 \begin{aligned} \dd \sigma_r &= \sum_{n \neq 0} \dd \sigma_n = 8\pi \left( \frac{e^2}
-math 647 \dd \sigma_r = \left( \frac{2e^2}{mv^2} \right)^2 \{ \langle \langle \sum_a \e^{-iq \
+math 647 \dd \sigma_r=\left(\frac{2e^2}{mv^2}\right)^2\biggl\{\Bigl\langle\Bigl|\sum_a\e^{-\ii
 648 between atoms problemst prostem souution prosiem sotution clare elee ellalem | solution
 math 648 \dd \sigma_r = \left(\frac{2e^2}{mv^2}\right)^2 \left\{ Z - F^2(q) + \left\langle \su
 math 648 \dd \sigma_r = Z(2e^2/mv^2)^2 \dd o/\vartheta^4,\tag{148.25}
