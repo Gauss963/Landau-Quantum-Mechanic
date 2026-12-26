@@ -7,20 +7,20 @@
 All the results given below apply, of course, not only to the addition of the total angular momenta of two particles (or systems) but also to the addition of the orbital angular momentum and spin of the same system, assuming that the spin-orbit coupling is sufficiently weak.} This rule is in fact closely related to the properties of wave functions with respect to spatial rotations, and follows immediately from the properties of spinors.
 
 The wave functions of particles with angular momenta $j_1$ and $j_2$ are symmetrical spinors of ranks $2j_1$ and $2j_2$, and the wave function of the system is their product,
-\[\psi^{(1)} \frac{\lambda_{\mu\dots}}{2j_1} \psi^{(2)} \frac{\rho_{\sigma\dots}}{2j_2},\tag{106.1}\]
+\[\psi^{(1)}\frac{\lambda\mu\ldots}{2j_1}\psi^{(2)}\frac{\rho\sigma\ldots}{2j_2}.\tag{106.1}\]
 Symmetrizing this product with respect to all the indices, we obtain a symmetrical spinor of rank $2(j_1 + j_2)$, corresponding to a state with total angular momentum $j_1 + j_2$. If we contract the product (106.1) with respect to one pair of indices, of which one must belong to $\psi^{(1)}$ and the other to $\psi^{(2)}$ (since otherwise the result is zero), the symmetry of each of the spinors $\psi^{(1)}$ and $\psi^{(2)}$ shows that it does not matter which indices are taken from $\lambda$, $\mu$, ... and $\rho$, $\sigma$, .... After symmetrization we obtain a symmetrical spinor of rank $2(j_1 + j_2 - 1)$, corresponding to a state with angular momentum $j_1 + j_2 - 1$.\fn{To avoid misunderstanding, the following comment is useful. The wave function of a system of two particles is always a spinor of rank $2(j_1 + j_2)$, and this is in general not equal to $2j$, where $j$ is the total angular momentum of the system. Such a spinor may, however, be equivalent to a spinor of lower rank. For example, the wave function of a system of two particles with angular momenta $j_1 = j_2 = \frac{1}{2}$ is a spinor of rank two; but if the total angular momentum $j = 0$, this spinor is antisymmetrical, and therefore reduces to a scalar. In general, the total angular momentum $j$ determines the symmetry of the spinor wave function of the system: this is symmetrical with respect to $2j$ indices and antisymmetrical with respect to the remainder.} Continuing this process, we find, in agreement with the rule already known, that $j$ takes values from $j_1 + j_2$ to $|j_1 - j_2|$, each occurring once.
 
 Mathematically, this involves the decomposition of the direct product $D^{(j_1)} \times D^{(j_2)}$ of two irreducible representations of the rotation group (with
 % Source PDF 451
 \origpage{434}%
 dimensions $2j_1 + 1$ and $2j_2 + 1$) into irreducible parts. The addition rule for angular momenta may then be written as
-\[D(j_1) \times D(j_2) = D(j_1 + j_2) + D(j_1 + j_2 - 1) + \dots + D(j_1 - j_2).\]
+\[D^{(j_1)}\times D^{(j_2)}=D^{(j_1+j_2)}+D^{(j_1+j_2-1)}+\dots+D^{(|j_1-j_2|)}.\]
 For a complete solution of the problem of the addition of angular momenta, we must also consider the problem of constructing the wave function of a system with a given total angular momentum from those of its two component particles.
 
-Let us begin with the simple case of the addition of two angular momenta to give a zero total angular momentum. Here we must evidently have $j_1 = j_2$ and angular momentum components $m_1 = -m_2$. Let $\psi_{j_m}$ be the normalized wave functions of the states of one particle with angular momentum $j$ and component thereof $m$ (in the non-spinor representation). The required wave function $\psi_0$ of the system is the sum of the products of the wave functions of the two particles with opposite values of $m$:
-\[\psi_0 = \frac{1}{\sqrt{(2j+1)}} \sum_{m=-j}^j (-1)^{j-m} \psi_{j_m} \psi_{j_{-m}}^{(2)},\tag{106.2}\]
+Let us begin with the simple case of the addition of two angular momenta to give a zero total angular momentum. Here we must evidently have $j_1 = j_2$ and angular momentum components $m_1 = -m_2$. Let $\psi_{jm}$ be the normalized wave functions of the states of one particle with angular momentum $j$ and component thereof $m$ (in the non-spinor representation). The required wave function $\psi_0$ of the system is the sum of the products of the wave functions of the two particles with opposite values of $m$:
+\[\psi_0 = \frac{1}{\sqrt{(2j+1)}} \sum_{m=-j}^j (-1)^{j-m} \psi^{(1)}_{jm}\psi^{(2)}_{j,-m},\tag{106.2}\]
 where $j$ is the common value of $j_1$ and $j_2$. The factor preceding the sum is due to the normalization. The coefficients in the sum must all have the same absolute value, since all values of the components $m$ of the angular momenta of the particles are equally probable. The sequence of signs in (106.2) is easily found by means of the spinor representation of the wave functions. In spinor notation the sum in (106.2) is a scalar (the total angular momentum of the system being zero)
-\[\psi_{(1)\lambda\mu\dots\psi_{(2)\lambda\mu\dots}}^{(2)},\tag{106.3}\]
+\[\psi^{(1)\lambda\mu\ldots}\psi^{(2)}_{\lambda\mu\ldots},\tag{106.3}\]
 formed from two spinors of rank $2j$. Using this, we find the signs in (106.2) directly from (57.3).
 
 It should be borne in mind, however, that in general only the relative signs of the terms in the sum (106.2) are determinate, while the sign of the whole sum may depend on the ``order of addition'' of the angular momenta. For, if we lower all spinor indices ($j+m$ ones and $j-m$ twos) in $\psi_{(1)}$ and raise them in $\psi_{(2)}$, the scalar (106.3) is multiplied by $(-1)^{2j}$, and therefore changes sign when $j$ is half-integral.
@@ -32,19 +32,19 @@ It is evident that the algebraic sum $j_1 + j_2 + j_3$ is an integer.
 % Source PDF 452
 \origpage{435}%
 The wave function of the system under consideration is the sum
-\[\psi_0 = \sum_{m_1, m_2, m_3} \binom{j_1 \quad j_2 \quad j_3}{m_1 \quad m_2 \quad m_3} \psi_{j_1 m_1 \psi_{j_2 m_2} \psi_{j_3 m_3}}^{(1)},\tag{106.4}\]
+\[\psi_0 = \sum_{m_1, m_2, m_3} \begin{pmatrix}j_1 & j_2 & j_3\\m_1 & m_2 & m_3\end{pmatrix}\psi^{(1)}_{j_1 m_1}\psi^{(2)}_{j_2 m_2}\psi^{(3)}_{j_3 m_3},\tag{106.4}\]
 taken over the values of each $m_i$ from $-j_i$ to $j_i$. The coefficients in this formula are termed \emph{Wigner 3j-symbols}. By definition they are non-zero only if $m_1 + m_2 + m_3 = 0$.
 
 When the suffixes 1, 2, 3 are permuted, the wave function (106.4) can change only by an unimportant phase factor. The 3j-symbols can in fact be defined as purely real quantities (see below), and then the indeterminacy of $\psi_0$ can consist only in its sign as a whole being indefinite (as is true of the function (106.2) also). This means that interchanging the columns of a 3j-symbol can either leave it unchanged or change its sign.
 
-The most symmetrical way of defining the coefficients in the sum (106.4), which is the definition generally used for the 3j-symbols, is as follows. In spinor notation, $\psi_0$ is a scalar formed by contracting the product of the three spinors $\psi_{(1)\lambda\mu\dots}$, $\psi_{(2)\lambda\mu\dots}$, $\psi_{(3)\lambda\mu\dots}$ with respect to all pairs of indices belonging to two different spinors. In each pair belonging to particles 1 and 2 the spinor index will be written superior with $\psi^{(1)}$ and inferior with $\psi^{(2)}$; in a pair belonging to particles 2 and 3, superior with $\psi^{(2)}$ and inferior with $\psi^{(3)}$; and in a pair belonging to particles 3 and 1, superior with $\psi^{(3)}$ and inferior with $\psi^{(1)}$. It is easily seen that the total number of pairs of each kind is $j_1 + j_2 - j_3, j_2 + j_3 - j_1, j_1 + j_3 - j_2$ respectively. This rule determines uniquely the sign of $\psi_0$.
+The most symmetrical way of defining the coefficients in the sum (106.4), which is the definition generally used for the 3j-symbols, is as follows. In spinor notation, $\psi_0$ is a scalar formed by contracting the product of the three spinors $\psi^{(1)\lambda\mu\dots}$, $\psi^{(2)\lambda\mu\dots}$, $\psi^{(3)\lambda\mu\dots}$ with respect to all pairs of indices belonging to two different spinors. In each pair belonging to particles 1 and 2 the spinor index will be written superior with $\psi^{(1)}$ and inferior with $\psi^{(2)}$; in a pair belonging to particles 2 and 3, superior with $\psi^{(2)}$ and inferior with $\psi^{(3)}$; and in a pair belonging to particles 3 and 1, superior with $\psi^{(3)}$ and inferior with $\psi^{(1)}$. It is easily seen that the total number of pairs of each kind is $j_1 + j_2 - j_3, j_2 + j_3 - j_1, j_1 + j_3 - j_2$ respectively. This rule determines uniquely the sign of $\psi_0$.
 
 It is evident that, with this definition, cyclic interchange of the indices 1, 2 and 3 leaves $\psi_0$ unchanged. This means that the 3j-symbol is unchanged when its columns are cyclically permuted. Interchange of any two indices is easily seen to require the raising of the lower indices and lowering of the upper indices in all $j_1 + j_2 + j_3$ pairs. This means that $\psi_0$ is multiplied by $(-1)^{j_1+j_2+j_3}$; in other words, the 3j-symbols have the property
-\[\binom{j_2 \quad j_1 \quad j_3}{m_2 \quad m_1 \quad m_3} = (-1)^{j_1+j_2+j_3} \binom{j_1 \quad j_2 \quad j_3}{m_1 \quad m_2 \quad m_3} \text{ etc.,}\tag{106.5}\]
+\[\begin{pmatrix}j_2 & j_1 & j_3\\m_2 & m_1 & m_3\end{pmatrix} = (-1)^{j_1+j_2+j_3} \begin{pmatrix}j_1 & j_2 & j_3\\m_1 & m_2 & m_3\end{pmatrix} \text{ etc.,}\tag{106.5}\]
 i.e.~they change sign when two columns are interchanged if $j_1 + j_2 + j_3$ is odd.
 
 Finally, we easily see that
-\[\binom{j_1 \quad j_2 \quad j_3}{-m_1 \quad -m_2 \quad -m_3} = (-1)^{j_1+j_2+j_3} \binom{j_1 \quad j_2 \quad j_3}{m_1 \quad m_2 \quad m_3};\tag{106.6}\]
+\[\begin{pmatrix}j_1 & j_2 & j_3\\-m_1 & -m_2 & -m_3\end{pmatrix} = (-1)^{j_1+j_2+j_3} \begin{pmatrix}j_1 & j_2 & j_3\\m_1 & m_2 & m_3\end{pmatrix};\tag{106.6}\]
 a change in the sign of the $z$-component of each angular momentum can be regarded as the result of a rotation through an angle $\pi$ about the $y$-axis, and this is equivalent to raising all the lower spinor indices and lowering all the upper ones (see (58.5)).
 
 From (106.4) we can derive an important formula which gives the wave function $\psi_{jm}$ of a system consisting of two particles and having given values of $j$ and $m$. To do so, we consider the particles 1 and 2 together as one system. Since the angular momentum $\mathbf{j}$ of this system together with the angular
@@ -52,23 +52,23 @@ From (106.4) we can derive an important formula which gives the wave function $\
 \origpage{436}%
 momentum $j_3$ of particle 3 gives a total angular momentum of zero, we must have $j = j_3$, $m = -m_3$. According to (106.2) we can then write
 \[\psi_0 = \frac{1}{\sqrt{(2j+1)}} \sum_m (-1)^{j-m} \psi_{jm} \psi^{(3)}_{j,-m}.\tag{106.7}\]
-This formula is to be compared with (106.4) (in which we replace $j_3$, $m_3$ by $j$, $-m$). Here, however, we must first take into account the fact that the rule for constructing the sum in (106.7) according to (106.3) does not correspond to the rule for constructing the sum (106.4): to bring (106.7) to the form (106.4) we must, as is easily seen, interchange pairs of upper and lower indices corresponding to particles 1 and 3. This leads to an additional factor $(-1)^{j_1-j_1+j_1}$. The result is\fn{Under time reversal, the wave functions change in accordance with (60.2):
+This formula is to be compared with (106.4) (in which we replace $j_3$, $m_3$ by $j$, $-m$). Here, however, we must first take into account the fact that the rule for constructing the sum in (106.7) according to (106.3) does not correspond to the rule for constructing the sum (106.4): to bring (106.7) to the form (106.4) we must, as is easily seen, interchange pairs of upper and lower indices corresponding to particles 1 and 3. This leads to an additional factor $(-1)^{j_1-j_2+j_3}$. The result is\fn{Under time reversal, the wave functions change in accordance with (60.2):
 \[\psi_{jm} \rightarrow (-1)^{j-m} \psi_{j,-m}.\]
-It is easily verified that the function $\psi_{jm}$ on the left of (106.8) is transformed in this way if the functions $\psi_{j_1, m_1}$ and $\psi_{j_2, m_2}$ on the right are.}
-\[\psi_{jm} = (-1)^{j_1-j_1+m} \sqrt{(2j+1)} \sum_{m_1, m_2} \binom{j_1}{m_1} \binom{j_2}{m_2} \binom{j}{-m} \psi^{(1)}_{j_1, m_1} \psi^{(2)}_{j_2, m_2},\tag{106.8}\]
+It is easily verified that the function $\psi_{jm}$ on the left of (106.8) is transformed in this way if the functions $\psi_{j_1 m_1}$ and $\psi_{j_2 m_2}$ on the right are.}
+\[\psi_{jm} = (-1)^{j_1-j_2+m} \sqrt{(2j+1)} \sum_{m_1, m_2} \begin{pmatrix}j_1 & j_2 & j\\m_1 & m_2 & -m\end{pmatrix} \psi^{(1)}_{j_1 m_1} \psi^{(2)}_{j_2 m_2},\tag{106.8}\]
 where the summation over $m_1$ and $m_2$ is subject to the condition $m_1 + m_2 = m$.
 
 Formula (106.8) gives the required expression for obtaining the wave function of a system from those of its two particles, which have definite angular momenta $j_1$ and $j_2$. It can be written in the form
-\[\psi_{jm} = \sum_{m_1, m_2} \langle m_1 m_2 | jm \rangle \psi^{(1)}_{j_1, m_1} \psi^{(2)}_{j_2, m_2} \quad (m_2 = m - m_1).\tag{106.9}\]
+\[\psi_{jm} = \sum_{m_1, m_2} \langle m_1 m_2 | jm \rangle \psi^{(1)}_{j_1 m_1} \psi^{(2)}_{j_2 m_2} \quad (m_2 = m - m_1).\tag{106.9}\]
 The coefficients
-\[\langle m_1 m_2 | jm \rangle = (-1)^{j_1-j_1+m} \sqrt{(2j+1)} \binom{j_1}{m_1} \binom{j_2}{m_2} \binom{j}{-m}\tag{106.10}\]
+\[\langle m_1 m_2 | jm \rangle = (-1)^{j_1-j_2+m} \sqrt{(2j+1)} \begin{pmatrix}j_1 & j_2 & j\\m_1 & m_2 & -m\end{pmatrix}\tag{106.10}\]
 form the matrix of the transformation from the complete orthonormal set of $(2j_1+1)(2j_2+1)$ wave functions of states $|m_1 m_2\rangle$ to the similar set of wave functions of states $|jm\rangle$ (for given values of $j_1, j_2$). They are called \emph{vector addition coefficients} or \emph{Clebsch-Gordan coefficients}. The notation $\langle m_1 m_2 | jm \rangle$ corresponds to the general notation for the coefficients in the expansion of one set of functions in terms of another (11.18). To simplify, we have omitted the quantum numbers $j_1$ and $j_2$, which are the same in both sets of functions. When necessary, these are included, in the form $\langle j_1 m_1 j_2 m_2 | j_1 j_2 jm \rangle$.\fn{The Clebsch-Gordan coefficients are also denoted in the literature by
-\[C_{m_1, m_1}^{j_1} \text{ or } C_{j_1, m_1, j_2, m_2}^{j_2}.\]}
+\[C_{m_1m_2}^{jm} \text{ or } C_{j_1m_1j_2m_2}^{jm}.\]}
 
 % Source PDF 454
 \origpage{437}%
 The matrix of the transformation (106.9) is unitary (see $\S{}12$). The coefficients of the inverse transformation
-\[\psi^{(1)}_{j,m_1}\psi^{(2)}_{j,m_2} = \sum_{j=|j_1-j_1|}^{j_1+j_2} \langle j, m_1 + m_2 | m_1 m_2 \rangle \psi_{j,m_1+m_2}\tag{106.11}\]
+\[\psi^{(1)}_{j_1m_1}\psi^{(2)}_{j_2m_2} = \sum_{j=|j_2-j_1|}^{j_1+j_2} \langle j, m_1 + m_2 | m_1 m_2 \rangle \psi_{j,m_1+m_2}\tag{106.11}\]
 are therefore the complex conjugates of those in the transformation (106.9). We shall see later that these coefficients are real, so that we have simply
 \[\langle m_1 m_2 | jm \rangle = \langle jm | m_1 m_2 \rangle.\]
 According to the general rules of quantum mechanics, the squares of the coefficients in the expansion (106.11) give the probability for the system to have any particular values of $j$ and $m$ (for given $j_1, m_1$ and $j_2, m_2$).
@@ -77,10 +77,10 @@ The unitarity of the transformation (106.9) means that its coefficients satisfy 
 \[\begin{aligned} & \sum_{m_1, m_2} \langle m_1 m_2 | jm \rangle \langle m_1 m_2 | j' m' \rangle \\ &= (2j+1) \sum_{m_1, m_2} \begin{pmatrix} j_1 & j_2 & j \\ m_1 & m_2 & -m \end{pmatrix} \begin{pmatrix} j_1 & j_2 & j' \\ m_1 & m_2 & -m' \end{pmatrix} \\ &= \delta_{jj'} \delta_{mm'}, \end{aligned}\tag{106.12}\]
 \[\begin{aligned} & \sum_j \langle m_1 m_2 | jm \rangle \langle m_1' m_2' | jm \rangle \\ &= \sum_j (2j+1) \begin{pmatrix} j_1 & j_2 & j \\ m_1 & m_2 & -m \end{pmatrix} \begin{pmatrix} j_1 & j_2 & j \\ m_1' & m_2' & -m \end{pmatrix} \\ &= \delta_{m_1 m_1'} \delta_{m_2 m_2'} . \end{aligned}\tag{106.13}\]
 The explicit general form of the 3j-symbols is quite lengthy. It can be written as\fn{The coefficients in (106.9) were first calculated by E. P. Wigner (1931). Their symmetry properties and the symmetrical expression (106.14) were first derived by G. Racah (1942). The most direct method of calculation is probably to go immediately from the spinor representation of $\psi_0$ (appropriately normalized) to the representation in the form of the sum (106.4) by means of the correspondence formula (57.6); it may be noted that, since the coefficient in this formula is real, so also must be the 3j-symbols. Another derivation is given by A. R. Edmonds, \emph{Angular Momentum in Quantum Mechanics}, Princeton, 1957. The table of 3j-symbols given below is also taken from Edmonds's book.}
-\[\begin{pmatrix} j_1 & j_2 & j_3 \\ m_1 & m_2 & m_3 \end{pmatrix} = \left[ \frac{(j_1 + j_2 - j_3)!(j_1 - j_2 + j_3)!(-j_1 + j_2 + j_3)!}{(j_1 + j_2 + j_3 + 1)!} \right]^{1/2} \times\]
+\[\begin{pmatrix} j_1 & j_2 & j_3 \\ m_1 & m_2 & m_3 \end{pmatrix} = \left[ \frac{(j_1 + j_2 - j_3)!(j_1 - j_2 + j_3)!(-j_1 + j_2 + j_3)!}{(j_1 + j_2 + j_3 + 1)!} \right]^{1/2}\]
 % Source PDF 455
 \origpage{438}%
-\[\begin{aligned} & \times [(j_1 + m_1)!(j_1 - m_1)!(j_2 + m_2)!(j_2 - m_2)!(j_3 + m_3)!(j_3 - m_3)!]^{1/2} \\ &{}\times \sum_z \frac{(-1)^{z+j_1-j_2-m_3}}{z!(j_1+j_2-j_3-z)!(j_1-m_1-z)!(j_2+m_2-z)!(j_3-j_2+m_1+z)!(j_3-j_1-m_2+z)!} \end{aligned}\tag{106.14}\]
+\[\begin{aligned} & \times [(j_1 + m_1)!(j_1 - m_1)!(j_2 + m_2)!(j_2 - m_2)!(j_3 + m_3)!(j_3 - m_3)!]^{1/2} \\ & \times \sum_z \frac{(-1)^{z+j_1-j_2-m_3}}{z!(j_1+j_2-j_3-z)!(j_1-m_1-z)!(j_2+m_2-z)!(j_3-j_2+m_1+z)!(j_3-j_1-m_2+z)!} \end{aligned}\tag{106.14}\]
 The summation is over all integers $z$ but, since the factorial of a negative number is infinite, the sum contains only a finite number of terms. The coefficient of the sum is obviously symmetrical in the suffixes 1, 2, 3; the symmetry of the sum itself appears if the values of the summation variable $z$ are interchanged.
 
 Besides the symmetry properties (106.5) and (106.6), which follow immediately from the definition of the 3j-symbols, the latter also have other symmetry properties, though the derivation of these is more complex and will not be given here. The properties in question can be conveniently formulated in terms of a three-by-three array of numbers derived from the parameters of the 3j-symbol as follows:
@@ -90,8 +90,8 @@ the sum of the numbers in each row and each column of this array is $j_1 + j_2 +
 Some of the simpler formulae for particular cases will be given here. The value
 \[\begin{pmatrix} j & j & 0 \\ m & -m & 0 \end{pmatrix} = (-1)^{j-m} \frac{1}{\sqrt{(2j+1)}}\tag{106.16}\]
 corresponds to formula (106.2). The formulae
-\[\begin{aligned} \begin{pmatrix} j_1 & j_2 & j_1 + j_2 \\ m_1 & m_2 & -m_1 - m_2 \end{pmatrix} = & (-1)^{j_1-j_2+m_1+m_2} \\ &{}\times \left[ \frac{(2j_1)!(2j_2)!(j_1+j_2+m_1+m_2)!(j_1+j_2-m_1-m_2)!}{(2j_1+2j_2+1)!(j_1+m_1)!(j_1-m_1)!(j_2+m_2)!(j_2-m_2)!} \right]^{1/2}, \end{aligned}\tag{106.17}\]
-\[\begin{pmatrix} j_1 & j_2 & j_3 \\ j_1 & -j_1 - m_3 & m_3 \end{pmatrix} = (-1)^{-j_1+j_2+m_3} \times\]
+\[\begin{aligned} \begin{pmatrix} j_1 & j_2 & j_1 + j_2 \\ m_1 & m_2 & -m_1 - m_2 \end{pmatrix} = & (-1)^{j_1-j_2+m_1+m_2} \\ & \times \left[ \frac{(2j_1)!(2j_2)!(j_1+j_2+m_1+m_2)!(j_1+j_2-m_1-m_2)!}{(2j_1+2j_2+1)!(j_1+m_1)!(j_1-m_1)!(j_2+m_2)!(j_2-m_2)!} \right]^{1/2}, \end{aligned}\tag{106.17}\]
+\[\begin{pmatrix} j_1 & j_2 & j_3 \\ j_1 & -j_1 - m_3 & m_3 \end{pmatrix} = (-1)^{-j_1+j_2+m_3}\]
 % Source PDF 456
 \origpage{439}%
 \[\times \left[ \frac{(2j_1)!(-j_1+j_2+j_3)!(j_1+j_2+m_3)!(j_3-m_3)!}{(j_1+j_2+j_3+1)!(j_1-j_2+j_3)!(j_1+j_2-j_3)!(-j_1+j_2-m_3)!(j_3+m_3)!} \right]^{1/2}\]
@@ -161,11 +161,11 @@ $2$ & $j+2$ & $\displaystyle \sqrt{\frac{(j-m-1)(j-m)(j-m+1)(j-m+2)}{(2j+1)(2j+2
 Determine the angle dependence of the wave functions of a particle with spin $\frac{1}{2}$ in states with given values of the orbital angular momentum $l$, the total angular momentum $j$ and component thereof $m$.
 
 \solution The problem is solved by the general formula (106.8), in which $\psi^{(1)}$ must be taken as the eigenfunctions of the orbital angular momentum (i.e.~the spherical harmonic functions $Y_{lm}$), and $\psi^{(2)}$ as the spin wave function $\chi(\sigma)$ (where $\sigma = \pm \frac{1}{2}$):
-\[\psi_{jm} = (-1)^{l+m-1/2} \sqrt{(2j+1)} \sum_{\sigma} \binom{l}{m-\sigma} \binom{\frac{1}{2}}{\sigma} \binom{j}{-m} Y_{l,m-\sigma} \chi(\sigma).\]
+\[\psi_{jm} = (-1)^{l+m-1/2} \sqrt{(2j+1)} \sum_{\sigma} \begin{pmatrix}l & \tfrac12 & j\\m-\sigma & \sigma & -m\end{pmatrix} Y_{l,m-\sigma} \chi(\sigma).\]
 Substituting the values of the 3j-symbols, we obtain
 \[\begin{aligned}
- \psi_{l+1/2,m} &= \sqrt{\frac{j+m}{2j}} \chi^{(\frac{1}{2})} Y_{l,m-1/2} + \sqrt{\frac{j-m}{2j}} \chi^{(-\frac{1}{2})} Y_{l,m+1/2}, \\
- \psi_{l-1/2,m} &= -\sqrt{\frac{j-m+1}{2j+2}} \chi^{(\frac{1}{2})} Y_{l,m-1/2} + \sqrt{\frac{j+m+1}{2j+2}} \chi^{(-\frac{1}{2})} Y_{l,m+1/2}.
+ \psi_{l+1/2,m} &= \sqrt{\frac{j+m}{2j}} \chi(\tfrac12) Y_{l,m-1/2} + \sqrt{\frac{j-m}{2j}} \chi(-\tfrac12) Y_{l,m+1/2}, \\
+ \psi_{l-1/2,m} &= -\sqrt{\frac{j-m+1}{2j+2}} \chi(\tfrac12) Y_{l,m-1/2} + \sqrt{\frac{j+m+1}{2j+2}} \chi(-\tfrac12) Y_{l,m+1/2}.
  \end{aligned}\]
 % Source PDF 458
 \origpage{441}%
@@ -176,20 +176,20 @@ In \S{}29 formulae have been obtained which give the matrix elements of a vector
 The set of $2k+1$ components of an irreducible tensor of rank $k$ (an integer) are equivalent, as regards their transformation properties, to a set of $2k+1$ spherical harmonic functions $Y_{kq}$, $q = -k, \dots, k$ (see the last footnote to \S{}57). This means that, by means of appropriate linear combinations of the components of the tensor, we can obtain a set of quantities which are transformed under rotations as the functions $Y_{kq}$. A set of such quantities, which will be denoted here by $f_{kq}$, is called a \emph{spherical tensor} of rank $k$.
 
 For example, $k = 1$ for a vector, and the quantities $f_{1q}$ are related to the components of the vector by the formulae
-\[f_{10} = ia_z, \quad f_{1,\pm 1} = \mp \frac{\ii}{\sqrt{2}}(a_x \pm ia_y);\tag{107.1}\]
+\[f_{10} = \ii a_z, \quad f_{1,\pm 1} = \mp \frac{\ii}{\sqrt{2}}(a_x \pm \ii a_y);\tag{107.1}\]
 cf.~(57.7). The corresponding formulae for a tensor of rank two are
-\[\left. \begin{aligned} f_{20} &= -\sqrt{\frac{1}{2}}a_{zz}, & f_{2,\pm 1} &= \pm(a_{zz} \pm ia_{yz}), \\ f_{2,\pm 2} &= -\frac{1}{2}(a_{xz} - a_{yy} \pm 2ia_{zy}), \end{aligned} \right\}\tag{107.2}\]
-with $a_{zz} + a_{yy} + a_{zz} = 0$.\fn{It is assumed that the quantities $f_{kq}$ are complex only because of the use of spherical components, i.e.~that the original Cartesian components of the tensor are real.}
+\[\left.\begin{gathered}f_{20}=-\sqrt{\tfrac32}a_{zz},\qquad f_{2,\pm1}=\pm(a_{xz}\pm\ii a_{yz}),\\ f_{2,\pm2}=-\tfrac12(a_{xx}-a_{yy}\pm2\ii a_{xy}),\end{gathered}\right\}\tag{107.2}\]
+with $a_{xx} + a_{yy} + a_{zz} = 0$.\fn{It is assumed that the quantities $f_{kq}$ are complex only because of the use of spherical components, i.e.~that the original Cartesian components of the tensor are real.}
 
-The construction of tensor products from two (or more) spherical tensors $f_{k_1q_1}, f_{k_2q_2}$ is effected in accordance with the rules for addition of angular momenta, with $k_1, k_2$ formally representing the ``angular momenta'' corresponding to these tensors. Thus from two spherical tensors of ranks $k_1$ and $k_2$, one can form spherical tensors of ranks $K = k_1 + k_2, \dots, |k_1 - k_2|$ by means of the formulae
-\[\begin{aligned} (f_{k_1}g_{k_1})_{KQ} &= \sum_{q_1, q_2} \langle q_1 q_2 | KQ \rangle f_{k_1q_1} g_{k_2q_2}, \\ &= (-1)^{k_1-k_2+Q} \sqrt{(2K+1)} \sum_{q_1, q_2} \binom{k_1}{q_1} \binom{k_2}{q_2} \frac{K}{Q} f_{k_1q_1} g_{k_2q_2}; \end{aligned}\tag{107.3}\]
+The construction of tensor products from two (or more) spherical tensors $f_{k_1q_1}, g_{k_2q_2}$ is effected in accordance with the rules for addition of angular momenta, with $k_1, k_2$ formally representing the ``angular momenta'' corresponding to these tensors. Thus from two spherical tensors of ranks $k_1$ and $k_2$, one can form spherical tensors of ranks $K = k_1 + k_2, \dots, |k_1 - k_2|$ by means of the formulae
+\[\begin{aligned} (f_{k_1}g_{k_2})_{KQ} &= \sum_{q_1, q_2} \langle q_1 q_2 | KQ \rangle f_{k_1q_1} g_{k_2q_2}, \\ &= (-1)^{k_1-k_2+Q} \sqrt{(2K+1)} \sum_{q_1, q_2} \begin{pmatrix}k_1 & k_2 & K\\q_1 & q_2 & -Q\end{pmatrix} f_{k_1q_1} g_{k_2q_2}; \end{aligned}\tag{107.3}\]
 cf.~(106.9). The scalar product of two spherical tensors of the same rank $k$ is, however, usually defined as
-\[(f_{kq}g_k)_{00} = \sum_q (-1)^{k-q} f_{kq} g_{k,-q},\tag{107.4}\]
+\[(f_kg_k)_{00} = \sum_q (-1)^{k-q} f_{kq} g_{k,-q},\tag{107.4}\]
 which differs from the definition according to (107.3) with $K = Q = 0$ by
 % Source PDF 459
 \origpage{442}%
 the factor $\sqrt{(2k+1)}$; cf.~(106.2).\fn{If $\mathbf{A}$ and $\mathbf{B}$ are two vectors corresponding to the spherical tensors $f_{1q}$ and $g_{1q}$ according to formulae (107.1), then $(f_1g_1)_{00} = \mathbf{A} \cdot \mathbf{B}$.} This definition can also be written in the form
-\[(f_{kq}k)_{00} = \sum_q f_{kq}kq^*\]
+\[(f_k g_k)_{00}=\sum_q f_{kq} g_{kq}^*\]
 if we note that the complex conjugate of a spherical tensor is given by
 \[f_{kq}^* = (-1)^{k-q} f_{k,-q};\]
 cf.~(28.9).\fn{Here we may repeat the comment made concerning formula (106.8): with this rule, taking the complex conjugate of the tensors of ranks $k_1$ and $k_2$ on the right of (107.3) leads to a similar result for the tensor of rank $K$ on the left.}
@@ -198,38 +198,38 @@ The representation of physical quantities in the form of spherical tensors is pa
 
 By the definition of the matrix elements we have
 \[f_{kq}\psi_{njm} = \sum_{n'j'm'} \langle n'j'm' | f_{kq}|njm\rangle \psi_{n'j'm'},\tag{107.5}\]
-where the $\psi_{njm}$ are the wave functions of the stationary states of the system, described by its angular momentum $j$, component thereof $m$ and the set of the remaining quantum numbers $n$. As regards transformation properties, the functions on the right-hand and left-hand sides of equation (107.5) correspond to the respective sides of equation (106.11). Hence we immediately obtain the selection rules: the matrix elements of the components $f_{kq}$ of an irreducible tensor of rank $k$ are zero except for transitions $jm \rightarrow j'm'$ which satisfy the ``angular momentum addition rule'' $j' = j + k$; the numbers $j', j, k$ must satisfy the ``triangle rule'', i.e.~must be able to form the sides of a closed triangle, and $m' = m + q$. In particular, the diagonal matrix elements can be different from zero only if $2j \geq k$.
+where the $\psi_{njm}$ are the wave functions of the stationary states of the system, described by its angular momentum $j$, component thereof $m$ and the set of the remaining quantum numbers $n$. As regards transformation properties, the functions on the right-hand and left-hand sides of equation (107.5) correspond to the respective sides of equation (106.11). Hence we immediately obtain the selection rules: the matrix elements of the components $f_{kq}$ of an irreducible tensor of rank $k$ are zero except for transitions $jm \rightarrow j'm'$ which satisfy the ``angular momentum addition rule'' $\mathbf j'=\mathbf j+\mathbf k$; the numbers $j', j, k$ must satisfy the ``triangle rule'', i.e.~must be able to form the sides of a closed triangle, and $m' = m + q$. In particular, the diagonal matrix elements can be different from zero only if $2j \geq k$.
 
 Next, it follows from the same transformation correspondence that the coefficients in the sum (107.5) must be proportional to the coefficients in (106.11) (the \emph{Wigner--Eckart theorem}). This determines the dependence of the coefficients on the numbers $m$ and $m'$, and the matrix elements are therefore written in the form
-\[\langle n'j'm' | f_{kq}|njm \rangle = i^k (-1)^{j_{\max}-m'} \begin{pmatrix} j' & k & j \\ -m' & q & m \end{pmatrix} \langle n'j' | f_k | nj \rangle,\tag{107.6}\]
-where $j_{\max}$ is the greater of $j$ and $j'$, and the $\langle n'j' | f_k | nj \rangle$ are quantities independent of $m, m'$ and $q$, called the \emph{reduced matrix elements}. This formula gives the solution to the problem of determining the dependence of the matrix elements on the angular momentum components. The dependence
+\[\langle n'j'm' | f_{kq}|njm \rangle = \ii^k (-1)^{j_{\max}-m'} \begin{pmatrix} j' & k & j \\ -m' & q & m \end{pmatrix} \langle n'j' \| f_k \| nj \rangle,\tag{107.6}\]
+where $j_{\max}$ is the greater of $j$ and $j'$, and the $\langle n'j' \| f_k \| nj \rangle$ are quantities independent of $m, m'$ and $q$, called the \emph{reduced matrix elements}. This formula gives the solution to the problem of determining the dependence of the matrix elements on the angular momentum components. The dependence
 % Source PDF 460
 \origpage{443}%
 is entirely governed by the symmetry properties with respect to the rotation group, whereas the dependence on the other quantum numbers is determined by the physical nature of the $f_{kq}$ themselves.\fn{From these results, in particular, there follow at once the selection rules given in \S{}29 for the matrix elements of a vector and formulae (29.7)--(29.9) for these.}
 
 The operators $\hat{f}_{kq}$ are related by
-\[f_{kq}^+ = (-1)^{k-q} f_{k,-q}.\tag{107.7}\]
+\[\hat f_{kq}^+ = (-1)^{k-q} \hat f_{k,-q}.\tag{107.7}\]
 The equation
 \[\langle n'j'm' | f_{kq} | njm \rangle^* = (-1)^{k-q} \langle njm | f_{k,-q} | n'j'm' \rangle\tag{107.8}\]
 therefore holds for their matrix elements. Substituting (107.6) and using the properties (106.5) and (106.6) of the 3$j$-symbols, we obtain for the reduced matrix elements the ``Hermitian'' relation\fn{The phase factor in the definition (107.6) is in fact chosen so as to make this relation valid.}
-\[\langle n'j' | f_k | nj \rangle = \langle nj | f_k | n'j' \rangle^*.\tag{107.9}\]
+\[\langle n'j' \| f_k \| nj \rangle = \langle nj \| f_k \| n'j' \rangle^*.\tag{107.9}\]
 The matrix elements of the scalar (107.4) are diagonal in $j$ and $m$. According to rule of matrix multiplication
-\[\begin{aligned} \langle n'jm | (f_k g_k)_{00} | njm \rangle &= \sum_q (-1)^{k-q} \sum_{n'',j'',m''} \langle n'jm | f_{kq} | n''j''m'' \rangle \\ &{}\times \langle n''j''m'' | g_k, -q | njm \rangle. \end{aligned}\]
+\[\begin{aligned} \langle n'jm | (f_k g_k)_{00} | njm \rangle &= \sum_q (-1)^{k-q} \sum_{n'',j'',m''} \langle n'jm | f_{kq} | n''j''m'' \rangle \\ &\times \langle n''j''m'' | g_{k,-q} | njm \rangle. \end{aligned}\]
 Substituting here the expressions (107.6) and effecting the summation over $q$ and $m''$ by means of the orthogonality relation for the 3$j$-symbols, we obtain
-\[\langle n'jm | (f_k g_k)_{00} | njm \rangle = \frac{1}{2j+1} \sum_{n'',j''} \langle n'j | f_k | n''j'' \rangle \langle n''j'' | g_k | nj \rangle.\tag{107.10}\]
+\[\langle n'jm | (f_k g_k)_{00} | njm \rangle = \frac{1}{2j+1} \sum_{n'',j''} \langle n'j \| f_k \| n''j'' \rangle \langle n''j'' \| g_k \| nj \rangle.\tag{107.10}\]
 Similarly, we easily obtain the following formulae for the sums of the squared matrix elements:
-\[\sum_{q,m'} |\langle n'j'm' | f_{kq} | njm \rangle|^2 = \frac{1}{2j+1} |\langle n'j' | f_k | nj \rangle|^2,\tag{107.11}\]
-\[\sum_{m,m'} |\langle n'j'm' | f_{kq} | njm \rangle|^2 = \frac{1}{2k+1} |\langle n'j' | f_k | nj \rangle|^2.\tag{107.12}\]
+\[\sum_{q,m'} |\langle n'j'm' | f_{kq} | njm \rangle|^2 = \frac{1}{2j+1} |\langle n'j' \| f_k \| nj \rangle|^2,\tag{107.11}\]
+\[\sum_{m,m'} |\langle n'j'm' | f_{kq} | njm \rangle|^2 = \frac{1}{2k+1} |\langle n'j' \| f_k \| nj \rangle|^2.\tag{107.12}\]
 In the first of these the summation is over $q$ and $m'$ for a given value of $m$, and in the second it is over $m$ and $m'$ for a given value of $q$ (in every case, $m' = m + q$).
 
 % Source PDF 461
 \origpage{444}%
 For reference purposes we may consider the case where the quantities $f_{kq}$ are the spherical harmonic functions $Y_{kq}$ themselves, and give their matrix elements for transitions between the states of one particle with integral orbital angular momenta $l_1$ and $l_2$, i.e.~the integrals
-\[\langle l_1 m_1 | Y_{lm} | l_2 m_2 \rangle = \int Y_{l,m} * Y_{lm} Y_{l,m} \dd o.\tag{107.13}\]
-Besides the selection rule corresponding to the rule of addition of angular momenta ($l+l_2=l_1$), there is also a rule for these matrix elements whereby the sum $l+l_1+l_2$ must be even. This is due to the conservation of parity, according to which the product $(-1)^{l_1+l_2}$ of the parities of the two states must be the same as the parity $(-1)^l$ of the physical quantity considered (see \S{}30).
+\[\langle l_1 m_1 | Y_{lm} | l_2 m_2 \rangle = \int Y_{l_1 m_1}^* Y_{lm} Y_{l_2 m_2} \dd o.\tag{107.13}\]
+Besides the selection rule corresponding to the rule of addition of angular momenta ($\mathbf l+\mathbf l_2=\mathbf l_1$), there is also a rule for these matrix elements whereby the sum $l+l_1+l_2$ must be even. This is due to the conservation of parity, according to which the product $(-1)^{l_1+l_2}$ of the parities of the two states must be the same as the parity $(-1)^l$ of the physical quantity considered (see \S{}30).
 
 The matrix elements (107.13) are a particular case of a more general integral to be calculated in \S{}110 (see the footnote to that section). They are given by
-\[\begin{aligned} & \langle l_1 m_1 | Y_{lm} | l_2 m_2 \rangle \\ &= (-1)^{m_1 i - l_1 + l_2 + l} \begin{pmatrix} l_1 & l & l_2 \\ -m_1 & m & m_2 \end{pmatrix} \begin{pmatrix} l_1 & l & l_2 \\ 0 & 0 & 0 \end{pmatrix} \times \\ & \quad \times \left[ \frac{(2l+1)(2l_1+1)(2l_2+1)}{4\pi} \right]^{1/2}. \end{aligned}\tag{107.14}\]
+\[\begin{aligned} & \langle l_1 m_1 | Y_{lm} | l_2 m_2 \rangle \\ &= (-1)^{m_1}\ii^{-l_1 + l_2 + l} \begin{pmatrix} l_1 & l & l_2 \\ -m_1 & m & m_2 \end{pmatrix} \begin{pmatrix} l_1 & l & l_2 \\ 0 & 0 & 0 \end{pmatrix} \\ & \quad \times \left[ \frac{(2l+1)(2l_1+1)(2l_2+1)}{4\pi} \right]^{1/2}. \end{aligned}\tag{107.14}\]
 In particular, for $m_1 = m_2 = m = 0$ we find the integral of the product of three Legendre polynomials:
 \[\int_{-1}^1 P_l(\mu) P_{l_1}(\mu) P_{l_2}(\mu) \dd \mu = 2 \begin{pmatrix} l_1 & l & l_2 \\ 0 & 0 & 0 \end{pmatrix}^2.\tag{107.15}\]
 \section{6j-symbols}
@@ -243,7 +243,7 @@ cf.~the method of constructing the scalar (106.2).
 % Source PDF 462
 \origpage{445}%
 Since in each ``contraction'' a pair of numbers $m$ is involved, we must consider products of an even number of 3j-symbols in constructing the complete scalar. The contraction of the product of two 3j-symbols gives, owing to their orthogonality, the trivial result
-\[\begin{gathered} \sum_{m_1, m_2, m_3} \binom{j_1 j_2 j_3}{m_1 m_2 m_3} \binom{j_1 j_2 j_3}{-m_1 - m_2 - m_3} (-1)^{j_1 + j_2 + j_3 - m_1 - m_2 - m_3} \\ = \sum_{m_1, m_2, m_3} \binom{j_1 j_2 j_3}{m_1 m_2 m_3}^2 = 1; \end{gathered}\]
+\[\begin{gathered} \sum_{m_1, m_2, m_3} \begin{pmatrix}j_1 & j_2 & j_3\\m_1 & m_2 & m_3\end{pmatrix} \begin{pmatrix}j_1 & j_2 & j_3\\-m_1 & - & m_2 & - & m_3\end{pmatrix} (-1)^{j_1 + j_2 + j_3 - m_1 - m_2 - m_3} \\ = \sum_{m_1, m_2, m_3} \begin{pmatrix}j_1 & j_2 & j_3\\m_1 & m_2 & m_3\end{pmatrix}^2 = 1; \end{gathered}\]
 here we have used the equation $m_1 + m_2 + m_3 = 0$ and formulae (106.6) and (106.12). The smallest number of factors needed to form a non-trivial scalar is therefore four.
 
 In each 3j-symbol the three numbers $j$ form a closed triangle. Since each number $j$ must appear in the ``contraction'' in two 3j-symbols, it is clear
@@ -261,15 +261,15 @@ that in the construction of a scalar from the products of four 3j-symbols there 
 \begin{pmatrix}j_4&j_5&j_3\\-m_4&m_5&m_3\end{pmatrix}.
 \end{gathered}\tag{108.2}\]
 The summation here is over all possible values of all the numbers $m$; however, since the sum of the three $m$ in every 3j-symbol must be zero, only three of the six $m$ are in fact independent. The quantities defined by the formula (108.2) are called \emph{6j-symbols} or \emph{Racah coefficients}.\fn{The notation
-\[W(j_1 j_2 j_4 j_5; j_3 j_6) = (-1)^{j_1 - j_2 - j_3 - j_4} \binom{j_1 j_2 j_3}{j_4 j_5 j_6}\]
+\[W(j_1 j_2 j_4 j_5; j_3 j_6) = (-1)^{j_1+j_2+j_4+j_5} \begin{Bmatrix}j_1 & j_2 & j_3\\j_4 & j_5 & j_6\end{Bmatrix}\]
 is also used in the literature.}
 
 % Source PDF 463
 \origpage{446}%
 From the definition (108.2), using the symmetry properties of the 3j-symbols, we easily see that a 6j-symbol is unchanged by any permutation of its three columns, and in any pair of columns the two numbers can be simultaneously interchanged. Owing to these symmetry properties, the sequence of numbers $j_1, \dots, j_6$ in the 6j-symbol can be put in 24 equivalent forms.\fn{If we regard the tetrahedron in Fig.~45 as being regular, the 24 equivalent permutations of the numbers $j$ can be obtained by means of the 24 symmetry transformations (rotations and reflections) of the tetrahedron.} In addition, the 6j-symbols have another, less evident, symmetry property which states an equality between symbols with different sets of numbers $j$:\fn{See T. Regge, \emph{Il nuovo cimento} [10] 10, 544, 1958; 11, 116, 1959.}
-\[\begin{pmatrix} j_1 & j_2 & j_3 \\ j_4 & j_5 & j_6 \end{pmatrix} = \begin{pmatrix} j_1 & \frac{1}{2}(j_2 + j_5 + j_3 - j_6) & \frac{1}{2}(j_3 + j_6 + j_2 - j_5) \\ j_4 & \frac{1}{2}(j_2 + j_5 + j_6 - j_3) & \frac{1}{2}(j_3 + j_6 + j_5 - j_2) \end{pmatrix}.\tag{108.3}\]
+\[\begin{Bmatrix} j_1 & j_2 & j_3 \\ j_4 & j_5 & j_6 \end{Bmatrix} = \begin{Bmatrix} j_1 & \frac{1}{2}(j_2 + j_5 + j_3 - j_6) & \frac{1}{2}(j_3 + j_6 + j_2 - j_5) \\ j_4 & \frac{1}{2}(j_2 + j_5 + j_6 - j_3) & \frac{1}{2}(j_3 + j_6 + j_5 - j_2) \end{Bmatrix}.\tag{108.3}\]
 We may mention a useful relation between the 6j- and 3j-symbols which can be derived from the definition (108.2):
-\[\begin{gathered}\sum_{m_4, m_5, m_6} (-1)^{j_4 + j_5 + j_6 - m_4 - m_5 - m_6} \begin{pmatrix} j_1 & j_5 & j_6 \\ m_1 & -m_5 & m_6 \end{pmatrix} \\ {}\times \begin{pmatrix} j_4 & j_2 & j_6 \\ m_4 & m_2 & -m_6 \end{pmatrix} \begin{pmatrix} j_4 & j_5 & j_3 \\ -m_4 & m_5 & m_3 \end{pmatrix}\\ = \begin{pmatrix} j_1 & j_2 & j_3 \\ m_1 & m_2 & m_3 \end{pmatrix} \begin{Bmatrix} j_1 & j_2 & j_3 \\ j_4 & j_5 & j_6 \end{Bmatrix}.\end{gathered}\tag{108.4}\]
+\[\begin{gathered}\sum_{m_4, m_5, m_6} (-1)^{j_4 + j_5 + j_6 - m_4 - m_5 - m_6} \begin{pmatrix} j_1 & j_5 & j_6 \\ m_1 & -m_5 & m_6 \end{pmatrix} \\ \times \begin{pmatrix} j_4 & j_2 & j_6 \\ m_4 & m_2 & -m_6 \end{pmatrix} \begin{pmatrix} j_4 & j_5 & j_3 \\ -m_4 & m_5 & m_3 \end{pmatrix}\\ = \begin{pmatrix} j_1 & j_2 & j_3 \\ m_1 & m_2 & m_3 \end{pmatrix} \begin{Bmatrix} j_1 & j_2 & j_3 \\ j_4 & j_5 & j_6 \end{Bmatrix}.\end{gathered}\tag{108.4}\]
 The expression which is summed on the left-hand side of the equation differs from that in (108.2) by the absence of one 3j-symbol. We can therefore say that the sum in (108.4) is represented by the tetrahedron (Fig.~45) without one of its faces; this determines the difference of the sum from a scalar. In other words, as regards transformation properties it corresponds to one 3j-symbol, the one on the right-hand side of equation (108.4), to which it must be proportional. The proportionality coefficient (the 6j-symbol on the right-hand side of the equation) is easily found by multiplying both sides by
 \[\begin{pmatrix} j_1 & j_2 & j_3 \\ m_1 & m_2 & m_3 \end{pmatrix}\]
 and summing over the remaining numbers $m_1, m_2, m_3$.
@@ -281,37 +281,37 @@ Let three angular momenta $j_1, j_2, j_3$ be added to give a resultant angular m
 For example, let us consider two such coupling schemes: (1) first the angular momenta $j_1$ and $j_2$ are added to give a total angular momentum $j_{12}$, and then $j_{12}$ and $j_3$ are added to give the final angular momentum $J$; (2) the
 % Source PDF 464
 \origpage{447}%
-angular momenta $j_2$ and $j_3$ are added to give $j_{23}$, and then $j_{23}$ and $j_1$ to give $J$. The former scheme corresponds to states in which the quantity $j_{12}$ (as well as $j_1, j_2, j_3, J, M$) has a definite value; their wave functions will be denoted by $\psi_{j_1, JM}$ (omitting for brevity the repeated suffixes $j_1, j_2, j_3$). Similarly, the wave functions of the second coupling scheme are denoted by $\psi_{j_1, JM}$. In both cases the values of the ``intermediate'' angular momentum ($j_{12}$ or $j_{23}$) are in general not unique, so that (for given $J$ and $M$) we have two different sets of states differing in the values of $j_{12}$ or $j_{23}$. According to the general rules, functions of these two sets are related by a certain unitary transformation:
-\[\psi_{j_1, JM} = \sum_{j_1} \langle j_{12} | j_{23} \rangle \psi_{j_1, JM}.\tag{108.5}\]
+angular momenta $j_2$ and $j_3$ are added to give $j_{23}$, and then $j_{23}$ and $j_1$ to give $J$. The former scheme corresponds to states in which the quantity $j_{12}$ (as well as $j_1, j_2, j_3, J, M$) has a definite value; their wave functions will be denoted by $\psi_{j_{12}JM}$ (omitting for brevity the repeated suffixes $j_1, j_2, j_3$). Similarly, the wave functions of the second coupling scheme are denoted by $\psi_{j_{23}JM}$. In both cases the values of the ``intermediate'' angular momentum ($j_{12}$ or $j_{23}$) are in general not unique, so that (for given $J$ and $M$) we have two different sets of states differing in the values of $j_{12}$ or $j_{23}$. According to the general rules, functions of these two sets are related by a certain unitary transformation:
+\[\psi_{j_{23}JM} = \sum_{j_{12}} \langle j_{12} | j_{23} \rangle \psi_{j_{12}JM}.\tag{108.5}\]
 It is evident from physical considerations that the coefficients in this transformation are independent of the number $M$: they must be independent of the orientation of the whole system in space. Thus they depend only on the values of the six angular momenta $j_1, j_2, j_3, j_{12}, j_{23}, J$, not on their components, i.e.~are scalar quantities (in the sense defined above). The actual calculation of these coefficients is easily effected as follows.
 
 By a repeated application of formula (106.9) we find
-\[\begin{aligned} \psi_{j_1, JM} &= \sum_{(m)} \langle m_1 m_{23} | JM \rangle \psi_{j_1, m_1} \psi_{j_1, m_1} \\ &= \sum_{(m)} \langle m_1 m_{23} | JM \rangle \langle m_2 m_3 | j_{23} m_{23} \rangle \psi_{j_1, m_1} \psi_{j_1, m_1} \psi_{j_1, m_1}, \\ \psi_{j_1, JM} &= \sum_{(m)} \langle m_3 m_{12} | JM \rangle \langle m_1 m_2 | j_{12} m_{12} \rangle \psi_{j_1, m_1} \psi_{j_1, m_1} \psi_{j_1, m_1}, \end{aligned}\]
-where $(m)$ denotes that the summation is over all numbers $m_1, m_2, \dots$ that appear in the expression. From the orthonormality of the functions $\psi_{j_m}$ we have
-\[\begin{aligned} \langle j_{12} | j_{23} \rangle &\equiv \int \psi_{j_1, JM}^* \psi_{j_1, JM} \dd q \\ &= \sum_{(m)} \langle m_3 m_{12} | JM \rangle \langle m_1 m_{23} | JM \rangle \langle m_1 m_2 | j_{12} m_{12} \rangle \langle m_2 m_3 | j_{23} m_{23} \rangle. \end{aligned}\]
+\[\begin{aligned} \psi_{j_{23}JM} &= \sum_{(m)} \langle m_1 m_{23} | JM \rangle \psi_{j_1m_1}\psi_{j_{23}m_{23}} \\ &= \sum_{(m)} \langle m_1 m_{23} | JM \rangle \langle m_2 m_3 | j_{23} m_{23} \rangle \psi_{j_1m_1}\psi_{j_2m_2}\psi_{j_3m_3}, \\ \psi_{j_{12}JM} &= \sum_{(m)} \langle m_3 m_{12} | JM \rangle \langle m_1 m_2 | j_{12} m_{12} \rangle \psi_{j_1m_1}\psi_{j_2m_2}\psi_{j_3m_3}, \end{aligned}\]
+where $(m)$ denotes that the summation is over all numbers $m_1, m_2, \dots$ that appear in the expression. From the orthonormality of the functions $\psi_{jm}$ we have
+\[\begin{aligned} \langle j_{12} | j_{23} \rangle &\equiv \int \psi_{j_{12}JM}^* \psi_{j_{23}JM} \dd q \\ &= \sum_{(m)} \langle m_3 m_{12} | JM \rangle \langle m_1 m_{23} | JM \rangle \langle m_1 m_2 | j_{12} m_{12} \rangle \langle m_2 m_3 | j_{23} m_{23} \rangle. \end{aligned}\]
 The sum on the right-hand side is taken for a fixed $M$, but the result is actually independent of $M$ (for the reason already mentioned). The summation can therefore be extended over the values of $M$ if the sum is multiplied by a factor $1/(2J+1)$. Expressing the coefficients $\langle m_1 m_2 | jm \rangle$ in terms of 3j-symbols by (106.10), we obtain the following expression:
-\[\langle j_{12} | j_{23} \rangle = (-1)^{j_1+j_1+j_1+J} \sqrt{[(2j_{12}+1)(2j_{23}+1)]} \binom{j_1 j_2 j_{12}}{j_3 J j_{23}}.\tag{108.6}\]
+\[\langle j_{12} | j_{23} \rangle = (-1)^{j_1+j_2+j_3+J} \sqrt{[(2j_{12}+1)(2j_{23}+1)]} \begin{Bmatrix}j_1 & j_2 & j_{12}\\j_3 & J & j_{23}\end{Bmatrix}.\tag{108.6}\]
 The relation between the 6j-symbols and the transformation coefficients in (108.5) makes it easy to derive some useful formulae for the sums of products of 6j-symbols.
 
 % Source PDF 465
 \origpage{448}%
 First of all, since the transformation (108.5) is unitary and its coefficients are real, the relation
-\[\sum_j (2j+1)(2j''+1) \binom{j_1 j_2 j'}{j_3 j_4 j} \binom{j_3 j_2 j}{j_1 j_4 j''} = \delta_{j,j'}\tag{108.7}\]
+\[\sum_j (2j+1)(2j''+1) \begin{Bmatrix}j_1 & j_2 & j'\\j_3 & j_4 & j\end{Bmatrix} \begin{Bmatrix}j_3 & j_2 & j\\j_1 & j_4 & j''\end{Bmatrix} = \delta_{j'j''}\tag{108.7}\]
 holds.
 
 Next, let us consider the three coupling schemes of three angular momenta, with intermediate sums $j_{12}$, $j_{23}$ and $j_{31}$ respectively. The coefficients (108.6) of the corresponding transformations are related, according to the matrix multiplication rule, by
-\[\sum_{j_m} \langle j_{12} | j_{23} \rangle \langle j_{23} | j_{31} \rangle = \langle j_{12} | j_{31} \rangle.\]
+\[\sum_{j_{23}} \langle j_{12} | j_{23} \rangle \langle j_{23} | j_{31} \rangle = \langle j_{12} | j_{31} \rangle.\]
 Substituting here (108.6) and renumbering the suffixes we have
-\[\sum_j (-1)^{j+j_1+j_2} (2j+1) \binom{j_2 j_4 j_6}{j_1 j_5 j} \binom{j_4 j_1 j}{j_2 j_5 j_3} = \binom{j_1 j_2 j_3}{j_4 j_5 j_6}.\tag{108.8}\]
+\[\sum_j (-1)^{j+j_3+j_6} (2j+1) \begin{Bmatrix}j_2 & j_4 & j_6\\j_1 & j_5 & j\end{Bmatrix} \begin{Bmatrix}j_4 & j_1 & j\\j_2 & j_5 & j_3\end{Bmatrix} = \begin{Bmatrix}j_1 & j_2 & j_3\\j_4 & j_5 & j_6\end{Bmatrix}.\tag{108.8}\]
 Finally, by considering the various coupling schemes of four angular momenta, we can derive the following addition formula for the products of three 6j-symbols:
-\[\begin{aligned} \sum_j (-1)^{j+\sum_1^j (2j+1)} \binom{j_4 j_2 j_6}{j_9 j_8 j} \binom{j_2 j_1 j_3}{j_7 j j_9} \binom{j_4 j_3 j_5}{j j j_8 j} \\ = \binom{j_1 j_2 j_3}{j_4 j_5 j_6} \binom{j_6 j_1 j_5}{j_7 j_8 j_9} \end{aligned}\tag{108.9}\]
-(L.' C. Biedenharn, and J. P. Elliott, 1953).
+\[\begin{aligned} \sum_j (-1)^{j+\sum_i j_i}(2j+1) \begin{Bmatrix}j_4 & j_2 & j_6\\j_9 & j_8 & j\end{Bmatrix} \begin{Bmatrix}j_2 & j_1 & j_3\\j_7 & j & j_9\end{Bmatrix} \begin{Bmatrix}j_4 & j_3 & j_5\\j_7 & j_8 & j\end{Bmatrix} \\ = \begin{Bmatrix}j_1 & j_2 & j_3\\j_4 & j_5 & j_6\end{Bmatrix} \begin{Bmatrix}j_6 & j_1 & j_5\\j_7 & j_8 & j_9\end{Bmatrix} \end{aligned}\tag{108.9}\]
+(L. C. Biedenharn, and J. P. Elliott, 1953).
 
 For reference we shall give some explicit formulae for the 6j-symbols. In the general case, a 6j-symbol can be written as the following sum:
-\[\begin{aligned} \binom{j_1 j_2 j_3}{j_4 j_5 j_6} &= \Delta(j_1 j_2 j_3) \Delta(j_1 j_5 j_6) \Delta(j_4 j_2 j_6) \Delta(j_4 j_5 j_3) \\ &{}\times \sum_{\varepsilon} \frac{(-1)^{\varepsilon} (\varepsilon + 1)!}{(\varepsilon - j_1 - j_2 - j_3)!(\varepsilon - j_1 - j_5 - j_6)!(\varepsilon - j_4 - j_2 - j_6)!(\varepsilon - j_4 - j_5 - j_3)!} \\ &{}\times \frac{1}{(j_1 + j_2 + j_4 + j_5 - \varepsilon)!(j_2 + j_3 + j_5 + j_6 - \varepsilon)!(j_3 + j_1 + j_6 + j_4 - \varepsilon)!}, \end{aligned}\tag{108.10}\]
+\[\begin{aligned} \begin{Bmatrix}j_1 & j_2 & j_3\\j_4 & j_5 & j_6\end{Bmatrix} &= \Delta(j_1 j_2 j_3) \Delta(j_1 j_5 j_6) \Delta(j_4 j_2 j_6) \Delta(j_4 j_5 j_3) \\ &\times \sum_{z} \frac{(-1)^{z} (z + 1)!}{(z - j_1 - j_2 - j_3)!(z - j_1 - j_5 - j_6)!(z - j_4 - j_2 - j_6)!(z - j_4 - j_5 - j_3)!} \\ &\times \frac{1}{(j_1 + j_2 + j_4 + j_5 - z)!(j_2 + j_3 + j_5 + j_6 - z)!(j_3 + j_1 + j_6 + j_4 - z)!}, \end{aligned}\tag{108.10}\]
 where
 \[\Delta(abc) = \left[ \frac{(a+b-c)!(a-b+c)!(-a+b+c)!}{(a+b+c+1)!} \right]^{1/2},\]
-and the sum is taken over all positive integers $\varepsilon$ for which none of the factorials in the denominator has a negative argument.\fn{See Edmonds's book quoted in \S{}106.}
+and the sum is taken over all positive integers $z$ for which none of the factorials in the denominator has a negative argument.\fn{See Edmonds's book quoted in \S{}106.}
 
 % Source PDF 466
 \origpage{449}%
@@ -319,7 +319,7 @@ Table 10 gives the values of the 6j-symbols for cases where one of the parameter
 
 Finally, we shall make a few remarks concerning the higher-order scalars constructed from the 3j-symbols.
 
-The next in complexity after the 6j-symbols is a scalar formed by contracting products of six 3j-symbols. These 3j-symbols contain 18 numbers j equal in pairs, and so the resulting scalar depends on 9 parameters j. It is called a 9j-symbol and is defined as follows\fn{According to the general rule of contraction (108.1) it would be necessary to write the arguments $m$ in the last three 3j-symbols with the minus sign and to include in the summand a factor $(-1)^{\sum j - m}$. However, by using the property (106.6) of the 3j-symbols and the fact that in this case, as is easily seen, the sum $\sum m$ of all the nine numbers $m$ is zero, we have the definition (108.11).} (E. P. Wigner 1951):
+The next in complexity after the 6j-symbols is a scalar formed by contracting products of six 3j-symbols. These 3j-symbols contain 18 numbers $j$ equal in pairs, and so the resulting scalar depends on 9 parameters j. It is called a 9j-symbol and is defined as follows\fn{According to the general rule of contraction (108.1) it would be necessary to write the arguments $m$ in the last three 3j-symbols with the minus sign and to include in the summand a factor $(-1)^{\sum j - m}$. However, by using the property (106.6) of the 3j-symbols and the fact that in this case, as is easily seen, the sum $\sum m$ of all the nine numbers $m$ is zero, we have the definition (108.11).} (E. P. Wigner 1951):
 \begin{table}[htbp]\centering\small
 \caption{Formulae for $6j$-symbols}\label{tab:10}
 \begin{tabular}{@{}rl@{}}
@@ -350,71 +350,71 @@ Scalars of still higher orders depend on a still larger number of parameters $j$
 \section{Matrix elements for addition of angular momenta}
 
 Let us again consider a system consisting of two parts (referred to as sub-systems 1 and 2), and let $f_{kq}^{(1)}$ be a spherical tensor pertaining to sub-system 1. Its matrix elements with respect to the wave functions of this sub-system are given, according to (107.6), by the formula
-\[\langle n_1'j_1'm_1' | f_{kq}^{(1)} | n_1j_1m_1 \rangle = i^k (-1)^{j_1 + \dots + m_1} \binom{j_1' \quad k \quad j_1}{-m_1' \quad q \quad m_1} \langle n_1'j_1' \| f_{k}^{(1)} \| n_1j_1 \rangle.\tag{109.1}\]
+\[\langle n_1'j_1'm_1' | f_{kq}^{(1)} | n_1j_1m_1 \rangle = \ii^k (-1)^{j_{1,\max}-m_1'} \begin{pmatrix}j_1' & k & j_1\\-m_1' & q & m_1\end{pmatrix} \langle n_1'j_1' \| f_{k}^{(1)} \| n_1j_1 \rangle.\tag{109.1}\]
 The question arises of calculating the matrix elements of these quantities with respect to the wave functions of the system as a whole. We shall show how they may be expressed in terms of the same reduced matrix elements as appear in the expression (109.1).
 
 The states of the system as a whole are defined by the quantum numbers $j_1, j_2, J, M, n_1, n_2$ (where $J$ and $M$ are the angular momentum and its component for the whole system). Since $f_{kq}^{(1)}$ refers to sub-system 1, its operator commutes with the angular momentum operator of sub-system 2. Its matrix is therefore diagonal with respect to $j_2$; it is also diagonal with respect to the remaining quantum numbers $n_2$ of this sub-system. These indices $j_2, n_2$ will be omitted, for brevity, and the required matrix elements will be written as
 \[\langle n_1'j_1'J'M' | f_{kq}^{(1)} | n_1j_1JM \rangle.\]
 According to (107.6), their dependence on the number $M$ is given by
-\[\langle n_1'j_1'J'M' | f_{kq}^{(1)} | n_1j_1JM \rangle = i^k (-1)^{J + \dots + M} \binom{J' \quad k \quad J}{-M' \quad q \quad M} \langle n_1'j_1'J' \| f_{k}^{(1)} \| n_1j_1J \rangle.\tag{109.2}\]
+\[\langle n_1'j_1'J'M' | f_{kq}^{(1)} | n_1j_1JM \rangle = \ii^k (-1)^{J_{\max}-M'} \begin{pmatrix}J' & k & J\\-M' & q & M\end{pmatrix} \langle n_1'j_1'J' \| f_{k}^{(1)} \| n_1j_1J \rangle.\tag{109.2}\]
 % Source PDF 468
 \origpage{451}%
 To establish the relation between the reduced matrix elements on the right-hand sides of (109.1) and (109.2) we write, using the definition of the matrix elements,
-\[\begin{aligned} \langle n_1' j_1' J' M' | f_{kq}^{(1)} | n_1 j_1 J M \rangle &= \int \psi_{J \cdot M \cdot} * f_{kq}^{(1)} \psi_{JM} \dd q \\ &= \sum_{m_1, m_1'} (-1)^{j_1' - j_1 + M' - M} \sqrt{[(2J' + 1)(2J + 1)]} \binom{j_1'}{m_1'} \binom{j_2}{m_2 - M'} \\ &\quad{}\times \binom{j_1}{m_1} \binom{j_2}{m_2 - M} \langle n_1' j_1' m_1' | f_{kq}^{(1)} | n_1 j_1 m_1 \rangle. \end{aligned}\]
+\[\begin{gathered} \langle n_1' j_1' J' M' | f_{kq}^{(1)} | n_1 j_1 J M \rangle = \int \psi_{J'M'}^* f_{kq}^{(1)} \psi_{JM} \dd q \\ = \sum_{m_1, m_1'} (-1)^{j_1' - j_1 + M' - M} \sqrt{[(2J' + 1)(2J + 1)]} \begin{pmatrix}j_1' & j_2 & J'\\m_1' & m_2 & -M'\end{pmatrix} \\  \times \begin{pmatrix}j_1 & j_2 & J\\m_1 & m_2 & -M\end{pmatrix} \langle n_1' j_1' m_1' | f_{kq}^{(1)} | n_1 j_1 m_1 \rangle. \end{gathered}\]
 Substituting here (109.1) and (109.2) and comparing the resulting relation with formula (108.4), we see that the ratio of the reduced matrix elements in (109.1) and (109.2) must be proportional to a certain 6j-symbol. A careful comparison of the two relations mentioned leads to the final formula
-\[\begin{aligned} \langle n_1' j_1' J' \| f_k^{(1)} \| n_1 j_1 J \rangle &= (-1)^{j_1 + m_{\text{ax}} + j_1 + J + m_{\text{ax}} + k} \sqrt{[(2J + 1)(2J' + 1)]} \\ &\quad{}\times \binom{j_1'}{J} \binom{J'}{j_1} \binom{j_2}{k} \langle n_1' j_1' \| f_k^{(1)} \| n_1 j_1 \rangle, \quad (109.3) \end{aligned}\]
+\[\begin{aligned} \langle n_1' j_1' J' \| f_k^{(1)} \| n_1 j_1 J \rangle &= (-1)^{j_{1,\max}+j_2+J_{\min}+k}\sqrt{[(2J+1)(2J'+1)]}\\ &{}\times\begin{Bmatrix}j_1' & J' & j_2\\J & j_1 & k\end{Bmatrix}\langle n_1' j_1' \| f_k^{(1)} \| n_1 j_1 \rangle, \end{aligned}\tag{109.3}\]
 where $j_{1, \max }$ is the greater of $j_1$, $j_1'$, and $J_{\min }$ the smaller of $J$, $J'$. A similar formula for the reduced matrix elements of the spherical tensor pertaining to the second sub-system is
-\[\begin{aligned} \langle n_2' j_2' J' \| f_k^{(2)} \| n_2 j_2 J \rangle &= (-1)^{j_1 + j_2 + m_{\text{ax}} + J + m_{\text{ax}} + k} \sqrt{[(2J + 1)(2J' + 1)]} \\ &\quad{}\times \binom{j_2'}{J} \binom{J'}{j_2} \binom{j_1}{k} \langle n_2' j_2' \| f_k^{(2)} \| n_2 j_2 \rangle. \quad (109.4) \end{aligned}\]
+\[\begin{aligned} \langle n_2' j_2' J' \| f_k^{(2)} \| n_2 j_2 J \rangle &= (-1)^{j_1+j_{2,\min}+J_{\max}+k}\sqrt{[(2J+1)(2J'+1)]}\\ &{}\times\begin{Bmatrix}j_2' & J' & j_1\\J & j_2 & k\end{Bmatrix}\langle n_2' j_2' \| f_k^{(2)} \| n_2 j_2 \rangle. \end{aligned}\tag{109.4}\]
 The lack of complete symmetry between the expressions (109.3) and (109.4) (in the exponent of $-1$) is due to the dependence of the phase of the wave functions on the order of addition of the angular momenta. The difference must be borne in mind when calculating matrix elements for both sub-systems simultaneously.
 
 We shall also derive a useful formula for the matrix elements, with respect to the wave functions of the whole system, of a scalar product (see the definition (107.4)) of two spherical tensors of the same rank $k$ pertaining to different sub-systems (and therefore commuting). According to (107.10), these matrix elements are given in terms of the reduced matrix elements of each tensor (with respect to the wave functions of the whole system) by
-\[\begin{aligned} \langle n_1' n_2' j_1' j_2' J M | (f_k^{(1)} f_k^{(2)})_{00} | n_1 n_2 j_1 j_2 J M \rangle \\ = \frac{1}{2J+1} \sum_{J'} \langle n_1' j_1' J \| f_k^{(1)} \| n_1 j_1 J'' \rangle \langle n_2' j_2' J'' \| f_k^{(2)} \| n_2 j_2 J \rangle, \end{aligned}\]
+\[\begin{aligned} \langle n_1' n_2' j_1' j_2' J M | (f_k^{(1)} f_k^{(2)})_{00} | n_1 n_2 j_1 j_2 J M \rangle \\ = \frac{1}{2J+1} \sum_{J''} \langle n_1' j_1' J \| f_k^{(1)} \| n_1 j_1 J'' \rangle \langle n_2' j_2' J'' \| f_k^{(2)} \| n_2 j_2 J \rangle, \end{aligned}\]
 where we have used the fact that the matrix of a quantity pertaining to one
 % Source PDF 469
 \origpage{452}%
 sub-system is diagonal with respect to the quantum numbers of the other sub-system. Substituting (109.3) and (109.4) and using the summation formula (108.8), we obtain the desired formula expressing the matrix elements of the scalar product in terms of the reduced matrix elements of each tensor with respect to the wave functions of the corresponding sub-systems:
-\[\begin{gathered} \langle n_1' n_2' j_1' j_2' JM | (f_k^{(1)} f_k^{(2)})_{00} | n_1 n_2 j_1 j_2 JM \rangle \\ = (-1)^{j_1 \cdot m_1 + j_2 \cdot m_2 + j} \binom{J}{k} \binom{j_2'}{j_1} \binom{j_1'}{j_2} \langle n_1' j_1' | f_k^{(1)} | n_1 j_1 \rangle \langle n_2' j_2' | f_k^{(2)} | n_2 j_2 \rangle. \end{gathered}\tag{109.5}\]
+\[\begin{gathered} \langle n_1' n_2' j_1' j_2' JM | (f_k^{(1)} f_k^{(2)})_{00} | n_1 n_2 j_1 j_2 JM \rangle \\ = (-1)^{j_{1,\min}+j_{2,\max}+J}\begin{Bmatrix}J & j_2' & j_1'\\k & j_1 & j_2\end{Bmatrix}\langle n_1' j_1' \| f_k^{(1)} \| n_1 j_1 \rangle \langle n_2' j_2' \| f_k^{(2)} \| n_2 j_2 \rangle. \end{gathered}\tag{109.5}\]
 \section{Matrix elements for axially symmetric systems}
 
 The basis for calculating the matrix elements of quantities pertaining to systems of the symmetrical-top type is the expression for the integral of the product of three $D$ functions.
 
 To derive this, we return to the expansion (106.11):
-\[\psi_{j,m_1} \psi_{j,m_2} = \sum_j \langle jm | m_1 m_2 \rangle \psi_{jm}, \quad m = m_1 + m_2,\]
+\[\psi_{j_1m_1} \psi_{j_2m_2} = \sum_j \langle jm | m_1 m_2 \rangle \psi_{jm}, \quad m = m_1 + m_2,\]
 and transform both sides by a finite rotation of the coordinates. Each of the functions $\psi$ is transformed according to (58.7), so that we have
-\[\sum_{m_1', m_2'} D_{m_1', m_1}^{(j_1)} D_{m_2', m_2}^{(j_2)} \psi_{j_1, m_1} \cdot \psi_{j_2, m_2} = \sum_j \sum_m \langle jm | m_1 m_2 \rangle D_{m', m}^{(j)} \psi_{jm'}.\]
-Now, expressing the functions $\psi_{jm}$ on the right by means of the expansion (106.9) and comparing the coefficients of the respective products $\psi_{j_1, m_1} \psi_{j_2, m_2}$, we find the relations
+\[\sum_{m_1', m_2'} D_{m_1', m_1}^{(j_1)} D_{m_2', m_2}^{(j_2)} \psi_{j_1m_1'}  \psi_{j_2m_2'} = \sum_j \sum_m \langle jm | m_1 m_2 \rangle D_{m', m}^{(j)} \psi_{jm'}.\]
+Now, expressing the functions $\psi_{jm'}$ on the right by means of the expansion (106.9) and comparing the coefficients of the respective products $\psi_{j_1m_1'} \psi_{j_2m_2'}$, we find the relations
 \[D_{m_1', m_1}^{(j_1)}(\omega) D_{m_2', m_2}^{(j_2)}(\omega) = \sum_j \langle m_1' m_2' | jm' \rangle D_{m', m}^{(j)}(\omega) \langle m_1 m_2 | jm \rangle,\tag{110.1}\]
 where $m = m_1 + m_2$, $m' = m_1' + m_2'$, and $\omega$ denotes the set of three Eulerian angles $\alpha$, $\beta$, $\gamma$. Expressed in terms of 3j-symbols, this formula becomes
-\[\begin{gathered} D_{m_1', m_1}^{(j_1)}(\omega) D_{m_2', m_2}^{(j_2)}(\omega) \\ = \sum_j (2j+1) \binom{j_1}{m_1'} \binom{j_2}{m_2'} \binom{j}{-m'} \binom{j_1}{m_1} \binom{j_2}{m_2} \binom{j}{-m} D_{-m', -m}^{(j)*}(\omega); \end{gathered}\tag{110.2}\]
+\[\begin{gathered} D_{m_1', m_1}^{(j_1)}(\omega) D_{m_2', m_2}^{(j_2)}(\omega) \\ = \sum_j (2j+1) \begin{pmatrix}j_1 & j_2 & j\\m_1' & m_2' & -m'\end{pmatrix}\begin{pmatrix}j_1 & j_2 & j\\m_1 & m_2 & -m\end{pmatrix} D_{-m', -m}^{(j)*}(\omega); \end{gathered}\tag{110.2}\]
 here we have also used the property (58.19) of the $D$ functions.
 
 Multiplying both sides of equation (110.2) by $D_{-m', -m}^{(j)}(\omega)$ and integrating with respect to $\omega$ by means of the orthogonality relation (58.20), we have
-\[\int D_{m_1', m_1}^{(j_1)}(\omega) D_{m_2', m_2}^{(j_2)}(\omega) D_{m_1', m_1}^{(j_1)}(\omega) \frac{\dd \omega}{8\pi^2} = \begin{pmatrix} j_1 & j_2 & j_3 \\ m_1' & m_2' & m_3' \end{pmatrix} \begin{pmatrix} j_1 & j_2 & j_3 \\ m_1 & m_2 & m_3 \end{pmatrix};\tag{110.3}\]
+\[\int D_{m_1', m_1}^{(j_1)}(\omega) D_{m_2', m_2}^{(j_2)}(\omega) D_{m_3', m_3}^{(j_3)}(\omega) \frac{\dd \omega}{8\pi^2} = \begin{pmatrix} j_1 & j_2 & j_3 \\ m_1' & m_2' & m_3' \end{pmatrix} \begin{pmatrix} j_1 & j_2 & j_3 \\ m_1 & m_2 & m_3 \end{pmatrix};\tag{110.3}\]
 here the indices have been renamed in an obvious manner, in order to make
 % Source PDF 470
 \origpage{453}%
-the result more symmetrical. This is the required formula.\fn{For integral values of $j_1 = l_1, j_2 = l_2$ and $j_3 = l_3$, and $m_1' = m_2' = m_3' = 0$, the functions $D_{0m}^{(0)}$ reduce, according to (58.25), to spherical harmonic functions, and formula (110.3) gives an expression for the integral of a product of three such functions (107.14).}
+the result more symmetrical. This is the required formula.\fn{For integral values of $j_1 = l_1, j_2 = l_2$ and $j_3 = l_3$, and $m_1' = m_2' = m_3' = 0$, the functions $D_{0m}^{(l)}$ reduce, according to (58.25), to spherical harmonic functions, and formula (110.3) gives an expression for the integral of a product of three such functions (107.14).}
 
-Let $f_{kq}$ be a spherical tensor of rank $k$ pertaining to a top, in coordinates $x', y', z' \equiv \xi, \eta, \zeta$ fixed to the top (with $\zeta$ along the axis): for example, the electric or magnetic multipole moment tensor. Let $f_{kq}$ be the components of the same tensor relative to the fixed coordinates $x, y, z$. The relation between these is given by the matrix of finite rotations:
-\[f_{kq} = \sum_q D_{qq}^{(k)}(\omega) f_{kq}.\tag{110.4}\]
+Let $f_{kq'}$ be a spherical tensor of rank $k$ pertaining to a top, in coordinates $x', y', z' \equiv \xi, \eta, \zeta$ fixed to the top (with $\zeta$ along the axis): for example, the electric or magnetic multipole moment tensor. Let $f_{kq}$ be the components of the same tensor relative to the fixed coordinates $x, y, z$. The relation between these is given by the matrix of finite rotations:
+\[f_{kq}=\sum_{q'}D_{q'q}^{(k)}(\omega)f_{kq'}.\tag{110.4}\]
 The wave functions describing the rotation of the system as a whole differ from the $D$ functions only as regards normalization:
-\[\psi_{jm\mu} = i^j \sqrt{\frac{2j+1}{8\pi^2}} D_{\mu m}^{(j)}(\omega),\tag{110.5}\]
+\[\psi_{jm\mu} = \ii^j \sqrt{\frac{2j+1}{8\pi^2}} D_{\mu m}^{(j)}(\omega),\tag{110.5}\]
 where $j$ is the total angular momentum of the system, $m$ its component along the fixed $z$-axis, $\mu$ its component along the axis of the system; the phase factor is chosen so that, for integral $j$ and $\mu = 0$, the function (110.5) becomes the eigenfunction of the free angular momentum (cf.~(103.8)). On calculating with respect to these functions the matrix element of the quantity (110.4) by means of formula (110.3), and expressing the complex conjugate $D$ function by means of (58.19), we find
-\[\begin{aligned} & \langle j' \mu' m' | f_{kq} | j \mu m \rangle \\ &= i^{j-j'} (-1)^{\mu-m} \sqrt{[(2j+1)(2j'+1)]} \\ &{}\times \begin{pmatrix} j' & k & j \\ -\mu' & q' & \mu \end{pmatrix} \begin{pmatrix} j' & k & j \\ -m' & q & m \end{pmatrix} \langle \mu' | f_{kq} | \mu \rangle; \end{aligned}\tag{110.6}\]
+\[\begin{aligned} & \langle j' \mu' m' | f_{kq} | j \mu m \rangle \\ &= \ii^{j-j'} (-1)^{\mu-m} \sqrt{[(2j+1)(2j'+1)]} \\ & \times \begin{pmatrix} j' & k & j \\ -\mu' & q' & \mu \end{pmatrix} \begin{pmatrix} j' & k & j \\ -m' & q & m \end{pmatrix} \langle \mu' | f_{kq'} | \mu \rangle; \end{aligned}\tag{110.6}\]
 here $q' = \mu' - \mu$, $q = m' - m$.
 
-This formula gives the solution of the problem proposed, expressing the dependence of the matrix elements on the angular momenta $j, j'$ and their components $m, m'$. The dependence on the quantum numbers $\mu, \mu'$ is, of course, indeterminate; their values are related to the ``internal'' states of the system, between which the ``internal'' matrix element $\langle \mu' | f_{kq} | \mu \rangle$ is taken.
+This formula gives the solution of the problem proposed, expressing the dependence of the matrix elements on the angular momenta $j, j'$ and their components $m, m'$. The dependence on the quantum numbers $\mu, \mu'$ is, of course, indeterminate; their values are related to the ``internal'' states of the system, between which the ``internal'' matrix element $\langle \mu' | f_{kq'} | \mu \rangle$ is taken.
 
 The dependence of the matrix elements (110.6) on the numbers $m, m'$ is, of course, of the same kind as for any system with a given total angular momentum. Separating out this dependence by using the reduced matrix elements according to (107.6), we obtain for the latter the expression
-\[\langle j' \mu' | f_{kj} | j \mu \rangle = i^{j-j'-k} (-1)^{j \max - \mu} \sqrt{[(2j+1)(2j'+1)]} = \begin{pmatrix} j' & k & j \\ -\mu' & q' & \mu \end{pmatrix} \langle \mu' | f_{kq} | \mu \rangle.\tag{110.7}\]
+\[\langle j' \mu' \| f_k \| j \mu \rangle = \ii^{j-j'-k} (-1)^{j_{\max} - \mu} \sqrt{[(2j+1)(2j'+1)]} = \begin{pmatrix} j' & k & j \\ -\mu' & q' & \mu \end{pmatrix} \langle \mu' | f_{kq'} | \mu \rangle.\tag{110.7}\]
 % Source PDF 471
 \origpage{454}%
-The squared modulus of the matrix element (110.6), summed over all values of the final number $m'$ (and over $q = m' - jm$) for a given $m$, is independent of the value of $m$ and equal, by the general rule (107.11), to
-\[\begin{aligned} \sum_{q, m'} |\langle j' \mu' m' | f_{kq} | j \mu m \rangle|^2 &= \frac{1}{2j+1} |\langle j' \mu' | f_k | j \mu \rangle|^2 \\ &= (2j' + 1) \binom{j'}{-\mu'} \binom{k}{q'} \binom{j}{\mu}^2 |\langle \mu' | f_{kq} | \mu \rangle|^2. \end{aligned}\tag{110.8}\]
+The squared modulus of the matrix element (110.6), summed over all values of the final number $m'$ (and over $q = m' - m$) for a given $m$, is independent of the value of $m$ and equal, by the general rule (107.11), to
+\[\begin{aligned} \sum_{q, m'} |\langle j' \mu' m' | f_{kq} | j \mu m \rangle|^2 &= \frac{1}{2j+1} |\langle j' \mu' \| f_k \| j \mu \rangle|^2 \\ &= (2j' + 1) \begin{pmatrix}j' & k & j\\-\mu' & q' & \mu\end{pmatrix}^2 |\langle \mu' | f_{kq'} | \mu \rangle|^2. \end{aligned}\tag{110.8}\]
 The Hermitian relations (107.9) for the reduced matrix elements in the coordinates $x, y, z$ (110.7) are, as we should expect, in agreement with the relations (107.8)
-\[\langle \mu' | f_{kq} | \mu \rangle = (-1)^{k-q'} \langle \mu | f_k, -q' | \mu' \rangle^*\]
+\[\langle \mu' | f_{kq'} | \mu \rangle = (-1)^{k-q'} \langle \mu | f_{k,-q'} | \mu' \rangle^*\]
 for the matrix elements in the coordinates $\xi, \eta, \zeta$.
 
 The rotation of such axially symmetric systems as a diatomic molecule (or an axial nucleus) is described by only two angles ($\alpha \equiv \phi, \beta \equiv \theta$), which define the direction of the axis of the system. The rotational wave function differs in this case from (110.5) by the absence of the factor $\e^{\ii \mu\gamma}/\sqrt{2\pi}$; cf.~the second footnote to \S{}82. This difference, however, does not affect the matrix elements: since the dependence of the functions $D_{m'm}^{(j)}(\alpha, \beta, \gamma)$ on $\gamma$ is represented by the factor $\e^{\ii m'\gamma}$, formula (110.3) can be written as
-\[\begin{aligned} \delta_{m'0} \int D_{m'm_1}^{(j_1)}(\alpha, \beta, 0) D_{m'm_2}^{(j_2)}(\alpha, \beta, 0) D_{m'm_3}^{(j_3)}(\alpha, \beta, 0) \frac{\sin \alpha \dd \alpha \dd \beta}{4\pi} \\ = \begin{pmatrix} j_1 & j_2 & j_3 \\ m_1 & m_2 & m_3 \end{pmatrix} \begin{pmatrix} j_1 & j_2 & j_3 \\ m_1' & m_2' & m_3' \end{pmatrix}, \end{aligned}\]
-where $m' = m_1' + m_2' + m_3'$; the result of calculating the integral is unchanged. The selection rule for the axial component of the angular momentum is the same as before ($\mu' - \mu = q'$), resulting from the orthogonality of the electron wave functions (because of the symmetry of the molecule about the $\zeta$-axis). In formulae (110.6) and (110.7), $\langle \mu' | f_{kq} | \mu \rangle$ must now be understood as the matrix elements with respect to the electron states for nuclei at rest.
+\[\begin{aligned} \delta_{m'0} \int D_{m_1'm_1}^{(j_1)}(\alpha, \beta, 0) D_{m_2'm_2}^{(j_2)}(\alpha, \beta, 0) D_{m_3'm_3}^{(j_3)}(\alpha, \beta, 0) \frac{\sin \alpha \dd \alpha \dd \beta}{4\pi} \\ = \begin{pmatrix} j_1 & j_2 & j_3 \\ m_1 & m_2 & m_3 \end{pmatrix} \begin{pmatrix} j_1 & j_2 & j_3 \\ m_1' & m_2' & m_3' \end{pmatrix}, \end{aligned}\]
+where $m' = m_1' + m_2' + m_3'$; the result of calculating the integral is unchanged. The selection rule for the axial component of the angular momentum is the same as before ($\mu' - \mu = q'$), resulting from the orthogonality of the electron wave functions (because of the symmetry of the molecule about the $\zeta$-axis). In formulae (110.6) and (110.7), $\langle \mu' | f_{kq'} | \mu \rangle$ must now be understood as the matrix elements with respect to the electron states for nuclei at rest.
