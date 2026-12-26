@@ -1309,14 +1309,11 @@ Chapter XI.
 Chapter XII.
 (figures/fig032) [288
 
-] [289] (figures/fig033) [290] [291] [292] [293]
-(figures/fig034) [294] (figures/fig035) [295] (figures/fig036) [296]
-(figures/fig037) [297] (figures/fig038) (figures/fig039) (figures/fig040)
-[298] [299] [300] [301] [302] [303] [304] [305] [306] [307] [308] [309]
-[310] [311] [312] [313] [314] [315] [316] [317] [318]) (chapter13 [319]
-[320
-
-]
+] [289] (figures/fig033) [290] [291] [292] [293] [294]
+(figures/fig034) (figures/fig035) [295] [296] (figures/fig036) (figures/fig037)
+[297] (figures/fig038) (figures/fig039) [298] (figures/fig040) [299] [300]
+[301] [302] [303] [304] [305] [306] [307] [308] [309] [310] [311] [312]
+[313] [314] [315] [316] [317] [318] [319]) (chapter13 [320]
 Chapter XIII.
 [321
 
@@ -1368,11 +1365,6 @@ Chapter XVIII.
 ] [541] [542]
 [543] [544] [545] [546]) [547] (main.aux (cover.aux))
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 8730B0BFDD4966FE8DB0CE583A2142C1;41245.
+(rerunfilecheck)             Checksum: 666B0080750C7C9E3730CD7A8FA1931F;41245.
  )
-(\end occurred inside a group at level 2)
-
-### simple group (level 2) entered at line 808 ({)
-### simple group (level 1) entered at line 782 ({)
-### bottom level
-Output written on main.xdv (564 pages, 16119940 bytes).
+Output written on main.xdv (564 pages, 16121808 bytes).

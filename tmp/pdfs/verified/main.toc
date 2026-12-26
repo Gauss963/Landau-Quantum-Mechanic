@@ -106,12 +106,12 @@
 \contentsline {section}{\numberline {90}Pre-dissociation}{279}{section.11.90}%
 \contentsline {chapter}{\numberline {XII}The Theory of Symmetry}{288}{chapter.12}%
 \contentsline {section}{\numberline {91}Symmetry transformations}{288}{section.12.91}%
-\contentsline {section}{\numberline {92}Transformation groups}{290}{section.12.92}%
+\contentsline {section}{\numberline {92}Transformation groups}{291}{section.12.92}%
 \contentsline {section}{\numberline {93}Point groups}{293}{section.12.93}%
 \contentsline {section}{\numberline {94}Representations of groups}{299}{section.12.94}%
 \contentsline {section}{\numberline {95}Irreducible representations of point groups}{305}{section.12.95}%
 \contentsline {section}{\numberline {96}Irreducible representations and the classification of terms}{309}{section.12.96}%
-\contentsline {section}{\numberline {97}Selection rules for matrix elements}{310}{section.12.97}%
+\contentsline {section}{\numberline {97}Selection rules for matrix elements}{311}{section.12.97}%
 \contentsline {section}{\numberline {98}Continuous groups}{314}{section.12.98}%
 \contentsline {section}{\numberline {99}Two-valued representations of finite point groups}{317}{section.12.99}%
 \contentsline {chapter}{\numberline {XIII}Polyatomic Molecules}{321}{chapter.13}%
@@ -120,7 +120,7 @@
 \contentsline {section}{\numberline {102}Stability of symmetrical configurations of the molecule}{329}{section.13.102}%
 \contentsline {section}{\numberline {103}Quantization of the rotation of a top}{333}{section.13.103}%
 \contentsline {section}{\numberline {104}The interaction between the vibrations and the rotation of the molecule}{340}{section.13.104}%
-\contentsline {section}{\numberline {105}The classification of molecular terms}{344}{section.13.105}%
+\contentsline {section}{\numberline {105}The classification of molecular terms}{343}{section.13.105}%
 \contentsline {chapter}{\numberline {XIV}Addition of Angular Momenta}{350}{chapter.14}%
 \contentsline {section}{\numberline {106}3j-symbols}{350}{section.14.106}%
 \contentsline {section}{\numberline {107}Matrix elements of tensors}{357}{section.14.107}%
@@ -173,11 +173,11 @@
 \contentsline {section}{\numberline {150}Inelastic collisions between heavy particles and atoms}{514}{section.18.150}%
 \contentsline {section}{\numberline {151}Scattering of neutrons}{516}{section.18.151}%
 \contentsline {section}{\numberline {152}Inelastic scattering at high energies}{520}{section.18.152}%
-\contentsline {chapter}{Mathematical Appendices}{525}{chapter*.1656}%
+\contentsline {chapter}{Mathematical Appendices}{525}{chapter*.1660}%
 \contentsline {section}{\numberline {a}Hermite polynomials}{525}{section.appendix.a}%
 \contentsline {section}{\numberline {b}The Airy function}{527}{section.appendix.b}%
 \contentsline {section}{\numberline {c}Legendre polynomials}{529}{section.appendix.c}%
 \contentsline {section}{\numberline {d}The confluent hypergeometric function}{531}{section.appendix.d}%
 \contentsline {section}{\numberline {e}The hypergeometric function}{535}{section.appendix.e}%
 \contentsline {section}{\numberline {f}The calculation of integrals containing confluent hypergeometric functions}{537}{section.appendix.f}%
-\contentsline {chapter}{Index}{540}{chapter*.1733}%
+\contentsline {chapter}{Index}{540}{chapter*.1737}%

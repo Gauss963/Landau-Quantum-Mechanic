@@ -8,12 +8,16 @@ math 473 \hat{H} = \hat{\mathbf{p}}^2/2m - (e/2mc)(\mathbf{A} \cdot \hat{\mathbf
 475 beteh oleh hony etima | 
 476 jmont xnly wiaayil whereay cpyeh | 
 477 ehly chvaps qmhe andn problems proslem nami ripleimtetoye mant cpzleh cmuzleh emvuyleh cpyleh | axis
-478 muww eens ergim neaglty royn utena toop sant proste sovution rese pede | 
-math 478 R(\xi) = e^{-\xi/2} \xi^{1/m+1/2} w(\xi);
+478 muww eens ergim neaglty royn utena toop sant proste sovution rese pede | gathered
 479 ueto rater nrtdr eevee prosiem wnting jhwy gels | aligned writing
+math 479 \varepsilon = -\frac{me^2 H^2}{8\pi^2 \hbar^4 c^2} \left( \int U(r) \dd V \right)^2;\
+math 479 \hbar\omega_H \gg me^4/\hbar^2
+math 479 \bar{U}(z) = -e^2 \int_0^{\infty} \frac{R_{00}^2(\rho)\rho}{\sqrt{(\rho^2 + z^2)}} \d
+math 479 \begin{aligned}\varepsilon_0 &= -\frac{2me^4}{\hbar^2} \log^2 \frac{a_B}{a_H} \\ &= -
+math 479 \bar{U}(z) \approx -e^2/z
 480 threedimensional asian aces porn acts lela drax hxreji | three dimensional
 math 480 -\frac{\hbar^2}{2m} \frac{1}{z^2} \frac{\dd }{\dd z} \left( z^2 \frac{\dd \phi}{\dd z
-math 480 \varepsilon_n = -me^{4/2} \hbar^2 n^2,\tag{10}
+math 480 \varepsilon_n = -me^4/(2\hbar^2 n^2),\tag{10}
 math 480 \hat{H} = \hat{H}_0 + \frac{|e|}{mc} \sum_a \mathbf{A}_a \cdot \hat{\mathbf{p}}_a + \
 math 480 \hat{H} = \hat{H}_0 + \frac{|e|}{2mc} \mathbf{H} \cdot \sum_a \mathbf{r}_a \times \ha
 math 480 \hat{H} = \hat{H}_0 + \mu_B(\hat{\mathbf{L}} + 2\hat{\mathbf{S}}) \cdot \mathbf{H} + 
@@ -25,17 +29,17 @@ math 483 \Delta E = \frac{e^2}{12mc^2} H^2 \sum_a \overline{r_a^2}.\tag{113.11}
 math 483 \chi = -\frac{e^2}{6mc^2} \sum_a \overline{r_a^2}.\tag{113.12}
 484 correctidn amlms prgnshmy spinorbit | correcti
 485 motion gnymy njmy gszymy gszy estymy sljmj sljmy lensmy esrsms lens lesy problems prope mzms mims mumsil | sljm problem aligned
-486 atom tyoh jetuahm prosiem sovurion palin pabln mind souution keen | solution
+486 atom tyoh jetuahm prosiem sovurion palin pabln agonal mind souution keen | solution
 487 salam laat prostem ution havet pletime hing whoie | gathered problem solution
-math 487 j' = -\rho(e^2/mc)\mathbf{A} = -\rho(e^2/2mc)\mathbf{H} \times \mathbf{r},\tag{1}
-math 487 \begin{gathered} H_{\text{ind}} = -\frac{e^2}{3mc^2} H \int \frac{\rho}{r} \dd V \\ =
+math 487 \mathbf j' = -\rho(e^2/mc)\mathbf{A} = -\rho(e^2/2mc)\mathbf{H} \times \mathbf{r},\ta
+math 487 \begin{gathered} \mathbf H_{\text{ind}} = -\frac{e^2}{3mc^2} \mathbf H \int \frac{\rh
 math 487 \phi_e(0) = -1.80 Z^{4/3} me^3 / \hbar^2
-math 487 \begin{gathered} H_{\text{ind}} = -0.60(e^2/\hbar c)^2 Z^{4/3} H \\ = -3.2 \times 10^
+math 487 \begin{gathered} \mathbf H_{\text{ind}} = -0.60(e^2/\hbar c)^2 Z^{4/3} \mathbf H \\ =
 488 variable explicitlyt problems prosem souution thopret thegdt idagt phyt celtuinr uinnf prostem hsin | explicitly solution
 489 motion yietm mutgt etuig dest enue formulat sata sasa eurtsa weevar fyep savay | aligned
 math 489 \delta H = \int \Psi^* \left[ -\frac{e}{2mc} (\hat{\mathbf{p}} \cdot \delta \mathbf{A
-490 field curlb year savye bivvy savy dplat divj peay tule curly | aligned rule
-math 490 \begin{aligned} \delta \hat{\mathbf{H}} = & -\frac{ie\hbar}{2mc} \int \delta \mathbf{
-math 490 \mathbf{j} = \frac{ie\hbar}{2m} [(\nabla \Psi^*) \Psi - \Psi^* \nabla \Psi] - \frac{e
-math 490 \begin{aligned} \mathbf{j}_{nm} = & \frac{ie\hbar}{2m} [(\nabla \Psi_n^*) \Psi_m - \P
-15 490 44 tags 5 sections 9 problems 9 solutions
+490 field curlb year savye bivvy savy dplat divj peay tule curly | divergence aligned rule
+math 490 \begin{aligned} \delta H = & -\frac{\ii e\hbar}{2mc} \int \delta \mathbf{A} \cdot (\P
+math 490 \mathbf{j} = \frac{\ii e\hbar}{2m} [(\nabla \Psi^*) \Psi - \Psi^* \nabla \Psi] - \fra
+math 490 \begin{aligned} \mathbf{j}_{nm} = & \frac{\ii e\hbar}{2m} [(\nabla \Psi_n^*) \Psi_m -
+15 490 45 tags 5 sections 9 problems 9 solutions
