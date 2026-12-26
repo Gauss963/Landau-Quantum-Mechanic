@@ -139,45 +139,45 @@
 \contentsline {section}{\numberline {118}The shell model}{391}{section.16.118}%
 \contentsline {section}{\numberline {119}Non-spherical nuclei}{398}{section.16.119}%
 \contentsline {section}{\numberline {120}Isotopic shift}{402}{section.16.120}%
-\contentsline {section}{\numberline {121}Hyperfine structure of atomic levels}{404}{section.16.121}%
+\contentsline {section}{\numberline {121}Hyperfine structure of atomic levels}{403}{section.16.121}%
 \contentsline {section}{\numberline {122}Hyperfine structure of molecular levels}{406}{section.16.122}%
-\contentsline {chapter}{\numberline {XVII}Elastic Collisions}{409}{chapter.17}%
-\contentsline {section}{\numberline {123}The general theory of scattering}{409}{section.17.123}%
-\contentsline {section}{\numberline {124}An investigation of the general formula}{412}{section.17.124}%
-\contentsline {section}{\numberline {125}The unitarity condition for scattering}{414}{section.17.125}%
-\contentsline {section}{\numberline {126}Born's formula}{417}{section.17.126}%
-\contentsline {section}{\numberline {127}The quasi-classical case}{423}{section.17.127}%
-\contentsline {section}{\numberline {128}Analytical properties of the scattering amplitude}{427}{section.17.128}%
-\contentsline {section}{\numberline {129}The dispersion relation}{431}{section.17.129}%
-\contentsline {section}{\numberline {130}The scattering amplitude in the momentum representation}{433}{section.17.130}%
-\contentsline {section}{\numberline {131}Scattering at high energies}{435}{section.17.131}%
-\contentsline {section}{\numberline {132}The scattering of slow particles}{441}{section.17.132}%
-\contentsline {section}{\numberline {133}Resonance scattering at low energies}{447}{section.17.133}%
-\contentsline {section}{\numberline {134}Resonance at a quasi-discrete level}{453}{section.17.134}%
-\contentsline {section}{\numberline {135}Rutherford's formula}{457}{section.17.135}%
-\contentsline {section}{\numberline {136}The system of wave functions of the continuous spectrum}{459}{section.17.136}%
-\contentsline {section}{\numberline {137}Collisions of like particles}{462}{section.17.137}%
-\contentsline {section}{\numberline {138}Resonance scattering of charged particles}{464}{section.17.138}%
-\contentsline {section}{\numberline {139}Elastic collisions between fast electrons and atoms}{468}{section.17.139}%
-\contentsline {section}{\numberline {140}Scattering with spin-orbit interaction}{471}{section.17.140}%
-\contentsline {section}{\numberline {141}Regge poles}{475}{section.17.141}%
-\contentsline {chapter}{\numberline {XVIII}Inelastic Collisions}{481}{chapter.18}%
-\contentsline {section}{\numberline {142}Elastic scattering in the presence of inelastic processes}{481}{section.18.142}%
-\contentsline {section}{\numberline {143}Inelastic scattering of slow particles}{485}{section.18.143}%
-\contentsline {section}{\numberline {144}The scattering matrix in the presence of reactions}{487}{section.18.144}%
-\contentsline {section}{\numberline {145}Breit and Wigner's formulae}{490}{section.18.145}%
-\contentsline {section}{\numberline {146}Interaction in the final state in reactions}{496}{section.18.146}%
-\contentsline {section}{\numberline {147}Behaviour of cross-sections near the reaction threshold}{498}{section.18.147}%
-\contentsline {section}{\numberline {148}Inelastic collisions between fast electrons and atoms}{503}{section.18.148}%
-\contentsline {section}{\numberline {149}The effective retardation}{511}{section.18.149}%
-\contentsline {section}{\numberline {150}Inelastic collisions between heavy particles and atoms}{514}{section.18.150}%
-\contentsline {section}{\numberline {151}Scattering of neutrons}{516}{section.18.151}%
-\contentsline {section}{\numberline {152}Inelastic scattering at high energies}{520}{section.18.152}%
-\contentsline {chapter}{Mathematical Appendices}{525}{chapter*.1660}%
-\contentsline {section}{\numberline {a}Hermite polynomials}{525}{section.appendix.a}%
-\contentsline {section}{\numberline {b}The Airy function}{527}{section.appendix.b}%
-\contentsline {section}{\numberline {c}Legendre polynomials}{529}{section.appendix.c}%
-\contentsline {section}{\numberline {d}The confluent hypergeometric function}{531}{section.appendix.d}%
-\contentsline {section}{\numberline {e}The hypergeometric function}{535}{section.appendix.e}%
-\contentsline {section}{\numberline {f}The calculation of integrals containing confluent hypergeometric functions}{537}{section.appendix.f}%
-\contentsline {chapter}{Index}{540}{chapter*.1737}%
+\contentsline {chapter}{\numberline {XVII}Elastic Collisions}{408}{chapter.17}%
+\contentsline {section}{\numberline {123}The general theory of scattering}{408}{section.17.123}%
+\contentsline {section}{\numberline {124}An investigation of the general formula}{411}{section.17.124}%
+\contentsline {section}{\numberline {125}The unitarity condition for scattering}{413}{section.17.125}%
+\contentsline {section}{\numberline {126}Born's formula}{416}{section.17.126}%
+\contentsline {section}{\numberline {127}The quasi-classical case}{422}{section.17.127}%
+\contentsline {section}{\numberline {128}Analytical properties of the scattering amplitude}{426}{section.17.128}%
+\contentsline {section}{\numberline {129}The dispersion relation}{430}{section.17.129}%
+\contentsline {section}{\numberline {130}The scattering amplitude in the momentum representation}{432}{section.17.130}%
+\contentsline {section}{\numberline {131}Scattering at high energies}{434}{section.17.131}%
+\contentsline {section}{\numberline {132}The scattering of slow particles}{440}{section.17.132}%
+\contentsline {section}{\numberline {133}Resonance scattering at low energies}{446}{section.17.133}%
+\contentsline {section}{\numberline {134}Resonance at a quasi-discrete level}{452}{section.17.134}%
+\contentsline {section}{\numberline {135}Rutherford's formula}{456}{section.17.135}%
+\contentsline {section}{\numberline {136}The system of wave functions of the continuous spectrum}{458}{section.17.136}%
+\contentsline {section}{\numberline {137}Collisions of like particles}{461}{section.17.137}%
+\contentsline {section}{\numberline {138}Resonance scattering of charged particles}{463}{section.17.138}%
+\contentsline {section}{\numberline {139}Elastic collisions between fast electrons and atoms}{466}{section.17.139}%
+\contentsline {section}{\numberline {140}Scattering with spin-orbit interaction}{470}{section.17.140}%
+\contentsline {section}{\numberline {141}Regge poles}{474}{section.17.141}%
+\contentsline {chapter}{\numberline {XVIII}Inelastic Collisions}{480}{chapter.18}%
+\contentsline {section}{\numberline {142}Elastic scattering in the presence of inelastic processes}{480}{section.18.142}%
+\contentsline {section}{\numberline {143}Inelastic scattering of slow particles}{484}{section.18.143}%
+\contentsline {section}{\numberline {144}The scattering matrix in the presence of reactions}{486}{section.18.144}%
+\contentsline {section}{\numberline {145}Breit and Wigner's formulae}{489}{section.18.145}%
+\contentsline {section}{\numberline {146}Interaction in the final state in reactions}{495}{section.18.146}%
+\contentsline {section}{\numberline {147}Behaviour of cross-sections near the reaction threshold}{497}{section.18.147}%
+\contentsline {section}{\numberline {148}Inelastic collisions between fast electrons and atoms}{502}{section.18.148}%
+\contentsline {section}{\numberline {149}The effective retardation}{510}{section.18.149}%
+\contentsline {section}{\numberline {150}Inelastic collisions between heavy particles and atoms}{513}{section.18.150}%
+\contentsline {section}{\numberline {151}Scattering of neutrons}{515}{section.18.151}%
+\contentsline {section}{\numberline {152}Inelastic scattering at high energies}{519}{section.18.152}%
+\contentsline {chapter}{Mathematical Appendices}{524}{chapter*.1663}%
+\contentsline {section}{\numberline {a}Hermite polynomials}{524}{section.appendix.a}%
+\contentsline {section}{\numberline {b}The Airy function}{526}{section.appendix.b}%
+\contentsline {section}{\numberline {c}Legendre polynomials}{528}{section.appendix.c}%
+\contentsline {section}{\numberline {d}The confluent hypergeometric function}{530}{section.appendix.d}%
+\contentsline {section}{\numberline {e}The hypergeometric function}{534}{section.appendix.e}%
+\contentsline {section}{\numberline {f}The calculation of integrals containing confluent hypergeometric functions}{536}{section.appendix.f}%
+\contentsline {chapter}{Index}{539}{chapter*.1740}%

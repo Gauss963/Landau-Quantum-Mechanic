@@ -3,13 +3,13 @@
 math 613 \left. \begin{aligned} \sigma_e^{(l)} &= (\pi/k^2)(2l+1)|1 - S_l|^2, \\ \sigma_r^{(l)
 math 613 \sigma_e^{(l)} = \sigma_r^{(l)} = (\pi/k^2)(2l+1),\tag{142.8}
 614 crosssection complexconjugate fron ikfi | 
+math 614 \sqrt{\sigma_0}-\sqrt{\sigma_0-\sigma_r^{(l)}}\le\sqrt{\sigma_e^{(l)}}\le\sqrt{\sigma
 615 inelastic collisions graduaily uerr uewdv | gradually
 616 elastic presence inelastic processes veme vapi | aligned
 617 inelastic collisions noit etka filmu crosssection soluution quasiclassical feaenat | quasi classical aligned
-math 617 |\e^{\ii kz}|^2 \sim e^{-N\sigma_l/V}.
 618 vatf crosssection asymototic | aligned asymptotic
-math 618 S_l = e^{2i\delta_l}
-math 618 S_0 = e^{2i\delta_0} \approx 1 + 2i\delta_0 = 1 - 2ika.
+math 618 S_0 = e^{2i\delta_0} \approx 1 + 2i\delta_0 = 1 - 2\ii k\alpha.
+math 618 \sigma_e^{(l)}
 619 crosssections cnannels | channels
 620 rejex fora crosssection | 
 math 620 \sigma_r = \frac{2\pi A}{k^2 |e^{\pm 2\pi/k} - 1|};\tag{143.5}
@@ -19,7 +19,7 @@ math 620 \exp(-2\pi Z_1 Z_2 e^2 / \hbar v)
 math 620 a_c = \hbar^2 / m Z_1 Z_2 e^2
 621 inelastjc collisions diff rent formt jalpbtdor myvi myvy riky | form
 622 presence reactions tear etka fait nada stay dition sufi bafndis spipi kiky | aligned
-623 inelastic free crosssections doyi dopes daye | 
+623 inelastic free crosssections doyi dopes daye | aligned
 624 dors prdoy pdor dosido tinea osteo pdozidoy bppay srzt iand oalso | 
 625 arises unitari reese tian rako | unitarity
 math 625 f_{ab}^{(l)} = \frac{1}{2\ii k_a} (e^{2i\delta_a} - 1) \delta_{ab} - \frac{1}{2\sqrt{
