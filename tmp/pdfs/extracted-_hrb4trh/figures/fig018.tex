@@ -1,0 +1,6 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-1.85,0)--(2.12,0) node[right] {$x$};
+\fill[ForceRed] (0,1.24) circle (1.65pt) node[below=10pt] {$x_0$};
+\draw[track,motion=.36] (-.19,4.43)--(-.19,{1.24+.19*sqrt(3)}) arc(120:420:.38);
+\draw[track,motion=.42] (.19,{1.24+.19*sqrt(3)})--(.19,4.43);
+\end{tikzpicture}%

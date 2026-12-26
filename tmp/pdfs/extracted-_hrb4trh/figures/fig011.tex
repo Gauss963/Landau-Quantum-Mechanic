@@ -1,0 +1,5 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,-2.35)--(0,2.15) node[above] {$U(r)$};
+\draw[axisline] (0,0)--(5.2,0) node[right] {$r$};
+\draw[profile,domain=.48:4.95,samples=170] plot (\x,{1.83*((1.15/\x)^2-2*1.15/\x)});
+\end{tikzpicture}%

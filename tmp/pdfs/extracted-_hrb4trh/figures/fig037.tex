@@ -1,0 +1,14 @@
+\begin{tikzpicture}[mechanics]
+\symcube\symdiag
+\draw[track] (.96,4.3) node[above] {$C_3$}--(3,0);
+\draw[ForceRed,thick] (1.98,.65)--(1.98,3.65) node[above right] {$S_4$};
+\node[BodyBlue,right] at (3,2.04) {$\sigma$};
+\begin{scope}[xshift=5.17cm]
+\symtetra
+\draw[BodyBlue,fill=BodyBlue!12,fill opacity=.86] (A)--(S)--(D)--cycle;
+\draw[track] (A) node[above] {$C_3$}--(barycentric cs:B=1,C=1,D=1);
+\draw[ForceRed,thick] (T)--(S) node[below left] {$S_4$};
+\node[BodyBlue,above right] at ($(A)!.65!(D)$) {$\sigma$};
+\end{scope}
+\node at (4.5,-.03) {$T_d$};
+\end{tikzpicture}%

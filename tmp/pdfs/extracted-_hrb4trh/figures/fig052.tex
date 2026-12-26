@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\foreach \s/\j in {1/2,-1/1}{
+ \begin{scope}[yshift=1.27*\s cm]
+ \draw[Guide,thin] (-3.1,0)--(3.1,0) (0,-.85)--(0,.85);
+ \draw[track,motion=.55] (\s*3,.19*\s)--(\s*.32909,.19*\s); \begin{scope}[scale=\s]\draw[track] (30:.38) arc(30:330:.38);\end{scope}
+ \draw[track,motion=.54] (\s*.32909,-.19*\s)--(\s*3,-.19*\s);
+ \node[above,BodyBlue] at (1.82*\s,.23) {$C_{\j}$};
+ \end{scope}}
+\node at (3.27,0) {$t$};
+\end{tikzpicture}%

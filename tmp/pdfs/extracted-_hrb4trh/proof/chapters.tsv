@@ -1,0 +1,20 @@
+chapter	title	file	first_section	last_section	first_scan	last_scan	first_pdf	last_pdf	tags	figures	solutions	standalone_pages
+1	The Basic Concepts of Quantum Mechanics	chapter1.tex	1	7	18	41	18	36	57	0	0	19
+2	Energy and Momentum	chapter2.tex	8	16	42	66	37	56	81	0	0	20
+3	Schrödinger's Equation	chapter3.tex	17	25	67	98	57	84	94	8	15	28
+4	Angular Momentum	chapter4.tex	26	31	99	118	85	100	68	0	1	16
+5	Motion in a Centrally Symmetric Field	chapter5.tex	32	37	119	149	101	125	114	4	9	25
+6	Perturbation Theory	chapter6.tex	38	45	150	180	126	151	79	1	15	26
+7	The Quasi-Classical Case	chapter7.tex	46	53	181	215	152	179	79	7	14	28
+8	Spin	chapter8.tex	54	60	216	243	180	200	85	1	6	21
+9	Identity of Particles	chapter9.tex	61	65	244	267	201	219	49	8	5	19
+10	The Atom	chapter10.tex	66	77	268	316	220	260	84	4	17	41
+11	The Diatomic Molecule	chapter11.tex	78	90	317	372	261	304	85	5	17	44
+12	The Theory of Symmetry	chapter12.tex	91	99	373	414	305	337	44	9	5	33
+13	Polyatomic Molecules	chapter13.tex	100	105	415	449	338	366	54	4	21	29
+14	Addition of Angular Momenta	chapter14.tex	106	110	450	471	367	384	58	1	1	18
+15	Motion in a Magnetic Field	chapter15.tex	111	115	472	490	385	400	58	0	9	16
+16	Nuclear Structure	chapter16.tex	116	122	491	520	401	424	57	0	12	24
+17	Elastic Collisions	chapter17.tex	123	141	521	611	425	496	282	5	29	72
+18	Inelastic Collisions	chapter18.tex	142	152	612	667	497	541	166	2	11	45
+19	Mathematical Appendices	appendix.tex	a	f	668	687	542	557	70	6	0	16

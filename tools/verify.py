@@ -60,8 +60,6 @@ def verify():
         for row in table:
             txt = lines[row.get('parent', row['file'])][int(row['line'])-1]
             marker = (r'\tag{'+row['tag']+'}' if 'tag' in row else r'\input{'+row['file'][:-4]+'}')
-            if 'parent' in row and r'\qedgraph{' in txt:
-                marker = r'\qedgraph{'+Path(row['file']).stem+'}'
             check(marker in txt, marker)
             page = pages[int(row['scan'])-1]
             check(int(page['first_pdf']) <= int(row['pdf']) <= int(page['last_pdf']), marker)
@@ -77,7 +75,6 @@ def verify():
     figs = load('figures')
     files = {f.stem for f in (root/'figures').glob('*.tex')}
     names = re.findall(r'\\input\{figures/([^}]+)\}',src+read('publication.tex'))
-    names += re.findall(r'\\qedgraph\{([^}]+)\}',src)
     check(len(files)==len(figs)==len(names)==67 and files==set(names), 'Figure inventory')
     for row in figs:
         name = Path(row['file']).stem

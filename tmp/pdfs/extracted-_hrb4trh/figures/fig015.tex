@@ -1,0 +1,7 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(5.36,0) node[right] {$r$};
+\draw[axisline] (0,-1.48)--(0,4.2) node[above] {$U(r)$};
+\draw[profile] (0,-.96) node[left] {$-U_0$}--(1.24,-.96)--(1.24,4.03);
+\draw[profile,domain=1.24:5.12,samples=100] plot (\x,{4.9972/\x});
+\node[above right] at (1.24,0) {$r_0$};
+\end{tikzpicture}%

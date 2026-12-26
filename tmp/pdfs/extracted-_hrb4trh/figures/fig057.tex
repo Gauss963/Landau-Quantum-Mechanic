@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide,thin] (-1.8,0)--(5.45,0);
+\draw[track,motion=.44] (4.22,0)..controls (1.14,1.44) and (-.93,1.44)..(-.93,0);
+\draw[track,motion=.59] (-.93,0)..controls (-.93,-1.44) and (1.14,-1.44)..(4.22,0);
+\fill[ForceRed] (0,0) circle (1.9pt) node[above=3pt] {$t=0$};
+\fill[ForceRed] (4.22,0) circle (1.9pt) node[below right] {$t=1$};
+\node[BodyBlue] at (-1.18,-.84) {$C'$};
+\end{tikzpicture}%

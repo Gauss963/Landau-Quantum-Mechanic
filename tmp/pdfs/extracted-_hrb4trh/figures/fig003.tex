@@ -1,0 +1,6 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (-2,0)--(4.05,0) node[right] {$x$};
+\draw[axisline] (0,-2.05)--(0,1.94) node[above] {$U(x)$};
+\draw[profile,domain=-.87:3.27,samples=121,xscale=1.06] plot (\x,{1.6*(exp(-2*\x)-2*exp(-\x))});
+\node[below left] at (0,-1.6) {$-A$};
+\end{tikzpicture}%

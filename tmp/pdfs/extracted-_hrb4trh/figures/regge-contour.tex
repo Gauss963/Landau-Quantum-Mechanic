@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\draw[thin] (-1.32,0)--(9.55,0);
+\draw (-.93,0)--++(0,.13) node[below=4pt,xshift=-4pt] {$-\tfrac12$};
+\foreach \l in {0,...,4} \draw (1.86*\l,.13)--++(0,-.13) node[below=1pt] {$\l$};
+\draw[track,motion=.45] (9.32,-.66) -- (-.04,-.66);
+\draw[track] (-.04,-.66) arc (-90:-270:.66);
+\draw[track,motion=.48] (-.04,.66)--(9.32,.66);
+\node[BodyBlue,right] at (9.4,-.38) {$C$};
+\end{tikzpicture}%

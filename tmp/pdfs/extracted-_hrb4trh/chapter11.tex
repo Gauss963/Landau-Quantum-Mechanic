@@ -1,0 +1,991 @@
+% Source PDF 317
+\chapter{The Diatomic Molecule}
+\origpage{300}%
+\section{Electron terms in the diatomic molecule}
+
+\lead{In} the theory of molecules an important part is played by the fact that the masses of atomic nuclei are very large compared with those of the electrons. Because of this difference in mass, the rates of motion of the nuclei in the molecule are small in comparison with the velocities of the electrons. This makes it possible to regard the motion of the electrons as being about fixed nuclei placed at given distances from one another. On determining the energy levels $U_n$ for such a system, we find what are called the \emph{electron terms} for the molecule. Unlike those for atoms, where the energy levels were certain numbers, the electron terms here are not numbers but functions of parameters, the distances between the nuclei in the molecule. The energy $U_n$ includes also the electrostatic energy of the mutual interaction of the nuclei, so that $U_n$ is essentially the total energy of the molecule for a given arrangement of the fixed nuclei.
+
+We shall begin the study of molecules by taking the simplest type, the diatomic molecules, which permit the most complete theoretical investigation. The electron terms of the diatomic molecule are functions of only one parameter, the distance $r$ between the nuclei.
+
+One of the chief principles in the classification of the atomic terms was the classification according to the values of the total orbital angular momentum $L$. In molecules, however, there is no law of conservation of the total orbital angular momentum of the electrons, since the electric field of several nuclei is not centrally symmetric.
+
+In diatomic molecules, however, the field has axial symmetry about an axis passing through the two nuclei. Hence the projection of the orbital angular momentum on this axis is here conserved, and we can classify the electron terms of the molecules according to the values of this projection. The absolute value of the projected orbital angular momentum along the axis of the molecule is customarily denoted by the letter $\Lambda$; it takes the values 0, 1, 2, .... The terms with different values of $\Lambda$ are denoted by the capital Greek letters corresponding to the Latin letters for the atomic terms with various $L$. Thus, for $\Lambda = 0, 1, 2$ we speak of $\Sigma$, $\Pi$ and $\Delta$ terms respectively; higher values of $\Lambda$ usually need not be considered.
+
+Next, each electron state of the molecule is characterized by the total spin $S$ of all the electrons in the molecule. If $S$ is not zero, there is degeneracy of degree $2S+1$ with respect to the directions of the total spin.\fn{We here neglect the fine structure due to relativistic interactions (see \S{}83 and 84 below).} The number
+% Source PDF 318
+\origpage{301}%
+$2S+1$ is, as in atoms, called the \emph{multiplicity} of the term, and is written as an index before the letter for the term; thus $^3\Pi$ denotes a term with $\Lambda = 1$, $S = 1$.
+
+Besides rotations through any angle about the axis, the symmetry of the molecule allows also a reflection in any plane passing through the axis. If we effect such a reflection, the energy of the molecule is unchanged. The state obtained from the reflection is, however, not completely identical with the initial state. For, on reflection in a plane passing through the axis of the molecule, the sign of the angular momentum (which is an axial vector) about this axis is changed. Thus we conclude that all electron terms with non-zero values of $\Lambda$ are doubly degenerate: to each value of the energy, there correspond two states which differ in the direction of the projection of the orbital angular momentum on the axis of the molecule. In the case where $\Lambda = 0$ the state of the molecule is not changed at all on reflection, so that the $\Sigma$ terms are not degenerate. The wave function of a $\Sigma$ term can only be multiplied by a constant as a result of the reflection. Since a double reflection in the same plane is an identity transformation, this constant is $\pm 1$. Thus we must distinguish $\Sigma$ terms whose wave functions are unaltered on reflection and those whose wave functions change sign. The former are denoted by $\Sigma^+$, and the latter by $\Sigma^-$.
+
+If the molecule consists of two similar atoms, a new symmetry appears, and with it an additional characteristic of the electron terms. A diatomic molecule with identical nuclei has a centre of symmetry at the point bisecting the line joining the nuclei.\fn{It has also a plane of symmetry perpendicularly bisecting the axis of the molecule. This element of symmetry need not be considered separately, however, since the existence of such a plane follows automatically from the existence of a centre of symmetry and of an axis of symmetry.} (We shall take this point as the origin.) Hence the Hamiltonian is invariant with respect to a simultaneous change of sign of the coordinates of all the electrons in the molecule (the coordinates of the nuclei remaining unchanged). Since the operator of this transformation\fn{Not to be confused with that of inversion of the coordinates of all the particles in the molecule (cf.~\S{}86).} also commutes with the orbital angular momentum operator, we have the possibility of classifying terms with a given value of $\Lambda$ according to their parity: the wave functions of \emph{even} ($g$) states are unchanged when the coordinates of the electrons change sign, while those of \emph{odd} ($u$) states change sign. The suffixes $u$, $g$ indicating the parity are customarily written with the letter for the term: $\Pi_u$, $\Pi_g$, and so on.
+
+It is an empirical fact that the normal electron state in the great majority of chemically stable diatomic molecules is completely symmetrical: the electron wave function is invariant with respect to all symmetry transformations in the molecule. The total spin $S$ is zero too, in the great majority of cases, in the normal state. In other words, the ground term of the molecule is $^1\Sigma^+$, and it is $^1\Sigma^+_g$ if the molecule consists of two similar atoms. Exceptions to these rules are formed by the molecules $\mathrm O_2$ (whose normal term is $^3\Sigma^-_g$) and $\mathrm{NO}$ (normal term $^2\Pi$).
+
+% Source PDF 319
+\origpage{302}%
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Effect the separation of variables in Schrödinger's equation for the electron terms of the ion $\mathrm H_2^+$, using elliptic coordinates.
+
+\solution Schrödinger's equation for an electron in the field of two protons at rest is (using atomic units)
+\[\Delta\psi + 2\left(E + \frac{1}{r_1} + \frac{1}{r_2}\right)\psi = 0\]
+The elliptic coordinates $\xi, \eta$ are defined by
+\[\xi = (r_1 + r_2)/R, \quad \eta = (r_2 - r_1)/R; \quad 1 \leq \xi \leq \infty, \quad -1 \leq \eta \leq 1,\]
+and the third coordinate $\phi$ is the angle of rotation about an axis passing through the two nuclei at a distance $R$ apart. (See \emph{Mechanics}, \S{}48.) The Laplacian operator in these coordinates is
+\[\Delta = \frac{4}{R^2(\xi^2 - \eta^2)} \left[ \frac{\partial}{\partial \xi}(\xi^2 - 1) \frac{\partial}{\partial \xi} + \frac{\partial}{\partial \eta}(1 - \eta^2) \frac{\partial}{\partial \eta} \right] + \frac{1}{R^2(\xi^2 - 1)(1 - \eta^2)} \frac{\partial^2}{\partial \phi^2}\]
+Putting
+\[\psi = X(\xi)Y(\eta)\e^{\ii \Lambda\phi},\]
+we obtain for $X$ and $Y$ the equations
+\[\begin{aligned} \frac{\dd }{\dd \xi} \left[ (\xi^2 - 1) \frac{\dd X}{\dd \xi} \right] + \left( \frac{1}{2} ER^2 \xi^2 + 2R\xi + A - \frac{\Lambda^2}{\xi^2 - 1} \right) X &= 0, \\ \frac{\dd }{\dd \eta} \left[ (1 - \eta^2) \frac{\dd Y}{\dd \eta} \right] + \left( -\frac{1}{2} ER^2 \eta^2 - A - \frac{\Lambda^2}{1 - \eta^2} \right) Y &= 0, \end{aligned}\]
+where $A$ is the separation parameter.
+
+Each electron term $E(R)$ is described by three quantum numbers: $\Lambda$, and two ``elliptical quantum numbers'' $n_\xi, n_\eta$ which determine the number of zeros of the functions $X(\xi)$ and $Y(\eta)$.
+
+\section{The intersection of electron terms}
+
+The electron terms in a diatomic molecule, as functions of the distance $r$ between the nuclei, can be represented graphically by plotting the energy as a function of $r$. It is of considerable interest to examine the intersection of the curves representing the different terms.
+
+Let $U_1(r), U_2(r)$ be two different electron terms. If they intersect at some point, then the functions $U_1$ and $U_2$ will have neighbouring values near this point. To decide whether such an intersection can occur, it is convenient to put the problem as follows. Let us consider a point $r_0$ where the functions $U_1(r), U_2(r)$ have very close but not equal values (which we denote by $E_1, E_2$), and examine whether or not we can make $U_1$ and $U_2$ equal by displacing the point a short distance $\delta r$. The energies $E_1$ and $E_2$ are eigenvalues of the Hamiltonian $\hat{H}_0$ of the system of electrons in the field of the nuclei, which are at a distance $r_0$ from each other. If we add to the distance $r_0$ an increment $\delta r$, the Hamiltonian becomes $\hat{H}_0 + \hat{V}$, where $\hat{V} = \delta r\,\partial \hat{H}_0 / \partial r$ is a small correction; the values of the functions $U_1, U_2$ at the point $r_0 + \delta r$ can be regarded as eigenvalues of the new Hamiltonian. This point of view enables us to
+% Source PDF 320
+\origpage{303}%
+determine the values of the terms $U_1(r)$, $U_2(r)$ at the point $r_0 + \delta r$ by means of perturbation theory, $\hat V$ being regarded as a perturbation to the operator $\hat{H}_0$.
+
+The ordinary method of perturbation theory is here inapplicable, however, since the eigenvalues $E_1, E_2$ of the energy in the unperturbed problem are very close to each other, and their difference is in general not large compared with the magnitude of the perturbation; the condition (38.9) is not fulfilled. Since, in the limit as the difference $E_2 - E_1$ tends to zero, we have the case of degenerate eigenvalues, it is natural to attempt to apply to the case of close eigenvalues a method similar to that developed in \S{}39.
+
+Let $\psi_1, \psi_2$ be the eigenfunctions of the unperturbed operator $\hat{H}_0$ which correspond to the energies $E_1, E_2$. As an initial zero-order approximation we take, instead of $\psi_1$ and $\psi_2$ themselves, linear combinations of them of the form
+\[\psi = c_1\psi_1 + c_2\psi_2.\tag{79.1}\]
+Substituting this expression in the perturbed equation
+\[(\hat{H}_0 + \hat V)\psi = E\psi,\tag{79.2}\]
+we obtain
+\[c_1(E_1 + \hat V - E)\psi_1 + c_2(E_2 + \hat V - E)\psi_2 = 0.\]
+Multiplying this equation on the left by $\psi_1^*$ and $\psi_2^*$ in turn, and integrating, we have two algebraic equations:
+\[\left. \begin{aligned} c_1(E_1 + V_{11} - E) + c_2 V_{12} &= 0, \\ c_1 V_{21} + c_2(E_2 + V_{22} - E) &= 0, \end{aligned} \right\}\tag{79.3}\]
+Since the operator $\hat V$ is Hermitian, the matrix elements $V_{11}$ and $V_{22}$ are real, while $V_{12} = V_{21}^*$. The compatibility condition for these equations is
+\[\left| \begin{array}{cc} E_1 + V_{11} - E & V_{12} \\ V_{21} & E_2 + V_{22} - E \end{array} \right| = 0,\]
+whence
+\[E = \frac{1}{2}(E_1 + E_2 + V_{11} + V_{22}) \pm \sqrt{[\frac{1}{4}(E_1 - E_2 + V_{11} - V_{22})^2 + |V_{12}|^2]}.\tag{79.4}\]
+This formula gives the required eigenvalues of the energy in the first approximation.
+
+If the energy values of the two terms become equal at the point $r_0 + \delta r$ (i.e.~the terms intersect), this means that the two values of $E$ given by formula (79.4) are the same. For this to happen, the expression under the radical in (79.4) must vanish. Since it is the sum of two squares, we obtain, as the condition for there to be points of intersection of the terms, the equations
+\[E_1 - E_2 + V_{11} - V_{22} = 0, \quad V_{12} = 0.\tag{79.5}\]
+% Source PDF 321
+\origpage{304}%
+However, we have at our disposal only one arbitrary parameter giving the perturbation $\hat V$, namely the magnitude $\delta r$ of the displacement. Hence the two equations (79.5) cannot in general be simultaneously satisfied (we suppose that the functions $\psi_1, \psi_2$ are chosen to be real, so that $V_{12}$ also is real).
+
+It may happen, however, that the matrix element $V_{12}$ vanishes identically; there then remains only one equation (79.5), which can be satisfied by a suitable choice of $\delta r$. This happens in all cases where the two terms considered are of different symmetry. By \emph{symmetry} we here understand all possible forms of symmetry: with respect to rotations about an axis, reflections in planes, inversion, and also with respect to interchanges of electrons. In the diatomic molecule this means that we may be dealing with terms of different $\Lambda$, different parity or multiplicity, or (for $\Sigma$ terms) $\Sigma^+$ and $\Sigma^-$ terms.
+
+The validity of this statement depends on the fact that the perturbation operator (like the Hamiltonian itself) commutes with all the symmetry operators for the molecule: the operator of the angular momentum about the axis, the reflection and inversion operators, and the operators of interchanges of electrons. It has been shown in \S{}\S{}29 and 30 that, for a scalar quantity whose operator commutes with the angular momentum and inversion operators, only the matrix elements for transitions between states of the same angular momentum and parity are non-zero. This proof remains valid, in essentially the same form, for the general case of an arbitrary symmetry operator. We shall not pause to repeat it here, especially since in \S{}97 we shall give another general proof, based on group theory.
+
+Thus we reach the result that, in a diatomic molecule, only terms of different symmetry can intersect, while the intersection of terms of like symmetry is impossible (E. Wigner and J. von Neumann 1929). If, as a result of some approximate calculation, we obtain two intersecting terms of the same symmetry, they are found to move apart on calculating the next approximation, as shown by the continuous lines in Fig.~27.
+
+We emphasize that this result not only is true for the diatomic molecule, but is a general theorem of quantum mechanics; it holds for any case where the Hamiltonian contains some parameter and its eigenvalues are consequently functions of that parameter.
+
+In the terminology of group theory (see \S{}96), the general condition for the
+\begin{figure}[htbp]
+  \centering\input{figures/fig027}
+  \caption{}\label{fig:27}
+\end{figure}
+
+% Source PDF 322
+\origpage{305}%
+possible intersection of terms is that the terms should belong to different irreducible representations of the symmetry group of the Hamiltonian of the system.\fn{An apparent exception to this rule occurs for the electron terms of the $\text{H}_2^+$ ion. These are described by the angular momentum component $\Lambda$ and the two elliptical quantum numbers $n_\xi$ and $n_\eta$ (see \S{}78, Problem). Since all these numbers are related to functions of different variables, there is in general nothing to prevent the intersection of terms $E(R)$ which differ in the values of $n_\xi$ and $n_\eta$ for the same $\Lambda$, even though such terms have the same symmetry with respect to rotations and reflections. In reality, however, the separability of variables in Schrödinger's equation for this system means that its Hamiltonian has a higher symmetry than follows from its geometrical properties; with respect to this complete group, the symmetries of states with different values of $n_\xi$ and $n_\eta$ are of different types.}
+
+In a polyatomic molecule, the electron terms are functions of not one but several parameters, the distances between the various nuclei. Let $s$ be the number of independent distances between the nuclei; in a molecule of $N(> 2)$ atoms, this number is $s = 3N - 6$ for an arbitrary arrangement of the nuclei. Each term $U_n(r_1, \dots, r_s)$ is, from the geometrical point of view, a surface in a space of $s+1$ dimensions, and we can speak of the intersections of these surfaces in manifolds of varying numbers of dimensions, from 0 (intersection in a point) to $s-1$. The derivation given above is wholly valid, except that the perturbation $\hat V$ is here determined not by one but by $s$ parameters, the displacements $\delta r_1, \dots, \delta r_s$. Even with two parameters, the two equations (79.5) can in general be satisfied. Thus we conclude that, in polyatomic molecules, any two terms may intersect. If the terms are of like symmetry, the intersection is given by the two conditions (79.5), from which it follows that the number of dimensions of the manifold in which the intersection occurs is $s-2$. If the terms are of different symmetry, on the other hand, there remains only one condition, and the intersection takes place in a manifold of $s-1$ dimensions.
+
+Thus for $s = 2$ the terms are represented by surfaces in a three-dimensional system of coordinates. The intersection of these surfaces occurs in lines ($s-1 = 1$) when the symmetry of the terms is different, and in points ($s-2 = 0$) when it is the same. It is easy to ascertain the form of the surfaces near the point of intersection in the latter case. The value of the energy near the points of intersection of the terms is given by formula (79.4). In this expression the matrix elements $V_{11}, V_{22}, V_{12}$ are linear functions of the displacements $\delta r_1, \delta r_2$, and hence are linear functions of the distances $r_1, r_2$ themselves. Such an equation determines an elliptic cone, as we know from analytical geometry. Thus, near the points of intersection, the terms are represented by the surface of an arbitrarily situated double elliptic cone (Fig.~28, p. 304).
+
+\section{The relation between molecular and atomic terms}
+
+As we increase the distance between the nuclei in a diatomic molecule, we have in the limit two isolated atoms (or ions). The question thus arises of the correspondence between the electron terms of the molecule and the states of the atoms obtained by moving them apart (E. Wigner and E. Witmer 1928).
+
+% Source PDF 323
+\origpage{306}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig028}
+  \caption{}\label{fig:28}
+\end{figure}
+This relation is not one-to-one; if we bring together two atoms in given states, we may obtain a molecule in various electron states.
+
+Let us first suppose that the molecule consists of two different atoms. Let the isolated atoms be in states with orbital angular momenta $L_1$, $L_2$ and spins $S_1$, $S_2$, and let $L_1 \geq L_2$. The projections of the angular momenta on the line joining the nuclei take the values $M_1 = -L_1, -L_1+1, \dots, L_1$ and $M_2 = -L_2, -L_2+1, \dots, L_2$. The absolute value of the sum $M_1 + M_2$ determines the angular momentum $\Lambda$ obtained on bringing the atoms together. On combining all possible values of $M_1$ and $M_2$, we find the following values for the numbers of times that we obtain the various values of $\Lambda = |M_1 + M_2|$:
+
+\[\begin{array}{ll}
+\Lambda=L_1+L_2 & \text{twice}\\
+\phantom{\Lambda={}}L_1+L_2-1 &\text{four times}\\
+\hfill\vdots\hfill &\quad\vdots\\
+\phantom{\Lambda={}}L_1-L_2 &2(2L_2+1)\text{ times}\\
+\phantom{\Lambda={}}L_1-L_2-1 &2(2L_2+1)\text{ times}\\
+\hfill\vdots\hfill &\quad\vdots\\
+\phantom{\Lambda={}}1 &2(2L_2+1)\text{ times}\\
+\phantom{\Lambda={}}0 &2L_2+1\text{ times}.
+\end{array}\]
+Remembering that all terms with $\Lambda\ne0$ are doubly degenerate, while those with $\Lambda=0$ are not degenerate, we find that there will be
+\[\left.\begin{aligned}
+1&\text{ term with }\Lambda=L_1+L_2,\\
+2&\text{ terms with }\Lambda=L_1+L_2-1,\\
+&\qquad\vdots\\
+2L_2+1&\text{ terms with }\Lambda=L_1-L_2,\\
+2L_2+1&\text{ terms with }\Lambda=L_1-L_2-1,\\
+&\qquad\vdots\\
+2L_2+1&\text{ terms with }\Lambda=0;
+\end{aligned}\right\}\tag{80.1}\]
+% Source PDF 324
+\origpage{307}%
+in all, $(2L_2+1)(L_1+1)$ terms with values of $\Lambda$ from 0 to $L_1+L_2$.
+
+The spins $S_1, S_2$ of the two atoms combine to form the total spin of the molecule in accordance with the general rule for the addition of angular momenta, giving the following possible values of $S$:
+\[S = S_1 + S_2, \quad S_1 + S_2 - 1, \quad \dots, \quad |S_1 - S_2|.\tag{80.2}\]
+On combining each of these values with each value of $\Lambda$ in (80.1), we obtain the complete list of all possible terms in the molecule formed.
+
+For $\Sigma$ terms there is also the question of sign. This is easily resolved by noticing that the wave functions of the molecule can be written, as $r \rightarrow \infty$, in the form of products (or sums of products) of the wave functions of the two atoms. An angular momentum $\Lambda = 0$ can be obtained either by adding two non-zero angular momenta of the atoms such that $M_1 = -M_2$, or from $M_1 = M_2 = 0$. We denote the wave functions of the first and second atoms by $\psi^{(1)}_{M_1}, \psi^{(2)}_{M_2}$. For $M = |M_1| = |M_2| \neq 0$, we form the symmetrized and antisymmetrized products
+\[\psi^+ = \psi^{(1)}_M \psi^{(2)}_{-M} + \psi^{(1)}_{-M} \psi^{(2)}_M,\]
+\[\psi^- = \psi^{(1)}_M \psi^{(2)}_{-M} - \psi^{(1)}_{-M} \psi^{(2)}_M.\]
+A reflection in a vertical plane (i.e.~one passing through the axis of the molecule) changes the sign of the projection of the angular momentum on the axis, so that $\psi^{(1)}_{M_1}, \psi^{(2)}_{M_2}$ are changed into $\psi^{(1)}_{-M_1}, \psi^{(2)}_{-M_2}$ respectively, and \emph{vice versa}. The function $\psi^+$ is thereby unchanged, while $\psi^-$ changes sign; the former therefore corresponds to a $\Sigma^+$ term and the latter to a $\Sigma^-$ term. Thus, for each value of $M$, we obtain one $\Sigma^+$ and one $\Sigma^-$ term. Since $M$ can take $L_2$ different values ($M = 1, \dots, L_2$), we have in all $L_2$ $\Sigma^+$ terms and $L_2$ $\Sigma^-$ terms.
+
+If, on the other hand, $M_1 = M_2 = 0$, the wave function of the molecule is of the form $\psi = \psi^{(1)}_0 \psi^{(2)}_0$. In order to ascertain the behaviour of the function $\psi^{(1)}_0$ on reflection in a vertical plane, we take a coordinate system with its origin at the centre of the first atom, and the $z$-axis along the axis of the molecule, and we notice that a reflection in the vertical $xz$-plane is equivalent to an inversion with respect to the origin, followed by a rotation through $180^\circ$ about the $y$-axis. On inversion, the function $\psi^{(1)}_0$ is multiplied by $P_1$, where $P_1 = \pm 1$ is the parity of the given state of the first atom. Next, the result of applying to the wave function the operation of an infinitely small rotation (and therefore that of any finite rotation) is entirely determined by the total orbital angular momentum of the atom. Hence it is sufficient to consider the particular case of an atom having one electron, with orbital angular momentum $l$ (and a $z$-component of the angular momentum $m = 0$); on putting $L_1$ in place of $l$ in the result, we obtain the required solution for any atom. The angular part of the wave function of an electron with $m = 0$ is, apart from a constant coefficient, $P_l(\cos \theta)$ (see (28.8)). A rotation through $180^\circ$ about the $y$-axis is the transformation $x \rightarrow -x, y \rightarrow y, z \rightarrow -z$ or, in
+% Source PDF 325
+\origpage{308}%
+spherical polar coordinates, $r \rightarrow r$, $\theta \rightarrow \pi - \theta$, $\phi \rightarrow \pi - \phi$. Then $\cos \theta \rightarrow -\cos \theta$, and the function $P_l(\cos \theta)$ is multiplied by $(-1)^l$.
+
+Thus we conclude that, as a result of reflection in a vertical plane, the function $\psi^{(1)}_0$ is multiplied by $(-1)^{L_1} P_1$. Similarly, $\psi^{(2)}_0$ is multiplied by $(-1)^{L_2} P_2$, so that the wave function $\psi = \psi^{(1)}_0 \psi^{(2)}_0$ is multiplied by $(-1)^{L_1+L_2} P_1 P_2$. The term is $\Sigma^+$ or $\Sigma^-$ according as this factor is $+1$ or $-1$.
+
+Summarizing the results obtained, we find that, of the total number $2L_2+1$ of $\Sigma$ terms (with every possible multiplicity), $L_2+1$ terms are $\Sigma^+$ and $L_2$ are $\Sigma^-$, if $(-1)^{L_1+L_2} P_1 P_2 = +1$, and \emph{vice versa} if $(-1)^{L_1+L_2} P_1 P_2 = -1$.
+
+Let us now turn to a molecule consisting of similar atoms. The rules for the addition of the spins and orbital angular momenta of the atoms to form the total $S$ and $\Lambda$ for the molecule remain the same here as for a molecule composed of different atoms. The difference is that the terms may be even or odd. Here we must distinguish two cases, according as the combined atoms are in the same or different states.
+
+If the atoms are in different states,\fn{In particular, we may be discussing the combination of a neutral and an ionized atom.} the total number of possible terms is doubled in comparison with the number when the atoms are different. For a reflection with respect to the origin (this being the point bisecting the axis of the molecule) results in an interchange of the states of the two atoms. Symmetrizing or antisymmetrizing the wave function of the molecule with respect to an interchange of the states of the atoms, we obtain two terms (with the same $\Lambda$ and $S$), of which one is even and the other odd. Thus we have altogether the same number of even and odd terms.
+
+If, on the other hand, both atoms are in the same state, the total number of states is the same as for a molecule with different atoms. An investigation which we shall not give here on account of its length\fn{See E. Wigner and E. Witmer, \emph{Zeitschrift für Physik} 51, 859, 1928.} leads to the following results for the parity of these states. Let $N_g$, $N_u$ be the numbers of even and odd terms with given values of $\Lambda$ and $S$. Then
+
+if $\Lambda$ is odd, $N_g = N_u$;
+
+if $\Lambda$ is even and $S$ is even ($S = 0, 2, 4, \dots$), $N_g = N_u + 1$;
+
+if $\Lambda$ is even and $S$ is odd ($S = 1, 3, 5, \dots$), $N_u = N_g + 1$.
+
+Finally, we must distinguish, among the $\Sigma$ terms, between $\Sigma^+$ and $\Sigma^-$. Here,
+
+if $S$ is even, $N_g^+ = N_u^- + 1 = L + 1$;
+
+if $S$ is odd, $N_u^+ = N_g^- + 1 = L + 1$,
+
+where $L_1 = L_2 \equiv L$. All the $\Sigma^+$ terms are of parity $(-1)^S$, and all $\Sigma^-$ terms are of parity $(-1)^{S+1}$.
+
+Besides the problem that we have examined of the relation between the molecular terms and those of the atoms obtained as $r \rightarrow \infty$, we may also propose the question of the relation between the molecular terms and those of the ``composite atom'' obtained as $r \rightarrow 0$, i.e.~when both nuclei are brought to a single point (for example, between the terms of the $\mathrm{H}_2$ molecule and those of the He atom). The following rules can be deduced without difficulty. From a term of the ``composite'' atom having spin $S$, orbital angular momen%
+% Source PDF 326
+\origpage{309}%
+tum $L$ and parity $P$, we can obtain, on moving the constituent atoms apart, molecular terms with spin $S$ and angular momentum about the axis $\Lambda = 0, 1, \dots, L$, with one term for each of these values of $\Lambda$. The parity of the molecular term is the same as the parity $P$ of the atomic term ($g$ for $P = +1$ and $u$ for $P = -1$). The molecular term with $\Lambda = 0$ is a $\Sigma^+$ term if $(-1)^L P = +1$, and a $\Sigma^-$ term if $(-1)^L P = -1$.
+
+\problems
+
+\problem Determine the possible terms for the molecules $\mathrm{H}_2$, $\mathrm{N}_2$, $\mathrm{O}_2$, $\mathrm{Cl}_2$ which can be obtained by combining atoms in the normal state.
+
+\solution According to the rules given above, we find the following possible terms:
+
+$\mathrm{H}_2$ molecule (atoms in the $^2S$ state):
+\[{}^1\Sigma^+_g,\quad{}^3\Sigma^+_u;\]
+$\mathrm{N}_2$ molecule (atoms in the $^4S$ state):
+\[{}^1\Sigma^+_g,\quad{}^3\Sigma^+_u,\quad{}^5\Sigma^+_g,\quad{}^7\Sigma^+_u;\]
+$\mathrm{Cl}_2$ molecule (atoms in the $^2P$ state):
+\[2\,{}^1\Sigma_g^+,\ {}^1\Sigma_u^-,\ {}^1\Pi_g,\ {}^1\Pi_u,\ {}^1\Delta_g,\quad 2\,{}^3\Sigma_u^+,\ {}^3\Sigma_g^-,\ {}^3\Pi_g,\ {}^3\Pi_u,\ {}^3\Delta_u;\]
+$\mathrm{O}_2$ molecule (atoms in the $^3P$ state):
+\[\begin{gathered}2\,{}^1\Sigma_g^+,\ {}^1\Sigma_u^-,\ {}^1\Pi_g,\ {}^1\Pi_u,\ {}^1\Delta_g,\quad 2\,{}^3\Sigma_u^+,\ {}^3\Sigma_g^-,\ {}^3\Pi_u,\ {}^3\Pi_g,\ {}^3\Delta_u,\\2\,{}^5\Sigma_g^+,\ {}^5\Sigma_u^-,\ {}^5\Pi_g,\ {}^5\Pi_u,\ {}^5\Delta_g.\end{gathered}\]
+The figures in front of the symbols indicate the number of terms of the type concerned, if this number exceeds unity.
+
+\problem The same as Problem 1, but for the molecules $\mathrm{HCl}$, $\mathrm{CO}$.
+
+\solution When unlike atoms are combined, the parity of their states is important also. From formula (31.6) we find that the normal states of the H, O and C atoms are even, while that of the Cl atom is odd (see Table 3 for the electron configurations of these atoms). From the rules given above, we have
+
+$\mathrm{HCl}$ molecule (atoms in the ${}^2S_g$ and ${}^2P_u$ states):
+\[{}^{1,3}\Sigma^+,\qquad{}^{1,3}\Pi;\]
+$\mathrm{CO}$ molecule (both atoms in the ${}^3P_g$ state):
+\[2\,{}^{1,3,5}\Sigma^+,\quad{}^{1,3,5}\Sigma^-,\quad 2\,{}^{1,3,5}\Pi,\quad{}^{1,3,5}\Delta.\]
+\section{Valency}
+
+The property of atoms of combining with one another to form molecules is described by means of the concept of \emph{valency}. To each atom we ascribe a definite valency, and when atoms combine their valencies must be mutually satisfied, i.e.~to each valency bond of an atom there must correspond a valency bond of another atom. For example, in the methane molecule $\mathrm{CH}_4$, the four valency bonds of the quadrivalent carbon atom are satisfied by the four univalent hydrogen atoms. In going on to give a physical interpretation of valency, we shall begin with the simplest example, the combination of two hydrogen atoms to form the molecule $\mathrm{H}_2$.
+
+% Source PDF 327
+\origpage{310}%
+Let us consider two hydrogen atoms in the ground state ($^2S$). When they approach, the resulting system may be in the molecular state $^1\Sigma^+_g$ or $^3\Sigma^+_u$. The singlet term corresponds to an antisymmetrical spin wave function, and the triplet term to a symmetrical function. The coordinate wave function, on the other hand, is symmetrical for the $^1\Sigma$ term and antisymmetrical for the $^3\Sigma$ term. It is evident that the ground term of the $\mathrm{H}_2$ molecule can only be the $^1\Sigma$ term. For an antisymmetrical wave function $\phi(\mathbf{r}_1, \mathbf{r}_2)$ (where $\mathbf{r}_1$ and $\mathbf{r}_2$ are the radius vectors of the two electrons) always has nodes (since it vanishes for $\mathbf{r}_1 = \mathbf{r}_2$), and hence cannot belong to the lowest state of the system.
+
+A numerical calculation shows that the electron term $^1\Sigma$ in fact has a deep minimum corresponding to the formation of a stable $\mathrm{H}_2$ molecule. In the $^3\Sigma$ state, the energy $U(r)$ decreases monotonically as the distance between the nuclei increases, corresponding to the mutual repulsion of the two hydrogen atoms\fn{Here we ignore the van der Waals attraction forces between the atoms (see \S{}89). The existence of these forces causes a minimum (at a greater distance) on the $U(r)$ curve for the $^3\Sigma$ term also. This minimum, however, is very shallow in comparison with that on the $^1\Sigma$ curve, and would not be perceptible on the scale of Fig.~29.} (Fig.~29).
+\begin{figure}[htbp]
+  \centering\input{figures/fig029}
+  \caption{}\label{fig:29}
+\end{figure}
+Thus, in the ground state, the total spin of the hydrogen molecule is zero, $S = 0$. It is found that the molecules of practically all chemically stable compounds of elements of the principal groups have this property. Among inorganic molecules, exceptions are formed by the diatomic molecules $\mathrm{O}_2$ (ground state $^3\Sigma$) and NO (ground state $^2\Pi$) and the triatomic molecules $\mathrm{NO}_2$, $\mathrm{ClO}_2$ (total spin $S = \frac{1}{2}$). Elements of the intermediate groups have special properties which we shall discuss below, after studying the valency properties of the elements of the principal groups.
+
+The property of atoms of combining with one another is thus related to their spin (W. Heitler and H. London 1927). The combination occurs in
+% Source PDF 328
+\origpage{311}%
+such a way that the spins of the atoms compensate one another. As a quantitative characteristic of the mutual combining powers of atoms, it is convenient to use an integer, twice the spin of the atom. This is equal to the chemical valency of the atom. Here it must be borne in mind that the same atom may have different valencies according to the state it is in.
+
+Let us examine, from this point of view, the elements of the principal groups in the periodic system. The elements of the first group (the first column in Table 3, the group of alkali metals) have a spin $S = \frac{1}{2}$ in the normal state, and accordingly their valencies are unity. An excited state with a higher spin can be attained only by exciting an electron from a completed shell. Accordingly, these states are so high that the excited atom cannot form a stable molecule.\fn{See the end of this section for the elements copper, silver and gold.}
+
+The atoms of elements in the second group (the second column in Table 3, the group of alkaline-earth metals) have a spin $S = 0$ in the normal state. Hence these atoms cannot enter into chemical compounds in the normal state. However, comparatively close to the ground state there is an excited state having a configuration $sp$ instead of $s^2$ in the incomplete shell, and a total spin $S = 1$. The valency of an atom in this state is 2, and this is the principal valency of the elements in the second group.
+
+The elements of the third group have an electron configuration $s^2p$ in the normal state, with a spin $S = \frac{1}{2}$. However, by exciting an electron from the completed $s$-shell, an excited state is obtained having a configuration $sp^2$ and a spin $S = 3/2$, and this state lies close to the normal one. Accordingly, the elements of this group are both univalent and tervalent. The first two elements in the group (boron, aluminium) behave only as tervalent elements. The tendency to exhibit a valency 1 increases with the atomic number, and thallium behaves equally as a univalent and as a tervalent element (for example, in the compounds TlCl and TlCl\textsubscript{3}). This is due to the fact that, in the first few elements, the binding energy in the tervalent compounds is greater than for the univalent compounds, and this difference exceeds the excitation energy of the atom.
+
+In the elements of the fourth group, the ground state has the configuration $s^2p^2$ with a spin of 1, and the adjacent excited state has a configuration $sp^3$ with a spin 2. The valencies 2 and 4 correspond to these states. As in the third group, the first two elements (carbon, silicon) exhibit mainly the higher valency (though the compound CO, for example, forms an exception), and the tendency to exhibit the lower valency increases with the atomic number.
+
+In the atoms of the elements of the fifth group, the ground state has the configuration $s^2p^3$ with a spin $S = 3/2$, so that the corresponding valency is three. An excited state of higher spin can be obtained only by the transition of one of the electrons into the shell with the next higher value of the principal quantum number. The nearest such state has the configuration $sp^3s'$ and a spin $S = 5/2$ (by $s'$ we conventionally denote here an $s$ state of an electron with a principal quantum number one greater than in the state $s$).
+
+% Source PDF 329
+\origpage{312}%
+Although the excitation energy of this state is comparatively high, the excited atom can still form a stable compound. Accordingly, the elements of the fifth group behave as both tervalent and quinquevalent elements (thus, nitrogen is tervalent in $\text{NH}_3$ and quinquevalent in $\text{HNO}_3$).
+
+In the sixth group of elements, the spin is 1 in the ground state (configuration $s^2p^4$), so that the atom is bivalent. The excitation of one of the $p$ electrons leads to a state $s^2p^3s'$ of spin 2, while the excitation of an $s$ electron in addition gives a state $sp^3s'p'$ of spin 3. In both excited states the atom can enter into stable molecules, and accordingly exhibits valencies of 4 and 6. The first element of the sixth group (oxygen) shows only the valency 2, while the subsequent elements show higher valencies also (thus, sulphur in $\text{H}_2\text{S}$, $\text{SO}_2$, $\text{SO}_3$ is respectively bivalent, quadrivalent and sexivalent).
+
+In the seventh group (the halogen group), the atoms are univalent in the ground state (configuration $s^2p^5$, spin $S = \frac{1}{2}$). They can, however, enter into stable compounds when they are in excited states having configurations $s^2p^4s'$, $s^2p^3s'p'$, $sp^3s'p^{\prime 2}$ with spins $3/2$, $5/2$, $7/2$ and valencies 3, 5, 7 respectively. The first element in the group (fluorine) is always univalent, but the subsequent elements also exhibit the higher valencies (thus, chlorine in $\text{HCl}$, $\text{HClO}_2$, $\text{HClO}_3$, $\text{HClO}_4$ is respectively univalent, tervalent, quinquevalent and septivalent).
+
+Finally, the atoms of the elements in the group of inert gases have completely filled shells in their ground states (so that the spin $S = 0$), and their excitation energies are high. Accordingly, the valency is zero, and these elements are chemically inactive.\fn{Some of them nevertheless form stable compounds with fluorine and oxygen. These valencies may be due to a transfer of electrons from the outermost complete shell to the incomplete $f$ or $d$ states, whose energies are comparatively near.
+There is also an attraction which occurs in the interaction of an inert gas atom with an excited atom of the same element. This is due to the doubling in the number of possible states obtained on bringing together two atoms, if these atoms are of the same element but in different states (see \S{}80). The transition of the excitation from one atom to the other here replaces the exchange interaction which brings about the ordinary valency. The molecule $\text{He}_2$ is an example of such a molecule. The same type of bond occurs in molecular ions composed of two similar atoms (for instance, $\text{H}_2^+$).}
+
+The following general remark should be made concerning all these discussions. The assertion that an atom enters into a molecule with a valency pertaining to an excited state does not mean that, on moving the atoms apart to large distances, we necessarily obtain an excited atom. It means only that the distribution of the electron density in the molecule is such that, near the nucleus of the atom in question, it is close to that in the isolated and excited atom; but the limit to which the electron distribution tends as the distance between the nuclei is increased may correspond to non-excited atoms.
+
+When atoms combine to form a molecule, the completed electron shells in the atoms are not much changed. The distribution of the electron density in the incomplete shells, on the other hand, may be considerably altered. In the most clearly defined cases of what is called \emph{heteropolar binding}, all the valency electrons pass over from their own atoms to other atoms, so that we
+% Source PDF 330
+\origpage{313}%
+may say that the molecule consists of ions with charges equal (in units of $e$) to the valency. The elements of the first group are electropositive: in heteropolar compounds they lose electrons, forming positive ions. As we pass to the subsequent groups the electropositive character of the elements becomes gradually less marked and changes into electronegative character, which is present to the greatest extent in the elements of the seventh group. Regarding heteropolarity the same remark should be made as was made above concerning excited atoms in the molecule. If a molecule is heteropolar, this does not mean that, on moving the atoms apart, we necessarily obtain two ions. Thus, from the molecule CsF we should in fact obtain the ions Cs\textsuperscript{+} and F\textsuperscript{-}, but the molecule NaF gives in the limit the neutral atoms Na and F (since the affinity of fluorine for an electron is greater than the ionization potential of caesium but less than that of sodium).
+
+In the opposite limiting case of what is called \emph{homopolar binding}, the atoms in the molecule remain neutral on the average. Homopolar molecules, unlike heteropolar ones, have no appreciable dipole moment. The difference between the heteropolar and homopolar types is purely quantitative, and any intermediate case may occur.
+
+Let us now turn to the elements of the intermediate groups. Those of the palladium and platinum groups are very similar to the elements of the principal groups as regards their valency properties. The only difference is that, owing to the comparatively deep position of the \emph{d} electrons inside the atom, they interact only slightly with the other atoms in the molecule. As a result, ``unsaturated'' compounds, whose molecules have non-zero spin (though in practice not exceeding $\frac{1}{2}$), are often found among the compounds of these elements. Each of the elements can exhibit various valencies, and these may differ by unity, and not only by two as with the elements of the principal groups (where the change in valency is due to the excitation of some electron whose spin is compensated, so that the spins of two electrons are simultaneously released).
+
+The elements of the rare-earth group are characterized by the presence of an incomplete \emph{f} shell. The \emph{f} electrons lie much deeper than the \emph{d} electrons, and therefore take no part in the valency. Thus the valency of the rare-earth elements is determined only by the \emph{s} and \emph{p} electrons in the incomplete shells.\fn{The \emph{d} electrons which are found in the incomplete shells of the atoms of some rare-earth elements are unimportant, since these atoms in practice always form compounds in excited states where there are no \emph{d} electrons.} However, it must be borne in mind that, when the atom is excited, \emph{f} electrons may pass into \emph{s} and \emph{p} states, thereby increasing the valency by one. Hence the rare-earth elements too exhibit valencies differing by unity (in practice they are all tervalent and quadrivalent).
+
+The elements of the actinium group occupy a unique position. Actinium and thorium have no \emph{f} electrons, and their valencies involve \emph{d} electrons. In their chemical properties they are therefore analogous to elements of the palladium and platinum groups, not to the rare earths. The uranium atom in the normal state contains \emph{f} electrons, but in its compounds it too has no \emph{f}
+
+% Source PDF 331
+\origpage{314}%
+electrons. Finally, the atoms of the elements neptunium, plutonium, americium and curium contain $f$ electrons in compounds also, but the electrons which participate in their valencies are again $s$ and $d$ electrons. In this sense they are homologues of uranium. The maximum possible number of ``unpaired'' $s$ and $d$ electrons is one and five respectively, and so the maximum valency of elements in the actinium group is six, whereas the maximum valency of the rare-earth elements (with $s$ and $p$ electrons participating in the valency) is $1 + 3 = 4$.
+
+The elements of the iron group occupy, as regards their valency properties, a position intermediate between the rare-earth elements and those of the palladium and platinum groups. In their atoms, the $d$ electrons lie comparatively deep, and in many compounds take no part in the valency bonds. In these compounds, therefore, the elements of the iron group behave like rare-earth elements. Such compounds include those of ionic type (for instance $\text{FeCl}_2$, $\text{FeCl}_3$), in which the metal atom enters as a simple cation. Like the rare-earth elements, the elements of the iron group can show very various valencies in these compounds.
+
+Another type of compound of the iron-group elements is formed by what are called \emph{complex compounds}. These are characterized by the fact that the atom of the intermediate element enters into the molecule not as a simple ion, but as part of a complex ion (for instance the ion $\text{MnO}_4^-$ in $\text{KMnO}_4$, or the ion $\text{Fe}(\text{CN})_6^{4-}$ in $\text{K}_4\text{Fe}(\text{CN})_6$). In these complex ions, the atoms are closer together than in simple ionic compounds, and in them the $d$ electrons take part in the valency bond. Accordingly, the elements of the iron group behave in complex compounds like those of the palladium and platinum groups.
+
+Finally, it must be mentioned that the elements copper, silver and gold, which in \S{}73 we placed among the principal groups, behave as intermediate elements in some of their compounds. These elements can exhibit valencies of more than one, on account of a transition of an electron from a $d$ shell to a $p$ shell of nearly the same energy (for example, from $3d$ to $4p$ in copper). In such compounds the atoms have an incomplete $d$ shell, and hence behave as intermediate elements: copper like the elements of the iron group, and silver and gold like those of the palladium and platinum groups.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the electron terms of the molecular ion $\text{H}_2^+$ obtained when a hydrogen atom in the normal state combines with an $\text{H}^+$ ion, for distances $R$ between the nuclei large compared with the Bohr radius (L. Landau 1961; C. Herring 1961).\fn{For the corresponding problem of the $\text{H}_2$ molecule, see L. P. Gor'kov and L. P. Pitaevskii, \emph{Soviet Physics Doklady} 8, 788, 1964; C. Herring and M. Flicker, \emph{Physical Review} 134, A362, 1964 (the second of these papers corrects an error of calculation in the first).}
+
+\solution This problem is analogous in form to \S{}50, Problem 3: instead of two one-dimensional potential wells we have here two three-dimensional wells (round the two nuclei) with axial symmetry about the line joining the nuclei. The level\fn{Here we are using atomic units.} $E_0 = -\frac{1}{2}$ (the ground level of the hydrogen atom) is split into two levels $U_g(R)$ and $U_u(R)$ (the terms $^2\Sigma_g^+$ and
+% Source PDF 332
+\origpage{315}%
+$^2\Sigma_u^+$), corresponding to the electron wave functions
+\[\psi_{g,u}(x,y,z) = \frac{1}{\sqrt{2}} [\psi_0(x,y,z) \pm \psi_0(-x,y,z)],\]
+which are symmetrical and antisymmetrical about the plane $x = 0$ which bisects the line joining the nuclei (which are at $(\pm \frac{1}{2}R, 0, 0)$). Here $\psi_0(x, y, z)$ is the wave function of the electron in one of the potential wells. Exactly as in \S{}50, Problem 3, we find
+\[U_{g,u}(R) - E_0 = \mp \int \int \psi_0 \frac{\partial \psi_0}{\partial x} \dd y \dd z,\tag{1}\]
+where the integration is over the plane $x = 0$.\fn{Note that the effect sought is therefore determined by the range of distances at which the electron interacts in the same way with both nuclei.}
+
+The function $\psi_0$ (corresponding to motion around nucleus 1, say, at $x = \frac{1}{2}R$) is sought in the form
+\[\psi_0 = \frac{a}{\sqrt{\pi}} \e^{-r_1},\tag{2}\]
+where $a$ is a slowly varying function (for a hydrogen atom, $a = 1$). The function $\psi_0$ must satisfy Schrödinger's equation
+\[\frac{1}{2} \Delta \psi + \left( -\frac{1}{2} - \frac{1}{R} + \frac{1}{r_1} + \frac{1}{r_2} \right) \psi = 0,\tag{3}\]
+where $r_1, r_2$ are the distances of the electron from nuclei 1 and 2. In this equation the total energy of the electron is $E_0 - 1/R$, since $E_0$ itself includes the energy $1/R$ of the Coulomb repulsion of the nuclei.
+
+Since the function $\psi_0$ decreases rapidly away from the $x$-axis, only the region where $y$ and $z$ are small compared with $R$ is important in the integral (1). For $y, z \ll R$, substitution of (2) in (3) gives
+\[\frac{\partial a}{\partial x} + \frac{a}{\frac{1}{2}R + x} - \frac{a}{R} = 0;\]
+here we have neglected the second derivatives of the slowly varying function $a$ and put $r_2 \approx \frac{1}{2}R + x$. The solution of this equation which becomes unity as $x \rightarrow \frac{1}{2}R$ (i.e.~in the neighbourhood of nucleus 1) is
+\[a = \frac{2R}{R + 2x} \exp\left(\frac{x}{R} - \frac{1}{2}\right).\]
+Formula (1) now gives
+\[\begin{aligned} U_{g,u} - E_0 &= \mp \frac{4}{\pi \e} \int_{R/2}^{\infty} \e^{-2r_1} \cdot 2\pi r_1 \dd r_1 \\ &= \mp 2R\e^{-R-1}. \end{aligned}\]
+The amount of the splitting is\fn{The corresponding result for the H\textsubscript{2} molecule, according to the papers quoted above, is
+\[U_g - U_u = -1.64 R^{5/2} \e^{-2R}.\]}
+\[U_g - U = -4R\e^{-R-1}.\tag{4}\]
+At sufficiently large distances this expression decreases exponentially and becomes less than the effect in the second approximation with respect to the dipole interaction of the H atom and the H\textsuperscript{-} ion. Since the polarizability of the hydrogen atom in the normal state is $9/2$ (see (77.9)), and the field of the H\textsuperscript{+} ion is $\mathcal E = 1/R^2$, the corresponding interaction energy
+% Source PDF 333
+\origpage{316}%
+is $-9/4R^4$, and when this is taken into account we have
+\[U_{g,u}(R)-E_0=\mp\frac{2}{\e}R\e^{-R}-\frac{9}{4R^4}.\tag{5}\]
+The second term becomes comparable with the first when $R = 10.8$. It may also be noted that the term $U_u$ has a minimum of $-5.8 \times 10^{-5}$ atomic unit ($-1.6 \times 10^{-3}$ eV) when $R = 12.6$.\fn{This minimum, which is due to van der Waals forces, is very shallow compared with that of the term $U_g(R)$ which corresponds to the normal state of the stable ion $\mathrm H_2^+$: the latter minimum is $-0.60$ atomic unit ($-16.3$ eV), at $R = 2.0$.}
+
+\section{Vibrational and rotational structures of singlet terms in the diatomic molecule}
+
+As has been pointed out at the beginning of this chapter, the great difference in the masses of the nuclei and the electrons makes it possible to divide the problem of determining the energy levels of a molecule into two parts. We first determine the energy levels of the system of electrons, for nuclei at rest, as functions of the distance between the nuclei (the electron terms). We can then consider the motion of the nuclei for a given electron state; this amounts to regarding the nuclei as particles interacting with one another in accordance with the law $U_n(r)$, where $U_n$ is the corresponding electron term. The motion of the molecule is composed of its translational displacement as a whole, together with the motion of the nuclei about their centre of mass. The translational motion is, of course, without interest, and we can regard the centre of mass as fixed.
+
+For convenience of discussion, let us first consider the electron terms in which the total spin $S$ of the molecule is zero (the singlet terms). The problem of the relative motion of two particles (the nuclei) which interact according to the law $U(r)$ reduces to that of the motion of a single particle of mass $M$ (the reduced mass of the two particles) in a centrally symmetric field $U(r)$. By $U(r)$ we mean the energy of the electron term considered. The problem of motion in a centrally symmetric field $U(r)$, however, reduces in turn to that of a one-dimensional motion in a field where the effective energy is equal to the sum of $U(r)$ and the centrifugal energy.
+
+We denote by $\mathbf{K}$ the total angular momentum of the molecule, composed of the orbital angular momentum $\mathbf{L}$ of the electrons and the angular momentum of the rotation of the nuclei. Then the operator of the centrifugal energy of the nuclei is
+\[B(r)(\mathbf{K} - \mathbf{L})^2,\]
+where we have introduced the notation
+\[B(r) = \hbar^2/2Mr^2\tag{82.1}\]
+which is customary in the theory of diatomic molecules. Averaging this quantity over the electron state (for a given $r$), we obtain the centrifugal
+% Source PDF 334
+\origpage{317}%
+energy as a function of $r$, which must appear in the effective potential energy $U_K(r)$. Thus
+\[U_K(r) = U(r) + B(r)\overline{(\mathbf{K} - \mathbf{L})^2},\tag{82.2}\]
+where the line denotes the average mentioned.
+
+Let us carry out the averaging for a state in which the molecule has a definite value of the square of the total angular momentum $\mathbf{K}^2 = K(K+1)$ (where $K$ is integral) and a definite value of the component of the electron angular momentum along the axis of the molecule (the $z$-axis) $L_z = \Lambda$. Expanding the parenthesis in (82.2), we have
+\[U_K(r) = U(r) + B(r)K(K+1) - 2B(r)\overline{\mathbf{L}} \cdot \mathbf{K} + B(r)\overline{\mathbf{L}^2}.\tag{82.3}\]
+The last term depends only on the electron state and does not contain the quantum number $K$; it may be simply included in the energy $U(r)$. We shall show that the same is true of the term preceding it.
+
+If the component of the angular momentum along an axis has a definite value, the mean value of the angular momentum vector is also along that axis; see the end of \S{}27. If $\mathbf{n}$ denotes a unit vector along the $z$-axis, we therefore have $\overline{\mathbf{L}} = \Lambda\mathbf{n}$. In classical mechanics, the angular momentum of rotation of a system of two particles, such as nuclei, is $\mathbf{r} \times \mathbf{p}$, where $\mathbf{r} = r\mathbf{n}$ is the radius vector between the two particles and $\mathbf{p}$ the momentum of their relative motion. This quantity is perpendicular to $\mathbf{n}$. In quantum mechanics, the same will be true of the operator of the angular momentum of rotation of the nuclei: $(\hat{\mathbf{K}} - \hat{\mathbf{L}}) \cdot \mathbf{n} = 0$, or $\hat{\mathbf{K}} \cdot \mathbf{n} = \hat{\mathbf{L}} \cdot \mathbf{n}$. Since the operators are equal, so of course are their eigenvalues, and, since $\mathbf{n} \cdot \mathbf{L} = L_z = \Lambda$, we have
+\[\mathbf{K} \cdot \mathbf{n} = \Lambda.\tag{82.4}\]
+Thus, in the term before the last in (82.3), $\overline{\mathbf{L}} \cdot \mathbf{K} = \mathbf{n} \cdot \mathbf{K}\,\Lambda = \Lambda^2$, and is independent of $K$. Redefining the function $U(r)$, we can finally write the effective potential energy as
+\[U_K(r) = U(r) + B(r)K(K+1).\tag{82.5}\]
+From the equation $K_z = \Lambda$ it follows that, for a given value of $\Lambda$, the quantum number $K$ can take only values
+\[K \geq \Lambda.\tag{82.6}\]
+On solving the one-dimensional Schrödinger's equation with the potential energy (82.5), we obtain a series of energy levels. We arbitrarily number these levels (for each given $K$) in order of increasing energy, using a number $v = 0, 1, 2, \dots$; $v = 0$ corresponds to the lowest level. Thus the motion of the nuclei causes a splitting of each electron term into a series of levels characterized by the values of the two quantum numbers $K$ and $v$.
+
+% Source PDF 335
+\origpage{318}%
+The number of these levels (for a given electron term) may be either finite or infinite. If the electron state is such that, as $r \rightarrow \infty$, the molecule becomes two isolated neutral atoms, then as $r \rightarrow \infty$ the potential energy $U(r)$ (and therefore $U_K(r)$) tends to a constant limiting value $U(\infty)$ (the sum of the energies of the two isolated atoms) more rapidly than $1/r^2$ tends to zero (see \S{}89). The number of levels in such a field is finite (see \S{}18), though in actual molecules it is very large. The levels are so distributed that, for any given value of $K$, there is a definite number of levels (with different values of $v$), while the number of levels with the same $K$ diminishes as $K$ increases, until a value of $K$ is reached for which there are no levels at all.
+
+If, on the other hand, as $r \rightarrow \infty$ the molecule disintegrates into two ions, at large distances $U(r) - U(\infty)$ becomes the energy of the attraction of the ions according to Coulomb's law ($\sim 1/r$). In such a field there is an infinite number of levels, which become closer and closer as we approach the limiting value $U(\infty)$. We may remark that, for the majority of molecules, the previous case is found in the normal state; only a comparatively small number of molecules become pairs of ions when their nuclei are moved apart.
+
+The dependence of the energy levels on the quantum numbers cannot be completely calculated in a general form. Such a calculation is possible only for low excited levels which lie not too far above the ground level.\fn{We refer always to levels belonging to the same electron term.} Small values of the quantum numbers $K$ and $v$ correspond to these levels. It is with such levels that we are in fact usually concerned in the study of molecular spectra, and hence they are of particular interest.
+
+The motion of the nuclei in slightly excited states can be regarded as small vibrations about the equilibrium position. Accordingly we can expand $U(r)$ in a series of powers of $\xi = r - r_e$, where $r_e$ is the value of $r$ for which $U(r)$ has a minimum. Since $U'(r_e) = 0$, we have as far as terms of the second order
+\[U(r) = U_e + \frac{1}{2}M\omega_e^2\xi^2,\]
+where $U_e = U(r_e)$, and $\omega_e$ is the frequency of the vibrations.
+
+In the second term in (82.5)---the centrifugal energy---it is sufficient to put $r = r_e$, since it already contains the small quantity $K(K+1)$. Thus we have
+\[U_K(r) = U_e + B_e K(K+1) + \frac{1}{2}M\omega_e^2\xi^2,\tag{82.7}\]
+where $B_e = \hbar^2/2Mr_e^2 = \hbar^2/2I$ is what is called the \emph{rotational constant} ($I = Mr_e^2$ is the moment of inertia of the molecule).
+
+The first two terms in (82.7) are constants, while the third corresponds to a one-dimensional harmonic oscillator. Hence we can at once write down the required energy levels:
+\[E = U_e + B_e K(K+1) + \hbar\omega_e(v + \frac{1}{2}).\tag{82.8}\]
+% Source PDF 336
+\origpage{319}%
+Thus, in the approximation considered, the energy levels are composed of three independent parts:
+\[E = E_{el} + E_r + E_v.\tag{82.9}\]
+The first term, $E_{el} = U_e$, is the electron energy (including the energy of the Coulomb interaction of the nuclei for $r = r_e$); the second term is
+\[E_r = B_e K(K+1)\tag{82.10}\]
+the rotational energy from the rotation of the molecule,\fn{The wave function describing the rotation of a diatomic molecule (without spin) is essentially the same as that of a symmetrical top (\S{}103). Unlike the top, the molecule has a rotation described by only two angles ($\alpha \equiv \phi$, $\beta \equiv \theta$), which define the direction of its axis. The rotational wave function differs from (103.8) by the absence of the factor $\e^{\ii k\gamma}/\sqrt{2\pi}$ and in the notation for the quantum numbers. Since, by (82.4), the number $\Lambda$ is equal to the component of the total angular momentum $\mathbf{K}$ along the axis of the molecule (the $\zeta$-axis in \S{}103), we must replace $J$, $M$ and $k$ by $K$, $M$ and $\Lambda$ (here $M = K_z$). Thus
+\[\psi_{\mathrm{rot}}(\phi, \theta) = \ii^K \sqrt{\frac{2K+1}{4\pi}} D_{\Lambda M}^{(K)}(\phi, \theta, 0).\]} and the third term
+\[E_v = \hbar\omega_e(v+\frac{1}{2})\tag{82.11}\]
+is the energy of the vibrations of the nuclei within the molecule. The number $v$ denominates, by definition, the levels with a given $K$ in order of increasing energy; it is called the \emph{vibrational quantum number}.
+
+For a given form of the potential energy curve $U(r)$, the frequency $\omega_e$ is inversely proportional to $\sqrt{M}$. Hence the intervals $\Delta E_v$ between the vibrational levels are proportional to $1/\sqrt{M}$. The intervals $\Delta E_r$ between the rotational levels contain in the denominator the moment of inertia $I$, and are therefore proportional to $1/M$. The intervals $\Delta E_{el}$ between the electron levels, however, are independent of $M$, like the levels themselves. Since $m/M$ ($m$ being the electron mass) is a small parameter in the theory of diatomic molecules, we see that
+\[\Delta E_{el} \gg \Delta E_v \gg \Delta E_r.\tag{82.12}\]
+This shows the rather unusual distribution of the energy levels of the molecule. The vibrational motion of the nuclei splits the electron terms into levels lying comparatively close together. These levels, in turn, exhibit a fine splitting due to the rotational motion of the molecule.\fn{As an example, we give the values of $U_e$, $\hbar\omega_e$ and $B_e$ (in electron-volts) for a few molecules:
+\[\begin{array}{lrrr}
+&\mathrm H_2&\mathrm N_2&\mathrm O_2\\
+\hline
+-U_e&4.7&7.5&5.2\\
+\hbar\omega_e&0.54&0.29&0.20\\
+10^3\times B_e&7.6&0.25&0.18
+\end{array}\]}
+
+In subsequent approximations, the separation of the energy into independent vibrational and rotational parts is impossible; rotational-vibrational terms appear, which contain both $K$ and $v$. On calculating the successive
+% Source PDF 337
+\origpage{320}%
+approximations, we should obtain the levels $E$ as an expansion in powers of the quantum numbers $K$ and $v$.
+
+We shall calculate here the next approximation after (82.8). To do this, we must continue the expansion of $U(r)$ in powers of $\xi$ up to terms of the fourth order (cf.~the problem of an anharmonic oscillator in \S{}38). Similarly, the expansion of the centrifugal energy is extended as far as the terms in $\xi^2$. We then obtain
+\[\begin{gathered}U_K(r) = U_e + \frac{1}{2}M\omega_e^2\xi^2 + (\hbar^2/2Mr_e^2)K(K+1) \\ \quad{}- a\xi^3 + b\xi^4 - (\hbar^2/Mr_e^3)K(K+1)\xi + (3\hbar^2/2Mr_e^4)K(K+1)\xi^2.\end{gathered}\tag{82.13}\]
+Let us now calculate the correction to the eigenvalues (82.8), regarding the last four terms in (82.13) as the perturbation operator. Here it is sufficient, for the terms in $\xi^2$ and $\xi^4$, to take the first approximation of perturbation theory, but for those in $\xi$ and $\xi^3$ we must calculate the second approximation, since the diagonal matrix elements of $\xi$ and $\xi^3$ vanish identically. All the matrix elements needed for the calculation are derived in \S{}23 and in \S{}38, Problem 3. As a result, we obtain an expression which is usually written in the form
+\[E = E_{el} + \hbar\omega_e(v + \frac{1}{2}) - x_e\hbar\omega_e(v + \frac{1}{2})^2 + B_vK(K+1) - D_eK^2(K+1)^2,\tag{82.14}\]
+where
+\[B_v = B_e - \alpha_e(v + \frac{1}{2}) \equiv B_0 - \alpha_e v.\tag{82.15}\]
+The constants $x_e$, $B_e$, $\alpha_e$, $D_e$ are related to the constants appearing in (82.13) by
+\[B_e = \hbar^2/2I, \quad D_e = 4B_e^3/\hbar^2\omega_e^2,\]
+\[\alpha_e = \frac{6B_e^2}{\hbar\omega_e} \left( \frac{a\hbar}{M\omega_e^2} \sqrt{\frac{2}{MB_e}} - 1 \right), \quad x_e = \frac{3}{2\hbar\omega_e} \left( \frac{\hbar}{M\omega_e} \right)^2 \left[ \frac{5}{2} \frac{a^2}{M\omega_e^2} - b \right].\tag{82.16}\]
+The terms independent of $v$ and $K$ are included in $E_{el}$.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the accuracy of the approximation which gives the separation of the electron and nuclear motions in a diatomic molecule.
+
+\solution The total Hamiltonian of the molecule may be written $\hat{H} = \hat{T}_r + \hat{H}_{el}$, where $\hat{T}_r = \hat{\mathbf p}^2/2M$ is the operator of the kinetic energy of the relative motion of the nuclei ($\hat{\mathbf p} = -\ii \hbar\partial/\partial\mathbf r$; $\mathbf r$ is the radius vector joining the nuclei; $M$ is the reduced mass). The Hamiltonian $\hat{H}_{el}$ includes the operators of the kinetic energy of the electrons, the potential energy of their Coulomb interaction with one another and with the nuclei, and the energy of the Coulomb interaction of the nuclei.\fn{The Hamiltonian $\hat{H}$ relates to a frame of reference in which the centre of mass of the whole molecule is at rest ($\mathbf{P}_n + \mathbf{P}_e = 0$, where $\mathbf{P}_n$ is the total momentum of the two nuclei, and $\mathbf{P}_e$ that of the electrons). We do not, however, include in it the term corresponding to the kinetic energy of the motion of the centre of mass $\hat{\mathbf{P}}_n^2/2(M_1 + M_2) = \hat{\mathbf{P}}_e^2/2(M_1 + M_2)$. This term is certainly small, in the ratio $m/M$, compared with the kinetic energy of the electrons.} The solution of Schrödinger's equation
+\[\hat{H}\psi = (\hat{T}_r + \hat{H}_{el})\psi = E\psi\tag{1}\]
+is sought in the form
+\[\psi = \sum_m \chi_m(\mathbf{r})\phi_m(q,\mathbf r),\tag{2}\]
+% Source PDF 338
+\origpage{321}%
+where the functions $\phi_m(q,\mathbf r)$ are orthonormalized solutions of the equation
+\[\hat{H}_{el}\phi_m(q,\mathbf r) = U_m(r)\phi_m(q,\mathbf r),\tag{3}\]
+$q$ denoting the set of electron coordinates; $U_m(r)$ are the eigenvalues of the Hamiltonian $\hat{H}_{el}$, which depend on $\mathbf r$ as a parameter. Substituting (2) in (1), multiplying by $\phi_n^*(q,\mathbf r)$ and integrating over $q$, we obtain
+\[\left[ \frac{\hat{\mathbf p}^2}{2M} + V''_{nn} + U_n(r) - E \right] \chi_n(\mathbf{r}) = - \sum_m' (\hat{V}'_{nm} + V''_{nm}) \chi_m(\mathbf{r}),\tag{4}\]
+where
+\[\hat{V}'_{nm} = \frac{1}{M} \mathbf{p}_{nm} \cdot \hat{\mathbf{p}}, \quad V''_{nm} = \frac{1}{2M} (\mathbf{p}^2)_{nm},\]
+and $\mathbf{p}_{nm} = \int \phi_n^* \hat{\mathbf{p}} \phi_m \dd q$; $(\mathbf{p}^2)_{nm}$ are the matrix elements with respect to the electron wave functions; the diagonal element $\mathbf{p}_{nn}$ is zero, by symmetry.
+
+The electron functions $\phi_n$ vary appreciably only over atomic distances, and their differentiation with respect to $\mathbf{r}$ therefore does not introduce the large parameter $M/m$ (where $m$ is the electron mass). The quantity $V''_{nn}$ is consequently small in comparison with $U_n(r)$, in the ratio $m/M$, and may be omitted. If the terms on the right of (4) are regarded as a small perturbation, then in the zero-order approximation the functions $\chi_n(\mathbf{R})$ are given by the solutions of the equation
+\[\left[ \frac{\hat{\mathbf p}^2}{2M} + U_n(r) \right] \chi_{nv} = E_{nv} \chi_{nv},\tag{5}\]
+which describes the motion of the nuclei in the field $U_n(r)$ (the $v$ being the quantum numbers for this motion). The condition for perturbation theory to be applicable is
+\[|\langle nv | \hat{V}'_{nm} + V''_{nm} | mv \rangle| \ll |E_{nv} - E_{mv}|.\]
+The right-hand side of this inequality is the difference of the energies of different electron terms; these quantities are of order zero with respect to the smallness parameter $m/M$. The left-hand side contains the matrix elements with respect to the nuclear wave functions. The term in $V''_{nm}$ contains the factor $m/M$ and is certainly small. In the matrix element of $\hat{V}'_{nm}$, the operator $\hat{\mathbf{p}}$, acting on the function $\chi_{mv}$, multiplies it by a quantity of the order of the momentum of the nuclei. If the nuclei execute small oscillations, their momentum $\sim \sqrt{(M\hbar\omega_e)}$; since the frequency $\omega_e$ is itself inversely proportional to $\sqrt{M}$, the matrix element $\langle nv | \hat{V}'_{nm} | mv \rangle$ is of the order $(m/M)^{3/4}$.
+
+\section{Multiplet terms. Case a}
+
+Let us now turn to the question of the classification of molecular levels with non-zero spin $S$. In the zero-order approximation, when relativistic effects are entirely neglected, the energy of the molecule, like that of any system of particles, is independent of the direction of the spin (the spin is ``free''), and this results in a $(2S+1)$-fold degeneracy of the levels. When relativistic effects are taken into account, however, the degenerate levels are split, and the energy consequently becomes a function of the projection of the spin on the axis of the molecule. We shall refer to relativistic interactions in molecules as the \emph{spin-axis interaction}. The chief part in this is played (as in the case of atoms) by the interaction of the spins with the orbital motion of the electrons.\fn{Besides the spin-orbit and spin-spin interactions there is also an interaction of the spin and orbital motion of the electrons with the rotation of the molecule. This part of the interaction is very small, however, and it is of possible interest only for terms with spin $S = \frac{1}{2}$ (see \S{}84).}
+
+% Source PDF 339
+\origpage{322}%
+The nature and classification of molecular levels depend markedly on the relative parts played by the interaction of the spin with the orbital motion, on the one hand, and the rotation of the molecule, on the other. The part played by the latter is characterized by the distances between adjacent rotational levels. Accordingly, we have to consider two limiting cases. In one, the energy of the spin-axis interaction is large compared with the energy differences between the rotational levels, while in the other it is small. The first case is usually called \emph{case b} (or coupling type) \emph{a}, and the second is called \emph{case b} (F. Hund 1933).
+
+Case \emph{a} is the one most often found. An exception is formed by the $\Sigma$ terms, where case \emph{b} chiefly occurs, since the effect of the spin-axis interaction is very small for these terms\fn{A special case is the normal electron term of the molecule $O_2$ (the term $^3\Sigma$). For this we have a type of coupling intermediate between \emph{a} and \emph{b} (see \S{}84, Problem 3).} (see below). For other terms, case \emph{b} is sometimes found in the lightest molecules, since the spin-axis interaction is here comparatively weak, while the distances between the rotational levels are large (the moment of inertia being small).
+
+Of course, cases intermediate between \emph{a} and \emph{b} are also possible. It must also be borne in mind that the same electron state may pass continuously from case \emph{a} to case \emph{b} as the rotational quantum number changes. This is due to the fact that the distances between adjacent rotational levels increase with the rotational quantum number, and hence, when this is large, the distances may become large compared with the energy of the spin-axis coupling (case \emph{b}), even if case \emph{a} is found for the lower rotational levels.
+
+In case \emph{a}, the classification of the levels is in principle little different from that of the terms with zero spin. We first consider the electron terms for nuclei at rest, i.e.~we neglect rotation entirely; besides the projection $\Lambda$ of the orbital angular momentum of the electrons, we must now take into account the projection of the total spin on the axis of the molecule. This projection is denoted by $\Sigma$\fn{Not to be confused with the symbol for terms with $\Lambda = 0$.}; it takes the values $S$, $S-1$, ..., $-S$. We arbitrarily regard $\Sigma$ as positive when the projection of the spin is in the same direction as that of the orbital angular momentum about the axis (we recall that $\Lambda$ denotes the absolute value of the latter). The quantities $\Lambda$ and $\Sigma$ combine to give the total angular momentum of the electrons about the axis of the molecule:
+\[\Omega = \Lambda + \Sigma;\tag{83.1}\]
+this takes the values $\Lambda + S$, $\Lambda + S - 1$, ..., $\Lambda - S$. Thus the electron term with orbital angular momentum $\Lambda$ is split into $2S + 1$ terms with different values of $\Omega$; this splitting, as with atomic terms, is called the \emph{fine structure or multiplet splitting} of the electron levels. The value of $\Omega$ is usually indicated as a suffix to the symbol for the term: thus, for $\Lambda = 1$, $S = \frac{1}{2}$ we obtain the terms $^2\Pi_{1/2}$, $^2\Pi_{3/2}$.
+
+When the motion of the nuclei is taken into account, vibrational and rotational structures appear in each of these terms. The various rotational levels are characterized by the values of the quantum number $J$, which gives the
+% Source PDF 340
+\origpage{323}%
+total angular momentum of the molecule, including the orbital and spin angular momenta of the electrons and the angular momentum of the rotation of the nuclei.\fn{The notation $K$ is, as usual, reserved for the total angular momentum of the molecule without allowance for its spin. In case $a$ there is no quantum number $K$, since the angular momentum $K$ is not even approximately conserved.} This number takes all integral values from $|\Omega|$ upwards:
+\[J > |\Omega|,\tag{83.2}\]
+which is an obvious generalization of (82.6).
+
+Let us now derive quantitative formulae to determine the molecular levels in case $a$. First of all, we consider the fine structure of an electron term. In discussing the fine structure of atomic terms in \S{}72, we used formula (72.4), according to which the mean value of the spin-orbit interaction is proportional to the projection of the total spin of the atom on the orbital angular momentum vector. Similarly, the spin-axis interaction in a diatomic molecule (averaged over electron states for a given distance $r$ between the nuclei) is proportional to the projection $\Sigma$ of the total spin of the molecule on its axis, so that we can write the split electron term in the form
+\[U(r) + A(r)\Sigma,\]
+where $U(r)$ is the energy of the original (unsplit) term, and $A(r)$ is some function of $r$; this function depends on the original term (and in particular on $\Lambda$), but not on $\Sigma$. Since one usually uses the quantum number $\Omega$ and not $\Sigma$, it is more convenient to put $A\Omega$ in place of $A\Sigma$; these expressions differ by $A\Lambda$, which can be included in $U(r)$. Thus we have for an electron term the expression
+\[U(r) + A(r)\Omega.\tag{83.3}\]
+We may notice that the components of the split term are equidistant from one another: the distance between adjacent components (with values of $\Omega$ differing by unity) is $A(r)$, independent of $\Omega$.
+
+It is easy to see from general considerations that the value of $A$ for $\Sigma$ terms is zero. To show this, we perform the operation of changing the sign of the time. The energy must then remain unchanged, but the state of the molecule changes in that the direction of the orbital and spin angular momenta about the axis is reversed. In the energy $A(r)\Sigma$, the sign of $\Sigma$ is changed, and if the energy remains unchanged $A(r)$ must change sign. If $\Lambda \neq 0$, we can draw no conclusions regarding the value of $A(r)$, since this depends on the orbital angular momentum, which itself changes sign. If $\Lambda = 0$, however, we can say that $A(r)$ is certainly unchanged, and consequently it must vanish identically. Thus, for the $\Sigma$ terms, the spin-orbit interaction causes no splitting in the first approximation; splitting (proportional to $\Sigma^2$) would occur only on taking account of this interaction in the second approximation or the spin-spin interaction in the first approximation, and would be relatively small. This is the reason for the fact, already mentioned, that case $b$ usually occurs for $\Sigma$ terms.
+
+% Source PDF 341
+\origpage{324}%
+When the multiplet splitting has been determined, we can take account of the rotation of the molecule as a perturbation, just as in the derivation given at the beginning of \S{}82. The angular momentum of the rotation of the nuclei is obtained from the total angular momentum by subtracting the orbital angular momentum and spin of the electrons. Hence the operator of the centrifugal energy now has the form
+\[B(r)(\mathbf{J} - \mathbf{L} - \mathbf{S})^2.\]
+Averaging this quantity with respect to the electron state and adding to (83.3), we obtain the required effective potential energy $U_J(r)$:
+\[\begin{aligned} U_J(r) &= U(r) + A(r)\Omega + B(r)\overline{(\mathbf{J} - \mathbf{L} - \mathbf{S})^2} \\ &= U(r) + A(r)\Omega + B(r)[\mathbf{J}^2 - 2\mathbf{J} \cdot \overline{(\mathbf{L} + \mathbf{S})} + \overline{\mathbf{L}^2} + 2\overline{\mathbf{L} \cdot \mathbf{S}} + \overline{\mathbf{S}^2}]. \end{aligned}\]
+The eigenvalue of $\mathbf{J}^2$ is $J(J+1)$. Next, by the same argument as in \S{}82, we have
+\[\bar{\mathbf{L}} = \mathbf{n}\Lambda, \quad \bar{\mathbf{S}} = \mathbf{n}\Sigma,\tag{83.4}\]
+and also $(\mathbf{J} - \mathbf{L} - \bar{\mathbf{S}}) \cdot \mathbf{n} = 0$, whence we have for the eigenvalues
+\[\mathbf{J} \cdot \mathbf{n} = (\mathbf{L} + \mathbf{S}) \cdot \mathbf{n} = \Lambda + \Sigma = \Omega.\tag{83.5}\]
+Substituting these values, we find
+\[U_J(r) = U(r) + A(r)\Omega + B(r)[J(J+1) - 2\Omega^2 + \overline{\mathbf{L}^2} + 2\overline{\mathbf{L} \cdot \mathbf{S}} + \overline{\mathbf{S}^2}].\]
+The averaging with respect to the electron state is effected by means of the wave functions of the zero-order\fn{That is, the zero-order approximation with respect to both the effect of the rotation of the molecule and the spin-axis interaction.} approximation. In this approximation, however, the magnitude of the spin is conserved, and hence $\mathbf{S}^2 = S(S+1)$. The wave function is the product of the spin and coordinate functions; hence the averaging of the angular momenta $\mathbf{L}$ and $\mathbf{S}$ takes place independently, and we obtain
+\[\overline{\mathbf{L} \cdot \mathbf{S}} = \Lambda \mathbf{n} \cdot \bar{\mathbf{S}} = \Lambda \Sigma.\]
+Finally, the mean value of the squared orbital angular momentum $\mathbf{L}^2$ is independent of the spin, and is some function of $r$ characterizing the given (unsplit) electron term. All the terms which are functions of $r$ but independent of $J$ and $\Sigma$ can be included in $U(r)$, while the term proportional to $\Sigma$ (or, what is the same thing, to $\Omega$) can be included in the expression $A(r)\Omega$. Thus we have for the effective potential energy the formula
+\[U_J(r) = U(r) + A(r)\Omega + B(r)[J(J+1) - 2\Omega^2].\tag{83.6}\]
+% Source PDF 342
+\origpage{325}%
+The energy levels of the molecule can be obtained from this by the same method as in \S{}82 when using the formula (82.5). Expanding $U(r)$ and $A(r)$ in series of powers of $\xi$, and retaining the terms up to and including the second order in the expansion of $U(r)$, but only the terms of zero order in the second and third terms, we obtain the energy levels in the form
+\[E = U_e + A_e \Omega + \hbar \omega_e (v + \frac{1}{2}) + B_e [J(J+1) - 2\Omega^2],\tag{83.7}\]
+where $A_e = A(r_e)$ and $B_e$ are constants characterizing the given (unsplit) electron term. On continuing the expansion to higher terms, we obtain a series of terms in higher powers of the quantum numbers, but we shall not pause to write these out here.
+
+\section{Multiplet terms. Case b}
+
+Let us now turn to case \emph{b}. Here the effect of the rotation of the molecule predominates over the multiplet splitting. Hence we must first consider the effect of rotation, neglecting the spin-axis interaction, and then the latter must be taken into account as a perturbation.
+
+In a molecule with ``free'' spin, not only the total angular momentum $\mathbf{J}$ but also the sum $\mathbf{K}$ of the orbital angular momentum of the electrons and the angular momentum of the nuclei are conserved; the latter is related to $\mathbf{J}$ by
+\[\mathbf{J} = \mathbf{K} + \mathbf{S}.\tag{84.1}\]
+The quantum number $K$ distinguishes different states of a rotating molecule with free spin that are obtained from a given electron term. The effective potential energy $U_K(r)$ in a state with a given value of $K$ is evidently determined by the same formula (82.5) as for terms with $S = 0$:
+\[U_K(r) = U(r) + B(r)K(K+1),\tag{84.2}\]
+where $K$ takes the values $\Lambda, \Lambda+1, \dots$.
+
+When the spin-axis interaction is included, there is a splitting of each term into $2S+1$ terms in general (or $2K+1$ if $K < S$), which differ in the value of the total angular momentum\fn{In case \emph{b}, the projection $\mathbf{n} \cdot \mathbf{S}$ of the spin on the axis of the molecule does not have definite values, so that there is no quantum number $\Sigma$ (or $\Omega$).} $J$. According to the general rule for the addition of angular momenta, the number $J$ takes (for a given $K$) values from $K+S$ to $|K-S|$:
+\[|K-S| < J < K+S.\tag{84.3}\]
+To calculate the energy of the splitting (in the first approximation of perturbation theory), we must determine the mean value of the operator of the spin-axis interaction energy for the state in the zero-order approximation (with respect to this interaction). In the case considered, this means averaging with respect to both the electron state and the rotation of the molecule (for a given $r$). The result of the first averaging is an operator of the form
+
+% Source PDF 343
+\origpage{326}%
+$A(r)\mathbf{n} \cdot \hat{\mathbf{S}}$, which is proportional to the projection $\mathbf{n} \cdot \hat{\mathbf{S}}$ of the spin operator on the axis of the molecule. Next we average this operator with respect to the rotation of the molecule, taking the direction of the spin vector to be arbitrary; then $\overline{\mathbf{n} \cdot \hat{\mathbf{S}}} = \overline{\mathbf{n}} \cdot \hat{\mathbf{S}}$. The mean value $\overline{\mathbf{n}}$ is a vector which, from considerations of symmetry, must have the same direction as the ``vector'' $\hat{\mathbf{K}}$, the only vector which characterizes the rotation of the molecule. Thus we can write
+\[\overline{\mathbf{n}} = \text{constant} \times \hat{\mathbf{K}}.\]
+The coefficient of proportionality is easily determined by multiplying both sides of this equation by $\mathbf{K}$; noting that the eigenvalues of $\mathbf{n} \cdot \mathbf{K}$ and $\mathbf{K}^2$ are respectively $\Lambda$ (see (82.4)) and $K(K+1)$, we find
+\[\overline{\mathbf{n} \cdot \hat{\mathbf{S}}} = \Lambda \hat{\mathbf K} \cdot \hat{\mathbf{S}} / K(K+1).\]
+Finally, the eigenvalue of the product $\mathbf{K} \cdot \mathbf{S}$, according to the general formula (31.3), is
+\[\mathbf{K} \cdot \mathbf{S} = \frac{1}{2}[J(J+1) - K(K+1) - S(S+1)].\tag{84.4}\]
+As a result, we arrive at the following expression for the required mean value of the energy of the spin-axis interaction:
+\[\begin{aligned} & A(r)\Lambda[J(J+1) - S(S+1) - K(K+1)]/2K(K+1) \\ &= A(r)\Lambda[(J-S)(J+S+1)]/2K(K+1) - \frac{1}{2}A(r)\Lambda. \end{aligned}\]
+This expression must be added to the energy (84.2). The term $\frac{1}{2}A(r)\Lambda$, being independent of $K$ and $J$, can be included in $U(r)$, so that we have finally for the effective potential energy the expression
+\[U_K(r) = U(r) + B(r)K(K+1) + A(r)\Lambda(J-S)(J+S+1)/2K(K+1).\tag{84.5}\]
+An expansion in powers of $\xi = r - r_e$ gives, in the usual manner, an expression for the energy levels of the molecule in case $b$:
+\[E = U_e + \hbar\omega_e(v + \frac{1}{2}) + B_e K(K+1) + A_e \Lambda(J-S)(J+S+1)/2K(K+1).\tag{84.6}\]
+As has been pointed out in the previous section, the spin-orbit interaction for $\Sigma$ terms does not give a multiplet splitting in the first approximation, and to determine the fine structure we must take into account the spin-spin interaction, whose operator is quadratic with respect to the spins of the electrons. We are at present interested not in this operator itself, but in the result of averaging it with respect to the electron state of the molecule, as was done for the operator of the spin-orbit interaction. It is evident from considerations of symmetry that the required averaged operator must be proportional to the squared projection of the total spin of the molecule on the axis, i.e.~it can be written in the form
+\[\alpha(r) (\hat{\mathbf{S}} \cdot \mathbf{n})^2,\tag{84.7}\]
+% Source PDF 344
+\origpage{327}%
+where $\alpha(r)$ is again some function of the distance $r$, characterizing the given electron state. Symmetry allows also a term proportional to $S^2$, but this is immaterial since the absolute value of the spin is just a constant. We shall not pause here to derive the lengthy general formula for the splitting due to the operator (84.7); in Problem 1 of this section we give the derivation of the formula for triplet $\Sigma$ terms.
+
+The doublet $\Sigma$ terms form a special case. According to Kramers' theorem (\S{}60), the double degeneracy in a system of particles with total spin $S = \frac{1}{2}$ certainly persists, even when the internal relativistic interactions in the system are fully allowed for. Hence the $^2\Sigma$ terms remain unsplit, even when we take account of both the spin-orbit and the spin-spin interaction, and in any approximation.
+
+The splitting is obtained here only by taking into account the relativistic interaction of the spin with the rotation of the molecule; this effect is very small. The averaged operator of this interaction must evidently be of the form $\gamma \hat{\mathbf K} \cdot \hat{\mathbf S}$, and its eigenvalues are determined by the formula (84.4), in which we must put $S = \frac{1}{2}$, $J = K \pm \frac{1}{2}$. As a result, we obtain for the $^2\Sigma$ terms the formula
+\[E = U_e + \hbar\omega_e(v + \frac{1}{2}) + B_e K(K+1) \pm \frac{1}{2}\gamma(K + \frac{1}{2});\tag{84.8}\]
+a constant $-\frac{1}{4}\gamma$ is included in $U_e$.
+
+\problems
+
+\problem Determine the multiplet splitting of a $^3\Sigma$ term in case \emph{b} (H. A. Kramers 1929).
+
+\solution The required splitting is determined by the operator (84.7), which must be averaged with respect to the rotation of the molecule. We write it in the form $\alpha_e n_i n_k \hat{S}_i \hat{S}_k$, where $\alpha_e = \alpha(r_0)$. Since the vector $\mathbf S$ is conserved, only the products $n_i n_k$ need be averaged. According to the formula derived in \S{}29, Problem, we have
+\[\overline{n_i n_k} = - \frac{\hat K_i \hat K_k + \hat K_k \hat K_i}{(2K-1)(2K+3)} + \dots;\]
+here we have not written out the terms proportional to $\delta_{ik}$ whose contribution to the energy is independent of $J$ and therefore does not cause any splitting of the type under consideration. Thus the splitting is given by the operator
+\[- \frac{\alpha_e}{(2K-1)(2K+3)} \hat{S}_i \hat{S}_k (\hat K_i \hat K_k + \hat K_k \hat K_i).\]
+Since $\hat{\mathbf S}$ commutes with $\hat{\mathbf K}$,
+\[\hat{S}_i \hat{S}_k \hat K_i \hat K_k = \hat{S}_i \hat K_i \hat{S}_k \hat K_k = (\mathbf S \cdot \mathbf K)^2,\]
+where the eigenvalue $\mathbf S \cdot \mathbf K$ is given by (84.4). We also have
+\[\begin{aligned}
+\hat S_i\hat S_k\hat K_k\hat K_i
+ &=\hat S_i\hat S_k\hat K_i\hat K_k+\ii\hat S_i\hat S_k e_{kil}\hat K_l\\
+ &=(\mathbf S\cdot\mathbf K)^2-\tfrac12(\hat S_i\hat S_k-\hat S_k\hat S_i)\ii e_{ikl}\hat K_l\\
+ &=(\mathbf S\cdot\mathbf K)^2+\tfrac12 e_{ikl}e_{ikm}\hat S_m\hat K_l\\
+ &=(\mathbf S\cdot\mathbf K)^2+\mathbf S\cdot\mathbf K.
+\end{aligned}\]
+% Source PDF 345
+\origpage{328}%
+The values $J = K, K \pm 1$ correspond to the three components $E_K$ of the triplet ${}^3\Sigma$ ($S = 1$). For the intervals between these components we find
+\[E_{K+1} - E_K = -\alpha_e\frac{K+1}{2K+3}, \quad E_{K-1} - E_K = -\alpha_e\frac{K}{2K-1}.\]
+\problem Determine the energy of a doublet term (with $\Lambda \neq 0$) for cases intermediate between $a$ and $b$ (E. Hill and J. H. van Vleck 1928).
+
+\solution Since the rotational energy and the energy of the spin-axis interaction are supposed of the same order of magnitude, they must be considered together in perturbation theory, so that the perturbation operator is of the form\fn{The averaging with respect to vibrations must be done before that with respect to rotation. Hence, restricting ourselves to the first terms of the expansions in $\xi$, we have replaced the functions $B(r)$ and $A(r)$ by the values $B_e$ and $A_e$, and the unperturbed energy levels are $E^{(0)} = U_e + \hbar \omega_e(v + \frac{1}{2})$.}
+\[\hat V = B_e \hat{\mathbf K}^2 + A_e \mathbf{n} \cdot \hat{\mathbf{S}}.\]
+As wave functions in the zero-order approximation it is convenient to use those of states in which the angular momenta $K$ and $J$ have definite values (i.e.~those of case $b$). Since $S = \frac{1}{2}$ for a doublet term, the quantum number $K$, for a given $J$, can take the values $K = J \pm \frac{1}{2}$. To construct the secular equation, we must calculate the matrix elements $\langle n S K J | V | n S K' J \rangle$ ($n$ denoting the assembly of quantum numbers defining the electron term), where $K, K'$ take the above values. The matrix of the operator $\hat{\mathbf K}^2$ is diagonal; the diagonal elements are $K(K+1)$. The matrix elements of $\mathbf{n} \cdot \hat{\mathbf{S}}$ are calculated from the general formula (109.5), in which we must put $j_1 = S, j_2 = K$; the reduced matrix elements of $\mathbf{n}$ are given by (87.4). Calculation gives the secular equation
+\begingroup\small\[\setlength{\arraycolsep}{3pt}
+\begin{vmatrix}
+B_e(J+\tfrac12)(J+\tfrac32)-A_e\Lambda/(2J+1)-E^{(1)} & A_e\sqrt{(J+\tfrac12)^2-\Lambda^2}/(2J+1)\\
+A_e\sqrt{(J+\tfrac12)^2-\Lambda^2}/(2J+1)&B_e(J+\tfrac12)(J-\tfrac12)+A_e\Lambda/(2J+1)-E^{(1)}
+\end{vmatrix}=0.\]\endgroup
+Solving this equation and adding $E^{(1)}$ to the unperturbed energy, we have
+\[E = U_e + \hbar \omega_e(v + \frac{1}{2}) + B_e J(J+1) \pm \sqrt{[B_e^2(J+\frac{1}{2})^2 - A_e B_e \Lambda + \frac{1}{4} A_e^2]};\]
+a constant $\frac{1}{4}B_e$ is included in $U_e$. The inequality $A_e \gg B_e J$ corresponds to case $a$, and the opposite one to case $b$.
+
+\problem Determine the intervals between the components of a triplet level ${}^3\Sigma$ in a case intermediate between $a$ and $b$.
+
+\solution As in Problem 2, the rotational energy and the energy of the spin-spin interaction are considered together in the perturbation theory. The perturbation operator is of the form
+\[\hat V = B_e \hat{\mathbf K}^2 + \alpha_e(\mathbf{n} \cdot \hat{\mathbf{S}})^2.\]
+As wave functions in the zero-order approximation we use those of case $b$. The matrix elements $\langle K | \mathbf{n} \cdot \hat{\mathbf{S}} | K' \rangle$ (we omit all suffixes with respect to which the matrix is diagonal) are again calculated from (109.5) and (87.4), this time with $\Lambda = 0, S = 1$. The non-zero elements are of the form
+\[\langle J | \mathbf{n} \cdot \hat{\mathbf{S}} | J-1 \rangle = \sqrt{[(J+1)/(2J+1)]}, \quad \langle J | \mathbf{n} \cdot \hat{\mathbf{S}} | J+1 \rangle = \sqrt{[J/(2J+1)]}.\]
+For a given $J$, the number $K$ can take the values $K = J, J \pm 1$. For the matrix elements $\langle K | V | K' \rangle$ we find
+\[\begin{aligned} \langle J | V | J \rangle &= B_e J(J+1) + \alpha_e, \\ \langle J-1 | V | J-1 \rangle &= B_e (J-1) J + \alpha_e (J+1)/(2J+1), \\ \langle J+1 | V | J+1 \rangle &= B_e (J+1)(J+2) + \alpha_e J/(2J+1), \\ \langle J-1 | V | J+1 \rangle &= \langle J+1 | V | J-1 \rangle = \alpha_e \sqrt{[J(J+1)/(2J+1)]}. \end{aligned}\]
+% Source PDF 346
+\origpage{329}%
+We see that there are no transitions between states with $K = J$ and those with $K = J \pm 1$. Hence one of the levels is simply $E_1 = \langle J|V|J \rangle$. The other two ($E_2, E_3$) are obtained by solving the quadratic secular equation formed from the matrix elements for transitions between states $J \pm 1$. Since we are here interested only in the relative position of the components of the triplet, we subtract the constant $\alpha_e$ from all three energies $E_1, E_2, E_3$. As a result we obtain
+\[E_1 = B_e J(J+1),\]
+\[E_{2,3} = B_e(J^2 + J + 1) - \frac{1}{2}\alpha_e \pm \sqrt{[B_e^2(2J+1)^2 - \alpha_e B_e + \frac{1}{4}\alpha_e^2]}.\]
+In case $b$ ($\alpha$ small), by considering three levels with the same $K$ and different $J$ ($J = K, K \pm 1$), we again obtain the formulae of Problem 1.
+
+\section{Multiplet terms. Cases c and d}
+
+Besides cases of $a$ and $b$ coupling and those intermediate between them, there are also other types of coupling. These originate as follows. The occurrence of the quantum number $\Lambda$ is due ultimately to the electric interaction of the two atoms in the molecule, which results in the axial symmetry of the problem of determining the electron terms (this interaction in the molecule is called the coupling between the orbital angular momentum and the axis). The distances between terms with different values of $\Lambda$ give a measure of the magnitude of this interaction. Previously we have tacitly supposed this interaction so strong that these distances are large both compared with the intervals in the multiplet splitting and compared with those in the rotational structure of the terms. There are, however, opposite cases where the interaction of the orbital angular momentum with the axis is comparable with or even small compared with the other effects; in such cases, of course, we cannot in any approximation speak of a conservation of the projection of the orbital angular momentum on the axis, so that the number $\Lambda$ is no longer meaningful.
+
+If the coupling of the orbital angular momentum with the axis is small in comparison with the spin-orbit coupling, we say that we have case $c$. It is found in molecules which contain an atom of a rare-earth element. These atoms are characterized by the presence of $f$ electrons with uncompensated angular momenta; their interaction with the axis of the molecule is weakened by the deep position of the $f$ electrons in the atom. Cases intermediate between the $a$ and $c$ types of coupling are found in molecules consisting of heavy atoms.
+
+If the coupling of the orbital angular momentum with the axis is small compared with the intervals in the rotational structure, we say that we have case $d$. This case is found for high rotational levels (with large $J$) in some electron terms of the lightest molecules ($\text{H}_2, \text{He}_2$). These terms are characterized by the presence in the molecule of a highly excited electron, whose interaction with the remaining electrons (or, as we say, with the ``core'' of the molecule) is so weak that its orbital angular momentum is not quantized along the axis of the molecule (whereas the ``core'' has a definite angular momentum $\Lambda_{\text{core}}$ about the axis).
+
+% Source PDF 347
+\origpage{330}%
+As the distance $r$ between the nuclei increases, the interaction between the atoms is diminished, and finally becomes small compared with the spin-orbit interaction within the atoms. Hence, if we consider the electron terms for fairly large $r$, we shall have case $c$. This must be borne in mind when ascertaining the relation between the electron terms of the molecule and the states of the atoms obtained as $r \rightarrow \infty$. In \S{}80 we have already discussed this relation, neglecting the spin-orbit interaction. When the fine structure of the terms is included, there arises also the question of the relation between the values $J_1$ and $J_2$ of the total angular momenta of the isolated atoms and the values of the quantum number $\Omega$ for the molecule. We shall give the results here, without reiterating arguments which are entirely similar to those of \S{}80.
+
+If the molecule consists of different atoms, the possible values of $|\Omega|$\fn{In adding the two total angular momenta $J_1, J_2$ of the atoms to form the resultant angular momentum $\Omega$, the sign of $\Omega$ is clearly immaterial.} obtained on combining atoms with angular momenta $J_1, J_2$ ($J_1 \geq J_2$) are given by the same table (80.1), in which we must put $J_1, J_2$ in place of $L_1, L_2$, and $|\Omega|$ in place of $\Lambda$. The only difference is that, for half-integral $J_1 + J_2$, the smallest value of $|\Omega|$ is not zero as shown in the table, but $\frac{1}{2}$. For integral $J_1 + J_2$, on the other hand, there are $2J_2 + 1$ terms with $\Omega = 0$, for which (as for $\Sigma$ terms when the fine structure is neglected) we have to decide the question of sign. If $J_1$ and $J_2$ are each half-integral, the number $2J_2 + 1$ is even, and there are equal numbers of terms, which we shall denote by $0^+$ and $0^-$. If $J_1$ and $J_2$ are both integral, however, then $J_2 + 1$ terms are $0^+$ and $J_2$ are $0^-$ (if $(-1)^{J_1+J_2} P_1 P_2 = 1$) or \emph{vice versa} (if $(-1)^{J_1+J_2} P_1 P_2 = -1$).
+
+If the molecule consists of similar atoms in different states, the resulting molecular states are the same as in the case of different atoms, the only difference being that the total number of terms is doubled, with each term appearing once as an even and once as an odd term.
+
+Finally, if the molecule consists of similar atoms in the same state (with angular momenta $J_1 = J_2 \equiv J$), the total number of states is the same as in the case of different atoms, while their distribution in parity is such that,
+
+if $J$ is integral and $\Omega$ is even, $N_g = N_u + 1$;
+
+if $J$ is integral and $\Omega$ is odd, $N_g = N_u$;
+
+if $J$ is half-integral and $\Omega$ is even, $N_u = N_g$;
+
+if $J$ is half-integral and $\Omega$ is odd, $N_u = N_g + 1$.
+
+All the $0^+$ terms are even and all the $0^-$ terms odd.
+
+As the nuclei approach, a coupling of type $c$ usually passes into one of type $a$.\fn{The correspondence between the classification of terms of types $a$ and $c$ cannot be derived in a general form. Its derivation necessitates a consideration of the actual potential energy curves, taking into account the rule that levels of like symmetry cannot intersect (\S{}79).} Here the following interesting circumstance may arise. As already mentioned, the term with $\Lambda = 0$ belongs to case $b$, and as regards the classification of case $a$ this means that multiplet levels with different values of $\Omega$ (and the same $\Lambda = 0$) have the same energy; but such levels can occur on the approach of atoms which are in different fine-structure states.
+
+% Source PDF 348
+\origpage{331}%
+Thus it may happen that the same molecular term corresponds to different pairs of atomic fine-structure states. A similar situation may occur for terms with $\Omega = 0$ which, on the approach of the nuclei, become a molecular term with $\Lambda \neq 0$ (and therefore $\Sigma = -\Lambda$). Such levels are doubly degenerate, since in case $a$ the same energy corresponds to the terms $0^+$ and $0^-$ (which may arise from different pairs of atomic states).\fn{We here neglect what is called $\Lambda$-doubling (see \S{}88).}
+
+\section{Symmetry of molecular terms}
+
+In \S{}78 we have already examined some symmetry properties of the terms of a diatomic molecule. These properties characterized the behaviour of the wave functions in transformations which leave the coordinates of the nuclei unaltered. Thus the symmetry of the molecule with respect to reflection in a plane passing through its axis brings about the difference between $\Sigma^+$ and $\Sigma^-$ terms; the symmetry with respect to a change in sign of the coordinates\fn{The origin is supposed to be taken on the axis of the molecule, and half-way between the two nuclei.} of all the electrons (for molecules composed of like atoms) gives rise to the classification of terms into even and odd. These symmetry properties characterize the electron terms, and are the same for all rotational levels belonging to the same electron term.
+
+The states of the molecule, like those of any system of particles (see \S{}30), are characterized by their behaviour with respect to inversion, i.e.~a simultaneous change in sign of the coordinates of all the electrons and the nuclei. For this reason, all the terms for the molecule can be divided into \emph{positive} (whose wave functions are unaltered when the sign of the coordinates of the electrons and nuclei is reversed) and \emph{negative} (whose wave functions change sign on inversion).\fn{We retain the customary terminology. It is unfortunate, however, since in the case of an atom the behaviour of the terms with respect to the operation of inversion is referred to as \emph{parity} and not \emph{sign}.
+The sign of which we are here speaking must not be confused with the $+$ and $-$ which are added as indices to $\Sigma$ terms.}
+
+For $\Lambda \neq 0$, each term is doubly degenerate, on account of the two possible directions of the angular momentum about the axis of the molecule. As a result of inversion, the angular momentum itself does not change sign, but the direction of the axis of the molecule is reversed (since the atoms change places), and hence the direction of the angular momentum $\Lambda$ relative to the molecule is reversed. Hence two wave functions belonging to the same energy level are transformed into each other, and from them we can always form a linear combination that is invariant with respect to inversion and one that changes sign under this transformation. Thus we obtain for each term two states, of which one is positive and the other negative. In practice, every term with $\Lambda \neq 0$ is split, however (see \S{}88), and so these two states correspond to different values of the energy.
+
+The $\Sigma$ terms require special consideration to determine their sign. First
+% Source PDF 349
+\origpage{332}%
+of all, it is clear that the spin bears no relation to the sign of the term: the inversion operation changes only the coordinates of the particles, leaving the spin part of the wave function unaltered. Hence all the components of the multiplet structure of any given term have the same sign. In other words, the sign of the term depends only on $K$, and not on $J$.\fn{We recall that case $b$ usually holds for $\Sigma$ terms, and so it is necessary to use the quantum numbers $K$ and $J$.}
+
+The wave function of the molecule is the product of the electron and nuclear wave functions. It has been shown in \S{}82 that, in a $\Sigma$ state, the motion of the nuclei is equivalent to that of a single particle, of orbital angular momentum $K$, in a centrally symmetric field $U(r)$. Hence we can say that, when the sign of the coordinates is changed, the nuclear wave function is multiplied by $(-1)^K$ (see (30.7)).
+
+The electron wave function characterizes the electron term, and to ascertain its behaviour under inversion we must consider it in a system of coordinates rigidly connected to the nuclei and rotating with them. Let $x, y, z$ be a system of coordinates fixed in space, and $\xi, \eta, \zeta$ a rotating system of coordinates in which the molecule is fixed. The direction of the axes of $\xi, \eta, \zeta$ is defined so that the $\zeta$-axis coincides with the axis of the molecule from (say) nucleus 1 to nucleus 2, and the relative position of the positive directions of the axes of $\xi, \eta, \zeta$ is the same as in the system $x, y, z$ (i.e.~if the system $x, y, z$ is left-handed, the system $\xi, \eta, \zeta$ is so too). As a result of the inversion operation, the direction of the axes of $x, y, z$ is reversed, and the system changes from left-handed to right-handed. The system $\xi, \eta, \zeta$ must also become right-handed, but the $\zeta$-axis, being rigidly connected to the nuclei, retains its former direction. Hence the direction of either one of the axes of $\xi, \eta$ must be reversed. Thus the operation of inversion in the fixed system of coordinates is equivalent in the moving system to a reflection in a plane passing through the axis of the molecule. Under such a reflection, however, the electron wave function of a $\Sigma^+$ term is unaltered, while that of a $\Sigma^-$ term changes sign.
+
+Thus the sign of the rotational components of a $\Sigma^+$ term is determined by the factor $(-1)^K$; all the levels with even $K$ are positive, while those with odd $K$ are negative. For a $\Sigma^-$ term, the sign of the rotational levels is determined by the factor $(-1)^{K+1}$; all levels with even $K$ are negative, while those with odd $K$ are positive.
+
+If the molecule consists of similar atoms,\fn{The two atoms must be not only of the same element, but also of the same isotope.} its Hamiltonian is also invariant with respect to an interchange of the coordinates of the two nuclei. A term is said to be \emph{symmetric} with respect to the nuclei if its wave function is unaltered when they are interchanged and \emph{antisymmetric} if its wave function changes sign. The symmetry with respect to the nuclei is closely related to the parity and sign of the term. An interchange of the coordinates of the nuclei is equivalent to a change in sign of the coordinates of all the particles (electrons and nuclei), followed by a change in sign of the coordinates of the electrons only. Hence it follows that, if the term is even and positive (or
+% Source PDF 350
+\origpage{333}%
+odd and negative), it is symmetric with respect to the nuclei. If, on the other hand, it is even and negative (or odd and positive), then it is antisymmetric with respect to the nuclei.
+
+At the end of \S{}62 we have established a general theorem that the coordinate wave function of a system of two identical particles is symmetrical when the total spin of the system is even, and antisymmetrical when it is odd. If we apply this result to the two nuclei of a molecule composed of similar atoms, we find that the symmetry of a term is related to the parity of the total spin $I$ obtained by adding the spins $i$ of the two nuclei. The term is symmetric when $I$ is even, and antisymmetric when $I$ is odd.\fn{Recalling the relation between the parity, sign and symmetry of terms, we conclude that, when the total spin $I$ of the nuclei is even, the positive levels are even and the negative levels odd, and vice versa when $I$ is odd.} In particular, if the nuclei have no spin ($i = 0$), $I$ is zero also; hence the molecule has no antisymmetric terms. We see that the nuclear spin has an important indirect influence on the molecular terms, although its direct influence (the hyperfine structure of the terms) is quite unimportant.
+
+When the spin of the levels is taken into account, an additional degeneracy of the levels results. Again in \S{}62, we have calculated the number of states with even and odd values of $I$ that are obtained on adding two spins $i$. Thus, when $i$ is half-integral, the number of states with even $I$ is $i(2i+1)$, and with odd $I$ is $(i+1)(2i+1)$. From what was said above, we conclude that the ratio of the degrees $g_s, g_a$ of the degeneracy\fn{The degree of degeneracy of a level is often referred to in this connection as its \emph{statistical weight}. Formulae (86.1), (86.2) determine the ratio of the nuclear statistical weights of symmetric and antisymmetric levels.} of symmetric and antisymmetric terms for terms with half-integral $i$ is
+\[g_s/g_a = i/(i+1).\tag{86.1}\]
+For integral $i$, we similarly find that this ratio is
+\[g_s/g_a = (i+1)/i.\tag{86.2}\]
+We have seen that the sign of the rotational components of a $\Sigma^+$ term is determined by the number $(-1)^K$. Hence, for example, the rotational components of a $\Sigma^+_g$ term for even $K$ are positive, and therefore symmetric, while for odd $K$ they are negative and consequently antisymmetric. Bearing in mind the results obtained above, we conclude that the nuclear statistical weights of the rotational components of a $\Sigma^+_g$ level with successive values of $K$ take alternate values, in the ratios (86.1) or (86.2). A similar situation is found for $\Sigma^+_u$, $\Sigma^-_g$ and $\Sigma^-_u$ levels. In particular, for $i = 0$ the statistical weights of levels with even $K$ for $\Sigma^+_u$ and $\Sigma^-_g$ terms, and of levels with odd $K$ for $\Sigma^+_g$ and $\Sigma^-_u$ terms, are zero. In other words, in the electron states $\Sigma^+_u$, $\Sigma^-_g$ there are no rotational states with even $K$, and in $\Sigma^+_g$, $\Sigma^-_u$ states there are none with odd $K$.
+
+Because of the extremely weak interaction of the nuclear spins with the electrons, the probability of a change in $I$ is very small, even in collisions of
+% Source PDF 351
+\origpage{334}%
+molecules. Hence molecules differing in the parity of $I$, and accordingly having only symmetric or only antisymmetric terms, behave almost as different forms of matter. Such, for instance, are orthohydrogen and parahydrogen; in the molecule of the former, the spins $i = \frac{1}{2}$ of the two nuclei are parallel ($I = 1$), while in that of the latter they are antiparallel ($I = 0$).
+
+\section{Matrix elements for the diatomic molecule}
+
+In this section we shall give some general formulae for the matrix elements of physical quantities in a diatomic molecule. Let us first consider the matrix elements for transitions between states with zero spin.
+
+Let $\mathbf{A}$ be some vector physical quantity for a molecule with fixed nuclei, such as its electric or magnetic dipole moment. Let us first consider this quantity in coordinates $\xi, \eta, \zeta$ that rotate with the molecule, the $\zeta$-axis being along the axis of the molecule. The angular momentum of the molecule relative to this system (i.e.~the electron angular momentum $\mathbf{L}$) is not conserved completely, but its $\zeta$-component is conserved. The selection rules for the quantum number $L_\zeta = \Lambda$ therefore remain valid (and they are the same as for $M$ in \S{}29). Thus the non-zero matrix elements of the vector are
+\[\left. \begin{aligned} \langle n' \Lambda | A_\zeta | n \Lambda \rangle, & \langle n' \Lambda | A_\xi + \ii A_\eta | n, \Lambda - 1 \rangle, \\ \langle n', \Lambda - 1 | A_\xi - \ii A_\eta | n \Lambda \rangle, & \end{aligned} \right\}\tag{87.1}\]
+where $n$ numbers the electron terms for the given $\Lambda$.
+
+If both the terms are $\Sigma$ terms, we must also bear in mind the selection rule arising from the symmetry with respect to reflection in a plane passing through the axis of the molecule. In such a reflection, the $\zeta$-component of an ordinary (polar) vector is unchanged, while that of an axial vector changes sign. Hence we conclude that, for a polar vector, $A_\zeta$ has non-zero matrix elements only for the transitions $\Sigma^+ \rightarrow \Sigma^+$ and $\Sigma^- \rightarrow \Sigma^-$, and for an axial vector only for $\Sigma^+ \rightarrow \Sigma^-$. We need not discuss the components $A_\xi, A_\eta$, since for these no transitions without change of $\Lambda$ are possible.
+
+If the molecule consists of similar atoms, there is also a selection rule regarding parity. The components of a polar vector change sign under inversion. Hence its matrix elements are non-zero only for transitions between states of different parity (the reverse is true for an axial vector). In particular, all the diagonal matrix elements of the components of a polar vector vanish identically.
+
+The question of the relation between the matrix elements (87.1) and those of the same vector in a fixed coordinate system $x, y, z$ is solved by the general formulae derived in \S{}110 below for any axially symmetric physical system.
+
+After separating the dependence (the same for any vector) on the quantum number $M_K$ (the $z$-component of the total angular momentum $\mathbf{K}$ of the molecule), we are left with the reduced matrix elements $\langle n' K' \Lambda' \| A \| n K \Lambda \rangle$. Their relation to the matrix elements (87.1) is given by (110.7) with $k = k' = 1$
+% Source PDF 352
+\origpage{335}%
+(corresponding to a vector) and the appropriate change in the quantum-number notation; from (82.4), $\Lambda$ is equal to the $\zeta$-component of the total angular momentum $\mathbf{K}$. Using the relation (107.1) between the components of a spherical tensor of rank one and the Cartesian components of a vector, and the values of the $3j$-symbols from Table 9 (\S{}106), we obtain the following expressions for the matrix elements diagonal with respect to $\Lambda$:
+\[\left. \begin{aligned} \langle n' K \Lambda \| A \| n K \Lambda \rangle &= \Lambda \sqrt{\frac{2K+1}{K(K+1)}} \langle n' \Lambda | A_\zeta | n \Lambda \rangle, \\ \langle n', K-1, \Lambda \| A \| n K \Lambda \rangle &= \ii \sqrt{\frac{K^2 - \Lambda^2}{K}} \langle n' \Lambda | A_\zeta | n \Lambda \rangle, \end{aligned} \right\}\tag{87.2}\]
+and for those not diagonal with respect to $\Lambda$,
+\[\left. \begin{aligned} \langle n' K \Lambda \| A \| n K, \Lambda-1 \rangle &= \left[ \frac{(2K+1)(K+\Lambda)(K-\Lambda+1)}{4K(K+1)} \right]^{1/2} \langle n' \Lambda | A_\xi + \ii A_\eta | n, \Lambda-1 \rangle, \\ \langle n' K \Lambda \| A \| n, K-1, \Lambda-1 \rangle &= \ii \left[ \frac{(K+\Lambda)(K+\Lambda-1)}{4K} \right]^{1/2} \langle n' \Lambda | A_\xi + \ii A_\eta | n, \Lambda-1 \rangle, \\ \langle n', K-1, \Lambda \| A \| n K, \Lambda-1 \rangle &= \ii \left[ \frac{(K-\Lambda)(K-\Lambda+1)}{4K} \right]^{1/2} \langle n' \Lambda | A_\xi + \ii A_\eta | n, \Lambda-1 \rangle. \end{aligned} \right\}\tag{87.3}\]
+The remaining non-zero elements are found from these by means of the Hermitian property of the reduced matrix elements:
+\[\langle n K \Lambda \| A \| n' K' \Lambda' \rangle = \langle n' K' \Lambda' \| A \| n K \Lambda \rangle^*,\]
+and of the matrix elements in the coordinates $\xi, \eta, \zeta$,
+\[\begin{aligned} \langle n \Lambda | A_\xi - \ii A_\eta | n' \Lambda' \rangle &= \langle n' \Lambda' | A_\xi + \ii A_\eta | n \Lambda \rangle^*, \\ \langle n \Lambda | A_\zeta | n' \Lambda' \rangle &= \langle n' \Lambda' | A_\zeta | n \Lambda \rangle^*. \end{aligned}\]
+The following are the particular formulae for the matrix elements of the vector $\mathbf{A} = \mathbf{n}$, a unit vector along the axis of the molecule. In this case, we have simply $A_\xi = A_\eta = 0$, $A_\zeta = 1$, and in the coordinates $\xi, \eta, \zeta$ only the diagonal elements non-zero, $\langle n \Lambda | A_\zeta | n \Lambda \rangle = 1$. The reduced matrix
+% Source PDF 353
+\origpage{336}%
+elements are diagonal in all suffixes except $K$, and if only this suffix is written we have
+\[\langle K \| n \| K \rangle = \Lambda \sqrt{\frac{2K+1}{K(K+1)}}, \langle K - 1 \| n \| K \rangle = \ii  \sqrt{\frac{K^2 - \Lambda^2}{K}}\tag{87.4}\]
+(H. Hönl and F. London 1925). For $\Lambda = 0$, these formulae give
+\[\langle K \| n \| K \rangle = 0, \langle K - 1 \| n \| K \rangle = \ii \sqrt{K},\]
+which agree, as we should expect, with the matrix elements for a unit vector in motion in a centrally symmetric field; see (29.14).
+
+Let us now see how the formulae we have obtained should be modified for transitions between states with non-zero spin. Here it is important to know whether the states belong to case $a$ or to case $b$.
+
+If both states belong to case $a$, the formulae are changed essentially only as regards notation. The quantum numbers $K$ and $M_K$ do not exist, and instead we have the total angular momentum $J$ and its projection $M_J$ on the $z$-axis. There are also the additional numbers $S$ and $\Omega = \Lambda + \Sigma$, so that the reduced matrix elements are
+\[\langle n' J' S' \Omega' \Lambda' \| A \| n J S \Omega \Lambda \rangle.\]
+Let $\mathbf{A}$ be any orbital vector (i.e.~one which does not depend on the spin). Its operator commutes with the spin operator $\hat{\mathbf{S}}$, so that its matrix is diagonal with respect to the quantum numbers $S$ and $S_\zeta = \Sigma$; the quantum number $\Omega = \Lambda + \Sigma$ therefore changes together with $\Lambda$ (i.e.~$\Omega' - \Omega = \Lambda' - \Lambda$). Formulae (87.2)--(87.4) are changed only in that the matrix elements have further suffixes, and in the other factors $K$ and $\Lambda$ are to be replaced by $J$ and $\Omega$. For example, the first formula (87.2) becomes
+\[\langle n' J \Omega \Lambda \| A \| n J \Omega \Lambda \rangle = \Omega \sqrt{\frac{2J+1}{J(J+1)}} \langle n' \Omega \Lambda | A_\zeta | n \Omega \Lambda \rangle\]
+(the diagonal suffix $S$ being omitted).
+
+Now, let $\mathbf{A} = \mathbf{S}$. Since the spin operator commutes with the orbital angular momentum, and also with the Hamiltonian, its matrix is diagonal with respect to $n$ and $\Lambda$, but not with respect to $S$ and $\Sigma$ (or $\Omega$). The matrix elements of the components $A_\xi$, $A_\eta$, $A_\zeta$ for transitions $S, \Sigma \rightarrow S', \Sigma'$ are given by formulae (27.13), with $S$ and $\Sigma$ in place of $L$ and $M$. The change to the coordinates $x, y, z$ is then made by means of formulae (87.2) and (87.3),
+% Source PDF 354
+\origpage{337}%
+with $J$ and $\Omega$ in place of $K$ and $\Lambda$. Thus we have, for instance,
+\[\begin{aligned} \langle J\Omega \| S \| J, \Omega - 1 \rangle &= \left[ \frac{(2J+1)(J+\Omega)(J-\Omega+1)}{4J(J+1)} \right]^{1/2} \\ &{}\times \langle \Omega | S_\xi + \ii S_\eta | \Omega - 1 \rangle \\ &= \left[ \frac{(2J+1)(J+\Omega)(J-\Omega+1)(S+\Sigma)(S-\Sigma+1)}{4J(J+1)} \right]^{1/2} \end{aligned}\]
+(the diagonal suffixes $n$, $S$ and $\Lambda$ being omitted).
+
+Next, let both states belong to case $b$, and let $\mathbf{A}$ be an orbital vector. The calculation of the matrix elements is performed in two stages. First we consider the rotating molecule without taking into account the addition of $\mathbf{S}$ and $\mathbf{K}$; the matrix elements are diagonal with respect to the number $S$, and are determined by the same formulae (87.2), (87.3). In the second stage, the angular momentum $K$ is added to $S$ to give the total angular momentum $J$, and the new matrix elements are obtained by the general formulae (109.3), with $K$, $S$, $J$ in place of $j_1, j_2, J$. For example, the elements diagonal with respect to $J$, $K$ and $\Lambda$ are first
+\[\begin{gathered} \langle n' JK\Lambda \| A \| nJK\Lambda \rangle \\ = (-1)^{K+J+S+1} (2J+1) \left\{ \begin{matrix} K & J & S \\ J & K & 1 \end{matrix} \right\} \langle n' K\Lambda \| A \| nK\Lambda \rangle \end{gathered}\]
+and then, with the $6j$-symbol from Table 10 (\S{}108) and the reduced matrix element from (87.2), finally
+\[\begin{gathered} \langle n' JK\Lambda \| A \| nJK\Lambda \rangle \\ = \Lambda \left[ \frac{2J+1}{J(J+1)} \right]^{1/2} \frac{J(J+1) + K(K+1) - S(S+1)}{2K(K+1)} \langle n' \Lambda | A_\zeta | n\Lambda \rangle. \end{gathered}\]
+The calculation of the matrix elements for transitions between states of which one belongs to case $a$ and the other to case $b$ is carried out similarly. We shall not pause to discuss it here.
+
+\problems
+
+\problem Determine the Stark splitting of the terms for a diatomic molecule having a constant dipole moment, in the case where the term belongs to case $a$.
+
+\solution The energy of a dipole $\mathbf{d}$ in an electric field $\mathcal{E}$ is $-\mathbf{d} \cdot \mathcal{E}$. From considerations of symmetry, it is evident that the dipole moment of a diatomic molecule is directed along its axis; $\mathbf{d} = d \mathbf{n}$, where $d$ is a constant. Taking the direction of the field as the $z$-axis, we obtain the perturbation operator in the form $-d n_z \mathcal{E}$.
+
+% Source PDF 355
+\origpage{338}%
+Determining the diagonal matrix elements of $n_z$ in accordance with the formulae derived above, we find that in case \emph{a} the splitting of the levels is given by the formula\fn{It may seem that there is here a contradiction of the general assertion that there is no linear Stark effect (\S{}76). In fact, of course, there is no contradiction, since the presence of a linear Stark effect is here due to the double degeneracy of the levels with $\Omega \neq 0$; the formula obtained is therefore applicable provided that the energy of the Stark splitting is large compared with that of what is called the $\Lambda$-doubling (\S{}88).}
+\[\Delta E = -d\mathcal{E} M_J \Omega / J(J+1).\]
+\problem The same as Problem 1, but for the case where the term belongs to case \emph{b} (and $\Lambda \neq 0$).
+
+\solution By the same method we have
+\[\Delta E = -d\mathcal{E} M_J \Lambda \frac{J(J+1) - S(S+1) + K(K+1)}{2K(K+1)J(J+1)}.\]
+\problem The same as Problem 2, but for a $^1\Sigma$ term.
+
+\solution For $\Lambda = 0$ the linear effect is absent, and we must go to the second approximation of perturbation theory. In the summation in the general formula (38.10), it is sufficient to retain only those terms which correspond to transitions between rotational components of the electron term concerned; for other terms the energy differences in the denominators are large. Thus we find
+\[\Delta E = d^2 \mathcal{E}^2 \left\{ \frac{|\langle K M_K | n_z | K-1, M_K \rangle|^2}{E_K - E_{K-1}} + \frac{|\langle K M_K | n_z | K+1, M_K \rangle|^2}{E_K - E_{K+1}} \right\},\]
+where $E_K = BK(K+1)$. A simple calculation gives
+\[\Delta E = \frac{d^2 \mathcal{E}^2}{B} \frac{K(K+1) - 3M_K^2}{2K(K+1)(2K-1)(2K+3)}.\]
+\section{\texorpdfstring{$\Lambda$}{Lambda}-doubling}
+
+The double degeneracy of the terms with $\Lambda \neq 0$ (\S{}78) is in fact only approximate. It occurs only so long as we neglect the effect of the rotation of the molecule on the electron state (and also the higher approximations with respect to the spin-orbit interaction), as we have done throughout the above theory. When the interaction between the electron state and the rotation is taken into account, a term with $\Lambda \neq 0$ is split into two levels close together. This phenomenon is called $\Lambda$-doubling (E. Hill and J. H. van Vleck, and R. de L. Kronig, 1928).
+
+To consider this effect quantitatively, we again begin with the singlet terms ($S = 0$). We have calculated (in \S{}82) the energy of the rotational levels in the first approximation of perturbation theory, determining the diagonal matrix elements (i.e.~the mean value) of the operator
+\[B(r)(\hat{\mathbf{K}} - \hat{\mathbf{L}})^2.\]
+To calculate the subsequent approximations, we must consider the elements of this operator that are not diagonal with respect to $\Lambda$. The operators $\hat{\mathbf{K}}^2$ and $\hat{\mathbf{L}}^2$ are diagonal with respect to $\Lambda$, so that we need consider only the operator $2B\hat{\mathbf{K}} \cdot \hat{\mathbf{L}}$.
+
+% Source PDF 356
+\origpage{339}%
+The calculation of the matrix elements of $\mathbf{K} \cdot \mathbf{L}$ is conveniently effected by means of the general formula (29.12), in which we must put $\mathbf{A} = \mathbf{K}$, $\mathbf{B} = \mathbf{L}$; the parts of $L$ and $M$ are taken by $K$ and $M_K$, while in place of $n$ we must put $n, \Lambda$, where $n$ denotes the assembly of quantum numbers (other than $\Lambda$) which determine the electron term. Since the matrix of the vector $\mathbf{K}$, which is conserved, is diagonal with respect to $n, \Lambda$, while that of the vector $\mathbf{L}$ contains non-diagonal elements only for transitions in which $\Lambda$ changes by unity (cf.~what was said in \S{}87 concerning an arbitrary vector $\mathbf{A}$), we find, using formulae (87.3),
+\[\begin{aligned} & \langle n' \Lambda K M_K | \mathbf{K} \cdot \mathbf{L} | n, \Lambda - 1, K M_K \rangle \\ &= \frac{1}{2} \langle n' \Lambda | L_\xi + \ii L_\eta | n, \Lambda - 1 \rangle \sqrt{[(K + \Lambda)(K + 1 - \Lambda)]}. \end{aligned}\tag{88.1}\]
+There are no non-zero matrix elements corresponding to any greater change in $\Lambda$.
+
+The perturbing effect of the matrix elements with $\Lambda \rightarrow \Lambda - 1$ can cause the appearance of an energy difference between states with $\pm \Lambda$ only in the $2\Lambda$th approximation of perturbation theory. Accordingly, the effect is proportional to $B^{2\Lambda}$, i.e.~to $(m/M)^{2\Lambda}$, where $M$ is the mass of the nuclei and $m$ that of the electron. For $\Lambda > 1$, this quantity is so small that it is of no interest. Thus the $\Lambda$-doubling effect is of importance only for $\Pi$ terms ($\Lambda = 1$), which are considered below.
+
+For $\Lambda = 1$ we must go to the second approximation. The corrections to the eigenvalues of the energy can be determined from the general formula (38.10). In the denominators of the terms in the sum occurring in this equation we have energy differences, of the form $E_{n\Lambda K} - E_{n'\Lambda-1,K}$. In these differences, the terms containing $K$ cancel, since, for a given distance $r$ between the nuclei, the rotational energy is the same quantity, $B(r)K(K+1)$, for all the terms. Hence the dependence on $K$ of the required splitting $\Delta E$ is entirely determined by the squared matrix elements in the numerators. Among these are the squared elements for transitions in which $\Lambda$ changes from 1 to 0 and from 0 to $-1$; these both give, by (88.1), the same dependence on $K$, and we find that the splitting of the $^1\Pi$ term is of the form
+\[\Delta E = \text{constant} \times K(K+1),\tag{88.2}\]
+where the constant is of the order of magnitude of $B^2/\varepsilon$, $\varepsilon$ being the order of magnitude of the differences between neighbouring electron terms.
+
+Let us pass now to terms with non-zero spin ($^2\Pi$ and $^3\Pi$ terms; higher values of $S$ are not found in practice). If the term belongs to case $b$, the multiplet splitting has no effect on the $\Lambda$-doubling of the rotational levels, which is determined as before by formula (88.2).
+
+In case $a$, however, the effect of the spin is important. Here each electron term is characterized by the number $\Omega$ as well as $\Lambda$. If we simply replace $\Lambda$ by $-\Lambda$, then $\Omega = \Lambda + \Sigma$ is changed, so that we obtain an entirely different term. The states with $\Lambda$, $\Omega$ and $-\Lambda$, $-\Omega$ are mutually degenerate. This
+% Source PDF 357
+\origpage{340}%
+degeneracy can here be removed not only by the effect, considered above, of the interaction between the orbital angular momentum and the rotation of the molecule, but also by the effect of the spin-orbit interaction. The conservation of the projection $\Omega$ of the total angular momentum on the axis of the molecule is (if the nuclei are fixed) an exact conservation law, and so cannot be destroyed by the spin-orbit interaction; the latter can, however, change $\Lambda$ and $\Sigma$ (i.e.~there are matrix elements for the corresponding transitions) in such a way that $\Omega$ remains unchanged. This effect, alone or in combination with the orbit-rotation interaction (which alters $\Lambda$ but not $\Sigma$), may cause $\Lambda$-doubling.
+
+Let us first consider the ${}^2\Pi$ terms. For the ${}^2\Pi_{1/2}$ term ($\Lambda = 1$, $\Sigma = -\frac{1}{2}$, $\Omega = \frac{1}{2}$), the splitting is obtained on taking into account simultaneously the spin-orbit and orbit-rotation interactions, each in the first approximation. For the former gives the transition $\Lambda = 1$, $\Sigma = -\frac{1}{2} \rightarrow \Lambda = 0$, $\Sigma = \frac{1}{2}$, and then the latter converts the state $\Lambda = 0$, $\Sigma = \frac{1}{2}$ into $\Lambda = -1$, $\Sigma = \frac{1}{2}$, which differs from the initial state by the signs of $\Lambda$ and $\Omega$ being reversed. The matrix elements of the spin-orbit interaction are independent of the rotational quantum number $J$, while the dependence of those for the orbit-rotation interaction is determined by formula (88.1), in which (under the radical) we must replace $K$ and $\Lambda$ by $J$ and $\Omega$. Thus we have for the $\Lambda$-doubling of a ${}^2\Pi_{1/2}$ term the expression
+\[\Delta E_{1/2} = \text{constant} \times (J + \frac{1}{2}),\tag{88.3}\]
+where the constant is of the order of $AB/\varepsilon$. For a ${}^2\Pi_{3/2}$ term, on the other hand, the splitting can be found only in higher approximations, so that in practice $\Delta E_{3/2} = 0$.
+
+Finally, let us consider ${}^3\Pi$ terms. For a ${}^3\Pi_0$ term ($\Lambda = 1$, $\Sigma = -1$), the splitting is obtained on taking into account the spin-orbit interaction in the second approximation (because of the transitions $\Lambda = 1$, $\Sigma = -1 \rightarrow \Lambda = 0$, $\Sigma = 0 \rightarrow \Lambda = -1$, $\Sigma = 1$). Accordingly, the $\Lambda$-doubling in this case is entirely independent of $J$:
+\[\Delta E_0 = \text{constant} \sim A^2/\varepsilon.\tag{88.4}\]
+For a ${}^3\Pi_1$ term, $\Sigma = 0$, and so the spin has no effect on the splitting; hence we again have a formula like (88.2), but with $K$ replaced by $J$:
+\[\Delta E_1 = \text{constant} \times J(J + 1).\tag{88.5}\]
+For a ${}^3\Pi_2$ term, higher approximations are needed, so that we can suppose $\Delta E_2 = 0$.
+
+One of the levels of the doublet resulting from $\Lambda$-doubling is always positive, and the other negative; we have already discussed this in \S{}86. An investigation of the wave functions of the molecule enables us to establish the regularities of the alternation of positive and negative levels. Here we shall give only the results of the investigation.\fn{This may be found in E. Wigner and E. Witmer, \emph{Zeitschrift für Physik} 51, 859, 1928.} It is found that if, for some
+% Source PDF 358
+\origpage{341}%
+value of $J$, the positive level is below the negative one, then in the doublet for $J+1$ the order is opposite, the positive level being above the negative one, and so on; the order varies alternately as the total angular momentum takes successive values. We are speaking here of case $a$ terms; for case $b$, the same holds for successive values of the angular momentum $K$.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the $\Lambda$-splitting for a $^1\Delta$ term.
+
+\solution Here the effect appears in the fourth approximation of perturbation theory. Its dependence on $K$ is determined by the products of the four matrix elements (88.1) for transitions with change of $\Lambda$: $2 \rightarrow 1, 1 \rightarrow 0, 0 \rightarrow -1, -1 \rightarrow -2$. This gives
+\[\Delta E = \text{constant} \times (K-1)K(K+1)(K+2),\]
+where the constant is of order of $B^4/\varepsilon^3$.
+
+\section{The interaction of atoms at large distances}
+
+Let us consider two atoms which are at a great distance from each other (relative to their size), and determine the energy of their interaction. In other words, we shall discuss the determination of the form of the electron terms when the distance between the nuclei is large.
+
+To solve this problem we apply perturbation theory, regarding the two isolated atoms as the unperturbed system\fn{Here we neglect the exchange effects, which decrease exponentially with increasing distance; cf.~\S{}62, Problem 1, and \S{}81, Problem.}, and the potential energy of their electrical interaction as the perturbation operator. As we know (see \emph{Fields}, \S{}\S{}41, 42), the electrical interaction of two systems of charges at a large distance $r$ apart can be expanded in powers of $1/r$, and successive terms of this expansion correspond to the interaction of the total charges, dipole moments, quadrupole moments, etc., of the two systems. For neutral atoms, the total charges are zero. The expansion here begins with the dipole-dipole interaction ($\sim 1/r^3$); then follow the dipole-quadrupole terms ($\sim 1/r^4$), the quadrupole-quadrupole (and dipole-octupole) terms ($\sim 1/r^5$), and so on.
+
+Let us first suppose that both atoms are in the $S$ state. Then it is easily seen that there is no interaction between the atoms in the first approximation of perturbation theory. The energy of the interaction of the atoms is there determined as the diagonal matrix element of the perturbation operator, calculated with respect to the unperturbed wave functions of the system (expressed in terms of products of the wave functions for the two atoms). In $S$ states, however, the diagonal matrix elements, i.e.~the mean values of the dipole, quadrupole, etc., moments, are zero; this follows immediately, since the distribution of charge density in the atoms is spherically symmetrical. Hence each term of the expansion of the perturbation operator in powers of $1/r$ is zero in the first approximation of perturbation theory.\fn{This, of course, does not imply that the mean value of the interaction energy of the atoms is precisely zero. It diminishes exponentially with distance, i.e.~more rapidly than every finite power of $1/r$, and hence each term of the expansion vanishes. This occurs because the expansion of the interaction operator in terms of the multipole moments involves the assumption that the charges of the two atoms are at a large distance $r$ apart, whereas in quantum mechanics the electron density distribution has finite (though exponentially small) values even at large distances.}
+
+% Source PDF 359
+\origpage{342}%
+In the second approximation it is sufficient to restrict ourselves to the dipole interaction in the perturbation operator, since this decreases least rapidly as $r$ increases, i.e.~to the term
+\[V = [\mathbf{d}_1 \cdot \mathbf{d}_2 - 3(\mathbf{d}_1 \cdot \mathbf{n})(\mathbf{d}_2 \cdot \mathbf{n})]/r^3,\tag{89.1}\]
+where $\mathbf{n}$ is a unit vector in the direction joining the two atoms. Since the non-diagonal matrix elements of the dipole moment are in general different from zero, we obtain in the second approximation of perturbation theory a non-vanishing result which, being quadratic in $V$, is proportional to $1/r^6$. The correction in the second approximation to the lowest eigenvalue is always negative (\S{}38). Hence we obtain for the interaction energy of atoms in their normal states an expression of the form
+\[U(r) = -\text{constant}/r^6,\tag{89.2}\]
+where the constant is positive\fn{As examples, the value of the constant (in atomic units) for two atoms of hydrogen is 6.5, of helium 1.5, of argon 68, of krypton 130.} (F. London 1928).
+
+Thus two atoms in normal $S$ states, at a great distance apart, attract each other with a force $(-\dd U/\dd r)$ which is inversely proportional to the seventh power of the distance. The attractive forces between atoms at large distances are usually called \emph{van der Waals forces}. These forces cause the appearance of minima on the potential energy curves of the electron terms even for atoms which do not form a stable molecule. These depressions, however, are very shallow (being only tenths or even hundredths of an electron-volt in depth) and lie at distances several times greater than the distances between atoms in stable molecules.
+
+If only one of the atoms is in the $S$ state, the same result (89.2) is obtained for the interaction energy, since, for the first approximation to vanish, it is sufficient for the dipole (etc.) moment of only one atom to be zero. The constant in the numerator of (89.2) here depends, not only on the states of the two atoms, but also on their mutual orientation, i.e.~on the value $\Omega$ of the projection of the angular momentum on the axis joining the atoms.
+
+If both atoms have non-zero orbital and total angular momenta, however, the situation is changed. The mean value of the dipole moment is zero in every state of the atom (\S{}75). The mean values of the quadrupole moment in states with $L \neq 0, J \neq 0$ or $\frac{1}{2}$ are not zero, however. Hence the quadrupole-quadrupole term in the perturbation operator gives a non-zero result even in the first approximation, and the interaction energy of the atoms diminishes as the fifth, not the sixth, power of the distance:
+\[U(r) = \text{constant}/r^5\tag{89.3}\]
+Here the constant may be either positive or negative, i.e.~we may have either attraction or repulsion. As in the previous case, this constant depends not
+% Source PDF 360
+\origpage{343}%
+only on the states of the atoms, but also on the state of the system formed by the two atoms.
+
+A special case is the interaction of two similar atoms in different states. The unperturbed system (the two isolated atoms) has here an additional degeneracy due to the possibility of interchanging the states of the atoms. Accordingly, the correction in the first approximation will be given by the secular equation, in which the non-diagonal matrix elements of the perturbation appear as well as the diagonal ones. If the states of the two atoms have different parities, and angular momenta $L$ differing by $\pm 1$ or 0 but not both zero (the same restriction being placed on $J$), then the non-diagonal matrix elements of the dipole moment for transitions between these states are in general not zero. Hence an effect in the first approximation is obtained from the dipole term in the perturbation operator. Thus the interaction energy of the atoms is here proportional to $1/r^3$:
+\[U(r) = \text{constant}/r^3,\tag{89.4}\]
+where the constant may have either sign.
+
+Usually, however, what is of interest is the interaction of the atoms averaged over all possible orientations of their angular momenta (this formulation corresponds, for instance, to the interaction of atoms in a gas). With this averaging, the mean values of all multipole moments vanish, and so do all effects, linear in these moments in the first approximation of perturbation theory, in the interaction of the atoms. Hence the averaged interaction forces between atoms at large distances always follow the law (89.2).\fn{This law, derived on the basis of the non-relativistic theory, is valid only so long as the retardation of electromagnetic interactions is unimportant. For this to be so, the distance $r$ between the atoms must be small compared with $c/\omega_{0n}$, where $\omega_{0n}$ are the frequencies of transitions between the ground state and the excited states of the atom. See \emph{RQT}, \S{}85, for the interaction of atoms when the retardation is taken into account.}
+
+Let us further consider the kindred question of the interaction between an atom and an ion. In the first approximation of perturbation theory, this interaction is given by the mean value of the operator (76.8), the energy of the quadrupole in the Coulomb field of the ion. Since the potential of this field is $\phi \sim 1/r$, the atom-ion interaction energy is proportional to $1/r^3$. This effect exists, however, only if the atom has a mean quadrupole moment. Even then, it vanishes on averaging over all directions of the angular momentum $J$.
+
+The next interaction in order of powers of $1/r$, which is always non-zero, is that in the second order of perturbation theory with respect to the dipole operator (76.1). Since the ion field strength is $\sim 1/r^2$, the energy of this interaction is proportional to $1/r^4$. It can be expressed in terms of the polarizability $\alpha$ of the atom (in the $S$ state) by
+\[U = -\alpha e^2/2r^4.\tag{89.5}\]
+If the atom is in its ground state, this energy (like all corrections to the
+% Source PDF 361
+\origpage{344}%
+ground-state energy) is negative, i.e.~there is an attraction between the atom and the ion.\fn{A similar attraction occurs between an atom and an electron at large distances. This attraction is the reason for the ability of the atom to form a negative ion by attachment of an electron (with binding energy from a fraction of an electron-volt to several electron-volts). Not all atoms possess this property, however, since, in a field which decreases at large distances as $1/r^4$ (or $1/r^3$), the number of levels (corresponding to bound states of the electron) is always finite and, in particular cases, may be zero.}
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Derive a formula giving the van der Waals forces in terms of the matrix elements of dipole moments for two like atoms in $S$ states.
+
+\solution The answer is obtained by applying the general formula (38.10) of perturbation theory to the operator (89.1). On account of the isotropy of the atoms in the $S$ state it is evident \emph{a priori} that, on summation over all intermediate states, the squared matrix elements of the three components of each of the vectors $\mathbf{d}_1$ and $\mathbf{d}_2$ give equal contributions, while the terms which contain products of different components give zero. The result is
+\[U(r) = -\frac{6}{r^6} \sum_{n,n'} \frac{\langle n|d_z|0\rangle^2 \langle n'|d_z|0\rangle^2}{E_n + E_{n'} - 2E_0},\]
+where $E_0$ and $E_n$ are the unperturbed values of the energies of the ground state and excited states of the atom. Since by hypothesis $L = 0$ in the ground state, the matrix elements $(d_z)_{0n}$ are non-zero only for transitions to $P$ states ($L = 1$). Using formulae (29.7), we bring $U(r)$ to the final form
+\[U(r) = -\frac{2}{3r^6} \sum_{n,n'} \frac{\langle n1\|d\|00\rangle^2 \langle n'1\|d\|00\rangle^2}{E_{n1} + E_{n'1} - 2E_{00}},\]
+where in the suffixes $nL$ of the energy levels and the reduced matrix elements the second suffix gives the value of $L$ and the first represents the assembly of the remaining quantum numbers which determine the energy level.
+
+\section{Pre-dissociation}
+
+A basic premise of the theory of diatomic molecules as given in this chapter is the assumption that the wave function of the molecule falls into the product of an electron wave function (depending on the distance between the nuclei as a parameter) and a wave function for the motion of the nuclei. This supposition amounts to neglecting, in the exact Hamiltonian of the molecule, certain small terms corresponding to the interaction of the nuclear and electron motions.
+
+When these terms are taken into account and perturbation theory is applied, transitions between different electron states appear. Physically, the transitions between states of which at least one belongs to the continuous spectrum are of particular importance.
+
+Figure 30 shows curves for the potential energy of two electron terms (more precisely, the effective potential energy $U_J$ in some given rotational states of the molecule). The energy $E'$ (the lower dashed line in Fig.~30) is the energy of some vibrational level of a stable molecule in the electron state 2. In state 1, this energy lies in the range of the continuous spectrum. In other words, in passing from state 2 to state 1 the molecule automatically
+% Source PDF 362
+\origpage{345}%
+disintegrates; this phenomenon is called \emph{pre-dissociation}.\fn{Curve 1 may have no minimum at all if it corresponds to purely repulsive forces between the atoms.} As a result of pre-dissociation, the state of the discrete spectrum corresponding to curve 2 has in reality a finite lifetime. This means that the discrete energy level is broadened, i.e.~acquires a certain width (see the end of \S{}44).
+\begin{figure}[htbp]
+  \centering\input{figures/fig030}
+  \caption{}\label{fig:30}
+\end{figure}
+If, on the other hand, the total energy $E$ lies above the dissociation limit in both states (the upper dashed line in Fig.~30), the transition from one state to the other corresponds to what is called a \emph{collision of the second kind}. Thus the transition $1 \rightarrow 2$ signifies the collision of two atoms, as a result of which the atoms are left in excited states, and separate with diminished kinetic energy (for $r \rightarrow \infty$, curve 1 passes below curve 2; the difference $U_2(\infty) - U_1(\infty)$ is the excitation energy of the atoms).
+
+Because of the large masses of the nuclei their motion is quasi-classical. The problem of determining the probability of the transitions under consideration is therefore of the kind discussed in \S{}52. From the general considerations given there we can say that the transition probability will be mainly determined by the point at which the transition could occur classically. Since the total energy of the system of two atoms (the molecule) is conserved in the transition, the condition for it to be ``classically possible'' is that the effective potential energies should be equal: $U_{J1}(r) = U_{J2}(r)$. On account of the conservation of the total angular momentum of the molecule also, the centrifugal energies are the same in the two states, and so this condition means that the potential energies are equal:
+\[U_1(r) = U_2(r),\tag{90.1}\]
+the angular momentum not being involved at all.
+
+If equation (90.1) has no real roots in the classically accessible region (where $E > U_{J1}, U_{J2}$), the transition probability according to \S{}52\fn{Or else by the point $r = 0$ at which the potential energy becomes infinite.} is expo%
+% Source PDF 363
+\origpage{346}%
+nentially small.\fn{A peculiar situation must occur in the case of a transition involving a molecular term which can arise from two different pairs of atomic states (see the end of \S{}85), i.e.~when the potential energy curve is, as it were, split into two branches with increasing distance. In this case the transition probability is considerably greater; an example is given by A. I. Voronin and E. E. Nikitin, \emph{Optics and Spectroscopy} 25, 450, 1969.} Transitions occur with an appreciable probability only if the potential energy curves intersect in the classically accessible region (as shown in Fig.~30). Then the exponent in formula (52.1) is zero (and this formula is therefore, of course, invalid); accordingly, the transition probability is determined by a non-exponential expression which will be derived below. The condition (90.1) can then be interpreted as follows. If the potential (and total) energies are the same, so are the linear momenta. Hence the condition (90.1) may also be written in the form
+\[r_1 = r_2, \quad p_1 = p_2,\tag{90.2}\]
+where $p$ is the momentum of the relative radial motion of the nuclei, and the suffixes 1 and 2 refer to the two electron states. Thus we can say that the distance between the nuclei and their relative momentum remain unchanged at the instant when the transition occurs (this is called \emph{Franck and Condon's principle}). Physically, this is due to the fact that the electron velocities are large compared with those of the nuclei, and ``during an electron transition'' the nuclei cannot noticeably change their position or velocity.
+
+It is not difficult to establish the selection rules for the transitions in question. First of all, there are two obvious exact rules. The total angular momentum $J$ and the sign of the term (positive or negative; see \S{}86) cannot change in a transition. This follows at once from the fact that the conservation of the total angular momentum and of the behaviour of the wave function under inversion of the coordinate system are exact laws for any (closed) system of particles.
+
+Next, the rule which forbids (for molecules composed of similar atoms) transitions between states of unlike parity is very nearly accurate. For the parity of the state is uniquely determined by the nuclear spin and the sign of the term. The conservation of the sign of the term is an exact law, however, while the nuclear spin is very nearly conserved by virtue of the weakness of its interaction with the electrons.
+
+The requirement that there should be a point of intersection of the potential energy curves means that the terms must be of different symmetry (see \S{}79). Let us consider transitions occurring in the first approximation of perturbation theory; the probability of transitions which occur only in higher approximations is relatively small. First of all, we notice that the terms in the Hamiltonian which lead to the transitions in question are just those which cause the $\Lambda$-doubling of the levels. Among these terms are, firstly, terms representing the spin-orbit interaction. They are the product of two axial vectors, of which one is of spin character (i.e.~is composed of the operators of the electron spins), and the other is of coordinate character; we emphasize,
+% Source PDF 364
+\origpage{347}%
+however, that these vectors are not simply the vectors $\hat{S}$ and $\hat{L}$. Hence they have non-zero matrix elements for transitions in which $S$ and $\Lambda$ change by 0, $\pm 1$. The case where $\Delta S$ and $\Delta \Lambda$ are both zero (and $\Lambda \neq 0$) must be omitted, since the symmetry of the term would then be unchanged in the transition. The transition between two $\Sigma$ terms is possible if one of them is a $\Sigma^+$ term and the other a $\Sigma^-$ term; an axial vector has non-zero matrix elements only for transitions between $\Sigma^+$ and $\Sigma^-$ (see \S{}87).
+
+The term in the Hamiltonian which corresponds to the interaction between the rotation of the molecule and its orbital angular momentum is proportional to $\hat{\mathbf{J}} \cdot \hat{\mathbf{L}}$. Its matrix elements are non-zero for transitions with $\Delta \Lambda = \pm 1$ without change of spin (only the $\zeta$-component of the vector, i.e.~$L_\zeta$, has elements with $\Delta \Lambda = 0$, but $L_\zeta$ is diagonal with respect to the electron states).
+
+As well as the terms we have considered, there is also a perturbation due to the fact that the operator of the kinetic energy of the nuclei (i.e.~the operator of differentiation with respect to the coordinates of the nuclei) acts, not only on the wave function of the nuclei, but also on the electron function, which depends on $r$ as a parameter. The corresponding terms in the Hamiltonian are of the same symmetry as the unperturbed Hamiltonian. Hence they can lead only to transitions between electron terms of like symmetry, the probability of which is negligible in view of the non-intersection of these terms.
+
+Let us go on to the actual calculation of the transition probability. For definiteness, we shall consider a collision of the second kind. According to the general formula (43.1), the required probability is given by the expression
+\[w = \frac{2\pi}{\hbar} \left| \int \chi_{\text{nuc},2}^* V(r) \chi_{\text{nuc},1} \dd r \right|^2,\tag{90.3}\]
+where $\chi_{\text{nuc}} = r \psi_{\text{nuc}}$ ($\psi_{\text{nuc}}$ being the wave function of the radial motion of the nuclei) and $V(r)$ is the perturbing energy; we have taken, as the quantity $\nu_f$ in (43.1), the energy $E$ and integrated with respect to it. The final wave function $\chi_{\text{nuc},2}$ must be normalized by the delta function of energy. The quasi-classical function (47.5), thus normalized, is
+\[\chi_{\text{nuc},2} = \sqrt{\frac{2}{\pi \hbar v_2}} \cos \left\{ \frac{1}{\hbar} \int_{a_2}^r p_2 \dd r - \frac{1}{4} \pi \right\}.\tag{90.4}\]
+The normalizing factor is determined by the rule given at the end of \S{}21. The wave function of the initial state can be written in the form
+\[\chi_{\text{nuc},1} = \frac{2}{\sqrt{v_1}} \cos \left\{ \frac{1}{\hbar} \int_{a_1}^r p_1 \dd r - \frac{1}{4} \pi \right\}.\tag{90.5}\]
+It is normalized so that the current density is unity in each of the two travelling waves into which the stationary wave (90.5) can be resolved; $v_1$ and $v_2$ are the velocities of the relative radial motion of the nuclei. On substituting
+% Source PDF 365
+\origpage{348}%
+these functions in (90.3), we obtain the dimensionless transition probability $w$. It can be regarded as the transition probability for the nuclei to pass twice the point $r = r_0$ (the point of intersection of the levels). It must be borne in mind that the wave function (90.5) corresponds, in a certain sense, to a double passage through this point, since it contains both the incident and the reflected travelling waves.
+
+The matrix element of $V(r)$, calculated with respect to the functions (90.4), (90.5), contains in the integrand a product of cosines, which can be written in terms of the cosines of the sum and difference of the arguments. On integrating near the point $r = r_0$, only the second cosine is important, so that
+\[w = \frac{4}{\hbar^2} \left| \int \cos \left[ \frac{1}{\hbar} \int_{a_1}^r p_1 \dd r - \frac{1}{\hbar} \int_{a_2}^r p_2 \dd r \right] \frac{V(r) \dd r}{\sqrt{(v_1 v_2)}} \right|^2.\]
+The integral rapidly converges as we move away from the point of intersection. Hence we can expand the argument of the cosine in powers of $\xi = r - r_0$ and integrate over $\xi$ from $-\infty$ to $+\infty$ (replacing the slowly varying coefficient of the cosine by its value at $r = r_0$). Bearing in mind that, at the point of intersection, $p_1 = p_2$, we find
+\[\int_{a_1}^r p_1 \dd r - \int_{a_2}^r p_2 \dd r \approx S_0 + \frac{1}{2} \left( \frac{\dd p_1}{\dd r_0} - \frac{\dd p_2}{\dd r_0} \right) \xi^2,\]
+where $S_0$ is the value of the difference of the integrals at the point $r = r_0$. The derivative of the momentum can be expressed in terms of the force $F = -\dd U/\dd r$: differentiating the equation $p_1^2/2\mu + U_1 = p_2^2/2\mu + U_2$ (where $\mu$ is the reduced mass of the nuclei), we have $v_1 \dd p_1/\dd r - v_2 \dd p_2/\dd r = F_1 - F_2$. Thus
+\[\int_{a_1}^r p_1 \dd r - \int_{a_2}^r p_2 \dd r \approx S_0 + \frac{F_1 - F_2}{2v} \xi^2,\]
+where $v$ is the common value of $v_1$ and $v_2$ at the point of intersection. The integration is effected by means of the well-known formula
+\[\int_{-\infty}^{\infty} \cos(\alpha + \beta \xi^2) \dd \xi = \sqrt{\frac{\pi}{\beta}} \cos(\alpha + \frac{1}{4}\pi),\]
+and as a result we have
+\[w = \frac{8\pi V^2}{\hbar v |F_2 - F_1|} \cos^2 \left( \frac{S_0}{\hbar} + \frac{1}{4}\pi \right).\tag{90.6}\]
+The quantity $S_0/\hbar$ is large and varies rapidly with the energy $E$. Hence,
+% Source PDF 366
+\origpage{349}%
+on averaging over even a small interval of energy, the squared cosine can be replaced by its mean value. As a result we obtain the formula
+\[w = 4\pi V^2 / \hbar v |F_2 - F_1|\tag{90.7}\]
+(L. Landau 1932). All the quantities on the right-hand side of the equation are taken at the point of intersection of the potential-energy curves.
+
+In the application to pre-dissociation, we are interested in the probability of the disintegration of the molecule in unit time. In this time, the nuclei in their vibrations pass $2(\omega/2\pi)$ times through the point $r = r_0$. Hence the required pre-dissociation probability is obtained by multiplying $w$ (the probability for a double passage) by $\omega/2\pi$, i.e.~it is
+\[2V^2 \omega / \hbar v |F_2 - F_1|.\tag{90.8}\]
+The following remark must be made concerning these calculations. In speaking of the intersection of terms, we have had in mind the eigenvalues of the ``unperturbed'' Hamiltonian $\hat H_0$ of the electron motion in the molecule; in this, the terms $\hat V$ which lead to the transitions concerned are not taken into account. If we include these terms in the Hamiltonian, the intersection of the terms becomes impossible, and the curves move apart slightly, as shown in Fig.~31. This follows from the results of \S{}79 when regarded from a slightly different point of view.
+\begin{figure}[htbp]
+  \centering\input{figures/fig031}
+  \caption{}\label{fig:31}
+\end{figure}
+Let $U_{J1}(r)$ and $U_{J2}(r)$ be two eigenvalues of the operator $\hat H_0$ (in which $r$ is regarded as a parameter). In the region near the point $r_0$ where the curves $U_{J1}(r)$ and $U_{J2}(r)$ intersect, to determine the eigenvalues $U(r)$ of the perturbed operator $\hat H_0 + \hat V$ we must use the method given in \S{}79, as a result of which we obtain the formula
+\[U_{b,a}(r) = \frac{1}{2}(U_{J1} + U_{J2} + V_{11} + V_{22}) \pm \sqrt{[\tfrac14(U_{J1} - U_{J2} + V_{11} - V_{22})^2 + V_{12}^2]},\]
+% Source PDF 367
+\origpage{350}%
+where all quantities are functions of $r$; the function $U_b(r)$ (with the upper sign in the formula) corresponds to the upper continuous curve ($1' - 2$) in Fig.~31, and $U_a(r)$ to the lower one ($2' - 1$). The matrix elements $V_{11}$ and $V_{22}$ may be included in the definition of the functions $U_{J1}$ and $U_{J2}$ respectively; $V_{12}$ will be denoted by $V(r)$ simply. Then the above formula becomes
+\[U_{b,a}(r) = \frac{1}{2}(U_{J1} + U_{J2}) \pm \frac{1}{2}\sqrt{[(U_{J1} - U_{J2})^2 + 4V^2]}.\tag{90.9}\]
+The interval between the two levels is now
+\[\Delta U = \sqrt{[(U_{J1} - U_{J2})^2 + 4V^2]}.\tag{90.10}\]
+Thus, if there are transitions between the two states ($V \neq 0$), the intersection of the levels disappears. The minimum distance between the curves occurs at $r = r_0$, where $U_{J1} = U_{J2}$:
+\[(\Delta U)_{\min } = 2|V(r_0)|.\tag{90.11}\]
+Near this point, we can expand the difference $U_{J1} - U_{J2}$ in powers of the small difference $\xi = r - r_0$, putting
+\[U_{J1} - U_{J2} = U_1 - U_2 \approx \xi(F_2 - F_1),\]
+where $F = -(\dd V/\dd r)_{r_0}$. Then
+\[\Delta U = \sqrt{[(F_2 - F_1)^2 \xi^2 + 4V^2(r_0)]}.\tag{90.12}\]
+For the validity of formulae (90.11) and (90.12), which have been derived by consideration of only two states, it is necessary that $(\Delta U)_{\min }$ should be small in comparison with the distance of the other terms. For the validity of (90.7) as the transition probability we must satisfy the condition (90.19) below, which in general is a more stringent one. If the latter condition is not satisfied, it is still permissible to consider only two terms, but ordinary perturbation theory is not available for the calculation of the transition probability. In that case, a more general treatment is needed.
+
+If we consider only the neighbourhood of the point of intersection and treat the motion of the nuclei quasi-classically, we can replace the velocity operator of the nuclei in the Hamiltonian of the system by a constant $v$, and the coordinate $r$ by a function of time satisfying the classical equation $\dd r/\dd t = v$, i.e.~$\xi = r - r_0 = vt$. The problem of calculating the transition probability then reduces to that of solving the wave equation for the electron wave functions with a Hamiltonian explicitly dependent on the time:
+\[\ii \hbar\partial\Psi/\partial t = [\hat{H}_0(t) + \hat{V}(t)]\Psi.\tag{90.13}\]
+Let $\psi_a$ and $\psi_b$ be the wave functions of the electron states corresponding to
+% Source PDF 368
+\origpage{351}%
+the curves $a$ and $b$. They are solutions of the equations
+\[(\hat{H}_0 + \hat{V})\psi_{a,b} = U_{a,b}(t)\psi_{a,b},\]
+in which $t$ is a parameter. The solution of equation (90.13) is sought in the form
+\[\Psi = a(t)\psi_a + b(t)\psi_b.\tag{90.14}\]
+If the equation is solved with the boundary condition $a = 1, b = 0$ as $t \rightarrow -\infty$, then $|b(\infty)|^2$ gives the probability that the molecule enters the state $\psi_b$, representing a transition from curve $a$ to curve $b$, as the nuclei pass through the point $r = r_0$. Similarly, $|a(\infty)|^2 = 1 - |b(\infty)|^2$ is the probability that the molecule remains on the curve $a$. A transition from curve $a$ to curve $b$ in a twofold passage through the point $r_0$ (as the nuclei approach and then recede) can occur in two ways: $a \rightarrow b \rightarrow b$ (with the transition $1 \rightarrow 1'$ as they approach and the molecule remaining on the curve $1'2$ as they recede), or $a \rightarrow a \rightarrow b$ (with $1 \rightarrow 2'$ as they approach and $2' \rightarrow 2$ as they recede). Hence the required probability for such a transition is
+\[w = 2|b(\infty)|^2[1 - |b(\infty)|^2],\tag{90.15}\]
+where we have used the fact that the transition probability in a passage through the point $r = r_0$ is of course independent of the direction of motion.
+
+The value of $b(\infty)$ can be found by the method described in \S{}53, without making direct use of (90.13).\fn{In \S{}53 the process was assumed to be entirely adiabatic, and accordingly its probability was found to be exponentially small. In the present case, however, this condition may be violated when the nuclei are in the immediate neighbourhood of the point $r_0$, if their velocity $v$ is not sufficiently small. However, it is clear from the analysis in \S{}52 and 53 that only the adiabaticity for large $|t|$, and the possibility of considering just two levels in the system, are important as regards the applicability of the method itself.} To do so, we note that the curves of $U_a(t)$ and $U_b(t)$ intersect at the imaginary points
+\[t_0^{(\pm)} = \pm \ii  \frac{2|V|}{|F_2 - F_1|v} \equiv \pm \ii \tau_0.\tag{90.16}\]
+For large negative $t$, the coefficient $a(t)$ in (90.14) has a form that is ``quasi-classical with respect to time'':
+\[a(t) = \exp \left\{ -\frac{1}{\hbar} \int_{-\infty}^t U_a(t) \dd t \right\}.\]
+Let us now move from the left half of the real axis in the plane of the complex variable $t$ to the right half along a contour on which the ``quasi-classicality''
+% Source PDF 369
+\origpage{352}%
+condition is always satisfied; since $U_a < U_b$, the path used must be in the upper half-plane, passing round the point $t_0^{(+)}$ (cf.~\S{}53). The function $a(t)$ then becomes $b(t)$, with
+\[\begin{aligned} |b(\infty)|^2 &= \exp \left\{ \frac{2}{\hbar} \operatorname{im} \left[ \int_{t_1}^{\ii\tau_0} U_a(t) \dd t + \int_{\ii\tau_0}^{t_1} U_b(t) \dd t \right] \right\} \\ &= \exp \left\{ -\frac{2}{\hbar} \operatorname{im} \int_{t_1}^{\ii\tau_0} \Delta U \dd t \right\}, \end{aligned}\]
+where $t_1$ may be taken to be any point on the real axis, for instance $t_1 = 0$. According to (90.12) we have
+\[\Delta U = \sqrt{[(F_2 - F_1)^2 v^2 t^2 + 4V^2]},\tag{90.17}\]
+and the required integral, with the substitution $t = \ii\tau$, becomes
+\[\ii \int_0^{\tau_0} \sqrt{4V^2 - (F_2 - F_1)^2 v^2 \tau^2} \dd \tau = \ii  \frac{\pi V^2}{v|F_2 - F_1|}.\]
+Thus we have the following final expression for the transition probability:
+\[w = 2 \exp \left( -\frac{2\pi V^2}{\hbar v|F_2 - F_1|} \right) \left[ 1 - \exp \left( -\frac{2\pi V^2}{\hbar v|F_2 - F_1|} \right) \right]\tag{90.18}\]
+(C. Zener 1932). We see that the transition probability becomes small in two limiting cases. For $V^2 \gg \hbar v|F_2 - F_1|$ it is exponentially small (the adiabatic case), and for
+\[V^2 \ll \hbar v|F_2 - F_1|\tag{90.19}\]
+formula (90.18) becomes (90.7). From (90.17) we see that $\tau \sim |V|/|F_2 - F_1|v$ is the ``passage time'' for the nuclei through the point of intersection; the corresponding frequency $\omega_\tau \sim 1/\tau$. Hence the attainment of the two limiting cases mentioned is determined by the relation between $\hbar\omega_\tau$ and the characteristic energy $|V|$ of the problem.
+
+Finally, let us consider the phenomenon, akin to pre-dissociation, of what are called \emph{perturbations} in the spectra of diatomic molecules. If two discrete molecular levels $E_1$ and $E_2$ corresponding to two intersecting electron terms are close together, the possibility of a transition between the two electron states results in a displacement of the levels. According to the general
+% Source PDF 370
+\origpage{353}%
+formula (79.4) of perturbation theory, we have for the displaced levels the expression
+\[\frac{1}{2}(E_1 + E_2) \pm \sqrt{[\frac{1}{4}(E_1 - E_2)^2 + |V_{12,\mathrm{nuc}}|^2]},\tag{90.20}\]
+where $V_{12,\mathrm{nuc}}$ is the matrix element of the perturbation for the transition between the molecular states 1 and 2; the matrix elements $V_{11,\mathrm{nuc}}$ and $V_{22,\mathrm{nuc}}$ must, of course, be included in $E_1$ and $E_2$. From this formula we see that the two levels are moved apart, being displaced in opposite directions (the higher level is raised and the other lowered). The amount of the displacement is the greater, the smaller the difference $|E_1 - E_2|$.
+
+The matrix element $V_{12,\mathrm{nuc}}$ is calculated in exactly the same way as for determining the probability of a collision of the second kind. The only difference is that the wave functions $\chi_{\mathrm{nuc},1}$ and $\chi_{\mathrm{nuc},2}$ belong to the discrete spectrum, and hence must be normalized to unity. According to (48.3) we have
+\[\chi_{\mathrm{nuc},1} = \sqrt{\frac{2\omega_1}{\pi v_1}} \cos \left[ \frac{1}{\hbar} \int_{a_1}^r p_1 \dd r - \frac{1}{4}\pi \right],\]
+and similarly for $\chi_{\mathrm{nuc},2}$. A comparison with formulae (90.3) to (90.5) shows that the matrix element $V_{12,\mathrm{nuc}}$ here considered is related to the transition probability $w$ for a twofold passage through the point of intersection by
+\[|V_{12,\mathrm{nuc}}|^2 = w(\hbar\omega_1/2\pi)(\hbar\omega_2/2\pi).\tag{90.21}\]
+\problems
+
+\problem Determine the total cross-section for collisions of the second kind, as a function of the kinetic energy $E$ of the colliding atoms, for transitions pertaining to the spin-orbit interaction (L. D. Landau 1932).
+
+\solution On account of the quasi-classical motion of the nuclei, we can introduce the concept of the \emph{impact parameter} $\rho$ (the distance at which the nuclei would pass if there were no interaction between them) and define the cross-section $\dd \sigma$ as the product of the ``target area'' $2\pi\rho \dd \rho$ and the transition probability $w(\rho)$ per collision (cf.~\emph{Mechanics}, \S{}18). The total cross-section $\sigma$ is obtained by integrating with respect to $\rho$.
+
+For spin-orbit interaction, the matrix element $V(r)$ is independent of the angular momentum $M$ of the colliding atoms. We write the velocity $v$ at the point $r = r_0$, where the curves intersect, in the form
+\[v = \sqrt{(2/\mu)(E - U - M^2/2\mu r_0^2)} = \sqrt{(2/\mu)(E - U - \rho^2 E/r_0^2)}.\]
+Here $U$ is the common value of $U_1$ and $U_2$ at the point of intersection, $\mu$ is the reduced mass of the atoms, and the angular momentum $M = \mu\rho v_\infty$, where $v_\infty$ is the relative velocity of the atoms at infinity. The zero of energy is chosen so that the interaction energy of the atoms in the initial state is zero at infinity; then $E = \frac{1}{2}\mu v_\infty^2$. Substituting this expression in (90.7), we find
+\[\dd \sigma = 2\pi\rho \dd \rho \cdot w = \frac{8\pi^2 V^2}{\hbar|F_2 - F_1|} \frac{\rho \dd \rho}{\sqrt{[2(E - U - \rho^2 E/r_0^2)/\mu]}}.\]
+
+% Source PDF 371
+\origpage{354}%
+The integration with respect to $\rho$ must be taken from zero up to the value for which the velocity $v$ vanishes. As a result we have
+\[\sigma = \frac{4\sqrt{2\mu}\,\pi^2 V^2 r_0^2}{\hbar|F_2 - F_1|} \frac{\sqrt{E-U}}{E}.\]
+\problem The same as Problem 1, but for transitions pertaining to the interaction between the rotation of the molecule and its orbital angular momentum (L. D. Landau 1932).
+
+\solution The matrix element $V$ is of the form $V(r) = MD/\mu r^2$, where $D(r)$ is the matrix element of the electron orbital angular momentum. By the same method as in Problem 1 we obtain
+\[\sigma = \frac{16\sqrt{2}\pi^2 D^2}{3\hbar\sqrt{\mu}|F_2 - F_1|} \frac{(E-U)^{3/2}}{E}.\]
+\problem Determine the transition probability for energies $E$ close to the value $U_J$ of the potential energy at the point of intersection.
+
+\solution For small values of $E - U_J$, formula (90.7) is inapplicable, since the velocity $v$ of the nuclei cannot be regarded as constant near the point of intersection, and hence it cannot be taken outside the integral as it was in deriving (90.7).
+
+Near the point of intersection we replace the curves of $U_{J1}$, $U_{J2}$ by the straight lines
+\[U_{J1} = U_J - F_{J1}\xi, \quad U_{J2} = U_J - F_{J2}\xi, \quad \xi = r - r_0.\]
+The wave functions $\chi_{\mathrm{nuc},1}$ and $\chi_{\mathrm{nuc},2}$ in this region are wave functions of one-dimensional motion in a homogeneous field (\S{}24). The calculations are conveniently effected by means of wave functions in the momentum representation. The wave function normalized by the delta function of energy is of the form (see \S{}24, Problem)
+\[a_2 = \frac{1}{\sqrt{(2\pi\hbar|F_{J2}|)}} \exp \left[ \frac{\ii}{\hbar F_{J2}} [(E - U_J)p - p^3/6\mu] \right],\]
+while the wave function normalized to unit current density in the incident and reflected waves is obtained by multiplying by $\sqrt{(2\pi\hbar)}$:
+\[a_1 = \frac{1}{\sqrt{|F_{J1}|}} \exp \left[ \frac{\ii}{\hbar F_{J1}} [(E - U_J)p - p^3/6\mu] \right].\]
+On integrating, the perturbing energy (matrix element) $V$ may again be taken outside the integral, replacing it by its value at the point of intersection;
+\[w = \frac{2\pi}{\hbar} \left| V \int_{-\infty}^{\infty} a_1 a_2^* \dd p \right|^2.\]
+As a result we obtain
+\[w = \frac{4\pi V^2 (2\mu)^{2/3}}{\hbar^{4/3} (F_{J1} F_{J2})^{1/3} (F_{J2} - F_{J1})^{2/3}} \Phi^2 \left[ -(E - U_J) \left( \frac{2\mu}{\hbar^2} \right)^{1/3} \left( \frac{1}{F_{J2}} - \frac{1}{F_{J1}} \right)^{2/3} \right],\]
+where $\Phi(\xi)$ is the Airy function (see \S{}b of the Mathematical Appendices). For large $E - U_J$, this formula reduces to (90.7).
+
+\problem Determine the probability of charge exchange in a distant slow (relative velocity $v \ll 1$) collision between a hydrogen atom and a hydrogen ion (proton) (O. B. Firsov 1951).\fn{In this problem, atomic units are used.}
+
+\solution We shall regard the system $H + H^+$ as a molecular hydrogen ion (see \S{}81, Problem). Charge exchange consists in the transfer of the electron from a state $\psi_1$ localized
+% Source PDF 372
+\origpage{355}%
+at the first nucleus to a state $\psi_2$ near the second nucleus. These are not stationary states, even when the nuclei are at rest. The stationary states are
+\[\psi_{g,u} = \frac{1}{\sqrt{2}}(\psi_1 \pm \psi_2).\]
+Their energies are $U_{g,u}(R)$ as functions of the distance $R$ between the nuclei. When the nuclei are in a given slow motion (which we regard as classical), these energies are slowly varying functions of the time, and the time dependence of the wave functions is given by the factors ``quasi-classical with respect to time''
+\[\exp(-\ii \int U_{g,u}(t) \dd t);\]
+cf.~\S{}53. The superposition of the two states that is equal to $\psi_1$ when $t = -\infty$ is
+\[\Psi = \frac{1}{\sqrt{2}} \left[ \psi_g \exp\left(-\ii \int_{-\infty}^t U_g \dd t\right) + \psi_u \exp\left(-\ii \int_{-\infty}^t U_u \dd t\right) \right].\]
+When $t \rightarrow \infty$, this function is a linear combination, of the form $c_1 \psi_1 + c_2 \psi_2$, and the probability of charge exchange is $w = |c_2|^2$. A simple calculation gives
+\[w = \sin^2 \eta, \quad \eta = \frac{1}{2} \int_{-\infty}^{\infty} (U_u - U_g) \dd t.\]
+In a collision with large impact parameters $\rho$ (which are important at a sufficiently low velocity $v$), the motion of the nuclei may be assumed to take place in a straight line, with $R = \sqrt{(\rho^2 + v^2t^2)}$. The difference $U_u - U_g$ for $R \gg 1$ is given by formula (4) in \S{}81, Problem. Then
+\[\eta = \frac{4}{v} \int_\rho^\infty \frac{R^2 \e^{-R-1}}{\sqrt{(R^2 - \rho^2)}} \dd R.\]
+For $\rho \gg 1$, the important range of values of $R$ in the integral is that near the lower limit; putting $R = \rho(1+x)$, we obtain
+\[\begin{aligned} \eta &\approx \frac{2\sqrt{2}}{\e v} \rho^2 \e^{-\rho} \int_0^\infty \frac{\e^{-\rho x}}{\sqrt{x}} \dd x \\ &= \frac{2\sqrt{2\pi}}{\e v} \rho^{3/2} \e^{-\rho}. \end{aligned}\]

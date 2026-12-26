@@ -98,12 +98,12 @@
 \renewcommand*\l@section[2]{%
   \begingroup
   \def\numberline##1{\hb@xt@\@tempdima{\S##1.\hfil}}%
-  \@dottedtocline{1}{3.55em}{3.65em}{#1}{#2}%
+  \@dottedtocline{1}{4.2em}{3.2em}{#1}{#2}%
   \endgroup}
 \let\bookchapterentry\l@chapter
 \renewcommand*\l@chapter[2]{%
   \begingroup
-  \def\numberline##1{\hb@xt@3.55em{##1.\hfil}}%
+  \def\numberline##1{\hb@xt@4.2em{##1.\hfil}}%
   \bookchapterentry{#1}{#2}%
   \endgroup}
 \makeatother
@@ -179,4 +179,4 @@
 \pgfmathsetseed{731}
 \hypersetup{pdftitle={Quantum Mechanics (Non-relativistic Theory), Volume 3},pdfauthor={L. D. Landau and E. M. Lifshitz}}
 \newcommand{\frontchapter}[1]{\chapter*{#1}\markboth{#1}{#1}\addcontentsline{toc}{chapter}{#1}}
-\begin{document}\pagestyle{empty}\centering\input{figures/fig052}\newpage\centering\input{figures/fig053}\newpage\centering\input{figures/fig054}\newpage\end{document}
+\begin{document}\pagestyle{empty}\centering\input{figures/fig043}\newpage\end{document}

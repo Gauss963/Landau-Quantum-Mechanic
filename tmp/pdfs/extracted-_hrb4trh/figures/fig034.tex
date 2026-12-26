@@ -1,0 +1,20 @@
+\begin{tikzpicture}[mechanics]
+\foreach \a/\b in {-.39/.50,.61/.42,-.89/0,.89/0,-.61/-.42,.39/-.50}{\symplane{\a,\b}{1.22}}
+\sympole{3}{2.14}
+\node at (0,-2.86) {$C_{3v}$};
+\begin{scope}[xshift=3.02cm]
+\foreach \a/\b in {-.36/.52,.36/.52,.70/.34,-.92/0,.92/0,-.70/-.34,.36/-.52,-.36/-.52}{\symplane{\a,\b}{1.63}}
+\sympole{4}{2.53}
+\node at (0,-2.86) {$C_{4v}$};
+\end{scope}
+\begin{scope}[xshift=6.04cm]
+\sympole{3}{2.14}
+\symrod{1.18}{0}\symrod{.78}{.65}\symrod{.40}{-.65}
+\node at (0,-2.86) {$D_3$};
+\end{scope}
+\begin{scope}[xshift=9.34cm]
+\sympole{4}{2.43}
+\symrod{1.18}{0}\symrod{.52}{.68}\symrod{.52}{-.68}\symrod{1.70}{.68}
+\node at (0,-2.86) {$D_4$};
+\end{scope}
+\end{tikzpicture}%

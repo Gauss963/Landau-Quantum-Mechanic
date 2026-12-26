@@ -1,0 +1,630 @@
+% Source PDF 150
+\chapter{Perturbation Theory}
+\origpage{133}%
+\section{Perturbations independent of time}
+
+\lead{The} exact solution of Schrödinger's equation can be found only in a comparatively small number of the simplest cases. The majority of problems in quantum mechanics lead to equations which are too complex to be solved exactly. Often, however, quantities of different orders of magnitude appear in the conditions of the problem; among them there may be small quantities such that, when they are neglected, the problem is so much simplified that its exact solution becomes possible. In such cases, the first step in solving the physical problem concerned is to solve exactly the simplified problem, and the second step is to calculate approximately the errors due to the small terms that have been neglected in the simplified problem. There is a general method of calculating these errors; it is called \emph{perturbation theory}.
+
+Let us suppose that the Hamiltonian of a given physical system is of the form
+\[\hat{H} = \hat{H}_0 + \hat{V},\]
+where $\hat{V}$ is a small correction (or \emph{perturbation}) to the \emph{unperturbed} operator $\hat{H}_0$. In \S{}\S{}38, 39 we shall consider perturbations $\hat{V}$ which do not depend explicitly on time (the same is assumed regarding $\hat{H}_0$ also). The conditions which are necessary for it to be permissible to regard the operator $\hat{V}$ as ``small'' compared with the operator $\hat{H}$ will be derived below.
+
+The problem of perturbation theory for a discrete spectrum can be formulated as follows. It is assumed that the eigenfunctions $\psi_n^{(0)}$ and eigenvalues $E_n^{(0)}$ of the discrete spectrum of the unperturbed operator $\hat{H}_0$ are known, i.e.~the exact solutions of the equation
+\[\hat{H}_0 \psi^{(0)} = E^{(0)} \psi^{(0)}\tag{38.1}\]
+are known. It is desired to find approximate solutions of the equation
+\[\hat{H} \psi = (\hat{H}_0 + \hat{V}) \psi = E \psi,\tag{38.2}\]
+i.e.~approximate expressions for the eigenfunctions $\psi_n$ and eigenvalues $E_n$ of the perturbed operator $\hat{H}$.
+
+In this section we shall assume that no eigenvalue of the operator $\hat{H}_0$ is degenerate. Moreover, to simplify our results, we shall at first suppose that there is only a discrete spectrum of energy levels.
+
+The calculations are conveniently performed in matrix form throughout.
+
+% Source PDF 151
+\origpage{134}%
+To do this, we expand the required function $\psi$ in terms of the functions $\psi_n^{(0)}$:
+\[\psi = \sum_m c_m \psi_m^{(0)}.\tag{38.3}\]
+Substituting this expansion in (38.2) we obtain
+\[\sum_m c_m (E_m^{(0)} + \hat{V}) \psi_m^{(0)} = \sum_m c_m E \psi_m^{(0)};\]
+multiplying both sides of this equation by $\psi_k^{(0)*}$ and integrating, we find
+\[(E - E_k^{(0)}) c_k = \sum_m V_{km} c_m.\tag{38.4}\]
+Here we have introduced the matrix $V_{km}$ of the perturbation operator $\hat{V}$, defined with respect to the unperturbed functions $\psi_m^{(0)}$:
+\[V_{km} = \int \psi_k^{(0)*} \hat{V} \psi_m^{(0)} \dd q.\tag{38.5}\]
+We shall seek the values of the coefficients $c_m$ and the energy $E$ in the form of series
+\[E = E^{(0)} + E^{(1)} + E^{(2)} + \dots, \quad c_m = c_m^{(0)} + c_m^{(1)} + c_m^{(2)} + \dots,\]
+where the quantities $E^{(1)}$ and $c_m^{(1)}$ are of the same order of smallness as the perturbation $\hat{V}$, the quantities $E^{(2)}$ and $c_m^{(2)}$ are of the second order of smallness, and so on.
+
+Let us determine the corrections to the $n$th eigenvalue and eigenfunction, putting accordingly $c_n^{(0)} = 1$, $c_m^{(0)} = 0$ for $m \neq n$. To find the first approximation, we substitute in equation (38.4) $E = E_n^{(0)} + E_n^{(1)}$, $c_k = c_k^{(0)} + c_k^{(1)}$, and retain only terms of the first order. The equation with $k = n$ gives
+\[E_n^{(1)} = V_{nn} = \int \psi_n^{(0)*} \hat{V} \psi_n^{(0)} \dd q.\tag{38.6}\]
+Thus the first-order correction to the eigenvalue $E_n^{(0)}$ is equal to the mean value of the perturbation in the state $\psi_n^{(0)}$.
+
+The equation (38.4) with $k \neq n$ gives
+\[c_k^{(1)} = V_{kn} / (E_n^{(0)} - E_k^{(0)}) \text{ for } k \neq n,\tag{38.7}\]
+while $c_n^{(1)}$ remains arbitrary; it must be chosen so that the function $\psi_n = \psi_n^{(0)} + \psi_n^{(1)}$ is normalized up to and including terms of the first order. For this we must put $c_n^{(1)} = 0$. For the functions
+\[\psi_n^{(1)} = \sum_m' \frac{V_{mn}}{E_n^{(0)} - E_m^{(0)}} \psi_m^{(0)}\tag{38.8}\]
+(the prime means that the term with $m = n$ is omitted from the sum) are orthogonal to $\psi_n^{(0)}$, and hence the integral of $|\psi_n^{(0)} + \psi_n^{(1)}|^2$ differs from unity only by a quantity of the second order of smallness.
+
+% Source PDF 152
+\origpage{135}%
+Formula (38.8) determines the correction to the wave functions in the first approximation. Incidentally, we see from this formula the condition for the applicability of the above method. This condition is that the inequality
+\[|V_{mn}| \ll |E_n^{(0)} - E_m^{(0)}|\tag{38.9}\]
+must hold, i.e.~the matrix elements of the perturbation must be small compared with the corresponding differences between the unperturbed energy levels.
+
+Next, let us determine the correction to the eigenvalue $E_n^{(0)}$ in the second approximation. To do this, we substitute in (38.4) $E = E_n^{(0)} + E_n^{(1)} + E_n^{(2)}$, $c_k = c_k^{(0)} + c_k^{(1)} + c_k^{(2)}$, and examine the terms of the second order of smallness. The equation with $k = n$ gives
+\[E_n^{(2)} c_n^{(0)} = \sum_m' V_{nm} c_m^{(1)},\]
+whence
+\[E_n^{(2)} = \sum_m' \frac{|V_{mn}|^2}{E_n^{(0)} - E_m^{(0)}}\tag{38.10}\]
+(we have substituted $c_m^{(1)}$ from (38.7), and used the fact that, since the operator $\hat{V}$ is Hermitian, $V_{mn} = V_{nm}^*$).
+
+We notice that the correction in the second approximation to the energy of the normal state is always negative; for, since $E_n^{(0)}$ then corresponds to the lowest value of the energy, all the terms in the sum (38.10) are negative.
+
+The further approximations can be calculated in a similar manner.
+
+The results obtained can be generalized at once to the case where the operator $\hat{H}_0$ has also a continuous spectrum (but the perturbation is applied, as before, to a state of the discrete spectrum). To do so, we need only add to the sums over the discrete spectrum the corresponding integrals over the continuous spectrum. We shall distinguish the various states of the continuous spectrum by the suffix $\nu$, which takes a continuous range of values; by $\nu$ we conventionally understand an assembly of values of quantities sufficient for a complete description of the state (if the states of the continuous spectrum are degenerate, which is almost always the case, the value of the energy alone does not suffice to determine the state).\fn{Here the wave functions $\psi_\nu^{(0)}$ must be normalized by delta functions of the quantities $\nu$.} Then, for instance, we must write instead of (38.8)
+\[\psi_n^{(1)} = \sum_m' \frac{V_{mn}}{E_n^{(0)} - E_m^{(0)}} \psi_m^{(0)} + \int \frac{V_{\nu n}}{E_n^{(0)} - E_\nu^{(0)}} \psi_\nu^{(0)} \dd \nu,\tag{38.11}\]
+and similarly for the other formulae.
+
+It is useful to note also the formula for the perturbed value of the matrix element of a physical quantity $f$, calculated as far as terms of the first order by using the functions $\psi_n = \psi_n^{(0)} + \psi_n^{(1)}$, with $\psi_n^{(1)}$ given by (38.8). The
+% Source PDF 153
+\origpage{136}%
+following expression is easily obtained:
+\[f_{nm} = f_{nm}^{(0)} + \sum_k' \frac{V_{nk} f_{km}^{(0)}}{E_n^{(0)} - E_k^{(0)}} + \sum_k' \frac{V_{km} f_{nk}^{(0)}}{E_m^{(0)} - E_k^{(0)}}.\tag{38.12}\]
+In the first sum $k \neq n$, while in the second $k \neq m$.
+
+\problems
+
+\problem Determine the correction $\psi_n^{(2)}$ in the second approximation to the eigenfunctions.
+
+\solution The coefficients $c_k^{(2)}$ ($k \neq n$) are calculated from equations (38.4) with $k \neq n$, written out up to terms of the second order, and the coefficient $c_n^{(2)}$ is chosen so that the function $\psi_n = \psi_n^{(0)} + \psi_n^{(1)} + \psi_n^{(2)}$ is normalized up to terms of the second order. As a result we find
+\[\psi_n^{(2)} = \sum_m' \sum_k' \frac{V_{mk} V_{kn}}{\hbar^2 \omega_{nk} \omega_{nm}} \psi_m^{(0)} - \sum_m' \frac{V_{nn} V_{mn}}{\hbar^2 \omega_{nm}^2} \psi_m^{(0)} - \frac{1}{2} \psi_n^{(0)} \sum_m' \frac{|V_{mn}|^2}{\hbar^2 \omega_{nm}^2},\]
+where we have introduced the frequencies
+\[\omega_{nm} = (E_n^{(0)} - E_m^{(0)})/\hbar.\]
+\problem Determine the correction in the third approximation to the eigenvalues of the energy.
+
+\solution Writing out the terms of the third order of smallness in equation (38.4) with $k = n$, we obtain
+\[E_n^{(3)} = \sum_k' \sum_m' \frac{V_{nm} V_{mk} V_{kn}}{\hbar^2 \omega_{mn} \omega_{kn}} - V_{nn} \sum_m' \frac{|V_{nm}|^2}{\hbar^2 \omega_{mn}^2}.\]
+\problem Determine the energy levels of an anharmonic linear oscillator whose Hamiltonian is
+\[\hat{H} = \frac{1}{2} \hat{p}^2 / m + \frac{1}{2} m x^2 \omega^2 + \alpha x^3 + \beta x^4.\]
+\solution The matrix elements of $x^3$ and $x^4$ can be obtained directly according to the rule of matrix multiplication, using the expression (23.4) for the matrix elements of $x$. We find for the matrix elements of $x^3$ that are not zero
+\[(x^3)_{n-3,n}=(x^3)_{n,n-3}=(\hbar/m\omega)^{3/2}\sqrt{\tfrac18 n(n-1)(n-2)},\]
+\[(x^3)_{n-1,n}=(x^3)_{n,n-1}=(\hbar/m\omega)^{3/2}\sqrt{9n^3/8}.\]
+The diagonal elements in this matrix vanish, so that the correction in the first approximation due to the term $\alpha x^3$ in the Hamiltonian (regarded as a perturbation of the harmonic oscillator) is zero. The correction in the second approximation due to this term is of the same order as that in the first approximation due to the term $\beta x^4$. The diagonal matrix elements of $x^4$ are
+\[(x^4)_{n,n} = (\hbar/m\omega)^2 \cdot \frac{3}{4}(2n^2 + 2n + 1).\]
+Using the general formulae (38.6) and (38.10), we find the following approximate expression for the energy levels of the anharmonic oscillator:
+\[E_n = \hbar\omega(n+\frac{1}{2}) - \frac{15}{4} \frac{\alpha^2}{\hbar\omega} \left( \frac{\hbar}{m\omega} \right)^3 \left( n^2 + n + \frac{11}{30} \right) + \frac{3}{2} \beta \left( \frac{\hbar}{m\omega} \right)^2 (n^2 + n + \frac{1}{2}).\]
+
+% Source PDF 154
+\origpage{137}%
+\problem A spherical potential well with infinitely high walls is subjected to a small deformation (without change of volume) which gives it the form of a slightly prolate or oblate spheroid with semi-axes $a = b$ and $c$. Find the splitting of the energy levels of a particle in the deformed well (A. B. Migdal 1959).
+
+\solution The equation of the well boundary is
+\[\frac{x^2 + y^2}{a^2} + \frac{z^2}{c^2} = 1,\]
+and by the change of variables $x \rightarrow ax/R$, $y \rightarrow ay/R$, $z \rightarrow cz/R$ it is converted into $x^2 + y^2 + z^2 = R^2$, the equation of a sphere with radius $R$. The same change of variables converts the Hamiltonian of the particle, $\hat{H} = \hat{\mathbf{p}}^2/2M = -\hbar^2\Delta/2M$ (where $M$ is the mass of the particle and the energy is measured from the bottom of the well) into $\hat{H} = \hat{H}_0 + \hat{V}$, where
+\[\hat{H}_0 = -\hbar^2\Delta/2M,\]
+\[\hat{V} = -\frac{\hbar^2}{2M} \left[ \left( \frac{R^2}{a^2} - 1 \right) \left( \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} \right) + \left( \frac{R^2}{c^2} - 1 \right) \frac{\partial^2}{\partial z^2} \right].\]
+Thus the problem of motion in an ellipsoidal well reduces to that of motion in a spherical well. If the ellipsoid is almost a sphere of radius $R = (a^2 c)^{1/3}$, $\hat{V}$ may be regarded as a small perturbation. If the ellipsoidality $\beta$ ($|\beta| \ll 1$) is defined by
+\[a\approx R(1-\tfrac13\beta),\quad c\approx R(1+\tfrac23\beta),\]
+the perturbation operator may be written
+\[\hat{V} = (\beta/3M)(\hat{\mathbf{p}}^2 - 3\hat{p}_z^2).\]
+In the first order of perturbation theory, the change in the energy levels of the particle from their values in the spherical well is
+\[\begin{aligned} \Delta E_{nlm} &= E_{nlm} - E_{nl}^{(0)} \\ &= \langle nlm | V | nlm \rangle, \end{aligned}\]
+where $l$ and $m$ are the angular momentum of the particle and its component along the axis of the spheroid; $n$ numbers the levels in the spherical well for a given $l$, which are independent of $m$. Since $\hat{\mathbf{p}}^2 - 3\hat{p}_z^2$ is the $zz$-component of an irreducible tensor, $\delta_{ik} \hat{\mathbf{p}}^2 - 3\hat{p}_i \hat{p}_k$, with zero trace, we find from (107.2) and (107.6) that the matrix element $\langle nlm | V | nlm \rangle$ is proportional to
+\[(-1)^m \begin{pmatrix} l & 2 & l \\ -m & 0 & m \end{pmatrix},\]
+and therefore
+\[\langle nlm | V | nlm \rangle = \left( 1 - \frac{3m^2}{l(l+1)} \right) \langle nl0 | V | nl0 \rangle.\]
+A table of 3$j$-symbols is given in \S{}106.
+
+Next,
+\[\begin{aligned} \langle nl0 | V | nl0 \rangle &= \frac{2}{3} \beta E_{nl}^{(0)} + \beta \frac{\hbar^2}{M} \langle nl0 \left| \frac{\partial^2}{\partial z^2} \right| nl0\rangle \\ &= \frac{2}{3} \beta E_{nl}^{(0)} - \beta \frac{\hbar^2}{M} \int \langle nl0 \left| \frac{\partial \psi_{nl0}}{\partial z} \right|^2 r^2 \dd r \dd o; \end{aligned}\]
+in the first term we have used Schrödinger's equation $\hat{H}_0 \psi_{nlm} = E_{nl}^{(0)} \psi_{nlm}$ for a spherical well,
+% Source PDF 155
+\origpage{138}%
+and in the second term integrated by parts. With $Y_{l0}$ in the form (28.11), we find the derivative of $\psi_{nls} = R_{nl}(r) Y_{ls}(\theta, \phi)$ to be
+\[\begin{aligned} \frac{\partial}{\partial z} \psi_{nl0} &= \left( \cos \theta \frac{\partial}{\partial r} - \frac{\sin \theta}{r} \frac{\partial}{\partial \theta} \right) \psi_{nl0} \\ &= - \frac{\ii(l+1)}{[4(l+1)^2 - 1]^{1/2}} \left( R_{nl}' - \frac{l}{r} R_{nl} \right) Y_{l-1, 0} \\ &\quad + \frac{\ii l}{[4l^2 - 1]^{1/2}} \left( R_{nl}' + \frac{l+1}{r} R_{nl} \right) Y_{l-1, 0}. \end{aligned}\]
+The radial integrals are calculated by means of the formulae
+\[\begin{aligned} \int_0^\infty R_{nl} R_{nl}' r \, \dd r &= -\frac{1}{2} \int_0^\infty R_{nl}^2 \, \dd r, \\ \int_0^\infty R_{nl}^{\prime 2} r^2 \, \dd r &= \frac{2M}{\hbar^2} E_{nl}^{(0)} - l(l+1) \int_0^\infty R_{nl}^2 \, \dd r, \end{aligned}\]
+which are derived by integrating by parts and using the radial Schrödinger's equation (33.3)
+\[R_{nl}'' + \frac{2}{r} R_{nl}' - \frac{l(l+1)}{r^2} R_{nl} = -\frac{2M}{\hbar^2} E_{nl}^{(0)}.\]
+The terms containing integrals of $R_{nl}^2$ cancel, and the final result is
+\[\Delta E_{nlm} = 4\beta \frac{l(l+1)}{(2l-1)(2l+3)} \left[ \frac{m^2}{l(l+1)} - \frac{1}{3} \right] E_{nl}^{(0)}.\]
+Note that
+\[\frac{1}{2l+1} \sum_{m=-l}^l E_{nlm} = E_{nl}^{(0)},\]
+i.e.~the ``centre of gravity'' of the multiplet is not shifted.
+
+\section{The secular equation}
+
+Let us now turn to the case where the unperturbed operator $\hat{H}_0$ has degenerate eigenvalues. We denote by $\psi_n^{(0)}, \psi_{n'}^{(0)}, \dots$ the eigenfunctions belonging to the same eigenvalue $E_n^{(0)}$ of the energy. The choice of these functions is, as we know, not unique; instead of them we can choose any $s$ (where $s$ is the degree of degeneracy of the level $E_n^{(0)}$) independent linear combinations of these functions. The choice ceases to be arbitrary, however, if we subject the wave functions to the requirement that the change in them under the action of the small applied perturbation should be small.
+
+At present we shall understand by $\psi_n^{(0)}, \psi_{n'}^{(0)}, \dots$ some arbitrarily selected unperturbed eigenfunctions. The correct functions in the zeroth approximation are linear combinations of the form
+\[c_n^{(0)} \psi_n^{(0)} + c_{n'}^{(0)} \psi_{n'}^{(0)} + \dots\]
+% Source PDF 156
+\origpage{139}%
+The coefficients in these combinations are determined, together with the corrections in the first approximation to the eigenvalues, as follows.
+
+We write out equations (38.4) with $k = n, n', \dots$, and substitute in them, in the first approximation, $E = E_n^{(0)} + E^{(1)}$; for the quantities $c_k$ it suffices to take the zero-order values $c_n = c_n^{(0)}$, $c_{n'} = c_{n'}^{(0)}, \dots$; $c_m = 0$ for $m \neq n, n', \dots$. We then obtain
+\[E^{(1)}c_n^{(0)} = \sum_{n'} V_{nn'} c_{n'}^{(0)}\]
+or
+\[\sum_{n'} (V_{nn'} - E^{(1)}\delta_{nn'}) c_{n'}^{(0)} = 0,\tag{39.1}\]
+where $n, n'$ take all values denumerating states belonging to the given unperturbed eigenvalue $E_n^{(0)}$. This system of homogeneous linear equations for the quantities $c_n^{(0)}$ has solutions which are not all zero if the determinant of the coefficients of the unknowns vanishes. Thus we obtain the equation
+\[|V_{nn'} - E^{(1)}\delta_{nn'}| = 0.\tag{39.2}\]
+This equation is of the $s$th degree in $E^{(1)}$ and has, in general, $s$ different real roots. These roots are the required corrections to the eigenvalues in the first approximation. Equation (39.2) is called the \emph{secular equation}.\fn{The name is taken from celestial mechanics.} We notice that the sum of its roots is equal to the sum of the diagonal matrix elements $V_{nn}, V_{n'n'}, \dots$ (this being the coefficient of $[E^{(1)}]^{s-1}$ in the equation).
+
+Substituting in turn the roots of equation (39.2) in the system (39.1) and solving, we find the coefficients $c_n^{(0)}$ and so determine the eigenfunctions in the zeroth approximation.
+
+As a result of the perturbation, an originally degenerate energy level ceases in general to be degenerate (the roots of equation (39.2) are in general distinct); the perturbation \emph{removes} the degeneracy, as we say. The removal of the degeneracy may be either total or partial (in the latter case, after the perturbation has been applied, there remains a degeneracy of degree less than the original one).
+
+It may happen that for some reason all the matrix elements are particularly small (or even zero) for transitions within a group of mutually degenerate states $n, n', \dots$. It may then be useful to take into account not only in the first order the matrix elements $V_{nn'}$ but also in the higher orders the matrix elements $V_{nm}$ ($m \neq n, n', \dots$) for transitions to states with a different energy. Let us do this for the matrix elements $V_{mn}$ in the second order.
+
+In equation (38.4) with $k = n$ we put on the left $E = E_n^{(0)} + E^{(1)}$ (retaining the notation $E^{(1)}$ for the correction to the energy in the approximation considered), and replace $c_n$ by $c_n^{(0)}$. Since $c_m^{(0)} = 0$ for all $m \neq n, n', \dots$, we have
+\[E^{(1)}c_n^{(0)} = \sum_m V_{nm}c_m^{(1)} + \sum_{n'} V_{nn'}c_{n'}^{(0)}.\tag{39.3}\]
+% Source PDF 157
+\origpage{140}%
+The equations (38.4) with $k = m \neq n, n', \dots$ give as far as the first-order terms
+\[(E_n^{(0)} - E_m^{(0)})c_m^{(1)} = \sum_{n'} V_{mn'} c_{n'}^{(0)},\]
+whence
+\[c_m^{(1)} = \sum_{n'} \frac{V_{mn'}}{E_n^{(0)} - E_m^{(0)}} c_{n'}^{(0)}.\]
+Substitution in (39.3) gives
+\[E^{(1)}c_n^{(0)} = \sum_{n'} c_{n'}^{(0)} \left( V_{nn'} + \sum_m \frac{V_{nm} V_{mn'}}{E_n^{(0)} - E_m^{(0)}} \right).\]
+These equations replace (39.1); the condition for them to be compatible again leads to the secular equation, which differs from (39.2) by the change
+\[V_{nn'} \rightarrow V_{nn'} + \sum_m \frac{V_{nm} V_{mn'}}{E_n^{(0)} - E_m^{(0)}}.\tag{39.4}\]
+\problems
+
+\problem Determine the corrections to the eigenvalue in the first approximation and the correct functions in the zeroth approximation, for a doubly degenerate level.
+
+\solution Equation (39.2) here has the form
+\[\begin{vmatrix} V_{11} - E^{(1)} & V_{12} \\ V_{21} & V_{22} - E^{(1)} \end{vmatrix} = 0\]
+(the suffixes 1 and 2 correspond to two arbitrarily chosen unperturbed eigenfunctions $\psi_1^{(0)}$ and $\psi_2^{(0)}$ of the degenerate level in question). Solving, we find
+\[E^{(1)} = \frac{1}{2} [(V_{11} + V_{22}) \pm \hbar\omega^{(1)}],\tag{1}\]
+with the notation
+\[\hbar\omega^{(1)} = \sqrt{\{(V_{11} - V_{22})^2 + 4|V_{12}|^2\}}\]
+for the difference between the two values of the correction $E^{(1)}$. Solving also equations (39.1) with these values of $E^{(1)}$, we obtain for the coefficients in the correct normalized function in the zeroth approximation, $\psi^{(0)} = c_1^{(0)}\psi_1^{(0)} + c_2^{(0)}\psi_2^{(0)}$, the values
+\[\left.\begin{aligned} c_1^{(0)} &= \left\{ \frac{V_{12}}{2|V_{12}|} \left[ 1 \pm \frac{V_{11} - V_{22}}{\hbar\omega^{(1)}} \right] \right\}^{1/2}, \\ c_2^{(0)} &= \pm \left\{ \frac{V_{21}}{2|V_{12}|} \left[ 1 \mp \frac{V_{11} - V_{22}}{\hbar\omega^{(1)}} \right] \right\}^{1/2} \end{aligned} \right\}\tag{2}\]
+\problem Derive the formulae for the correction to the eigenfunctions in the first approximation and to the eigenvalues in the second approximation.
+
+\solution We shall suppose that the correct functions in the zeroth approximation are chosen as the functions $\psi_n^{(0)}$. The matrix $V_{nn'}$ defined with respect to these is clearly diagonal
+% Source PDF 158
+\origpage{141}%
+with respect to the suffixes $n, n'$ (belonging to the same group of functions of a degenerate level), and the diagonal elements $V_{nn}, V_{n'n'}$ are equal to the corresponding corrections $E_n^{(1)}, E_{n'}^{(1)}, \dots$ in the first approximation.
+
+Let us consider a perturbation of the eigenfunction $\psi_n^{(0)}$, so that in the zeroth approximation $E = E_n^{(0)}, c_n^{(0)} = 1, c_m^{(0)} = 0$ for $m \neq n$. In the first approximation $E = E_n^{(0)} + V_{nn}, c_n = 1 + c_n^{(1)}, c_m = c_m^{(1)}$. We write out from the system (38.4) the equation with $k \neq n, n', \dots$, retaining in it terms of the first order:
+\[(E_n^{(0)} - E_k^{(0)})c_k^{(1)} = V_{kn}c_n^{(0)} = V_{kn},\]
+whence
+\[c_k^{(1)} = V_{kn}/(E_n^{(0)} - E_k^{(0)}) \text{ for } k \neq n, n', \dots\tag{1}\]
+Next we write out the equation with $k = n'$, retaining in it terms of the second order:
+\[E_n^{(1)}c_{n'}^{(1)} = V_{n'n'} c_{n'}^{(1)} + \sum_m V_{n'm} c_m^{(1)}\]
+(the terms with $m = n, n', \dots$ are omitted in the sum over $m$). Substituting $E_n^{(1)} = V_{nn}$ and the expression (1) for $c_m^{(1)}$, we obtain for $n' \neq n$
+\[c_{n'}^{(1)} = \frac{1}{V_{nn} - V_{n'n'}} \sum_m \frac{V_{n'm} V_{mn}}{E_n^{(0)} - E_m^{(0)}}\tag{2}\]
+(In this approximation the coefficient $c_n^{(1)}$ is zero.) Formulae (1) and (2) determine the correction $\psi_n^{(1)} = \sum_m c_m^{(1)} \psi_m^{(0)}$ to the eigenfunctions in the first approximation.\fn{Note that the condition for the quantities (1) and (2) to be small (and therefore the condition for this method of perturbation theory to be applicable) again requires the conditions (38.9) to be satisfied only for transitions between states belonging to different energy levels. Transitions between states belonging to the same degenerate level are taken into account exactly (in a certain sense) by the secular equation.}
+
+Finally, writing out the second-order terms in equation (38.4) with $k = n$, we obtain for the second-order corrections to the energy the formula
+\[E_n^{(2)} = \sum_m \frac{V_{nm} V_{mn}}{E_n^{(0)} - E_m^{(0)}},\tag{3}\]
+which is formally identical with (38.10).
+
+\problem At the initial instant $t = 0$, a system is in a state $\psi_1^{(0)}$ which belongs to a doubly degenerate level. Determine the probability that, at a subsequent instant $t$, the system will be in the state $\psi_2^{(0)}$ with the same energy; the transition occurs under the action of a constant perturbation.
+
+\solution We form the correct functions in the zeroth approximation,
+\[\psi = c_1 \psi_1 + c_2 \psi_2, \quad \psi' = c_1' \psi_1 + c_2' \psi_2,\]
+where $c_1, c_2, c_1', c_2'$ are two pairs of coefficients determined by formulae (2) of Problem 1 (for brevity, we omit the index \textsuperscript{(0)} on all quantities).
+
+Conversely,
+\[\psi_1 = \frac{c_2' \psi - c_2 \psi'}{c_1 c_2' - c_1' c_2}.\]
+The functions $\psi$ and $\psi'$ belong to states with perturbed energies $E + E^{(1)}$ and $E + E^{(1)'}$, where $E^{(1)}$ and $E^{(1)'}$ are the two values of the correction (1) in Problem 1. On introducing the time factors we pass to the time-dependent wave functions:
+\[\Psi_1=\frac{\e^{-(\ii/\hbar)Et}}{c_1c_2'-c_1'c_2}[c_2'\psi\e^{-(\ii/\hbar)E^{(1)}t}-c_2\psi'\e^{-(\ii/\hbar)E^{(1)\prime}t}]\]
+% Source PDF 159
+\origpage{142}%
+(at time $t = 0$, $\Psi_1 = \psi_1$). Finally, again expressing $\psi$, $\psi'$ in terms of $\psi_1$, $\psi_2$, we obtain $\Psi_1$ as a linear combination of $\psi_1$ and $\psi_2$, with coefficients depending on time. The squared modulus of the coefficient of $\psi_2$ determines the required transition probability $w_{21}$. Calculation with (1) and (2) from Problem 1 gives
+\[w_{21} = \frac{2|V_{12}|^2}{(\hbar\omega^{(1)})^2} \{1 - \cos \omega^{(1)}t\}\]
+We see that the probability varies periodically with time, with frequency $\omega^{(1)}$.
+
+For times $t$ which are small compared with the period in question, the expression in the braces, and therefore $w_{21}$, is proportional to $t^2$: $w_{21} = |V_{12}|^2 t^2 / \hbar^2$. This formula can be very simply obtained by the method given in the next section (using equation (40.4)).
+
+\section{Perturbations depending on time}
+
+Let us now go on to study perturbations depending explicitly on time. We cannot speak in this case of corrections to the eigenvalues, since, when the Hamiltonian is time-dependent (as will be the perturbed operator $\hat{H} = \hat{H}_0 + \hat{V}(t)$), the energy is not conserved, so that there are no stationary states. The problem here consists in approximately calculating the wave functions from those of the stationary states of the unperturbed system.
+
+To do this, we shall apply a method analogous to the well-known method of varying the constants to solve linear differential equations (P. A. M. Dirac 1926). Let $\Psi_k^{(0)}$ be the wave functions (including the time factor) of the stationary states of the unperturbed system. Then an arbitrary solution of the unperturbed wave equation can be written in the form of a sum $\Psi = \sum a_k \Psi_k^{(0)}$. We shall now seek the solution of the perturbed equation
+\[\ii \hbar \partial \Psi / \partial t = (\hat{H}_0 + \hat{V})\Psi\tag{40.1}\]
+in the form of a sum
+\[\Psi = \sum_k a_k(t) \Psi_k^{(0)},\tag{40.2}\]
+where the expansion coefficients are functions of time. Substituting (40.2) in (40.1), and recalling that the functions $\Psi_k^{(0)}$ satisfy the equation
+\[\ii \hbar \partial \Psi_k^{(0)} / \partial t = \hat{H}_0 \Psi_k^{(0)},\]
+we obtain
+\[\ii \hbar \sum_k \Psi_k^{(0)} \frac{\dd a_k}{\dd t} = \sum_k a_k \hat{V} \Psi_k^{(0)}.\]
+Multiplying both sides of this equation on the left by $\Psi_m^{(0)*}$ and integrating, we have
+\[\ii \hbar \frac{\dd a_m}{\dd t} = \sum_k V_{mk}(t) a_k,\tag{40.3}\]
+% Source PDF 160
+\origpage{143}%
+where
+\[\begin{aligned} V_{mk}(t) &= \int \Psi_m^{(0)*} \hat{V} \Psi_k^{(0)} \dd q \\ &= V_{mk} \e^{\ii \omega_{mk}t}, \quad \omega_{mk} = \frac{E_m^{(0)} - E_k^{(0)}}{\hbar}, \end{aligned}\]
+are the matrix elements of the perturbation, including the time factor (and it must be borne in mind that, when $V$ depends explicitly on time, the quantities $V_{mk}$ also are functions of time).
+
+As the unperturbed wave function we take the wave function of the $n$th stationary state, for which the corresponding values of the coefficients in (40.2) are $a_n^{(0)} = 1$, $a_k^{(0)} = 0$ for $k \neq n$. To find the first approximation, we seek $a_k$ in the form $a_k = a_k^{(0)} + a_k^{(1)}$, substituting $a_k = a_k^{(0)}$ on the right-hand side of equation (40.3), which already contains the small quantities $V_{mk}$. This gives
+\[\ii \hbar \dd a_k^{(1)}/\dd t = V_{kn}(t).\tag{40.4}\]
+In order to show the unperturbed function to which the correction is being calculated, we introduce a second suffix in the coefficients $a_k$, writing
+\[\Psi_n = \sum_k a_{kn}(t) \Psi_k^{(0)}.\]
+Accordingly, we write the result of integrating equation (40.4) in the form
+\[a_{kn}^{(1)} = -(\ii/\hbar) \int V_{kn}(t) \dd t = -(\ii/\hbar) \int V_{kn} \e^{\ii \omega_{kn}t} \dd t.\tag{40.5}\]
+This determines the wave functions in the first approximation.
+
+Let us now consider in more detail the important case of a perturbation which is periodic with respect to time, of the form
+\[\hat{V} = \hat F\e^{-\ii \omega t} + \hat G\e^{\ii \omega t},\tag{40.6}\]
+where $\hat F$ and $\hat G$ are operators independent of time. Since $\hat{V}$ is Hermitian, we must have
+\[\hat F\e^{-\ii\omega t}+\hat G\e^{\ii\omega t}=\hat F^+\e^{\ii\omega t}+\hat G^+\e^{-\ii\omega t},\]
+whence $\hat G = \hat F^+$, i.e.
+\[G_{nm} = F_{mn}^*.\tag{40.7}\]
+This relation shows that
+\[V_{kn}(t) = V_{kn} \e^{\ii \omega_{kn}t} = F_{kn} \e^{\ii (\omega_{kn} - \omega)t} + F_{nk}^* \e^{\ii (\omega_{kn} + \omega)t}.\tag{40.8}\]
+% Source PDF 161
+\origpage{144}%
+Substituting in (40.5) and integrating, we obtain the following expression for the expansion coefficients of the wave functions:
+\[a_{kn}^{(1)} = -\frac{F_{kn}\e^{\ii (\omega_{kn}-\omega)t}}{\hbar(\omega_{kn}-\omega)} - \frac{F_{nk}^*\e^{\ii (\omega_{kn}+\omega)t}}{\hbar(\omega_{kn}+\omega)}.\tag{40.9}\]
+These expressions are applicable if none of the denominators vanishes,\fn{More precisely, if none is so small that the quantities $a_{kn}^{(1)}$ are no longer small compared with unity.} i.e.~if for all $k$ (and the given $n$)
+\[E_k^{(0)} - E_n^{(0)} \neq \pm \hbar\omega.\tag{40.10}\]
+In a number of applications it is useful to have expressions for the matrix elements of an arbitrary quantity $f$, defined with respect to the perturbed wave functions. In the first approximation we have
+\[f_{nm}(t) = f_{nm}^{(0)}(t) + f_{nm}^{(1)}(t),\]
+where
+\[\begin{aligned} f_{nm}^{(0)}(t) &= \int \Psi_n^{(0)*} \hat f \Psi_m^{(0)} \dd q = f_{nm}^{(0)} \e^{\ii \omega_{nm}t}, \\ f_{nm}^{(1)}(t) &= \int [\Psi_n^{(0)*} \hat f \Psi_m^{(1)} + \Psi_n^{(1)*} \hat f \Psi_m^{(0)}] \dd q. \end{aligned}\]
+Substituting here $\Psi_n^{(1)} = \sum a_{kn}^{(1)} \Psi_k^{(0)}$, with $a_{kn}^{(1)}$ determined by formula (40.9), it is easy to obtain the required expression
+\[\begin{aligned} f_{nm}^{(1)}(t) &= -\e^{\ii \omega_{nm}t} \sum_k \left\{ \left[ \frac{f_{nk}^{(0)} F_{km}}{\hbar(\omega_{km}-\omega)} + \frac{f_{km}^{(0)} F_{nk}}{\hbar(\omega_{kn}+\omega)} \right] \e^{-\ii \omega t} \right. \\ &\quad \left. + \left[ \frac{f_{nk}^{(0)} F_{mk}^*}{\hbar(\omega_{km}+\omega)} + \frac{f_{km}^{(0)} F_{nk}^*}{\hbar(\omega_{kn}-\omega)} \right] \e^{\ii \omega t} \right\}. \end{aligned}\tag{40.11}\]
+This formula is applicable if none of its terms becomes large, i.e.~if none of the frequencies $\omega_{kn}$, $\omega_{km}$ is too close to $\omega$. For $\omega = 0$ we return to formula (38.12).
+
+In all the formulae given here, it is understood that there is only a discrete spectrum of unperturbed energy levels. However, these formulae can be immediately generalized to the case where there is also a continuous spectrum (as before, we are concerned with the perturbation of states of the discrete spectrum); this is done by simply adding to the sums over the levels of the discrete spectrum the corresponding integrals over the continuous spectrum. Here it is necessary for the denominators $\omega_{kn} \pm \omega$ in formulae (40.9), (40.11) to be non-zero when the energy $E_k^{(0)}$ takes all values, not only of the discrete but also of the continuous spectrum. If, as usually happens, the continuous
+% Source PDF 162
+\origpage{145}%
+spectrum lies above all the levels of the discrete spectrum, then, for instance the condition (40.10) must be supplemented by the condition
+\[E_{\min}^{(0)} - E_n^{(0)} > \hbar\omega,\tag{40.12}\]
+where $E_{\min}^{(0)}$ is the energy of the lowest level of the continuous spectrum.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the change in the $n$th and $m$th solutions of Schrödinger's equation in the presence of a periodic perturbation (of the form (40.6)), of frequency $\omega$ such that $E_m^{(0)} - E_n^{(0)} = \hbar(\omega + \varepsilon)$, where $\varepsilon$ is a small quantity.
+
+\solution The method developed in the text is here inapplicable, since the coefficient $a_{mn}^{(1)}$ in (40.9) becomes large. We start afresh from the exact equations (40.3), with $V_{mk}(t)$ given by (40.8). It is evident that the most important effect is due to those terms, in the sums on the right-hand side of equations (40.3), in which the time dependence is determined by the small frequency $\omega_{mn} - \omega$. Omitting all other terms, we obtain a system of two equations:
+\[\begin{aligned} \ii \hbar \dd a_m/\dd t &= F_{mn} \e^{\ii (\omega_{mn} - \omega)t} a_n = F_{mn} \e^{\ii\varepsilon t} a_n, \\ \ii \hbar \dd a_n/\dd t &= F_{mn}^* \e^{-\ii\varepsilon t} a_m. \end{aligned}\]
+We make the substitution
+\[a_n \e^{\ii\varepsilon t} = b_n\]
+and obtain the equations
+\[\ii\hbar\dot a_m=F_{mn}b_n,\quad\ii\hbar(\dot b_n-\ii\varepsilon b_n)=F_{mn}^*a_m.\]
+Eliminating $a_m$, we have
+\[\ddot b_n-\ii\varepsilon\dot b_n+|F_{mn}|^2 b_n/\hbar^2=0.\]
+We can take as two independent solutions of these equations
+\[a_n=A\e^{\ii\alpha_1t},\quad a_m=-A\hbar\alpha_1\e^{\ii\alpha_2t}/F_{mn}^*\tag{1}\]
+and
+\[a_n=B\e^{-\ii\alpha_2t},\quad a_m=B\hbar\alpha_2\e^{-\ii\alpha_1t}/F_{mn}^*,\tag{2}\]
+where $A$ and $B$ are constants (which have to be determined from the normalization condition), and we have used the notation
+\[\begin{aligned} \alpha_1 &= -\frac{1}{2}\varepsilon + \Omega, & \alpha_2 &= \frac{1}{2}\varepsilon + \Omega, \\ \Omega &= \sqrt{(\frac{1}{4}\varepsilon^2 + |\eta|^2)}, & \eta &= F_{mn}/\hbar. \end{aligned}\]
+Thus, under the action of the perturbation, the functions $\Psi_n^{(0)}$, $\Psi_m^{(0)}$ become $a_n \Psi_n^{(0)} + a_m \Psi_m^{(0)}$, with $a_n$ and $a_m$ given by (1) and (2).
+
+Let the system be in the state $\Psi_m^{(0)}$ at the initial instant ($t = 0$). The state of the system at subsequent instants is given by a linear combination of the two functions which we have obtained, which becomes $\Psi_m^{(0)}$ for $t = 0$:
+\[\Psi = \e^{\ii\varepsilon t/2} \left( \cos \Omega t - \frac{\ii \varepsilon}{2\pi} \sin \Omega t \right) \Psi_m^{(0)} - (\ii\eta^*/\Omega) \e^{-\ii\varepsilon t/2} \sin \Omega t \cdot \Psi_n^{(0)}.\tag{3}\]
+% Source PDF 163
+\origpage{146}%
+The squared modulus of the coefficient of $\Psi_n^{(0)}$ is
+\[\frac{|\eta|^2}{2\Omega^2}(1 - \cos 2\Omega t).\tag{4}\]
+This gives the probability of finding the system in the state $\Psi_n^{(0)}$ at time $t$. We see that it is a periodic function with frequency $2\Omega$, and varies from 0 to $|\eta|^2/\Omega^2$.
+
+For $\varepsilon = 0$ (exact resonance) the probability (4) becomes
+\[\frac{1}{2}(1 - \cos 2|\eta|t).\]
+It varies periodically between 0 and 1; in other words, the system makes periodic transitions from the state $\Psi_m^{(0)}$ to the state $\Psi_n^{(0)}$.
+
+\section{Transitions under a perturbation acting for a finite time}
+
+Let us suppose that the perturbation $V(t)$ acts only during some finite interval of time (or that $V(t)$ diminishes sufficiently rapidly as $t \rightarrow \pm\infty$). Let the system be in the $n$th stationary state (of a discrete spectrum) before the perturbation begins to act (or in the limit as $t \rightarrow -\infty$). At any subsequent instant the state of the system will be determined by the function
+\[\Psi' = \sum_k a_{kn} \Psi_k^{(0)},\]
+where, in the first approximation,
+\[\left. \begin{aligned} a_{kn} = a_{kn}^{(1)} &= -\frac{\ii}{\hbar} \int_{-\infty}^t V_{kn} \e^{\ii \omega_{kn}t} \dd t & \text{for } k \neq n, \\ a_{nn} = 1 + a_{nn}^{(1)} &= 1 - \frac{\ii}{\hbar} \int_{-\infty}^t V_{nn} \dd t; \end{aligned} \right\}\tag{41.1}\]
+the limits of integration in (40.5) are taken so that, as $t \rightarrow -\infty$, all the $a_{kn}^{(1)}$ tend to zero. After the perturbation has ceased to act (or in the limit $t \rightarrow +\infty$), the coefficients $a_{kn}$ take constant values $a_{kn}(\infty)$, and the system is in the state with wave function
+\[\Psi' = \sum_k a_{kn}(\infty) \Psi_k^{(0)},\]
+which again satisfies the unperturbed wave equation, but is different from the original function $\Psi_n^{(0)}$. According to the general rule, the squared modulus of the coefficient $a_{kn}(\infty)$ determines the probability for the system to have an energy $E_k^{(0)}$, i.e.~to be in the $k$th stationary state.
+
+Thus, under the action of the perturbation, the system may pass from its initial stationary state to any other. The probability of a transition from
+% Source PDF 164
+\origpage{147}%
+the initial (\emph{i}th) to the final (\emph{f} th) stationary state is\fn{For uniformity, the initial and final states will henceforward be denoted by \emph{i} and \emph{f} when transition probabilities are discussed. The suffixes of these probabilities will be written in the order \emph{fi}, the same as for matrix elements.}
+\[w_{fi} = \frac{1}{\hbar^2} \left| \int_{-\infty}^{\infty} V_{fi} \e^{\ii \omega_{fi}t} \dd t \right|^2.\tag{41.2}\]
+Let us now consider a perturbation which, once having begun, continues to act for an indefinite time (always, of course, remaining small). In other words, $V(t)$ tends to zero as $t \rightarrow -\infty$ and to a finite non-zero limit as $t \rightarrow +\infty$. Formula (41.2) cannot be applied directly here, since the integral in it diverges. This divergence, however, is physically unimportant and can easily be removed. To do this, we integrate by parts:
+\[a_{fi} = -\frac{\ii}{\hbar} \int_{-\infty}^t V_{fi} \e^{\ii \omega_{fi}t} \dd t = - \left[ \frac{V_{fi} \e^{\ii \omega_{fi}t}}{\hbar \omega_{fi}} \right]_{-\infty}^t + \int_{-\infty}^t \frac{\partial V_{fi}}{\partial t} \frac{\e^{\ii \omega_{fi}t}}{\hbar \omega_{fi}} \dd t.\]
+The value of the first term vanishes at the lower limit, while at the upper limit it is formally identical with the expansion coefficients in formula (38.8); the presence of an additional periodic factor $\e^{\ii \omega_{fi}t}$ is merely due to the fact that the $a_{fi}$ are the expansion coefficients of the complete wave function $\Psi$, while the $c_{fi}$ in \S{}38 are the expansion coefficients of the time-independent function $\psi$. Hence it is clear that its limit as $t \rightarrow \infty$ gives simply the change in the original wave function $\Psi_i^{(0)}$ under the action of the ``constant'' part $V(+\infty)$ of the perturbation, and consequently has no relation to transitions into other states. The probability of a transition is given by the squared modulus of the second term and is
+\[w_{fi} = \frac{1}{\hbar^2 \omega_{fi}^2} \left| \int_{-\infty}^{\infty} \frac{\partial V_{fi}}{\partial t} \e^{\ii \omega_{fi}t} \dd t \right|^2.\tag{41.3}\]
+The derivation is also valid when the transition is from a state of the discrete spectrum to a state of the continuous spectrum. The only difference is that here we have the probability of the transition from a given (\emph{i}th) state to states in a range of values of $\nu_f$ (see the end of \S{}38) from $\nu_f$ to $\nu_f + \dd \nu_f$, so that, for example, formula (41.2) must be written
+\[\dd w_{fi} = \frac{1}{\hbar^2} \left| \int_{-\infty}^{\infty} V_{fi} \e^{\ii \omega_{fi}t} \dd t \right|^2 \dd \nu_f.\tag{41.4}\]
+If the perturbation $V(t)$ varies little during time intervals of the order of the period $1/\omega_{fi}$ the value of the integral in (41.2) or (41.3) will be very
+% Source PDF 165
+\origpage{148}%
+small. In the limit when the applied perturbation varies arbitrarily slowly, the probability of any transition with change of energy (i.e.~with a non-zero frequency $\omega_{fi}$) tends to zero. Thus, when the applied perturbation changes sufficiently slowly (\emph{adiabatically}), a system in any non-degenerate stationary state will remain in that state (see also \S{}53).
+
+In the opposite limiting case of a very rapid, ``instantaneous'' application of the perturbation, the derivatives $\partial V_{fi}/\partial t$ become infinite at the ``instant of application''. In the integral of $(\partial V_{fi}/\partial t)\e^{\ii \omega_{fi}t}$, we can take outside the integral the comparatively slowly varying factor $\e^{\ii \omega_{fi}t}$ and use its value at this instant. The integral is then found at once, and we obtain
+\[w_{fi} = |V_{fi}|^2/\hbar^2\omega_{fi}^2.\tag{41.5}\]
+The transition probabilities in instantaneous perturbations can also be found in cases where the perturbation is not small. Let the system be in a state described by one of the eigenfunctions $\psi_i^{(0)}$ of the original Hamiltonian $\hat{H}_0$. If the change in the Hamiltonian occurs instantaneously (i.e.~in a time short compared with the periods $1/\omega_{fi}$ of transitions from the given state $i$ to other states), then the wave function of the system is ``unable'' to vary and remains the same as before the perturbation. It will no longer, however, be an eigenfunction of the new Hamiltonian $\hat{H}$ of the system, i.e.~the state $\psi_i^{(0)}$ will not be a stationary state. The probabilities $w_{fi}$ for transitions of the system into the new stationary states are determined, according to the general rules of quantum mechanics, by the coefficients in the expansion of the function $\psi_i^{(0)}$ in terms of the eigenfunctions $\psi_f$ of the Hamiltonian $\hat{H}$:
+\[w_{fi} = \left| \int \psi_i^{(0)} \psi_f^* \dd q \right|^2.\tag{41.6}\]
+We shall show how this general formula becomes (41.5) if the change $\hat{V} = \hat{H} - \hat{H}_0$ in the Hamiltonian is small. We multiply the equations
+\[\hat{H}_0 \psi_i^{(0)} = E_i^{(0)} \psi_i^{(0)}, \quad \hat{H}^* \psi_f^* = E_f \psi_f^*\]
+by $\psi_f^*$ and $\psi_i^{(0)}$ respectively, integrate with respect to $q$ and subtract. Using also the self-conjugacy of the operator $\hat{H}$, we obtain
+\[(E_f - E_i^{(0)}) \int \psi_f^* \psi_i^{(0)} \dd q = \int \psi_f^* \hat{V} \psi_i^{(0)} \dd q.\]
+If the perturbation $\hat{V}$ is small, in the first approximation we can replace $E_f$ by the adjoining unperturbed level $E_f^{(0)}$, and the wave function $\psi_f$ (on the right-hand side of the equation) by the corresponding function $\psi_f^{(0)}$. This gives
+\[\int \psi_f^* \psi_i^{(0)} \dd q = \frac{1}{\hbar \omega_{fi}} \int \psi_f^{(0)*} \hat{V} \psi_i^{(0)} \dd q,\]
+and formula (41.6) becomes (41.5).
+
+% Source PDF 166
+\origpage{149}%
+\problems
+
+\problem A uniform electric field is suddenly applied to a charged oscillator in the ground state. Determine the probabilities of transitions of the oscillator to excited states under the action of this perturbation.
+
+\solution The potential energy of the oscillator in the uniform field (which exerts a force $F$ on it) is
+\[\begin{aligned} U(x) &= \frac{1}{2}m\omega^2x^2 - Fx \\ &= \frac{1}{2}m\omega^2(x - x_0)^2 + \text{constant} \end{aligned}\]
+(where $x_0 = F/m\omega^2$), i.e.~has still the pure oscillator form but with the equilibrium position shifted. Hence the wave functions of the stationary states of the perturbed oscillator are $\psi_k(x - x_0)$, where $\psi_k(x)$ are the oscillator functions (23.12); the initial wave function is $\psi_0(x)$ (23.13). Using these functions and the expression (23.11) for the Hermite polynomials, we find
+\[\int_{-\infty}^\infty\psi_0^{(0)}\psi_k\dd x=\frac{(-1)^k}{\sqrt{2^k\pi k!}}\e^{-\xi_0^2/2}\int_{-\infty}^\infty\e^{-\xi\xi_0}\frac{\dd^k}{\dd\xi^k}\e^{-\xi^2+2\xi\xi_0}\dd\xi,\]
+with the notation $\xi_0 = x_0 \sqrt{(m\omega/\hbar)}$. On integrating $k$ times by parts, the integral on the right becomes
+\[\xi_0^k\int_{-\infty}^\infty\e^{-\xi^2+\xi\xi_0}\dd\xi=\xi_0^k\sqrt\pi\,\e^{\xi_0^2/4}.\]
+Thus the transition probability (41.6) is
+\[w_{0k} = \frac{\bar{k}^k}{k!} \e^{-\bar{k}}, \bar{k} = \frac{1}{2} \xi_0^2 = F^2/2m\hbar\omega^3.\]
+As a function of the number $k$ it represents a Poisson distribution for which the mean value of $\bar{k}$ is $\bar{k}$.
+
+Perturbation theory is applicable when $F$ is small, so that $\bar{k} \ll 1$. Then the excitation probabilities are small, and decrease rapidly with increasing $k$. The largest is $w_{10} \approx \bar{k}$.
+
+In the opposite case of large $F$ ($\bar{k} \gg 1$), excitation of the oscillator occurs with very high probability: the probability that the oscillator will remain in the normal state is $w_{00} = \e^{-\bar{k}}$.
+
+\problem The nucleus of an atom in the normal state receives an impulse which gives it a velocity $v$; the duration $\tau$ of the impulse is assumed short in comparison both with the electron periods and with $a/v$, where $a$ is the dimension of the atom. Determine the probability of excitation of the atom under the influence of such a ``jolt'' (A. B. Migdal 1939).
+
+\solution We use a frame of reference $K'$ moving with the nucleus after the impact. By virtue of the condition $\tau \ll a/v$, the nucleus may be regarded as practically stationary during the impact, so that the coordinates of the electrons in $K'$ and in the original frame $K$ immediately after the perturbation are the same. The initial wave function in $K'$ is
+\[\psi_0' = \psi_0 \exp(-\ii\mathbf q \cdot \sum_a \mathbf r_a), \quad \mathbf q = m\mathbf v/\hbar,\]
+where $\psi_0$ is the wave function of the normal state with the nucleus at rest, and the summation in the exponent is over all $Z$ electrons in the atom. The required probability of transition to the $k$th excited state is now given, according to (41.6), by
+\[w_{k0} = |\langle k | \exp(-\ii\mathbf q \cdot \sum_a \mathbf r_a) | 0 \rangle|^2.\]
+In particular, if $qa \ll 1$, then by expanding the exponential factor in the integrand and noting that the integral of $\psi_k * \psi_0$ is zero because the functions $\psi_0$ and $\psi_k$ are orthogonal, we obtain
+\[w_{k0} = |\langle k | (\mathbf q \cdot \sum_a \mathbf r_a) | 0 \rangle|^2.\]
+
+% Source PDF 167
+\origpage{150}%
+\problem Determine the total probability of excitation and ionization of an atom of hydrogen which receives a sudden ``jolt'' (see Problem 2).
+
+\solution The required probability can be calculated as the difference
+\[1-w_{00}=1-\left|\int\psi_0^2\\e^{-\ii\mathbf q\cdot\mathbf r}\dd V\right|^2,\]
+where $w_{00}$ is the probability that the atom will remain in the ground state ($\psi_0 = (\pi a^3)^{-1/2} \e^{-r/a}$ being the wave function of the ground state of the hydrogen atom, with $a$ the Bohr radius). Calculation of the integral gives
+\[1 - w_{00} = 1 - 1/(1 + \frac{1}{4} q^2 a^2)^4.\]
+In the limiting case $qa \ll 1$ this probability tends to zero as $q^2 a^2$, while for $qa \gg 1$ it tends to unity as $1 - (2/qa)^8$.
+
+\problem Determine the probability that an electron will leave the K-shell of an atom with large atomic number $Z$ when the nucleus undergoes $\beta$-decay. The velocity of the $\beta$-particle is assumed large in comparison with that of the K-electron (A. B. Migdal and E. L. Feinberg 1941).\fn{In Problems 4 and 5, atomic units are used.}
+
+\solution In the conditions stated the time taken by the $\beta$-particle to pass through the K-shell is small compared with the period of revolution of the electron, so that the change in the nuclear charge can be regarded as instantaneous. The perturbation is here represented by the change $V = 1/r$ in the field of the nucleus when the change in its charge is small (1 compared with $Z$). According to (41.5) the transition probability for one of the two K-shell electrons with energy $E_0 = -\frac{1}{2}Z^2$ (here and below we use the fact that the state of the K-electrons is hydrogen-like; see \S{}74) to a state of the continuous spectrum with energy $E = \frac{1}{2}k^2$ in the range $\dd E = k \dd k$ is
+\[\dd w = 2 \frac{4|V_{0k}|^2}{(k^2 + Z^2)^2} \dd k.\]
+In the range which determines the matrix element $V_{0k}$, the important part is that of short distances ($\sim 1/Z$) from the nucleus, in which the hydrogen-like expression can again be used for the wave function of a state of the continuous spectrum. The final state of the electron must have angular momentum $l = 0$ (the same as that of the initial state). By means of the functions $R_{10}$ and $R_{k0}$ (normalized on the $k/2\pi$ scale), derived in \S{}36 and formula (f.3) in the Mathematical Appendices we find\fn{In the calculation it is convenient to use Coulomb units and then return to atomic units in the final result.}
+\[\left(\frac1r\right)_{0k}=\frac{4\sqrt{2\pi k}}{\sqrt{1-\\e^{-2\pi Z/k}}}\frac{(1+\ii k/Z)^{\ii Z/k}(1-\ii k/Z)^{-\ii Z/k}}{1+k^2/Z^2}\]
+and, since
+\[|(1 + \ii\alpha)^{\ii/\alpha}|^2 = \exp[-(2/\alpha) \tan^{-1} \alpha],\]
+we obtain finally
+\[\dd w = \frac{2^7}{Z^4 (1 + k^2/Z^2)^4} f(k/Z) k \dd k,\]
+with
+\[f(\alpha) = \frac{1}{1 - \e^{-2\pi/\alpha}} \exp[-(4/\alpha) \tan^{-1} \alpha].\]
+The limiting values of the function $f(\alpha)$ are $\e^{-4}$ for $\alpha \ll 1$ and $\alpha/2\pi$ for $\alpha \gg 1$.
+
+The total probability of ionization of the K-shell is obtained by integration of $\dd w$ over all energies of the emergent electron. A numerical evaluation gives $w = 0.65Z^{-2}$.
+
+\problem Determine the probability of emergence of an electron from the K-shell of an atom with large $Z$ in $\alpha$-decay of the nucleus. The velocity of the $\alpha$-particle is small
+
+% Source PDF 168
+\origpage{151}%
+compared with that of the $K$-electron, but the time which it takes to leave the nucleus is small in comparison with the time of revolution of the electron (A. B. Migdal 1941, J. S. Levinger 1953).
+
+\solution After the emergence of the $\alpha$-particle, the perturbation acting on the electron is adiabatic. The required effect is therefore determined essentially by the interval of time close to the ``instant of application'' of the perturbation which destroys the adiabaticity, when the $\alpha$-particle, leaving the nucleus and moving freely, is still at a distance small compared with the radius of the $K$-orbit. The perturbation $V$ which causes the ionization of the atom is here represented by the deviation of the combined field of the nucleus and the $\alpha$-particle from the purely Coulomb field $Z/r$. The dipole moment of two particles with atomic weights 4 and $A-4$, and charges 2 and $Z-2$, at a distance $vt$ apart (where $v$ is the relative velocity of the nucleus and the $\alpha$-particle), is
+\[\frac{2(A-4)-(Z-2)4}{A}vt = \frac{2(A-2Z)}{A}vt.\]
+Hence the dipole term in the field of the nucleus and the $\alpha$-particle is\fn{If the difference $A-2Z$ is small, it may be necessary to take account of the next (quadrupole) term also.}
+\[V = \frac{2(A-2Z)}{A}vt \frac{z}{r^3},\]
+where the $z$-axis is in the direction of the velocity $v$. The matrix element of this perturbation reduces to that of $z$: taking the matrix element of the equation of motion of the electron $\ddot{z} = -Zz/r^3$, we obtain
+\[(z/r^3)_{0k} = (E - E_0)^2 z_{0k}/Z.\]
+The required transition probability for one of the two electrons in the $K$-shell is, by (41.2),
+\[\begin{aligned} \dd w &= 2 \left| \int_0^\infty V_{0k} \e^{\ii (E_0 - E)t} \dd t \right|^2 \dd k \\ &= \frac{8(A-2Z)^2 v^2}{A^2 Z^2} |z_{0k}|^2 \frac{\dd k}{2\pi}; \end{aligned}\]
+to calculate the integral, we include in the integrand an additional damping factor $\e^{-\lambda t}$ with $\lambda > 0$, and then make $\lambda \rightarrow 0$ in the result. To calculate the matrix element of $z = r \cos \theta$, we note that, since the orbital angular momentum in the initial state is $l = 0$, $\cos \theta$ has a non-zero matrix element only for the transition to a state with $l = 1$, and
+\[\begin{aligned} |(\cos \theta)_{01}|^2 &= \frac{1}{3} \\ |z_{0k}|^2 &= \frac{1}{3} |r_{0k}|^2. \end{aligned}\]
+Calculating $r_{0k}$ by means of the radial functions $R_{00}$ and $R_{k1}$, we find
+\[\dd w = \frac{2^{11}(A-2Z)^2 v^2}{3A^2 Z^4 (1+k^2/Z^2)^5} f(k/Z)k \dd k,\]
+the function $f$ being as in Problem 4.
+
+\section{Transitions under the action of a periodic perturbation}
+
+The results are different for the probability of transitions to the states of the continuous spectrum under the action of a periodic perturbation. Let
+% Source PDF 169
+\origpage{152}%
+us suppose that, at some initial instant $t = 0$, the system is in the $i$th stationary state of the discrete spectrum. We shall assume that the frequency $\omega$ of the periodic perturbation is such that
+\[\hbar\omega > E_{\min} - E_i^{(0)},\tag{42.1}\]
+where $E_{\min}$ is the value of the energy where the continuous spectrum begins.
+
+It is evident from the results of \S{}40 that the chief part will be played by states of the continuous spectrum with energies $E_f$ very close to the \emph{resonance} energy $E_i^{(0)} + \hbar\omega$, i.e.~those for which the difference $\omega_{fi} - \omega$ is small. For this reason it is sufficient to consider, in the matrix elements (40.8) of the perturbation, only the first term (with the frequency $\omega_{fi} - \omega$ close to zero). Substituting this term in (40.5) and integrating, we obtain
+\[a_{fi} = -\frac{\ii}{\hbar} \int_0^t V_{fi}(t) \dd t = -F_{fi} \frac{\e^{\ii (\omega_{fi} - \omega)t} - 1}{\hbar(\omega_{fi} - \omega)}.\tag{42.2}\]
+The lower limit of integration is chosen so that $a_{fi} = 0$ for $t = 0$, in accordance with the initial condition imposed.
+
+Hence we find for the squared modulus of $a_{fi}$
+\[|a_{fi}|^2 = |F_{fi}|^2 \cdot 4 \sin^2[\frac{1}{2}(\omega_{fi} - \omega)t]/\hbar^2(\omega_{fi} - \omega)^2.\tag{42.3}\]
+It is easy to see that, for large $t$, this function can be regarded as proportional to $t$. To show this, we notice that
+\[\lim_{t \rightarrow \infty} \frac{\sin^2 \alpha t}{\pi t \alpha^2} = \delta(\alpha).\tag{42.4}\]
+For when $\alpha \neq 0$ this limit is zero, while for $\alpha = 0$ we have $(\sin^2 \alpha t)/t \alpha^2 = t$, so that the limit is infinite; finally, integrating over $\alpha$ from $-\infty$ to $+\infty$, we have (with the substitution $\alpha t = \xi$)
+\[\frac{1}{\pi} \int_{-\infty}^{\infty} \frac{\sin^2 \alpha t}{t \alpha^2} \dd \alpha = \frac{1}{\pi} \int_{-\infty}^{\infty} \frac{\sin^2 \xi}{\xi^2} \dd \xi = 1.\]
+Thus the function on the left-hand side of equation (42.4) in fact satisfies all the conditions which define the delta function. Accordingly, we can write for large $t$
+\[|a_{fi}|^2 = (1/\hbar^2) |F_{fi}|^2 \pi t \delta(\frac{1}{2}\omega_{fi} - \frac{1}{2}\omega),\]
+or, substituting $\hbar\omega_{fi} = E_f - E_i^{(0)}$ and using the fact that $\delta(\alpha x) = (1/\alpha)\delta(x)$,
+\[|a_{fi}|^2 = (2\pi/\hbar) |F_{fi}|^2 \delta(E_f - E_i^{(0)} - \hbar\omega) t.\]
+The expression $|a_{fi}|^2 \dd v_f$ is the probability of a transition from the original state to one in the interval $\dd v_f$. We see that, for large $t$, it is proportional to the time interval elapsed since $t = 0$. The probability $\dd w_{fi}$ of the transition per
+% Source PDF 170
+\origpage{153}%
+unit time is\fn{It is easy to verify that, on taking account of the second term in (40.8), which we have omitted, additional expressions are obtained which, on being divided by $t$, tend to zero as $t \rightarrow +\infty$.}
+\[\dd w_{fi} = (2\pi/\hbar)|F_{fi}|^2\delta(E_f - E_i^{(0)} - \hbar\omega) \dd \nu_f.\tag{42.5}\]
+As we should expect, it is zero except for transitions to states with energy $E_f = E_i^{(0)} + \hbar\omega$. If the energy levels of the continuous spectrum are not degenerate, so that $\nu_f$ can be taken as the value of the energy alone, then the whole ``interval'' of states $\dd \nu_f$ reduces to a single state with energy $E = E_i^{(0)} + \hbar\omega$, and the probability of a transition to this state is
+\[w_{Ei} = (2\pi/\hbar)|F_{Ei}|^2.\tag{42.6}\]
+There is another method of deriving formula (42.5) that is methodologically instructive, in which the periodic perturbation is assumed not to be applied at a time $t = 0$ but to increase slowly from $t = -\infty$ by an exponential law $\e^{\lambda t}$ with a positive constant $\lambda$ which is then made to tend to zero (adiabatic switch-on). The initial condition $a_{fi} = 0$ is accordingly applied at $t = -\infty$. The matrix element of the perturbation now has the form
+\[V_{fi}(t) = F_{fi}\e^{\ii (\omega_{fi} - \omega)t + \lambda t},\]
+and (42.2) becomes
+\[\begin{aligned} a_{fi} &= -\frac{\ii}{\hbar} \int_{-\infty}^t V_{fi}(t) \dd t \\ &= -F_{fi} \frac{\e^{\ii (\omega_{fi} - \omega)t + \lambda t}}{\hbar(\omega_{fi} - \omega - \ii \lambda)}. \end{aligned}\tag{42.7}\]
+Hence
+\[|a_{fi}|^2 = \frac{1}{\hbar^2} |F_{fi}|^2 \frac{\e^{2\lambda t}}{(\omega_{fi} - \omega)^2 + \lambda^2}.\]
+The transition probability per unit time is given by the derivative
+\[\dd |a_{fi}|^2/\dd t = 2\lambda|a_{fi}|^2.\]
+There is a formula
+\[\lim_{\lambda \rightarrow 0} \frac{\lambda}{\pi(\alpha^2 + \lambda^2)} = \delta(\alpha),\tag{42.8}\]
+valid in the same sense as (42.4); with this we find, taking the limit $\lambda \rightarrow 0$,
+\[\frac{\dd }{\dd t} |a_{fi}|^2 \rightarrow \frac{2\pi}{\hbar^2} |F_{fi}|^2 \delta(\omega_{fi} - \omega),\]
+and thus return to (42.5).
+
+% Source PDF 171
+\origpage{154}%
+\section{Transitions in the continuous spectrum}
+
+One of the most important applications of perturbation theory is to calculate the probability of a transition in the continuous spectrum under the action of a constant (time-independent) perturbation. We have already mentioned that the states of the continuous spectrum are almost always degenerate. Having chosen in some manner the set of unperturbed wave functions corresponding to some given energy level, we can put the problem as follows. It is known that, at the initial instant, the system is in one of these states; it is required to determine the probability of the transition to another state with the same energy. For transitions from the initial state $i$ to states between $\nu_f$ and $\nu_f + \dd \nu_f$ we have at once from (42.5) (putting $\omega = 0$ and changing the notation)
+\[\dd w_{fi} = (2\pi/\hbar) |V_{fi}|^2 \delta(E_f - E_i) \dd \nu_f.\tag{43.1}\]
+This expression is, as we should expect, zero except for $E_f = E_i$: under the action of a constant perturbation, transitions occur only between states with the same energy. It must be noticed that, for transitions from states of the continuous spectrum, the quantity $\dd w_{fi}$ cannot be regarded directly as the transition probability; it is not even of the right dimensions (1/time). Formula (43.1) represents the number of transitions per unit time, and its dimensions depend on the chosen method of normalization of the wave functions of the continuous spectrum.\fn{The phenomena comprised within the theory here discussed include, for example, various types of collision; the system in its initial and final states is a set of free particles and the perturbation is the interaction between them. With appropriate normalization of the wave functions, (43.1) may then be the collision cross-section (see \S{}126).}
+
+Let us calculate the perturbed wave function, which before the action of the perturbation is the same as the original unperturbed function $\psi_i^{(0)}$. Using the method given at the end of \S{}42, we can regard the perturbation as being adiabatically applied according to $\e^{\lambda t}$ with $\lambda \rightarrow 0$. From (42.7), putting $\omega = 0$ and changing the notation, we have
+\[a_{fi}^{(1)} = V_{fi} \frac{\exp \{(\ii/\hbar)(E_f - E_i)t + \lambda t\}}{E_i - E_f + \ii \lambda}.\tag{43.2}\]
+The perturbed wave function is
+\[\Psi_i = \Psi_i^{(0)} + \int a_{fi}^{(1)} \Psi_f^{(0)} \dd \nu_f,\]
+where the integration is extended over the whole of the continuous spectrum.\fn{If there is also a discrete spectrum, then we must add to the integral in this formula (and subsequent ones) the appropriate sum over the states of the discrete spectrum.} Substitution of (43.2) gives
+\[\Psi_i = \left[ \psi_i^{(0)} + \int V_{fi} \psi_f^{(0)} \frac{\dd \nu_f}{E_i - E_f + \ii 0} \right] \exp \left( -\frac{\ii}{\hbar} E_i t \right).\tag{43.3}\]
+% Source PDF 172
+\origpage{155}%
+In the limit as $\lambda \rightarrow 0$, the factor $\e^{\lambda t}$ becomes unity. The term $+\ii 0$, denoting the limit of $\ii \lambda$ as $\lambda$ tends to zero from positive values, determines the manner of integration with respect to the variable $E_f$ ($\dd E_f$ occurs as a factor in $\dd \nu_f$ together with the differentials of other quantities which describe the states of the continuous spectrum). Without the term $\ii \lambda$, the integrand in (43.3) would have a pole at $E_f = E_i$, near which the integral would diverge. The term $\ii \lambda$ moves this pole into the upper half-plane of the complex variable $E_f$. After the limit $\lambda \rightarrow 0$ is taken, the pole returns to the real axis, but we know that the path of integration must pass beneath it:
+\[\input{figures/eq043-04}\tag{43.4}\]
+
+The time factor in (43.3) shows that this function belongs, as it should, to the same energy $E_i$ as the original unperturbed function. In other words, the function
+\[\psi_i = \psi_i^{(0)} + \int \frac{V_{fi}}{E_i - E_f + \ii 0} \psi_f^{(0)} \dd \nu_f\]
+satisfies Schrödinger's equation
+\[(\hat{H}_0 + \hat{V})\psi_i = E_i\psi_i.\]
+It is therefore natural that the expression obtained should correspond exactly to (38.8).\fn{With this formula, the way in which the integral is to be taken can be found from the condition that the asymptotic expression for $\psi_i$ at large distances should contain only an outgoing (and not an ingoing) wave (see \S{}136).}
+
+The calculations given above correspond to the first approximation of perturbation theory. It is not difficult to calculate the second approximation as well. To do this, we must derive the formula for the next approximation to $\Psi_i$; this is easily effected by using the method of \S{}38 (now that we know the method of dealing with the ``divergent'' integrals). A simple calculation gives the formula
+\[\begin{aligned} \Psi_i = & \left\{ \psi_i^{(0)} + \int \left[ V_{fi} + \int \frac{V_{f\nu}V_{\nu i}}{E_i - E_\nu + \ii 0} \dd \nu \right] \right. \\ & \times \left. \frac{\psi_f^{(0)} \dd \nu_f}{E_i - E_f + \ii 0} \right\} \e^{-(\ii/\hbar)E_i t}. \end{aligned}\tag{43.5}\]
+Comparing this expression with formula (43.3), we can write down the corresponding formula for the probability (or, more precisely, the number)
+% Source PDF 173
+\origpage{156}%
+of transitions, by direct analogy with (43.1):
+\[\dd w_{fi} = \frac{2\pi}{\hbar} \left| V_{fi} + \int \frac{V_{f\nu} V_{\nu i}}{E_i - E_\nu + \ii 0} \dd\nu\right|^2 \delta(E_i - E_f) \dd \nu_f.\tag{43.6}\]
+It may happen that the matrix element $V_{fi}$ for the transition considered vanishes. The effect is then zero in the first approximation, and (43.6) becomes
+\[\dd w_{fi} = \frac{2\pi}{\hbar} \left| \int \frac{V_{f\nu} V_{\nu i}}{E_i - E_\nu} \dd\nu\right|^2 \delta(E_f - E_i) \dd \nu_f.\tag{43.7}\]
+In applications of this formula, the point $E_\nu = E_i$ is not usually a pole of the integrand; the manner of integrating with respect to $E_\nu$ is then unimportant, and the integral can be taken along the real axis.
+
+The states $\nu$ for which $V_{f\nu}$ and $V_{\nu i}$ are not zero are usually called \emph{intermediate} states for the transition $i \rightarrow f$. Intuitively, we may say that this transition takes place as if in two steps $i \rightarrow \nu$ and $\nu \rightarrow f$ (but such a description must not be taken literally, of course). It may happen that the transition $i \rightarrow f$ can take place not through one but only through several successive intermediate states. Formula (43.7) can be at once generalized to such cases. For example, if two intermediate states are needed, we have
+\[\dd w_{fi}=\frac{2\pi}{\hbar}\left|\int\frac{V_{f\nu'}V_{\nu'\nu}V_{\nu i}}{(E_i-E_{\nu'})(E_i-E_\nu)}\dd\nu\,\dd\nu'\right|^2\delta(E_f-E_i)\dd\nu_f.\tag{43.8}\]
+Lastly, to clarify the mathematical significance of the integrals taken along a path of the form (43.4), we shall prove the formula
+\[\int \frac{f(x) \dd x}{x - a - \ii 0} = P \int \frac{f(x) \dd x}{x - a} + \ii \pi f(a),\tag{43.9}\]
+where the integration is along a segment of the real axis including the point $x = a$. If we pass round the pole $x = a$ along a semicircle of radius $\rho$, we find that the whole integral is equal to the sum of the integrals along the real axis from the lower limit to $a - \rho$ and from $a + \rho$ to the upper limit, together with $\ii \pi$ times the residue of the integrand at the pole. In the limit $\rho \rightarrow 0$, the integrals along the real axis make the integral along the complete segment, taken as a principal value (denoted by $P$), and the result is (43.9), which may also be symbolically written
+\[\frac{1}{x - a - \ii 0} = P \frac{1}{x - a} + \ii \pi \delta(x - a);\tag{43.10}\]
+$P$ here denotes the taking of the principal value when integrating the function $f(x)/(x - a)$.
+
+% Source PDF 174
+\origpage{157}%
+\section{The uncertainty relation for energy}
+
+Let us consider a system composed of two weakly interacting parts. We suppose that it is known that at some instant these parts have definite values of the energy, which we denote by $E$ and $\varepsilon$ respectively. Let the energy be measured again after some time interval $\Delta t$; the values $E'$, $\varepsilon'$ obtained are in general different from $E$, $\varepsilon$. It is easy to determine the order of magnitude of the most probable value of the difference $E' + \varepsilon' - E - \varepsilon$ which is found as a result of the measurement.
+
+According to formula (42.3) with $\omega = 0$, the probability of a transition of the system (after time $t$), under the action of a time-independent perturbation, from a state with energy $E$ to one with energy $E'$ is proportional to
+\[\sin^2[(E' - E)t/2\hbar]/(E' - E)^2.\]
+Hence we see that the most probable value of the difference $E' - E$ is of the order of $\hbar/t$.
+
+Applying this result to the case we are considering (the perturbation being the interaction between the parts of the system), we obtain the relation
+\[|E + \varepsilon - E' - \varepsilon'| \Delta t \sim \hbar.\tag{44.1}\]
+Thus the smaller the time interval $\Delta t$, the greater the energy change that is observed. It is important to notice that its order of magnitude $\hbar/\Delta t$ is independent of the amount of the perturbation. The energy change determined by the relation (44.1) will be observed, however weak the interaction between the two parts of the system. This result is peculiar to quantum theory and has a deep physical significance. It shows that, in quantum mechanics, the law of conservation of energy can be verified by means of two measurements only to an accuracy of the order of $\hbar/\Delta t$, where $\Delta t$ is the time interval between the measurements.
+
+The relation (44.1) is often called the \emph{uncertainty relation for energy}. However, it must be emphasized that its significance is entirely different from that of the uncertainty relation $\Delta p \Delta x \sim \hbar$ for the coordinate and momentum. In the latter, $\Delta p$ and $\Delta x$ are the uncertainties in the values of the momentum and coordinate at the same instant; they show that these two quantities can never have entirely definite values simultaneously. The energies $E$, $\varepsilon$, on the other hand, can be measured to any degree of accuracy at any instant. The quantity $(E + \varepsilon) - (E' + \varepsilon')$ in (44.1) is the difference between two exactly measured values of the energy $E + \varepsilon$ at two different instants, and not the uncertainty in the value of the energy at a given instant.
+
+If we regard $E$ as the energy of some system and $\varepsilon$ as that of a ``measuring apparatus'', we can say that the energy of interaction between them can be taken into account only to within $\hbar/\Delta t$. Let us denote by $\Delta E$, $\Delta \varepsilon$, ... the errors in the measurements of the corresponding quantities. In the favourable case when $\varepsilon$, $\varepsilon'$ are known exactly ($\Delta \varepsilon = \Delta \varepsilon' = 0$), we have
+\[\Delta(E - E') \sim \hbar/\Delta t.\tag{44.2}\]
+% Source PDF 175
+\origpage{158}%
+From this relation we can derive important consequences concerning the measurement of momentum. The process of measuring the momentum of a particle (for definiteness, we shall speak of an electron) consists in a collision of the electron with some other (``measuring'') particle, whose momenta before and after the collision can be regarded as known exactly.\fn{In the present analysis it is of no importance how the energy of the ``measuring'' particle is ascertained.} If we apply to this collision the law of conservation of momentum, we obtain three equations (the three components of a single vector equation) in six unknowns (the components of the momentum of the electron before and after the collision). The number of equations can be increased by bringing about a series of further collisions between the electron and ``measuring'' particles, and applying to each collision the law of conservation of momentum. This, however, increases the number of unknowns also (the momenta of the electron between collisions), and it is easy to see that, whatever the number of collisions, the number of unknowns will always be three more than the number of equations. Hence, in order to measure the momentum of the electron, it is necessary to bring in the law of conservation of energy at each collision, as well as that of momentum. The former, however, can be applied, as we have seen, only to an accuracy of the order of $\hbar/\Delta t$, where $\Delta t$ is the time between the beginning and end of the process in question.
+
+To simplify the subsequent discussion, it is convenient to consider an imaginary idealized experiment in which the ``measuring particle'' is a perfectly reflecting plane mirror; only one momentum component is then of importance, namely that perpendicular to the plane of the mirror. To determine the momentum $P$ of the particle, the laws of conservation of momentum and energy give the equations
+\[p' + P' - p - P = 0,\tag{44.3}\]
+\[|\varepsilon' + E' - \varepsilon - E| \sim \hbar/\Delta t,\tag{44.4}\]
+where $P, E$ are the momentum and energy of the particle, and $p, \varepsilon$ those of the mirror; the unprimed and primed quantities refer to the instants before and after the collision respectively. The quantities $p, p', \varepsilon, \varepsilon'$ relating to the ``measuring particle'' can be regarded as known exactly, i.e.~the errors in them are zero. Then we have for the errors in the remaining quantities, from the above equations:
+\[\Delta P = \Delta P', \quad |\Delta E' - \Delta E| \sim \hbar/\Delta t.\]
+But $\Delta E = (\partial E / \partial P) \Delta P = v \Delta P$, where $v$ is the velocity of the electron (before the collision), and similarly $\Delta E' = v' \Delta P' = v' \Delta P$. Hence we obtain
+\[|(v'_x - v_x) \Delta P_x| \sim \hbar/\Delta t.\tag{44.5}\]
+We have here added the suffix $x$ to the velocity and momentum, in order to emphasize that this relation holds for each of their components separately.
+
+This is the required relation. It shows that the measurement of the
+% Source PDF 176
+\origpage{159}%
+momentum of the electron (with a given degree of accuracy $\Delta P$) necessarily involves a change in its velocity (i.e.~in the momentum itself). This change becomes greater as the duration of the measuring process becomes shorter. The change in velocity can be made arbitrarily small only as $\Delta t \rightarrow \infty$, but measurements of momentum occupying a long time can be significant only for a free particle. The non-repeatability of a measurement of momentum after short intervals of time, and the ``two-faced'' nature of measurement in quantum mechanics---the necessity of a distinction between the measured value of a quantity and the value resulting from the process of measurement---are here exhibited with particular clarity.\fn{The relation (44.5) and the elucidation of the physical significance of the uncertainty relation for energy are due to N. Bohr (1928).}
+
+The conclusion reached at the beginning of this section, which was based on perturbation theory, can also be derived from another standpoint by considering the decay of a system under the action of some perturbation. Let $E_0$ be some energy level of the system, calculated without any allowance for the possibility of its decay. We denote by $\tau$ the \emph{lifetime} of this state of the system, i.e.~the reciprocal of the probability of decay per unit time. Then we find by the same method that
+\[|E_0 - E - \varepsilon| \sim \hbar/\tau,\tag{44.6}\]
+where $E$, $\varepsilon$ are the energies of the two parts into which the system decays. The sum $E + \varepsilon$, however, gives us an estimate of the energy of the system before it decays. Hence the above relation shows that the energy of a system, in some ``quasi-stationary'' state, which is free to decay can be determined only to within a quantity of the order of $\hbar/\tau$. This quantity is usually called the \emph{width} $\Gamma$ of the level. Thus
+\[\Gamma \sim \hbar/\tau.\tag{44.7}\]
+\section{Potential energy as a perturbation}
+
+The case where the total potential energy of the particle in an external field can be regarded as a perturbation merits special consideration. The unperturbed Schrödinger's equation is then the equation of free motion of the particle:
+\[\Delta\psi^{(0)} + k^2\psi^{(0)} = 0, \quad k = \sqrt{(2mE/\hbar^2)} = p/\hbar,\tag{45.1}\]
+and has solutions which represent plane waves. The energy spectrum of free motion is continuous, so that we are concerned with an unusual case of perturbation theory in a continuous spectrum. The solution of the problem is here more conveniently obtained directly, without having recourse to general formulae.
+
+The equation for the correction $\psi^{(1)}$ to the wave function in the first approximation is
+\[\Delta\psi^{(1)} + k^2\psi^{(1)} = (2mU/\hbar^2)\psi^{(0)},\tag{45.2}\]
+% Source PDF 177
+\origpage{160}%
+where $U$ is the potential energy. The solution of this equation, as we know from electrodynamics, can be written in the form of \emph{retarded potentials}, i.e.~in the form\fn{This is a particular integral of equation (45.2), to which we may add any solution of the same equation with zero on the right-hand side, i.e.~the unperturbed equation (45.1).}
+\[\psi^{(1)}(x, y, z) = -(m/2\pi\hbar^2) \int \psi^{(0)} U(x', y', z') \e^{\ii kr} \dd V'/r,\tag{45.3}\]
+where
+\[\dd V' = \dd x' \dd y' \dd z', \quad r^2 = (x-x')^2 + (y-y')^2 + (z-z')^2.\]
+Let us find what conditions must be satisfied by the field $U$ in order that it may be regarded as a perturbation. The condition of applicability of perturbation theory is contained in the requirement that $\psi^{(1)} \ll \psi^{(0)}$. Let $a$ be the order of magnitude of the dimensions of the region of space in which the field is noticeably different from zero. We shall first suppose that the energy of the particle is so small that $ka$ is at most of the order of unity. Then the factor $\e^{\ii kr}$ in the integrand of (45.3) is unimportant in an order-of-magnitude estimate, and the integral is of the order of $\psi^{(0)} |U| a^2$, so that
+\[\psi^{(1)} \sim m |U| a^2 \psi^{(0)} / \hbar^2,\]
+and we have the condition
+\[|U| \ll \hbar^2/ma^2 \quad (\text{for } ka \lesssim 1).\tag{45.4}\]
+We notice that the expression on the right has a simple physical meaning; it is the order of magnitude of the kinetic energy which the particle would have if enclosed in a volume of linear dimensions $a$ (since, by the uncertainty relation, its momentum would be of the order of $\hbar/a$).
+
+Let us consider, in particular, a potential well so shallow that the condition (45.4) holds for it. It is easy to see that in such a well there are no negative energy levels (R. Peierls 1929); this has been shown, for the particular case of a spherically symmetric well, in \S{}33, Problem. For, when $E = 0$, the unperturbed wave function reduces to a constant, which can be arbitrarily taken as unity: $\psi^{(0)} = 1$. Since $\psi^{(1)} \ll \psi^{(0)}$, it is clear that the wave function $\psi = 1 + \psi^{(1)}$ for motion in the well nowhere vanishes; the eigenfunction, being without nodes, belongs to the normal state, so that $E = 0$ remains the least possible value of the energy of the particle. Thus, if the well is sufficiently shallow, only an infinite motion of the particle is possible: the particle cannot be ``captured'' by the well. Note that this result is peculiar to quantum theory; in classical mechanics a particle can execute a finite motion in any potential well.
+
+It must be emphasized that all that has been said refers only to a three-dimensional well. In a one- or two-dimensional well (i.e.~one in which the field is a function of only one or two coordinates), there are always negative
+% Source PDF 178
+\origpage{161}%
+energy levels (see the Problems at the end of this section). This is related to the fact that, in the one- and two-dimensional cases, the perturbation theory under consideration is inapplicable for an energy $E$ which is zero (or very small).\fn{In the two-dimensional case $\psi^{(1)}$ is expressed (as is known from the theory of the two-dimensional wave equation) as an integral similar to (45.3), in which, instead of $\e^{\ii kr} \dd x' \dd y' \dd z'/r$ we have $\ii \pi H_0^{(1)}(kr) \dd x' \dd y'$, where $H_0^{(1)}$ is the Hankel function and $r^2 = (x-x')^2 + (y-y')^2$. As $k \rightarrow 0$, the Hankel function, and therefore the whole integral, tend logarithmically to infinity.
+Similarly, in the one-dimensional case, we have, in the integrand, $2\pi\ii\e^{\ii kr} \dd x'/k$, where $r = |x-x'|$, and as $k \rightarrow 0$ $\psi^{(1)}$ tends to infinity as $1/k$.}
+
+For large energies, when $ka \gg 1$, the factor $\e^{\ii kr}$ in the integrand plays an important part, and markedly reduces the value of the integral. The solution (45.3) in this case can be transformed; the alternative form, however, is more conveniently derived by returning to equation (45.2). We take as $x$-axis the direction of the unperturbed motion; the unperturbed wave function then has the form $\psi^{(0)} = \e^{\ii kx}$ (the constant factor is arbitrarily taken as unity). Let us seek a solution of the equation
+\[\Delta\psi^{(1)} + k^2\psi^{(1)} = (2m/\hbar^2)U\e^{\ii kx}\]
+in the form $\psi^{(1)} = \e^{\ii kx}f$; in view of the assumed large value of $k$, it is sufficient to retain in $\Delta\psi^{(1)}$ only those terms in which the factor $\e^{\ii kx}$ is differentiated one or more times. We then obtain for $f$ the equation
+\[2\ii k \partial f / \partial x = 2mU/\hbar^2,\]
+whence
+\[\psi^{(1)} = \e^{\ii kx}f = -(\ii m/\hbar^2k)\e^{\ii kx} \int U \dd x.\tag{45.5}\]
+An estimation of this integral gives $|\psi^{(1)}| \sim m|U|a/\hbar^2k$, so that the condition of applicability of perturbation theory in this case is
+\[|U| \ll (\hbar^2/ma^2)ka = \hbar v/a \quad (ka \gg 1),\tag{45.6}\]
+where $v = k\hbar/m$ is the velocity of the particle. It is to be observed that this condition is weaker than (45.4). Hence, if the field can be regarded as a perturbation at small energies of the particle, it can always be so regarded at large energies, whereas the converse is not necessarily true.\fn{In the one-dimensional case the condition for perturbation theory to be applicable is given by the inequality (45.6) for all $ka$. The derivation of the condition (45.4) given above for the three-dimensional case is not valid in the one-dimensional case, owing to the divergence of the resulting function $\psi^{(1)}$ (see the preceding footnote).}
+
+The applicability of the perturbation theory developed here to a Coulomb field requires special consideration. In a field where $U = \alpha/r$, it is impossible to separate a finite region of space outside which $U$ is considerably less than inside it. The required condition can be obtained by writing in (45.6) a variable distance $r$ instead of the parameter $a$; this leads to the inequality
+\[\alpha/\hbar v \ll 1.\tag{45.7}\]
+% Source PDF 179
+\origpage{162}%
+Thus, for large energies of the particle, a Coulomb field can be regarded as a perturbation.\fn{It must be borne in mind that the integral (45.5) with a field $U = \alpha/r$ diverges (logarithmically) when $x/\sqrt{(y^2 + z^2)}$ is large. Hence the wave function in a Coulomb field, obtained by means of perturbation theory, is inapplicable within a narrow cone about the $x$-axis.}
+
+Finally, we shall derive a formula which approximately determines the wave function of a particle whose energy $E$ everywhere considerably exceeds the potential energy $U$ (no other conditions being imposed). In the first approximation, the wave function depends on the coordinates in the same way as for free motion (whose direction is taken as the $x$-axis). Accordingly, let us look for $\psi$ in the form $\psi = \e^{\ii kx}F$, where $F$ is a function of the coordinates which varies slowly in comparison with the factor $\e^{\ii kx}$ (but we cannot in general say that it is close to unity). Substituting in Schrödinger's equation, we obtain for $F$ the equation
+\[2\ii k \partial F / \partial x = (2m/\hbar^2) UF,\tag{45.8}\]
+whence
+\[\psi=\e^{\ii kx}F=\text{constant}\times\e^{\ii kx}\e^{-(\ii/\hbar v)\int U\dd x}.\tag{45.9}\]
+This is the required expression. It should, however, be borne in mind that this formula is not valid at large distances. In equation (45.8) a term $\Delta F$ has been omitted which contains second derivatives of $F$. The derivative $\partial^2 F / \partial x^2$, together with the first derivative $\partial F / \partial x$, tends to zero at large distances, but the derivatives with respect to the transverse coordinates $y$ and $z$ do not tend to zero, and can be neglected only if $x \ll ka^2$.
+
+\problems
+
+\problem Determine the energy level in a one-dimensional potential well whose depth is small. It is assumed that the condition (45.4) is satisfied.
+
+\solution We make the hypothesis, which will be confirmed by the result, that the energy level $|E| \ll |U|$. Then, on the right-hand side of Schrödinger's equation
+\[\dd^2\psi/\dd x^2 = (2m/\hbar^2)[U(x) - E]\psi,\]
+we can neglect $E$ in the region of the well, and regard $\psi$ as a constant, which without loss of generality can be taken as unity:
+\[\dd^2\psi/\dd x^2 = 2mU/\hbar^2.\]
+We integrate this equation with respect to $x$ between two points $\pm x_1$ such that $a \ll x_1 \ll 1/\kappa$, where $a$ is the width of the well and $\kappa = \sqrt{(2m|E|/\hbar^2)}$. Since the integral of $U(x)$ converges, the integration on the right can be extended to the whole range from $-\infty$ to $+\infty$:
+\[\left[ \frac{\dd \psi}{\dd x} \right]_{-x_1}^{x_1} = \frac{2m}{\hbar^2} \int_{-\infty}^{\infty} U \dd x.\tag{1}\]
+At large distances from the well, the wave function is of the form $\psi = \e^{\pm \kappa x}$. Substituting this in (1), we find
+\[-2\kappa = (2m/\hbar^2) \int_{-\infty}^{\infty} U \dd x\]
+% Source PDF 180
+\origpage{163}%
+or
+\[|E| = (m/2\hbar^2) \left[ \int_{-\infty}^{\infty} U \, \dd x \right]^2.\]
+We see that, in accordance with the hypothesis, the energy of the level is a small quantity of a higher order (the second) than the depth of the well.
+
+\problem Determine the energy level in a two-dimensional potential well $U(r)$ (where $r$ is the polar coordinate in the plane) of small depth; it is assumed that the integral $\int_0^\infty r U \, \dd r$ converges.
+
+\solution Proceeding as in the previous problem, we have in the region of the well the equation
+\[\frac{1}{r} \frac{\dd }{\dd r} \left( r \frac{\dd \psi}{\dd r} \right) = \frac{2m}{\hbar^2} U.\]
+Integrating this with respect to $r$ from 0 to $r_1$ (where $a \ll r_1 \ll 1/\kappa$), we find
+\[\left[ \frac{\dd \psi}{\dd r} \right]_{r=r_1} = \frac{2m}{\hbar^2 r_1} \int_0^\infty r U(r) \, \dd r.\tag{1}\]
+At large distances from the well, the equation of free motion in two dimensions is
+\[\frac{1}{r} \frac{\dd }{\dd r} \left( r \frac{\dd \psi}{\dd r} \right) + \frac{2m}{\hbar^2} E\psi = 0,\]
+and has a solution (vanishing at infinity) $\psi = \text{constant} \times H_0^{(1)}(\ii\kappa r)$; for small values of the argument, the leading term in this function is proportional to $\log \kappa r$. Bearing this in mind, we equate the logarithmic derivatives of $\psi$ for $r \sim a$ inside the well (the right-hand side of (1)) and outside it, obtaining
+\[\frac{1}{a \log \kappa a} \approx \frac{2m}{\hbar^2 a} \int_0^\infty U(r) r \, \dd r,\]
+whence
+\[|E|\sim\frac{\hbar^2}{ma^2}\exp\left\{-\frac{\hbar^2}{m}\left|\int_0^\infty U r\,\dd r\right|^{-1}\right\}.\]
+We see that the energy of the level is exponentially small compared with the depth of the well.

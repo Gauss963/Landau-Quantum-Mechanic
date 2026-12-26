@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\foreach \s/\p/\q in {1/above/below,-1/below/above}{
+\coordinate (A) at (-3,.85*\s);\coordinate (B) at (3,.85*\s);
+\coordinate (C) at (.58,1.52*\s);\coordinate (N) at (0,2.0*\s);
+\draw[guide] (N)--(0,1.07*\s);
+\draw[track] (N)--(A)--(C)--(B)--(N)--(C);
+\draw[Guide] (A)--(B);
+\fill[FieldTeal] (N) circle (2.6pt) node[\p=2pt] {N};
+\foreach \x/\y in {A/left,B/right,C/\q}
+ \draw[BodyBlue,fill=white] (\x) circle (2.25pt) node[\y=2pt] {H};}
+\end{tikzpicture}%

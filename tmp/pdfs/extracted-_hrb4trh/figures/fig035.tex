@@ -1,0 +1,20 @@
+\begin{tikzpicture}[mechanics]
+\foreach \a/\b in {-.39/.50,.61/.42,-1/0,1/0}{\symplane{\a,\b}{1.19}}
+\draw[FieldTeal,fill=FieldTeal!16] (-1,0)--(-.39,.5)--(.61,.42)--(1,0)--(.39,-.50)--(-.61,-.42)--cycle;
+\symrod{1.27}{0}\symrod{.78}{.54}\symrod{.49}{-.54}
+\foreach \a/\b in {-.61/-.42,.39/-.50}{\symplane{\a,\b}{1.19}}
+\sympole{3}{2.14}
+\node at (0,-2.82) {$D_{3h}$};
+\begin{scope}[xshift=3.66cm]
+\foreach \a/\b in {-.58/.47,.72/.17,-.72/-.17,.58/-.47}{\symplane{\a,\b}{1.19}}
+\symrod{1.19}{-.32}\symrod{.97}{.78}
+\sympole{4}{2.22}
+\node at (0,-2.82) {$D_{2d}$};
+\end{scope}
+\begin{scope}[xshift=7.55cm]
+\foreach \a/\b in {-.35/.64,.69/.58,-.98/.26,.98/-.26,-.69/-.58,.35/-.64}{\symplane{\a,\b}{1.23}}
+\symrod{1.81}{.41}\symrod{1.48}{-1.12}\symrod{.33}{1.53}
+\sympole{6}{2.41}
+\node at (0,-2.82) {$D_{3d}$};
+\end{scope}
+\end{tikzpicture}%
