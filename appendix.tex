@@ -10,21 +10,21 @@
 The equation
 \[y'' - 2xy' + 2ny = 0 \tag{a.1}\]
 belongs to a class which can be solved by what is called \emph{Laplace's method}.\fn{See, for instance, E. Goursat, \emph{Cours d'Analyse Mathématique}, Vol. II, Gauthier-Villars, Paris; V. I. Smirnov, \emph{Course of Higher Mathematics}, Vol. III, Part 2, Pergamon, Oxford, 1964.} This method is applicable to any linear equation of the form
-\[\sum_{m=0}^n (a_m + b_m x) \frac{d^m y}{\dd x^m} = 0,\]
+\[\sum_{m=0}^n (a_m + b_m x) \frac{\dd^m y}{\dd x^m} = 0,\]
 whose coefficients are of degree in $x$ not higher than the first, and consists in the following procedure. We form the polynomials
 \[P(t) = \sum_{m=0}^n a_m t^m, \quad Q(t) = \sum_{m=0}^n b_m t^m,\]
 and from them the function
-\[Z(t) = (1/Q) e^{\int (P/Q) \dd t},\]
+\[Z(t) = (1/Q) \e^{\int (P/Q) \dd t},\]
 which is determined to within a constant factor. Then the solution of the equation under consideration can be expressed as a complex integral:
-\[y = \int_C Z(t) e^{xt} \dd t,\]
+\[y = \int_C Z(t) \e^{xt} \dd t,\]
 where the path of integration $C$ is taken so that the integral is finite and non-zero, and the function
-\[V = e^{xt} Q Z\]
+\[V = \e^{xt} Q Z\]
 returns to its original value when $t$ describes the contour $C$ (which may be either closed or open).
 
 In the case of equation (a.1) we have
-\[P = t^2 + 2n, \quad Q = -2t, \quad Z = -\frac{1}{2t^{n+1}} e^{-t^{1/4}}, \quad V = \frac{1}{t^n} e^{xt - t^{1/4}},\]
+\[P = t^2 + 2n, \quad Q = -2t, \quad Z = -\frac{1}{2t^{n+1}} \e^{-t^2/4}, \quad V = \frac{1}{t^n} \e^{xt - t^2/4},\]
 so that its solution is
-\[y = \int e^{xt - t^{1/4}} \dd t / t^{n+1}. \tag{a.2}\]
+\[y = \int \e^{xt - t^2/4} \dd t / t^{n+1}. \tag{a.2}\]
 % Source PDF 669
 \origpage{652}%
 For physical applications we need only consider values $n > -\frac{1}{2}$. For these values the contour of integration can be taken as $C_1$ or $C_2$ (Fig.~52); these satisfy the required conditions\fn{These paths will not serve for negative integral $n$, since the integral (a.2) along them then vanishes identically.}, since the function $V$ vanishes at their ends ($t = +\infty$ or $t = -\infty$).
@@ -33,30 +33,30 @@ For physical applications we need only consider values $n > -\frac{1}{2}$. For t
   \caption{}\label{fig:52}
 \end{figure}
 Let us find the values of the parameter $n$ for which equation (a.1) has solutions finite for all finite $x$, which tend to infinity, as $x \rightarrow \pm\infty$, not more rapidly than every finite power of $x$. First, we consider non-integral values of $n$. The integrals (a.2) along $C_1$ and $C_2$ then give two independent solutions of equation (a.1). We transform the integral along $C_1$ by introducing the variable $u$ such that $t = 2(x-u)$. Omitting a constant factor, we find
-\[y = e^{x'} \int_{C_1'} e^{-u'} \dd u / (u-x)^{n+1}, \tag{a.3}\]
+\[y = \e^{x^2} \int_{C_1'} \e^{-u^2} \dd u / (u-x)^{n+1}, \tag{a.3}\]
 where the integration is taken over the contour $C_1'$ in the complex plane of $u$, as shown in Fig.~53.
 \begin{figure}[htbp]
   \centering\input{figures/fig053}
   \caption{}\label{fig:53}
 \end{figure}
-As $x \rightarrow +\infty$, the whole path of integration $C_1'$ moves to infinity, and the integral in (a.3) tends to zero as $e^{-x'}$. As $x \rightarrow -\infty$, however, the path of integration extends along the whole of the real axis, and the integral in (a.3) does not tend exponentially to zero, so that the function $y(x)$ becomes infinite essentially as $e^{x'}$. Similarly, it is easy to see that the integral (a.2) along the contour $C_2$ diverges exponentially as $x \rightarrow +\infty$.
+As $x \rightarrow +\infty$, the whole path of integration $C_1'$ moves to infinity, and the integral in (a.3) tends to zero as $\e^{-x^2}$. As $x \rightarrow -\infty$, however, the path of integration extends along the whole of the real axis, and the integral in (a.3) does not tend exponentially to zero, so that the function $y(x)$ becomes infinite essentially as $\e^{x^2}$. Similarly, it is easy to see that the integral (a.2) along the contour $C_2$ diverges exponentially as $x \rightarrow +\infty$.
 
 % Source PDF 670
 \origpage{653}%
 For positive integral $n$ (including zero), on the other hand, the integrals along the straight parts of the path of integration cancel, and the two integrals (a.3), along $C_1'$ and $C_2'$, reduce to an integral along a closed path round the point $u = x$. Thus we have the solution
-\[y(x) = e^{x'} \oint e^{-u'} \dd u / (u-x)^{n+1},\]
+\[y(x) = \e^{x^2} \oint \e^{-u^2} \dd u / (u-x)^{n+1},\]
 which satisfies the conditions stated. According to Cauchy's well-known formula for the derivatives of an analytic function,
-\[f^{(n)}(x) = \frac{n!}{2^n n!} \oint \frac{f(t)}{(t-x)^{n+1}} \dd t,\]
+\[f^{(n)}(x) = \frac{n!}{2\pi\ii} \oint \frac{f(t)}{(t-x)^{n+1}} \dd t,\]
 $y(x)$ is, apart from a constant factor, an \emph{Hermite polynomial}:
-\[H_n(x) = (-1)^n e^{x'} \frac{d^n}{\dd x^n} e^{-x'}. \tag{a.4}\]
+\[H_n(x) = (-1)^n \e^{x^2} \frac{\dd^n}{\dd x^n} \e^{-x^2}. \tag{a.4}\]
 The polynomial $H_n$, expanded in decreasing powers of $x$, has the open form
-\[H_n(x) = (2x)^n - \frac{n(n-1)}{1} (2x)^{n-2} + \frac{n(n-1)(n-2)(n-3)}{1.2} (2x)^{n-4} - \dots \tag{a.5}\]
+\[H_n(x) = (2x)^n - \frac{n(n-1)}{1} (2x)^{n-2} + \frac{n(n-1)(n-2)(n-3)}{1\cdot2} (2x)^{n-4} - \dots \tag{a.5}\]
 It contains only powers of $x$ which are of the same parity as $n$. We may write out here the first few Hermite polynomials:
 \[H_0 = 1, \quad H_1 = 2x, \quad H_2 = 4x^2 - 2, \quad H_3 = 8x^3 - 12x, \quad H_4 = 16x^4 - 48x^2 + 12. \tag{a.6}\]
-To calculate the normalization integral, we replace $e^{-x'} H_n$ by its expression in (a.4) and integrate $n$ times by parts:
-\[\begin{aligned} \int_{-\infty}^{\infty} e^{-x'} H_n^2(x) \dd x &= \int_{-\infty}^{\infty} (-1)^n H_n(x) \frac{d^n}{\dd x^n} e^{-x'} \dd x \\ &= \int_{-\infty}^{\infty} e^{-x'} \frac{d^n}{\dd x^n} H_n \dd x. \end{aligned}\]
-But $d^n H_n / \dd x^n$ is a constant, $2^n n!$. Thus
-\[\int_{-\infty}^{\infty} e^{-x'} H_n^2(x) \dd x = 2^n n! \sqrt{\pi}. \tag{a.7}\]
+To calculate the normalization integral, we replace $\e^{-x^2} H_n$ by its expression in (a.4) and integrate $n$ times by parts:
+\[\begin{aligned} \int_{-\infty}^{\infty} \e^{-x^2} H_n^2(x) \dd x &= \int_{-\infty}^{\infty} (-1)^n H_n(x) \frac{\dd^n}{\dd x^n} \e^{-x^2} \dd x \\ &= \int_{-\infty}^{\infty} \e^{-x^2} \frac{\dd^n}{\dd x^n} H_n \dd x. \end{aligned}\]
+But $\dd^n H_n / \dd x^n$ is a constant, $2^n n!$. Thus
+\[\int_{-\infty}^{\infty} \e^{-x^2} H_n^2(x) \dd x = 2^n n! \sqrt{\pi}. \tag{a.7}\]
 % Source PDF 671
 \origpage{654}%
 \section{The Airy function}
@@ -64,58 +64,62 @@ But $d^n H_n / \dd x^n$ is a constant, $2^n n!$. Thus
 The equation
 \[y'' - xy = 0 \tag{b.1}\]
 is of Laplace's type (see \S{}a). Following the general method, we form the functions
-\[P = t^2, \quad Q = -1, \quad Z = -e^{-t^2/3}, \quad V = e^{xt - t^3/3},\]
+\[P = t^2, \quad Q = -1, \quad Z = -\e^{-t^3/3}, \quad V = \e^{xt - t^3/3},\]
 so that the solution can be represented in the form
-\[y(x) = \text{constant} \times \int_C e^{xt - t^3/3} \dd t. \tag{b.2}\]
-The path of integration $C$ must be chosen so that the function $V$ vanishes at both ends of it. These ends must therefore go to infinity in the regions of the complex plane of $t$ in which $\operatorname{re} t^3 > 0$ (the shaded regions in Fig.~54).
+\[y(x) = \text{constant} \times \int_C \e^{xt - t^3/3} \dd t. \tag{b.2}\]
+The path of integration $C$ must be chosen so that the function $V$ vanishes at both ends of it. These ends must therefore go to infinity in the regions of the complex plane of $t$ in which $\operatorname{Re} t^3 > 0$ (the shaded regions in Fig.~54).
 \begin{figure}[htbp]
   \centering\input{figures/fig054}
   \caption{}\label{fig:54}
 \end{figure}
 A solution finite for all $x$ is obtained by taking the path $C$ as shown in the figure. It can be displaced in any manner provided that the ends of it go to infinity in the same two shaded sectors (I and III in Fig.~54). We notice that, by taking a path which lay in sectors III and II (say), we should obtain a solution which becomes infinite as $x \rightarrow \infty$.
 
-Deforming the path $C$ so that it goes along the imaginary axis, we obtain the function (b.2) in the form (substituting $t = iu$)
-\[\Phi(x) = \frac{1}{\sqrt{\pi}} \int_0^\infty \cos(ux + \frac{1}{2}u^3) \dd u. \tag{b.3}\]
+Deforming the path $C$ so that it goes along the imaginary axis, we obtain the function (b.2) in the form (substituting $t = \ii u$)
+\[\Phi(x) = \frac{1}{\sqrt{\pi}} \int_0^\infty \cos(ux + \tfrac13 u^3) \dd u. \tag{b.3}\]
 % Source PDF 672
 \origpage{655}%
-The constant in (b.2) has been put equal to $-i/2\sqrt{\pi}$, and we have denoted the function thus obtained by $\Phi(x)$; it is called the \emph{Airy function}.\fn{We follow the definition proposed by V. A. Fok; see G. D. Yakovleva, \emph{Tabletsy funktsii Etri} (\emph{Tables of Airy Functions}), Nauka, Moscow, 1969. The function $\Phi(x)$ is one of two defined by Fok, who denotes it by $V(x)$. In the literature, another definition of the Airy function is also found, which differs from (b.3) by a constant factor: $Ai(x) = \Phi(x)/\sqrt{\pi}$.}
+The constant in (b.2) has been put equal to $-\ii/2\sqrt{\pi}$, and we have denoted the function thus obtained by $\Phi(x)$; it is called the \emph{Airy function}.\fn{We follow the definition proposed by V. A. Fok; see G. D. Yakovleva, \emph{Tablitsy funktsii Éĭri} (\emph{Tables of Airy Functions}), Nauka, Moscow, 1969. The function $\Phi(x)$ is one of two defined by Fok, who denotes it by $V(x)$. In the literature, another definition of the Airy function is also found, which differs from (b.3) by a constant factor: $\operatorname{Ai}(x) = \Phi(x)/\sqrt{\pi}$.}
 
-The asymptotic expression for $\Phi(x)$ for large values of $x$ is obtained by calculating the integral (b.2) by the \emph{saddle-point method}. For $x > 0$, the exponent in the integrand has an extremum for $t = \pm\sqrt{x}$, and the ``direction of steepest descent'' of the integrand is parallel to the imaginary axis. Accordingly, to obtain the asymptotic expression for large positive $x$, we expand the exponent in powers of $t + \sqrt{x}$ and integrate along the line $C_1$ (Fig.~54), which is parallel to the imaginary axis; the distance $O.A = \sqrt{x}$. Making the substitution $t = -\sqrt{x+iu}$, we have
-\[\Phi(x) \approx \frac{1}{2}\sqrt{\pi} \int_{-\infty}^{\infty} e^{-(2/3)x^{3/2} - u^2 \sqrt{x}} \dd u,\]
+The asymptotic expression for $\Phi(x)$ for large values of $x$ is obtained by calculating the integral (b.2) by the \emph{saddle-point method}. For $x > 0$, the exponent in the integrand has an extremum for $t = \pm\sqrt{x}$, and the ``direction of steepest descent'' of the integrand is parallel to the imaginary axis. Accordingly, to obtain the asymptotic expression for large positive $x$, we expand the exponent in powers of $t + \sqrt{x}$ and integrate along the line $C_1$ (Fig.~54), which is parallel to the imaginary axis; the distance $OA = \sqrt{x}$. Making the substitution $t = -\sqrt x+\ii u$, we have
+\[\Phi(x) \approx \frac{1}{2}\sqrt{\pi} \int_{-\infty}^{\infty} \e^{-(2/3)x^{3/2} - u^2 \sqrt{x}} \dd u,\]
 whence
-\[\Phi(x) \approx \frac{1}{2}x^{-1/4}e^{-(2/3)x^{3/2}}. \tag{b.4}\]
+\[\Phi(x) \approx \frac{1}{2}x^{-1/4}\e^{-(2/3)x^{3/2}}. \tag{b.4}\]
 Thus, for large positive $x$, the function $\Phi(x)$ diminishes exponentially.
 
-To obtain the asymptotic expression for large negative values of $x$, we notice that, for $x < 0$, the exponent has an extremum for $t = \ii \sqrt{|x|}$ and $t = -\ii \sqrt{|x|}$, and the direction of steepest descent at these points is along lines at angles $-\frac{1}{2}\pi$ and $\frac{1}{2}\pi$ respectively to the real axis. Taking as the path of integration the broken line $C_3$ (the distance $OB = \sqrt{|x|}$), we have, after some simple transformations,
-\[\Phi(x) = |x|^{-1/4} \sin(\frac{1}{2}|x|^{3/2} + \frac{1}{2}\pi). \tag{b.5}\]
+To obtain the asymptotic expression for large negative values of $x$, we notice that, for $x < 0$, the exponent has an extremum for $t = \ii\sqrt{|x|}$ and $t = -\ii\sqrt{|x|}$, and the direction of steepest descent at these points is along lines at angles $-\tfrac14\pi$ and $\tfrac14\pi$ respectively to the real axis. Taking as the path of integration the broken line $C_3$ (the distance $OB = \sqrt{|x|}$), we have, after some simple transformations,
+\[\Phi(x) = |x|^{-1/4} \sin(\tfrac23|x|^{3/2} + \tfrac14\pi). \tag{b.5}\]
 Thus, in the region of large negative $x$, the function $\Phi(x)$ is oscillatory. We may mention that the first (and highest) maximum of the function $\Phi(x)$ is $\Phi(-1.02) = 0.95$.
 
-The Airy function can be expressed in terms of Bessel functions of order $\frac{1}{2}$. The equation (b.1), as can easily be seen, has the solution
-\[\sqrt{x}Z_{1/3}(\frac{1}{2}x^{3/2}),\]
-where $Z_{1/3}(x)$ is any solution of Bessel's equation of order $\frac{1}{2}$. The solution which is the same as (b.3) is
-\[\left. \begin{aligned} \Phi(x) &= \frac{1}{2}\sqrt{(\pi x)[I_{-1/3}(\frac{1}{2}x^{3/2}) - I_{1/3}(\frac{1}{2}x^{3/2})]} \\ &\equiv \sqrt{(x/3\pi)K_{1/3}(\frac{1}{2}x^{3/2})} \text{ for } x > 0, \\ \Phi(x) &= \frac{1}{2}\sqrt{(\pi|x|)[J_{-1/3}(\frac{1}{2}|x|^{3/2}) + J_{1/3}(\frac{1}{2}|x|^{3/2})]} \text{ for } x < 0, \end{aligned} \right\} \tag{b.6}\]
+The Airy function can be expressed in terms of Bessel functions of order $\tfrac13$. The equation (b.1), as can easily be seen, has the solution
+\[\sqrt{x}Z_{1/3}(\tfrac23 x^{3/2}),\]
+where $Z_{1/3}(x)$ is any solution of Bessel's equation of order $\tfrac13$. The solution which is the same as (b.3) is
+\[\left.\begin{aligned}
+\Phi(x)&=\tfrac13\sqrt{\pi x}\,[I_{-1/3}(\tfrac23 x^{3/2})-I_{1/3}(\tfrac23 x^{3/2})]\\
+&\equiv\sqrt{x/(3\pi)}\,K_{1/3}(\tfrac23 x^{3/2})\quad\text{for }x>0,\\
+\Phi(x)&=\tfrac13\sqrt{\pi|x|}\,[J_{-1/3}(\tfrac23 |x|^{3/2})+J_{1/3}(\tfrac23 |x|^{3/2})]\quad\text{for }x<0,
+\end{aligned}\right\}\tag{b.6}\]
 where
-\[I_{\nu}(x) = i^{-\nu}J_{\nu}(ix), \quad K_{\nu}(x) = \frac{\pi}{2 \sin \nu \pi} [I_{-\nu}(x) - I_{\nu}(x)].\]
+\[I_{\nu}(x) = \ii^{-\nu}J_{\nu}(\ii x), \quad K_{\nu}(x) = \frac{\pi}{2 \sin \nu \pi} [I_{-\nu}(x) - I_{\nu}(x)].\]
 
 % Source PDF 673
 \origpage{656}%
 Using the recurrence relations
-\[K_{v-1}(x) - K_{v+1}(x) = -\frac{2\nu}{x}K_v(x),\]
-\[2K_v'(x) = -K_{v-1}(x) - K_{v+1}(x),\]
+\[K_{\nu-1}(x) - K_{\nu+1}(x) = -\frac{2\nu}{x}K_\nu(x),\]
+\[2K_\nu'(x) = -K_{\nu-1}(x) - K_{\nu+1}(x),\]
 we easily find for the derivative of the Airy function
-\[\Phi'(x) = -\frac{x}{\sqrt{3\pi}}K_{2/3}(\frac{x}{2}x^{3/2}) \text{ for } x > 0. \tag{b.7}\]
+\[\Phi'(x) = -\frac{x}{\sqrt{3\pi}}K_{2/3}(\tfrac23x^{3/2}) \text{ for } x > 0. \tag{b.7}\]
 When $x = 0$,
-\[\Phi(0) = \frac{\sqrt{\pi}}{3^{2/3}\Gamma(\frac{x}{2})} = 0.629,\]
-\[\Phi'(0) = -\frac{3^{1/6}\Gamma(\frac{x}{2})}{2\sqrt{\pi}} = -0.459.\]
+\[\Phi(0) = \frac{\sqrt{\pi}}{3^{2/3}\Gamma(\tfrac23)} = 0.629,\]
+\[\Phi'(0) = -\frac{3^{1/6}\Gamma(\tfrac23)}{2\sqrt{\pi}} = -0.459.\]
 Figure 55 shows a graph of the Airy function.
 \begin{figure}[htbp]
   \centering\input{figures/fig055}
   \caption{}\label{fig:55}
 \end{figure}
-\section[Legendre polynomials]{Legendre polynomials\protect\footnotemark}\footnotetext{There are in the mathematical literature many good accounts of the theory of spherical harmonics. Here we shall give, for reference, only a few basic relations, and make no attempt at a systematic discussion of the theory of these functions.}
+\section{Legendre polynomials}
 
-The Legendre polynomials $P_l(\cos \theta)$ are defined by the formula
-\[P_l(\cos \theta) = \frac{1}{2^l l!} \frac{d^l}{(\dd \cos \theta)^l} (\cos^2 \theta - 1)^l. \tag{c.1}\]
+The Legendre polynomials $P_l(\cos \theta)$ are defined by the formula\fn{There are in the mathematical literature many good accounts of the theory of spherical harmonics. Here we shall give, for reference, only a few basic relations, and make no attempt at a systematic discussion of the theory of these functions.}
+\[P_l(\cos \theta) = \frac{1}{2^l l!} \frac{\dd^l}{(\dd \cos \theta)^l} (\cos^2 \theta - 1)^l. \tag{c.1}\]
 % Source PDF 674
 \origpage{657}%
 They satisfy the differential equation
