@@ -22,40 +22,27 @@ math 620 a_c = \hbar^2 / m Z_1 Z_2 e^2
 623 inelastic free crosssections doyi dopes daye | aligned
 624 dors prdoy pdor dosido tinea osteo pdozidoy bppay srzt iand oalso | 
 625 arises unitari reese tian rako | unitarity
-math 625 f_{ab}^{(l)} = \frac{1}{2\ii k_a} (e^{2i\delta_a} - 1) \delta_{ab} - \frac{1}{2\sqrt{
 626 breit wigner formulae thefae temacmpe emacmboe useupomav cavarm | 
 627 collisions talo ancy dora | 
-math 627 f_e(\theta) = f^{(0)}(\theta) - \frac{2l+1}{2k} \frac{\Gamma_e}{E - E_0 + \frac{1}{2}
 628 breit wigner formulae chsy cure crosssection | 
 math 628 \sigma_e = 4\pi\alpha^2 + \frac{\pi}{k^2} \frac{\Gamma_e^2 + 4\alpha k\Gamma_e(E-E_0)
 math 628 \sigma_e = \frac{\pi}{k^2} \frac{\Gamma_e^2}{(E-E_0)^2 + \frac{1}{4}\Gamma^2}.\tag{14
 629 collisions alll | 
 630 breit wigner formulae samy | 
 631 collisions crosssection setkr | aligned
-math 631 \bar{\sigma}_e^{\text{opt}} = (\pi/k^2) |S-1|^2,\tag{145.21}
+math 631 \bar{\sigma}_e^{\text{opt}} = (\pi/k^2) |\bar S-1|^2,\tag{145.21}
 math 631 Se^{\ii kr}/r
 math 631 \bar{\sigma}_a^{\text{opt}} = \bar{\sigma}_t - \bar{\sigma}_e^{\text{opt}}
-math 631 S = e^{2\ii \delta^{(*)}} \left( 1 - \frac{i\Gamma_e}{E - E_0 + \frac{1}{2}i\Gamma} \
-math 632 S = e^{2\ii \delta(^0)}(1 - \pi\bar{\Gamma}_e/D),\tag{145.23}
 633 inelastic collisions regionr eter xtiko schrodinger | schr dinger
 634 reactions veae | 
-math 634 \dd w_E = \text{constant} \times \frac{\sqrt{EdE}}{E + |\varepsilon|}.\tag{146.4}
 635 inelastic collisions crosssection | 
-636 behaviour sections aves avve exjer | aligned
-math 636 S_0 = e^{2i\delta_0} \left[ 1 - \frac{k_t^2}{2\pi} A \sqrt{(E - E_t)} \right],\tag{14
-math 636 S_l = e^{2i\delta_l} \quad (l \neq 0),\tag{147.7}
-math 636 f(\theta, E) = f_t(\theta) - \frac{k_t}{4\pi l} A \sqrt{(E - E_t)} e^{2i\delta_0},\ta
-math 636 \begin{aligned} \frac{\dd \sigma}{\dd o} &= |f_t(\theta)|^2 + \frac{k_t}{2\pi} A \sqr
-637 inelastic collisions lving | lying array
-math 637 (e^{2i\delta_0} - 1)/2\ii k_t
+636 behaviour sections aves avve exjer | aligned cases
+637 inelastic collisions lving | lying cases
 638 behaviour | 
 639 inelastic collisions saara sgprp shortrange savro sagra arbi rrot lome crosssections | short
-math 639 e^{-\kappa r}
-math 639 S_{aa} = \frac{1 + \beta\lambda}{1 + \beta^*\lambda} e^{2\ii \eta},\tag{147.12}
+math 639 e^{-\kappa_b r}
 640 behaviour sections near tirst | 
 math 640 \lambda = \frac{\ii}{1 - e^{-2\pi/k_b}} - \frac{1}{\pi} \left( \log k_b + \frac{1}{2}
-math 640 S_{aa} = \frac{1 + \ii \beta}{1 + \ii \beta^*} e^{2\ii \eta} \quad (E > E_t);\tag{147
-math 640 S_{aa} = e^{2\ii \eta} \frac{\beta - \tan(\pi/\kappa_b)}{\beta^* - \tan(\pi/\kappa_b)
 641 subthreshold | 
 642 inelastic collisions fast atoms zefr kknp larnty | 
 math 642 U = Ze^2/r - \sum_{a=1}^Z e^2/|\mathbf{r} - \mathbf{r}_a|;
