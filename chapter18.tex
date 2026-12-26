@@ -934,75 +934,75 @@ The condition (152.1) enables us to consider the motion of the incident particle
 \[\psi(\mathbf{r}, \mathbf{R}_1, \mathbf{R}_2, \dots) = \phi(\mathbf{r}; \mathbf{R}_1, \mathbf{R}_2, \dots) \Phi_i(\mathbf{R}_1, \mathbf{R}_2, \dots).\tag{152.2}\]
 Here $\Phi_i(\mathbf{R}_1, \mathbf{R}_2, \dots)$ is the wave function of the $i$th internal state of the nucleus; $\mathbf{R}_1, \mathbf{R}_2, \dots$ are the radius vectors of the nucleons in it. The factor $\phi(\mathbf{r}; \mathbf{R}_1, \mathbf{R}_2, \dots)$ is the wave function of the particle undergoing scattering ($\mathbf{r}$ being its radius vector) for given values of $\mathbf{R}_1, \mathbf{R}_2, \dots$, which act as parameters in Schrödinger's equation
 \[\left[ -\frac{\hbar^2}{2m} \Delta + \sum_a U_a(\mathbf{r} - \mathbf{R}_a) \right] \phi = \frac{\hbar^2 k^2}{2m} \phi,\tag{152.3}\]
-where $U_a(\mathbf{r} - \mathbf{R}_a)$ is the energy of interaction of the particle with the $a$th nucleon, and $\hbar\mathbf{k}$ the momentum of the particle at infinity.||
+where $U_a(\mathbf{r} - \mathbf{R}_a)$ is the energy of interaction of the particle with the $a$th nucleon, and $\hbar\mathbf{k}$ the momentum of the particle at infinity.\fn{In (152.3) it is assumed that the interaction of the particle with the nucleus is equal to a sum of binary interactions with the individual nucleons.}
 
 If we find a solution of (152.3) with the asymptotic form
-\[\phi = \e^{\ii \mathbf{k}\cdot\mathbf{r}} + F(\mathbf{n}', \mathbf{n}; \mathbf{R}_1, \mathbf{R}_2, \dots) \e^{\ii kr/r},\tag{152.4}\]
+\[\phi = \e^{\ii \mathbf{k}\cdot\mathbf{r}} + F(\mathbf{n}', \mathbf{n}; \mathbf{R}_1, \mathbf{R}_2, \dots) \e^{\ii kr}/r,\tag{152.4}\]
 where $\mathbf{n}' = \mathbf{r}/r$, $\mathbf{n} = \mathbf{k}/k$, then the wave function (152.2)
-\[\psi = \e^{\ii \mathbf{k}\cdot\mathbf{r}} \Phi_i + F \Phi_i \e^{\ii kr/r}\tag{152.5}\]
-will describe scattering by a nucleus that is in its $i$th state before the collision: the incident wave $\e^{\ii \mathbf{k}\cdot\mathbf{r}}$ appears in (152.5) as a product with $\Phi_i$. The second\fn{In (152.3) it is assumed that the interaction of the particle with the nucleus is equal to a sum of binary interactions with the individual nucleons.}
+\[\psi = \e^{\ii \mathbf{k}\cdot\mathbf{r}} \Phi_i + F \Phi_i \e^{\ii kr}/r\tag{152.5}\]
+will describe scattering by a nucleus that is in its $i$th state before the collision: the incident wave $\e^{\ii \mathbf{k}\cdot\mathbf{r}}$ appears in (152.5) as a product with $\Phi_i$. The second
 
 % Source PDF 663
 \origpage{646}%
 term in (152.5) represents the scattered wave. This expression, however, is appropriate for determining the scattering amplitude only if the change in the energy of the incident particle is sufficiently small, i.e.~if the change in the internal energy of the nucleus is sufficiently small; thus, by considering the motion of the particle in the constant field of ``rigidly fixed'' nucleons (corresponding to equation (152.3)), we neglect a possible change in the energy of this motion.
 
 To separate the scattering amplitude with a definite change of the internal state of the nucleus, we must put $\psi$ in the form
-\[\psi = \e^{\ii k \cdot r} \Phi_i + \sum_f f_{fi}(\mathbf{n}', \mathbf{n}) \Phi_f \e^{\ii k \cdot r} / r,\tag{152.6}\]
+\[\psi = \e^{\ii\mathbf k\cdot\mathbf r} \Phi_i + \sum_f f_{fi}(\mathbf{n}', \mathbf{n}) \Phi_f \e^{\ii kr} / r,\tag{152.6}\]
 where the summation is over various states of the nucleus; $f_{fi}(\mathbf{n}', \mathbf{n})$ then gives the required scattering amplitude with a particular transition $i \rightarrow f$ of the nucleus, as a function of the scattering angle (the angle between $\mathbf{n}$ and $\mathbf{n}'$). Comparison of (152.6) and (152.5) shows that
 \[f_{fi}(\mathbf{n}', \mathbf{n}) = \int \Phi_f^* F \Phi_i \dd \tau,\tag{152.7}\]
 where $\dd \tau = \dd^3R_1 \dd^3R_2 \dots$ is the volume element in the configuration space of the nucleus. We must again emphasize that this formula is valid only when the energies of the states $i$ and $f$ have a relatively slight difference.
 
-The solution (152.4) itself of equation (152.3) is found by the method described in \S{}131.\fn{It has been noted in \S{}131 that the initial expression (131.4) for the wave function is valid only at distances $z \ll \hbar a^2$. This was not important in the further derivation in \S{}131, but for scattering by a system of particles (such as a nucleus) it leads to another limitation: the expression (131.4) must be valid throughout the volume occupied by the scattering system, i.e.~we must have $R_0 \ll \hbar a^2$, where $R_0$ is the radius of the nucleus and $a$ the range of the potentials $U$.} Similarly to (131.7) we have
-\[F(\mathbf{n}', \mathbf{n}; \mathbf{R}_1, \mathbf{R}_2, \dots) = \frac{k}{2\pi i} \int [S(\rho, \mathbf{R}_1, \mathbf{R}_2, \dots) - 1] \e^{-iq \cdot \rho} \dd^2\rho,\tag{152.8}\]
+The solution (152.4) itself of equation (152.3) is found by the method described in \S{}131.\fn{It has been noted in \S{}131 that the initial expression (131.4) for the wave function is valid only at distances $z \ll ka^2$. This was not important in the further derivation in \S{}131, but for scattering by a system of particles (such as a nucleus) it leads to another limitation: the expression (131.4) must be valid throughout the volume occupied by the scattering system, i.e.~we must have $R_0 \ll ka^2$, where $R_0$ is the radius of the nucleus and $a$ the range of the potentials $U$.} Similarly to (131.7) we have
+\[F(\mathbf{n}', \mathbf{n}; \mathbf{R}_1, \mathbf{R}_2, \dots) = \frac{k}{2\pi\ii } \int [S(\bm\rho, \mathbf{R}_1, \mathbf{R}_2, \dots) - 1] \e^{-\ii\mathbf q \cdot \bm\rho} \dd^2\rho,\tag{152.8}\]
 where
-\[\left. \begin{aligned} S(\rho, \mathbf{R}_1, \mathbf{R}_2, \dots) &= \exp[2\ii \delta(\rho, \mathbf{R}_1, \mathbf{R}_2, \dots)], \\ \delta(\rho, \mathbf{R}_1, \mathbf{R}_2, \dots) &= \sum_a \delta_a(\rho - \mathbf{R}_{a1}), \\ \delta_a(\rho - \mathbf{R}_{a1}) &= -\frac{1}{2\hbar v} \int_{-\infty}^{\infty} U_a(\mathbf{r} - \mathbf{R}_a) \dd z. \end{aligned} \right\}\tag{152.9}\]
-It will be recalled that $\rho$ is the component of the radius vector $\mathbf{r}$ in the xy-plane (perpendicular to $\mathbf{k}$), and $\mathbf{R}_{a1}$ is the corresponding component of the radius vector $\mathbf{R}_a$; $\hbar \mathbf{q} = \mathbf{p}' - \mathbf{p}$ is the change in momentum of the
+\[\left. \begin{aligned} S(\bm\rho, \mathbf{R}_1, \mathbf{R}_2, \dots) &= \exp[2\ii\delta(\bm\rho, \mathbf{R}_1, \mathbf{R}_2, \dots)], \\ \delta(\bm\rho, \mathbf{R}_1, \mathbf{R}_2, \dots) &= \sum_a \delta_a(\bm\rho - \mathbf{R}_{a\perp}), \\ \delta_a(\bm\rho - \mathbf{R}_{a\perp}) &= -\frac{1}{2\hbar v} \int_{-\infty}^{\infty} U_a(\mathbf{r} - \mathbf{R}_a) \dd z. \end{aligned} \right\}\tag{152.9}\]
+It will be recalled that $\bm\rho$ is the component of the radius vector $\mathbf{r}$ in the $xy$-plane (perpendicular to $\mathbf{k}$), and $\mathbf{R}_{a\perp}$ is the corresponding component of the radius vector $\mathbf{R}_a$; $\hbar \mathbf{q} = \mathbf{p}' - \mathbf{p}$ is the change in momentum of the
 % Source PDF 664
 \origpage{647}%
 scattered particle, and only its transverse components appear in (152.8). The functions $\delta_a$ determine the amplitudes for elastic scattering of the particle by the individual free nucleons:
-\[f^{(a)} = \frac{k}{2\pi i} \int \{ \exp[2i\delta_a(\rho)] - 1 \} \e^{-\ii \mathbf{q}\cdot\rho} \dd^2\rho.\tag{152.10}\]
+\[f^{(a)} = \frac{k}{2\pi\ii } \int \{ \exp[2\ii\delta_a(\bm\rho)] - 1 \} \e^{-\ii \mathbf{q}\cdot\bm\rho} \dd^2\rho.\tag{152.10}\]
 When $i = f$, (152.7) and (152.8) give the amplitude for elastic scattering by the nucleus:
-\[f_{ii}(\mathbf{n}', \mathbf{n}) = \frac{k}{2\pi i} \int [\tilde{S}(\rho) - 1] \e^{-\ii \mathbf{q}\cdot\rho} \dd^2\rho,\tag{152.11}\]
+\[f_{ii}(\mathbf{n}', \mathbf{n}) = \frac{k}{2\pi\ii } \int [\bar S(\bm\rho) - 1] \e^{-\ii \mathbf{q}\cdot\bm\rho} \dd^2\rho,\tag{152.11}\]
 where the bar denotes averaging with respect to the internal state of the nucleus:
-\[\tilde{S}(\rho) = \int S(\rho, \mathbf{R}_1, \mathbf{R}_2, \dots) |\Phi_i(\mathbf{R}_1, \mathbf{R}_2, \dots)|^2 \dd \tau.\tag{152.12}\]
+\[\bar S(\bm\rho) = \int S(\bm\rho, \mathbf{R}_1, \mathbf{R}_2, \dots) |\Phi_i(\mathbf{R}_1, \mathbf{R}_2, \dots)|^2 \dd \tau.\tag{152.12}\]
 This formula generalizes the previous formula (131.7).
 
 Putting in (152.11) $\mathbf{n}' = \mathbf{n}$ and using the optical theorem (142.10), we obtain the total scattering cross-section:
-\[\sigma_t = 2 \int (1 - \text{re } \tilde{S}) \dd^2\rho.\tag{152.13}\]
-The integrated elastic scattering cross-section $\sigma_e$ is obtained by integrating $|f_{ii}|^2$ over the directions of $\mathbf{n}'$. For small scattering angles $\theta$, we have $q \approx k\theta$ and the solid-angle element $\dd o \approx \dd^2q/k^2$. Hence
+\[\sigma_t = 2 \int (1 - \operatorname{Re} \bar S) \dd^2\rho.\tag{152.13}\]
+The integrated elastic scattering cross-section $\sigma_e$ is obtained by integrating $|f_{ii}|^2$ over the directions of $\mathbf{n}'$. For small scattering angles $\vartheta$, we have $q \approx k\vartheta$ and the solid-angle element $\dd o \approx \dd^2q/k^2$. Hence
 \[\sigma_e = \int |f_{ii}|^2 \dd^2q/k^2.\]
 Writing $f_{ii}^*f_{ii}$, with $f_{ii}$ from (152.11), as a double integral over $\dd^2\rho \dd^2\rho'$, we can carry out the integration with respect to $\dd^2q$ by means of the formula
-\[\int \e^{-\ii \mathbf{q}\cdot(\rho-\rho')} \dd^2q = (2\pi)^2 \delta(\rho - \rho'),\]
+\[\int \e^{-\ii \mathbf{q}\cdot(\bm\rho-\bm\rho')} \dd^2q = (2\pi)^2 \delta(\bm\rho - \bm\rho'),\]
 and the delta function is then eliminated by integration over $\dd^2\rho'$. The result is
-\[\sigma_e = \int |\tilde{S} - 1|^2 \dd^2\rho.\tag{152.14}\]
+\[\sigma_e = \int |\bar S - 1|^2 \dd^2\rho.\tag{152.14}\]
 The total reaction cross-section is
-\[\sigma_r = \sigma_t - \sigma_e = \int (1 - |\tilde{S}|^2) \dd^2\rho.\tag{152.15}\]
+\[\sigma_r = \sigma_t - \sigma_e = \int (1 - |\bar S|^2) \dd^2\rho.\tag{152.15}\]
 % Source PDF 665
 \origpage{648}%
-Note that (152.13)--(152.15) are in agreement with the general formulae (142.3)--(142.5): on changing, in the latter, from summation (over large $l$) to integration over $\dd^2\rho$ with $\rho = l/k$, and replacing $S_l$ by the function $\bar{S}(\rho)$, we obtain (152.13)--(152.15).
+Note that (152.13)--(152.15) are in agreement with the general formulae (142.3)--(142.5): on changing, in the latter, from summation (over large $l$) to integration over $\dd^2\rho$ with $\rho = l/k$, and replacing $S_l$ by the function $\bar{S}(\bm\rho)$, we obtain (152.13)--(152.15).
 
 \problems
 
 \problem Express the amplitude for elastic scattering of a fast particle by a deuteron in terms of those for the proton and the neutron (R. J. Glauber 1955).
 
 \solution According to (152.11), the amplitude for elastic scattering by a deuteron is
-\[f^{(d)}(\mathbf{q}) = \frac{k}{2\pi i} \int |\psi_\dd (\mathbf{R})|^2 \{ \exp[2i\delta_n(\rho - \frac{1}{2}\mathbf{R}_\perp) + 2i\delta_p(\rho + \frac{1}{2}\mathbf{R}_\perp)] - 1 \} \times \e^{-\ii \mathbf{q} \cdot \sigma} \dd^3R \dd^2\rho\tag{1}\]
-Here $\psi_\dd (\mathbf{R})$ is the wave function of the relative motion of the neutron ($n$) and the proton ($p$) in the deuteron; $\mathbf{R} = \mathbf{R}_n - \mathbf{R}_p$, and $\mathbf{R}_\perp$ is the component of $\mathbf{R}$ in the plane perpendicular to the wave vector $\mathbf{k}$ of the incident particle. The difference in the braces in (1) may be written
-\[\exp(2i\delta_n + 2i\delta_p) - 1 = (e^{2i\delta_n} - 1) + (e^{2i\delta_p} - 1) + (e^{2i\delta_n} - 1)(e^{2i\delta_p} - 1).\]
+\[f^{(d)}(\mathbf{q}) = \frac{k}{2\pi\ii } \int |\psi_d (\mathbf{R})|^2 \{ \exp[2\ii\delta_n(\bm\rho - \frac{1}{2}\mathbf{R}_\perp) + 2\ii\delta_p(\bm\rho + \frac{1}{2}\mathbf{R}_\perp)] - 1 \} \times \e^{-\ii \mathbf{q} \cdot \bm\rho} \dd^3R \dd^2\rho\tag{1}\]
+Here $\psi_d (\mathbf{R})$ is the wave function of the relative motion of the neutron ($n$) and the proton ($p$) in the deuteron; $\mathbf{R} = \mathbf{R}_n - \mathbf{R}_p$, and $\mathbf{R}_\perp$ is the component of $\mathbf{R}$ in the plane perpendicular to the wave vector $\mathbf{k}$ of the incident particle. The difference in the braces in (1) may be written
+\[\exp(2\ii\delta_n + 2\ii\delta_p) - 1 = (\e^{2\ii\delta_n} - 1) + (\e^{2\ii\delta_p} - 1) + (\e^{2\ii\delta_n} - 1)(\e^{2\ii\delta_p} - 1).\]
 The integrals can then be transformed, using the definition of the scattering amplitudes for the neutron $f^{(n)}$ and the proton $f^{(p)}$, according to (152.10) and the converse formulae
-\[\exp[2i\delta_n(\rho)] - 1 = \frac{2\pi i}{k} \int f^{(n)}(\mathbf{q}) \e^{\ii \mathbf{q} \cdot \sigma} \dd^2q / (2\pi)^2.\]
+\[\exp[2\ii\delta_n(\bm\rho)] - 1 = \frac{2\pi\ii }{k} \int f^{(n)}(\mathbf{q}) \e^{\ii \mathbf{q} \cdot \bm\rho} \dd^2q / (2\pi)^2.\]
 The result is
-\[f^{(d)}(\mathbf{q}) = f^{(n)}(\mathbf{q}) F(\mathbf{q}) + f^{(p)}(\mathbf{q}) F(-\mathbf{q}) - \frac{1}{2\pi i k} \int F(2\mathbf{q}') f^{(n)}(\frac{1}{2}\mathbf{q} + \mathbf{q}') f^{(p)}(\frac{1}{2}\mathbf{q} - \mathbf{q}') \dd^2q'.\tag{2}\]
+\[\begin{gathered}f^{(d)}(\mathbf{q}) = f^{(n)}(\mathbf{q}) F(\mathbf{q}) + f^{(p)}(\mathbf{q}) F(-\mathbf{q}) \\ \quad{}- \frac{1}{2\pi\ii  k} \int F(2\mathbf{q}') f^{(n)}(\frac{1}{2}\mathbf{q} + \mathbf{q}') f^{(p)}(\frac{1}{2}\mathbf{q} - \mathbf{q}') \dd^2q'.\end{gathered}\tag{2}\]
 where
-\[F(\mathbf{q}) = \int |\psi_\dd (\mathbf{R})|^2 \e^{-\ii \mathbf{q} \cdot \mathbf{R}/2} \dd^3R\]
+\[F(\mathbf{q}) = \int |\psi_d (\mathbf{R})|^2 \e^{-\ii \mathbf{q} \cdot \mathbf{R}/2} \dd^3R\]
 is the deuteron form factor.
 
 Putting in (2) $\mathbf{q} = 0$ (with $F(0) = 1$) and using the optical theorem (142.10), we find the total deuteron scattering cross-section:
-\[\sigma_t^{(d)} = \sigma_t^{(n)} + \sigma_t^{(p)} + \frac{2}{k^2} \text{re} \int F(2\mathbf{q}) f^{(n)}(\mathbf{q}) f^{(p)}(-\mathbf{q}) \dd^2q.\tag{3}\]
+\[\sigma_t^{(d)} = \sigma_t^{(n)} + \sigma_t^{(p)} + \frac{2}{k^2} \operatorname{Re} \int F(2\mathbf{q}) f^{(n)}(\mathbf{q}) f^{(p)}(-\mathbf{q}) \dd^2q.\tag{3}\]
 \problem Determine the cross-section for disintegration of a fast deuteron into a separate neutron and proton in scattering by a heavy absorbing nucleus whose radius $R_0$ is large compared with the deuteron wavelength ($kR_0 \gg 1$, where $\hbar \mathbf{k}$ is the deuteron momentum) and the deuteron radius (E. L. Feinberg 1954; R. J. Glauber 1955; A. I. Akhiezer and A. G. Sitenko 1955).
 
-\solution With regard to the incident deuteron plane wave, the large ($kR_0 \gg 1$) absorbing nucleus acts as an opaque screen at which the wave is diffracted. The wave function of the incident deuterons is $\e^{\ii \mathbf{k} \cdot \mathbf{r}} \psi_\dd (\mathbf{R})$, where $\psi_\dd (\mathbf{R})$ is the internal wave function of the deuteron ($\mathbf{R} = \mathbf{R}_n - \mathbf{R}_p$ is the radius vector between the neutron and the proton in it, $\mathbf{r} = \frac{1}{2}(\mathbf{R}_n + \mathbf{R}_p)$ that of their centre of mass). The presence of the absorbing nucleus ``removes'' a part of this function corresponding to transverse coordinates of the neutron and the proton ($\rho_n$ and $\rho_p$) that lie in the ``shadow'' of the nucleus, i.e.~within a circle of radius $R_n$. Thus the wave function becomes
-\[\psi = \e^{\ii \mathbf{k} \cdot \mathbf{r}} S(\rho_n, \rho_p) \psi_\dd (\mathbf{R}),\]
+\solution With regard to the incident deuteron plane wave, the large ($kR_0 \gg 1$) absorbing nucleus acts as an opaque screen at which the wave is diffracted. The wave function of the incident deuterons is $\e^{\ii \mathbf{k} \cdot \mathbf{r}} \psi_d (\mathbf{R})$, where $\psi_d (\mathbf{R})$ is the internal wave function of the deuteron ($\mathbf{R} = \mathbf{R}_n - \mathbf{R}_p$ is the radius vector between the neutron and the proton in it, $\mathbf{r} = \frac{1}{2}(\mathbf{R}_n + \mathbf{R}_p)$ that of their centre of mass). The presence of the absorbing nucleus ``removes'' a part of this function corresponding to transverse coordinates of the neutron and the proton ($\rho_n$ and $\rho_p$) that lie in the ``shadow'' of the nucleus, i.e.~within a circle of radius $R_0$. Thus the wave function becomes
+\[\psi = \e^{\ii \mathbf{k} \cdot \mathbf{r}} S(\rho_n, \rho_p) \psi_d (\mathbf{R}),\]
 where $S = 1$ for $\rho_n, \rho_p \geq R_0$ and $S = 0$ if either $\rho_n$ or $\rho_p$ is less than $R_0$.\fn{The Coulomb interaction of the deuteron with the nucleus is neglected.} This function,
 % Source PDF 666
 \origpage{649}%
@@ -1011,28 +1011,27 @@ without the factor $\psi_d$, corresponds to the expression for the incident wave
 Analogously to (152.13) and (152.14), the total deuteron scattering cross-section $\sigma_t$ (including all inelastic processes) and the elastic scattering cross-section $\sigma_e$ are
 \[\sigma_t = 2 \int (1 - \bar{S}) \dd^2\rho, \quad \sigma_e = \int (\bar{S} - 1)^2 \dd^2\rho,\]
 where $\rho = \frac{1}{2}(\rho_n + \rho_p)$ and we have used the fact that $S$ is real; the averaging of $S$ is with respect to the ground state of the deuteron,
-\[\bar{S}(\rho) = \int S \psi_\dd^2 \dd^3R.\]
+\[\bar{S}(\rho) = \int S \psi_d^2 \dd^3R.\]
 For $\psi_d$, it is sufficient to use the function
-\[\psi_d = \sqrt{\frac{\kappa}{2\pi}} \frac{e^{-\kappa R}}{R},\]
-which is valid for distances $R$ beyond the range of the nuclear forces between the neutron and the proton (cf.~(133.14); $\kappa = \sqrt{(m|\varepsilon|)/\hbar}$, where $|\varepsilon|$ is the deuteron binding energy and $m$ the nucleon mass). From the definition of $S$, $1 - \bar{S}$ is not zero if one or both of the nucleons come within the circle of radius $R_0$ and are absorbed by the nucleus; hence
+\[\psi_d = \sqrt{\frac{\kappa}{2\pi}} \frac{\e^{-\kappa R}}{R},\]
+which is valid for distances $R$ beyond the range of the nuclear forces between the neutron and the proton (cf.~(133.14); $\kappa = \sqrt{m|\varepsilon|}/\hbar$, where $|\varepsilon|$ is the deuteron binding energy and $m$ the nucleon mass). From the definition of $S$, $1 - \bar{S}$ is not zero if one or both of the nucleons come within the circle of radius $R_0$ and are absorbed by the nucleus; hence
 \[\sigma_{\text{capt}} = \int (1 - \bar{S}) \dd^2\rho = \frac{1}{2} \sigma_t\tag{1}\]
-is the cross-section for the capture of one or both nucleons. On the other hand, $\sigma_t = \sigma_{\text{capt}} + \sigma_e + \sigma_{\text{\dd is}}$, where $\sigma_{\text{\dd is}}$ is the required cross-section for ``diffractive'' disintegration of the deuteron. Hence
-\[\sigma_{\text{\dd is}} = \frac{1}{2} \sigma_t - \sigma_e = \int \bar{S}(1 - \bar{S}) \dd^2\rho.\tag{2}\]
+is the cross-section for the capture of one or both nucleons. On the other hand, $\sigma_t = \sigma_{\text{capt}} + \sigma_e + \sigma_{\mathrm{dis}}$, where $\sigma_{\mathrm{dis}}$ is the required cross-section for ``diffractive'' disintegration of the deuteron. Hence
+\[\sigma_{\mathrm{dis}} = \frac{1}{2} \sigma_t - \sigma_e = \int \bar{S}(1 - \bar{S}) \dd^2\rho.\tag{2}\]
 When $R_0 \kappa \gg 1$, the important distances from the edge of the nucleus are those which are small and $\sim 1/\kappa$; then the integration along the edge gives a factor $2\pi R_0$, and the integration in the perpendicular direction can be carried out as if the shadow region were bounded by a straight line. Taking the latter as the $y$-axis, and the $x$-axis outwards from the shadow, we have
-\[\sigma_{\text{\dd is}} = 2\pi R_0 \int_0^\infty \bar{S}(x) [1 - \bar{S}(x)] \dd x,\]
+\[\sigma_{\mathrm{dis}} = 2\pi R_0 \int_0^\infty \bar{S}(x) [1 - \bar{S}(x)] \dd x,\]
 with the integral
-\[\bar{S}(x) = \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \int_{-\frac{1}{2}x}^{\frac{1}{2}x} \psi_\dd^2(R) \dd X \dd Y \dd Z, \quad R = \sqrt{X^2 + Y^2 + Z^2},\]
+\[\bar{S}(x) = \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \int_{-2x}^{2x} \psi_d^2(R) \dd X \dd Y \dd Z, \quad R = \sqrt{X^2 + Y^2 + Z^2},\]
 taken over the region $X_n, X_p \geq 0$ for a given $x = \frac{1}{2}(X_n + X_p)$ or, what is the same thing, over the region $|X| = |X_n - X_p| \leq 2x$. The integral is transformed by changing to the variables $X$ and $R$ and to the polar angle in the $YZ$-plane (with $\dd Y \dd Z \rightarrow 2\pi R \dd R$), becoming
-\[\bar{S}(x) = 1 - e^{-4\pi x} + 4\pi x \int_{-\frac{1}{2}x}^{\frac{1}{2}x} \frac{e^{-\frac{1}{2}x}}{\xi} \dd \xi.\tag{3}\]
+\[\bar S(x)=1-\e^{-4\kappa x}+4\kappa x\int_{4\kappa x}^\infty\frac{\e^{-\xi}}\xi\,\dd\xi.\tag{3}\]
 The integral (2) with this function $\bar{S}(x)$ is calculated by repeated integration by parts, using the formula
-\[\int_0^\infty (e^{-t} - e^{-2t}) \frac{\dd \xi}{\xi} = \log 2.\]
+\[\int_0^\infty(\e^{-\xi}-\e^{-2\xi})\frac{\dd\xi}{\xi}=\log 2.\]
 
 % Source PDF 667
 \origpage{650}%
-The result is
-\[\sigma_{\dd is} = \frac{\pi}{3\kappa} R_0 (\log 2 - \frac{1}{2}).\]
- With the same condition $\kappa R_0 \gg 1$, the capture cross-section is
-\[\sigma_{capt} = \pi R_0^2 + \pi R_0/4\kappa;\]
-the integral (1) over the region $\rho > R_0$ is calculated by means of (3), and that over the region $\rho < R_0$ gives $\pi R_0^2$. This cross-section includes both capture of the whole deuteron and capture of one nucleon with release of the other (stripping reaction). The cross-section for the latter reaction is calculated as the impact area (averaged with respect to $\psi_\dd^2$) corresponding to the incidence of only one nucleon on the shadow region, and is
-\[\sigma_{capt, n} = \sigma_{capt, \rho} = \pi R_0/4\kappa\]
-(R. Serber 1947).
+\Needspace{18\baselineskip}The result is\fn{With the same condition $\kappa R_0 \gg 1$, the capture cross-section is
+\[\sigma_{\mathrm{capt}} = \pi R_0^2 + \pi R_0/4\kappa;\]
+the integral (1) over the region $\rho > R_0$ is calculated by means of (3), and that over the region $\rho < R_0$ gives $\pi R_0^2$. This cross-section includes both capture of the whole deuteron and capture of one nucleon with release of the other (stripping reaction). The cross-section for the latter reaction is calculated as the impact area (averaged with respect to $\psi_d^2$) corresponding to the incidence of only one nucleon on the shadow region, and is
+\[\sigma_{\mathrm{capt}, n} = \sigma_{\mathrm{capt}, p} = \pi R_0/4\kappa\]
+(R. Serber 1947).}
+\[\sigma_{\mathrm{dis}} = \frac{\pi}{3\kappa} R_0 (\log 2 - \frac{1}{2}).\]

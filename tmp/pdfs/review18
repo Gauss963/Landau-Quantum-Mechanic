@@ -98,11 +98,12 @@ math 657 \kappa = (4\pi Z z^2 e^4 / mv^2) \log(2mv^2/I).\tag{150.10}
 662 inelastic high energies udlr etkr nucle | 
 663 inelastic collisions expgession | aligned
 664 inelastic high energies haveg ferte | have
-665 inelastic collisions problems proslem soxution fretares dtgl feaddasarsna propiem | problem
-math 665 \exp(2i\delta_n + 2i\delta_p) - 1 = (e^{2i\delta_n} - 1) + (e^{2i\delta_p} - 1) + (e^
+665 inelastic collisions problems proslem soxution fretares dtgl feaddasarsna propiem | problem gathered
 666 high energies ocapt odis ogis siay dxaydz integ cent | capt
-math 666 \psi_d = \sqrt{\frac{\kappa}{2\pi}} \frac{e^{-\kappa R}}{R},
-math 666 \bar{S}(x) = 1 - e^{-4\pi x} + 4\pi x \int_{-\frac{1}{2}x}^{\frac{1}{2}x} \frac{e^{-\
-math 666 \int_0^\infty (e^{-t} - e^{-2t}) \frac{\dd \xi}{\xi} = \log 2.
+math 666 \sigma_t = \sigma_{\text{capt}} + \sigma_e + \sigma_{\mathrm{dis}}
+math 666 \sigma_{\mathrm{dis}}
+math 666 \sigma_{\mathrm{dis}} = \frac{1}{2} \sigma_t - \sigma_e = \int \bar{S}(1 - \bar{S}) \
+math 666 \sigma_{\mathrm{dis}} = 2\pi R_0 \int_0^\infty \bar{S}(x) [1 - \bar{S}(x)] \dd x,
 667 inelastic collisions scapy rote soaps scape tmro | capt
+math 667 \sigma_{\mathrm{dis}} = \frac{\pi}{3\kappa} R_0 (\log 2 - \frac{1}{2}).
 18 667 157 tags 11 sections 9 problems 11 solutions

@@ -124,4 +124,22 @@ edit(660,(r'\pm \pi/2',r'\pm\mathbf r/2'),(r'\hat{\mathbf{i}}$',r'\hat{\mathbf I
 line(885,r"\[\dd\sigma_n=\frac{p'}p\frac{\sigma_0}{\pi}\sum\left|\int\e^{-\ii\mathbf q\cdot\mathbf r}\psi_{000}(\mathbf r)\psi_{n_1,n_2,n_3}(\mathbf r)\,\dd V\right|^2\dd o,\]")
 edit(661,(r'iq_x',r'\ii q_x'),('a^2 x^2',r'\alpha^2 x^2'),('(ax)',r'(\alpha x)'),('($a =',r'($\alpha ='),(r'2\pi\alpha',r'2^n\alpha'),(' e^{-',r' \e^{-'))
 
+
+edit(662,(r'e^{\ii kr/r}',r'\e^{\ii kr}/r'),('infinity.||','infinity.'))
+pages[662]=movenote(pages[662],'at infinity.','In (152.3)')
+edit(663,(r'\hbar a^2','ka^2'),(r'ik \cdot r} \Phi_i',r'\ii\mathbf k\cdot\mathbf r} \Phi_i'),(r'ik \cdot r} / r',r'\ii kr} / r'),(r'iq \cdot \rho',r'\ii\mathbf q \cdot \rho'),('_{a1}',r'_{a\perp}'),('xy-plane','$xy$-plane'))
+splitmath(970,r'- \frac{1}{2\pi i k}')
+edit(665,(r'\cdot \sigma}',r'\cdot \rho}'),('radius $R_n$', 'radius $R_0$'))
+for j in (663,664,665):
+ page(j,lambda s:ops(s.replace(r'\tilde{S}',r'\bar S').replace(r'\pi i',r'\pi\ii ').replace(r'e^{2i',r'\e^{2i').replace(r'2i\delta',r'2\ii\delta').replace(r'\theta',r'\vartheta')))
+for j in (663,664,665):page(j,lambda s:re.sub(r'(?<!\^2)(?<!\^2 )\\rho(?! = l/|_[np])',r'\\bm\\rho',s))
+line(1001,r'\[\bar S(x)=1-\e^{-4\kappa x}+4\kappa x\int_{4\kappa x}^\infty\frac{\e^{-\xi}}\xi\,\dd\xi.\tag{3}\]')
+line(1003,r'\[\int_0^\infty(\e^{-\xi}-\e^{-2\xi})\frac{\dd\xi}{\xi}=\log 2.\]')
+edit(666,(r'\sqrt{(m|\epsilon|)/\hbar}',r'\sqrt{m|\epsilon|}/\hbar'),(r'\text{\dd is}',r'\mathrm{dis}'),(r'_{-\frac{1}{2}x}^{\frac{1}{2}x}',r'_{-2x}^{2x}'),(r'e^{-\kappa',r'\e^{-\kappa'))
+edit(667,(r'\dd is',r'\mathrm{dis}'),(r'capt, \rho','capt, p'),('{capt',r'{\mathrm{capt}'))
+for j in (665,666,667):page(j,lambda s:s.replace(r'\psi_\dd',r'\psi_d'))
+t,u=pages[667].split(' With the same condition')
+pages[667]=t.replace('The result is','The result is\\fn{With the same condition'+u.rstrip()+'}') 
+
+edit(667,('The result is',r'\Needspace{18\baselineskip}The result is'))
 save()
