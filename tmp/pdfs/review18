@@ -68,7 +68,6 @@ math 648 \dd \sigma_r = Z(2e^2/mv^2)^2 \dd o/\vartheta^4,\tag{148.25}
 math 648 \sigma_r = 8\pi(e/\hbar v)^2 \langle d_x^2 \rangle \log(\beta v \hbar/e^2).\tag{148.2
 649 tube antehes nynzq cmins renege gape propem gmax sapa prostem sorution | problem
 650 dodow anegil miodie dodon kalertee tetandy fear erie jexo biet nbony tiny erin cong hiele lint edge sing ergo phils mind cosy costy eman idee dodo overall eran keser dedo sent | aligned gathered
-math 650 \langle \bm\kappa | \e^{-\ii\mathbf q\cdot\mathbf r} | 0 \rangle = \int \psi_{\bm\kap
 651 inelastic cnle fonl fonfon haul teton pfft ihimgez ifan peth | path aligned
 math 651 \dd \kappa = 8\pi \left( \frac{e^2}{\hbar v} \right)^2 \sum_n (E_n - E_0) |\langle n 
 652 zadqg amin qmin gmin qoaq lldl fadle epse | 
@@ -87,19 +86,15 @@ math 655 ze^3
 math 655 e^3
 math 655 \dd \sigma_n = 8\pi \left( \frac{ze^2}{\hbar v} \right)^2 |\langle n | \sum_a \e^{-\i
 656 pictu crosssection qmax gmax igmax | picture
-math 656 \dd \sigma_e = 8\pi(ze^2/Mv^2)^2[Z - F(Mv\vartheta/\hbar)]^2 d\vartheta/\vartheta^2.\
+math 656 \dd \sigma_e = 8\pi(ze^2/Mv^2)^2[Z - F(Mv\vartheta/\hbar)]^2 \dd\vartheta/\vartheta^3
 math 656 \dd \sigma_r = 8\pi(ze^2/\hbar v)^2 Z \dd q/q^3,
-math 656 \dd \sigma_e = (2\pi Z z^2 e^4 / mv^2) \dd \varepsilon / \varepsilon^2.\tag{150.8}
+math 656 \dd \sigma_\varepsilon = (2\pi Z z^2 e^4 / mv^2) \dd \varepsilon / \varepsilon^2.\tag
 657 collisions hgmax figmax aucleus | 
 math 657 \kappa = (4\pi Z z^2 e^4 / mv^2) \log(2mv^2/I).\tag{150.10}
 658 neutrons pand pseudopotential fable crosssection pode eboy | cross section
 659 inelastic collisions galernetat problems propiem solvtion | aligned
-660 acne prosem solutio felacolet cnjhre tret frtf cnje cnlet calcos elcnleos cnler cnle nlsin nondiagonal eicaisin fiudiuf | solution aligned
+660 acne prosem solutio felacolet cnjhre tret frtf cnje cnlet calcos elcnleos cnler cnle nlsin nondiagonal eicaisin fiudiuf | aligned solution
 661 collisions secuion dorm prem prosiem ryoo embeyms mifl yninyny nynyns atstae ngin naing atdo | 
-math 661 \int_{-\infty}^{\infty} \e^{-iq_x x/2} e^{-a^2 x^2/2} e^{-a^2 x^2/2} H_{n_1}(ax) \dd 
-math 661 \dd \sigma_n = \frac{1}{\pi} \frac{v'}{v} \frac{\sigma_0}{2\pi\alpha^{2n}} \sum \frac
-math 661 \dd \sigma_n = \frac{\sigma_0}{\pi n!} \sqrt{\frac{E'}{E}} \left( \frac{q^2}{2\alpha^
-math 661 \dd \sigma_e = \frac{\sigma_0}{\pi} e^{-q^2/2\alpha^2} \dd o, \quad \sigma_e = \sigma
 662 inelastic high energies udlr etkr nucle | 
 663 inelastic collisions expgession | aligned
 664 inelastic high energies haveg ferte | have

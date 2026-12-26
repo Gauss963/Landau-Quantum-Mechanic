@@ -661,7 +661,7 @@ This includes the following contributions from collisions in which states of the
 (136.9), in which the outgoing part consists (at infinity) only of a plane wave propagated in the direction of $\bm\kappa$. The function $\psi_{\bm\kappa}^{(-)}$ is normalized by the delta function in $\bm\kappa/2\pi$-space; hence the cross-section calculated from it will relate to $\dd^3\kappa/(2\pi)^3$ or to $\kappa^2 \dd \kappa \dd o_\kappa/(2\pi)^3$, where $\dd o_\kappa$ is an element of solid angle about the direction of the secondary electron. Thus
 \[\dd \sigma = \frac{4k'\kappa^2}{(2\pi)^3 kq^4} |\langle \bm\kappa | \e^{-\ii\mathbf q\cdot\mathbf r} | 0 \rangle|^2 \dd o \dd o_\kappa \dd \kappa,\]
 where $\dd o$ is an element of solid angle about the direction of the scattered electron, and
-\[\langle \bm\kappa | \e^{-\ii\mathbf q\cdot\mathbf r} | 0 \rangle = \int \psi_{\bm\kappa}^{(-)*} \e^{-\ii\mathbf q\cdot\mathbf r} \psi_0 \dd V = \frac{e^{-\bm\kappa/2\pi} \Gamma(1-\ii/\kappa)}{\pi^{1/2}} I,\]
+\[\langle \bm\kappa | \e^{-\ii\mathbf q\cdot\mathbf r} | 0 \rangle = \int \psi_{\bm\kappa}^{(-)*} \e^{-\ii\mathbf q\cdot\mathbf r} \psi_0 \dd V = \frac{\e^{-\pi/2\kappa} \Gamma(1-\ii/\kappa)}{\pi^{1/2}} I,\]
 \[I = \left[ -\frac{\partial}{\partial \lambda} \int \e^{-iq \cdot r -\ii\bm\kappa\cdot\mathbf r - \lambda r} F(\ii/\kappa, 1, \ii(\kappa r +\bm\kappa\cdot\mathbf r)) \frac{\dd V}{r} \right]_{\lambda=1}.\]
 We effect the integration in parabolic coordinates, with the $z$-axis in the direction of $\bm\kappa$ and the angle $\phi$ measured from the $(\mathbf q, \bm\kappa)$ plane:
 \[\begin{aligned}
@@ -760,11 +760,11 @@ energy sufficient to ionize the atom. Hence, in the sum of oscillator strengths,
 
 Determine the total effective retardation of an electron by a hydrogen atom ($I = 0.55$ atomic units); for large energy transfers, the faster of the two colliding electrons is taken to be the primary.
 
-\solution When the primary and secondary electrons have comparable energies after the collision, the exchange effect must be taken into account. Hence, for retardation with an energy transfer between some value $\varepsilon_1$ ($1 \ll \varepsilon_1 \ll v^2$) and the maximum value $\varepsilon_{\max} = \frac{1}{2}E = \frac{1}{2}v^2$ (by our definition of the primary electron), we must use the effective cross-section (148.17):
+\solution When the primary and secondary electrons have comparable energies after the collision, the exchange effect must be taken into account. Hence, for retardation with an energy transfer between some value $\varepsilon_1$ ($1 \ll \varepsilon_1 \ll v^2$) and the maximum value $\varepsilon_{\max} = \frac{1}{2}E = \frac{1}{4}v^2$ (by our definition of the primary electron), we must use the effective cross-section (148.17):
 \[\begin{aligned} \kappa(\varepsilon_{\max}) - \kappa(\varepsilon_1) &= \frac{\pi}{E} \int_{\varepsilon_1}^{\frac{1}{2}E} \varepsilon \left[ \frac{1}{\varepsilon^2} + \frac{1}{(E-\varepsilon)^2} - \frac{1}{\varepsilon(E-\varepsilon)} \right] \dd \varepsilon \\ &= \frac{\pi}{E} [\log(E/8\varepsilon_1) + 1]. \end{aligned}\]
 Adding this to (149.14), we obtain\fn{For collisions between a positron and a hydrogen atom there is no exchange effect, and the total retardation is obtained by simply substituting $\varepsilon_{\max} = E = \frac{1}{2}v^2$ in place of $\varepsilon_1$ in (149.14):
 \[\kappa = (4\pi/v^2) \log(v^2/0.55).\]}
-\[\kappa = \frac{4\pi}{v^2} \log \left[ \frac{v^2}{2I} \sqrt{(\frac{1}{2}\varepsilon)} \right] = \frac{4\pi}{v^2} \log \frac{v^2}{0.94}\]
+\[\kappa = \frac{4\pi}{v^2} \log \left[ \frac{v^2}{2I} \sqrt{\tfrac12\e} \right] = \frac{4\pi}{v^2} \log \frac{v^2}{0.94}\]
 in atomic units.
 
 \section{Inelastic collisions between heavy particles and atoms}
@@ -781,7 +781,7 @@ this, we start from formula (148.1); in a system of coordinates in which the ato
 where $M$ is the mass of the incident particle and $M_a$ that of the atom. The third term is the kinetic recoil energy of the atom (and could be entirely neglected when considering a collision between an atom and an electron).
 
 For a collision of a fast heavy particle with an atom, the change in the momentum of the particle is almost always small in comparison with its original momentum. If this condition holds, we can neglect the recoil energy of the atom in the argument of the delta function, and we then arrive at exactly the same formula (148.3), except that $m$ in the latter must be replaced by the mass $M$ of the incident particle (and not by the reduced mass of the particle and the atom). Bearing in mind that the transfer of momentum is supposed small in comparison with the original momentum, we put $p \approx p'$; then the cross-section in a system of coordinates in which the atom is at rest before the collision is
-\[\dd \sigma_n = (M^2/4\pi^2\hbar^4) \iint U \e^{-\ii \mathbf{q}\cdot\mathbf{r}} \psi_n^* \psi_0 \dd \tau \dd V |^2 \dd o.\tag{150.2}\]
+\[\dd \sigma_n = (M^2/4\pi^2\hbar^4) \left| \iint U \e^{-\ii \mathbf{q}\cdot\mathbf{r}} \psi_n^* \psi_0 \dd \tau \dd V \right|^2 \dd o.\tag{150.2}\]
 Taking into account the fact that the charge on the particle may differ from that on the electron, we write $ze^3$ in place of $e^3$, where $ze$ is the charge on the incident particle. The general formula for inelastic scattering, written in the form (148.9):
 \[\dd \sigma_n = 8\pi \left( \frac{ze^2}{\hbar v} \right)^2 |\langle n | \sum_a \e^{-\ii \mathbf{q}\cdot\mathbf{r}_a} | 0 \rangle|^2 \frac{\dd q}{q^3},\tag{150.3}\]
 does not contain the mass of the particle. Hence it follows that all the formulae derived from it remain applicable to collisions with heavy particles, provided that these formulae are expressed in terms of $v$ and $q$.
@@ -798,21 +798,21 @@ everywhere except for very small angles. On the other hand, when considering the
 \[q = \sqrt{[(E_n - E_0)/v]^2 + (mv\vartheta)^2}/\hbar.\]
 Hence we can deduce that the formulae which we obtained for collisions between electrons and atoms, if expressed in terms of the velocity and the angle of deviation, become formulae for the collision of heavy particles if we everywhere make the substitution
 \[\vartheta \rightarrow M\vartheta/m\tag{150.6}\]
-(including the element of solid angle $\dd o = 2\pi \sin \vartheta d\vartheta \approx 2\pi\vartheta d\vartheta$), the velocity of the incident particle remaining unchanged. Qualitatively, this means that the whole picture of small-angle scattering is (for a given velocity) compressed in the ratio $m/M$.
+(including the element of solid angle $\dd o = 2\pi \sin \vartheta \dd\vartheta \approx 2\pi\vartheta \dd\vartheta$), the velocity of the incident particle remaining unchanged. Qualitatively, this means that the whole picture of small-angle scattering is (for a given velocity) compressed in the ratio $m/M$.
 
 The rules obtained above relate also to elastic scattering through small angles. Making the transformation (150.6) in formula (139.4) with $\vartheta \ll 1$, we have the cross-section
-\[\dd \sigma_e = 8\pi(ze^2/Mv^2)^2[Z - F(Mv\vartheta/\hbar)]^2 d\vartheta/\vartheta^2.\tag{150.7}\]
+\[\dd \sigma_e = 8\pi(ze^2/Mv^2)^2[Z - F(Mv\vartheta/\hbar)]^2 \dd\vartheta/\vartheta^3.\tag{150.7}\]
 The elastic scattering of heavy particles through angles $\vartheta \sim 1$ reduces to Rutherford scattering at the nucleus of the atom.
 
 Inelastic scattering in which the atom is ionized with a large transfer of momentum requires special consideration. Unlike the situation for ionization by an electron, there are of course no exchange effects. For heavy particles it is characteristic that a large momentum transfer ($qa_0 \gg 1$) does not mean a deviation through a large angle; $\vartheta$ always remains small. The cross-section for ionization with the emission of an electron of energy between $\varepsilon$ and $\varepsilon + \dd \varepsilon$ is found immediately from formula (148.25), which we write in the form
 \[\dd \sigma_r = 8\pi(ze^2/\hbar v)^2 Z \dd q/q^3,\]
 putting $\hbar^2 q^2/2m = \varepsilon$ (the whole of the momentum $\hbar q$ is given to a single atomic electron). This gives
-\[\dd \sigma_e = (2\pi Z z^2 e^4 / mv^2) \dd \varepsilon / \varepsilon^2.\tag{150.8}\]
-In collisions of heavy particles with atoms, the total cross-section and effective retardation are of particular interest. The total inelastic scattering cross-section is given by the previous formula (148.26). The total effective retardation is obtained by substituting the maximum possible momentum transfer $q_{\max}$ in place of $q_1$ in (149.12). $q_{\max}$ is easily expressed in terms of the velocity of the particle as follows. Since even $\hbar q_{\max}$ is small compared with the original momentum $Mv$ of the particle, the change in its energy is related to the change in momentum by $\Delta E = v \cdot \hbar q$. On the other hand, for a large
+\[\dd \sigma_\varepsilon = (2\pi Z z^2 e^4 / mv^2) \dd \varepsilon / \varepsilon^2.\tag{150.8}\]
+In collisions of heavy particles with atoms, the total cross-section and effective retardation are of particular interest. The total inelastic scattering cross-section is given by the previous formula (148.26). The total effective retardation is obtained by substituting the maximum possible momentum transfer $q_{\max}$ in place of $q_1$ in (149.12). $q_{\max}$ is easily expressed in terms of the velocity of the particle as follows. Since even $\hbar q_{\max}$ is small compared with the original momentum $Mv$ of the particle, the change in its energy is related to the change in momentum by $\Delta E = \mathbf v\cdot\hbar\mathbf q$. On the other hand, for a large
 % Source PDF 657
 \origpage{640}%
 momentum transfer nearly all this energy is given to one atomic electron, so that we can write
-\[\varepsilon = \hbar^2 q^2 / 2m = \hbar v \cdot q < \hbar v q.\]
+\[\varepsilon = \hbar^2 q^2 / 2m = \hbar \mathbf v\cdot\mathbf q < \hbar v q.\]
 Hence we have $\hbar q \leq 2mv$, i.e.
 \[\hbar q_{\max} = 2mv, \quad \varepsilon_{\max} = 2mv^2.\tag{150.9}\]
 We may notice that the maximum angle of deviation of the particle in an inelastic collision is
@@ -832,7 +832,7 @@ The constant amplitude can be formally obtained from perturbation theory
 \origpage{641}%
 if we describe the interaction of the neutron with the nucleus by a ``point'' potential energy
 \[U(\mathbf{r}) = -\frac{2\pi\hbar^2}{M}f\delta(\mathbf{r}),\tag{151.1}\]
-where $M$ is the reduced mass of the neutron and the nucleus; when this expression is substituted in Born's formula (126.4), the delta function makes the integral a constant independent of $\mathbf{q}$. The ``field'' $U(\mathbf{r})$ thus defined is called a \emph{pseudo-potential}. It should be emphasized that the possibility of defining this is due to the fact that $f$ is constant. In the general case of an arbitrary neutron energy, the scattering amplitude depends on the initial and final momenta $\mathbf{p}$ and $\mathbf{p}'$ separately, and not only on their difference $\mathbf{q}$, whereas the amplitude given by the Born approximation can depend only on $\mathbf{q}$.\fn{Although the pseudo-potential gives the correct value of the scattering amplitude when perturbation theory is formally applied, this does not mean that perturbation theory is actually applicable to this field. For a potential well of depth $U_a$ which tends to infinity in such a way that $U_a a^2 = \text{constant}$ (where $a$ is the radius of the well, tending to zero), the conditions (126.1), (126.2) are certainly not satisfied.}
+where $M$ is the reduced mass of the neutron and the nucleus; when this expression is substituted in Born's formula (126.4), the delta function makes the integral a constant independent of $\mathbf{q}$. The ``field'' $U(\mathbf{r})$ thus defined is called a \emph{pseudo-potential}. It should be emphasized that the possibility of defining this is due to the fact that $f$ is constant. In the general case of an arbitrary neutron energy, the scattering amplitude depends on the initial and final momenta $\mathbf{p}$ and $\mathbf{p}'$ separately, and not only on their difference $\mathbf{q}$, whereas the amplitude given by the Born approximation can depend only on $\mathbf{q}$.\fn{Although the pseudo-potential gives the correct value of the scattering amplitude when perturbation theory is formally applied, this does not mean that perturbation theory is actually applicable to this field. For a potential well of depth $U_0$ which tends to infinity in such a way that $U_0 a^3 = \text{constant}$ (where $a$ is the radius of the well, tending to zero), the conditions (126.1), (126.2) are certainly not satisfied.}
 
 If the scattering nucleus executes a given motion (for example, vibrations in a molecule), and we average over this motion, then the interaction (151.1) is ``smeared'' over a region of dimensions in general large compared with the scattering amplitude $f$. For such a ``smeared'' interaction the condition (126.1) for the Born approximation to be valid is satisfied.
 
@@ -850,43 +850,53 @@ state of the motion of the nuclei in the molecule (transition $0 \rightarrow n$)
 If the nuclei have non-zero spin, the fact must also be taken into account that the scattering amplitudes $f_a$ depend on the total spin of the scattering nucleus and the neutron. This can be done as follows.
 
 The total spin of the nucleus and the neutron can take two values, $j_a = i_a \pm \frac{1}{2}$, where $i_a$ is the spin of the nucleus; we denote the corresponding scattering amplitudes by $f_a^+$ and $f_a^-$. We form a spin operator whose eigenvalues for definite values of $j_a$ are $f_a^+$ and $f_a^-$ respectively. This operator is
-\[f_a = a_a + b_a \hat{s} \cdot \hat{i}_a,\tag{151.4}\]
-where $\hat{i}_a$ and $\hat{s}$ are the spin operators of the nucleus and the neutron, and the coefficients $a_a$ and $b_a$ are given by the formulae
+\[\hat f_a = a_a + b_a \hat{\mathbf s} \cdot \hat{\mathbf i}_a,\tag{151.4}\]
+where $\hat{\mathbf i}_a$ and $\hat{\mathbf s}$ are the spin operators of the nucleus and the neutron, and the coefficients $a_a$ and $b_a$ are given by the formulae
 \[\left. \begin{aligned} a_a &= \frac{1}{2i_a + 1} \left[ (i_a + 1)f_a^+ + i_a f_a^- \right], \\ b_a &= \frac{2}{2i_a + 1} (f_a^+ - f_a^-). \end{aligned} \right\}\tag{151.5}\]
-This is easily seen if we note that, for a given value of $j$, the eigenvalue of the operator $\hat{s} \cdot \hat{i}$ is
-\[s \cdot \hat{i} = \frac{1}{2}[j(j+1) - i(i+1) - \frac{1}{2}].\]
+This is easily seen if we note that, for a given value of $j$, the eigenvalue of the operator $\hat{\mathbf s} \cdot \hat{\mathbf i}$ is
+\[\mathbf s\cdot\mathbf i=\tfrac12[j(j+1)-i(i+1)-\tfrac34].\]
 The operators (151.4) must replace $f_a$ in formula (151.3), and their matrix elements corresponding to the transition considered must be taken. If the incident neutrons and the target nuclei are unpolarized, then the scattering cross-section must be appropriately averaged.
 
 \problems
 
 \problem Average formula (151.3), assuming the directions of the spins of the neutrons and the nuclei to be distributed entirely at random, and all the nuclei in the molecule to be different.
 
-\solution The averagings with respect to the directions of the spins of the neutrons and of the nuclei are independent, and each spin gives zero on averaging; hence $s \cdot \hat{i}_a = 0$. If the molecule contains no two like atoms, there is no exchange interaction of the nuclear spins, and, since their direct interaction is negligible, the directions of the spins of the various nuclei in the molecule may be regarded as independent; the products of the form $(s \cdot \hat{i}_1)(s \cdot \hat{i}_2)$ therefore also give zero on averaging. For the square $(s \cdot \hat{i})^2$ we have
-\[\overline{(s \cdot \hat{i})^2} = \frac{1}{2}s^2i^2 = \frac{1}{2}(s+1)i(i+1) = \frac{1}{2}i(i+1).\]
+\solution The averagings with respect to the directions of the spins of the neutrons and of the nuclei are independent, and each spin gives zero on averaging; hence $\overline{\mathbf s\cdot\mathbf i_a} = 0$. If the molecule contains no two like atoms, there is no exchange interaction of the nuclear spins, and, since their direct interaction is negligible, the directions of the spins of the various nuclei in the molecule may be regarded as independent; the products of the form $(\mathbf s\cdot\mathbf i_1)(\mathbf s\cdot\mathbf i_2)$ therefore also give zero on averaging. For the square $(\mathbf s\cdot\mathbf i)^2$ we have
+\[\overline{(\mathbf s\cdot\mathbf i)^2}=\tfrac13\mathbf s^2\mathbf i^2=\tfrac13s(s+1)i(i+1)=\tfrac14i(i+1).\]
 
 % Source PDF 660
 \origpage{643}%
 This gives the following expression for the averaged cross-section:
-\[\dd \sigma_n = \frac{1}{M_n} \frac{2\hat{p}'}{p} \left[ \frac{1}{M_a} a_a \langle n | \e^{-\ii  \mathbf{q} \cdot \mathbf{r}} | 0 \rangle^2 + \frac{1}{2} \sum_a \frac{i_a(i_a+1)}{M_a^2} b_a^2 \langle n | \e^{-\ii  \mathbf{q} \cdot \mathbf{r}} | 0 \rangle^2 \right] \dd o.\]
+\[\begin{aligned}
+\dd\sigma_n=M_m^2\frac{p'}p\biggl[&\Bigl|\sum_a\frac{a_a}{M_a}\langle n|\e^{-\ii\mathbf q\cdot\mathbf R_a}|0\rangle\Bigr|^2\\
+&+\tfrac14\sum_a\frac{i_a(i_a+1)}{M_a^2}b_a^2|\langle n|\e^{-\ii\mathbf q\cdot\mathbf R_a}|0\rangle|^2\biggr]\dd o.
+\end{aligned}\]
 \problem Apply formula (151.3) to the scattering of slow neutrons by parahydrogen and orthohydrogen (J. Schwinger and E. Teller 1937).
 
 \solution Before the matrix elements of the spin operators are taken, the expression (151.3) for the scattering by a hydrogen molecule is
-\[\dd \sigma_n = \frac{16}{9} \frac{\hat{p}'}{p} [a \langle n | \e^{-\ii  \mathbf{q} \cdot \mathbf{r}/2} + \e^{\ii  \mathbf{q} \cdot \mathbf{r}/2} | 0 \rangle] + b \hat{\mathbf{s}} \cdot \langle n | \hat{\mathbf{i}}_1 \e^{-\ii  \mathbf{q} \cdot \mathbf{r}/2} + \hat{\mathbf{i}}_2 \e^{\ii  \mathbf{q} \cdot \mathbf{r}/2} | 0 \rangle^2 | 0 \rangle^2 \dd o,\tag{1}\]
-\[a = \frac{1}{2}(3f + f^-), \quad b = f + f^-,\]
-$\pm \pi/2$ being the radius vectors of the two nuclei in the molecule relative to their centre of mass.
+\[\begin{aligned}
+\dd\sigma_n=\frac{16}9\frac{p'}p\Bigl|&a\langle n|\e^{-\ii\mathbf q\cdot\mathbf r/2}+\e^{\ii\mathbf q\cdot\mathbf r/2}|0\rangle\\
+ &+b\hat{\mathbf s}\cdot\langle n|\hat{\mathbf i}_1\e^{-\ii\mathbf q\cdot\mathbf r/2}+\hat{\mathbf i}_2\e^{\ii\mathbf q\cdot\mathbf r/2}|0\rangle\Bigr|^2\dd o,
+\end{aligned}\tag{1}\]
+\[a=\tfrac14(3f^++f^-),\qquad b=f^+-f^-,\]
+$\pm\mathbf r/2$ being the radius vectors of the two nuclei in the molecule relative to their centre of mass.
 
 The rotational and vibrational states of the molecule are defined by the quantum numbers $K, M_K, v$ (which are together represented by $n$ in (1)). In the electron ground state of the $H_2$ molecule, even values of $K$ are possible only for a total nuclear spin $I = 0$ (parahydrogen), and odd values of $K$ only for $I = 1$ (orthohydrogen) (see \S{}86). We must therefore distinguish two cases: (1) transitions between rotational states with values of $K$ of the same parity, which are possible only for unchanged $I$ (ortho-ortho and para-para transitions), (2) transitions between states with values of $K$ of different parity, which are possible only when $I$ changes (ortho-para and para-ortho transitions). In the first case we have
-\[\langle n | \e^{-\ii  \mathbf{q} \cdot \mathbf{r}/2} | 0 \rangle = \langle n | \e^{\ii  \mathbf{q} \cdot \mathbf{r}/2} | 0 \rangle = \langle n | \cos \frac{1}{2} \mathbf{q} \cdot \mathbf{r} | 0 \rangle;\]
-it should be remembered that the rotational wave function is multiplied by $(-1)^K$ when the sign of $\mathbf{r}$ is changed. The spin operator in (1) then becomes $2a + b \hat{\mathbf{s}} \cdot \hat{\mathbf{i}}$, where $\hat{\mathbf{i}} = \hat{\mathbf{i}}_1 + \hat{\mathbf{i}}_2$. This operator is diagonal with respect to $I$, in accordance with the above discussion. The square $(2a + b \mathbf{s} \cdot \mathbf{i})^2$ is averaged, as in Problem 1, giving
-\[4a^2 + \frac{1}{2}b^2 I(I+1).\]
+\[\langle n | \e^{-\ii \mathbf{q} \cdot \mathbf{r}/2} | 0 \rangle = \langle n | \e^{\ii \mathbf{q} \cdot \mathbf{r}/2} | 0 \rangle = \langle n | \cos \frac{1}{2} \mathbf{q} \cdot \mathbf{r} | 0 \rangle;\]
+it should be remembered that the rotational wave function is multiplied by $(-1)^K$ when the sign of $\mathbf{r}$ is changed. The spin operator in (1) then becomes $2a + b \hat{\mathbf{s}} \cdot \hat{\mathbf I}$, where $\hat{\mathbf I} = \hat{\mathbf{i}}_1 + \hat{\mathbf{i}}_2$. This operator is diagonal with respect to $I$, in accordance with the above discussion. The square $(2a + b \mathbf{s} \cdot \mathbf I)^2$ is averaged, as in Problem 1, giving
+\[4a^2 + \tfrac14 b^2 I(I+1).\]
 The result is
-\[\dd \sigma_n = \frac{4}{9} \frac{\hat{p}'}{p} [\langle n | \cos \frac{1}{2} \mathbf{q} \cdot \mathbf{r} | 0 \rangle^2 [(3f + f^-)^2 + I(I+1)(f^- + f^-)^2] \dd o.\tag{2}\]
+\[\dd\sigma_n=\frac49\frac{p'}p|\langle n|\cos\tfrac12\mathbf q\cdot\mathbf r|0\rangle|^2[(3f^-+f^-)^2+I(I+1)(f^++f^-)^2]\dd o.\tag{2}\]
 In the second case
-\[\langle n | \e^{\ii  \mathbf{q} \cdot \mathbf{r}/2} | 0 \rangle = - \langle n | \e^{-\ii  \mathbf{q} \cdot \mathbf{r}/2} | 0 \rangle = \ii  \langle n | \sin \frac{1}{2} \mathbf{q} \cdot \mathbf{r} | 0 \rangle,\]
+\[\langle n | \e^{\ii \mathbf{q} \cdot \mathbf{r}/2} | 0 \rangle = - \langle n | \e^{-\ii \mathbf{q} \cdot \mathbf{r}/2} | 0 \rangle = \ii \langle n | \sin \frac{1}{2} \mathbf{q} \cdot \mathbf{r} | 0 \rangle,\]
 and the spin operator in (1) becomes $\hat{\mathbf{s}} \cdot (\hat{\mathbf{i}}_1 - \hat{\mathbf{i}}_2)$; it has only matrix elements which are non-diagonal with respect to $I$. The squared moduli of these elements, summed over all possible values of the component of the total spin $I'$ in the final state, are calculated as the mean values (diagonal elements) of the square $[\mathbf{s} \cdot (\hat{\mathbf{i}}_1 - \hat{\mathbf{i}}_2)]^2$ (see the first footnote to \S{}140):
-\[\begin{aligned} [\mathbf{s} \cdot (\hat{\mathbf{i}}_1 - \hat{\mathbf{i}}_2)]^2 &= \frac{1}{2} [\hat{\mathbf{i}}_1 - \hat{\mathbf{i}}_2]^2 \\ &= \frac{1}{2} (2\hat{\mathbf{i}}_1^2 + 2\hat{\mathbf{i}}_2^2 - \mathbf{I}^2) \\ &= \frac{1}{2} [3 - I(I+1)]. \end{aligned}\]
+\[\begin{aligned}
+\overline{[\mathbf s\cdot(\mathbf i_1-\mathbf i_2)]^2}&=\tfrac13\cdot\tfrac34\overline{(\mathbf i_1-\mathbf i_2)^2}\\
+&=\tfrac14(2\mathbf i_1^2+2\mathbf i_2^2-\mathbf I^2)\\
+&=\tfrac14[3-I(I+1)].
+\end{aligned}\]
 The result is
-\[\dd \sigma_n = (1)(3) \frac{4}{9} \frac{\hat{p}'}{p} [\langle n | \sin \frac{1}{2} \mathbf{q} \cdot \mathbf{r} | 0 \rangle^2 (f^- + f^-)^2 \dd o,\tag{3}\]
+\[\dd\sigma_n=(1)(3)\frac49\frac{p'}p|\langle n|\sin\tfrac12\mathbf q\cdot\mathbf r|0\rangle|^2(f^+-f^-)^2\dd o,\tag{3}\]
 where the coefficient 1 appears for ortho-para transitions and the coefficient 3 for para-ortho transitions.
 
 If the neutrons are so slow that their wavelength is large even compared with the size of the molecule, then we can put $\cos(\frac{1}{2}\mathbf{q} \cdot \mathbf{r}) = 1$, $\sin(\frac{1}{2}\mathbf{q} \cdot \mathbf{r}) = 0$ in the matrix elements in (2)
@@ -897,15 +907,15 @@ and (3), so that they are all zero except the diagonal element 00; in these cond
 \problem Determine the cross-section for the scattering of neutrons by a bound proton, regarded as an isotropic three-dimensional oscillator of frequency $\omega$ (E. Fermi 1936).
 
 \solution Considering the proton as oscillating about a point fixed in space, we must put in formula (151.3), from its derivation, $M_m = M$ and $M_a = \frac{1}{2}M$ ($M$ being the mass of the proton). Then
-\[\dd \sigma_n = \frac{p'}{p} \frac{\sigma_0}{\pi} \sum |f| \e^{-iq_x \cdot r} \psi_{000}(r) \psi_{n_1, n_2, n_3}(r) \dd V/|^2 \dd o,\]
+\[\dd\sigma_n=\frac{p'}p\frac{\sigma_0}{\pi}\sum\left|\int\e^{-\ii\mathbf q\cdot\mathbf r}\psi_{000}(\mathbf r)\psi_{n_1,n_2,n_3}(\mathbf r)\,\dd V\right|^2\dd o,\]
 where $\sigma_0 = 4\pi|f|^2$ is the cross-section for scattering by a free proton, and $\psi_{n_1, n_2, n_3}$ are the eigenfunctions of the three-dimensional oscillator corresponding to the energy levels $E_n = \hbar\omega(n+3/2)$; the summation is over all values of $n_1, n_2$ and $n_3$ whose sum has a given value $n$. The functions $\psi_{n_1, n_2, n_3}$ are products of the wave functions of three linear oscillators (see \S{}33, Problem 4). The required integral therefore falls into the product of three integrals of the form
-\[\int_{-\infty}^{\infty} \e^{-iq_x x/2} e^{-a^2 x^2/2} e^{-a^2 x^2/2} H_{n_1}(ax) \dd x\]
-($a = \sqrt{(M\omega/\hbar)}$), which are found by substituting $H_{n_1}(x)$ in the form (a.4) and integrating $n_1$ times by parts. The result is
-\[\dd \sigma_n = \frac{1}{\pi} \frac{v'}{v} \frac{\sigma_0}{2\pi\alpha^{2n}} \sum \frac{q_x^{2n_1} q_y^{2n_2} q_z^{2n_3}}{n_1! n_2! n_3!} e^{-q^2/2\alpha^2} \dd o.\]
+\[\int_{-\infty}^{\infty} \e^{-\ii q_x x/2} \e^{-\alpha^2 x^2/2} \e^{-\alpha^2 x^2/2} H_{n_1}(\alpha x) \dd x\]
+($\alpha = \sqrt{(M\omega/\hbar)}$), which are found by substituting $H_{n_1}(x)$ in the form (a.4) and integrating $n_1$ times by parts. The result is
+\[\dd \sigma_n = \frac{1}{\pi} \frac{v'}{v} \frac{\sigma_0}{2^n\alpha^{2n}} \sum \frac{q_x^{2n_1} q_y^{2n_2} q_z^{2n_3}}{n_1! n_2! n_3!} \e^{-q^2/2\alpha^2} \dd o.\]
 The summation is effected by the binomial theorem, and the final result is
-\[\dd \sigma_n = \frac{\sigma_0}{\pi n!} \sqrt{\frac{E'}{E}} \left( \frac{q^2}{2\alpha^2} \right)^n e^{-q^2/2\alpha^2} \dd o.\]
+\[\dd \sigma_n = \frac{\sigma_0}{\pi n!} \sqrt{\frac{E'}{E}} \left( \frac{q^2}{2\alpha^2} \right)^n \e^{-q^2/2\alpha^2} \dd o.\]
 In particular, the elastic scattering cross-section ($n = 0, E = E'$) is
-\[\dd \sigma_e = \frac{\sigma_0}{\pi} e^{-q^2/2\alpha^2} \dd o, \quad \sigma_e = \sigma_0 \frac{\hbar\omega}{E} (1 - e^{-4E/\hbar\omega});\]
+\[\dd \sigma_e = \frac{\sigma_0}{\pi} \e^{-q^2/2\alpha^2} \dd o, \quad \sigma_e = \sigma_0 \frac{\hbar\omega}{E} (1 - \e^{-4E/\hbar\omega});\]
 as $E/\hbar\omega \rightarrow 0$, $\sigma_e \rightarrow 4\sigma_0$.
 
 \section{Inelastic scattering at high energies}

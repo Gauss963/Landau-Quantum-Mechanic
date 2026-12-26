@@ -89,10 +89,39 @@ line(625,r'\[\e^{\ii\mathbf q\cdot\mathbf r}=\e^{\ii qz}=\e^{\frac12\ii q(\xi-\e
 line(630,r'\[\psi_{000}=\pi^{-1/2}\e^{-(\xi+\eta)/2}\]')
 line(632,r'\[\psi_{n_1,n_2,0}=\frac1{\sqrt{\pi}\,n^2}\e^{-(\xi+\eta)/2n}F(-n_1,1,\xi/n)F(-n_2,1,\eta/n)\]')
 edit(649,(r'i \pi \epsilon \cdot r',r'\ii\mathbf q\cdot\mathbf r'),(r'i q(\xi - n)',r'\ii q(\xi - \eta)'),(r']^{n-3}} [(n_1',r']^{n+3}} [(n_1'),('2^{1-1}','2^{11}'),(r'{v^2} n^2 \left[ \frac{1}{2}',r'{v^2} n^7 \left[ \frac{1}{3}'),('9/4)^3','9/4)^5'),('E_s','E_2'),('3! 0','3^{10}'),(r'by $\kappa$',r'by $\bm\kappa$'),(r'$\psi(\vec{r})$.',r'$\psi_{\bm\kappa}^{(-)}$'),(' = e^{-r}',r' = \e^{-r}'))
-edit(650,(r'$\psi(\vec{r})$',r'$\psi_{\bm\kappa}^{(-)}$'),(r'\pi/2\pi',r'\bm\kappa/2\pi'),(r'\langle \kappa',r'\langle \bm\kappa'),(r'-iq\cdot r',r'-\ii\mathbf q\cdot\mathbf r'),(r'\psi_\kappa^{(-)} *',r'\psi_{\bm\kappa}^{(-)*}'),(r'e^{-\pi/2\pi}',r'\e^{-\pi/2\kappa}'),('1-i/',r'1-\ii/'),(r'- i\kappa \cdot r',r'-\ii\bm\kappa\cdot\mathbf r'),(r'+ \kappa \cdot r',r'+\bm\kappa\cdot\mathbf r'),(r'$\kappa$',r'$\bm\kappa$'),(r'$(q, \kappa)',r'$(\mathbf q, \bm\kappa)'),('and $q$. The integration',r'and $\mathbf q$. The integration'),('F(i/',r'F(\ii/'),(' i(',r' \ii('),('[i(',r'[\ii('),(r'{i(',r'{\ii('),(r' i\kappa',r' \ii\kappa'),('k^3','k^2'))
+edit(650,(r'$\psi(\vec{r})$',r'$\psi_{\bm\kappa}^{(-)}$'),(r'\pi/2\pi',r'\bm\kappa/2\pi'),(r'\langle \kappa',r'\langle \bm\kappa'),(r'-iq\cdot r',r'-\ii\mathbf q\cdot\mathbf r'),(r'\psi_\kappa^{(-)} *',r'\psi_{\bm\kappa}^{(-)*}'),(r'e^{-\bm\kappa/2\pi}',r'\e^{-\pi/2\kappa}'),('1-i/',r'1-\ii/'),(r'- i\kappa \cdot r',r'-\ii\bm\kappa\cdot\mathbf r'),(r'+ \kappa \cdot r',r'+\bm\kappa\cdot\mathbf r'),(r'$\kappa$',r'$\bm\kappa$'),(r'$(q, \kappa)',r'$(\mathbf q, \bm\kappa)'),('and $q$. The integration',r'and $\mathbf q$. The integration'),('F(i/',r'F(\ii/'),(' i(',r' \ii('),('[i(',r'[\ii('),(r'{i(',r'{\ii('),(r' i\kappa',r' \ii\kappa'),('k^3','k^2'))
 edit(651,(r'Nd\kappa',r'N\dd\kappa'),(r'\delta \gg',r'\vartheta \gg'),(r'iq_a \cdot r_a',r'\ii\mathbf q\cdot\mathbf r_a'),(r'derivative $f$',r'derivative $\dot f$'),('(f)_',r'(\dot f)_'),('ff^+',r'\dot f f^+'),('f^+ f',r'f^+\dot f'),(r'\[f = -',r'\[\dot f = -'),(r'q \cdot \nabla_a',r'\mathbf q \cdot \nabla_a'),('(i/',r'(\ii/'))
 edit(652,(r'i a \cdot r_a',r'\ii\mathbf q\cdot\mathbf r_a'),(r'\partial',r'\vartheta'),(r'\quad f =',r'\quad \dot f ='))
 line(725,lambda s:r'Commuting $f^+$ and $\dot f$ gives (in the present case, $f^+$ is the same as $f$) $\dot f f^+ - f^+\dot f = -\ii\hbar Z/m$, so that'+s[s.index(r'\fn'):])
 edit(653,(r'\hbar^4',r'\hbar^2'),('Z^{3/2}','Z^{2/3}'),("= 'mv","= mv"))
+
+
+edit(654,(r'E = \frac{1}{2}v^2$ (by',r'E = \frac{1}{4}v^2$ (by'),(r'\sqrt{(\frac{1}{2}\epsilon)}',r'\sqrt{\tfrac12\e}'))
+edit(655,(r') \iint',r') \left| \iint'),(r'\dd V |^2',r'\dd V \right|^2'))
+edit(656,(r' d\vartheta',r' \dd\vartheta'),(r'/\vartheta^2.\tag',r'/\vartheta^3.\tag'),(r'\sigma_e = (2\pi',r'\sigma_\epsilon = (2\pi'),(r'v \cdot \hbar q',r'\mathbf v\cdot\hbar\mathbf q'))
+edit(657,(r'v \cdot q',r'\mathbf v\cdot\mathbf q'))
+edit(658,('U_a a^2','U_0 a^3'),('depth $U_a','depth $U_0'))
+line(842,r'\[\mathbf s\cdot\mathbf i=\tfrac12[j(j+1)-i(i+1)-\tfrac34].\]')
+line(850,r'\[\overline{(\mathbf s\cdot\mathbf i)^2}=\tfrac13\mathbf s^2\mathbf i^2=\tfrac13s(s+1)i(i+1)=\tfrac14i(i+1).\]')
+edit(659,(r'\[f_a =',r'\[\hat f_a ='),(r'$s \cdot \hat{i}_a =',r'$\overline{\mathbf s\cdot\mathbf i_a} ='),(r'(s \cdot \hat{i}',r'(\mathbf s\cdot\mathbf i'),(r'\hat{s}',r'\hat{\mathbf s}'),(r'\hat{i}',r'\hat{\mathbf i}'))
+line(855,r'''\[\begin{aligned}
+\dd\sigma_n=M_m^2\frac{p'}p\biggl[&\Bigl|\sum_a\frac{a_a}{M_a}\langle n|\e^{-\ii\mathbf q\cdot\mathbf R_a}|0\rangle\Bigr|^2\\
+&+\tfrac14\sum_a\frac{i_a(i_a+1)}{M_a^2}b_a^2|\langle n|\e^{-\ii\mathbf q\cdot\mathbf R_a}|0\rangle|^2\biggr]\dd o.
+\end{aligned}\]''')
+line(859,r'''\[\begin{aligned}
+\dd\sigma_n=\frac{16}9\frac{p'}p\Bigl|&a\langle n|\e^{-\ii\mathbf q\cdot\mathbf r/2}+\e^{\ii\mathbf q\cdot\mathbf r/2}|0\rangle\\
+ &+b\hat{\mathbf s}\cdot\langle n|\hat{\mathbf i}_1\e^{-\ii\mathbf q\cdot\mathbf r/2}+\hat{\mathbf i}_2\e^{\ii\mathbf q\cdot\mathbf r/2}|0\rangle\Bigr|^2\dd o,
+\end{aligned}\tag{1}\]''')
+line(860,r'\[a=\tfrac14(3f^++f^-),\qquad b=f^+-f^-,\]')
+line(868,r"\[\dd\sigma_n=\frac49\frac{p'}p|\langle n|\cos\tfrac12\mathbf q\cdot\mathbf r|0\rangle|^2[(3f^-+f^-)^2+I(I+1)(f^++f^-)^2]\dd o.\tag{2}\]")
+line(872,r'''\[\begin{aligned}
+\overline{[\mathbf s\cdot(\mathbf i_1-\mathbf i_2)]^2}&=\tfrac13\cdot\tfrac34\overline{(\mathbf i_1-\mathbf i_2)^2}\\
+&=\tfrac14(2\mathbf i_1^2+2\mathbf i_2^2-\mathbf I^2)\\
+&=\tfrac14[3-I(I+1)].
+\end{aligned}\]''')
+line(874,r"\[\dd\sigma_n=(1)(3)\frac49\frac{p'}p|\langle n|\sin\tfrac12\mathbf q\cdot\mathbf r|0\rangle|^2(f^+-f^-)^2\dd o,\tag{3}\]")
+edit(660,(r'\pm \pi/2',r'\pm\mathbf r/2'),(r'\hat{\mathbf{i}}$',r'\hat{\mathbf I}$'),(r'\hat{\mathbf{i}} =',r'\hat{\mathbf I} ='),(r'\mathbf{i})^2',r'\mathbf I)^2'),(r'\frac{1}{2}b^2',r'\tfrac14 b^2'),(r'i \mathbf{q}',r'\ii \mathbf{q}'),(r'= i \langle',r'= \ii \langle'))
+line(885,r"\[\dd\sigma_n=\frac{p'}p\frac{\sigma_0}{\pi}\sum\left|\int\e^{-\ii\mathbf q\cdot\mathbf r}\psi_{000}(\mathbf r)\psi_{n_1,n_2,n_3}(\mathbf r)\,\dd V\right|^2\dd o,\]")
+edit(661,(r'iq_x',r'\ii q_x'),('a^2 x^2',r'\alpha^2 x^2'),('(ax)',r'(\alpha x)'),('($a =',r'($\alpha ='),(r'2\pi\alpha',r'2^n\alpha'),(' e^{-',r' \e^{-'))
 
 save()
