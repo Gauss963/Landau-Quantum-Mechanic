@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\pgfmathsetmacro{\angcut}{asin(.16/2.5)}
+\draw[track,fill=BodyBlue!5] (\angcut:2.5) arc (\angcut:{360-\angcut}:2.5) --(-30:.32) arc (-30:-330:.32)--cycle;
+\foreach \x/\k in {-.91/1,-1.64/2}{
+ \draw[ForceRed,thick] (\x-.09,-.09)--(\x+.09,.09) (\x-.09,.09)--(\x+.09,-.09);
+ \node[above=2pt] at (\x,0) {$E_{\k}$};}
+\foreach \x in {-2.23,-2.07,-1.91}{\fill[ForceRed] (\x,0) circle (1.4pt);}
+\fill[FieldTeal] (1.22,1) circle (2pt) node[above] {$E$};
+\node[draw,circle,inner sep=1pt] at (1.98,2.27) {$E'$};
+\end{tikzpicture}%

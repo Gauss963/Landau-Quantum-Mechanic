@@ -1,0 +1,68 @@
+label	scan	folio	pdf	file	parent	line	method
+Imprint	4		5	figures/imprint.tex	publication.tex	47	TikZ
+Bookaid	5		6	figures/bookaid.tex	publication.tex	84	TikZ
+Fig. 1	81	64	68	figures/fig001.tex	chapter3.tex	290	TikZ
+Fig. 2	83	66	70	figures/fig002.tex	chapter3.tex	336	TikZ
+Fig. 3	89	72	76	figures/fig003.tex	chapter3.tex	504	TikZ
+Fig. 4	90	73	77	figures/fig004.tex	chapter3.tex	533	TikZ
+Fig. 5	93	76	79	figures/fig005.tex	chapter3.tex	610	TikZ
+Fig. 6	95	78	81	figures/fig006.tex	chapter3.tex	652	TikZ
+Fig. 7	96	79	82	figures/fig007.tex	chapter3.tex	667	TikZ
+Fig. 8	97	80	83	figures/fig008.tex	chapter3.tex	715	TikZ
+Fig. 9	127	110	107	figures/fig009.tex	chapter5.tex	182	TikZ
+Fig. 10	139	122	117	figures/fig010.tex	chapter5.tex	437	TikZ
+Fig. 11	144	127	121	figures/fig011.tex	chapter5.tex	546	TikZ
+Fig. 12	145	128	122	figures/fig012.tex	chapter5.tex	573	TikZ
+eq043-04	172	155	145	figures/eq043-04.tex	chapter6.tex	483	TikZ
+Fig. 13	196	179	163	figures/fig013.tex	chapter7.tex	309	TikZ
+Fig. 14	199	182	166	figures/fig014.tex	chapter7.tex	369	TikZ
+Fig. 15	199	182	166	figures/fig015.tex	chapter7.tex	370	TikZ
+Fig. 16	200	183	166	figures/fig016.tex	chapter7.tex	384	TikZ
+Fig. 17	203	186	169	figures/fig017.tex	chapter7.tex	443	TikZ
+Fig. 18	205	188	170	figures/fig018.tex	chapter7.tex	481	TikZ
+Fig. 19	209	192	174	figures/fig019.tex	chapter7.tex	568	TikZ
+Fig. 20	234	217	194	figures/fig020.tex	chapter8.tex	360	TikZ
+Fig. 21	253	236	208	figures/fig021.tex	chapter9.tex	168	TikZ
+Fig. 22	255	238	210	figures/fig022.tex	chapter9.tex	197	TikZ
+young-complement	256	239	210	figures/young-complement.tex	chapter9.tex	210	TikZ
+young-two	257	240	211	figures/young-two.tex	chapter9.tex	236	TikZ
+young-add-three	257	240	211	figures/young-add-three.tex	chapter9.tex	239	TikZ
+young-three	258	241	212	figures/young-three.tex	chapter9.tex	246	TikZ
+young-add-four	258	241	212	figures/young-add-four.tex	chapter9.tex	249	TikZ
+young-four	258	241	212	figures/young-four.tex	chapter9.tex	252	TikZ
+Fig. 23	282	265	231	figures/fig023.tex	chapter10.tex	302	TikZ (calculated)
+Fig. 24	290	273	238	figures/fig024.tex	chapter10.tex	442	TikZ
+Fig. 25	311	294	256	figures/fig025.tex	chapter10.tex	925	TikZ
+Fig. 26	311	294	256	figures/fig026.tex	chapter10.tex	926	TikZ
+Fig. 27	321	304	264	figures/fig027.tex	chapter11.tex	86	TikZ
+Fig. 28	323	306	265	figures/fig028.tex	chapter11.tex	105	TikZ
+Fig. 29	327	310	269	figures/fig029.tex	chapter11.tex	213	TikZ
+Fig. 30	362	345	296	figures/fig030.tex	chapter11.tex	817	TikZ
+Fig. 31	366	349	300	figures/fig031.tex	chapter11.tex	878	TikZ
+Fig. 32	374	357	306	figures/fig032.tex	chapter12.tex	20	TikZ
+Fig. 33	375	358	307	figures/fig033.tex	chapter12.tex	46	TikZ
+Fig. 34	382	365	312	figures/fig034.tex	chapter12.tex	155	TikZ
+Fig. 35	383	366	313	figures/fig035.tex	chapter12.tex	174	TikZ
+Fig. 36	384	367	314	figures/fig036.tex	chapter12.tex	201	TikZ
+Fig. 37	385	368	314	figures/fig037.tex	chapter12.tex	213	TikZ
+Fig. 38	386	369	315	figures/fig038.tex	chapter12.tex	226	TikZ
+Fig. 39	386	369	315	figures/fig039.tex	chapter12.tex	235	TikZ
+Fig. 40	387	370	316	figures/fig040.tex	chapter12.tex	249	TikZ
+Fig. 41	419	402	341	figures/fig041.tex	chapter13.tex	65	TikZ
+Fig. 42	420	403	342	figures/fig042.tex	chapter13.tex	81	TikZ
+Fig. 43	421	404	343	figures/fig043.tex	chapter13.tex	114	TikZ
+Fig. 44	447	430	364	figures/fig044.tex	chapter13.tex	621	TikZ
+Fig. 45	462	445	377	figures/fig045.tex	chapter14.tex	251	TikZ
+Fig. 46	551	534	448	figures/fig046.tex	chapter17.tex	605	TikZ
+Fig. 47	551	534	449	figures/fig047.tex	chapter17.tex	620	TikZ
+Fig. 48	554	537	451	figures/fig048.tex	chapter17.tex	673	TikZ
+Fig. 49	593	576	482	figures/fig049.tex	chapter17.tex	1465	TikZ (calculated)
+regge-contour	611	594	495	figures/regge-contour.tex	chapter17.tex	1817	TikZ
+Fig. 50	637	620	516	figures/fig050.tex	chapter18.tex	433	TikZ
+Fig. 51	641	624	519	figures/fig051.tex	chapter18.tex	492	TikZ
+Fig. 52	669	652	543	figures/fig052.tex	appendix.tex	32	TikZ
+Fig. 53	669	652	543	figures/fig053.tex	appendix.tex	39	TikZ
+Fig. 54	671	654	545	figures/fig054.tex	appendix.tex	72	TikZ
+Fig. 55	673	656	546	figures/fig055.tex	appendix.tex	116	TikZ (calculated)
+Fig. 56	677	660	550	figures/fig056.tex	appendix.tex	195	TikZ
+Fig. 57	678	661	550	figures/fig057.tex	appendix.tex	206	TikZ

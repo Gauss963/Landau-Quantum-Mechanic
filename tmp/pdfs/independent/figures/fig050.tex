@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+% Parametrize x by t^2: both branches have an exact vertical tangent at t=0.
+\foreach \a/\x/\y/\l/\r in {a/0/0/-1/-1,b/5.3/0/1/-1,c/0/-4.4/1/1,d/5.3/-4.4/-1/1}{
+ \begin{scope}[shift={(\x,\y)}]
+ \draw[Guide] (0,3.21)node[left] {$\frac{\dd\sigma}{\dd E}$}--(0,0)--(3.28,0)node[right] {$E$};
+ \draw[guide,ForceRed] (1.57,.23)--(1.57,3.21);
+ \draw[track] plot[domain=0:1,samples=36,variable=\t] ({1.57-.76*\t*\t},{1.61+1.04*\l*\t});
+ \draw[track] plot[domain=0:1,samples=36,variable=\t] ({1.57+.76*\t*\t},{1.61+1.04*\r*\t});
+ \node[below] at (1.64,0) {(\a)};
+ \end{scope}}
+\end{tikzpicture}%

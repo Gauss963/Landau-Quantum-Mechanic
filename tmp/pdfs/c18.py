@@ -142,4 +142,5 @@ t,u=pages[667].split(' With the same condition')
 pages[667]=t.replace('The result is','The result is\\fn{With the same condition'+u.rstrip()+'}') 
 
 edit(667,('The result is',r'\Needspace{18\baselineskip}The result is'))
+edit(666,('When $R_0',r'\pagebreak When $R_0'))
 save()

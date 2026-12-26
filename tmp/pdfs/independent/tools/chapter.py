@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""Rebuild a single chapter (19 for the appendix) with its full-book section and figure numbers."""
+import argparse
+from pathlib import Path
+import re
+import subprocess
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('chapter', type=int, choices=range(1, 20))
+n = parser.parse_args().chapter
+root = Path(__file__).resolve().parents[1]
+out = root / 'build'
+out.mkdir(exist_ok=True)
+preamble = (root / 'main.tex').read_text(encoding='utf-8').split(r'\begin{document}')[0]
+before = '\n'.join((root / f'chapter{k}.tex').read_text(encoding='utf-8') for k in range(1, n))
+driver = out / f'part-{n}.tex'
+driver.write_text(preamble + r'''\begin{document}
+\mainmatter
+\setcounter{chapter}{%d}
+\setcounter{section}{%d}
+\setcounter{figure}{%d}
+\setcounter{table}{%d}
+\input{%s}
+\end{document}
+''' % (n-1, len(re.findall(r'^\\section(?:\[|\{)', before, re.M)), before.count(r'\label{fig:'), before.count(r'\label{tab:'), 'appendix' if n==19 else f'chapter{n}'), encoding='utf-8')
+subprocess.run(['tectonic', '-Z', f'search-path={root}', '--keep-logs', str(driver)],
+               cwd=root, check=True)
+print(driver.with_suffix('.pdf'))

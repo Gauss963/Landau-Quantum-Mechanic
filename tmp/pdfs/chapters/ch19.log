@@ -1093,9 +1093,16 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 
 
 ] [2] (figures/fig054) [3] [4] (figures/fig055) [5] [6]
-[7] (figures/fig056) (figures/fig057) [8] [9] [10] [11] [12] [13] [14])
-[15] (ch19.aux)
+[7] (figures/fig056) (figures/fig057) [8] [9] [10] [11] [12] [13] [14] [15]
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmss' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+
+[16
+
+]) (ch19.aux)
 Package rerunfilecheck Info: File `ch19.out' has not changed.
 (rerunfilecheck)             Checksum: 820C83814E8AD16DBECA879E2434060B;1552.
  )
-Output written on ch19.xdv (15 pages, 306896 bytes).
+Output written on ch19.xdv (16 pages, 307680 bytes).

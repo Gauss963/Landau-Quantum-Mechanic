@@ -1,0 +1,12 @@
+number	scan	last_scan	pdf	last_pdf	file	line	title
+1	272	272	223	223	chapter10.tex	62	Possible terms for configurations of equivalent electrons
+2	280	280	230	230	chapter10.tex	250	Values of the function $\chi(x)$
+3	292	292	240	240	chapter10.tex	470	Electron configurations of the atoms of elements in the principal groups
+4	293	293	240	240	chapter10.tex	501	Electron configurations of the atoms of elements in the iron, palladium and platinum groups
+5	295	295	242	242	chapter10.tex	551	Electron configurations of the atoms of the rare-earth elements
+6	295	295	242	242	chapter10.tex	576	Electron configurations of the atoms of elements in the actinide group
+7	396	397	323	324	chapter12.tex	415	Characters of irreducible representations of point groups
+8	412	412	336	336	chapter12.tex	749	Two-valued representations of point groups
+9	456	457	372	373	chapter14.tex	104	Formulae for $3j$-symbols
+10	466	466	380	380	chapter14.tex	324	Formulae for $6j$-symbols
+11	599	599	486	486	chapter17.tex	1574	The atomic form factor on the Thomas--Fermi model

@@ -1,0 +1,16 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(6.35,0) node[right] {$r$};
+\draw[axisline] (0,0)--(0,5.85) node[above] {$U_J(r)$};
+\draw[ForceRed,dashed,name path=energy] (0,5.3)--(6,5.3) node[right] {$E$};
+\draw[ForceRed,dashed] (0,4.24)--(6,4.24) node[right] {$E'$};
+\draw[track,name path=upper] (.84,5.72) .. controls (.9,3.71) and (1.05,2.29) .. (1.56,2.29)
+ .. controls (2.02,2.29) and (2.42,3.54) .. (6,3.86) node[right] {$1$};
+\draw[thick,FieldTeal,name path=lower] (.23,5.72) .. controls (.38,1.48) and (.83,0) .. (1.46,0)
+ .. controls (2.5,0) and (2.27,4.05) .. (6,4.83) node[right] {$2$};
+\path[name intersections={of=upper and energy,by=a}];
+\path[name intersections={of=lower and energy,by=b}];
+\path[name intersections={of=lower and upper,by=r}];
+\foreach \p/\t in {a/a_1,b/a_2,r/r_0}{
+ \draw[guide] (\p)--(\p|-0,0) node[below,text=black] {$\t$};
+ \fill[Guide] (\p) circle(1.22pt);}
+\end{tikzpicture}%

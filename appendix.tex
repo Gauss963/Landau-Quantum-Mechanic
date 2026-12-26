@@ -125,9 +125,9 @@ The Legendre polynomials $P_l(\cos \theta)$ are defined by the formula\fn{There 
 They satisfy the differential equation
 \[\frac{1}{\sin \theta} \frac{\dd }{\dd \theta} \left( \sin \theta \frac{\dd P_l}{\dd \theta} \right) + l(l+1)P_l = 0. \tag{c.2}\]
 The associated Legendre polynomials are defined by
-\[\begin{aligned} P_l^m(\cos \theta) &= \sin^m \theta \frac{d^m P_l(\cos \theta)}{(\dd \cos \theta)^m} \\ &= \frac{1}{2^l l!} \sin^m \theta \frac{d^{l+m}}{(\dd \cos \theta)^{l+m}} (\cos^2 \theta - 1)^l, \end{aligned} \tag{c.3}\]
+\[\begin{aligned} P_l^m(\cos \theta) &= \sin^m \theta \frac{\dd^m P_l(\cos \theta)}{(\dd \cos \theta)^m} \\ &= \frac{1}{2^l l!} \sin^m \theta \frac{\dd^{l+m}}{(\dd \cos \theta)^{l+m}} (\cos^2 \theta - 1)^l, \end{aligned} \tag{c.3}\]
 or, equivalently,
-\[P_l^m(\cos \theta) = (-1)^m \frac{(l+m)!}{(l-m)! 2^l l!} \sin^{-m} \theta \frac{d^{l-m}}{(\dd \cos \theta)^{l-m}} (\cos^2 \theta - 1)^l, \tag{c.4}\]
+\[P_l^m(\cos \theta) = (-1)^m \frac{(l+m)!}{(l-m)! 2^l l!} \sin^{-m} \theta \frac{\dd^{l-m}}{(\dd \cos \theta)^{l-m}} (\cos^2 \theta - 1)^l, \tag{c.4}\]
 with $m = 0, 1, \dots, l$. The associated polynomials satisfy the equation
 \[\frac{1}{\sin \theta} \frac{\dd }{\dd \theta} \left( \sin \theta \frac{\dd P_l^m}{\dd \theta} \right) + \left[ l(l+1) - \frac{m^2}{\sin^2 \theta} \right] P_l^m = 0. \tag{c.5}\]
 The normalization integral
@@ -143,7 +143,7 @@ Similarly, it is easily seen that the functions $P_l(\mu)$ with different $l$ ar
 The calculation of the normalization integral for the associated Legendre polynomials is easily effected by a similar method. We write $[P_l^m(\mu)]^2$ as a product of the expressions (c.3) and (c.4), and integrate $l-m$ times by parts; the result is
 \[\int_{-1}^1 [P_l^m(\mu)]^2 \dd \mu = \frac{2}{2l+1} \frac{(l+m)!}{(l-m)!}. \tag{c.8}\]
 It is also easily seen that the functions $P_l^m$ with different $l$ (and the same $m$) are orthogonal:
-\[\int_{-1}^1 P_l^m(\mu) P_l^m(\mu) \dd \mu = 0, \quad l \neq l'. \tag{c.9}\]
+\[\int_{-1}^1 P_l^m(\mu) P_{l'}^m(\mu) \dd \mu = 0, \quad l \neq l'. \tag{c.9}\]
 The calculation of the integrals of products of three Legendre polynomials is discussed in \S{}107.
 
 The following \emph{addition theorem} holds for Legendre polynomials. Let $\gamma$ be the angle between two directions defined by the spherical angles $\theta$, $\phi$ and $\theta'$, $\phi'$: $\cos \gamma = \cos \theta \cos \theta' + \sin \theta \sin \theta' \cos(\phi - \phi')$. Then
@@ -152,29 +152,29 @@ This theorem can also be written in terms of the spherical harmonic functions de
 \[P_l(\mathbf{n} \cdot \mathbf{n}') = \frac{4\pi}{2l+1} \sum_{m=-l}^l Y_{lm}^*(\mathbf{n}') Y_{lm}(\mathbf{n}). \tag{c.11}\]
 Here $\mathbf{n}$ and $\mathbf{n}'$ are two unit vectors, and $Y_{lm}(\mathbf{n})$ denotes the spherical harmonic function of the polar angle and azimuth of the direction of $\mathbf{n}$ relative to a fixed system of coordinates.
 
-If equation (c. 10) is multiplied by $P_l(\cos \theta)$ and integrated over $\dd o = \sin \theta \dd \theta \dd \phi$, the integration with respect to $\phi$ gives zero for all terms on the right that contain factors $\cos m(\phi - \phi')$; using (c.6) and (c.7), we obtain
-\[\int P_l(\cos \gamma) P_l(\cos \theta) \dd o = \delta_{ll'} \frac{4\pi}{2l+1} P_l(\cos \theta').\]
+If equation (c.10) is multiplied by $P_{l'}(\cos \theta)$ and integrated over $\dd o = \sin \theta \dd \theta \dd \phi$, the integration with respect to $\phi$ gives zero for all terms on the right that contain factors $\cos m(\phi - \phi')$; using (c.6) and (c.7), we obtain
+\[\int P_l(\cos \gamma) P_{l'}(\cos \theta) \dd o = \delta_{ll'} \frac{4\pi}{2l+1} P_l(\cos \theta').\]
 
 % Source PDF 676
 \origpage{659}%
 This result may be written in the symmetrical form
-\[\int P_l(\mathbf{n}_1 \cdot \mathbf{n}_2) P_l(\mathbf{n}_1 \cdot \mathbf{n}_3) \dd o_1 = \delta_{ll'} \frac{4\pi}{2l+1} P_l(\mathbf{n}_2 \cdot \mathbf{n}_3), \tag{c.12}\]
+\[\int P_l(\mathbf{n}_1 \cdot \mathbf{n}_2) P_{l'}(\mathbf{n}_1 \cdot \mathbf{n}_3) \dd o_1 = \delta_{ll'} \frac{4\pi}{2l+1} P_l(\mathbf{n}_2 \cdot \mathbf{n}_3), \tag{c.12}\]
 where $\mathbf{n}_1, \mathbf{n}_2, \mathbf{n}_3$ are three unit vectors and the integration is with respect to the direction of $\mathbf{n}_1$.
 
 Finally, we give the first few normalized spherical harmonics $Y_{lm}$:
-\[\begin{aligned} Y_{00} &= 1/\sqrt{4\pi}; \\ Y_{10} &= \ii \sqrt{(3/4\pi)} \cos \theta, \quad Y_{1,\pm 1} = \mp \ii \sqrt{(3/8\pi)} \sin \theta \cdot \e^{\pm \ii \phi}; \\ Y_{20} &= \sqrt{(5/16\pi)} (1-3 \cos^2 \theta), \\ Y_{2,\pm 1} &= \pm \sqrt{(15/8\pi)} \cos \theta \sin \theta \cdot \e^{\pm \ii \phi}, \\ Y_{2,\pm 2} &= -\sqrt{(15/32\pi)} \sin^2 \theta \cdot e^{\pm 2\ii \phi}; \\ Y_{30} &= -\ii \sqrt{(7/16\pi)} \cos \theta (5 \cos^2 \theta - 3), \\ Y_{3,\pm 1} &= \pm \ii \sqrt{(21/64\pi)} \sin \theta (5 \cos^2 \theta - 1) \e^{\pm \ii \phi}, \\ Y_{3,\pm 2} &= -\ii \sqrt{(105/32\pi)} \cos \theta \sin^2 \theta \cdot e^{\pm 2\ii \phi}, \\ Y_{3,\pm 3} &= \pm \ii \sqrt{(35/64\pi)} \sin^3 \theta \cdot e^{\pm 3\ii \phi}. \end{aligned}\]
+\[\begin{aligned} Y_{00} &= 1/\sqrt{4\pi}; \\ Y_{10} &= \ii\sqrt{(3/4\pi)} \cos \theta, \quad Y_{1,\pm 1} = \mp \ii\sqrt{(3/8\pi)} \sin \theta \cdot \\e^{\pm \ii \phi}; \\ Y_{20} &= \sqrt{(5/16\pi)} (1-3 \cos^2 \theta), \\ Y_{2,\pm 1} &= \pm \sqrt{(15/8\pi)} \cos \theta \sin \theta \cdot \\e^{\pm \ii \phi}, \\ Y_{2,\pm 2} &= -\sqrt{(15/32\pi)} \sin^2 \theta \cdot \e^{\pm 2\ii \phi}; \\ Y_{30} &= -\ii\sqrt{(7/16\pi)} \cos \theta (5 \cos^2 \theta - 3), \\ Y_{3,\pm 1} &= \pm \ii\sqrt{(21/64\pi)} \sin \theta (5 \cos^2 \theta - 1) \\e^{\pm \ii \phi}, \\ Y_{3,\pm 2} &= -\ii\sqrt{(105/32\pi)} \cos \theta \sin^2 \theta \cdot \e^{\pm 2\ii \phi}, \\ Y_{3,\pm 3} &= \pm \ii\sqrt{(35/64\pi)} \sin^3 \theta \cdot \e^{\pm 3\ii \phi}. \end{aligned}\]
 \section{The confluent hypergeometric function}
 
 The confluent hypergeometric function is defined by the series
-\[F(\alpha, \gamma, z) = 1 + \frac{\alpha z}{\gamma!} + \frac{\alpha(\alpha+1) z^2}{\gamma(\gamma+1) 2!} + \dots, \tag{d.1}\]
+\[F(\alpha, \gamma, z) = 1 + \frac{\alpha}{\gamma}\frac{z}{1!} + \frac{\alpha(\alpha+1) z^2}{\gamma(\gamma+1) 2!} + \dots, \tag{d.1}\]
 which converges for all finite $z$; the parameter $\alpha$ is arbitrary, while the parameter $\gamma$ is supposed not zero or a negative integer. If $\alpha$ is a negative integer (or zero), $F(\alpha, \gamma, z)$ reduces to a polynomial of degree $|\alpha|$.
 
 The function $F(\alpha, \gamma, z)$ satisfies the differential equation
 \[zu'' + (\gamma-z)u' - \alpha u = 0, \tag{d.2}\]
-as is easily seen by direct verification. By the substitution $u = z^{1-\gamma}u_1$, this equation is transformed into another of the same form,
+as is easily seen by direct verification.\fn{The equation (d.2) with a negative integral $\gamma$ does not require special discussion, since it can be reduced to a case of positive integral $\gamma$ by the transformation which gives equation (d.3).} By the substitution $u = z^{1-\gamma}u_1$, this equation is transformed into another of the same form,
 \[zu_1'' + (2-\gamma-z)u_1' - (\alpha-\gamma+1)u_1 = 0. \tag{d.3}\]
 Hence we see that, for non-integral $\gamma$, equation (d.2) has also the particular integral $z^{1-\gamma} F(\alpha-\gamma+1, 2-\gamma, z)$, which is linearly independent of (d.1), so that the general solution of equation (d.2) is of the form
-\[u = c_1 F(\alpha, \gamma, z) + c_2 z^{1-\gamma} F(\alpha-\gamma+1, 2-\gamma, z). \tag{d.4}\]\fn{The equation (d.2) with a negative integral $\gamma$ does not require special discussion, since it can be reduced to a case of positive integral $\gamma$ by the transformation which gives equation (d.3).}
+\[u = c_1 F(\alpha, \gamma, z) + c_2 z^{1-\gamma} F(\alpha-\gamma+1, 2-\gamma, z). \tag{d.4}\]
 
 % Source PDF 677
 \origpage{660}%
@@ -183,53 +183,53 @@ The second term, unlike the first, has a singular point at $z = 0$.
 Equation (d.2) is of Laplace's type, and its solutions can be represented as contour integrals. Following the general method, we form the functions
 \[P(t) = \gamma t - \alpha, \quad Q(t) = t(t-1), \quad Z(t) = t^{\alpha-1}(t-1)^{\gamma-\alpha-1},\]
 so that
-\[u = \int e^{tz} t^{\alpha-1}(t-1)^{\gamma-\alpha-1} \dd t. \tag{d.5}\]
-The path of integration must be chosen so that the function $V(t) = e^{tz} t^{\alpha}(t-1)^{\gamma-\alpha}$ returns to its original value on traversing the path. Applying the same method to equation (d.3), we can obtain for $u$ a contour integral of another form:
-\[u = z^{1-\gamma} \int e^{tz} t^{\alpha-\gamma}(t-1)^{-\alpha} \dd t.\]
+\[u = \int \e^{tz} t^{\alpha-1}(t-1)^{\gamma-\alpha-1} \dd t. \tag{d.5}\]
+The path of integration must be chosen so that the function $V(t) = \e^{tz} t^{\alpha}(t-1)^{\gamma-\alpha}$ returns to its original value on traversing the path. Applying the same method to equation (d.3), we can obtain for $u$ a contour integral of another form:
+\[u = z^{1-\gamma} \int \e^{tz} t^{\alpha-\gamma}(t-1)^{-\alpha} \dd t.\]
 The substitution $tz \rightarrow t$ reduces this integral to the convenient form
-\[u(z) = \int e^t(t-z)^{-\alpha} t^{\alpha-\gamma} \dd t, \tag{d.6}\]
+\[u(z) = \int \e^t(t-z)^{-\alpha} t^{\alpha-\gamma} \dd t, \tag{d.6}\]
 and the corresponding function $V$ to
-\[V(t) = e^{tt^{\alpha-\gamma+1}(t-z)^{1-\alpha}}.\]
-The integrand in (d.6) has in general two singular points, at $t = z$ and $t = 0$. We take a contour of integration $C$ which passes from infinity (re $t \rightarrow -\infty$) round the two singular points in the positive direction and back to infinity (Fig.~56). This contour satisfies the required conditions, since $V(t)$ vanishes at its ends. The integral (d.6), taken along the contour $C$, has no singular point for $z = 0$; hence it must be the same, apart from a
+\[V(t) = \e^t t^{\alpha-\gamma+1}(t-z)^{1-\alpha}.\]
+The integrand in (d.6) has in general two singular points, at $t = z$ and $t = 0$. We take a contour of integration $C$ which passes from infinity ($\operatorname{Re}t \rightarrow -\infty$) round the two singular points in the positive direction and back to infinity (Fig.~56). This contour satisfies the required conditions, since $V(t)$ vanishes at its ends. The integral (d.6), taken along the contour $C$, has no singular point for $z = 0$; hence it must be the same, apart from a
 \begin{figure}[htbp]
   \centering\input{figures/fig056}
   \caption{}\label{fig:56}
 \end{figure}
 constant factor, as the function $F(\alpha, \gamma, z)$, which also has no singularity. For $z = 0$ the two singular points of the integrand coincide; according to a well-known formula in the theory of the gamma function,
-\[\frac{1}{2mi} \int_{C} e^{tt^{-\gamma}} \dd t = 1/\Gamma(\gamma). \tag{d.7}\]
+\[\frac{1}{2\pi\ii} \int_{C} \e^t t^{-\gamma} \dd t = 1/\Gamma(\gamma). \tag{d.7}\]
 % Source PDF 678
 \origpage{661}%
 Since $F(\alpha, \gamma, 0) = 1$, it is evident that
-\[F(\alpha, \gamma, z) = \frac{\Gamma(\gamma)}{2\pi i} \int_C e^{t(t-z)-\alpha t^{\alpha-\gamma}} \dd t. \tag{d.8}\]
-The integrand in (d.5) has singular points at $t = 0$ and $t = 1$. If $\text{re}(\gamma - \alpha) > 0$, and $\gamma$ is not a positive integer, the path of integration can be taken as a contour $C'$ starting from the point $t = 1$, passing round the point $t = 0$ in the positive direction, and returning to $t = 1$ (Fig.~57); for $\text{re}(\gamma - \alpha) > 0$,
+\[F(\alpha, \gamma, z) = \frac{\Gamma(\gamma)}{2\pi\ii} \int_C \e^t(t-z)^{-\alpha} t^{\alpha-\gamma} \dd t. \tag{d.8}\]
+The integrand in (d.5) has singular points at $t = 0$ and $t = 1$. If $\operatorname{Re}(\gamma - \alpha) > 0$, and $\gamma$ is not a positive integer, the path of integration can be taken as a contour $C'$ starting from the point $t = 1$, passing round the point $t = 0$ in the positive direction, and returning to $t = 1$ (Fig.~57); for $\operatorname{Re}(\gamma - \alpha) > 0$,
 \begin{figure}[htbp]
   \centering\input{figures/fig057}
   \caption{}\label{fig:57}
 \end{figure}
 the function $V(t)$ returns to its original value of zero on passing round such a contour.\fn{If $\gamma$ is a positive integer, $C'$ can be any contour which passes round both the points $t = 0$ and $t = 1$.} The integral thus defined again has no singularity for $z = 0$, and is related to $F(\alpha, \gamma, z)$ by
-\[F(\alpha, \gamma, z) = -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha)\Gamma(\gamma)}{\Gamma(\gamma-\alpha)} \oint_{C'} e^{tz} (-t)^{\alpha-1} (1-t)^{\gamma-\alpha-1} \dd t. \tag{d.9}\]
+\[F(\alpha, \gamma, z) = -\frac{1}{2\pi\ii} \frac{\Gamma(1-\alpha)\Gamma(\gamma)}{\Gamma(\gamma-\alpha)} \oint_{C'} \e^{tz} (-t)^{\alpha-1} (1-t)^{\gamma-\alpha-1} \dd t. \tag{d.9}\]
 The following remark should be made concerning the integrals (d.8), (d.9). For non-integral $\alpha$ and $\gamma$, the integrands are not one-valued functions. Their values at each point are supposed chosen in accordance with the condition that the complex quantity which is raised to a power is taken with the argument whose absolute value is least.
 
 We may notice the useful relation
-\[F(\alpha, \gamma, z) = e^z F(\gamma - \alpha, \gamma, -z), \tag{d.10}\]
+\[F(\alpha, \gamma, z) = \e^z F(\gamma - \alpha, \gamma, -z), \tag{d.10}\]
 which is obtained at once by substituting $t \rightarrow t + z$ in the integral (d.8).
 
 We have already remarked that, if $\alpha = -n$, where $n$ is a positive integer, the function $F(\alpha, \gamma, z)$ reduces to a polynomial. A concise formula can be obtained for these polynomials. Making in the integral (d.9) the substitution $t \rightarrow 1 - t/z$ and applying Cauchy's formula to the resulting integral, we find
-\[F(-n, \gamma, z) = \frac{1}{\gamma(\gamma+1) \dots (\gamma+n-1)} z^{1-\gamma} e^z \frac{d^n}{\dd z^n} (e^{-z} z^{\gamma+n-1}). \tag{d.11}\]
+\[F(-n, \gamma, z) = \frac{1}{\gamma(\gamma+1) \dots (\gamma+n-1)} z^{1-\gamma} \e^z \frac{\dd^n}{\dd z^n} (\e^{-z} z^{\gamma+n-1}). \tag{d.11}\]
 If also $\gamma = a$ positive integer $m$, we have the formula
-\[F(-n, m, z) = \frac{(-1)^{m-1}}{m(m+1) \dots (m+n-1)} e^z \frac{d^{m+n-1}}{\dd z^{m+n-1}} (e^{-z} z^n). \tag{d.12}\]
+\[F(-n, m, z) = \frac{(-1)^{m-1}}{m(m+1) \dots (m+n-1)} \e^z \frac{\dd^{m+n-1}}{\dd z^{m+n-1}} (\e^{-z} z^n). \tag{d.12}\]
 % Source PDF 679
 \origpage{662}%
 This formula is obtained by applying Cauchy's formula to the integral derived from (d.8) by the substitution $t \rightarrow z - t$.
 
 The polynomials $F(-n, m, z)$, $0 < m < n$, are (apart from a constant factor) the generalized Laguerre polynomials
-\[\begin{aligned} L_n^m(z) &= (-1)^m \frac{(n!)^2}{m!(n-m)!} F(-[n-m], m+1, z) \\ &= \frac{n!}{(n-m)!} e^z \frac{d^n}{\dd z^n} (e^{-zz^n-m}) \\ &= (-1)^m \frac{n!}{(n-m)!} e^z z^{-m} \frac{d^{n-m}}{\dd z^{n-m}} (e^{-zz^n}). \end{aligned} \tag{d.13}\]
+\[\begin{aligned} L_n^m(z) &= (-1)^m \frac{(n!)^2}{m!(n-m)!} F(-[n-m], m+1, z) \\ &= \frac{n!}{(n-m)!} \e^z \frac{\dd^n}{\dd z^n} (\e^{-z}z^{n-m}) \\ &= (-1)^m \frac{n!}{(n-m)!} \e^z z^{-m} \frac{\dd^{n-m}}{\dd z^{n-m}} (\e^{-z}z^n). \end{aligned} \tag{d.13}\]
 The polynomials $L_n^m$ for $m = 0$ are denoted by $L_n(z)$ and are called simply \emph{Laguerre polynomials}; from (d.13) we have
-\[L_n(z) = e^z \frac{d^n}{\dd z^n} (e^{-zz^n}).\]
+\[L_n(z) = \e^z \frac{\dd^n}{\dd z^n} (\e^{-z}z^n).\]
 The integral representation (d.8) is convenient for obtaining the asymptotic expansion of the confluent hypergeometric function for large $z$. We deform the contour into two contours $C_1$ and $C_2$ (Fig.~56), which pass round the points $t = 0$ and $t = z$ respectively; the lower branch of $C_2$ and the upper branch of $C_1$ are supposed to join at infinity. To obtain an expansion in inverse powers of $z$, we take $(-z)^{-\alpha}$ outside the parenthesis in the integrand. In the integral along the contour $C_2$, we make the substitution $t \rightarrow t + z$; the contour $C_2$ is thereby transformed into $C_1$. We thus represent the formula (d.8) as
-\[\begin{aligned} F(\alpha, \gamma, z) &= \frac{\Gamma(\gamma)}{\Gamma(\gamma - \alpha)} (-z)^{-\alpha} G(\alpha, \alpha - \gamma + 1, -z) + \\ &\quad + \frac{\Gamma(\gamma)}{\Gamma(\alpha)} e^z z^{\alpha - \gamma} G(\gamma - \alpha, 1 - \alpha, z), \end{aligned} \tag{d.14}\]
+\[\begin{aligned} F(\alpha, \gamma, z) &= \frac{\Gamma(\gamma)}{\Gamma(\gamma - \alpha)} (-z)^{-\alpha} G(\alpha, \alpha - \gamma + 1, -z) \\ &\quad + \frac{\Gamma(\gamma)}{\Gamma(\alpha)} \e^z z^{\alpha - \gamma} G(\gamma - \alpha, 1 - \alpha, z), \end{aligned} \tag{d.14}\]
 where
-\[G(\alpha, \beta, z) = \frac{\Gamma(1 - \beta)}{2\pi i} \int_{C_1} \left(1 + \frac{t}{z}\right)^{-\alpha} t^{\beta - 1} e^t \dd t. \tag{d.15}\]
+\[G(\alpha, \beta, z) = \frac{\Gamma(1 - \beta)}{2\pi\ii} \int_{C_1} \left(1 + \frac{t}{z}\right)^{-\alpha} t^{\beta - 1} \e^t \dd t. \tag{d.15}\]
 In raising $-z$ and $z$ to powers in the formula (d.14) we must take the arguments which have the smallest absolute value. Finally, expanding $(1 + t/z)^{-\alpha}$ in the integrand in powers of $t/z$ and applying formula (d.7), we have for $G(\alpha, \beta, z)$ the asymptotic series
 \[G(\alpha, \beta, z) = 1 + \frac{\alpha\beta}{1!z} + \frac{\alpha(\alpha+1)\beta(\beta+1)}{2!z^2} + \dots \tag{d.16}\]
 Formulae (d.14) and (d.16) give the asymptotic expansion of the function $F(\alpha, \gamma, z)$.
@@ -237,7 +237,7 @@ Formulae (d.14) and (d.16) give the asymptotic expansion of the function $F(\alp
 % Source PDF 680
 \origpage{663}%
 For positive integral $\gamma$, the second term in the general solution (d.4) of equation (d.2) is either the same as the first term (if $\gamma = 1$) or meaningless (if $\gamma > 1$). In this case we can take, as a set of two linearly independent solutions, the two terms in formula (d.14), i.e.~the integrals (d.8) taken along the contours $C_1$ and $C_2$ (these contours, like $C$, satisfy the required conditions, so that the integrals along them are solutions of equation (d.2)). The asymptotic form of these solutions is given by the formulae already obtained; it remains for us to find their expansion in ascending powers of $z$. To do this, we start from equation (d.14) and the analogous equation for the function $z^{1-\gamma} F(\alpha-\gamma+1, 2-\gamma, z)$. From these two equations we express $G(\alpha, \alpha-\gamma+1, -z)$ in terms of $F(\alpha, \gamma, z)$ and $F(\alpha-\gamma+1, 2-\gamma, z)$; we then put $\gamma = p + \varepsilon$ ($p$ being a positive integer), and pass to the limit $\varepsilon \rightarrow 0$, resolving the indeterminacy by L'Hospital's rule. A fairly lengthy calculation gives the following expansion:
-\[\begin{gathered} G(\alpha, \alpha-p+1, -z) = -\frac{\sin \pi \alpha \cdot \Gamma(p-\alpha)}{\pi \Gamma(p)} z^\alpha \\ {}\times \left\{ \log z \cdot F(\alpha, p, z) + \sum_{s=0}^{\infty} \frac{\Gamma(p) \Gamma(\alpha+s) [\psi(\alpha+s) - \psi(p+s) - \psi(s+1)]}{\Gamma(\alpha) \Gamma(s+p) \Gamma(s+1)} z^s + \right. \\ \left. + \sum_{s=1}^{p-1} (-1)^{s+1} \frac{\Gamma(s) \Gamma(\alpha-s) \Gamma(p)}{\Gamma(\alpha) \Gamma(p-s)} z^{-s} \right\}, \end{gathered}\tag{d.17}\]
+\[\begin{gathered} G(\alpha, \alpha-p+1, -z) = -\frac{\sin \pi \alpha \cdot \Gamma(p-\alpha)}{\pi \Gamma(p)} z^\alpha \\ {}\times \left\{ \log z \cdot F(\alpha, p, z) + \sum_{s=0}^{\infty} \frac{\Gamma(p) \Gamma(\alpha+s) [\psi(\alpha+s) - \psi(p+s) - \psi(s+1)]}{\Gamma(\alpha) \Gamma(s+p) \Gamma(s+1)} z^s \right. \\ \left. + \sum_{s=1}^{p-1} (-1)^{s+1} \frac{\Gamma(s) \Gamma(\alpha-s) \Gamma(p)}{\Gamma(\alpha) \Gamma(p-s)} z^{-s} \right\}, \end{gathered}\tag{d.17}\]
 where $\psi$ denotes the logarithmic derivative of the gamma function: $\psi(\alpha) = \Gamma'(\alpha)/\Gamma(\alpha)$.
 
 \section{The hypergeometric function}
@@ -257,8 +257,8 @@ it has a singular point at $z = 0$.
 
 We shall give here for reference a number of relations obeyed by the hypergeometric function.
 
-The function $F(\alpha, \beta, \gamma, z)$ can be represented for all $z$, if $\operatorname{re}(\gamma - \alpha) > 0$, as an integral:
-\[F(\alpha, \beta, \gamma, z) = -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha)\Gamma(\gamma)}{\Gamma(\gamma-\alpha)} \oint_{C'} (-t)^{\alpha-1} (1-t)^{\gamma-\alpha-1} (1-tz)^{-\beta} \dd t, \tag{e.3}\]
+The function $F(\alpha, \beta, \gamma, z)$ can be represented for all $z$, if $\operatorname{Re}(\gamma - \alpha) > 0$, as an integral:
+\[F(\alpha, \beta, \gamma, z) = -\frac{1}{2\pi\ii} \frac{\Gamma(1-\alpha)\Gamma(\gamma)}{\Gamma(\gamma-\alpha)} \oint_{C'} (-t)^{\alpha-1} (1-t)^{\gamma-\alpha-1} (1-tz)^{-\beta} \dd t, \tag{e.3}\]
 taken along the contour $C'$ shown in Fig.~57. That this integral in fact satisfies equation (e.2) is easily seen by direct substitution; the constant factor is chosen so as to give unity for $z = 0$.
 
 The substitution $u = (1-z)^{\gamma-\alpha-\beta} u_1$ in equation (e.2) leads to an equation of the same form, with parameters $\gamma-\alpha, \gamma-\beta, \gamma$ in place of $\alpha, \beta, \gamma$ respectively. Hence we have
@@ -283,9 +283,9 @@ relates hypergeometric functions of $z$ and $1-z$; again, the proof will not be 
 Each of the terms in the sums on the right of equations (e.6)--(e.9) is itself a solution of the hypergeometric equation.
 
 If $\alpha$ (or $\beta$) is a negative integer or zero, $\alpha = -n$, the hypergeometric function reduces to a polynomial of the $n$th degree, and can be represented in the form
-\[F(-n, \beta, \gamma, z) = \frac{z^{1-\gamma}(1-z)^{\gamma+n-\beta}}{\gamma(\gamma+1)\dots(\gamma+n-1)} \frac{d^n}{\dd z^n} [z^{\gamma+n-1}(1-z)^{\beta-\gamma}]. \tag{e.10}\]
+\[F(-n, \beta, \gamma, z) = \frac{z^{1-\gamma}(1-z)^{\gamma+n-\beta}}{\gamma(\gamma+1)\dots(\gamma+n-1)} \frac{\dd^n}{\dd z^n} [z^{\gamma+n-1}(1-z)^{\beta-\gamma}]. \tag{e.10}\]
 These polynomials are the same, apart from a constant factor, as the \emph{Jacobi polynomials}, defined by
-\[\begin{gathered}P_n^{(a,b)}(z) = \frac{(a+1)(a+2)\dots(a+n)}{n!} F(-n, a+b+n+1, a+1, \frac{1}{2}-\frac{1}{2}z)\\ = \frac{(-1)^n}{2^n n!} (1-z)^{-a} (1+z)^{-b} \frac{d^n}{\dd z^n} [(1-z)^{a+n}(1+z)^{b+n}]. \end{gathered}\tag{e.11}\]
+\[\begin{gathered}P_n^{(a,b)}(z) = \frac{(a+1)(a+2)\dots(a+n)}{n!} F(-n, a+b+n+1, a+1, \frac{1}{2}-\frac{1}{2}z)\\ = \frac{(-1)^n}{2^n n!} (1-z)^{-a} (1+z)^{-b} \frac{\dd^n}{\dd z^n} [(1-z)^{a+n}(1+z)^{b+n}]. \end{gathered}\tag{e.11}\]
 For $a = b = 0$, the Jacobi polynomials are the Legendre polynomials. For $n = 0$, $P_0^{(a,b)} = 1$.
 
 % Source PDF 683
@@ -293,49 +293,48 @@ For $a = b = 0$, the Jacobi polynomials are the Legendre polynomials. For $n = 0
 \section{The calculation of integrals containing confluent hypergeometric functions}
 
 Let us consider an integral of the form
-\[J_{\alpha\gamma}^\nu = \int_0^\infty e^{-\lambda z z^\nu} F(\alpha, \gamma, kz) \dd z. \tag{f.1}\]
-We assume that it converges. If this is so we must have $\text{re } \nu > -1$ and $\text{re } \lambda > |\text{re } k|$; if $\alpha$ is a negative integer, the latter condition can be replaced by $\text{re } \lambda > 0$. Using for $F(\alpha, \gamma, kz)$ the integral representation (d.9) and effecting the integration over $z$ under the contour integral, we have
-\[\begin{aligned} J_{\alpha\gamma}^\nu &= -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha)\Gamma(\gamma)}{\Gamma(\gamma-\alpha)} \oint_{C'} \int_0^\infty e^{-(\lambda-kt)z} z^\nu (-t)^{\alpha-1} (1-t)^{\gamma-\alpha-1} \dd t \dd z \\ &= -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha)\Gamma(\gamma)}{\Gamma(\gamma-\alpha)} \lambda^{-\nu-1} \Gamma(\nu+1) \\ &\quad{}\times \oint_{C'} (-t)^{\alpha-1} (1-t)^{\gamma-\alpha-1} (1-kt/\lambda)^{-\nu-1} \dd t. \end{aligned}\]
+\[J_{\alpha\gamma}^\nu = \int_0^\infty \e^{-\lambda z}z^\nu F(\alpha, \gamma, kz) \dd z. \tag{f.1}\]
+We assume that it converges. If this is so we must have $\operatorname{Re}  \nu > -1$ and $\operatorname{Re}  \lambda > |\operatorname{Re}  k|$; if $\alpha$ is a negative integer, the latter condition can be replaced by $\operatorname{Re}  \lambda > 0$. Using for $F(\alpha, \gamma, kz)$ the integral representation (d.9) and effecting the integration over $z$ under the contour integral, we have
+\[\begin{aligned} J_{\alpha\gamma}^\nu &= -\frac{1}{2\pi\ii} \frac{\Gamma(1-\alpha)\Gamma(\gamma)}{\Gamma(\gamma-\alpha)} \oint_{C'} \int_0^\infty \e^{-(\lambda-kt)z} z^\nu (-t)^{\alpha-1} (1-t)^{\gamma-\alpha-1} \dd t \dd z \\ &= -\frac{1}{2\pi\ii} \frac{\Gamma(1-\alpha)\Gamma(\gamma)}{\Gamma(\gamma-\alpha)} \lambda^{-\nu-1} \Gamma(\nu+1) \\ &\quad{}\times \oint_{C'} (-t)^{\alpha-1} (1-t)^{\gamma-\alpha-1} (1-kt/\lambda)^{-\nu-1} \dd t. \end{aligned}\]
 Using (e.3), we have finally
 \[J_{\alpha\gamma}^\nu = \Gamma(\nu+1) \lambda^{-\nu-1} F(\alpha, \nu+1, \gamma, k/\lambda). \tag{f.2}\]
 In the cases where the function $F(\alpha, \nu+1, \gamma, k/\lambda)$ reduces to a polynomial, we have for the integral $J_{\alpha\gamma}^\nu$ an expression in terms of elementary functions:
-\[J_{\alpha\gamma}^{\gamma+n-1} = (-1)^n \Gamma(\gamma) \frac{d^n}{\dd \lambda^n} [\lambda^{\alpha-\gamma} (\lambda-k)^{-\alpha}], \tag{f.3}\]
-\[J_{-n,\gamma}^\nu = (-1)^n \frac{\Gamma(\nu+1)(\lambda-k)^{\gamma+n-\nu-1}}{\gamma(\gamma+1) \dots (\gamma+n-1)} \frac{d^n}{\dd \lambda^n} [\lambda^{-\nu-1} (\lambda-k)^{\nu-\gamma+1}], \tag{f.4}\]
-\[\begin{aligned} J_{\alpha m}^n &= \frac{(-1)^{m-n}}{k^{m-1}(1-\alpha)(2-\alpha) \dots (m-1-\alpha)} \left\{ -(m-1)! \frac{d^n}{\dd \lambda^n} [\lambda^{\alpha-1} (\lambda-k)^{m-\alpha-1}] + \right. \\ &\quad \left. + n! (m-n-1) \dots (m-1) \lambda^{\alpha-n-1} (\lambda-k)^{-1+m-n-\alpha} \frac{d^{m-n-2}}{\dd \lambda^{m-n-2}} [\lambda^{m-\alpha-1} (\lambda-k)^{\alpha-1}] \right\}; \end{aligned}\tag{f.5}\]
+\[J_{\alpha\gamma}^{\gamma+n-1} = (-1)^n \Gamma(\gamma) \frac{\dd^n}{\dd \lambda^n} [\lambda^{\alpha-\gamma} (\lambda-k)^{-\alpha}], \tag{f.3}\]
+\[J_{-n,\gamma}^\nu = (-1)^n \frac{\Gamma(\nu+1)(\lambda-k)^{\gamma+n-\nu-1}}{\gamma(\gamma+1) \dots (\gamma+n-1)} \frac{\dd^n}{\dd \lambda^n} [\lambda^{-\nu-1} (\lambda-k)^{\nu-\gamma+1}], \tag{f.4}\]
+\[\begin{aligned} J_{\alpha m}^n &= \frac{(-1)^{m-n}}{k^{m-1}(1-\alpha)(2-\alpha) \dots (m-1-\alpha)} \left\{ -(m-1)! \frac{\dd^n}{\dd \lambda^n} [\lambda^{\alpha-1} (\lambda-k)^{m-\alpha-1}] \right. \\ &\quad \left. + n! (m-n-1) \dots (m-1) \lambda^{\alpha-n-1} (\lambda-k)^{-1+m-n-\alpha} \frac{\dd^{m-n-2}}{\dd \lambda^{m-n-2}} [\lambda^{m-\alpha-1} (\lambda-k)^{\alpha-1}] \right\}; \end{aligned}\tag{f.5}\]
 here $m, n$ are integers, with $0 \leq n < m-2$.
 
 Next, let us calculate the integral
-\[J_\nu = \int_0^\infty e^{-kz z^\nu-1} [F(-n, \gamma, kz)]^2 \dd z, \tag{f.6}\]
+\[J_\nu = \int_0^\infty \e^{-kz}z^{\nu-1} [F(-n, \gamma, kz)]^2 \dd z, \tag{f.6}\]
 % Source PDF 684
 \origpage{667}%
-where $n$ is an integer and $\text{re } \nu > 0$. To calculate this, we begin with a more general integral having $e^{-\lambda s}$ instead of $e^{-k s}$ in the integrand. We write one of the functions $F(-n, \gamma, kz)$ as a contour integral (d.9), and then integrate over $z$, using formula (f.3):
-\[\begin{aligned} \int_0^\infty \e^{-\lambda z}z^{\nu-1} [F(-n, \gamma, kz)]^2 \dd z &= -\frac{1}{2\pi i} \frac{\Gamma(1+n)\Gamma(\gamma)}{\Gamma(\gamma+n)} \\ &{}\times \int_0^\infty \oint_{C'} (-t)^{-n-1} (1-t)^{\gamma+n-1} \e^{-(\lambda-kt)z}z^{\nu-1} F(-n, \gamma, kz) \dd t \dd z \\ &= -\frac{1}{2\pi i} (-1)^n \frac{\Gamma(1+n)\Gamma^2(\gamma)\Gamma(\nu)}{\Gamma^2(\gamma+n)} \\ &{}\times \oint_{C'} (\lambda-kt-k)^{\gamma+n-\nu} (-t)^{-n-1} (1-t)^{\gamma+n-1} \\ &{}\times\frac{\dd^n}{\dd \lambda^n} [(\lambda-kt)^{-\nu} (\lambda-kt-k)^{\nu-\gamma}] \dd t. \end{aligned}\]
+where $n$ is an integer and $\operatorname{Re}  \nu > 0$. To calculate this, we begin with a more general integral having $\e^{-\lambda z}$ instead of $\e^{-kz}$ in the integrand. We write one of the functions $F(-n, \gamma, kz)$ as a contour integral (d.9), and then integrate over $z$, using formula (f.3):
+\[\begin{aligned} \int_0^\infty \e^{-\lambda z}z^{\nu-1} [F(-n, \gamma, kz)]^2 \dd z &= -\frac{1}{2\pi\ii} \frac{\Gamma(1+n)\Gamma(\gamma)}{\Gamma(\gamma+n)} \\ &{}\times \int_0^\infty \oint_{C'} (-t)^{-n-1} (1-t)^{\gamma+n-1} \e^{-(\lambda-kt)z}z^{\nu-1} F(-n, \gamma, kz) \dd t \dd z \\ &= -\frac{1}{2\pi\ii} (-1)^n \frac{\Gamma(1+n)\Gamma^2(\gamma)\Gamma(\nu)}{\Gamma^2(\gamma+n)} \\ &{}\times \oint_{C'} (\lambda-kt-k)^{\gamma+n-\nu} (-t)^{-n-1} (1-t)^{\gamma+n-1} \\ &{}\times\frac{\dd^n}{\dd \lambda^n} [(\lambda-kt)^{-\nu} (\lambda-kt-k)^{\nu-\gamma}] \dd t. \end{aligned}\]
 The $n$th derivative with respect to $\lambda$ can evidently be replaced by a derivative of the same order with respect to $t$; we then put $\lambda = k$, and thereby return to the integral $J_\nu$:
-\[J_\nu = -\frac{1}{2\pi i} \frac{\Gamma(n+1)\Gamma(\nu)\Gamma^2(\gamma)}{\Gamma^2(\gamma+n)k^\nu} \times \oint_{C'} (-t)^{\gamma-\nu-1} (1-t)^{\gamma+n-1} \frac{d^n}{\dd t^n} [(1-t)^{-\nu} (-t)^{\nu-\gamma}] \dd t.\]
-By integrating $n$ times by parts, we transfer the operator $d^n/\dd t^n$ to the expression $(-t)^{\gamma-\nu-1} (1-t)^{\gamma+n-1}$, and then expand the derivative by Leibniz' formula. As a result, we obtain a sum of integrals, each of which reduces to Euler's well-known integral. We finally have the following expression for the integral required:
+\[J_\nu = -\frac{1}{2\pi\ii} \frac{\Gamma(n+1)\Gamma(\nu)\Gamma^2(\gamma)}{\Gamma^2(\gamma+n)k^\nu} \times \oint_{C'} (-t)^{\gamma-\nu-1} (1-t)^{\gamma+n-1} \frac{\dd^n}{\dd t^n} [(1-t)^{-\nu} (-t)^{\nu-\gamma}] \dd t.\]
+By integrating $n$ times by parts, we transfer the operator $\dd^n/\dd t^n$ to the expression $(-t)^{\gamma-\nu-1} (1-t)^{\gamma+n-1}$, and then expand the derivative by Leibniz' formula. As a result, we obtain a sum of integrals, each of which reduces to Euler's well-known integral. We finally have the following expression for the integral required:
 \[\begin{aligned} J_\nu &= \frac{\Gamma(\nu)n!}{k^\nu \gamma(\gamma+1) \dots (\gamma+n-1)} \\ &{}\times \left\{ 1 + \sum_{s=0}^{n-1} \frac{n(n-1) \dots (n-s)(\gamma-\nu-s-1)(\gamma-\nu-s) \dots (\gamma-\nu+s)}{[(s+1)!]^2 \gamma(\gamma+1) \dots (\gamma+s)} \right\}. \end{aligned}\tag{f.7}\]
 It is easy to see that the integrals $J_\nu$ are related by
 \[J_{\gamma+p} = \frac{(\gamma-p-1)(\gamma-p) \dots (\gamma+p-1)}{k^{2p+1}} J_{\gamma-1-p}, \tag{f.8}\]
 where $p$ is any integer.
 
 We similarly calculate the integral
-\[J = \int_0^\infty \e^{-\lambda z}z^{\nu-1} F(\alpha, \gamma, kz) F(\alpha', \gamma, k'z) \dd z. \tag{f.9}\]
+\[J = \int_0^\infty \e^{-\lambda z}z^{\gamma-1} F(\alpha, \gamma, kz) F(\alpha', \gamma, k'z) \dd z. \tag{f.9}\]
 % Source PDF 685
 \origpage{668}%
 We represent the function $F(\alpha', \gamma, k'z)$ as a contour integral (d.9), and integrate over $z$, using formula (f.3) with $n = 0$:
-\[\begin{aligned} J &= -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha')\Gamma(\gamma)}{\Gamma(\gamma-\alpha')} \oint_{C'} \int_0^\infty (-t)^{\alpha'-1} (1-t)^{\gamma-\alpha'-1} z^{\gamma-1} e^{-z(\lambda-k't)} F(\alpha, \gamma, kz) \, \dd z \, \dd t \\ &= -\frac{1}{2\pi i} \frac{\Gamma(1-\alpha')\Gamma^2(\gamma)}{\Gamma(\gamma-\alpha')} \oint_{C'} (-t)^{\alpha'-1} (1-t)^{\gamma-\alpha'-1} (\lambda-k't)^{\alpha-\gamma} (\lambda-k't-k)^{-\alpha} \, \dd t. \end{aligned}\]
+\[\begin{aligned} J &= -\frac{1}{2\pi\ii} \frac{\Gamma(1-\alpha')\Gamma(\gamma)}{\Gamma(\gamma-\alpha')} \oint_{C'} \int_0^\infty (-t)^{\alpha'-1} (1-t)^{\gamma-\alpha'-1} z^{\gamma-1} \e^{-z(\lambda-k't)} F(\alpha, \gamma, kz) \, \dd z \, \dd t \\ &= -\frac{1}{2\pi\ii} \frac{\Gamma(1-\alpha')\Gamma^2(\gamma)}{\Gamma(\gamma-\alpha')} \oint_{C'} (-t)^{\alpha'-1} (1-t)^{\gamma-\alpha'-1} (\lambda-k't)^{\alpha-\gamma} (\lambda-k't-k)^{-\alpha} \, \dd t. \end{aligned}\]
 By the substitution $t \rightarrow \lambda t/(k't + \lambda - k')$, this integral is brought to the form (e.3), giving
 \[J = \Gamma(\gamma) \lambda^{\alpha+\alpha'-\gamma} (\lambda-k)^{-\alpha} (\lambda-k')^{-\alpha'} F\left(\alpha, \alpha', \gamma, \frac{kk'}{(\lambda-k)(\lambda-k')}\right). \tag{f.10}\]
 If $\alpha$ (or $\alpha'$) is a negative integer, $\alpha = -n$, this expression can be rewritten, using (e.7), as
 \[\begin{aligned} J &= \frac{\Gamma^2(\gamma)\Gamma(\gamma+n-\alpha')}{\Gamma(\gamma+n)\Gamma(\gamma-\alpha')} \lambda^{-n+\alpha'-\gamma} (\lambda-k)^n (\lambda-k')^{-\alpha'} \\ &\quad{}\times F\left(-n, \alpha', -n+\alpha'+1-\gamma, \frac{\lambda(\lambda-k-k')}{(\lambda-k)(\lambda-k')}\right). \end{aligned}\tag{f.11}\]
-Findly, let us consider integrals of the form
-\[J_{\gamma^{sp}}(\alpha, \alpha') = \int_0^\infty e^{-(k+k'z)/2z} \gamma^{-1+s} F(\alpha, \gamma, kz) F(\alpha', \gamma-p, k'z) \, \dd z. \tag{f.12}\]
+Finally, let us consider integrals of the form
+\[J_{\gamma}^{sp}(\alpha, \alpha') = \int_0^\infty \e^{-(k+k')z/2} z^{\gamma-1+s} F(\alpha, \gamma, kz) F(\alpha', \gamma-p, k'z) \, \dd z. \tag{f.12}\]
 The values of the parameters are supposed such that the integral converges absolutely; $s$ and $p$ are positive integers. The simplest of these integrals,
-
-$J_{\gamma^{00}}(\alpha, \alpha')$, is, by (f.10),
-\[J_{\gamma^{00}}(\alpha, \alpha') = 2\gamma\Gamma(\gamma)(k+k')^{\alpha+\alpha'-\gamma} (k'-k)^{-\alpha} (k-k')^{-\alpha'} F\left(\alpha, \alpha', \gamma, -\frac{4kk'}{(k'-k)^2}\right); \tag{f.13}\]
+$J_{\gamma}^{00}(\alpha, \alpha')$, is, by (f.10),
+\[J_{\gamma}^{00}(\alpha, \alpha') = 2\gamma\Gamma(\gamma)(k+k')^{\alpha+\alpha'-\gamma} (k'-k)^{-\alpha} (k-k')^{-\alpha'} F\left(\alpha, \alpha', \gamma, -\frac{4kk'}{(k'-k)^2}\right); \tag{f.13}\]
 if $\alpha$ (or $\alpha'$) is a negative integer, $\alpha = -n$, we can also write, by (f.11),
-\[\begin{aligned} J_{\gamma^{00}}(-n, \alpha') &= 2\gamma \frac{\Gamma(\gamma)(\gamma-\alpha')(\gamma-\alpha'+1) \dots (\gamma-\alpha'+n-1)}{\gamma(\gamma+1) \dots (\gamma+n-1)} \\ &\quad{}\times (-1)^n (k+k')^{-n+\alpha'-\gamma} (k-k')^n - \alpha' F\left[-n, \alpha', \alpha'+1-n-\gamma, \left(\frac{k+k'}{k-k'}\right)^2\right]. \end{aligned}\tag{f.14}\]
+\[\begin{aligned} J_{\gamma}^{00}(-n, \alpha') &= 2\gamma \frac{\Gamma(\gamma)(\gamma-\alpha')(\gamma-\alpha'+1) \dots (\gamma-\alpha'+n-1)}{\gamma(\gamma+1) \dots (\gamma+n-1)} \\ &\quad{}\times (-1)^n (k+k')^{-n+\alpha'-\gamma} (k-k')^{n-\alpha'} F\left[-n, \alpha', \alpha'+1-n-\gamma, \left(\frac{k+k'}{k-k'}\right)^2\right]. \end{aligned}\tag{f.14}\]
 % Source PDF 686
 \origpage{669}%
 
@@ -347,5 +346,5 @@ enables us to reduce $J_{\gamma}^{sp}(\alpha, \alpha')$ to the integral with $p 
 then makes possible the final reduction to the integral with $s = p = 0$.\fn{See W. Gordon, \emph{Annalen der Physik} [5] 2, 1031, 1929.}
 
 % Source PDF 687
-\origpage{670}%
-This page intentionally left blank
+\clearpage\thispagestyle{empty}\origpage{670}%
+\noindent\textsf{This page intentionally left blank}\clearpage

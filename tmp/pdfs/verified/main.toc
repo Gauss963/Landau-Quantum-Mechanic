@@ -173,11 +173,11 @@
 \contentsline {section}{\numberline {150}Inelastic collisions between heavy particles and atoms}{513}{section.18.150}%
 \contentsline {section}{\numberline {151}Scattering of neutrons}{515}{section.18.151}%
 \contentsline {section}{\numberline {152}Inelastic scattering at high energies}{519}{section.18.152}%
-\contentsline {chapter}{Mathematical Appendices}{524}{chapter*.1663}%
-\contentsline {section}{\numberline {a}Hermite polynomials}{524}{section.appendix.a}%
-\contentsline {section}{\numberline {b}The Airy function}{526}{section.appendix.b}%
-\contentsline {section}{\numberline {c}Legendre polynomials}{528}{section.appendix.c}%
-\contentsline {section}{\numberline {d}The confluent hypergeometric function}{530}{section.appendix.d}%
-\contentsline {section}{\numberline {e}The hypergeometric function}{534}{section.appendix.e}%
-\contentsline {section}{\numberline {f}The calculation of integrals containing confluent hypergeometric functions}{536}{section.appendix.f}%
-\contentsline {chapter}{Index}{539}{chapter*.1740}%
+\contentsline {chapter}{Mathematical Appendices}{525}{chapter*.1663}%
+\contentsline {section}{\numberline {a}Hermite polynomials}{525}{section.appendix.a}%
+\contentsline {section}{\numberline {b}The Airy function}{527}{section.appendix.b}%
+\contentsline {section}{\numberline {c}Legendre polynomials}{529}{section.appendix.c}%
+\contentsline {section}{\numberline {d}The confluent hypergeometric function}{531}{section.appendix.d}%
+\contentsline {section}{\numberline {e}The hypergeometric function}{535}{section.appendix.e}%
+\contentsline {section}{\numberline {f}The calculation of integrals containing confluent hypergeometric functions}{537}{section.appendix.f}%
+\contentsline {chapter}{Index}{541}{chapter*.1740}%

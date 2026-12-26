@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\symtetra
+\draw[track] (A) node[above] {$C_3$}--(barycentric cs:B=1,C=1,D=1);
+\draw[ForceRed,thick] (S)--(T) node[above right] {$C_2$};
+\begin{scope}[xshift=5.35cm]
+\symcube
+\draw[track] (.96,4.3) node[above] {$C_3$}--(3,0);
+\draw[ForceRed,thick] (1.98,.65)--(1.98,3.65) node[above right] {$C_2$};
+\end{scope}
+\node at (4.65,-.23) {$T$};
+\end{tikzpicture}%

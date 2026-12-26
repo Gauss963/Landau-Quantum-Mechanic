@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\symcube
+\draw[FieldTeal,fill=FieldTeal!15,fill opacity=.8] (.48,.65) rectangle (3.48,3.65);
+\symdiag
+\path[pattern=vertical lines,pattern color=BodyBlue!30] (.96,4.3)--(3,3)--(3,0)--(.96,1.3)--cycle;
+\draw[ForceRed,thick] (1.98,.65)--(1.98,3.65) node[above right] {$C_4$};
+\draw[FieldTeal,thick] (.96,2.8)--(3,1.5) node[right,fill=white,inner sep=1pt] {$C_2$};
+\draw[track] (.96,1.3)--(3,3) node[right,fill=white,inner sep=1pt] {$S_6$};
+\node[FieldTeal,left] at (.48,1.83) {$\sigma$};
+\node[BodyBlue,above] at (1.5,4.38) {$\sigma$};
+\node[below] at (1.5,0) {$O_h$};
+\end{tikzpicture}%
