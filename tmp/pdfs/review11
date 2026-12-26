@@ -6,26 +6,21 @@
 323 diatomic lytly ltermwith | array aligned term
 324 relation between molecular atomic mamenta pads | 
 325 diatomic fora ctums iterms moment fiir | momen
-326 anda problems proplem sotution concemed prostem wags dasye | solution concerned
+326 anda problems proplem sotution concemed prostem wags dasye | solution gathered concerned
 327 atomst | 
 328 tici | tlcl
 329 diatomic oxyg hcio | hclo
 330 rareearth | 
 331 diatomic rareearth kmnq sowvtion | kmno solution
 332 valency houl ater jate aeno rear | aligned
-math 332 \psi_0 = \frac{a}{\sqrt{\pi}} e^{-r_1},\tag{2}
-math 332 \begin{aligned} U_{g,u} - E_0 &= \mp \frac{4}{\pi e} \int_{R/2}^{\infty} e^{-2r_1} \c
-math 332 U_g - U_u = -1.64 R^{5/2} e^{-2R}.
-math 332 U_g - U = -4Re^{-R-1}.\tag{4}
 333 upsalr ealr aminimum | 
-math 333 U_{t,u}(R) - E_0 = \mp \frac{2}{e} \frac{Re^{-R}}{4R^4}\tag{5}
 334 vibrational rotational structures singlet terms havel inclassical sincen | classical
 335 diatomie | 
 math 335 U(r) = U_e + \frac{1}{2}M\omega_e^2\xi^2,
-math 335 U_R(r) = U_e + B_e K(K+1) + \frac{1}{2}M\omega_e^2\xi^2,\tag{82.7}
+math 335 U_K(r) = U_e + B_e K(K+1) + \frac{1}{2}M\omega_e^2\xi^2,\tag{82.7}
 math 335 B_e = \hbar^2/2Mr_e^2 = \hbar^2/2I
 math 335 I = Mr_e^2
-336 structures singlet denumerates wand mand yools electrea | denominates
+336 structures singlet denumerates wand mand yools electrea | denominates array lrrr
 337 eytho xaleibnlasr | gathered
 math 337 \begin{gathered}U_K(r) = U_e + \frac{1}{2}M\omega_e^2\xi^2 + (\hbar^2/2Mr_e^2)K(K+1) 
 math 337 B_e = \hbar^2/2I, \quad D_e = 4B_e^3/\hbar^2\omega_e^2,
@@ -38,20 +33,20 @@ math 337 \hat{\mathbf{P}}_n^2/2(M_1 + M_2) = \hat{\mathbf{P}}_e^2/2(M_1 + M_2)
 342 momentumt | 
 343 diatomic operatar ession fiuev weare | aligned
 344 problems prostem aenmesise arrpar siskike sikiscke seeeuks sisc sesiews seuseumsmar | aligned
-345 diatomic molecule exai formt nskj equa bufdufd amish banu banal soluution kivik ifip mvij stmvijh hwev | array aligned
-math 345 E = U_e + \hbar \omega_e(v + \frac{1}{2}) + B_e J(J+1) \pm \Lambda \sqrt{[B_e^2(J+\fr
+345 diatomic molecule exai formt nskj equa bufdufd amish banu banal soluution kivik ifip mvij stmvijh hwev | vmatrix aligned
+math 345 E = U_e + \hbar \omega_e(v + \frac{1}{2}) + B_e J(J+1) \pm \sqrt{[B_e^2(J+\frac{1}{2}
 346 acore | 
-math 346 E_{1,3} = B_e(J^2 + J + 1) - \frac{1}{2}\alpha_e \pm \sqrt{[B_e^2(2J+1)^2 - \alpha_e 
+math 346 E_{2,3} = B_e(J^2 + J + 1) - \frac{1}{2}\alpha_e \pm \sqrt{[B_e^2(2J+1)^2 - \alpha_e 
 347 diatomic carves | curves
 349 diatomic lefthanded righthanded | 
 350 icenticai firid degeneracyt | identical
 351 ajana withk | aligned
 352 diatomic quantumnumber kaiainka ajainka aland alnk okaink iain ikea alink aenaey alnka agtia adnay | quantum number aligned
 353 diatomic molecule nfky anjsqay njqay | 
-354 pali njka nresage nkalalnka alara problems prostem souution fromconsiderations | aligned problem solution considerations
+354 pali njka nresage nkalalnka alara problems prostem souution fromconsiderations | aligned gathered problem solution considerations
 math 354 \mathbf{d}
 math 354 -\mathbf{d} \cdot \mathcal{E}
-math 354 \mathbf{d} = \dd \mathbf{n}
+math 354 \mathbf{d} = d \mathbf{n}
 355 diatomic diegonal formulat dmjq prose sotution dmyn prostem band kmuinsik | lambda
 356 akmyx nuciei orrections | aligned corrections
 357 diatomic intoa fiir | 
@@ -71,8 +66,6 @@ math 361 \mathbf{d}_2
 368 dissociation alta tito quasiclassical | classical
 369 molecule ualt vasa probabil bexp maea thatr | aligned
 370 dissociation nucl xpuc yjue vaemuel fieag problems prostem spinorbit sotvtion upto npdp | problem solution
-371 diatomic virgt prosem vara propem ution inapp fung xsec homogeneour taehifal furction alying usyp prostem | inapplicable homogeneous unit plying
+371 diatomic virgt prosem vara propem ution inapp fung xsec homogeneour taehifal furction alying usyp prostem | inapplicable homogeneous unit multiplying
 372 dissociation side upalt waka uexp sintn reet | aligned
-math 372 \eta = \frac{4}{v} \int_0^\infty \frac{R^2 e^{-R-1}}{\sqrt{(R^2 - \rho^2)}} \dd R.
-math 372 \begin{aligned} \eta &\approx \frac{2\sqrt{2}}{ev} \rho^2 e^{-\rho} \int_0^\infty \fr
 11 372 75 tags 13 sections 12 problems 16 solutions

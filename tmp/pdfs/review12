@@ -1,7 +1,7 @@
 373 deterrined | determined
 374 bree rotaryreflection cntr oncni cyon | 
 375 theory symbolst | various symbols
-376 circumfexes | circumflexes
+376 circumfexes | enumerate label nosep circumflexes
 378 transformation tight cand | 
 379 theory cactm elemer | 
 380 perpe dicular | 
@@ -23,31 +23,25 @@
 396 etat taste xtiy eyyxsiy | table array cccc cccccc
 397 theory symmetry taste toyota exsxy faoaoqa eyyx exysx fyxy | table characters irreducible representations point groups array ccccc cccccc cccc
 398 sero | 
-math 398 \hat{G}\psi = e^{2\pi i k/g}\psi \quad (k = 1, 2, \dots, g).
-399 tule | aligned rule
+399 tule | aligned rule array cccccc
 400 classification terms | 
-402 asymmetry grour spacet syster | 
+401  | array ccccc
+402 asymmetry grour spacet syster | array cccc
 403 theory flaiy denumerate | denominate
 404 zewtes rewee laid beice flak cail problems prosuem souution fyxa fyxdy fyxxfy artet dyefu | aligned problem solution
 math 404 \mathbf{d}
 math 404 \mathbf{d}
-405 theory prowiem aags beiow xayy eyxdny utey awtdantby atgrazw argaui egreu eurraru aigrang aiun egrreg eurren anat prosiem vtion qrzt pqer fieopy sowvtion | aligned below
+405 theory prowiem aags beiow xayy eyxdny utey awtdantby atgrazw argaui egreu eurraru aigrang aiun egrreg eurren anat prosiem vtion qrzt pqer fieopy sowvtion | aligned below gathered
 math 405 \mathbf{d}
 math 405 \mathbf{d}
 math 405 \mathbf{d}
-math 405 \left. \begin{aligned} Q_{xy}, Q_{xz}, Q_{yz} &\sim F_2, & Q_{xz} + \varepsilon Q_{yy
 406 eyetdig burtt subgroup | 
 407 symmetry gugin jdrg | 
 408 continuous groups yyss | 
-409 theory sinks | 
-math 409 e^{\pm i\Omega\phi}
+409 theory sinks | array
 410 halfintegral fotation | 
-math 410 e^{\pm i\Omega\phi}
 411 theory onedimensional | 
-math 411 e^{\pm ik\phi}
-math 411 e^{\pm 2\pi ik/n}
 412 finite taste gmgq | table array ccccc cccccc ccccccccc ccccccc cccccccc
 413 theory symmetry representationt trarisformed tound | found transformed
-math 413 a_1 = e^{\pi i/3}, a_2 = e^{-\pi i/3}
-414 finite point groups symmetryt represcntation aytfi | 
-12 414 39 tags 9 sections 4 problems 5 solutions
+414 finite point groups symmetryt represcntation aytfi | array
+12 414 40 tags 9 sections 4 problems 5 solutions

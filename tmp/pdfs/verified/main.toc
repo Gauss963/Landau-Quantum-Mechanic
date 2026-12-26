@@ -86,7 +86,7 @@
 \contentsline {section}{\numberline {71}Wave functions of the outer electrons near the nucleus}{215}{section.10.71}%
 \contentsline {section}{\numberline {72}Fine structure of atomic levels}{216}{section.10.72}%
 \contentsline {section}{\numberline {73}The Mendeleev periodic system}{219}{section.10.73}%
-\contentsline {section}{\numberline {74}X-ray terms}{224}{section.10.74}%
+\contentsline {section}{\numberline {74}X-ray terms}{226}{section.10.74}%
 \contentsline {section}{\numberline {75}Multipole moments}{227}{section.10.75}%
 \contentsline {section}{\numberline {76}An atom in an electric field}{230}{section.10.76}%
 \contentsline {section}{\numberline {77}A hydrogen atom in an electric field}{234}{section.10.77}%
@@ -95,7 +95,7 @@
 \contentsline {section}{\numberline {79}The intersection of electron terms}{246}{section.11.79}%
 \contentsline {section}{\numberline {80}The relation between molecular and atomic terms}{248}{section.11.80}%
 \contentsline {section}{\numberline {81}Valency}{251}{section.11.81}%
-\contentsline {section}{\numberline {82}Vibrational and rotational structures of singlet terms in the diatomic molecule}{256}{section.11.82}%
+\contentsline {section}{\numberline {82}Vibrational and rotational structures of singlet terms in the diatomic molecule}{257}{section.11.82}%
 \contentsline {section}{\numberline {83}Multiplet terms. Case a}{261}{section.11.83}%
 \contentsline {section}{\numberline {84}Multiplet terms. Case b}{264}{section.11.84}%
 \contentsline {section}{\numberline {85}Multiplet terms. Cases c and d}{267}{section.11.85}%
@@ -173,11 +173,11 @@
 \contentsline {section}{\numberline {150}Inelastic collisions between heavy particles and atoms}{514}{section.18.150}%
 \contentsline {section}{\numberline {151}Scattering of neutrons}{516}{section.18.151}%
 \contentsline {section}{\numberline {152}Inelastic scattering at high energies}{520}{section.18.152}%
-\contentsline {chapter}{Mathematical Appendices}{525}{chapter*.1657}%
+\contentsline {chapter}{Mathematical Appendices}{525}{chapter*.1656}%
 \contentsline {section}{\numberline {a}Hermite polynomials}{525}{section.appendix.a}%
 \contentsline {section}{\numberline {b}The Airy function}{527}{section.appendix.b}%
 \contentsline {section}{\numberline {c}Legendre polynomials}{529}{section.appendix.c}%
 \contentsline {section}{\numberline {d}The confluent hypergeometric function}{531}{section.appendix.d}%
 \contentsline {section}{\numberline {e}The hypergeometric function}{535}{section.appendix.e}%
 \contentsline {section}{\numberline {f}The calculation of integrals containing confluent hypergeometric functions}{537}{section.appendix.f}%
-\contentsline {chapter}{Index}{540}{chapter*.1734}%
+\contentsline {chapter}{Index}{540}{chapter*.1733}%
